@@ -1,0 +1,813 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Narration,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Main - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback_Italics - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Show_Title,Times New Roman,27,&H00DEE8EB,&H000000FF,&H00DFF0FD,&H00000000,-1,0,0,0,110,110,0,0,1,1,0,8,10,10,18,1
+Style: Settings,Times New Roman,22,&H00FFFFFF,&H000000FF,&H64000000,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,8,10,10,18,1
+Style: Episode_Title,Times New Roman,15,&H00000000,&H000000FF,&H00D6D6D4,&H00000000,-1,0,0,0,110,110,0,0,1,2,0,2,446,22,114,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:22.27,0:00:25.96,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro is supposed \Nto be the Attendant.
+Dialogue: 0,0:00:25.96,0:00:29.23,Default,HASEBE,0,0,0,,I cannot usurp his position just like that.
+Dialogue: 0,0:00:29.56,0:00:31.95,Default,SANIWA,0,0,0,,Surely you have realized by now.
+Dialogue: 0,0:00:31.95,0:00:37.69,Default,SANIWA,0,0,0,,This is a request from Yamanbagiri Kunihiro \Nhimself. He wants to resign as Attendant.
+Dialogue: 0,0:00:52.51,0:00:54.43,Default,MIDARE,0,0,0,,Well? How's it going inside?
+Dialogue: 0,0:00:54.43,0:00:55.97,Default,ATSUSHI,0,0,0,,Shh! Keep it down!
+Dialogue: 0,0:00:56.54,0:00:59.97,Default,MIKAZUKI,0,0,0,,Oh, what's happening? Why are all of you here?
+Dialogue: 0,0:01:00.55,0:01:02.47,Default,KASHUU,0,0,0,,Well, you see...
+Dialogue: 0,0:01:14.77,0:01:16.07,Default,YAMANBAGIRI,0,0,0,,What are you doing?
+Dialogue: 0,0:01:17.06,0:01:19.73,Default,KASHUU,0,0,0,,Uh, how do we explain this?
+Dialogue: 0,0:01:20.23,0:01:21.41,Default,MUTSUNOKAMI,0,0,0,,What did Master say?
+Dialogue: 0,0:01:24.95,0:01:25.69,Default,HACHISUKA,0,0,0,,Hey!
+Dialogue: 0,0:01:26.18,0:01:27.92,Default,KASEN,0,0,0,,Not looking good, huh?
+Dialogue: 0,0:01:27.92,0:01:32.38,Default,KONNOSUKE,0,0,0,,Yamanbagiri Kunihiro has offered \Nto resign from his post of Attendant.
+Dialogue: 0,0:01:32.80,0:01:34.54,Default,YAMABUSHI,0,0,0,,Brother did?
+Dialogue: 0,0:01:34.54,0:01:35.63,Default,HORIKAWA,0,0,0,,But why?
+Dialogue: 0,0:01:35.92,0:01:40.64,Default,KONNOSUKE,0,0,0,,Master picked Heshikiri Hasebe \Nto be his successor.
+Dialogue: 0,0:01:40.64,0:01:42.72,Default,JIROUTACHI,0,0,0,,Hasebe as Attendant, huh?
+Dialogue: 0,0:01:42.72,0:01:45.02,Default,NAKIGITSUNE,0,0,0,,And? Did you accept?
+Dialogue: 0,0:01:46.29,0:01:49.81,Default,HASEBE,0,0,0,,I needed time to think, so I asked \Nthat I be allowed to sleep on it.
+Dialogue: 0,0:01:58.56,0:02:00.21,Default,SHOKUDAIKIRI,0,0,0,,Hey, Hasebe-kun.
+Dialogue: 0,0:02:01.31,0:02:04.11,Default,SHOKUDAIKIRI,0,0,0,,We heard that you were appointed Attendant.
+Dialogue: 0,0:02:04.11,0:02:08.46,Default,TSURUMARU,0,0,0,,Congrats on the promotion... \Nis what I'd say, in other circumstances.
+Dialogue: 0,0:02:08.93,0:02:11.04,Default,DOUDANUKI,0,0,0,,You don't seem too pleased about it.
+Dialogue: 0,0:02:12.19,0:02:13.29,Default,HASEBE,0,0,0,,Obviously.
+Dialogue: 0,0:02:13.83,0:02:18.77,Default,YAMABUSHI,0,0,0,,Normally, being appointed Attendant \Nshould be cause for celebration...
+Dialogue: 0,0:02:18.77,0:02:22.08,Default,TSURUMARU,0,0,0,,...but coming on the heels \Nof Yamanbagiri's resignation?
+Dialogue: 0,0:02:22.08,0:02:25.31,Default,SHOKUDAIKIRI,0,0,0,,Your pride won't let you accept \Nbeing second choice?
+Dialogue: 0,0:02:25.83,0:02:27.41,Default,HASEBE,0,0,0,,That's not the problem.
+Dialogue: 0,0:02:27.41,0:02:32.44,Default,HASEBE,0,0,0,,I feel partly responsible for driving \NYamanbagiri Kunihiro into such a corner.
+Dialogue: 0,0:02:34.78,0:02:39.45,Default,HASEBE,0,0,0,,Yamabushi Kunihiro, Doudanuki Masakuni. \NYou two must know where I'm coming from.
+Dialogue: 0,0:02:39.83,0:02:43.82,Default,DOUDANUKI,0,0,0,,Yeah. We were with you guys when it happened.
+Dialogue: 0,0:02:43.82,0:02:46.33,Settings,SIGN,0,0,0,,{\blur2}Tensho 18 (1590)\NOdawara, Sagami Province
+Dialogue: 0,0:02:51.48,0:02:52.38,Flashback,HONEBAMI,0,0,0,,Slash!
+Dialogue: 0,0:03:07.80,0:03:10.46,Default,YAMABUSHI,0,0,0,,That wasn't Brother's fault.
+Dialogue: 0,0:03:10.46,0:03:13.91,Default,DOUDANUKI,0,0,0,,We were simply too weak, is all.
+Dialogue: 0,0:03:13.91,0:03:15.94,Default,DOUDANUKI,0,0,0,,So we gotta get stronger.
+Dialogue: 0,0:03:16.36,0:03:18.14,Default,SHOKUDAIKIRI,0,0,0,,All of us, together.
+Dialogue: 0,0:03:18.14,0:03:19.48,Default,TSURUMARU,0,0,0,,That's right.
+Dialogue: 0,0:03:19.48,0:03:22.79,Default,TSURUMARU,0,0,0,,Everyone here in this Citadel \Nneeds to grow stronger as a group.
+Dialogue: 0,0:03:22.79,0:03:23.49,Default,YAMABUSHI,0,0,0,,Yes.
+Dialogue: 0,0:03:24.12,0:03:28.11,Default,YAMABUSHI,0,0,0,,We need to make sure Brother \Ndoesn't feel solely responsible.
+Dialogue: 0,0:03:28.11,0:03:29.30,Default,OOKURIKARA,0,0,0,,I don't know about that.
+Dialogue: 0,0:03:33.60,0:03:39.09,Default,TSURUMARU,0,0,0,,Heya, Kara-boy. Not every day \Nyou voluntarily join a conversation.
+Dialogue: 0,0:03:40.27,0:03:45.09,Default,OOKURIKARA,0,0,0,,We're not here to make friends. \NWe exist to fight.
+Dialogue: 0,0:03:45.66,0:03:50.75,Default,OOKURIKARA,0,0,0,,Yamanbagiri Kunihiro made a tactical error \Nand nearly got his squad wiped out.
+Dialogue: 0,0:03:50.75,0:03:53.06,Default,OOKURIKARA,0,0,0,,It's only natural that he resigned.
+Dialogue: 0,0:03:54.24,0:03:56.06,Default,OOKURIKARA,0,0,0,,And you, Heshikiri Hasebe.
+Dialogue: 0,0:03:56.06,0:04:00.36,Default,OOKURIKARA,0,0,0,,Master appointed you. \NIsn't it your duty to fulfill their orders?
+Dialogue: 0,0:04:01.53,0:04:03.58,Default,HASEBE,0,0,0,,I'm aware of that, of course.
+Dialogue: 0,0:04:03.58,0:04:05.93,Default,OOKURIKARA,0,0,0,,Then what reason do you have to waver?
+Dialogue: 0,0:04:10.31,0:04:15.58,Default,TSURUMARU,0,0,0,,Anyway, Hasebe is Attendant now. \NThat's happy news.
+Dialogue: 0,0:04:15.97,0:04:18.29,Default,SHOKUDAIKIRI,0,0,0,,We need to celebrate.
+Dialogue: 0,0:04:18.29,0:04:19.59,Default,DOUDANUKI,0,0,0,,Celebrate how?
+Dialogue: 0,0:04:25.82,0:04:27.81,Default,HASEBE,0,0,0,,When did you build this?
+Dialogue: 0,0:04:27.81,0:04:30.98,Default,SHOKUDAIKIRI,0,0,0,,I figured our Citadel needed \Nan oasis for the soul,
+Dialogue: 0,0:04:30.98,0:04:33.35,Default,SHOKUDAIKIRI,0,0,0,,so I got permission from \NMaster and built this—
+Dialogue: 0,0:04:33.88,0:04:36.35,Default,SHOKUDAIKIRI,0,0,0,,a Mitsutada-made bar counter!
+Dialogue: 0,0:04:37.53,0:04:40.69,Default,TSURUMARU,0,0,0,,Oh, looks like you've got a whole \Ncollection of rare booze.
+Dialogue: 0,0:04:52.56,0:04:58.83,Default,HASEBE,0,0,0,,I get that being appointed Attendant is \Na huge honor. I can't possibly turn it down.
+Dialogue: 0,0:04:59.25,0:05:04.33,Default,HASEBE,0,0,0,,But I can't ignore \NYamanbagiri Kunihiro's state.
+Dialogue: 0,0:05:04.33,0:05:07.09,Default,HASEBE,0,0,0,,I can't let him be a disgraced loser.
+Dialogue: 0,0:05:07.63,0:05:13.47,Default,TSURUMARU,0,0,0,,So you're stuck between your loyalty to \NMaster and your bond with Yamanbagiri?
+Dialogue: 0,0:05:13.87,0:05:18.90,Default,DOUDANUKI,0,0,0,,That's surprising, coming from you. \NYou always put Master first in everything.
+Dialogue: 0,0:05:18.90,0:05:19.98,Default,YAMABUSHI,0,0,0,,Hasebe-dono...
+Dialogue: 0,0:05:20.36,0:05:24.69,Default,TSURUMARU,0,0,0,,Well, it certainly is pointless to stay \Nupset about a lost battle forever.
+Dialogue: 0,0:05:25.01,0:05:26.85,Default,HASEBE,0,0,0,,What am I supposed to do?
+Dialogue: 0,0:05:26.85,0:05:30.91,Default,YAMABUSHI,0,0,0,,Oh, don't you worry. Brother will be fine.
+Dialogue: 0,0:05:30.91,0:05:35.45,Default,YAMABUSHI,0,0,0,,No matter how many times he stumbles, \Nhe will always get back on his feet.
+Dialogue: 0,0:06:01.20,0:06:02.59,Default,MIKAZUKI,0,0,0,,I admit defeat.
+Dialogue: 0,0:06:04.83,0:06:09.34,Default,MIKAZUKI,0,0,0,,As a sword, I am positively ancient, \Nbut I have only recently manifested.
+Dialogue: 0,0:06:09.34,0:06:12.91,Default,MIKAZUKI,0,0,0,,You have me handily beat \Nin real combat experience.
+Dialogue: 0,0:06:13.20,0:06:19.16,Default,MIKAZUKI,0,0,0,,I must grow stronger. \NI hope you will continue to spar with me.
+Dialogue: 0,0:06:20.19,0:06:24.67,Default,MIKAZUKI,0,0,0,,Hm? What's the matter? \NIs there something on my face?
+Dialogue: 0,0:06:25.41,0:06:29.37,Default,YAMANBAGIRI,0,0,0,,What's the point of comparing one of \Nthe Five Great Swords to a mere copy?
+Dialogue: 0,0:06:32.93,0:06:35.86,Default,MAEDA,0,0,0,,I wonder what happened to Yamanbagiri-san.
+Dialogue: 0,0:06:35.86,0:06:37.43,Default,HONEBAMI,0,0,0,,He must have a lot going on.
+Dialogue: 0,0:06:44.03,0:06:46.39,Default,HASEBE,0,0,0,,So what if you're a copy?
+Dialogue: 0,0:06:46.39,0:06:47.82,Default,YAMANBAGIRI,0,0,0,,You heard that?
+Dialogue: 0,0:06:48.35,0:06:50.32,Default,HASEBE,0,0,0,,Why'd you resign as Attendant?
+Dialogue: 0,0:06:50.94,0:06:52.86,Default,YAMANBAGIRI,0,0,0,,It's none of your concern.
+Dialogue: 0,0:06:52.86,0:06:54.83,Default,HASEBE,0,0,0,,Of course it is!
+Dialogue: 0,0:06:55.50,0:06:58.24,Default,YAMANBAGIRI,0,0,0,,Don't expect great things \Nfrom a copy, basically.
+Dialogue: 0,0:06:58.24,0:07:00.33,Default,HASEBE,0,0,0,,If you say you're a copy,
+Dialogue: 0,0:07:00.75,0:07:04.54,Default,HASEBE,0,0,0,,I was one that was handed down to \Nsomeone who wasn't even a direct retainer.
+Dialogue: 0,0:07:04.54,0:07:07.96,Default,HASEBE,0,0,0,,But I don't intend to use that \Nas an excuse to run away!
+Dialogue: 0,0:07:08.47,0:07:13.34,Default,HASEBE,0,0,0,,I'm going to gratefully accept Master's \Nappointment to Attendant, okay?!
+Dialogue: 0,0:07:14.67,0:07:17.66,Default,YAMANBAGIRI,0,0,0,,Sure. I know you'll be up to the task.
+Dialogue: 0,0:07:20.24,0:07:22.35,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro...
+Dialogue: 0,0:07:22.94,0:07:27.32,Default,HASEBE,0,0,0,,I will never accept your \Nabandoning the Attendant post!
+Dialogue: 0,0:07:38.06,0:07:41.31,Default,UGUISUMARU,0,0,0,,Those aren't quite ready to harvest yet.
+Dialogue: 0,0:07:41.74,0:07:43.79,Default,YAMANBAGIRI,0,0,0,,Is that so? Sorry about that.
+Dialogue: 0,0:07:48.11,0:07:52.80,Default,HIRANO,0,0,0,,Why do you call yourself \Na geezer, Mikazuki-san?
+Dialogue: 0,0:07:54.39,0:08:00.52,Default,MIKAZUKI,0,0,0,,No special reason. I was a sword \Nforged in the Heian period, is all.
+Dialogue: 0,0:08:00.52,0:08:03.31,Default,MIKAZUKI,0,0,0,,In this Citadel, though, I am still a newcomer.
+Dialogue: 0,0:08:03.31,0:08:05.96,Default,MIDARE,0,0,0,,So we're your senpai, huh?
+Dialogue: 0,0:08:05.96,0:08:09.44,Default,MIDARE,0,0,0,,Then we'll protect you when we sortie together.
+Dialogue: 0,0:08:11.10,0:08:13.40,Default,MIKAZUKI,0,0,0,,Yes, please do.
+Dialogue: 0,0:08:14.03,0:08:17.70,Default,MIKAZUKI,0,0,0,,That aside, Hotarumaru \Nsure is taking his sweet time.
+Dialogue: 0,0:08:17.70,0:08:18.95,Default,AKITA,0,0,0,,Hotarumaru-san?
+Dialogue: 0,0:08:18.95,0:08:22.93,Default,MIKAZUKI,0,0,0,,Yes. I invited him to have some tea together.
+Dialogue: 0,0:08:24.78,0:08:27.96,Default,TONBOKIRI,0,0,0,,If you're looking for Hotarumaru-dono, \Nhe was sent on an expedition.
+Dialogue: 0,0:08:28.29,0:08:30.50,Default,MIKAZUKI,0,0,0,,Oh, an expedition?
+Dialogue: 0,0:08:30.50,0:08:35.07,Default,OTEGINE,0,0,0,,Yeah. Apparently we detected some \Nsuspicious movements in one time period.
+Dialogue: 0,0:08:35.07,0:08:38.52,Default,OTEGINE,0,0,0,,Master ordered him to go \Nscout it out with Nikkari Aoe.
+Dialogue: 0,0:08:39.10,0:08:42.10,Settings,SIGN,0,0,0,,{\blur2}Tensho 10 (1582)\NBitchu-Takamatsu Castle
+Dialogue: 0,0:08:46.44,0:08:49.65,Default,HOTARUMARU,0,0,0,,The Hashiba forces have the castle surrounded.
+Dialogue: 0,0:08:49.65,0:08:51.36,Default,HOTARUMARU,0,0,0,,There's no way out.
+Dialogue: 0,0:08:51.68,0:08:54.94,Default,AOE,0,0,0,,With Takeda dead after the Invasion of Koshu,
+Dialogue: 0,0:08:54.94,0:08:58.20,Default,AOE,0,0,0,,Nobunaga was one step away from \Nuniting the nation under his rule.
+Dialogue: 0,0:08:58.52,0:09:05.26,Default,AOE,0,0,0,,He then ordered Hideyoshi to attack the \NChugoku region, ruled by Mori Terumoto.
+Dialogue: 0,0:09:05.98,0:09:10.55,Default,AOE,0,0,0,,And Bitchu-Takamatsu, under the command \Nof Shimizu Muneharu—a Mori retainer—
+Dialogue: 0,0:09:10.55,0:09:11.88,Default,AOE,0,0,0,,is a stronghold of note.
+Dialogue: 0,0:09:12.61,0:09:15.30,Default,AOE,0,0,0,,But, surrounded by the Hashiba army
+Dialogue: 0,0:09:15.30,0:09:18.23,Default,AOE,0,0,0,,and forced to defend a siege, \Nit's only a matter of time until it falls.
+Dialogue: 0,0:09:18.23,0:09:20.47,Default,AOE,0,0,0,,So far, everything's going \Naccording to history.
+Dialogue: 0,0:09:21.96,0:09:22.97,Default,AOE,0,0,0,,What's the matter?
+Dialogue: 0,0:09:23.32,0:09:24.49,Default,HOTARUMARU,0,0,0,,Is that...
+Dialogue: 0,0:09:26.72,0:09:29.62,Default,HOTARUMARU,0,0,0,,Yep, it's them. The Time Retrograde Army.
+Dialogue: 0,0:09:29.62,0:09:32.13,Default,HOTARUMARU,0,0,0,,They're scouting out the Hashiba army.
+Dialogue: 0,0:09:33.33,0:09:34.13,Default,AOE,0,0,0,,Let's go.
+Dialogue: 0,0:09:34.13,0:09:34.85,Default,HOTARUMARU,0,0,0,,Yep.
+Dialogue: 0,0:09:41.83,0:09:42.67,Default,HOTARUMARU,0,0,0,,There.
+Dialogue: 0,0:09:44.08,0:09:47.33,Default,AOE,0,0,0,,Smile... the Nikkari way.
+Dialogue: 0,0:10:05.92,0:10:06.93,Default,HOTARUMARU,0,0,0,,Ta-da!
+Dialogue: 0,0:10:07.19,0:10:09.10,Default,HOTARUMARU,0,0,0,,My sure-kill move!
+Dialogue: 0,0:10:11.89,0:10:13.95,Default,AOE,0,0,0,,Just two enemies?
+Dialogue: 0,0:10:13.95,0:10:18.32,Default,HOTARUMARU,0,0,0,,They must've been a recon unit, \Nnot a proper squad.
+Dialogue: 0,0:10:18.71,0:10:20.99,Default,AOE,0,0,0,,We should report in to the Citadel.
+Dialogue: 0,0:10:25.58,0:10:26.83,Default,SHOKUDAIKIRI,0,0,0,,Kept you waiting!
+Dialogue: 0,0:10:27.39,0:10:29.58,Default,SHOKUDAIKIRI,0,0,0,,I've brought you Mitsutada's special ohagi!
+Dialogue: 0,0:10:29.58,0:10:32.02,Default,SHOKUDAIKIRI,0,0,0,,Nothing better for a war council.
+Dialogue: 0,0:10:32.02,0:10:33.59,Default,DOUDANUKI,0,0,0,,Not ohagi again.
+Dialogue: 0,0:10:33.88,0:10:36.84,Default,SHOKUDAIKIRI,0,0,0,,I tried sprinkling soy flour on today's.
+Dialogue: 0,0:10:36.84,0:10:39.19,Default,MIKAZUKI,0,0,0,,Now this looks quite enticing.
+Dialogue: 0,0:10:39.19,0:10:41.09,Default,ICHIGO,0,0,0,,Yeah, this is great.
+Dialogue: 0,0:10:41.73,0:10:44.79,Default,TSURUMARU,0,0,0,,Well, Hasebe? Want to try some?
+Dialogue: 0,0:10:44.79,0:10:46.24,Default,HASEBE,0,0,0,,I'm good.
+Dialogue: 0,0:10:46.24,0:10:49.54,Default,SHOKUDAIKIRI,0,0,0,,Would you have preferred just bean paste?
+Dialogue: 0,0:10:49.54,0:10:53.11,Default,HASEBE,0,0,0,,We're here for a war council. \NI'll have the snacks later.
+Dialogue: 0,0:10:53.11,0:10:57.06,Default,MIKAZUKI,0,0,0,,Is that so? Then let us get back on topic.
+Dialogue: 0,0:10:59.98,0:11:01.11,Default,TSURUMARU,0,0,0,,Basically...
+Dialogue: 0,0:11:01.41,0:11:07.02,Default,TSURUMARU,0,0,0,,It's likely the enemy isn't targeting \NShimizu Muneharu in Bitchu-Takamatsu,
+Dialogue: 0,0:11:07.02,0:11:10.33,Default,TSURUMARU,0,0,0,,but rather Hashiba Hideyoshi?
+Dialogue: 0,0:11:10.72,0:11:15.00,Default,AOE,0,0,0,,Yeah. They were scouting \Nthe Hashiba camp, after all.
+Dialogue: 0,0:11:15.60,0:11:18.15,Default,ISHIKIRIMARU,0,0,0,,Considering his historical importance,
+Dialogue: 0,0:11:18.15,0:11:21.93,Default,ISHIKIRIMARU,0,0,0,,it would make sense for them \Nto go after Hashiba Hideyoshi.
+Dialogue: 0,0:11:22.43,0:11:25.19,Default,DOUDANUKI,0,0,0,,Then we'll just sortie and cut them down.
+Dialogue: 0,0:11:25.19,0:11:27.47,Default,DOUDANUKI,0,0,0,,Manba, report to Master right away.
+Dialogue: 0,0:11:28.70,0:11:32.23,Default,DOUDANUKI,0,0,0,,Oh, right. You're not the Attendant anymore.
+Dialogue: 0,0:11:33.35,0:11:35.73,Default,YAMABUSHI,0,0,0,,What do you say, Hasebe-dono?
+Dialogue: 0,0:11:36.16,0:11:39.10,Default,HASEBE,0,0,0,,I haven't accepted the position yet.
+Dialogue: 0,0:11:40.89,0:11:43.88,Default,MIKAZUKI,0,0,0,,I would not mind taking over for you.
+Dialogue: 0,0:11:45.12,0:11:48.70,Default,MIKAZUKI,0,0,0,,That is, if you won't do it, Heshikiri Hasebe.
+Dialogue: 0,0:11:52.59,0:11:54.15,Default,TSURUMARU,0,0,0,,What's up? Bathroom break?
+Dialogue: 0,0:11:54.15,0:11:57.25,Default,HASEBE,0,0,0,,No. I'm going to see Master.
+Dialogue: 0,0:11:59.02,0:12:01.76,Default,TSURUMARU,0,0,0,,Looks like he's finally up to doing it.
+Dialogue: 0,0:12:03.48,0:12:05.73,Default,MIKAZUKI,0,0,0,,Excellent, excellent.
+Dialogue: 0,0:12:07.83,0:12:13.31,Default,SANIWA,0,0,0,,I see. I understand the report \Nfrom Nikkari Aoe's squad.
+Dialogue: 0,0:12:13.73,0:12:17.15,Default,SANIWA,0,0,0,,That aside, have you thought about my offer?
+Dialogue: 0,0:12:18.04,0:12:22.40,Default,HASEBE,0,0,0,,I have. Thanks to that, I couldn't \Nget a moment of sleep last night.
+Dialogue: 0,0:12:22.93,0:12:27.03,Default,SANIWA,0,0,0,,Then tell me how you feel.
+Dialogue: 0,0:12:28.24,0:12:33.12,Default,HASEBE,0,0,0,,I appreciate your gracious offer \Nto make me your Attendant.
+Dialogue: 0,0:12:41.30,0:12:43.30,Default,SANIWA,0,0,0,,Then, Heshikiri Hasebe,
+Dialogue: 0,0:12:43.30,0:12:47.30,Default,SANIWA,0,0,0,,do you have any problems with \Nbecoming Attendant at this Citadel?
+Dialogue: 0,0:12:47.74,0:12:50.68,Default,HASEBE,0,0,0,,No. How could I ever?
+Dialogue: 0,0:12:51.25,0:12:52.81,Default,HASEBE,0,0,0,,Should you wish it,
+Dialogue: 0,0:12:53.12,0:12:55.37,Default,HASEBE,0,0,0,,I will gladly accept the role.
+Dialogue: 0,0:12:56.69,0:13:01.19,Default,SANIWA,0,0,0,,Now, I'm sorry this is so sudden, but I want \Nyou to take charge of the next mission.
+Dialogue: 0,0:13:01.19,0:13:01.87,Default,HASEBE,0,0,0,,Yes.
+Dialogue: 0,0:13:02.29,0:13:08.04,Default,SANIWA,0,0,0,,Squad 1, led by Attendant Heshikiri Hasebe, \Nwill be comprised of:
+Dialogue: 0,0:13:08.44,0:13:10.03,Default,SANIWA,0,0,0,,Tsurumaru Kuninaga.
+Dialogue: 0,0:13:11.20,0:13:13.02,Default,SANIWA,0,0,0,,Shokudaikiri Mitsutada.
+Dialogue: 0,0:13:14.17,0:13:16.21,Default,SANIWA,0,0,0,,Doudanuki Masakuni.
+Dialogue: 0,0:13:17.33,0:13:18.93,Default,SANIWA,0,0,0,,Ookurikara.
+Dialogue: 0,0:13:20.23,0:13:21.64,Default,SANIWA,0,0,0,,And lastly...
+Dialogue: 0,0:13:21.64,0:13:23.34,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro.
+Dialogue: 0,0:13:24.27,0:13:31.85,Default,HASEBE,0,0,0,,I request that you include Yamanbagiri \NKunihiro in the squad for this mission.
+Dialogue: 0,0:13:33.35,0:13:35.33,Default,SANIWA,0,0,0,,Heshikiri Hasebe...
+Dialogue: 0,0:13:35.85,0:13:38.38,Default,SANIWA,0,0,0,,I see you are a kind sword.
+Dialogue: 0,0:13:38.38,0:13:40.73,Default,HASEBE,0,0,0,,I realize this is a selfish request.
+Dialogue: 0,0:13:41.04,0:13:42.76,Default,HASEBE,0,0,0,,And I apologize for it.
+Dialogue: 0,0:13:42.76,0:13:44.32,Default,SANIWA,0,0,0,,No need to apologize.
+Dialogue: 0,0:13:44.94,0:13:47.28,Default,SANIWA,0,0,0,,I'm sure you're up to the task.
+Dialogue: 0,0:13:47.89,0:13:50.20,Default,HASEBE,0,0,0,,Your words honor me.
+Dialogue: 0,0:13:51.07,0:13:53.87,Default,HASEBE,0,0,0,,And? Where are we deploying this time?
+Dialogue: 0,0:14:01.75,0:14:11.76,Show_Title,TITLECARD,0,0,0,,{\fad(2822,682)\b0\c&H242B45&\pos(318,243)\blur1\3c&HBDDCF4&}TOUKEN RANBU KAI DOUDEN
+Dialogue: 0,0:14:15.31,0:14:18.27,Settings,SIGN,0,0,0,,{\blur2}Tensho 10 (1582)\NBitchu-Takamatsu Castle
+Dialogue: 0,0:14:20.77,0:14:22.62,Default,OOKURIKARA,0,0,0,,When will the enemy make their move?
+Dialogue: 0,0:14:23.18,0:14:27.32,Default,YAMANBAGIRI,0,0,0,,Probably in the middle of the \NBattle of Bitchu-Takamatsu.
+Dialogue: 0,0:14:28.59,0:14:32.88,Default,OOKURIKARA,0,0,0,,That castle is going to be flooded, right? \NWe'll have to fight on water.
+Dialogue: 0,0:14:33.51,0:14:34.48,Default,YAMANBAGIRI,0,0,0,,Worried?
+Dialogue: 0,0:14:35.11,0:14:39.79,Default,OOKURIKARA,0,0,0,,I'll just cut down any enemies in my way. \NYou're the same, Yamanbagiri Kunihiro.
+Dialogue: 0,0:14:40.11,0:14:43.02,Default,OOKURIKARA,0,0,0,,You may not be Attendant anymore, \Nbut surely you can still fight.
+Dialogue: 0,0:14:44.71,0:14:45.40,Default,YAMANBAGIRI,0,0,0,,Yeah.
+Dialogue: 0,0:14:51.13,0:14:53.14,Default,DOUDANUKI,0,0,0,,Man...
+Dialogue: 0,0:14:53.72,0:14:59.85,Default,DOUDANUKI,0,0,0,,Damming the river to flood the \Ncastle itself is a real daring move.
+Dialogue: 0,0:14:59.85,0:15:02.46,Default,TSURUMARU,0,0,0,,There are many ways to fight a war.
+Dialogue: 0,0:15:02.46,0:15:04.79,Default,TSURUMARU,0,0,0,,We should be taking notes ourselves.
+Dialogue: 0,0:15:04.79,0:15:07.65,Default,LABORER,0,0,0,,Hey, newbies! Quit standing \Naround and get to work!
+Dialogue: 0,0:15:07.65,0:15:10.82,Default,DOUDANUKI,0,0,0,,Shut up! Yeah, we'll get to it! Happy now?
+Dialogue: 0,0:15:11.66,0:15:15.66,Default,TSURUMARU,0,0,0,,First, we infiltrate the locals \Nand gather information.
+Dialogue: 0,0:15:24.35,0:15:29.63,Default,KANBEI,0,0,0,,After Bessho Nagaharu at Miki Castle \Nand Yoshikawa Tsuneie at Tottori Castle,
+Dialogue: 0,0:15:29.63,0:15:34.64,Default,KANBEI,0,0,0,,it is time to take Bitchu-Takamatsu Castle, \Nruled by Shimizu Muneharu.
+Dialogue: 0,0:15:35.08,0:15:37.90,Italics,HASEBE,0,0,0,,That voice... It must be Kuroda Kanbei.
+Dialogue: 0,0:15:37.90,0:15:41.97,Default,KANBEI,0,0,0,,If we fell this castle, \Nwe'll be one step away from Mori.
+Dialogue: 0,0:15:42.31,0:15:45.48,Default,HIDEYOSHI,0,0,0,,Five years since I was \Nordered to take Chugoku...
+Dialogue: 0,0:15:45.48,0:15:48.57,Default,HIDEYOSHI,0,0,0,,This long battle with Mori will soon be over.
+Dialogue: 0,0:15:48.87,0:15:51.57,Default,HIDEYOSHI,0,0,0,,And once we conquer Shikoku and Kyushu,
+Dialogue: 0,0:15:51.57,0:15:56.32,Default,HIDEYOSHI,0,0,0,,Nobunaga-sama will finally unite \Nthe nation under his rule.
+Dialogue: 0,0:15:57.32,0:15:58.58,Default,NAGAMASA,0,0,0,,Hashiba-sama?
+Dialogue: 0,0:15:58.58,0:16:04.42,Default,HIDEYOSHI,0,0,0,,I was a mere foot soldier, \Nbut Nobunaga-sama helped me get this far!
+Dialogue: 0,0:16:04.42,0:16:09.67,Default,HIDEYOSHI,0,0,0,,I'll be able to witness his unification \Nof the nation while I'm still alive!
+Dialogue: 0,0:16:09.67,0:16:12.14,Default,HIDEYOSHI,0,0,0,,How blessed am I!
+Dialogue: 0,0:16:12.14,0:16:18.35,Default,KANBEI,0,0,0,,Yes, Tensho 10 will go down as the year \NOda Nobunaga-sama unified the nation.
+Dialogue: 0,0:16:18.35,0:16:21.15,Default,KANBEI,0,0,0,,It will be spoken of in history books \Nfor generations to come.
+Dialogue: 0,0:16:22.75,0:16:24.89,Default,SHOKUDAIKIRI,0,0,0,,Are you okay, Hasebe-kun?
+Dialogue: 0,0:16:26.52,0:16:30.82,Default,HASEBE,0,0,0,,Given that we know what'll happen in \Nthe near future, this is all very ironic.
+Dialogue: 0,0:16:43.83,0:16:47.00,Default,RETAINER A,0,0,0,,Gah! Have we not found Nobunaga's body yet?!
+Dialogue: 0,0:16:47.00,0:16:51.34,Default,RETAINER B,0,0,0,,Yes. Perhaps it burned together \Nwith the inner temple.
+Dialogue: 0,0:16:51.67,0:16:53.86,Default,RETAINER A,0,0,0,,We don't need your guesses right now.
+Dialogue: 0,0:16:53.86,0:16:57.87,Default,RETAINER A,0,0,0,,We must find Nobunaga's corpse \Nand take his head at all costs!
+Dialogue: 0,0:16:57.87,0:16:58.68,Default,RETAINER B,0,0,0,,Sir!
+Dialogue: 0,0:16:59.13,0:17:00.12,Default,RETAINER C,0,0,0,,My lord.
+Dialogue: 0,0:17:00.12,0:17:01.08,Default,MITSUHIDE,0,0,0,,What is it?
+Dialogue: 0,0:17:01.08,0:17:06.44,Default,RETAINER C,0,0,0,,One of our men spotted a few of Oda's \Npeople escaping Honnoji in the chaos.
+Dialogue: 0,0:17:06.90,0:17:08.69,Default,MITSUHIDE,0,0,0,,Was Nobunaga one of them?
+Dialogue: 0,0:17:08.69,0:17:11.76,Default,RETAINER C,0,0,0,,No. They were women and children, \Nand a foreign man.
+Dialogue: 0,0:17:11.76,0:17:15.40,Default,MITSUHIDE,0,0,0,,Ignore them. We don't have time \Nto deal with the riff-raff.
+Dialogue: 0,0:17:15.95,0:17:17.99,Default,MITSUHIDE,0,0,0,,There is no turning back.
+Dialogue: 0,0:17:17.99,0:17:22.13,Default,MITSUHIDE,0,0,0,,I, Akechi Mitsuhide, will rule the nation now.
+Dialogue: 0,0:17:46.86,0:17:48.79,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro.
+Dialogue: 0,0:17:48.79,0:17:49.48,Default,YAMANBAGIRI,0,0,0,,Look.
+Dialogue: 0,0:17:56.09,0:17:57.28,Default,HASEBE,0,0,0,,Rain?
+Dialogue: 0,0:17:57.28,0:18:00.64,Default,TSURUMARU,0,0,0,,Oh, the perfect day to flood a castle.
+Dialogue: 0,0:18:00.64,0:18:03.35,Default,DOUDANUKI,0,0,0,,Will the Time Retrograde Army make their move?
+Dialogue: 0,0:18:03.35,0:18:04.58,Default,YAMANBAGIRI,0,0,0,,Probably.
+Dialogue: 0,0:18:04.96,0:18:06.20,Default,SHOKUDAIKIRI,0,0,0,,So it begins.
+Dialogue: 0,0:18:09.25,0:18:10.25,Default,HASEBE,0,0,0,,Yes.
+Dialogue: 0,0:18:10.76,0:18:13.41,Default,HASEBE,0,0,0,,It's the Battle of Bitchu-Takamatsu.
+Dialogue: 0,0:18:20.04,0:18:20.76,Default,SOLDIER,0,0,0,,Hurry!
+Dialogue: 0,0:18:21.26,0:18:24.95,Default,SOLDIER,0,0,0,,This is our golden chance! \NThe river has risen thanks to the rain!
+Dialogue: 0,0:18:24.95,0:18:27.02,Default,SOLDIER,0,0,0,,Make sure we finish in time!
+Dialogue: 0,0:18:30.34,0:18:32.87,Default,KANBEI,0,0,0,,Normally, Bitchu-Takamatsu \Nis an impregnable fortress
+Dialogue: 0,0:18:32.87,0:18:37.28,Default,KANBEI,0,0,0,,due to its location by the Ashimori River \Nand being surrounded by marshes.
+Dialogue: 0,0:18:37.28,0:18:43.03,Default,HIDEYOSHI,0,0,0,,We flip the script by flooding it \Nto isolate it from land completely.
+Dialogue: 0,0:18:43.49,0:18:48.16,Default,HIDEYOSHI,0,0,0,,Not to mention building an embankment \Nin a mere twelve days.
+Dialogue: 0,0:18:48.16,0:18:52.29,Default,HIDEYOSHI,0,0,0,,Kanbei, such an ingenious strategy \Ncould only come from your brilliant mind.
+Dialogue: 0,0:18:52.59,0:18:56.30,Default,KANBEI,0,0,0,,A strategy only exists on paper \Nuntil it is successfully executed.
+Dialogue: 0,0:18:56.61,0:18:59.80,Default,KANBEI,0,0,0,,It was you, Hideyoshi-sama, \Nwho helped propel it to completion.
+Dialogue: 0,0:19:00.23,0:19:03.32,Default,HIDEYOSHI,0,0,0,,The Shimizu army can do nothing anymore.
+Dialogue: 0,0:19:03.32,0:19:07.92,Default,HIDEYOSHI,0,0,0,,This long siege is finally coming to an end.
+Dialogue: 0,0:19:08.98,0:19:09.97,Default,NAGAMASA,0,0,0,,Father!
+Dialogue: 0,0:19:09.97,0:19:11.06,Default,KANBEI,0,0,0,,What is it?
+Dialogue: 0,0:19:11.38,0:19:14.81,Default,NAGAMASA,0,0,0,,One of the scaffoldings used \Nto build the dam has collapsed.
+Dialogue: 0,0:19:15.12,0:19:16.05,Default,KANBEI,0,0,0,,What?
+Dialogue: 0,0:19:16.05,0:19:18.76,Default,NAGAMASA,0,0,0,,Several of our laborers are \Nbeing swept away by the river!
+Dialogue: 0,0:19:25.69,0:19:27.08,Default,LABOURER,0,0,0,,Help!
+Dialogue: 0,0:19:30.44,0:19:31.40,Default,HASEBE,0,0,0,,Konnosuke.
+Dialogue: 0,0:19:33.16,0:19:37.58,Default,HASEBE,0,0,0,,Give me the historical impact of the\N construction workers being swept away.
+Dialogue: 0,0:19:37.58,0:19:39.25,Default,KONNOSUKE,0,0,0,,One moment.
+Dialogue: 0,0:19:40.35,0:19:44.14,Default,KONNOSUKE,0,0,0,,It seems those men wield very \Nlittle influence over history.
+Dialogue: 0,0:19:44.14,0:19:47.98,Default,TSURUMARU,0,0,0,,That means it won't be a \Nproblem if we save them.
+Dialogue: 0,0:19:47.98,0:19:49.58,Default,SHOKUDAIKIRI,0,0,0,,Let's get going, then!
+Dialogue: 0,0:20:16.62,0:20:18.05,Default,SHOKUDAIKIRI,0,0,0,,Are you okay?
+Dialogue: 0,0:20:18.05,0:20:19.71,Default,LABOURER A,0,0,0,,Thanks. You saved my life.
+Dialogue: 0,0:20:20.32,0:20:23.42,Default,LABOURER B,0,0,0,,We would've drowned if you hadn't shown up.
+Dialogue: 0,0:20:23.74,0:20:26.59,Default,TSURUMARU,0,0,0,,Oh, no need to thank us.
+Dialogue: 0,0:20:26.90,0:20:29.60,Default,DOUDANUKI,0,0,0,,Yeah. It served as a good workout, too.
+Dialogue: 0,0:20:30.30,0:20:31.06,Default,OOKURIKARA,0,0,0,,Hey.
+Dialogue: 0,0:20:38.80,0:20:43.40,Default,DOUDANUKI,0,0,0,,Not very welcoming, eh? \NWe just saved these guys, too.
+Dialogue: 0,0:20:43.40,0:20:45.62,Default,KANBEI,0,0,0,,Haven't seen you men around before.
+Dialogue: 0,0:20:45.62,0:20:46.86,Default,NAGAMASA,0,0,0,,Are you with the enemy?
+Dialogue: 0,0:20:48.44,0:20:49.66,Default,YAMANBAGIRI,0,0,0,,These two...
+Dialogue: 0,0:20:49.94,0:20:53.37,Default,TSURUMARU,0,0,0,,Yeah, it's Kuroda Kanbei and his son Nagamasa.
+Dialogue: 0,0:20:53.87,0:20:55.37,Default,SHOKUDAIKIRI,0,0,0,,I see.
+Dialogue: 0,0:20:55.96,0:20:57.89,Default,DOUDANUKI,0,0,0,,What do you want with us?
+Dialogue: 0,0:20:57.89,0:20:59.88,Default,KANBEI,0,0,0,,That's what we want to ask you.
+Dialogue: 0,0:21:00.47,0:21:02.79,Default,KANBEI,0,0,0,,What were you doing in our camp?
+Dialogue: 0,0:21:02.79,0:21:07.14,Default,KANBEI,0,0,0,,Were you trying to delay the operation \Nby destroying the embankment?
+Dialogue: 0,0:21:07.55,0:21:10.62,Default,DOUDANUKI,0,0,0,,Huh? Why would we do something like that?
+Dialogue: 0,0:21:10.62,0:21:11.64,Default,LABOURER B,0,0,0,,Please, samurai!
+Dialogue: 0,0:21:11.64,0:21:14.24,Default,LABOURER B,0,0,0,,These men saved our lives!
+Dialogue: 0,0:21:14.24,0:21:17.43,Default,LABOURER C,0,0,0,,They threw themselves into \Nthat dangerous current for us!
+Dialogue: 0,0:21:17.43,0:21:20.65,Default,LABOURER A,0,0,0,,If they really are with the enemy, \Nwhy would they save us?
+Dialogue: 0,0:21:21.01,0:21:25.87,Default,KANBEI,0,0,0,,They could've caused the collapse themselves \Nand saved you to gain our trust.
+Dialogue: 0,0:21:25.87,0:21:27.91,Default,KANBEI,0,0,0,,That way they can catch us unawares.
+Dialogue: 0,0:21:28.73,0:21:32.58,Default,KANBEI,0,0,0,,If it were me, I would at least \Nconsider pulling the strings to do that.
+Dialogue: 0,0:21:32.58,0:21:36.38,Default,DOUDANUKI,0,0,0,,What, you wanna say we should've let them die?!
+Dialogue: 0,0:21:36.38,0:21:38.92,Default,TSURUMARU,0,0,0,,Now, calm down, Doudanuki.
+Dialogue: 0,0:21:39.22,0:21:43.00,Default,KANBEI,0,0,0,,Allow me to thank you for saving our workers.
+Dialogue: 0,0:21:43.00,0:21:46.67,Default,KANBEI,0,0,0,,However, I cannot let you leave just like that.
+Dialogue: 0,0:21:47.02,0:21:50.34,Default,KANBEI,0,0,0,,The Battle of Bitchu-Takamatsu \Nis reaching its most crucial stage.
+Dialogue: 0,0:21:50.34,0:21:53.39,Default,KANBEI,0,0,0,,I cannot let us be fooled by \Nthe enemy's strategy right now.
+Dialogue: 0,0:21:53.84,0:21:54.83,Default,NAGAMASA,0,0,0,,Apprehend them.
+Dialogue: 0,0:21:54.83,0:21:55.65,Default,SOLDIERS,0,0,0,,Sir.
+Dialogue: 0,0:21:57.03,0:21:58.44,Default,HASEBE,0,0,0,,Hey, Ookurikara!
+Dialogue: 0,0:21:58.72,0:22:00.37,Default,SHOKUDAIKIRI,0,0,0,,Not now, Kara-chan.
+Dialogue: 0,0:22:00.37,0:22:03.69,Default,OOKURIKARA,0,0,0,,If they're going to impede our mission, \Nwe must get rid of them.
+Dialogue: 0,0:22:04.06,0:22:07.86,Default,YAMANBAGIRI,0,0,0,,We can't take out Kuroda Kanbei \Nand Nagamasa here.
+Dialogue: 0,0:22:07.86,0:22:11.70,Default,OOKURIKARA,0,0,0,,But that doesn't mean we \Nhave to let them capture us.
+Dialogue: 0,0:22:13.62,0:22:14.67,Default,SOLDIER,0,0,0,,He's running!
+Dialogue: 0,0:22:18.72,0:22:19.87,Default,HASEBE,0,0,0,,Ookurikara!
+Dialogue: 0,0:22:19.87,0:22:21.25,Default,HASEBE,0,0,0,,What is he doing?
+Dialogue: 0,0:22:21.25,0:22:22.25,Default,TSURUMARU,0,0,0,,Mitsu-boy, get him!
+Dialogue: 0,0:22:22.54,0:22:26.46,Default,SHOKUDAIKIRI,0,0,0,,Got it, Tsuru-san. Leave Kara-chan to me.
+Dialogue: 0,0:22:27.23,0:22:28.77,Default,SOLDIER,0,0,0,,Don't let them escape! After them!
+Dialogue: 0,0:22:28.77,0:22:30.40,Default,HASEBE,0,0,0,,No need to go after them.
+Dialogue: 0,0:22:31.60,0:22:34.19,Default,HASEBE,0,0,0,,Two men won't hurt you. \NYou can capture the rest of us.
+Dialogue: 0,0:22:34.19,0:22:39.52,Default,DOUDANUKI,0,0,0,,Yeah, we won't run or hide. \NIf you're gonna apprehend us, do it already.
+Dialogue: 0,0:22:39.88,0:22:41.87,Default,NAGAMASA,0,0,0,,Father... What do we do?
+Dialogue: 0,0:22:42.30,0:22:45.31,Default,KANBEI,0,0,0,,Throw them in the jail for now.
+Dialogue: 0,0:22:51.53,0:22:54.32,Default,DOUDANUKI,0,0,0,,We'll have to wait and see, huh?
+Dialogue: 0,0:22:54.32,0:22:59.79,Default,TSURUMARU,0,0,0,,The enemy hasn't made their move yet. \NLet's take our time and scope things out.
+Dialogue: 0,0:23:08.55,0:23:09.60,Default,SOLDIERS,0,0,0,,Whoa!
+Dialogue: 0,0:23:09.60,0:23:10.55,Default,SOLDIERS,0,0,0,,Help!
+Dialogue: 0,0:23:11.00,0:23:11.76,Default,SOLDIERS,0,0,0,,I'm drowning!
+Dialogue: 0,0:23:11.76,0:23:13.05,Default,SOLDIERS,0,0,0,,Somebody... Please help!
+Dialogue: 0,0:23:13.90,0:23:17.06,Default,KANBEI,0,0,0,,Like a palace on the water, eh?
+Dialogue: 0,0:23:17.47,0:23:24.06,Default,HIDEYOSHI,0,0,0,,If we weren't at war, I would want to \Nhave a drink with this beautiful backdrop.
+Dialogue: 0,0:23:24.36,0:23:29.39,Default,KANBEI,0,0,0,,Build a dam on the Ashimori River, \Nand direct the water to the castle...
+Dialogue: 0,0:23:29.39,0:23:31.84,Default,KANBEI,0,0,0,,The plan seems to have worked.
+Dialogue: 0,0:23:31.84,0:23:35.28,Default,HIDEYOSHI,0,0,0,,Kanbei, you brilliant strategist. \NYou made this happen.
+Dialogue: 0,0:23:35.28,0:23:40.44,Default,KANBEI,0,0,0,,We were lucky that the continuous \Nrain raised the river's level.
+Dialogue: 0,0:23:41.19,0:23:44.42,Default,KANBEI,0,0,0,,Bitchu-Takamatsu Castle is \Nbasically on its own island now.
+Dialogue: 0,0:23:44.92,0:23:48.53,Default,KANBEI,0,0,0,,It won't be easy for them \Nto fight or flee like that.
+Dialogue: 0,0:23:49.05,0:23:54.46,Default,HIDEYOSHI,0,0,0,,The Chugoku invasion that Nobunaga-sama \Nordered has taken me five years,
+Dialogue: 0,0:23:54.46,0:23:57.56,Default,HIDEYOSHI,0,0,0,,and it will soon be over. You have my thanks.
+Dialogue: 0,0:23:57.86,0:24:01.52,Default,KANBEI,0,0,0,,What are you saying, Hashiba Hideyoshi-sama?
+Dialogue: 0,0:24:01.52,0:24:03.64,Default,KANBEI,0,0,0,,The valor belongs to you alone.
+Dialogue: 0,0:24:03.64,0:24:07.90,Default,KANBEI,0,0,0,,If I were serving any other lord, I couldn't have \Nput such a daring strategy into motion.
+Dialogue: 0,0:24:08.22,0:24:12.71,Default,KANBEI,0,0,0,,When Nobunaga-sama unites \Nthe country for good,
+Dialogue: 0,0:24:12.71,0:24:15.62,Default,KANBEI,0,0,0,,the long-lasting strife of the \NSengoku Period will finally end.
+Dialogue: 0,0:24:15.94,0:24:18.08,Default,KANBEI,0,0,0,,But it makes me sad.
+Dialogue: 0,0:24:18.08,0:24:19.24,Default,KANBEI,0,0,0,,Sad?
+Dialogue: 0,0:24:19.54,0:24:24.42,Default,HIDEYOSHI,0,0,0,,I've faced many a battle together with \NNobunaga-sama, dreaming of uniting the nation.
+Dialogue: 0,0:24:24.42,0:24:28.21,Default,HIDEYOSHI,0,0,0,,That dreamlike time will soon come to an end.
+Dialogue: 0,0:24:28.21,0:24:32.50,Default,HIDEYOSHI,0,0,0,,One is happiest when chasing\N the dream, don't you think?
+Dialogue: 0,0:24:33.01,0:24:37.13,Default,KANBEI,0,0,0,,Don't you wish to take \Nthe country for yourself?
+Dialogue: 0,0:24:37.13,0:24:38.03,Default,HIDEYOSHI,0,0,0,,What?
+Dialogue: 0,0:24:39.15,0:24:43.31,Default,KANBEI,0,0,0,,The thought that you too would make \Nfor a fine ruler refuses to leave my mind.
+Dialogue: 0,0:24:43.74,0:24:49.47,Default,HIDEYOSHI,0,0,0,,Kanbei, remember that we were born \Nin the time of the great Oda Nobunaga.
+Dialogue: 0,0:24:49.90,0:24:53.07,Default,HIDEYOSHI,0,0,0,,His dream is my dream, too.
+Dialogue: 0,0:24:53.56,0:24:56.95,Default,KANBEI,0,0,0,,My apologies. Pay no heed to my words just now.
+Dialogue: 0,0:24:57.27,0:24:58.84,Default,KANBEI,0,0,0,,Please forget them.
+Dialogue: 0,0:24:58.84,0:25:04.54,Default,HIDEYOSHI,0,0,0,,That aside, I heard that you captured some \Nsuspicious men at the construction site.
+Dialogue: 0,0:25:05.11,0:25:10.55,Default,KANBEI,0,0,0,,Yes. I had them confined so \Nthat they wouldn't get away.
+Dialogue: 0,0:25:11.02,0:25:13.04,Default,HIDEYOSHI,0,0,0,,Are they with Mori?
+Dialogue: 0,0:25:13.04,0:25:15.55,Default,KANBEI,0,0,0,,I hope to find out by \Ninterrogating them shortly.
+Dialogue: 0,0:25:15.55,0:25:19.05,Default,HIDEYOSHI,0,0,0,,How will the Mori forces react \Nnow that they've been cornered?
+Dialogue: 0,0:25:19.34,0:25:23.06,Default,HIDEYOSHI,0,0,0,,Victory is within sight. All the more \Nreason for us to exercise utmost caution.
+Dialogue: 0,0:25:23.06,0:25:24.30,Default,HIDEYOSHI,0,0,0,,See to it.
+Dialogue: 0,0:25:24.72,0:25:25.49,Default,KANBEI,0,0,0,,Sir.
+Dialogue: 0,0:25:28.96,0:25:32.15,Default,TSURUMARU,0,0,0,,We just made it to this time period.
+Dialogue: 0,0:25:32.15,0:25:35.07,Default,TSURUMARU,0,0,0,,Who woulda thought we'd immediately \Nget captured and thrown in jail?
+Dialogue: 0,0:25:35.65,0:25:39.62,Default,DOUDANUKI,0,0,0,,We could break out of here in no time, though.
+Dialogue: 0,0:25:39.95,0:25:42.45,Default,DOUDANUKI,0,0,0,,So? What's the plan, Captain?
+Dialogue: 0,0:25:43.23,0:25:46.50,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro, what would you do?
+Dialogue: 0,0:25:47.63,0:25:48.92,Default,YAMANBAGIRI,0,0,0,,Why ask me?
+Dialogue: 0,0:25:49.42,0:25:51.00,Default,YAMANBAGIRI,0,0,0,,You make the call.
+Dialogue: 0,0:25:51.92,0:25:53.80,Default,YAMANBAGIRI,0,0,0,,We'll just follow your orders.
+Dialogue: 0,0:25:55.57,0:25:58.30,Default,HASEBE,0,0,0,,How long are you going to \Nkeep moping like this?!
+Dialogue: 0,0:25:59.71,0:26:01.30,Default,YAMANBAGIRI,0,0,0,,What do you mean?
+Dialogue: 0,0:26:02.69,0:26:03.90,Default,HASEBE,0,0,0,,Remember...
+Dialogue: 0,0:26:04.92,0:26:06.64,Default,HASEBE,0,0,0,,I will not accept this!
+Dialogue: 0,0:26:16.79,0:26:17.70,Default,OOKURIKARA,0,0,0,,Look.
+Dialogue: 0,0:26:21.12,0:26:22.24,Default,SHOKUDAIKIRI,0,0,0,,Oh, boy...
+Dialogue: 0,0:26:23.10,0:26:24.99,Default,SHOKUDAIKIRI,0,0,0,,Looks like the enemy's making their move, too.
+Dialogue: 0,0:26:26.00,0:26:28.25,Default,SHOKUDAIKIRI,0,0,0,,Are you planning on fighting them alone?
+Dialogue: 0,0:26:29.34,0:26:32.11,Default,OOKURIKARA,0,0,0,,Heshikiri Hasebe and Yamanbagiri Kunihiro.
+Dialogue: 0,0:26:33.33,0:26:36.48,Default,OOKURIKARA,0,0,0,,Heshikiri Hasebe is trying to use this mission
+Dialogue: 0,0:26:36.48,0:26:40.32,Default,OOKURIKARA,0,0,0,,to get Yamanbagiri Kunihiro back \Non his feet after his last defeat.
+Dialogue: 0,0:26:40.94,0:26:41.84,Default,SHOKUDAIKIRI,0,0,0,,Yeah...
+Dialogue: 0,0:26:42.13,0:26:43.70,Default,SHOKUDAIKIRI,0,0,0,,You may be right.
+Dialogue: 0,0:26:44.12,0:26:48.10,Default,OOKURIKARA,0,0,0,,But we fight to defend history, nothing else.
+Dialogue: 0,0:26:48.45,0:26:50.85,Default,OOKURIKARA,0,0,0,,The Citadel's not a place for friendship.
+Dialogue: 0,0:26:51.63,0:26:55.73,Default,SHOKUDAIKIRI,0,0,0,,It's not like Hasebe-kun and \NYamanbagiri-kun don't understand that.
+Dialogue: 0,0:26:56.67,0:26:57.86,Default,OOKURIKARA,0,0,0,,Then what are they doing?
+Dialogue: 0,0:26:58.39,0:27:02.49,Default,SHOKUDAIKIRI,0,0,0,,They're fighting frantically to grow \Nstronger than they are now.
+Dialogue: 0,0:27:04.96,0:27:08.75,Default,SHOKUDAIKIRI,0,0,0,,You don't seem convinced. \NBut you're fine that way, Kara-chan.
+Dialogue: 0,0:27:09.19,0:27:13.07,Default,SHOKUDAIKIRI,0,0,0,,I can't let you go alone. \NWe can't afford to lose you.
+Dialogue: 0,0:27:13.54,0:27:16.73,Default,SHOKUDAIKIRI,0,0,0,,Let's regroup with Hasebe-kun's \Nsquad and report this.
+Dialogue: 0,0:27:17.27,0:27:20.51,Default,SHOKUDAIKIRI,0,0,0,,This isn't friendship. It's teamwork.
+Dialogue: 0,0:27:20.86,0:27:22.88,Default,SHOKUDAIKIRI,0,0,0,,That's essential in battle, don't you think?
+Dialogue: 0,0:27:25.81,0:27:28.70,Default,SHOKUDAIKIRI,0,0,0,,I knew you would understand, Kara-chan.
+Dialogue: 0,0:27:28.70,0:27:30.52,Default,OOKURIKARA,0,0,0,,Tch. Let's get going already.
+Dialogue: 0,0:27:31.44,0:27:34.52,Settings,SIGN,0,0,0,,{\fad(521,1)\blur2}Main Keep\NBitchu-Takamatsu Castle
+Dialogue: 0,0:27:34.52,0:27:38.92,Default,MUNEHARU,0,0,0,,I never imagined they would use \Nthe Ashimori River to flood us.
+Dialogue: 0,0:27:39.63,0:27:43.53,Default,MUNEHARU,0,0,0,,Only Kuroda Kanbei could have \Ncome up with such a plan.
+Dialogue: 0,0:27:43.83,0:27:47.50,Default,RETAINER 1,0,0,0,,The flooding has completely \Nbroken our supply lines.
+Dialogue: 0,0:27:47.50,0:27:49.79,Default,RETAINER 1,0,0,0,,If the castle runs out of \Nweaponry or provisions,
+Dialogue: 0,0:27:50.06,0:27:52.08,Default,RETAINER 1,0,0,0,,we stand no chance of victory!
+Dialogue: 0,0:27:53.09,0:27:58.05,Default,MUNEHARU,0,0,0,,You think I would lose to \NNobunaga's little lap monkey?!
+Dialogue: 0,0:27:58.31,0:28:02.36,Default,RETAINER 2,0,0,0,,But my lord, our hands are tied.
+Dialogue: 0,0:28:02.36,0:28:06.30,Default,RETAINER 3,0,0,0,,At this rate, our men will \Nsimply be waiting to die!
+Dialogue: 0,0:28:06.95,0:28:09.81,Default,MUNEHARU,0,0,0,,Curse you, Hideyoshi. Curse you, Kanbei.
+Dialogue: 0,0:28:10.25,0:28:14.46,Default,MUNEHARU,0,0,0,,What do I do? What can I do to fight back?
+Dialogue: 0,0:28:15.68,0:28:16.77,Default,RETAINER 1,0,0,0,,Who's there?!
+Dialogue: 0,0:28:19.66,0:28:21.53,Default,RETAINER 2,0,0,0,,A-A monster?!
+Dialogue: 0,0:28:22.46,0:28:27.47,Default,RETAINER 1,0,0,0,,W... We... We are on your side.
+Dialogue: 0,0:28:28.32,0:28:30.12,Default,RETAINER 1,0,0,0,,We help you.
+Dialogue: 0,0:28:30.12,0:28:33.21,Default,RETAINER 1,0,0,0,,We help you... survive.
+Dialogue: 0,0:28:34.69,0:28:36.27,Default,RETAINER 3,0,0,0,,What the hell is this?!
+Dialogue: 0,0:28:36.27,0:28:38.36,Default,RETAINER 2,0,0,0,,Is the monster making him speak?!
+Dialogue: 0,0:28:42.96,0:28:46.43,Default,MUNEHARU,0,0,0,,If all I can do is wait for \Nmy death, I might as well.
+Dialogue: 0,0:28:46.74,0:28:48.64,Default,MUNEHARU,0,0,0,,I don't care if you're monsters or whatever.
+Dialogue: 0,0:28:48.64,0:28:52.93,Default,MUNEHARU,0,0,0,,If you're offering to side with me, \NI accept your offer.
+Dialogue: 0,0:28:53.47,0:28:57.69,Default,RETAINER 1,0,0,0,,We will help you win.
+Dialogue: 0,0:28:58.13,0:29:00.40,Default,MUNHARU,0,0,0,,Then I order you...
+Dialogue: 0,0:29:00.75,0:29:02.78,Default,MUNHARU,0,0,0,,Kill Hashiba Hideyoshi.
+Dialogue: 0,0:29:06.74,0:29:10.85,Default,HASEBE,0,0,0,,We deployed in the \NBattle of Odawara before.
+Dialogue: 0,0:29:10.85,0:29:13.91,Default,HASEBE,0,0,0,,We were soundly defeated that time.
+Dialogue: 0,0:29:15.92,0:29:21.16,Default,HASEBE,0,0,0,,The one who was controlling the Time \NRetrograde Army from the shadows back then
+Dialogue: 0,0:29:21.16,0:29:22.67,Default,HASEBE,0,0,0,,was Kuroda Kanbei.
+Dialogue: 0,0:29:23.02,0:29:28.87,Default,HASEBE,0,0,0,,And this Battle of Bitchu-Takamatsu \Ntakes place before the one at Odawara.
+Dialogue: 0,0:29:28.87,0:29:32.68,Default,HASEBE,0,0,0,,If we handle this right, \Nwe may be able to cancel that defeat.
+Dialogue: 0,0:29:32.96,0:29:38.31,Default,TSURUMARU,0,0,0,,Needless meddling will only mess \Nup the complex web of timelines.
+Dialogue: 0,0:29:38.31,0:29:42.44,Default,TSURUMARU,0,0,0,,I'm pretty sure you're \Nfully aware of that, though.
+Dialogue: 0,0:29:42.79,0:29:45.69,Default,HASEBE,0,0,0,,Yeah. Just wanted to put it out there.
+Dialogue: 0,0:29:48.95,0:29:51.56,Default,TSURUMARU,0,0,0,,Hey, if it isn't Kuroda Kanbei.
+Dialogue: 0,0:29:52.45,0:29:56.19,Default,DOUDANUKI,0,0,0,,How long are you gonna \Nkeep us locked up in here?
+Dialogue: 0,0:29:56.19,0:29:58.66,Default,DOUDANUKI,0,0,0,,My body's growing rusty.
+Dialogue: 0,0:30:01.23,0:30:03.92,Default,DOUDANUKI,0,0,0,,Out. I need to talk to you.
+Dialogue: 0,0:30:07.76,0:30:10.72,Default,DOUDANUKI,0,0,0,,Is this how you treat guests here?
+Dialogue: 0,0:30:11.10,0:30:14.47,Default,TSURUMARU,0,0,0,,Looks like we're still under suspicion.
+Dialogue: 0,0:30:14.87,0:30:17.48,Default,HASEBE,0,0,0,,So what did you want to talk about?
+Dialogue: 0,0:30:17.88,0:30:23.23,Default,KANBEI,0,0,0,,Unifying the nation was said to be an \Nimpossible dream, but can it really be done?
+Dialogue: 0,0:30:24.06,0:30:27.74,Default,KANBEI,0,0,0,,Every man living in this era \Nmust've asked himself that once.
+Dialogue: 0,0:30:28.48,0:30:31.90,Default,KANBEI,0,0,0,,One particular man, however, \Nis attempting to make it reality.
+Dialogue: 0,0:30:32.57,0:30:34.24,Default,HASEBE,0,0,0,,Oda Nobunaga.
+Dialogue: 0,0:30:34.64,0:30:37.83,Default,KANBEI,0,0,0,,Indeed. He exiled even the Shogun,
+Dialogue: 0,0:30:37.83,0:30:42.70,Default,KANBEI,0,0,0,,took down the opposition including \Nthe likes of Takeda Shingen,
+Dialogue: 0,0:30:42.70,0:30:47.01,Default,KANBEI,0,0,0,,and is one step away from \Nruling the entire nation.
+Dialogue: 0,0:30:47.38,0:30:50.06,Default,KANBEI,0,0,0,,But it doesn't look like it will be easy.
+Dialogue: 0,0:30:50.64,0:30:54.51,Default,TSURUMARU,0,0,0,,Mori Terumoto sided with the Shogun, right?
+Dialogue: 0,0:30:54.91,0:30:56.70,Default,KANBEI,0,0,0,,You know a lot about this.
+Dialogue: 0,0:30:56.70,0:31:02.52,Default,KANBEI,0,0,0,,In order to take down Mori, \NBitchu-Takamatsu Castle here must be felled.
+Dialogue: 0,0:31:02.52,0:31:06.31,Default,KANBEI,0,0,0,,We can't have anyone getting \Nin our way, not right now.
+Dialogue: 0,0:31:07.17,0:31:08.69,Default,KANBEI,0,0,0,,Who are you people?
+Dialogue: 0,0:31:09.45,0:31:13.53,Default,KANBEI,0,0,0,,Are you with Shimizu Muneharu? \NOr are you direct retainers of the Mori?
+Dialogue: 0,0:31:13.84,0:31:16.15,Default,DOUDANUKI,0,0,0,,We're not like that.
+Dialogue: 0,0:31:16.15,0:31:17.54,Default,KANBEI,0,0,0,,Then who are you?
+Dialogue: 0,0:31:17.94,0:31:21.79,Default,KANBEI,0,0,0,,You can't tell me that you passed by and \Njust happened to help the drowning workers.
+Dialogue: 0,0:31:22.22,0:31:25.10,Default,TSURUMARU,0,0,0,,Actually, yeah, we just happened \Nto help the drowning workers.
+Dialogue: 0,0:31:26.05,0:31:29.61,Default,KANBEI,0,0,0,,This is one battle we cannot afford to lose.
+Dialogue: 0,0:31:30.09,0:31:32.53,Default,KANBEI,0,0,0,,Everything we do is for \NNobunaga-sama's ambition.
+Dialogue: 0,0:31:32.53,0:31:34.35,Default,KANBEI,0,0,0,,Should you stand in its way,
+Dialogue: 0,0:31:34.75,0:31:39.06,Default,KANBEI,0,0,0,,I will cut you down right here and now, \Nno matter who you might be.
+Dialogue: 0,0:31:39.51,0:31:42.06,Default,HASEBE,0,0,0,,You seem enamored with Nobunaga.
+Dialogue: 0,0:31:42.06,0:31:46.57,Default,KANBEI,0,0,0,,Of course I am. Have you all met him?
+Dialogue: 0,0:31:47.32,0:31:50.46,Default,HASEBE,0,0,0,,Nah. I don't know or care about Nobunaga.
+Dialogue: 0,0:31:50.46,0:31:54.20,Default,KANBEI,0,0,0,,That's unfortunate. \NYou'd understand if you'd met him.
+Dialogue: 0,0:31:54.82,0:31:58.41,Default,KANBEI,0,0,0,,Understand how lucky \Nyou are to live in his era.
+Dialogue: 0,0:31:58.84,0:32:04.17,Default,KANBEI,0,0,0,,Behold. This is a famed sword \Nhe gave to me—Heshikiri.
+Dialogue: 0,0:32:04.47,0:32:06.20,Default,KANBEI,0,0,0,,It is my pride and joy.
+Dialogue: 0,0:32:07.03,0:32:12.68,Default,HASEBE,0,0,0,,You're not even his direct retainer. \NIt can't be anything special.
+Dialogue: 0,0:32:13.12,0:32:19.31,Default,KANBEI,0,0,0,,No. It must have torn his heart apart \Nto give one of his swords to another.
+Dialogue: 0,0:32:19.95,0:32:22.05,Default,KANBEI,0,0,0,,And yet, he bestowed me with one.
+Dialogue: 0,0:32:22.43,0:32:27.48,Default,KANBEI,0,0,0,,That is why I must display \Nmy unending loyalty to him,
+Dialogue: 0,0:32:27.48,0:32:29.31,Default,KANBEI,0,0,0,,in the name of this sword.
+Dialogue: 0,0:32:30.71,0:32:31.77,Default,NAGAMASA,0,0,0,,Father!
+Dialogue: 0,0:32:32.39,0:32:33.20,Default,KANBEI,0,0,0,,What is it?
+Dialogue: 0,0:32:33.73,0:32:38.28,Default,NAGAMASA,0,0,0,,Our patrol apprehended a \Nmessenger headed for Mori.
+Dialogue: 0,0:32:38.78,0:32:40.04,Default,KANBEI,0,0,0,,A messenger?
+Dialogue: 0,0:32:40.54,0:32:42.98,Default,NAGAMASA,0,0,0,,This is the letter he was carrying.
+Dialogue: 0,0:32:53.19,0:32:58.91,Default,KANBEI,0,0,0,,Nobunaga-sama... was killed in Honnoji \Nin an act of rebellion by Akechi Mitsuhide?
+Dialogue: 0,0:32:59.35,0:33:00.47,Default,KANBEI,0,0,0,,It can't be...
+Dialogue: 0,0:33:01.07,0:33:03.73,Default,KANBEI,0,0,0,,This cannot be happening!
+Dialogue: 0,0:33:05.10,0:33:06.18,Default,DOUDANUKI,0,0,0,,Ow!
+Dialogue: 0,0:33:07.96,0:33:10.82,Default,DOUDANUKI,0,0,0,,You could treat us with a \Nbit more care, you know!
+Dialogue: 0,0:33:10.82,0:33:13.94,Default,TSURUMARU,0,0,0,,They received word of \NNobunaga's death in Honnoji, huh?
+Dialogue: 0,0:33:14.23,0:33:16.58,Default,HASEBE,0,0,0,,Yeah. If it goes according to history,
+Dialogue: 0,0:33:16.58,0:33:21.45,Default,HASEBE,0,0,0,,the Battle of Bitchu-Takamatsu will be \Nbrought to a swift conclusion from here.
+Dialogue: 0,0:33:21.79,0:33:26.96,Default,DOUDANUKI,0,0,0,,And Hideyoshi will retreat from Chugoku \Nto take down Akechi Mitsuhide.
+Dialogue: 0,0:33:32.41,0:33:33.71,Default,HIDEYOSHI,0,0,0,,Nobunaga-sama is dead?
+Dialogue: 0,0:33:34.47,0:33:37.97,Default,HIDEYOSHI,0,0,0,,Lies. This has to be some kind of mistake!
+Dialogue: 0,0:33:38.32,0:33:42.00,Default,KANBEI,0,0,0,,We have no way of confirming \Nthis news as of now.
+Dialogue: 0,0:33:42.69,0:33:47.44,Default,KANBEI,0,0,0,,But if it reaches Mori's ears, \Nit may change the course of this war.
+Dialogue: 0,0:33:48.71,0:33:50.98,Default,HIDEYOSHI,0,0,0,,What do you want me to do?
+Dialogue: 0,0:33:51.49,0:33:55.19,Default,KANBEI,0,0,0,,Now is the time to make \NNobunaga-sama's dream your own.
+Dialogue: 0,0:33:55.50,0:33:58.20,Default,HIDEYOSHI,0,0,0,,Are you telling me to betray Nobunaga-sama?!
+Dialogue: 0,0:33:58.20,0:33:59.85,Default,KANBEI,0,0,0,,That is not what I mean.
+Dialogue: 0,0:34:00.28,0:34:06.94,Default,KANBEI,0,0,0,,But we cannot let Akechi or Mori take \Nover his dream to unite the nation.
+Dialogue: 0,0:34:06.94,0:34:08.46,Default,KANBEI,0,0,0,,In that case, Hashiba Hideyoshi-sama...
+Dialogue: 0,0:34:08.77,0:34:10.45,Default,KANBEI,0,0,0,,It has to be you.
+Dialogue: 0,0:34:11.17,0:34:16.13,Default,KANBEI,0,0,0,,If you are unwilling, then I,\NKuroda Kanbei, will inherit his dream.
+Dialogue: 0,0:34:16.63,0:34:18.97,Default,HIDEYOSHI,0,0,0,,Kanbei, you...
+Dialogue: 0,0:34:19.33,0:34:20.97,Default,KANBEI,0,0,0,,What will you do?
+Dialogue: 0,0:34:21.89,0:34:25.67,Default,HIDEYOSHI,0,0,0,,What will {\i1}you{\i0} do after I unify the country?
+Dialogue: 0,0:34:25.67,0:34:28.35,Default,HIDEYOSHI,0,0,0,,Will you pry it from my hands?
+Dialogue: 0,0:34:28.35,0:34:32.31,Default,KANBEI,0,0,0,,If that's what you believe, \Nthen cut me down right here and now.
+Dialogue: 0,0:34:33.67,0:34:38.40,Default,HIDEYOSHI,0,0,0,,Fine. Kanbei... lend me your strength.
+Dialogue: 0,0:34:38.40,0:34:42.70,Default,HIDEYOSHI,0,0,0,,We'll fell Bitchu-Takamatsu \Nat once and return to Kyoto.
+Dialogue: 0,0:34:42.70,0:34:46.15,Default,HIDEYOSHI,0,0,0,,We must kill the traitor Akechi Mitsuhide.
+Dialogue: 0,0:34:46.15,0:34:47.05,Default,KANBEI,0,0,0,,As you wish.
+Dialogue: 0,0:34:49.49,0:34:50.54,Default,HIDEYOSHI,0,0,0,,What?!
+Dialogue: 0,0:34:52.25,0:34:54.58,Default,KANBEI,0,0,0,,What is it? Did the Mori attack?
+Dialogue: 0,0:34:55.08,0:34:57.01,Default,SOLDIER,0,0,0,,M-Monsters...
+Dialogue: 0,0:34:57.01,0:34:58.34,Default,KANBEI,0,0,0,,Monsters?
+Dialogue: 0,0:35:03.89,0:35:05.26,Default,KANBEI,0,0,0,,What is all this?
+Dialogue: 0,0:35:07.76,0:35:09.41,Default,DOUDANUKI,0,0,0,,It's getting noisy out there.
+Dialogue: 0,0:35:10.05,0:35:12.69,Default,TSURUMARU,0,0,0,,Yeah. Looks like it's begun.
+Dialogue: 0,0:35:15.93,0:35:17.78,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro!
+Dialogue: 0,0:35:19.55,0:35:24.70,Default,SHOKUDAIKIRI,0,0,0,,It'd be ideal if we could surprise the \Nenemy and go wild, don't you think?
+Dialogue: 0,0:35:27.21,0:35:30.71,Default,OOKURIKARA,0,0,0,,I'll fight solo. You guys do whatever you want.
+Dialogue: 0,0:35:31.08,0:35:33.29,Default,DOUDANUKI,0,0,0,,Doesn't feel right without this.
+Dialogue: 0,0:35:33.85,0:35:36.30,Default,TSURUMARU,0,0,0,,We might as well set up an ambush.
+Dialogue: 0,0:35:39.73,0:35:42.05,Default,HASEBE,0,0,0,,I know you can still fight.
+Dialogue: 0,0:35:53.59,0:35:56.06,Default,TSURUMARU,0,0,0,,Okay, the stage is set.
+Dialogue: 0,0:35:56.34,0:35:57.74,Default,TSURUMARU,0,0,0,,Let's get started!
+Dialogue: 0,0:36:01.60,0:36:05.16,Default,SHOKUDAIKIRI,0,0,0,,We've got a chance to shine, \Nso let's steal the show!
+Dialogue: 0,0:36:07.72,0:36:09.33,Default,DOUDANUKI,0,0,0,,Sure.
+Dialogue: 0,0:36:09.66,0:36:13.08,Default,DOUDANUKI,0,0,0,,No matter how sturdy, \Nnothing can withstand me!
+Dialogue: 0,0:36:14.61,0:36:15.42,Default,OOKURIKARA,0,0,0,,Here I go.
+Dialogue: 0,0:36:36.51,0:36:40.53,Default,HASEBE,0,0,0,,I'll handle this. You guys go \Ndefend Hideyoshi and Kanbei!
+Dialogue: 0,0:36:40.98,0:36:41.90,Default,KANBEI,0,0,0,,Thank you!
+Dialogue: 0,0:36:50.38,0:36:51.62,Default,HASEBE,0,0,0,,Crap!
+Dialogue: 0,0:36:53.63,0:36:55.12,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro!
+Dialogue: 0,0:37:22.55,0:37:24.03,Default,YAMANBAGIRI,0,0,0,,We're on the back foot.
+Dialogue: 0,0:37:24.35,0:37:25.78,Default,HASEBE,0,0,0,,What would you do?
+Dialogue: 0,0:37:27.82,0:37:30.78,Default,HASEBE,0,0,0,,How do you see this situation?
+Dialogue: 0,0:37:33.62,0:37:38.32,Default,YAMANBAGIRI,0,0,0,,We may be outnumbered, \Nbut we're about equal in strength.
+Dialogue: 0,0:37:38.32,0:37:40.29,Default,YAMANBAGIRI,0,0,0,,I'd choose to fight through this.
+Dialogue: 0,0:37:40.62,0:37:42.97,Default,HASEBE,0,0,0,,We'll do just that, then!
+Dialogue: 0,0:37:50.73,0:37:53.06,Default,KANBEI,0,0,0,,Oh, no! An ambush?
+Dialogue: 0,0:38:06.51,0:38:09.50,Default,TSURUMARU,0,0,0,,Not much of a surprise, I must say.
+Dialogue: 0,0:38:09.50,0:38:11.20,Default,SHOKUDAIKIRI,0,0,0,,Glad you're okay.
+Dialogue: 0,0:38:26.31,0:38:29.05,Default,DOUDANUKI,0,0,0,,That should take care of them.
+Dialogue: 0,0:38:29.63,0:38:32.12,Default,OOKURIKARA,0,0,0,,I could've handled this myself.
+Dialogue: 0,0:38:32.12,0:38:36.56,Default,DOUDANUKI,0,0,0,,Don't say that. I'm glad you were with me.
+Dialogue: 0,0:38:42.48,0:38:46.04,Default,MUNEHARU,0,0,0,,What are you doing? Hideyoshi is still alive!
+Dialogue: 0,0:38:46.04,0:38:48.07,Default,MUNEHARU,0,0,0,,Send more reinforcements!
+Dialogue: 0,0:38:48.55,0:38:53.20,Default,RETROGRADE TACHI,0,0,0,,This is over. There are \Nother places to alter history.
+Dialogue: 0,0:38:55.63,0:38:57.80,Default,MUNEHARU,0,0,0,,Wait! Where are you going?
+Dialogue: 0,0:38:57.80,0:39:00.62,Default,MUNEHARU,0,0,0,,Are you going to abandon me?!
+Dialogue: 0,0:39:09.40,0:39:13.75,Default,SHOKUDAIKIRI,0,0,0,,The Hashiba side sent a messenger \Nto Bitchu-Takamatsu Castle after that,
+Dialogue: 0,0:39:13.75,0:39:15.85,Default,SHOKUDAIKIRI,0,0,0,,and the two sides signed a peace deal.
+Dialogue: 0,0:39:16.37,0:39:22.14,Default,DOUDANUKI,0,0,0,,But the condition was that the castle lord,\N Shimizu Muneharu, commit seppuku.
+Dialogue: 0,0:39:22.14,0:39:24.86,Default,DOUDANUKI,0,0,0,,The Sengoku Period was brutal.
+Dialogue: 0,0:39:25.12,0:39:32.61,Default,TSURUMARU,0,0,0,,Muneharu left the castle on a boat, \Nwrote his final haiku, and cut himself open.
+Dialogue: 0,0:39:33.03,0:39:37.29,Default,TSURUMARU,0,0,0,,The way samurai live and die \Nis always eye-opening.
+Dialogue: 0,0:39:38.13,0:39:43.29,Default,HASEBE,0,0,0,,With this, the Battle of Bitchu-Takamatsu \Nconcluded as it did in history.
+Dialogue: 0,0:39:43.90,0:39:46.63,Default,DOUDANUKI,0,0,0,,So that's mission complete.
+Dialogue: 0,0:39:47.02,0:39:50.63,Default,SHOKUDAIKIRI,0,0,0,,Let's return to the Citadel \Nand report in to Master.
+Dialogue: 0,0:39:53.60,0:39:56.09,Default,KANBEI,0,0,0,,Oh, there you are.
+Dialogue: 0,0:39:57.77,0:40:02.19,Default,HASEBE,0,0,0,,Lord... I mean, Kuroda Kanbei.
+Dialogue: 0,0:40:03.42,0:40:08.40,Default,DOUDANUKI,0,0,0,,What do you want? \NYou gonna throw us in jail again?
+Dialogue: 0,0:40:08.74,0:40:10.73,Default,KANBEI,0,0,0,,Allow me to first apologize.
+Dialogue: 0,0:40:11.16,0:40:14.53,Default,KANBEI,0,0,0,,I'm sorry for suspecting you all.
+Dialogue: 0,0:40:14.99,0:40:19.65,Default,HASEBE,0,0,0,,No need for apologies. \NYou didn't know who we might be.
+Dialogue: 0,0:40:19.65,0:40:22.46,Default,HASEBE,0,0,0,,In your position, \Nwhat you did was the right choice.
+Dialogue: 0,0:40:22.85,0:40:25.71,Default,DOUDANUKI,0,0,0,,So is that all you wanted?
+Dialogue: 0,0:40:27.58,0:40:30.71,Default,KANBEI,0,0,0,,Actually, I have a request to make of you, too.
+Dialogue: 0,0:40:30.71,0:40:33.22,Default,TSURUMARU,0,0,0,,Oh? What kind of request?
+Dialogue: 0,0:40:33.51,0:40:38.09,Default,KANBEI,0,0,0,,The Hashiba army will leave here \Nat once and head to Kyoto.
+Dialogue: 0,0:40:40.20,0:40:43.97,Default,KANBEI,0,0,0,,Hideyoshi-sama seeks to avenge \Nthe death of our lord.
+Dialogue: 0,0:40:44.83,0:40:46.40,Default,SHOKUDAIKIRI,0,0,0,,Avenge your lord...
+Dialogue: 0,0:40:46.84,0:40:48.69,Default,HASEBE,0,0,0,,Kill Akechi Mitsuhide, huh?
+Dialogue: 0,0:40:51.44,0:40:56.82,Default,KANBEI,0,0,0,,Yes. And in light of your skills, \NI want you to be his bodyguards.
+Dialogue: 0,0:40:57.23,0:40:59.49,Default,DOUDANUKI,0,0,0,,Us? Hideyoshi's bodyguards?
+Dialogue: 0,0:40:59.87,0:41:04.75,Default,KANBEI,0,0,0,,With Nobunaga-sama gone, \Nwe cannot afford to lose him, too.
+Dialogue: 0,0:41:06.56,0:41:10.50,Default,SHOKUDAIKIRI,0,0,0,,But we're here on our own master's orders.
+Dialogue: 0,0:41:10.50,0:41:13.50,Default,SHOKUDAIKIRI,0,0,0,,We can't accept another mission \Nwithout their permission.
+Dialogue: 0,0:41:16.99,0:41:17.70,Default,OOKURIKARA,0,0,0,,Hey.
+Dialogue: 0,0:41:18.36,0:41:21.98,Default,YAMANBAGIRI,0,0,0,,Yeah. Looks like they were trying \Nto figure out what we're doing.
+Dialogue: 0,0:41:22.46,0:41:23.27,Default,YAMANBAGIRI,0,0,0,,Hasebe.
+Dialogue: 0,0:41:24.25,0:41:27.32,Default,HASEBE,0,0,0,,I know. This isn't over yet.
+Dialogue: 0,0:41:27.74,0:41:31.76,Default,HASEBE,0,0,0,,So we'll continue our mission, \Nas Master ordered.
+Dialogue: 0,0:41:46.25,0:41:48.71,Default,DOUDANUKI,0,0,0,,They're not attacking yet.
+Dialogue: 0,0:41:48.71,0:41:49.55,Default,TSURUMARU,0,0,0,,Yeah.
+Dialogue: 0,0:41:49.95,0:41:52.85,Default,SHOKUDAI,0,0,0,,But they are keeping an eye on us.
+Dialogue: 0,0:41:53.30,0:41:55.14,Default,OOKURIKARA,0,0,0,,We're wasting time as bodyguards.
+Dialogue: 0,0:41:55.58,0:41:57.46,Default,OOKURIKARA,0,0,0,,We can just go on the attack ourselves.
+Dialogue: 0,0:41:57.84,0:42:02.85,Default,HASEBE,0,0,0,,Wait. It'd be risky to act when we \Ndon't know what the enemy is planning.
+Dialogue: 0,0:42:02.85,0:42:05.96,Default,HASEBE,0,0,0,,Who knows what kind of trap \Nthey might have set?
+Dialogue: 0,0:42:05.96,0:42:11.42,Default,SHOKUDAIKIRI,0,0,0,,Either way, it's unlikely that this \Nwill go down without incident.
+Dialogue: 0,0:42:23.07,0:42:25.25,Default,SHOKUDAIKIRI,0,0,0,,What's the matter, Hasebe-kun?
+Dialogue: 0,0:42:25.25,0:42:27.25,Default,HASEBE,0,0,0,,Nothing.
+Dialogue: 0,0:42:37.90,0:42:39.31,Default,DOUDANUKI,0,0,0,,You see 'em?
+Dialogue: 0,0:42:41.69,0:42:47.40,Default,DOUDANUKI,0,0,0,,They really are keeping an eye \Non us, but with just scouts.
+Dialogue: 0,0:42:47.40,0:42:49.85,Default,DOUDANUKI,0,0,0,,Which means they'll \Nprobably make their move...
+Dialogue: 0,0:42:50.20,0:42:56.54,Default,OOKURIKARA,0,0,0,,...in the Battle of Yamazaki, where Hashiba \NHideyoshi defeats Akechi Mitsuhide.
+Dialogue: 0,0:42:57.02,0:43:01.66,Default,DOUDANUKI,0,0,0,,Either way, our job doesn't change. Right?
+Dialogue: 0,0:43:02.28,0:43:03.54,Default,OOKURIKARA,0,0,0,,We'll cut down the enemy.
+Dialogue: 0,0:43:04.78,0:43:05.92,Default,OOKURIKARA,0,0,0,,That's all.
+Dialogue: 0,0:43:09.66,0:43:12.36,Default,SHOKUDAIKIRI,0,0,0,,I can only watch in admiration.
+Dialogue: 0,0:43:12.36,0:43:14.09,Default,TSURUMARU,0,0,0,,Yeah, same here.
+Dialogue: 0,0:43:14.53,0:43:17.91,Default,SHOKUDAIKIRI,0,0,0,,They've been marching \Nwithout any breaks at all,
+Dialogue: 0,0:43:17.91,0:43:22.26,Default,SHOKUDAIKIRI,0,0,0,,but neither Hashiba Hideyoshi nor \NKuroda Kanbei show any signs of fatigue.
+Dialogue: 0,0:43:23.19,0:43:26.91,Default,TSURUMARU,0,0,0,,They moved such a large army across \Na huge distance in just ten days.
+Dialogue: 0,0:43:26.91,0:43:30.71,Default,TSURUMARU,0,0,0,,No wonder they're called the greatest \Noffensive force of the Sengoku Period.
+Dialogue: 0,0:43:31.44,0:43:37.07,Default,TSURUMARU,0,0,0,,It goes to show why their names \Nwent down in the history books.
+Dialogue: 0,0:43:39.12,0:43:40.79,Default,SHOKUDAIKIRI,0,0,0,,We must keep them safe.
+Dialogue: 0,0:43:40.79,0:43:42.91,Default,TSURUMARU,0,0,0,,Yeah, and we will.
+Dialogue: 0,0:43:46.27,0:43:49.00,Default,HASEBE,0,0,0,,It's almost creepy how quiet it's been.
+Dialogue: 0,0:43:49.56,0:43:52.12,Default,YAMANBAGIRI,0,0,0,,They are observing our movements, though.
+Dialogue: 0,0:43:52.64,0:43:56.13,Default,YAMANBAGIRI,0,0,0,,But it seems they don't intend \Nto attack or make contact with us.
+Dialogue: 0,0:43:56.55,0:43:59.17,Default,HASEBE,0,0,0,,There's no way it ends like this.
+Dialogue: 0,0:43:59.17,0:44:03.09,Default,YAMANBAGIRI,0,0,0,,I know. This is your first mission as Attendant.
+Dialogue: 0,0:44:03.51,0:44:06.58,Default,YAMANBAGIRI,0,0,0,,You must return to Master with news of victory.
+Dialogue: 0,0:44:07.39,0:44:08.45,Default,YAMANBAGIRI,0,0,0,,That's for sure.
+Dialogue: 0,0:44:22.42,0:44:25.49,Default,YAMANBAGIRI,0,0,0,,Once we cross that mountain, \Nwe'll be at Mt. Tenno.
+Dialogue: 0,0:44:25.49,0:44:27.41,Default,YAMANBAGIRI,0,0,0,,Mitsuhide is defeated there,
+Dialogue: 0,0:44:27.41,0:44:30.20,Default,YAMANBAGIRI,0,0,0,,and Hideyoshi begins his march \Nto becoming the nation's ruler.
+Dialogue: 0,0:44:30.70,0:44:34.69,Default,YAMANBAGIRI,0,0,0,,If the Time Retrograde Army \Nplans to move, it'll be there.
+Dialogue: 0,0:44:40.77,0:44:42.99,Default,HASEBE,0,0,0,,About these latest appointments...
+Dialogue: 0,0:44:43.92,0:44:49.26,Default,HASEBE,0,0,0,,At this rate, the frustration and regrets \Nfrom that defeat will remain unresolved.
+Dialogue: 0,0:44:50.09,0:44:53.02,Default,HASEBE,0,0,0,,Not just for you, but also for me.
+Dialogue: 0,0:44:53.02,0:44:57.56,Default,HASEBE,0,0,0,,To overcome that, you need to \Nreturn to the role of Attendant.
+Dialogue: 0,0:44:58.71,0:45:04.02,Default,HASEBE,0,0,0,,You are the Attendant at our Citadel. \NFulfill your role, Yamanbagiri Kunihiro.
+Dialogue: 0,0:45:06.14,0:45:07.23,Default,YAMANBAGIRI,0,0,0,,I...
+Dialogue: 0,0:45:08.23,0:45:11.04,Default,YAMANBAGIRI,0,0,0,,I lost sight of how an \NAttendant is supposed to be.
+Dialogue: 0,0:45:11.58,0:45:17.54,Default,YAMANBAGIRI,0,0,0,,If I'd stayed in the role, \NI might've led us to another defeat.
+Dialogue: 0,0:45:17.90,0:45:19.49,Default,YAMANBAGIRI,0,0,0,,That's why I made my decision.
+Dialogue: 0,0:45:20.42,0:45:24.05,Default,HASEBE,0,0,0,,I don't have a solution to your problem.
+Dialogue: 0,0:45:24.62,0:45:28.60,Default,HASEBE,0,0,0,,So you'll just have to find \Nit yourself... in battle.
+Dialogue: 0,0:45:34.56,0:45:37.06,Settings,SIGN,0,0,0,,{\blur2}Shoryuji Castle
+Dialogue: 0,0:45:38.54,0:45:39.56,Default,SOLDIER,0,0,0,,My lord!
+Dialogue: 0,0:45:40.46,0:45:44.44,Default,SOLDIER,0,0,0,,The Hashiba army's march is not stopping. \NThe Saito squad has retreated from battle.
+Dialogue: 0,0:45:44.79,0:45:49.31,Default,SOLDIER,0,0,0,,Matsuda Masachika-dono, Ito Sadaoki-dono, \Nand others have been killed, too!
+Dialogue: 0,0:45:49.79,0:45:53.14,Default,MITSUHIDE,0,0,0,,If this continues, morale will keep dropping.
+Dialogue: 0,0:45:53.14,0:45:55.54,Default,MITSUHIDE,0,0,0,,Well done, Hideyoshi-dono.
+Dialogue: 0,0:45:55.91,0:45:57.30,Default,MITSUHIDE,0,0,0,,I am impressed.
+Dialogue: 0,0:45:57.79,0:45:59.29,Default,MITSUHIDE,0,0,0,,But I'm not done.
+Dialogue: 0,0:45:59.92,0:46:05.17,Default,MITSUHIDE,0,0,0,,If I die here, I will have betrayed \NNobunaga-sama for naught.
+Dialogue: 0,0:46:06.86,0:46:10.18,Default,MITSUHIDE,0,0,0,,We'll abandon this castle and fall back to Omi.
+Dialogue: 0,0:46:10.18,0:46:13.07,Default,MITSUHIDE,0,0,0,,There, we will regroup \Nand prepare to fight again!
+Dialogue: 0,0:46:13.07,0:46:13.94,Default,RETAINERS,0,0,0,,Sir!
+Dialogue: 0,0:46:29.52,0:46:31.45,Default,HIDEYOSHI,0,0,0,,Their soldiers are falling back.
+Dialogue: 0,0:46:32.03,0:46:35.54,Default,HIDEYOSHI,0,0,0,,Is Mitsuhide planning to abandon this battle?
+Dialogue: 0,0:46:36.36,0:46:38.75,Default,KANBEI,0,0,0,,We cannot let him escape.
+Dialogue: 0,0:46:39.53,0:46:41.71,Default,KANBEI,0,0,0,,Let's send a squad in pursuit right away.
+Dialogue: 0,0:46:41.98,0:46:45.24,Default,KANBEI,0,0,0,,We must kill the traitor \NAkechi Mitsuhide right here!
+Dialogue: 0,0:46:45.24,0:46:45.90,Default,HIDEYOSHI,0,0,0,,Yes.
+Dialogue: 0,0:46:48.47,0:46:49.32,Default,HASEBE,0,0,0,,Let's go.
+Dialogue: 0,0:46:49.32,0:46:50.33,Default,DOUDANUKI,0,0,0,,Yeah.
+Dialogue: 0,0:46:50.96,0:46:53.56,Default,SHOKUDAI,0,0,0,,Are you all ready?
+Dialogue: 0,0:46:54.03,0:46:56.38,Default,TSURUMARU,0,0,0,,The stage is set. It's showtime.
+Dialogue: 0,0:47:16.66,0:47:19.63,Default,SAMURAI HUNTER,0,0,0,,This guy's the Akechi lord.
+Dialogue: 0,0:47:20.12,0:47:22.88,Default,SAMURAI HUNTER,0,0,0,,His head will fetch a pretty price.
+Dialogue: 0,0:47:24.63,0:47:27.69,Default,MITSUHIDE,0,0,0,,Samurai hunters? Is this it?
+Dialogue: 0,0:47:30.87,0:47:32.00,Default,SAMURAI HUNTERS,0,0,0,,Wh-What?!
+Dialogue: 0,0:47:34.92,0:47:36.06,Default,SAMURAI HUNTERS,0,0,0,,The hell are you?!
+Dialogue: 0,0:47:47.72,0:47:48.57,Default,KANBEI,0,0,0,,Halt!
+Dialogue: 0,0:48:02.15,0:48:03.18,Default,KANBEI,0,0,0,,You guys...
+Dialogue: 0,0:48:04.04,0:48:06.45,Default,SHOKUDAIKIRI,0,0,0,,Let us handle this.
+Dialogue: 0,0:48:07.06,0:48:09.09,Default,TSURUMARU,0,0,0,,You go after Mitsuhide.
+Dialogue: 0,0:48:10.12,0:48:11.79,Default,KANBEI,0,0,0,,Got it. I'm counting on you.
+Dialogue: 0,0:48:14.76,0:48:18.26,Default,DOUDANUKI,0,0,0,,Great. We can finally fight the way we want.
+Dialogue: 0,0:48:19.86,0:48:23.82,Default,HASEBE,0,0,0,,Yamanbagiri Kunihiro and I \Nwill guard Kuroda Kanbei.
+Dialogue: 0,0:48:23.82,0:48:25.33,Default,HASEBE,0,0,0,,Can you guys handle this?
+Dialogue: 0,0:48:26.12,0:48:27.15,Default,SHOKUDAIKIRI,0,0,0,,Okay.
+Dialogue: 0,0:48:27.59,0:48:29.86,Default,TSURUMARU,0,0,0,,I guess we could, yeah.
+Dialogue: 0,0:48:30.65,0:48:31.36,Default,OOKURIKARA,0,0,0,,Go.
+Dialogue: 0,0:48:35.37,0:48:39.00,Default,DOUDANUKI,0,0,0,,All right. Bring it already!
+Dialogue: 0,0:48:45.29,0:48:46.92,Default,KANBEI,0,0,0,,Mitsuhide!
+Dialogue: 0,0:48:58.84,0:49:02.10,Default,MITSUHIDE,0,0,0,,None will stand in my way.
+Dialogue: 0,0:49:07.49,0:49:08.64,Default,HASEBE,0,0,0,,Are you all right?!
+Dialogue: 0,0:49:08.64,0:49:09.44,Default,KANBEI,0,0,0,,Mitsuhide!
+Dialogue: 0,0:49:09.88,0:49:11.90,Default,KANBEI,0,0,0,,Why did you betray Nobunaga-sama?!
+Dialogue: 0,0:49:12.46,0:49:16.70,Default,MITSUHIDE,0,0,0,,Kuroda Kanbei... \NYou should be able to understand.
+Dialogue: 0,0:49:17.28,0:49:21.95,Default,MITSUHIDE,0,0,0,,When the nation is unified, \NNobunaga-sama's dream will be fulfilled.
+Dialogue: 0,0:49:22.31,0:49:28.33,Default,MITSUHIDE,0,0,0,,That would spell the end of my story \Nserving him as he chases his dream.
+Dialogue: 0,0:49:28.63,0:49:34.01,Default,MITSUHIDE,0,0,0,,I had no choice to take it from him! \NI had to take the nation from Oda Nobunaga!
+Dialogue: 0,0:49:34.57,0:49:38.19,Default,KANBEI,0,0,0,,Mitsuhide, some things \Nare beyond certain people.
+Dialogue: 0,0:49:38.61,0:49:41.01,Default,KANBEI,0,0,0,,And for you, that is ruling the nation.
+Dialogue: 0,0:49:41.48,0:49:46.55,Default,MITSUHIDE,0,0,0,,You're the renowned genius strategist. \NThere may be truth to your words.
+Dialogue: 0,0:49:46.55,0:49:51.02,Default,MITSUHIDE,0,0,0,,However, I could not afford to sit still!
+Dialogue: 0,0:49:52.17,0:49:56.73,Default,KANBEI,0,0,0,,It's not just you. \NRuling the nation is beyond me, as well.
+Dialogue: 0,0:49:56.73,0:49:58.16,Default,KANBEI,0,0,0,,We're not built for it.
+Dialogue: 0,0:49:58.56,0:50:04.50,Default,KANBEI,0,0,0,,And I have only met three men \Nin this world who can say they are.
+Dialogue: 0,0:50:05.08,0:50:10.29,Default,KANBEI,0,0,0,,Oda Nobunaga, Hashiba Hideyoshi, \Nand Tokugawa Ieyasu.
+Dialogue: 0,0:50:10.91,0:50:13.36,Default,MITSUHIDE,0,0,0,,You have a keen eye.
+Dialogue: 0,0:50:14.15,0:50:21.37,Default,MITSUHIDE,0,0,0,,But even if my ambition is to die, \NI don't want my life to end here!
+Dialogue: 0,0:50:26.18,0:50:27.67,Default,YAMANBAGIRI,0,0,0,,That's a lot.
+Dialogue: 0,0:50:27.67,0:50:28.95,Default,HASEBE,0,0,0,,Think you can take them?
+Dialogue: 0,0:50:28.95,0:50:32.90,Default,YAMANBAGIRI,0,0,0,,Yeah. We can't let Kuroda Kanbei die here.
+Dialogue: 0,0:50:37.15,0:50:38.01,Default,HASEBE,0,0,0,,What the...
+Dialogue: 0,0:50:44.22,0:50:45.12,Default,YAMANBAGIRI,0,0,0,,What is this?
+Dialogue: 0,0:50:55.13,0:50:59.12,Default,HASEBE,0,0,0,,A sight that would've surprised even \NTsurumaru Kuninaga if he were here.
+Dialogue: 0,0:50:59.12,0:50:59.88,Default,YAMANBAGIRI,0,0,0,,Here it comes!
+Dialogue: 0,0:51:11.34,0:51:13.94,Default,DOUDANUKI,0,0,0,,Bigger than the sum of its parts, eh?
+Dialogue: 0,0:51:24.22,0:51:26.83,Default,TSURUMARU,0,0,0,,We should probably team up for this.
+Dialogue: 0,0:51:26.83,0:51:28.16,Default,SHOKUDAIKIRI,0,0,0,,We'll keep it busy.
+Dialogue: 0,0:51:28.52,0:51:30.72,Default,SHOKUDAIKIRI,0,0,0,,Hasebe-kun, you attack in the meantime!
+Dialogue: 0,0:51:33.83,0:51:34.90,Default,YAMANBAGIRI,0,0,0,,Shokudaikiri!
+Dialogue: 0,0:51:35.59,0:51:36.66,Default,HASEBE,0,0,0,,Help him!
+Dialogue: 0,0:51:51.44,0:51:54.52,Default,TSURUMARU,0,0,0,,This is trouble.
+Dialogue: 0,0:51:58.03,0:51:58.73,Default,OOKURIKARA,0,0,0,,I'll cut it.
+Dialogue: 0,0:51:59.79,0:52:01.15,Default,OOKURIKARA,0,0,0,,Don't stop me.
+Dialogue: 0,0:52:01.48,0:52:03.03,Default,YAMANBAGIRI,0,0,0,,If you don't want to be broken,
+Dialogue: 0,0:52:03.03,0:52:04.41,Default,YAMANBAGIRI,0,0,0,,help me out.
+Dialogue: 0,0:52:05.77,0:52:07.12,Default,OOKURIKARA,0,0,0,,What's your plan?
+Dialogue: 0,0:52:07.54,0:52:12.19,Default,YAMANBAGIRI,0,0,0,,Inside that thing is Akechi Mitsuhide, \Npossessed by the Time Retrograde Army.
+Dialogue: 0,0:52:12.19,0:52:15.54,Default,YAMANBAGIRI,0,0,0,,I'll be the decoy and create \Nan opening in that monster.
+Dialogue: 0,0:52:15.88,0:52:18.88,Default,YAMANBAGIRI,0,0,0,,You find Akechi Mitsuhide \Ninside and drag him out.
+Dialogue: 0,0:52:20.37,0:52:22.70,Default,DOUDANUKI,0,0,0,,No need to go it alone.
+Dialogue: 0,0:52:22.70,0:52:24.97,Default,SHOKUDAIKIRI,0,0,0,,The more distractions, the better.
+Dialogue: 0,0:52:25.79,0:52:26.47,Default,TSURUMARU,0,0,0,,Yeah.
+Dialogue: 0,0:52:26.80,0:52:29.47,Default,TSURUMARU,0,0,0,,Let's give that monster a big old surprise.
+Dialogue: 0,0:52:29.81,0:52:31.78,Default,HASEBE,0,0,0,,Ookurikara, can you do it?
+Dialogue: 0,0:52:32.75,0:52:33.69,Default,OOKURIKARA,0,0,0,,Of course.
+Dialogue: 0,0:52:58.64,0:52:59.67,Default,HASEBE,0,0,0,,Now!
+Dialogue: 0,0:53:12.35,0:53:13.32,Default,OOKURIKARA,0,0,0,,There he is.
+Dialogue: 0,0:53:30.35,0:53:31.31,Default,HASEBE,0,0,0,,Did we get it?!
+Dialogue: 0,0:53:41.64,0:53:44.25,Default,TSURUMARU,0,0,0,,Looks like we need one last push.
+Dialogue: 0,0:53:45.59,0:53:48.43,Default,DOUDANUKI,0,0,0,,All right! Let's finish this up!
+Dialogue: 0,0:53:49.98,0:53:50.89,Default,YAMANBAGIRI,0,0,0,,Here I go!
+Dialogue: 0,0:54:26.88,0:54:29.30,Default,DOUDANUKI,0,0,0,,Was that the last one?
+Dialogue: 0,0:54:30.16,0:54:31.47,Default,SHOKUDAIKIRI,0,0,0,,Looks like it.
+Dialogue: 0,0:54:33.47,0:54:36.59,Default,TSURUMARU,0,0,0,,We're out of steam, too.
+Dialogue: 0,0:55:02.96,0:55:04.66,Default,MITSUHIDE,0,0,0,,Kanbei-dono.
+Dialogue: 0,0:55:05.97,0:55:07.44,Default,KANBEI,0,0,0,,Mitsuhide-dono.
+Dialogue: 0,0:55:09.26,0:55:16.22,Default,MITSUHIDE,0,0,0,,It was a most enjoyable time, following \NNobunaga-sama as he chased his dream.
+Dialogue: 0,0:55:16.68,0:55:18.35,Default,KANBEI,0,0,0,,I must say I agree.
+Dialogue: 0,0:55:19.63,0:55:22.23,Default,MITSUHIDE,0,0,0,,My friends, who lived through \Nan age of war with me.
+Dialogue: 0,0:55:22.23,0:55:24.96,Default,MITSUHIDE,0,0,0,,I lived a wonderful life.
+Dialogue: 0,0:55:24.96,0:55:26.37,Default,MITSUHIDE,0,0,0,,You have my thanks.
+Dialogue: 0,0:56:01.51,0:56:04.82,Default,HASEBE,0,0,0,,That concludes my report on this mission.
+Dialogue: 0,0:56:05.30,0:56:10.86,Default,HASEBE,0,0,0,,After the Battle of Yamazaki, \NHashiba Hideyoshi aims to unify the nation.
+Dialogue: 0,0:56:11.14,0:56:14.28,Default,HASEBE,0,0,0,,The series of events that started \Nwith the Honnoji Incident
+Dialogue: 0,0:56:14.28,0:56:16.52,Default,HASEBE,0,0,0,,have all gone according to history.
+Dialogue: 0,0:56:33.97,0:56:34.76,Default,MIKAZUKI,0,0,0,,There!
+Dialogue: 0,0:56:39.09,0:56:40.62,Default,TSURUMARU,0,0,0,,You got me.
+Dialogue: 0,0:56:40.62,0:56:43.77,Default,TSURUMARU,0,0,0,,That's one of the Five Great Swords for you.
+Dialogue: 0,0:56:46.13,0:56:49.36,Default,MIKAZUKI,0,0,0,,If you went all-out, \NI doubt I could defeat you yet.
+Dialogue: 0,0:56:49.64,0:56:55.09,Default,MIKAZUKI,0,0,0,,I have made progress, though, \Nand not just with sparring.
+Dialogue: 0,0:56:55.09,0:57:00.83,Default,MIKAZUKI,0,0,0,,I've learned a lot about farm work and \Ntending to the horses from everyone here.
+Dialogue: 0,0:57:01.33,0:57:05.81,Default,MIKAZUKI,0,0,0,,Each day since I manifested has \Nbeen full of new things to learn.
+Dialogue: 0,0:57:06.88,0:57:08.20,Default,MAEDA,0,0,0,,Hasebe-san.
+Dialogue: 0,0:57:09.23,0:57:11.88,Default,MAEDA,0,0,0,,Did you finish reporting to Master?
+Dialogue: 0,0:57:12.71,0:57:13.42,Default,HASEBE,0,0,0,,Yeah.
+Dialogue: 0,0:57:13.88,0:57:19.64,Default,MIKAZUKI,0,0,0,,Oh, Heshikiri Hasebe. Have you \Ngotten used to being Attendant yet?
+Dialogue: 0,0:57:22.86,0:57:25.27,Default,TSURUMARU,0,0,0,,Why the long face?
+Dialogue: 0,0:57:25.70,0:57:29.86,Default,HASEBE,0,0,0,,If it's what Master wants, \NI'll even do my best as Attendant.
+Dialogue: 0,0:57:30.67,0:57:31.86,Default,HASEBE,0,0,0,,But...
+Dialogue: 0,0:57:32.47,0:57:39.37,Default,MIKAZUKI,0,0,0,,Everyone in this Citadel, me included, \Nis inexperienced as a Sword Warrior.
+Dialogue: 0,0:57:39.91,0:57:43.79,Default,MIKAZUKI,0,0,0,,All of this is new to us, \Nand sometimes we will fail.
+Dialogue: 0,0:57:49.08,0:57:51.65,Default,MAEDA,0,0,0,,I wonder what's up with Hasebe-san.
+Dialogue: 0,0:57:51.65,0:57:54.01,Default,TSURUMARU,0,0,0,,Oh, he just has a lot on his plate.
+Dialogue: 0,0:58:03.97,0:58:08.98,Default,SANIWA,0,0,0,,I see. I may have made the wrong call.
+Dialogue: 0,0:58:10.20,0:58:13.36,Default,MIKAZUKI,0,0,0,,Everyone makes mistakes.
+Dialogue: 0,0:58:13.91,0:58:16.81,Default,SANIWA,0,0,0,,I understand where Heshikiri \NHasebe is coming from.
+Dialogue: 0,0:58:17.62,0:58:23.62,Default,SANIWA,0,0,0,,But I felt it would be cruel to ask Yamanbagiri \NKunihiro to continue as Attendant.
+Dialogue: 0,0:58:24.37,0:58:28.10,Default,SANIWA,0,0,0,,The role of Attendant may \Nend up vacant if this continues.
+Dialogue: 0,0:58:29.00,0:58:32.36,Default,SANIWA,0,0,0,,If only there were \Nsomeone else up to the task...
+Dialogue: 0,0:58:33.04,0:58:36.78,Default,MIKAZUKI,0,0,0,,That would not solve the matter at hand.
+Dialogue: 0,0:58:36.78,0:58:43.62,Default,MIKAZUKI,0,0,0,,But going from Heshikiri Hasebe back to \NYamanbagiri Kunihiro would also cause issues.
+Dialogue: 0,0:58:44.88,0:58:47.28,Default,MIKAZUKI,0,0,0,,In that case, Master,
+Dialogue: 0,0:58:47.83,0:58:51.17,Default,MIKAZUKI,0,0,0,,how about I take on the role temporarily?
+Dialogue: 0,0:58:52.38,0:58:56.67,Default,SANIWA,0,0,0,,Oh? You want to be Attendant, \NMikazuki Munechika?
+Dialogue: 0,0:58:56.67,0:59:02.45,Default,MIKAZUKI,0,0,0,,Yes. Having only manifested recently, \Nmy sword skills are not yet up to par.
+Dialogue: 0,0:59:03.03,0:59:08.22,Default,MIKAZUKI,0,0,0,,But, old as I am, I may be able to pass down \Nmy experiences to the younger swords.
+Dialogue: 0,0:59:08.22,0:59:13.25,Default,MIKAZUKI,0,0,0,,It will look like I stole the role of \NAttendant from Heshikiri Hasebe,
+Dialogue: 0,0:59:13.54,0:59:18.30,Default,MIKAZUKI,0,0,0,,but I do not mind playing the villain \Nif it helps the Citadel as a whole.
+Dialogue: 0,0:59:19.43,0:59:24.35,Default,MIKAZUKI,0,0,0,,When the time is right, you can just \Nreinstate Yamanbagiri Kunihiro as Attendant.
+Dialogue: 0,0:59:24.35,0:59:29.04,Default,MIKAZUKI,0,0,0,,I'm sure that time is not too far away.
+Dialogue: 0,0:59:38.19,0:59:40.95,Default,HASEBE,0,0,0,,Mikazuki Munechika as Attendant?
+Dialogue: 0,0:59:41.33,0:59:46.58,Default,MIKAZUKI,0,0,0,,This was my idea, and Master agreed to it.
+Dialogue: 0,0:59:46.58,0:59:51.75,Default,MIKAZUKI,0,0,0,,If you have any objections, \NMaster will gladly hear you out.
+Dialogue: 0,0:59:52.08,0:59:57.91,Default,HASEBE,0,0,0,,I have none. I would've suggested \Nit to Master if you hadn't.
+Dialogue: 0,0:59:58.58,1:00:03.97,Default,HASEBE,0,0,0,,Master, I thank you deeply for \Ntaking my feelings into account.
+Dialogue: 0,1:00:04.92,1:00:09.02,Default,HASEBE,0,0,0,,I'll make sure that this decision \Nbenefits the Citadel in the long term.
+Dialogue: 0,1:00:09.70,1:00:15.48,Default,HASEBE,0,0,0,,And I'll continue to do my best so I can \Nbe Attendant fair and square someday.
+Dialogue: 0,1:01:10.54,1:01:11.57,Default,KANBEI,0,0,0,,You...
+Dialogue: 0,1:01:12.70,1:01:15.54,Default,KANBEI,0,0,0,,Are you the foreigner who \Nwas with Nobunaga-sama?
+Dialogue: 0,1:01:15.54,1:01:17.66,Default,YASUKE,0,0,0,,Nobunaga... sama...
+Dialogue: 0,1:01:18.14,1:01:19.23,Default,KANBEI,0,0,0,,What happened?
+Dialogue: 0,1:01:19.90,1:01:26.04,Default,YASUKE,0,0,0,,I don't know, but Ranmaru \Nfought to save Nobunaga-sama.
+Dialogue: 0,1:01:26.04,1:01:30.32,Default,YASUKE,0,0,0,,We fought the dark ones to \Ntry to save Nobunaga-sama.
+Dialogue: 0,1:02:46.67,1:02:47.97,Default,SOUZA,0,0,0,,Is this...
+Dialogue: 0,1:03:03.44,1:03:04.51,Default,SOUZA,0,0,0,,A dream...
+Dialogue: 0,1:03:05.67,1:03:07.58,Default,SOUZA,0,0,0,,of Honnoji that day!
+Dialogue: 0,1:03:19.04,1:03:20.21,Default,FUDOU,0,0,0,,Where am I?
+Dialogue: 0,1:03:20.94,1:03:23.53,Default,MIKAZUKI,0,0,0,,Welcome to our Citadel.
+Dialogue: 0,1:03:23.53,1:03:24.65,Default,FUDOU,0,0,0,,Citadel?
+Dialogue: 0,1:03:25.05,1:03:31.05,Default,MIKAZUKI,0,0,0,,You were awakened by the Saniwa \Nand have manifested as a Sword Warrior.
+Dialogue: 0,1:03:31.35,1:03:34.56,Default,FUDOU,0,0,0,,A Sword Warrior... I see.
+Dialogue: 0,1:03:35.77,1:03:38.96,Default,FUDOU,0,0,0,,So you're my new master.
+

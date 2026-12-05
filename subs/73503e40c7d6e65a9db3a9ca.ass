@@ -1,0 +1,903 @@
+[Script Info]
+; Script generated for A New Dawn (2026)
+; Standard compliant with mit/Vit house look and Nekomoe guidelines
+Title: A New Dawn (2026)
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN_Bottom,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,54,1
+Style: EN_Top,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,180,180,54,1
+Style: EN_Song,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,3.6,1.5,2,180,180,54,1
+Style: EN_Sign,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,8,180,180,54,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:07.23,0:01:09.10,EN_Sign,,0,0,0,,{\i1}"August 13, 2007\NStair-step moss"{\i0}
+Dialogue: 0,0:01:22.23,0:01:26.23,EN_Sign,,0,0,0,,{\i1}"Steep Slope Failure Hazard Area\NNo Entry"{\i0}
+Dialogue: 0,0:02:06.73,0:02:09.73,EN_Bottom,,0,0,0,,We intend to compensate you.
+Dialogue: 0,0:02:11.31,0:02:13.10,EN_Bottom,,0,0,0,,We'll be waiting for your reply.
+Dialogue: 0,0:02:14.69,0:02:16.31,EN_Bottom,,0,0,0,,Mr. Obinata.
+Dialogue: 0,0:02:15.23,0:02:16.98,EN_Sign,,0,0,0,,{\i1}"Obinata Fireworks"{\i0}
+Dialogue: 0,0:02:16.73,0:02:20.56,EN_Bottom,,0,0,0,,We've received replies\Nfrom all your employees.
+Dialogue: 0,0:02:20.73,0:02:22.60,EN_Bottom,,0,0,0,,Hello, I'm going upstairs.
+Dialogue: 0,0:02:22.85,0:02:24.19,EN_Bottom,,0,0,0,,Okay, study hard.
+Dialogue: 0,0:02:24.35,0:02:27.23,EN_Bottom,,0,0,0,,You shouldn't be drinking during the day.
+Dialogue: 0,0:02:27.35,0:02:32.10,EN_Bottom,,0,0,0,,The leasehold has been an issue\Nfor ages now, Mr. Obinata.
+Dialogue: 0,0:02:32.23,0:02:35.48,EN_Bottom,,0,0,0,,Do you really think\Nfireworks can save us?
+Dialogue: 0,0:02:35.69,0:02:40.31,EN_Bottom,,0,0,0,,Show some respect and\Nat least hear them out.
+Dialogue: 0,0:02:40.48,0:02:44.48,EN_Bottom,,0,0,0,,I thought you cared about\Nthe forest and intangible culture.
+Dialogue: 0,0:02:44.69,0:02:47.60,EN_Bottom,,0,0,0,,- Not again...\N- All you care about is money.
+Dialogue: 0,0:02:57.73,0:03:01.44,EN_Bottom,,0,0,0,,My parents are on your dad's case again.
+Dialogue: 0,0:03:01.60,0:03:03.69,EN_Bottom,,0,0,0,,Everyone's against Mr. Obinata.
+Dialogue: 0,0:03:04.44,0:03:10.23,EN_Bottom,,0,0,0,,This town will be gone soon after\Nwe graduate, so you better run now.
+Dialogue: 0,0:03:10.35,0:03:12.44,EN_Bottom,,0,0,0,,Your dad doesn't like me anyway.
+Dialogue: 0,0:03:14.10,0:03:17.19,EN_Bottom,,0,0,0,,Do I really have to leave this town?
+Dialogue: 0,0:03:18.06,0:03:19.98,EN_Bottom,,0,0,0,,We're in for the fatal blow...
+Dialogue: 0,0:03:20.35,0:03:21.98,EN_Bottom,,0,0,0,,Gentrification.
+Dialogue: 0,0:03:24.31,0:03:26.23,EN_Bottom,,0,0,0,,No place for the Obinatas.
+Dialogue: 0,0:03:26.73,0:03:28.69,EN_Bottom,,0,0,0,,It's not decided yet, right?
+Dialogue: 0,0:03:28.85,0:03:30.23,EN_Bottom,,0,0,0,,What about you, Chicchi?
+Dialogue: 0,0:03:30.69,0:03:31.81,EN_Bottom,,0,0,0,,You know my plans.
+Dialogue: 0,0:03:32.48,0:03:37.60,EN_Bottom,,0,0,0,,Keitaro's not gonna forgive you\Nif he hears about your new job.
+Dialogue: 0,0:03:37.73,0:03:40.81,EN_Bottom,,0,0,0,,My stupid little brother\Nmakes my life hard.
+Dialogue: 0,0:03:40.98,0:03:44.98,EN_Bottom,,0,0,0,,Didn't you want to do archeology\Nor something in Tokyo?
+Dialogue: 0,0:03:45.19,0:03:47.35,EN_Bottom,,0,0,0,,Why not tell your dad about that?
+Dialogue: 0,0:03:47.60,0:03:51.48,EN_Bottom,,0,0,0,,I need to shape up\Nthe stupid brother before that.
+Dialogue: 0,0:03:53.98,0:03:54.85,EN_Bottom,,0,0,0,,They're leaving.
+Dialogue: 0,0:03:55.06,0:03:56.31,EN_Bottom,,0,0,0,,Don't scare me.
+Dialogue: 0,0:03:58.48,0:04:02.48,EN_Bottom,,0,0,0,,Seems the whole team was bribed.
+Dialogue: 0,0:04:02.85,0:04:03.69,EN_Bottom,,0,0,0,,Whoa!
+Dialogue: 0,0:04:05.23,0:04:07.10,EN_Bottom,,0,0,0,,I found a secret weapon.
+Dialogue: 0,0:04:07.31,0:04:10.23,EN_Bottom,,0,0,0,,Isn't this your dad's drawing?
+Dialogue: 0,0:04:10.35,0:04:12.35,EN_Bottom,,0,0,0,,He's still planning to set it off?
+Dialogue: 0,0:04:12.56,0:04:15.98,EN_Bottom,,0,0,0,,A drawing?\NLooks like some secret code to me.
+Dialogue: 0,0:04:16.19,0:04:20.94,EN_Bottom,,0,0,0,,No firework can overturn\Nthe administration's decision now.
+Dialogue: 0,0:04:21.81,0:04:25.10,EN_Bottom,,0,0,0,,City officials know\Nhe's just trying to stall.
+Dialogue: 0,0:04:28.10,0:04:32.85,EN_Bottom,,0,0,0,,Keitaro, what are you gonna do\Nif this place really goes?
+Dialogue: 0,0:04:36.60,0:04:37.73,EN_Bottom,,0,0,0,,Idiot.
+Dialogue: 0,0:04:45.10,0:04:46.94,EN_Bottom,,0,0,0,,It's been downhill ever since
+Dialogue: 0,0:04:47.10,0:04:50.23,EN_Bottom,,0,0,0,,wishy-washy Dad took over\NMom's family business.
+Dialogue: 0,0:04:50.73,0:04:53.31,EN_Bottom,,0,0,0,,You guys may still have some hope but
+Dialogue: 0,0:04:53.48,0:05:00.35,EN_Bottom,,0,0,0,,the 330 year old Obinata Fireworks Company,\Ndescendants of pirates, will end this year.
+Dialogue: 0,0:05:02.44,0:05:06.98,EN_Bottom,,0,0,0,,Hey Kaoru, just leave it.
+Dialogue: 0,0:05:08.10,0:05:09.10,EN_Bottom,,0,0,0,,Oh, c'mon.
+Dialogue: 0,0:05:09.31,0:05:12.98,EN_Bottom,,0,0,0,,You and Keitaro both have to calm down.
+Dialogue: 0,0:05:13.10,0:05:14.56,EN_Bottom,,0,0,0,,Where did Keitaro go?
+Dialogue: 0,0:05:14.73,0:05:18.23,EN_Bottom,,0,0,0,,We'll never have a major road\Nif we give up now.
+Dialogue: 0,0:05:18.94,0:05:20.56,EN_Bottom,,0,0,0,,- Any lunch requests?\N- Soba noodles.
+Dialogue: 0,0:05:20.73,0:05:25.06,EN_Bottom,,0,0,0,,They're setting my parents up\Nwith new jobs.
+Dialogue: 0,0:05:26.23,0:05:28.48,EN_Bottom,,0,0,0,,Hey, what are you doing?
+Dialogue: 0,0:05:28.60,0:05:29.81,EN_Bottom,,0,0,0,,Watch out, sir.
+Dialogue: 0,0:05:32.23,0:05:34.23,EN_Bottom,,0,0,0,,What was that? What happened?
+Dialogue: 0,0:05:34.48,0:05:36.06,EN_Bottom,,0,0,0,,Are you okay, sir?
+Dialogue: 0,0:05:36.56,0:05:37.81,EN_Bottom,,0,0,0,,It came from above.
+Dialogue: 0,0:05:39.10,0:05:40.73,EN_Bottom,,0,0,0,,It's him again.
+Dialogue: 0,0:05:41.19,0:05:42.81,EN_Bottom,,0,0,0,,Not again...
+Dialogue: 0,0:05:42.98,0:05:44.81,EN_Bottom,,0,0,0,,Damn...
+Dialogue: 0,0:05:44.98,0:05:48.44,EN_Bottom,,0,0,0,,Keitaro! That's enough!
+Dialogue: 0,0:05:50.81,0:05:53.10,EN_Bottom,,0,0,0,,That hurt.
+Dialogue: 0,0:05:53.60,0:05:55.44,EN_Bottom,,0,0,0,,What's going on?
+Dialogue: 0,0:05:55.98,0:05:59.23,EN_Bottom,,0,0,0,,- That's enough, you brat!\N- Mr. Obinata...
+Dialogue: 0,0:05:59.56,0:06:01.48,EN_Bottom,,0,0,0,,You can all leave now.
+Dialogue: 0,0:06:02.10,0:06:03.98,EN_Bottom,,0,0,0,,- We should go.\N- Um, okay.
+Dialogue: 0,0:06:04.19,0:06:05.73,EN_Bottom,,0,0,0,,Why did you stop me?
+Dialogue: 0,0:06:05.85,0:06:08.23,EN_Bottom,,0,0,0,,- Let's go.\N- Time for lunch.
+Dialogue: 0,0:06:08.48,0:06:10.48,EN_Bottom,,0,0,0,,Let's go get soba noodles.
+Dialogue: 0,0:06:12.23,0:06:16.60,EN_Bottom,,0,0,0,,Shuhari, Mr. Obinata.\NYou're not setting off Shuhari?
+Dialogue: 0,0:06:18.48,0:06:20.56,EN_Bottom,,0,0,0,,Don't mention that name.
+Dialogue: 0,0:06:25.35,0:06:26.85,EN_Bottom,,0,0,0,,That kid, he once...
+Dialogue: 0,0:06:27.73,0:06:29.31,EN_Bottom,,0,0,0,,Shuhari is ready, isn't it?
+Dialogue: 0,0:06:36.73,0:06:39.35,EN_Bottom,,0,0,0,,We'll be waiting for\Nyour reply, Mr. Obinata.
+Dialogue: 0,0:06:39.48,0:06:42.56,EN_Bottom,,0,0,0,,Please hold on a bit...
+Dialogue: 0,0:06:42.73,0:06:46.48,EN_Bottom,,0,0,0,,After lunch,\Nwe need to prepare the Q&A for...
+Dialogue: 0,0:06:46.60,0:06:48.60,EN_Bottom,,0,0,0,,- You fool.\N- Mr. Obinata.
+Dialogue: 0,0:06:50.48,0:06:54.19,EN_Bottom,,0,0,0,,You know the design\NMom discovered, right?
+Dialogue: 0,0:06:56.73,0:06:58.60,EN_Bottom,,0,0,0,,Set it off, Mr. Obinata.
+Dialogue: 0,0:06:58.73,0:07:01.44,EN_Sign,,0,0,0,,"Obinata Fireworks\N- Creating a Cosmos"
+Dialogue: 0,0:06:58.73,0:07:03.06,EN_Bottom,,0,0,0,,Shuhari will fascinate the people\Nand this place will be saved.
+Dialogue: 0,0:07:03.23,0:07:04.06,EN_Bottom,,0,0,0,,At the next festival.
+Dialogue: 0,0:07:04.23,0:07:05.69,EN_Bottom,,0,0,0,,No more Firework Festival.
+Dialogue: 0,0:07:05.94,0:07:07.35,EN_Bottom,,0,0,0,,- No way.\N- It's true.
+Dialogue: 0,0:07:08.23,0:07:10.48,EN_Bottom,,0,0,0,,Please say something, Mr. Obinata.
+Dialogue: 0,0:07:17.35,0:07:18.81,EN_Bottom,,0,0,0,,Save water.
+Dialogue: 0,0:07:19.35,0:07:20.60,EN_Bottom,,0,0,0,,Mr. Obinata...
+Dialogue: 0,0:07:30.98,0:07:32.98,EN_Bottom,,0,0,0,,You idiot, are you okay?
+Dialogue: 0,0:07:35.48,0:07:38.81,EN_Bottom,,0,0,0,,{\i1}Wait, why do you have that?{\i0}
+Dialogue: 0,0:07:36.23,0:07:41.44,EN_Sign,,0,0,0,,{\i1}"Mr. Sentaro Obinata\NInterview Results"{\i0}
+Dialogue: 0,0:07:39.44,0:07:41.44,EN_Bottom,,0,0,0,,I was wondering when it's gonna come.
+Dialogue: 0,0:07:43.85,0:07:45.60,EN_Bottom,,0,0,0,,Just forget about the fireworks.
+Dialogue: 0,0:07:45.81,0:07:47.10,EN_Bottom,,0,0,0,,How can we?
+Dialogue: 0,0:07:47.35,0:07:50.23,EN_Bottom,,0,0,0,,You betrayer, damn you!
+Dialogue: 0,0:07:53.60,0:07:56.35,EN_Sign,,0,0,0,,{\i1}"Mr. Sentaro Obinata\NResult of First Interview"{\i0}
+Dialogue: 0,0:07:55.06,0:07:56.35,EN_Bottom,,0,0,0,,Not this part.
+Dialogue: 0,0:07:58.94,0:08:00.94,EN_Bottom,,0,0,0,,Stop! Don't eat it!
+Dialogue: 0,0:08:01.23,0:08:03.98,EN_Bottom,,0,0,0,,Dad's stupid but so are you guys.
+Dialogue: 0,0:08:04.19,0:08:07.06,EN_Bottom,,0,0,0,,We can still negotiate better terms.
+Dialogue: 0,0:08:07.98,0:08:08.60,EN_Bottom,,0,0,0,,Hey.
+Dialogue: 0,0:08:08.85,0:08:10.73,EN_Bottom,,0,0,0,,Disgusting.
+Dialogue: 0,0:08:13.85,0:08:14.60,EN_Bottom,,0,0,0,,Shame on you.
+Dialogue: 0,0:08:14.81,0:08:17.60,EN_Bottom,,0,0,0,,Shuhari is just an excuse to buy time.
+Dialogue: 0,0:08:19.23,0:08:22.94,EN_Bottom,,0,0,0,,Kaoru, if you're already 18,\Nget a license and help me out.
+Dialogue: 0,0:08:23.10,0:08:26.48,EN_Bottom,,0,0,0,,Stop fighting before you make\Nmatters worse.
+Dialogue: 0,0:08:26.60,0:08:28.23,EN_Bottom,,0,0,0,,Where's your pride, bro?
+Dialogue: 0,0:08:28.44,0:08:31.19,EN_Bottom,,0,0,0,,{\i1}Shut up, you helpless baby!{\i0}
+Dialogue: 0,0:08:36.60,0:08:39.60,EN_Bottom,,0,0,0,,{\i1}The factory workers\Ngradually drifted away.{\i0}
+Dialogue: 0,0:08:43.56,0:08:45.44,EN_Bottom,,0,0,0,,{\i1}Mr. Obinata left as well.{\i0}
+Dialogue: 0,0:08:46.31,0:08:49.60,EN_Bottom,,0,0,0,,{\i1}I left Niura City as soon as I graduated.{\i0}
+Dialogue: 0,0:08:57.35,0:09:02.10,EN_Bottom,,0,0,0,,{\i1}The tropical cyclone that\Nformed over the Philippine Sea is{\i0}
+Dialogue: 0,0:09:02.31,0:09:04.48,EN_Bottom,,0,0,0,,{\i1}moving north along the pressure trough{\i0}
+Dialogue: 0,0:09:04.69,0:09:11.10,EN_Bottom,,0,0,0,,{\i1}on the east side of Okinawa Prefecture\Nat the speed of 60 kilometers an hour.{\i0}
+Dialogue: 0,0:09:11.31,0:09:13.98,EN_Sign,,0,0,0,,{\i1}"Projection mapping\Nat Seiren Fest. on Sept. 13"{\i0}
+Dialogue: 0,0:09:12.23,0:09:18.44,EN_Bottom,,0,0,0,,{\i1}This tropical cyclone is expected to\Napproach the main island tomorrow evening.{\i0}
+Dialogue: 0,0:09:18.60,0:09:24.94,EN_Bottom,,0,0,0,,{\i1}As weather is expected to worsen,\Nplease pay attention to updates.{\i0}
+Dialogue: 0,0:09:31.98,0:09:33.19,EN_Bottom,,0,0,0,,- Good morning.\N- Good morning.
+Dialogue: 0,0:09:33.35,0:09:35.35,EN_Bottom,,0,0,0,,Presentation today again?
+Dialogue: 0,0:09:35.48,0:09:38.60,EN_Bottom,,0,0,0,,Hi everyone,\Ngood luck at the Seiren Festival.
+Dialogue: 0,0:09:39.35,0:09:44.31,EN_Bottom,,0,0,0,,Don't embarrass the Festival Committee\Nex-Chairperson, me.
+Dialogue: 0,0:09:44.48,0:09:46.44,EN_Bottom,,0,0,0,,I spent hours negotiating...
+Dialogue: 0,0:09:46.60,0:09:51.98,EN_Bottom,,0,0,0,,{\i1}Isn't Kaoru too adamant about\Ngetting grants and projects?{\i0}
+Dialogue: 0,0:09:52.48,0:09:54.44,EN_Bottom,,0,0,0,,She seems so desperate.
+Dialogue: 0,0:09:54.60,0:09:57.73,EN_Bottom,,0,0,0,,{\i1}Why does she always get her way?{\i0}
+Dialogue: 0,0:09:56.56,0:09:59.48,EN_Sign,,0,0,0,,{\i1}"Townscape Imagination\NThrough Projection Mapping"{\i0}
+Dialogue: 0,0:09:57.94,0:09:59.94,EN_Bottom,,0,0,0,,This collaboration is so lame.
+Dialogue: 0,0:10:00.10,0:10:03.44,EN_Bottom,,0,0,0,,How can she be so cocky\Nwith only 1000 followers?
+Dialogue: 0,0:10:03.60,0:10:05.48,EN_Bottom,,0,0,0,,I can hear you guys, let's go.
+Dialogue: 0,0:10:05.81,0:10:08.69,EN_Bottom,,0,0,0,,So, which local government?
+Dialogue: 0,0:10:09.35,0:10:10.60,EN_Bottom,,0,0,0,,Shibuya? Setagaya?
+Dialogue: 0,0:10:11.44,0:10:12.19,EN_Bottom,,0,0,0,,Hey.
+Dialogue: 0,0:10:12.35,0:10:14.98,EN_Bottom,,0,0,0,,Um, somewhere in Kanagawa Prefecture.
+Dialogue: 0,0:10:17.69,0:10:19.44,EN_Bottom,,0,0,0,,Hey, long time no see.
+Dialogue: 0,0:10:19.60,0:10:22.44,EN_Bottom,,0,0,0,,Niura City?
+Dialogue: 0,0:10:22.60,0:10:24.19,EN_Bottom,,0,0,0,,Yes, that's the one.
+Dialogue: 0,0:10:25.60,0:10:29.06,EN_Bottom,,0,0,0,,I always knew you were the sneaky type.
+Dialogue: 0,0:10:26.94,0:10:28.44,EN_Sign,,0,0,0,,"Niura City Promotion Dept."
+Dialogue: 0,0:10:29.23,0:10:30.44,EN_Bottom,,0,0,0,,Our city's in trouble.
+Dialogue: 0,0:10:30.60,0:10:31.94,EN_Bottom,,0,0,0,,Our?
+Dialogue: 0,0:10:32.48,0:10:34.31,EN_Bottom,,0,0,0,,With the Firework Festival gone...
+Dialogue: 0,0:10:34.48,0:10:38.98,EN_Bottom,,0,0,0,,You want to replace it\Nwith a projection mapping show?
+Dialogue: 0,0:10:38.19,0:10:42.48,EN_Sign,,0,0,0,,{\i1}"Kaoru Shikimori\NWeaving lights and images"{\i0}
+Dialogue: 0,0:10:40.10,0:10:42.48,EN_Bottom,,0,0,0,,{\i1}You look desperate for work.{\i0}
+Dialogue: 0,0:10:43.44,0:10:46.10,EN_Bottom,,0,0,0,,I can ask the city to host an event.
+Dialogue: 0,0:10:46.31,0:10:49.73,EN_Bottom,,0,0,0,,Your social media account\Nseems quite exaggerated.
+Dialogue: 0,0:10:49.98,0:10:52.19,EN_Bottom,,0,0,0,,Huh?
+Dialogue: 0,0:10:53.06,0:10:57.98,EN_Bottom,,0,0,0,,Kaoru, you've made it in Tokyo,\Nhelp me out for old times' sake.
+Dialogue: 0,0:11:01.23,0:11:04.23,EN_Bottom,,0,0,0,,The people of Niura know\Nwhat we've done.
+Dialogue: 0,0:11:05.69,0:11:10.35,EN_Bottom,,0,0,0,,It's all in the past and\Nit'll be for one day only.
+Dialogue: 0,0:11:12.31,0:11:14.06,EN_Bottom,,0,0,0,,I abandoned my hometown.
+Dialogue: 0,0:11:14.23,0:11:15.56,EN_Bottom,,0,0,0,,Wait, Kaoru!
+Dialogue: 0,0:11:15.73,0:11:18.48,EN_Bottom,,0,0,0,,Get out of my way,\Nyou brainwashed creeps!
+Dialogue: 0,0:11:35.19,0:11:36.73,EN_Bottom,,0,0,0,,Please, Kaoru.
+Dialogue: 0,0:11:41.69,0:11:47.69,EN_Bottom,,0,0,0,,Bad food, small spaces, expensive,\Ntoo many people walking...
+Dialogue: 0,0:11:47.85,0:11:49.56,EN_Bottom,,0,0,0,,Big city people are stupid.
+Dialogue: 0,0:11:49.81,0:11:54.10,EN_Bottom,,0,0,0,,Gimme a break. Where are we heading?
+Dialogue: 0,0:11:55.06,0:11:58.10,EN_Bottom,,0,0,0,,To the industry-academia\Ncollaboration event.
+Dialogue: 0,0:11:59.60,0:12:00.85,EN_Bottom,,0,0,0,,Being held tomorrow.
+Dialogue: 0,0:12:01.10,0:12:01.85,EN_Bottom,,0,0,0,,Tomorrow?
+Dialogue: 0,0:12:02.06,0:12:03.35,EN_Bottom,,0,0,0,,Yeah.
+Dialogue: 0,0:12:07.10,0:12:11.48,EN_Bottom,,0,0,0,,Administrative subrogation\Non the Obinata property.
+Dialogue: 0,0:12:11.60,0:12:15.81,EN_Bottom,,0,0,0,,Administrative subrogation?\NWhat's that?
+Dialogue: 0,0:12:15.98,0:12:16.94,EN_Bottom,,0,0,0,,Next page.
+Dialogue: 0,0:12:17.94,0:12:21.23,EN_Bottom,,0,0,0,,Land Expropriation Act? What's that?
+Dialogue: 0,0:12:21.44,0:12:24.98,EN_Bottom,,0,0,0,,In simple terms,\Nthe house will be demolished tomorrow.
+Dialogue: 0,0:12:25.10,0:12:26.48,EN_Bottom,,0,0,0,,Wait, what?
+Dialogue: 0,0:12:26.81,0:12:29.85,EN_Bottom,,0,0,0,,It was so tough after Dad disappeared.
+Dialogue: 0,0:12:30.10,0:12:34.56,EN_Bottom,,0,0,0,,I left the house three years ago,\Nnow it's only Keitaro.
+Dialogue: 0,0:12:34.73,0:12:38.23,EN_Bottom,,0,0,0,,Since then,\NKeitaro has never left the house.
+Dialogue: 0,0:12:38.44,0:12:43.06,EN_Bottom,,0,0,0,,No one comes by anymore.\NBoth our parents are so cold.
+Dialogue: 0,0:12:43.98,0:12:45.69,EN_Bottom,,0,0,0,,Are you in touch?
+Dialogue: 0,0:12:46.73,0:12:47.60,EN_Bottom,,0,0,0,,Of course not.
+Dialogue: 0,0:12:48.10,0:12:53.73,EN_Bottom,,0,0,0,,Violation of Explosives Control Law,\NBuilding Standards Act, Landscape Act...
+Dialogue: 0,0:12:53.94,0:12:55.98,EN_Bottom,,0,0,0,,tax delinquency, et cetera.
+Dialogue: 0,0:12:56.35,0:12:57.48,EN_Bottom,,0,0,0,,After all, it's a lease...
+Dialogue: 0,0:12:57.69,0:13:00.23,EN_Bottom,,0,0,0,,I don't wanna hear about those things.
+Dialogue: 0,0:13:00.48,0:13:03.06,EN_Bottom,,0,0,0,,I have a feeling\NKeitaro won't leave quietly.
+Dialogue: 0,0:13:03.23,0:13:08.73,EN_Bottom,,0,0,0,,50 people are coming to evict him.\NHe doesn't stand a chance.
+Dialogue: 0,0:13:10.60,0:13:12.85,EN_Bottom,,0,0,0,,You sound like a city official.
+Dialogue: 0,0:13:12.98,0:13:14.60,EN_Bottom,,0,0,0,,I am one.
+Dialogue: 0,0:13:15.31,0:13:17.85,EN_Bottom,,0,0,0,,The pirates lose again.
+Dialogue: 0,0:13:18.73,0:13:20.60,EN_Bottom,,0,0,0,,There's no time for an event...
+Dialogue: 0,0:13:21.48,0:13:24.35,EN_Bottom,,0,0,0,,Wait, the event is that?
+Dialogue: 0,0:13:24.48,0:13:26.48,EN_Bottom,,0,0,0,,Yes, the eviction.
+Dialogue: 0,0:13:26.60,0:13:31.10,EN_Bottom,,0,0,0,,That's just great.\NLike it's none of your business.
+Dialogue: 0,0:13:31.23,0:13:33.81,EN_Bottom,,0,0,0,,We have to end it ourselves.
+Dialogue: 0,0:13:36.98,0:13:40.48,EN_Bottom,,0,0,0,,I just want it all to end.
+Dialogue: 0,0:13:44.98,0:13:46.35,EN_Bottom,,0,0,0,,Betrayer.
+Dialogue: 0,0:13:48.73,0:13:53.35,EN_Sign,,0,0,0,,A NEW DAWN
+Dialogue: 0,0:14:01.48,0:14:03.73,EN_Bottom,,0,0,0,,{\i1}I'm really set on this project.{\i0}
+Dialogue: 0,0:14:04.48,0:14:07.94,EN_Bottom,,0,0,0,,{\i1}We were able to move on\Nbecause we let go.{\i0}
+Dialogue: 0,0:14:09.98,0:14:15.23,EN_Bottom,,0,0,0,,{\i1}I read your article.\NLet's team up for your next project.{\i0}
+Dialogue: 0,0:14:16.60,0:14:19.73,EN_Bottom,,0,0,0,,{\i1}I'm actually a rising star\Nat the city hall.{\i0}
+Dialogue: 0,0:14:22.23,0:14:25.98,EN_Bottom,,0,0,0,,{\i1}Pretty good for a disrespected\NAjiro Town native, right?{\i0}
+Dialogue: 0,0:14:27.48,0:14:30.60,EN_Bottom,,0,0,0,,{\i1}Make Keitaro leave the house\Nby tomorrow.{\i0}
+Dialogue: 0,0:14:31.60,0:14:34.48,EN_Bottom,,0,0,0,,{\i1}He doesn't listen to a word I say.{\i0}
+Dialogue: 0,0:14:35.10,0:14:38.48,EN_Bottom,,0,0,0,,{\i1}So that's why you brought me here.{\i0}
+Dialogue: 0,0:14:38.94,0:14:40.69,EN_Sign,,0,0,0,,{\i1}"Road Extension Work Underway"{\i0}
+Dialogue: 0,0:14:39.48,0:14:40.69,EN_Bottom,,0,0,0,,{\i1}I can't make any promises.{\i0}
+Dialogue: 0,0:14:41.98,0:14:45.48,EN_Bottom,,0,0,0,,{\i1}You're no longer attached\Nto the house, right?{\i0}
+Dialogue: 0,0:14:46.73,0:14:48.98,EN_Bottom,,0,0,0,,{\i1}Don't pretend you care.{\i0}
+Dialogue: 0,0:14:56.44,0:14:57.73,EN_Bottom,,0,0,0,,What was that sound?
+Dialogue: 0,0:15:19.60,0:15:22.10,EN_Sign,,0,0,0,,{\i1}"Administrative Subrogation Order"{\i0}
+Dialogue: 0,0:15:35.81,0:15:36.94,EN_Bottom,,0,0,0,,What a mess.
+Dialogue: 0,0:15:38.73,0:15:42.48,EN_Bottom,,0,0,0,,I have to go to the city hall,\Nwill be back tonight.
+Dialogue: 0,0:15:42.69,0:15:44.73,EN_Bottom,,0,0,0,,Really? So flaky.
+Dialogue: 0,0:15:48.48,0:15:49.10,EN_Bottom,,0,0,0,,What?
+Dialogue: 0,0:15:49.31,0:15:54.56,EN_Bottom,,0,0,0,,The project I mentioned earlier,\Nit's not a joke.
+Dialogue: 0,0:15:54.94,0:15:55.98,EN_Bottom,,0,0,0,,Let's talk later.
+Dialogue: 0,0:15:56.10,0:15:57.60,EN_Bottom,,0,0,0,,Roger.
+Dialogue: 0,0:15:59.94,0:16:01.69,EN_Bottom,,0,0,0,,It's so hot.
+Dialogue: 0,0:16:01.85,0:16:05.48,EN_Bottom,,0,0,0,,{\i1}Maximum atmospheric pressure is 1015 hPa.{\i0}
+Dialogue: 0,0:16:05.60,0:16:10.60,EN_Bottom,,0,0,0,,{\i1}With high seawater temperatures,\Nthe situation requires caution.{\i0}
+Dialogue: 0,0:16:11.31,0:16:13.44,EN_Bottom,,0,0,0,,- Water curtain, on.\N- What's going on?
+Dialogue: 0,0:16:13.60,0:16:16.85,EN_Bottom,,0,0,0,,{\i1}Activating driving power supply.{\i0}
+Dialogue: 0,0:16:18.10,0:16:20.94,EN_Bottom,,0,0,0,,{\i1}All systems are ready.\NStarting countdown.{\i0}
+Dialogue: 0,0:16:21.10,0:16:22.98,EN_Bottom,,0,0,0,,{\i1}Eight, seven, six...{\i0}
+Dialogue: 0,0:16:23.19,0:16:24.69,EN_Bottom,,0,0,0,,{\i1}Main engine, ignition.{\i0}
+Dialogue: 0,0:16:24.85,0:16:28.35,EN_Bottom,,0,0,0,,{\i1}Igniting test salute fireworks\N"Homegrown."{\i0}
+Dialogue: 0,0:16:35.69,0:16:41.56,EN_Bottom,,0,0,0,,{\i1}"Homegrowns" are heading south-southwestward\Ntowards Sagami Bay.{\i0}
+Dialogue: 0,0:17:10.73,0:17:11.73,EN_Bottom,,0,0,0,,Oh gosh...
+Dialogue: 0,0:17:12.19,0:17:14.85,EN_Bottom,,0,0,0,,This has gotta be Chicchi's idea.
+Dialogue: 0,0:17:15.44,0:17:17.44,EN_Bottom,,0,0,0,,How dare he bring Kaoru back.
+Dialogue: 0,0:17:49.10,0:17:52.10,EN_Bottom,,0,0,0,,Bingo! That size must be a prototype.
+Dialogue: 0,0:17:52.23,0:17:54.69,EN_Sign,,0,0,0,,{\i1}"Fireworks Encyclopedia"{\i0}
+Dialogue: 0,0:17:52.60,0:17:54.69,EN_Bottom,,0,0,0,,{\i1}Where do you think he hid it?{\i0}
+Dialogue: 0,0:17:54.94,0:17:58.06,EN_Bottom,,0,0,0,,The air raid shelter, I win.
+Dialogue: 0,0:17:58.23,0:17:59.60,EN_Bottom,,0,0,0,,{\i1}He's gonna do it.{\i0}
+Dialogue: 0,0:17:59.81,0:18:03.56,EN_Bottom,,0,0,0,,If he's really gonna set it off,\Nhe wouldn't hide it.
+Dialogue: 0,0:18:03.94,0:18:05.10,EN_Bottom,,0,0,0,,What do you mean?
+Dialogue: 0,0:18:06.10,0:18:07.48,EN_Bottom,,0,0,0,,Of course he's gonna set it off.
+Dialogue: 0,0:18:07.60,0:18:10.94,EN_Bottom,,0,0,0,,In any case,\Nwe were able to confirm it exists.
+Dialogue: 0,0:18:11.10,0:18:11.94,EN_Bottom,,0,0,0,,Shh!
+Dialogue: 0,0:18:15.85,0:18:17.31,EN_Bottom,,0,0,0,,Hey. It's freezing.
+Dialogue: 0,0:18:17.48,0:18:18.85,EN_Bottom,,0,0,0,,Hi there, city official.
+Dialogue: 0,0:18:19.06,0:18:20.10,EN_Bottom,,0,0,0,,Shut up.
+Dialogue: 0,0:18:22.35,0:18:26.69,EN_Sign,,0,0,0,,"Solar Panels\Nfor the Future of Niura City"
+Dialogue: 0,0:18:22.35,0:18:26.69,EN_Bottom,,0,0,0,,Look, this is hilarious.\NThey're looking for a candidate site.
+Dialogue: 0,0:18:27.23,0:18:31.94,EN_Bottom,,0,0,0,,We already know,\Nbut there's no such land.
+Dialogue: 0,0:18:33.44,0:18:36.35,EN_Bottom,,0,0,0,,The city doesn't think so.
+Dialogue: 0,0:18:36.60,0:18:38.56,EN_Bottom,,0,0,0,,We need to do something about it.
+Dialogue: 0,0:18:38.73,0:18:41.35,EN_Bottom,,0,0,0,,Huh? Did you say something?
+Dialogue: 0,0:19:14.06,0:19:17.73,EN_Bottom,,0,0,0,,Run-down in only four years\Nand will be gone tomorrow.
+Dialogue: 0,0:19:17.85,0:19:21.23,EN_Bottom,,0,0,0,,50 people are gonna\Ncome crashing in, right?
+Dialogue: 0,0:19:39.73,0:19:42.19,EN_Bottom,,0,0,0,,The sea's become so far.
+Dialogue: 0,0:19:42.81,0:19:45.10,EN_Bottom,,0,0,0,,They filled the whole inlet.
+Dialogue: 0,0:19:45.48,0:19:48.73,EN_Bottom,,0,0,0,,I heard your parents worked on it.
+Dialogue: 0,0:19:49.98,0:19:51.98,EN_Bottom,,0,0,0,,I'm not ready to leave yet.
+Dialogue: 0,0:19:52.10,0:19:54.06,EN_Bottom,,0,0,0,,It's all over.
+Dialogue: 0,0:19:54.73,0:19:57.35,EN_Bottom,,0,0,0,,I completed it, my Shuhari.
+Dialogue: 0,0:19:57.94,0:20:01.48,EN_Bottom,,0,0,0,,I knew you were up to something.
+Dialogue: 0,0:20:01.69,0:20:02.98,EN_Bottom,,0,0,0,,Does Chicchi know?
+Dialogue: 0,0:20:04.73,0:20:05.94,EN_Bottom,,0,0,0,,No.
+Dialogue: 0,0:20:06.10,0:20:07.31,EN_Bottom,,0,0,0,,Poor guy.
+Dialogue: 0,0:20:07.98,0:20:13.35,EN_Bottom,,0,0,0,,Mr. Obinata's prototype was\Nthe only Shuhari that existed after all.
+Dialogue: 0,0:20:13.69,0:20:16.06,EN_Bottom,,0,0,0,,And even that wasn't set off so
+Dialogue: 0,0:20:16.23,0:20:18.23,EN_Bottom,,0,0,0,,Shuhari became unknown.
+Dialogue: 0,0:20:18.44,0:20:22.85,EN_Bottom,,0,0,0,,Everything'll be fine\Nif my Shuhari goes up.
+Dialogue: 0,0:20:23.06,0:20:27.44,EN_Bottom,,0,0,0,,It won't make a difference.\NNothing's the same as four years ago.
+Dialogue: 0,0:20:29.44,0:20:32.60,EN_Bottom,,0,0,0,,All has changed and time is ticking.
+Dialogue: 0,0:20:32.73,0:20:34.81,EN_Bottom,,0,0,0,,If you won't help me,\Nleave me alone.
+Dialogue: 0,0:20:34.98,0:20:37.06,EN_Bottom,,0,0,0,,This place isn't just special to you.
+Dialogue: 0,0:20:37.23,0:20:40.23,EN_Bottom,,0,0,0,,Liar. Then why did you go to Tokyo?
+Dialogue: 0,0:20:40.35,0:20:41.73,EN_Bottom,,0,0,0,,How could I stay?
+Dialogue: 0,0:20:41.94,0:20:42.81,EN_Bottom,,0,0,0,,Hey...
+Dialogue: 0,0:20:43.73,0:20:46.06,EN_Bottom,,0,0,0,,Get down, you'll fall.
+Dialogue: 0,0:20:47.10,0:20:50.10,EN_Bottom,,0,0,0,,Why doesn't anyone take responsibility?
+Dialogue: 0,0:20:50.73,0:20:52.60,EN_Bottom,,0,0,0,,Ajiro Town isn't dead yet.
+Dialogue: 0,0:20:52.85,0:20:56.19,EN_Bottom,,0,0,0,,If this place goes,\Nwe have nowhere to return to.
+Dialogue: 0,0:20:59.10,0:21:03.60,EN_Bottom,,0,0,0,,It's already all over, Keitaro.
+Dialogue: 0,0:21:08.06,0:21:10.10,EN_Bottom,,0,0,0,,Please, just stop!
+Dialogue: 0,0:21:14.19,0:21:18.19,EN_Bottom,,0,0,0,,There are better ways\Nthan setting off Shuhari.
+Dialogue: 0,0:21:18.81,0:21:20.94,EN_Bottom,,0,0,0,,- Ajiro will soon...\N- Disappear.
+Dialogue: 0,0:21:21.10,0:21:25.35,EN_Bottom,,0,0,0,,No one won't care if\Nthere are no more fireworks.
+Dialogue: 0,0:21:25.60,0:21:30.10,EN_Bottom,,0,0,0,,It's something that comes way after\Nessential daily matters.
+Dialogue: 0,0:21:30.23,0:21:32.85,EN_Bottom,,0,0,0,,Let's stop being a nuisance to society.
+Dialogue: 0,0:21:33.06,0:21:37.35,EN_Bottom,,0,0,0,,No. Dad was just scared\Nto see the world change.
+Dialogue: 0,0:21:37.98,0:21:43.48,EN_Bottom,,0,0,0,,He ran off because he realized that\None firework can change the world.
+Dialogue: 0,0:21:43.98,0:21:44.98,EN_Bottom,,0,0,0,,What?
+Dialogue: 0,0:21:46.10,0:21:48.10,EN_Bottom,,0,0,0,,I'm gonna die!
+Dialogue: 0,0:21:52.85,0:21:56.10,EN_Bottom,,0,0,0,,I shouldn't have come.
+Dialogue: 0,0:21:56.56,0:21:59.10,EN_Bottom,,0,0,0,,I wanna go back to Tokyo, now.
+Dialogue: 0,0:22:01.85,0:22:03.73,EN_Bottom,,0,0,0,,I'll apologize in advance.
+Dialogue: 0,0:22:04.10,0:22:05.48,EN_Bottom,,0,0,0,,- Tomorrow at sundown...\N- No!
+Dialogue: 0,0:22:05.69,0:22:07.19,EN_Bottom,,0,0,0,,Impossible!
+Dialogue: 0,0:22:09.56,0:22:11.23,EN_Bottom,,0,0,0,,Ex-Firework Festival day.
+Dialogue: 0,0:22:11.35,0:22:14.48,EN_Bottom,,0,0,0,,But the city officials\Nare coming tomorrow.
+Dialogue: 0,0:22:14.69,0:22:15.85,EN_Bottom,,0,0,0,,No time to apply.
+Dialogue: 0,0:22:16.06,0:22:18.10,EN_Bottom,,0,0,0,,I'm not asking you to help.
+Dialogue: 0,0:22:26.14,0:22:27.60,EN_Bottom,,0,0,0,,About tomorrow's eviction...
+Dialogue: 0,0:22:27.81,0:22:32.85,EN_Bottom,,0,0,0,,53 staff in total, including\Ncleaning service and fire fighters.
+Dialogue: 0,0:22:33.31,0:22:38.48,EN_Bottom,,0,0,0,,This is a long-standing issue.\NYour attendance is requested.
+Dialogue: 0,0:22:38.60,0:22:43.35,EN_Bottom,,0,0,0,,Is the fire department informed, Obinata?
+Dialogue: 0,0:22:43.56,0:22:45.60,EN_Bottom,,0,0,0,,- Yes, sir.\N- Okay then, that's all.
+Dialogue: 0,0:22:45.73,0:22:48.60,EN_Bottom,,0,0,0,,Get it together, Obinata.
+Dialogue: 0,0:22:49.60,0:22:51.31,EN_Bottom,,0,0,0,,Hunting down remnants isn't easy.
+Dialogue: 0,0:23:04.60,0:23:07.81,EN_Sign,,0,0,0,,{\i1}"Act 2 Blue Straggler - Aug. 30, 6:19 p.m."{\i0}
+Dialogue: 0,0:23:28.98,0:23:32.85,EN_Bottom,,0,0,0,,{\i1}Those are your dad's old drawings, right?{\i0}
+Dialogue: 0,0:23:36.94,0:23:39.35,EN_Bottom,,0,0,0,,{\i1}Dad didn't teach me anything.{\i0}
+Dialogue: 0,0:23:40.60,0:23:43.56,EN_Bottom,,0,0,0,,{\i1}Do you know what Fraunhofer lines are?{\i0}
+Dialogue: 0,0:23:46.35,0:23:50.10,EN_Bottom,,0,0,0,,{\i1}Dark features in a rainbow\Nthat's unseeable.{\i0}
+Dialogue: 0,0:23:52.69,0:23:56.10,EN_Bottom,,0,0,0,,{\i1}So it's not that he\Ndidn't teach you anything.{\i0}
+Dialogue: 0,0:23:56.60,0:23:59.23,EN_Bottom,,0,0,0,,{\i1}Are you saying\Nthere are things I can't see?{\i0}
+Dialogue: 0,0:23:59.69,0:24:01.73,EN_Bottom,,0,0,0,,{\i1}Not exactly.{\i0}
+Dialogue: 0,0:24:02.73,0:24:04.85,EN_Bottom,,0,0,0,,{\i1}You're on Dad's side, aren't you?{\i0}
+Dialogue: 0,0:24:05.73,0:24:09.06,EN_Bottom,,0,0,0,,{\i1}You're gonna use this old launcher?{\i0}
+Dialogue: 0,0:24:09.44,0:24:10.44,EN_Bottom,,0,0,0,,{\i1}Hell no.{\i0}
+Dialogue: 0,0:24:12.98,0:24:15.69,EN_Bottom,,0,0,0,,{\i1}I'm gonna use this, don't worry.{\i0}
+Dialogue: 0,0:24:17.23,0:24:20.98,EN_Bottom,,0,0,0,,{\i1}The only gunpowder left here\Nare all related to Shuhari.{\i0}
+Dialogue: 0,0:24:22.85,0:24:26.73,EN_Bottom,,0,0,0,,{\i1}Anything of value has been\Ntaken to pay off debt.{\i0}
+Dialogue: 0,0:24:31.10,0:24:33.56,EN_Bottom,,0,0,0,,{\i1}The only clue we have is...{\i0}
+Dialogue: 0,0:24:34.94,0:24:39.94,EN_Bottom,,0,0,0,,{\i1}The Hertzsprung-Russell diagram,\Nblue stragglers in the cosmos.{\i0}
+Dialogue: 0,0:24:40.81,0:24:43.19,EN_Sign,,0,0,0,,{\i1}"Hanarokusho\NParis Green"{\i0}
+Dialogue: 0,0:24:40.81,0:24:43.19,EN_Bottom,,0,0,0,,{\i1}This is the Shuhari that I arrived at.{\i0}
+Dialogue: 0,0:24:43.35,0:24:48.06,EN_Bottom,,0,0,0,,{\i1}Hanaroku!\NI can't believe Paris green still exists.{\i0}
+Dialogue: 0,0:24:48.98,0:24:51.98,EN_Bottom,,0,0,0,,{\i1}No firework companies would use this now.{\i0}
+Dialogue: 0,0:24:52.73,0:24:53.69,EN_Bottom,,0,0,0,,{\i1}Only Dad would.{\i0}
+Dialogue: 0,0:24:57.98,0:25:00.85,EN_Bottom,,0,0,0,,{\i1}Hey, Keitaro...{\i0}
+Dialogue: 0,0:25:01.60,0:25:05.98,EN_Bottom,,0,0,0,,{\i1}How much do you know about Shuhari?{\i0}
+Dialogue: 0,0:25:12.23,0:25:14.48,EN_Bottom,,0,0,0,,You sound like you know.
+Dialogue: 0,0:25:15.31,0:25:18.85,EN_Bottom,,0,0,0,,Did Dad tell you something about Shuhari?
+Dialogue: 0,0:26:17.98,0:26:19.19,EN_Bottom,,0,0,0,,Mr. Obinata...
+Dialogue: 0,0:26:19.73,0:26:22.98,EN_Bottom,,0,0,0,,You really like to swim,\Ndon't you, Kaoru?
+Dialogue: 0,0:26:23.56,0:26:27.69,EN_Bottom,,0,0,0,,I thought it'd be my last chance\Nbefore the inlet's filled.
+Dialogue: 0,0:26:27.85,0:26:32.31,EN_Bottom,,0,0,0,,You got licensed for manufacturing\Nand handling, didn't you?
+Dialogue: 0,0:26:32.81,0:26:34.23,EN_Bottom,,0,0,0,,I got a call from the association.
+Dialogue: 0,0:26:34.44,0:26:37.98,EN_Bottom,,0,0,0,,I'm not into such\Nlow-tech entertainment.
+Dialogue: 0,0:26:39.94,0:26:43.23,EN_Bottom,,0,0,0,,Let me work at Obinata too.\NI can help make Shuhari...
+Dialogue: 0,0:26:43.44,0:26:47.23,EN_Bottom,,0,0,0,,Once, in a past war,\Nthe pirates that were losing
+Dialogue: 0,0:26:47.48,0:26:50.94,EN_Bottom,,0,0,0,,drove their enemy away\Nwith a single "noroshi."
+Dialogue: 0,0:26:51.10,0:26:52.44,EN_Bottom,,0,0,0,,Noroshi?
+Dialogue: 0,0:26:52.60,0:26:54.10,EN_Bottom,,0,0,0,,Firework.
+Dialogue: 0,0:26:54.69,0:26:59.19,EN_Bottom,,0,0,0,,It cut out the cosmos with\Nonly its sound and colors.
+Dialogue: 0,0:26:59.98,0:27:01.60,EN_Bottom,,0,0,0,,Shuhari?
+Dialogue: 0,0:27:02.69,0:27:07.06,EN_Bottom,,0,0,0,,Pirates saved by entertainment...\NNice fairytale.
+Dialogue: 0,0:27:07.35,0:27:09.73,EN_Bottom,,0,0,0,,But the pirates lost, right?
+Dialogue: 0,0:27:09.98,0:27:12.48,EN_Bottom,,0,0,0,,They survived, that's why you exist.
+Dialogue: 0,0:27:12.98,0:27:17.73,EN_Bottom,,0,0,0,,And built an industry that's lasted\N500 years, no easy feat for you.
+Dialogue: 0,0:27:17.85,0:27:19.60,EN_Bottom,,0,0,0,,For you too.
+Dialogue: 0,0:27:21.73,0:27:23.73,EN_Bottom,,0,0,0,,Can we make it happen too?
+Dialogue: 0,0:27:24.98,0:27:26.35,EN_Bottom,,0,0,0,,A miracle.
+Dialogue: 0,0:27:27.48,0:27:32.35,EN_Bottom,,0,0,0,,Leave the fireworks to me while\Nthe forest and the sea exists.
+Dialogue: 0,0:27:32.98,0:27:37.56,EN_Bottom,,0,0,0,,If you want to do fireworks,\Ndo it somewhere spacious than here.
+Dialogue: 0,0:27:37.73,0:27:40.73,EN_Bottom,,0,0,0,,Do it where God can't see it.
+Dialogue: 0,0:27:41.10,0:27:45.60,EN_Bottom,,0,0,0,,Does God exist only here?
+Dialogue: 0,0:27:46.73,0:27:51.31,EN_Bottom,,0,0,0,,Ask my dead wife, I'm just a guy\Nwho married into her family.
+Dialogue: 0,0:27:52.81,0:27:54.19,EN_Bottom,,0,0,0,,You're lying.
+Dialogue: 0,0:27:55.60,0:27:58.81,EN_Bottom,,0,0,0,,You're making Shuhari, aren't you?
+Dialogue: 0,0:27:59.56,0:28:01.48,EN_Bottom,,0,0,0,,There's no such firework called Shuhari.
+Dialogue: 0,0:28:01.85,0:28:04.48,EN_Bottom,,0,0,0,,Then what was all that about the pirates?
+Dialogue: 0,0:28:05.73,0:28:08.23,EN_Bottom,,0,0,0,,Think for yourself for a change.
+Dialogue: 0,0:28:11.31,0:28:13.23,EN_Bottom,,0,0,0,,This cigarette tastes bad.
+Dialogue: 0,0:28:15.85,0:28:16.98,EN_Bottom,,0,0,0,,Hey, Kaoru.
+Dialogue: 0,0:28:19.69,0:28:23.73,EN_Bottom,,0,0,0,,Bring these flowers to\Nmy wife's altar, will you?
+Dialogue: 0,0:28:34.31,0:28:37.85,EN_Bottom,,0,0,0,,{\i1}The tropical cyclone\Nnow located around Kochi is{\i0}
+Dialogue: 0,0:28:38.06,0:28:42.23,EN_Bottom,,0,0,0,,{\i1}expected to turn into a typhoon and{\i0}
+Dialogue: 0,0:28:42.44,0:28:48.23,EN_Bottom,,0,0,0,,{\i1}reach the Niura Peninsula\Nsometime tomorrow evening or night.{\i0}
+Dialogue: 0,0:28:50.73,0:28:52.06,EN_Bottom,,0,0,0,,What?
+Dialogue: 0,0:28:52.56,0:28:54.98,EN_Bottom,,0,0,0,,These four years in Tokyo...
+Dialogue: 0,0:28:55.19,0:28:57.98,EN_Bottom,,0,0,0,,my future's been a blur\Nunder all the pressure.
+Dialogue: 0,0:28:59.35,0:29:00.35,EN_Bottom,,0,0,0,,Huh?
+Dialogue: 0,0:29:01.10,0:29:03.94,EN_Bottom,,0,0,0,,A firework set off by desperate pirates
+Dialogue: 0,0:29:04.10,0:29:07.73,EN_Bottom,,0,0,0,,left a 500-year legacy and this house.
+Dialogue: 0,0:29:07.94,0:29:11.56,EN_Bottom,,0,0,0,,I'm glad I still have a place\Nto return to.
+Dialogue: 0,0:29:12.35,0:29:13.56,EN_Bottom,,0,0,0,,Let's set it off.
+Dialogue: 0,0:29:14.06,0:29:16.10,EN_Bottom,,0,0,0,,Your firework.
+Dialogue: 0,0:29:20.69,0:29:22.60,EN_Bottom,,0,0,0,,Gotta get dinner ready.
+Dialogue: 0,0:29:29.85,0:29:31.73,EN_Bottom,,0,0,0,,Oh, Chicchi.
+Dialogue: 0,0:29:32.19,0:29:33.06,EN_Bottom,,0,0,0,,Hey.
+Dialogue: 0,0:29:33.85,0:29:37.19,EN_Bottom,,0,0,0,,How did it go with Keitaro?
+Dialogue: 0,0:29:37.35,0:29:40.31,EN_Bottom,,0,0,0,,Well, um...
+Dialogue: 0,0:29:40.98,0:29:44.60,EN_Bottom,,0,0,0,,I think he's almost ready to leave.
+Dialogue: 0,0:29:49.10,0:29:50.98,EN_Bottom,,0,0,0,,Thanks, Kaoru.
+Dialogue: 0,0:29:51.35,0:29:55.85,EN_Bottom,,0,0,0,,Let's take revenge for\Nthis house with our event.
+Dialogue: 0,0:29:55.98,0:30:02.06,EN_Bottom,,0,0,0,,We can wow them with your projection\Nmapping and my planning skills.
+Dialogue: 0,0:30:02.23,0:30:05.60,EN_Bottom,,0,0,0,,Thanks for helping, Kaoru.\NLet's talk about tomorrow.
+Dialogue: 0,0:30:05.81,0:30:09.56,EN_Bottom,,0,0,0,,You should go home and\Nget some rest, Chicchi.
+Dialogue: 0,0:30:09.73,0:30:12.10,EN_Bottom,,0,0,0,,- We can manage ourselves.\N- Impossible.
+Dialogue: 0,0:30:12.23,0:30:14.94,EN_Bottom,,0,0,0,,Kaoru, help me make dinner.
+Dialogue: 0,0:30:16.10,0:30:17.35,EN_Bottom,,0,0,0,,Oh, you're here, Chicchi.
+Dialogue: 0,0:30:17.56,0:30:18.60,EN_Bottom,,0,0,0,,Yeah. Thanks.
+Dialogue: 0,0:30:22.35,0:30:24.23,EN_Bottom,,0,0,0,,What's that blue tarp?
+Dialogue: 0,0:30:30.35,0:30:32.48,EN_Bottom,,0,0,0,,- Don't tell him.\N- I have to.
+Dialogue: 0,0:30:35.73,0:30:36.48,EN_Bottom,,0,0,0,,What's this?
+Dialogue: 0,0:30:36.69,0:30:39.56,EN_Bottom,,0,0,0,,A scandal that took me\Nfour years to expose.
+Dialogue: 0,0:30:36.69,0:30:41.69,EN_Sign,,0,0,0,,{\i1}"Niura City Mayor's deep ties\Nwith contractors"{\i0}
+Dialogue: 0,0:30:39.73,0:30:42.81,EN_Bottom,,0,0,0,,The city council begins\Nthe day after tomorrow.
+Dialogue: 0,0:30:42.98,0:30:45.48,EN_Bottom,,0,0,0,,I'm gonna make the manager freak out.
+Dialogue: 0,0:30:45.60,0:30:47.81,EN_Bottom,,0,0,0,,I was actually busy these four years.
+Dialogue: 0,0:30:47.98,0:30:50.98,EN_Bottom,,0,0,0,,Is this smear campaign\Nof any worth now?
+Dialogue: 0,0:30:51.19,0:30:55.10,EN_Bottom,,0,0,0,,Depends on how you use it.\NHave a bit of faith in me.
+Dialogue: 0,0:30:57.73,0:30:59.69,EN_Bottom,,0,0,0,,- Chicchi.\N- What?
+Dialogue: 0,0:31:01.23,0:31:03.35,EN_Bottom,,0,0,0,,- You eating?\N- Yeah.
+Dialogue: 0,0:31:03.56,0:31:05.31,EN_Bottom,,0,0,0,,We're having your favorite.
+Dialogue: 0,0:31:05.85,0:31:07.48,EN_Bottom,,0,0,0,,Let's have a strategy meeting.
+Dialogue: 0,0:31:08.31,0:31:09.73,EN_Bottom,,0,0,0,,It's our last supper.
+Dialogue: 0,0:31:14.35,0:31:18.06,EN_Bottom,,0,0,0,,Whatever's left inside\Nwill be thrown away.
+Dialogue: 0,0:31:18.60,0:31:20.94,EN_Bottom,,0,0,0,,Take out what's important, okay?
+Dialogue: 0,0:31:21.35,0:31:22.60,EN_Bottom,,0,0,0,,Oops.
+Dialogue: 0,0:31:23.44,0:31:24.94,EN_Bottom,,0,0,0,,Egg and Romanesco curry.
+Dialogue: 0,0:31:25.10,0:31:25.94,EN_Bottom,,0,0,0,,The Obinata house.
+Dialogue: 0,0:31:26.10,0:31:27.44,EN_Bottom,,0,0,0,,Vegetable and seafood soup.
+Dialogue: 0,0:31:27.60,0:31:28.35,EN_Bottom,,0,0,0,,Barricade.
+Dialogue: 0,0:31:28.60,0:31:30.48,EN_Bottom,,0,0,0,,Laurel tea and home-brewed liquor.
+Dialogue: 0,0:31:30.69,0:31:32.19,EN_Bottom,,0,0,0,,How nostalgic.
+Dialogue: 0,0:31:32.35,0:31:33.48,EN_Bottom,,0,0,0,,Walkie-talkies.
+Dialogue: 0,0:31:33.98,0:31:36.73,EN_Bottom,,0,0,0,,50 city officials and solar panels.
+Dialogue: 0,0:31:36.94,0:31:39.81,EN_Bottom,,0,0,0,,Gunpowder shed,\Nthe house to the north of it.
+Dialogue: 0,0:31:39.98,0:31:42.23,EN_Bottom,,0,0,0,,This is so elaborate.
+Dialogue: 0,0:31:42.35,0:31:47.60,EN_Bottom,,0,0,0,,Cooperating with officials\Nmakes cleanup easier.
+Dialogue: 0,0:31:47.85,0:31:50.73,EN_Bottom,,0,0,0,,Do we need walkie-talkies?\NI'm having a drink.
+Dialogue: 0,0:31:50.85,0:31:53.10,EN_Bottom,,0,0,0,,So the officials arrive...
+Dialogue: 0,0:31:53.23,0:31:55.10,EN_Bottom,,0,0,0,,- Not there.\N- Huh?
+Dialogue: 0,0:31:55.23,0:31:57.48,EN_Bottom,,0,0,0,,City officials are all about pride.
+Dialogue: 0,0:31:57.60,0:32:00.23,EN_Bottom,,0,0,0,,The north side is visible from the town.
+Dialogue: 0,0:32:00.44,0:32:04.35,EN_Bottom,,0,0,0,,They'd want to avoid media coverage\Nof environmental issues.
+Dialogue: 0,0:32:04.81,0:32:06.31,EN_Bottom,,0,0,0,,They'll come from the south.
+Dialogue: 0,0:32:06.85,0:32:09.23,EN_Bottom,,0,0,0,,Oh, okay...
+Dialogue: 0,0:32:09.35,0:32:10.85,EN_Bottom,,0,0,0,,Strong booze.
+Dialogue: 0,0:32:11.06,0:32:14.23,EN_Bottom,,0,0,0,,But they might come through the forest.
+Dialogue: 0,0:32:15.44,0:32:18.06,EN_Bottom,,0,0,0,,You're so out-dated, Kaoru.
+Dialogue: 0,0:32:18.23,0:32:19.10,EN_Bottom,,0,0,0,,Huh?
+Dialogue: 0,0:32:19.23,0:32:22.35,EN_Bottom,,0,0,0,,Things are different than four years ago.
+Dialogue: 0,0:32:22.56,0:32:26.48,EN_Bottom,,0,0,0,,The forest side has already\Nbeen acquired and it's a jungle.
+Dialogue: 0,0:32:38.31,0:32:41.94,EN_Bottom,,0,0,0,,Wait, do you guys\Nunderstand the situation?
+Dialogue: 0,0:32:42.10,0:32:46.98,EN_Bottom,,0,0,0,,15 city officials, 27 cleaners\Nand loggers, and 11 firefighters.
+Dialogue: 0,0:32:47.19,0:32:49.98,EN_Bottom,,0,0,0,,It's the biggest event\Nin the history of Niura.
+Dialogue: 0,0:32:50.10,0:32:51.60,EN_Bottom,,0,0,0,,The barricade is here.
+Dialogue: 0,0:32:51.73,0:32:53.19,EN_Bottom,,0,0,0,,Are you listening?
+Dialogue: 0,0:32:53.35,0:32:56.06,EN_Bottom,,0,0,0,,They'll easily break the barricade.
+Dialogue: 0,0:32:56.23,0:32:58.48,EN_Bottom,,0,0,0,,Chicchi, aren't you drinking too much?
+Dialogue: 0,0:32:58.69,0:32:59.85,EN_Bottom,,0,0,0,,It's our last night.
+Dialogue: 0,0:32:59.98,0:33:05.81,EN_Bottom,,0,0,0,,It'll take half a day to build a road\Nand then our fight will be over.
+Dialogue: 0,0:33:10.10,0:33:13.85,EN_Bottom,,0,0,0,,Be careful,\Nyour drink is all over me.
+Dialogue: 0,0:33:14.06,0:33:17.06,EN_Bottom,,0,0,0,,Oops, sorry.
+Dialogue: 0,0:33:17.48,0:33:19.56,EN_Bottom,,0,0,0,,I can't think anymore today.
+Dialogue: 0,0:33:19.73,0:33:21.10,EN_Bottom,,0,0,0,,Okay, then...
+Dialogue: 0,0:33:21.98,0:33:22.60,EN_Bottom,,0,0,0,,Huh?
+Dialogue: 0,0:33:23.69,0:33:25.31,EN_Bottom,,0,0,0,,You're so disgusting.
+Dialogue: 0,0:33:25.48,0:33:27.98,EN_Bottom,,0,0,0,,I wonder how long we can hold out.
+Dialogue: 0,0:33:28.10,0:33:30.73,EN_Bottom,,0,0,0,,- Hold out?\N- So next is...
+Dialogue: 0,0:33:30.85,0:33:32.44,EN_Bottom,,0,0,0,,Whaddya mean "hold out"?
+Dialogue: 0,0:33:32.10,0:33:36.81,EN_Sign,,0,0,0,,{\i1}"Administrative Subrogation Order"{\i0}
+Dialogue: 0,0:33:32.60,0:33:35.48,EN_Bottom,,0,0,0,,So the eviction starts at 9:00 a.m.
+Dialogue: 0,0:33:35.85,0:33:37.73,EN_Bottom,,0,0,0,,Keitaro, what time is sundown?
+Dialogue: 0,0:33:38.35,0:33:39.73,EN_Bottom,,0,0,0,,- 6:10 p.m.\N- So hot!
+Dialogue: 0,0:33:39.94,0:33:41.69,EN_Bottom,,0,0,0,,I'm burning!
+Dialogue: 0,0:33:42.23,0:33:43.69,EN_Bottom,,0,0,0,,About nine hours...
+Dialogue: 0,0:33:44.98,0:33:47.48,EN_Bottom,,0,0,0,,The typhoon is arriving\Na bit before 7:00 p.m.
+Dialogue: 0,0:33:47.60,0:33:50.60,EN_Bottom,,0,0,0,,Our time limit is\N30 minutes after sundown.
+Dialogue: 0,0:33:52.23,0:33:55.10,EN_Bottom,,0,0,0,,This is weird. Something's wrong.
+Dialogue: 0,0:34:07.69,0:34:10.98,EN_Bottom,,0,0,0,,You... You guys...
+Dialogue: 0,0:34:11.19,0:34:13.10,EN_Bottom,,0,0,0,,{\i1}Drink up!{\i0}
+Dialogue: 0,0:34:13.23,0:34:15.85,EN_Bottom,,0,0,0,,{\i1}Have another one!{\i0}
+Dialogue: 0,0:34:46.73,0:34:47.98,EN_Bottom,,0,0,0,,What are you doing?
+Dialogue: 0,0:34:48.10,0:34:49.94,EN_Bottom,,0,0,0,,None of your business.
+Dialogue: 0,0:34:50.10,0:34:52.31,EN_Bottom,,0,0,0,,You're still not over it, are you?
+Dialogue: 0,0:34:52.73,0:34:56.23,EN_Sign,,0,0,0,,{\i1}"College Exam Preparations"{\i0}
+Dialogue: 0,0:34:53.35,0:34:56.23,EN_Bottom,,0,0,0,,I'll be by your side\Nuntil we sort things out.
+Dialogue: 0,0:35:00.56,0:35:02.06,EN_Bottom,,0,0,0,,Hey!
+Dialogue: 0,0:35:02.60,0:35:05.98,EN_Bottom,,0,0,0,,Keitaro and Kaoru are a bit hot-tempered.
+Dialogue: 0,0:35:06.56,0:35:09.98,EN_Bottom,,0,0,0,,But a good card player is just as tricky.
+Dialogue: 0,0:35:10.81,0:35:13.48,EN_Bottom,,0,0,0,,What do you mean?\NI'm trying to help you.
+Dialogue: 0,0:35:13.69,0:35:18.23,EN_Bottom,,0,0,0,,Stop kissing ass and go study.
+Dialogue: 0,0:35:18.69,0:35:19.60,EN_Bottom,,0,0,0,,Dad!
+Dialogue: 0,0:35:20.94,0:35:23.10,EN_Bottom,,0,0,0,,What's this?
+Dialogue: 0,0:35:23.94,0:35:25.48,EN_Bottom,,0,0,0,,Huh?
+Dialogue: 0,0:35:33.85,0:35:35.98,EN_Bottom,,0,0,0,,A dream?
+Dialogue: 0,0:35:47.48,0:35:48.98,EN_Bottom,,0,0,0,,I guess not.
+Dialogue: 0,0:35:50.85,0:35:53.19,EN_Bottom,,0,0,0,,- Go home.\N- This is my home.
+Dialogue: 0,0:35:55.35,0:35:58.85,EN_Bottom,,0,0,0,,Is there any chance\Nwe can overturn the eviction?
+Dialogue: 0,0:35:59.06,0:36:01.23,EN_Bottom,,0,0,0,,What if we pay up taxes and negotiate?
+Dialogue: 0,0:36:01.35,0:36:06.69,EN_Bottom,,0,0,0,,Safety Inspection Duties or\NExplosives Control Law are all excuses.
+Dialogue: 0,0:36:06.98,0:36:11.73,EN_Bottom,,0,0,0,,The city council starts in September\Nand there's an election after that.
+Dialogue: 0,0:36:12.06,0:36:15.35,EN_Bottom,,0,0,0,,Tomorrow's the time limit for the city.
+Dialogue: 0,0:36:15.56,0:36:21.81,EN_Bottom,,0,0,0,,Not even a typhoon can stop collusions or\Nbriberies or local civil servants or SDGs.
+Dialogue: 0,0:36:22.10,0:36:26.81,EN_Bottom,,0,0,0,,I don't know what you're thinking\Nbut there's nothing we can do now.
+Dialogue: 0,0:36:26.98,0:36:27.98,EN_Bottom,,0,0,0,,Yes, there is.
+Dialogue: 0,0:36:29.60,0:36:32.60,EN_Bottom,,0,0,0,,At tomorrow sundown, we will...
+Dialogue: 0,0:36:33.10,0:36:34.81,EN_Bottom,,0,0,0,,- set off...\N- Shuhari.
+Dialogue: 0,0:36:44.35,0:36:48.81,EN_Bottom,,0,0,0,,Damn, so Shuhari is ready?
+Dialogue: 0,0:36:48.98,0:36:50.85,EN_Bottom,,0,0,0,,Keitaro made it.
+Dialogue: 0,0:36:57.69,0:36:58.73,EN_Bottom,,0,0,0,,Idiots.
+Dialogue: 0,0:36:59.73,0:37:02.23,EN_Bottom,,0,0,0,,This is how it's gonna be tomorrow.
+Dialogue: 0,0:37:02.35,0:37:03.73,EN_Bottom,,0,0,0,,Like this!
+Dialogue: 0,0:37:22.98,0:37:24.23,EN_Bottom,,0,0,0,,Sorry...
+Dialogue: 0,0:37:26.48,0:37:30.85,EN_Bottom,,0,0,0,,I somehow feel left out...
+Dialogue: 0,0:37:32.35,0:37:33.60,EN_Bottom,,0,0,0,,Hey, bro...
+Dialogue: 0,0:37:34.85,0:37:38.23,EN_Bottom,,0,0,0,,Don't feel responsible for\Nwhat our parents did.
+Dialogue: 0,0:37:41.48,0:37:44.31,EN_Bottom,,0,0,0,,I never imagined you telling me that.
+Dialogue: 0,0:37:45.44,0:37:46.48,EN_Bottom,,0,0,0,,You too.
+Dialogue: 0,0:37:48.60,0:37:51.48,EN_Bottom,,0,0,0,,Don't carry the Obinata family\Non your shoulders.
+Dialogue: 0,0:37:53.35,0:37:56.19,EN_Bottom,,0,0,0,,It's no use defending an empty house.
+Dialogue: 0,0:37:56.98,0:37:59.98,EN_Bottom,,0,0,0,,I don't have the talent\Nfor fireworks like you do.
+Dialogue: 0,0:38:00.94,0:38:02.81,EN_Bottom,,0,0,0,,Dad had no expectations for me.
+Dialogue: 0,0:38:02.98,0:38:04.69,EN_Bottom,,0,0,0,,That's not true.
+Dialogue: 0,0:38:04.85,0:38:06.73,EN_Bottom,,0,0,0,,I failed as a first son.
+Dialogue: 0,0:38:08.85,0:38:12.56,EN_Bottom,,0,0,0,,I wish I was a kid of this family.
+Dialogue: 0,0:38:12.81,0:38:18.19,EN_Bottom,,0,0,0,,I was always left out from big things\Neven if we were close.
+Dialogue: 0,0:38:18.35,0:38:19.48,EN_Bottom,,0,0,0,,Me too.
+Dialogue: 0,0:38:20.10,0:38:24.98,EN_Bottom,,0,0,0,,You've always been family\Neven if you're not blood-related.
+Dialogue: 0,0:38:25.19,0:38:30.60,EN_Bottom,,0,0,0,,Our ancestors had been performing\NShinto rituals long before the ordinance.
+Dialogue: 0,0:38:31.81,0:38:33.48,EN_Bottom,,0,0,0,,Roads versus fireworks...
+Dialogue: 0,0:38:33.81,0:38:37.85,EN_Bottom,,0,0,0,,Do they still think\Nour practices are unnecessary?
+Dialogue: 0,0:38:38.98,0:38:41.73,EN_Bottom,,0,0,0,,I've already betrayed our family.
+Dialogue: 0,0:38:42.35,0:38:46.81,EN_Bottom,,0,0,0,,My only concern is you guys.
+Dialogue: 0,0:38:50.56,0:38:53.10,EN_Bottom,,0,0,0,,Whoa, this soup is delicious.
+Dialogue: 0,0:38:54.81,0:38:56.81,EN_Bottom,,0,0,0,,Let's eat.
+Dialogue: 0,0:39:10.98,0:39:12.31,EN_Bottom,,0,0,0,,You stupid brats.
+Dialogue: 0,0:39:13.35,0:39:14.69,EN_Bottom,,0,0,0,,Damn it.
+Dialogue: 0,0:39:14.98,0:39:16.48,EN_Bottom,,0,0,0,,What are you doing?
+Dialogue: 0,0:39:16.81,0:39:19.06,EN_Bottom,,0,0,0,,You're gonna set off Shuhari, right?
+Dialogue: 0,0:39:19.23,0:39:20.23,EN_Bottom,,0,0,0,,Chicchi?
+Dialogue: 0,0:39:21.23,0:39:24.06,EN_Bottom,,0,0,0,,The battle continues\Neven after this eviction.
+Dialogue: 0,0:39:24.23,0:39:29.23,EN_Bottom,,0,0,0,,Then let's go out with a big bang.\NI'll announce it.
+Dialogue: 0,0:39:29.44,0:39:31.19,EN_Bottom,,0,0,0,,What if the city finds out?
+Dialogue: 0,0:39:32.31,0:39:36.44,EN_Bottom,,0,0,0,,Don't underestimate my ability\Nas an influencer.
+Dialogue: 0,0:39:34.60,0:39:36.44,EN_Sign,,0,0,0,,"Fireworks in Niura tomorrow?"
+Dialogue: 0,0:39:37.44,0:39:42.19,EN_Bottom,,0,0,0,,I'll first post on my sub-accounts\Nand then re-post on my main account.
+Dialogue: 0,0:39:39.10,0:39:40.35,EN_Sign,,0,0,0,,"Fireworks go unannounced..."
+Dialogue: 0,0:39:42.35,0:39:43.94,EN_Bottom,,0,0,0,,{\i1}Wow...{\i0}
+Dialogue: 0,0:39:45.69,0:39:47.85,EN_Bottom,,0,0,0,,But promise me just this.
+Dialogue: 0,0:39:49.48,0:39:52.35,EN_Bottom,,0,0,0,,Only one announcing firework\Nbefore Shuhari.
+Dialogue: 0,0:39:52.73,0:39:54.85,EN_Bottom,,0,0,0,,Shuhari will be the only proper firework.
+Dialogue: 0,0:39:55.56,0:39:59.35,EN_Bottom,,0,0,0,,It'll be the last firework\Nlaunched by Obinata Fireworks.
+Dialogue: 0,0:39:59.73,0:40:02.56,EN_Sign,,0,0,0,,{\i1}"Obinata Fireworks"{\i0}
+Dialogue: 0,0:39:59.98,0:40:02.56,EN_Bottom,,0,0,0,,Will you be satisfied, Keitaro?
+Dialogue: 0,0:40:02.73,0:40:05.23,EN_Bottom,,0,0,0,,Let's wow all the city officials.
+Dialogue: 0,0:40:06.10,0:40:09.60,EN_Bottom,,0,0,0,,They don't have a clue about culture.
+Dialogue: 0,0:40:10.60,0:40:11.73,EN_Bottom,,0,0,0,,Keitaro...
+Dialogue: 0,0:40:12.73,0:40:15.81,EN_Bottom,,0,0,0,,You agree to let go of\Nthis place in exchange?
+Dialogue: 0,0:40:19.35,0:40:20.73,EN_Bottom,,0,0,0,,I'm done eating.
+Dialogue: 0,0:40:21.10,0:40:21.98,EN_Bottom,,0,0,0,,Hey.
+Dialogue: 0,0:40:22.48,0:40:23.35,EN_Bottom,,0,0,0,,What?
+Dialogue: 0,0:40:23.48,0:40:26.10,EN_Bottom,,0,0,0,,Teach me how to increase followers.
+Dialogue: 0,0:40:26.69,0:40:28.23,EN_Bottom,,0,0,0,,Then let's check out your account.
+Dialogue: 0,0:40:28.35,0:40:30.23,EN_Bottom,,0,0,0,,No way, don't look.
+Dialogue: 0,0:40:30.35,0:40:33.23,EN_Bottom,,0,0,0,,No use hiding it now.\NLet me help you.
+Dialogue: 0,0:40:33.44,0:40:34.73,EN_Bottom,,0,0,0,,- Forget it.\N- Ow.
+Dialogue: 0,0:40:34.94,0:40:39.73,EN_Bottom,,0,0,0,,You're just the same as when\Nyou ran away after losing a game.
+Dialogue: 0,0:40:39.94,0:40:41.48,EN_Bottom,,0,0,0,,Because you guys cheated.
+Dialogue: 0,0:40:41.69,0:40:43.19,EN_Bottom,,0,0,0,,Too much pride.
+Dialogue: 0,0:40:43.35,0:40:45.31,EN_Bottom,,0,0,0,,Dirty player!
+Dialogue: 0,0:40:45.73,0:40:48.81,EN_Bottom,,0,0,0,,Who was heartbroken\Nand crying in the forest?
+Dialogue: 0,0:40:48.98,0:40:52.23,EN_Bottom,,0,0,0,,Who hid food they hate in their desk?
+Dialogue: 0,0:41:02.85,0:41:04.48,EN_Bottom,,0,0,0,,Gonna prepare for tomorrow.
+Dialogue: 0,0:41:12.19,0:41:16.23,EN_Bottom,,0,0,0,,Chicchi, thanks for\Nbringing me here today.
+Dialogue: 0,0:41:19.31,0:41:20.81,EN_Bottom,,0,0,0,,It just hit me that...
+Dialogue: 0,0:41:22.85,0:41:27.44,EN_Bottom,,0,0,0,,maybe he's more attached to this house\Nthan he is to fireworks.
+Dialogue: 0,0:41:28.23,0:41:32.10,EN_Bottom,,0,0,0,,Fireworks won't stop the eviction.
+Dialogue: 0,0:41:32.48,0:41:35.60,EN_Bottom,,0,0,0,,Be careful, Keitaro has big ears.
+Dialogue: 0,0:41:35.81,0:41:38.19,EN_Bottom,,0,0,0,,How do you feel about this house, Kaoru?
+Dialogue: 0,0:41:39.60,0:41:43.10,EN_Bottom,,0,0,0,,I was happy all three of us\Nate together tonight.
+Dialogue: 0,0:41:43.60,0:41:45.10,EN_Bottom,,0,0,0,,Now...
+Dialogue: 0,0:41:46.06,0:41:48.10,EN_Bottom,,0,0,0,,{\i1}I can let go of this house.{\i0}
+Dialogue: 0,0:41:50.44,0:41:51.73,EN_Bottom,,0,0,0,,Thanks.
+Dialogue: 0,0:41:52.44,0:41:57.35,EN_Bottom,,0,0,0,,I feel bad for the house,\Nbut we need to get him out.
+Dialogue: 0,0:41:57.69,0:42:03.06,EN_Bottom,,0,0,0,,The house will be happy with the firework\Nthat Keitaro spent four years on.
+Dialogue: 0,0:42:03.23,0:42:06.23,EN_Bottom,,0,0,0,,Let's have a bit more faith in Keitaro.
+Dialogue: 0,0:42:12.35,0:42:14.23,EN_Bottom,,0,0,0,,- What?\N- What?
+Dialogue: 0,0:42:15.23,0:42:16.85,EN_Bottom,,0,0,0,,Seriously?
+Dialogue: 0,0:42:17.06,0:42:18.73,EN_Bottom,,0,0,0,,This is insane.
+Dialogue: 0,0:42:21.98,0:42:23.98,EN_Bottom,,0,0,0,,Have you gone mad?
+Dialogue: 0,0:42:24.19,0:42:26.73,EN_Bottom,,0,0,0,,Aren't we here to set off Shuhari?
+Dialogue: 0,0:42:26.85,0:42:28.23,EN_Bottom,,0,0,0,,- Gimme that!\N- Hey!
+Dialogue: 0,0:42:28.44,0:42:29.35,EN_Bottom,,0,0,0,,Hey!
+Dialogue: 0,0:43:08.48,0:43:10.60,EN_Bottom,,0,0,0,,What are you doing?
+Dialogue: 0,0:43:15.69,0:43:17.10,EN_Bottom,,0,0,0,,Open it up.
+Dialogue: 0,0:43:19.35,0:43:20.85,EN_Bottom,,0,0,0,,Keitaro! Whoa!
+Dialogue: 0,0:43:28.85,0:43:30.98,EN_Bottom,,0,0,0,,I'm not leaving.
+Dialogue: 0,0:43:37.19,0:43:41.73,EN_Bottom,,0,0,0,,Everything comes to an end,\Nthe question is how to end it.
+Dialogue: 0,0:43:43.23,0:43:48.35,EN_Bottom,,0,0,0,,You want me to tell you about Shuhari?
+Dialogue: 0,0:43:48.85,0:43:51.60,EN_Bottom,,0,0,0,,That Shuhari doesn't exist?
+Dialogue: 0,0:43:58.19,0:44:02.35,EN_Bottom,,0,0,0,,You're not a family member\Nso stay out of it.
+Dialogue: 0,0:44:04.35,0:44:05.56,EN_Bottom,,0,0,0,,You bring bad luck.
+Dialogue: 0,0:44:06.19,0:44:06.73,EN_Bottom,,0,0,0,,What?
+Dialogue: 0,0:44:09.06,0:44:10.73,EN_Bottom,,0,0,0,,Ow, that hurts!
+Dialogue: 0,0:44:12.48,0:44:13.48,EN_Bottom,,0,0,0,,{\i1}Ow.{\i0}
+Dialogue: 0,0:44:13.69,0:44:14.73,EN_Bottom,,0,0,0,,Are you okay?
+Dialogue: 0,0:44:14.94,0:44:16.60,EN_Bottom,,0,0,0,,I'm gonna drag him out.
+Dialogue: 0,0:44:20.85,0:44:21.60,EN_Bottom,,0,0,0,,Hey!
+Dialogue: 0,0:44:22.35,0:44:23.73,EN_Bottom,,0,0,0,,Gonna borrow your car.
+Dialogue: 0,0:44:26.48,0:44:27.60,EN_Bottom,,0,0,0,,Damn it!
+Dialogue: 0,0:44:38.48,0:44:40.98,EN_Bottom,,0,0,0,,Are you satisfied, Keitaro?
+Dialogue: 0,0:44:42.98,0:44:46.23,EN_Bottom,,0,0,0,,Is this what you wanted to do?
+Dialogue: 0,0:44:59.06,0:44:59.69,EN_Bottom,,0,0,0,,What?
+Dialogue: 0,0:45:03.69,0:45:06.23,EN_Sign,,0,0,0,,{\i1}"Young Artisans of Tomorrow"{\i0}
+Dialogue: 0,0:45:16.10,0:45:18.10,EN_Sign,,0,0,0,,{\i1}"The End of Niura Fireworks Fest?"{\i0}
+Dialogue: 0,0:45:24.69,0:45:28.60,EN_Sign,,0,0,0,,{\i1}"Gunpowder"{\i0}
+Dialogue: 0,0:45:43.85,0:45:46.94,EN_Sign,,0,0,0,,{\i1}"Gunpowder Explosion\NAllegedly Caused by Minors"{\i0}
+Dialogue: 0,0:45:47.10,0:45:50.85,EN_Sign,,0,0,0,,{\i1}"Nearby Fireworks Company\Nto be Investigated."{\i0}
+Dialogue: 0,0:45:59.23,0:46:03.06,EN_Sign,,0,0,0,,{\i1}"Eitaro Obinata (age 53),\Ninterrogated for mismanagement..."{\i0}
+Dialogue: 0,0:46:03.31,0:46:06.31,EN_Sign,,0,0,0,,{\i1}"...fireworks stored in a bomb shelter."{\i0}
+Dialogue: 0,0:46:06.48,0:46:10.23,EN_Sign,,0,0,0,,{\i1}"Electricity Deregulation Propels\NGentrification of Ajiro Town"{\i0}
+Dialogue: 0,0:46:10.35,0:46:12.60,EN_Sign,,0,0,0,,{\i1}"Ajiro Town, Increase of Out-migration"{\i0}
+Dialogue: 0,0:46:34.19,0:46:36.44,EN_Bottom,,0,0,0,,You guys haven't grown at all.
+Dialogue: 0,0:46:38.35,0:46:39.23,EN_Bottom,,0,0,0,,Keitaro...
+Dialogue: 0,0:46:43.35,0:46:46.85,EN_Bottom,,0,0,0,,Don't make this place only yours.
+Dialogue: 0,0:46:50.10,0:46:51.56,EN_Bottom,,0,0,0,,I'm disappointed in you.
+Dialogue: 0,0:47:05.94,0:47:08.23,EN_Bottom,,0,0,0,,Sorry, Chicchi.
+Dialogue: 0,0:47:49.10,0:47:50.23,EN_Bottom,,0,0,0,,Keitaro...
+Dialogue: 0,0:47:50.60,0:47:54.23,EN_Bottom,,0,0,0,,Stop obsessing with this place\Nand come to Tokyo.
+Dialogue: 0,0:47:56.35,0:48:00.81,EN_Bottom,,0,0,0,,There are so many places out there\Nwhere you're unknown.
+Dialogue: 0,0:48:02.10,0:48:04.85,EN_Bottom,,0,0,0,,I can take you there.
+Dialogue: 0,0:48:07.60,0:48:09.23,EN_Bottom,,0,0,0,,In Tokyo...
+Dialogue: 0,0:48:12.10,0:48:16.85,EN_Bottom,,0,0,0,,Chicchi told me the food is bad\Nand the houses are small.
+Dialogue: 0,0:48:17.06,0:48:22.44,EN_Bottom,,0,0,0,,Then I'll find a place spacious enough\Nto set off fireworks.
+Dialogue: 0,0:48:22.98,0:48:27.44,EN_Bottom,,0,0,0,,Since when have you known\Nabout Shuhari, Keitaro?
+Dialogue: 0,0:48:27.98,0:48:33.31,EN_Bottom,,0,0,0,,Poor you, you've been\Nbrainwashed by our insecure dad.
+Dialogue: 0,0:48:34.60,0:48:39.98,EN_Bottom,,0,0,0,,If Shuhari really existed,\Nyou wouldn't have been able to leave.
+Dialogue: 0,0:48:40.98,0:48:44.94,EN_Bottom,,0,0,0,,Dad didn't want you to have\Nany false hopes.
+Dialogue: 0,0:48:45.44,0:48:47.60,EN_Bottom,,0,0,0,,What do you mean?
+Dialogue: 0,0:48:47.85,0:48:51.69,EN_Bottom,,0,0,0,,The firework we failed to set off\Nwas Shuhari.
+Dialogue: 0,0:48:51.85,0:48:54.19,EN_Bottom,,0,0,0,,The color was definitely Hanaroku.
+Dialogue: 0,0:48:55.35,0:48:59.73,EN_Bottom,,0,0,0,,But that's probably not\Nthe only requirement.
+Dialogue: 0,0:49:00.10,0:49:04.48,EN_Bottom,,0,0,0,,After all,\NI couldn't even figure out the shape.
+Dialogue: 0,0:49:05.10,0:49:09.19,EN_Bottom,,0,0,0,,What I spent four years\Non making is just a fake.
+Dialogue: 0,0:49:09.35,0:49:13.98,EN_Bottom,,0,0,0,,The last time I saw Mr. Obinata,\Nhe said...
+Dialogue: 0,0:49:14.69,0:49:17.60,EN_Top,,0,0,0,,"I'm in charge\Nas long as the forest exists."
+Dialogue: 0,0:49:19.69,0:49:21.98,EN_Bottom,,0,0,0,,Chrysanthemum...
+Dialogue: 0,0:49:22.85,0:49:25.73,EN_Bottom,,0,0,0,,He told me to bring them\Nto your mom's altar.
+Dialogue: 0,0:49:26.06,0:49:28.60,EN_Bottom,,0,0,0,,Sorry I couldn't realize at the time.
+Dialogue: 0,0:49:31.10,0:49:36.10,EN_Bottom,,0,0,0,,Not again...\NI always miss the main point.
+Dialogue: 0,0:49:38.56,0:49:41.35,EN_Bottom,,0,0,0,,But Mr. Obinata didn't make sense.
+Dialogue: 0,0:49:42.31,0:49:45.56,EN_Bottom,,0,0,0,,He said Shuhari doesn't exist.
+Dialogue: 0,0:49:45.98,0:49:49.44,EN_Bottom,,0,0,0,,Four years ago,\Nit seemed he still had hope.
+Dialogue: 0,0:49:50.73,0:49:56.23,EN_Bottom,,0,0,0,,We ruined the Shuhari that\NDad was planning to set off some day.
+Dialogue: 0,0:49:56.35,0:49:57.98,EN_Bottom,,0,0,0,,That may be true but...
+Dialogue: 0,0:50:02.10,0:50:02.98,EN_Bottom,,0,0,0,,Save...
+Dialogue: 0,0:50:04.35,0:50:05.56,EN_Bottom,,0,0,0,,water.
+Dialogue: 0,0:50:13.44,0:50:14.81,EN_Bottom,,0,0,0,,Oh my gosh!
+Dialogue: 0,0:50:15.60,0:50:17.56,EN_Bottom,,0,0,0,,What went four years ago was...
+Dialogue: 0,0:50:18.48,0:50:20.31,EN_Bottom,,0,0,0,,The forest.
+Dialogue: 0,0:50:20.56,0:50:23.31,EN_Bottom,,0,0,0,,Not just that! Where's the glue?
+Dialogue: 0,0:50:25.23,0:50:26.73,EN_Bottom,,0,0,0,,The inlet also vanished!
+Dialogue: 0,0:50:29.35,0:50:30.60,EN_Bottom,,0,0,0,,Right, I get it!
+Dialogue: 0,0:50:30.98,0:50:33.98,EN_Bottom,,0,0,0,,This, this, and this too.
+Dialogue: 0,0:50:34.10,0:50:36.19,EN_Bottom,,0,0,0,,The answer was always\Nright before our eyes.
+Dialogue: 0,0:50:41.35,0:50:42.48,EN_Bottom,,0,0,0,,This is...
+Dialogue: 0,0:50:43.10,0:50:46.44,EN_Bottom,,0,0,0,,Sunflower, pine cone,\Nnautilus, Romanesco broccoli.
+Dialogue: 0,0:50:46.60,0:50:48.44,EN_Bottom,,0,0,0,,And chrysanthemum...
+Dialogue: 0,0:50:51.94,0:50:53.19,EN_Bottom,,0,0,0,,The cosmos...
+Dialogue: 0,0:50:53.48,0:50:55.10,EN_Bottom,,0,0,0,,This spiral...
+Dialogue: 0,0:50:56.73,0:50:57.98,EN_Bottom,,0,0,0,,The galaxy.
+Dialogue: 0,0:50:58.81,0:51:01.31,EN_Bottom,,0,0,0,,He applied it to\Nthe formation of planets.
+Dialogue: 0,0:51:01.48,0:51:06.35,EN_Bottom,,0,0,0,,Is this the cosmos that\NMr. Obinata was trying to express?
+Dialogue: 0,0:51:06.56,0:51:09.48,EN_Bottom,,0,0,0,,It's not the firework that's important.
+Dialogue: 0,0:51:10.19,0:51:13.10,EN_Bottom,,0,0,0,,It's the inlet, to reflect the firework.
+Dialogue: 0,0:51:13.85,0:51:18.23,EN_Bottom,,0,0,0,,The firework reflected on the inlet\Ncreates a perfect sphere.
+Dialogue: 0,0:51:18.44,0:51:20.98,EN_Bottom,,0,0,0,,That's what Shuhari is.
+Dialogue: 0,0:51:21.56,0:51:23.60,EN_Bottom,,0,0,0,,It can only be achieved here.
+Dialogue: 0,0:51:23.73,0:51:25.98,EN_Bottom,,0,0,0,,Shuhari isn't a firework.
+Dialogue: 0,0:51:26.10,0:51:27.73,EN_Bottom,,0,0,0,,It's a phenomenon!
+Dialogue: 0,0:51:31.23,0:51:32.98,EN_Bottom,,0,0,0,,But we're screwed.
+Dialogue: 0,0:51:34.06,0:51:37.31,EN_Bottom,,0,0,0,,The firework I made\Nisn't a chrysanthemum.
+Dialogue: 0,0:51:37.85,0:51:39.44,EN_Bottom,,0,0,0,,Then let's make it again.
+Dialogue: 0,0:51:39.60,0:51:41.48,EN_Bottom,,0,0,0,,Impossible, there's no time.
+Dialogue: 0,0:51:42.44,0:51:43.44,EN_Bottom,,0,0,0,,There's two of us.
+Dialogue: 0,0:51:43.60,0:51:46.48,EN_Bottom,,0,0,0,,Even if we're able to set it off here...
+Dialogue: 0,0:51:48.06,0:51:49.56,EN_Bottom,,0,0,0,,there's no inlet anymore.
+Dialogue: 0,0:51:50.31,0:51:54.35,EN_Bottom,,0,0,0,,Shuhari became extinct a long time ago.
+Dialogue: 0,0:51:56.06,0:51:58.06,EN_Bottom,,0,0,0,,It's game over.
+Dialogue: 0,0:52:02.48,0:52:03.60,EN_Bottom,,0,0,0,,Keitaro...
+Dialogue: 0,0:52:05.19,0:52:07.23,EN_Bottom,,0,0,0,,It's not over yet.
+Dialogue: 0,0:52:23.94,0:52:26.69,EN_Top,,0,0,0,,{\i1}"Fireworks need police authorization."{\i0}
+Dialogue: 0,0:52:26.85,0:52:28.31,EN_Top,,0,0,0,,{\i1}"I wonder where."{\i0}
+Dialogue: 0,0:52:28.48,0:52:30.60,EN_Top,,0,0,0,,{\i1}"How can Niura City afford fireworks?"{\i0}
+Dialogue: 0,0:52:30.81,0:52:33.85,EN_Top,,0,0,0,,{\i1}"No way, typhoon's coming."{\i0}
+Dialogue: 0,0:52:33.98,0:52:37.19,EN_Top,,0,0,0,,{\i1}"Fireworks will go off."{\i0}
+Dialogue: 0,0:52:49.44,0:52:53.85,EN_Bottom,,0,0,0,,Based on the Explosives Control Law
+Dialogue: 0,0:52:49.44,0:52:55.10,EN_Sign,,0,0,0,,{\i1}"Act 3 A New Dawn - Aug. 31, 9:30 a.m."{\i0}
+Dialogue: 0,0:52:53.98,0:53:00.06,EN_Bottom,,0,0,0,,to ensure public safety and\Nscenic beauty of Niura City
+Dialogue: 0,0:52:55.31,0:52:57.48,EN_Sign,,0,0,0,,"Road Closed on Aug. 31\N9 a.m. - 8 p.m."
+Dialogue: 0,0:52:57.60,0:52:59.31,EN_Sign,,0,0,0,,"Executor\NKanagawa Prefecture"
+Dialogue: 0,0:53:00.23,0:53:05.23,EN_Bottom,,0,0,0,,according to the\NAdministrative Subrogation Act
+Dialogue: 0,0:53:05.35,0:53:08.23,EN_Bottom,,0,0,0,,we hereby seize\Nthe property in question.
+Dialogue: 0,0:53:11.35,0:53:14.10,EN_Bottom,,0,0,0,,All clear. Proceed with caution.
+Dialogue: 0,0:54:10.10,0:54:14.94,EN_Bottom,,0,0,0,,{\i1}The typhoon is speeding up and\Nmay reach the Niura Peninsula{\i0}
+Dialogue: 0,0:54:15.10,0:54:16.31,EN_Bottom,,0,0,0,,{\i1}one hour earlier...{\i0}
+Dialogue: 0,0:54:16.60,0:54:17.85,EN_Bottom,,0,0,0,,It's raining.
+Dialogue: 0,0:54:18.56,0:54:20.73,EN_Bottom,,0,0,0,,Loaded. Next, pasting!
+Dialogue: 0,0:54:20.94,0:54:21.98,EN_Bottom,,0,0,0,,Roger!
+Dialogue: 0,0:54:24.48,0:54:25.81,EN_Bottom,,0,0,0,,Here we go.
+Dialogue: 0,0:54:33.19,0:54:36.31,EN_Bottom,,0,0,0,,We're gonna use your souvenir,\NMr. Obinata.
+Dialogue: 0,0:54:36.48,0:54:39.23,EN_Bottom,,0,0,0,,The program is set.\NLaunch the announcement.
+Dialogue: 0,0:54:39.35,0:54:40.31,EN_Bottom,,0,0,0,,Roger.
+Dialogue: 0,0:54:41.10,0:54:43.06,EN_Bottom,,0,0,0,,Alrighty, then.
+Dialogue: 0,0:54:45.85,0:54:49.60,EN_Bottom,,0,0,0,,No press on city property, please!
+Dialogue: 0,0:54:49.81,0:54:53.23,EN_Bottom,,0,0,0,,I clearly prohibited TV networks.
+Dialogue: 0,0:54:59.06,0:55:01.10,EN_Bottom,,0,0,0,,The wind's picking up fast.
+Dialogue: 0,0:55:11.35,0:55:13.98,EN_Bottom,,0,0,0,,All set! Returning asap.
+Dialogue: 0,0:55:31.10,0:55:36.35,EN_Sign,,0,0,0,,{\i1}"Pirate Festival Today"{\i0}
+Dialogue: 0,0:55:32.69,0:55:35.10,EN_Bottom,,0,0,0,,- A festival?\N- What festival?
+Dialogue: 0,0:55:37.73,0:55:39.06,EN_Bottom,,0,0,0,,Hey, who's doing that?
+Dialogue: 0,0:55:44.81,0:55:47.35,EN_Bottom,,0,0,0,,The last time was four years ago, right?
+Dialogue: 0,0:55:54.35,0:55:57.10,EN_Bottom,,0,0,0,,{\i1}Keitaro, pasting is done.{\i0}
+Dialogue: 0,0:55:59.31,0:56:00.44,EN_Bottom,,0,0,0,,Roger.
+Dialogue: 0,0:56:02.69,0:56:04.60,EN_Bottom,,0,0,0,,Hey, stop that!
+Dialogue: 0,0:56:04.98,0:56:06.48,EN_Sign,,0,0,0,,{\i1}"Sundown 6:09 p.m."{\i0}
+Dialogue: 0,0:56:08.23,0:56:10.06,EN_Bottom,,0,0,0,,- Keitaro!\N- Kaoru!
+Dialogue: 0,0:56:11.06,0:56:12.23,EN_Bottom,,0,0,0,,Your robe.
+Dialogue: 0,0:56:12.73,0:56:16.73,EN_Bottom,,0,0,0,,Change of plans.\NThe barricade probably won't last.
+Dialogue: 0,0:56:16.85,0:56:19.06,EN_Bottom,,0,0,0,,We can't wait until sundown.
+Dialogue: 0,0:56:19.23,0:56:21.81,EN_Bottom,,0,0,0,,But Shuhari won't work if it's not dark.
+Dialogue: 0,0:56:21.98,0:56:23.73,EN_Bottom,,0,0,0,,It's all stupid Dad's fault.
+Dialogue: 0,0:56:23.85,0:56:28.94,EN_Bottom,,0,0,0,,It's not that he didn't\Nteach you anything.
+Dialogue: 0,0:56:29.98,0:56:34.69,EN_Bottom,,0,0,0,,You noticed there's a question to solve,\Nso let's solve it.
+Dialogue: 0,0:56:36.23,0:56:37.73,EN_Bottom,,0,0,0,,I know...
+Dialogue: 0,0:56:39.73,0:56:40.73,EN_Bottom,,0,0,0,,Hey...
+Dialogue: 0,0:56:40.94,0:56:44.60,EN_Bottom,,0,0,0,,I'll be done with the preparation\Nin ten minutes.
+Dialogue: 0,0:56:46.06,0:56:47.98,EN_Bottom,,0,0,0,,- The barricade!\N- Kaoru, stop!
+Dialogue: 0,0:56:48.23,0:56:49.35,EN_Bottom,,0,0,0,,People need to evacuate!
+Dialogue: 0,0:56:49.60,0:56:50.23,EN_Bottom,,0,0,0,,Damn it!
+Dialogue: 0,0:57:03.85,0:57:06.60,EN_Bottom,,0,0,0,,Huh? Something's wrong.
+Dialogue: 0,0:57:14.73,0:57:16.23,EN_Bottom,,0,0,0,,- Over there!\N- Get them!
+Dialogue: 0,0:57:16.35,0:57:18.35,EN_Bottom,,0,0,0,,- Watch out! Go back!\N- Run!
+Dialogue: 0,0:57:24.44,0:57:25.48,EN_Bottom,,0,0,0,,I'm stuck!
+Dialogue: 0,0:57:26.19,0:57:28.60,EN_Bottom,,0,0,0,,- Keitaro!\N- You there, stop!
+Dialogue: 0,0:57:28.73,0:57:30.60,EN_Bottom,,0,0,0,,I said, stop!
+Dialogue: 0,0:57:31.60,0:57:32.60,EN_Bottom,,0,0,0,,Sorry, Sir.
+Dialogue: 0,0:57:35.48,0:57:36.56,EN_Bottom,,0,0,0,,You came.
+Dialogue: 0,0:57:36.73,0:57:38.69,EN_Bottom,,0,0,0,,You guys are serious, right?
+Dialogue: 0,0:57:39.06,0:57:43.98,EN_Bottom,,0,0,0,,I want to see Shuhari too\Nso it can't end before that.
+Dialogue: 0,0:57:44.19,0:57:45.19,EN_Bottom,,0,0,0,,Thanks.
+Dialogue: 0,0:57:45.35,0:57:47.19,EN_Bottom,,0,0,0,,Hey, watch out!
+Dialogue: 0,0:57:48.56,0:57:50.35,EN_Bottom,,0,0,0,,Look at the sky!
+Dialogue: 0,0:57:51.19,0:57:51.98,EN_Bottom,,0,0,0,,We gotta run!
+Dialogue: 0,0:57:52.19,0:57:53.23,EN_Bottom,,0,0,0,,Move your face!
+Dialogue: 0,0:57:59.35,0:58:00.69,EN_Bottom,,0,0,0,,No wind...
+Dialogue: 0,0:58:01.85,0:58:04.69,EN_Bottom,,0,0,0,,The eye of the typhoon?
+Dialogue: 0,0:58:05.56,0:58:06.19,EN_Bottom,,0,0,0,,Keitaro!
+Dialogue: 0,0:58:10.98,0:58:12.73,EN_Bottom,,0,0,0,,Damn, they set it off.
+Dialogue: 0,0:58:12.85,0:58:14.19,EN_Bottom,,0,0,0,,Sir! Wake up!
+Dialogue: 0,0:58:14.35,0:58:16.60,EN_Bottom,,0,0,0,,The sun's setting.
+Dialogue: 0,0:58:17.69,0:58:19.19,EN_Bottom,,0,0,0,,Secure the safety distance!
+Dialogue: 0,0:58:19.35,0:58:20.56,EN_Bottom,,0,0,0,,First degree, 400 meters.
+Dialogue: 0,0:58:20.73,0:58:22.48,EN_Bottom,,0,0,0,,- Hey!\N- People need to evacuate.
+Dialogue: 0,0:58:23.35,0:58:25.35,EN_Bottom,,0,0,0,,Give us just five minutes more!
+Dialogue: 0,0:58:29.10,0:58:31.10,EN_Bottom,,0,0,0,,- Someone's coming out!\N- Notify others!
+Dialogue: 0,0:58:31.35,0:58:32.60,EN_Bottom,,0,0,0,,Resident!
+Dialogue: 0,0:58:34.19,0:58:35.85,EN_Bottom,,0,0,0,,Please wait!
+Dialogue: 0,0:58:55.10,0:58:57.48,EN_Bottom,,0,0,0,,- What's that?\N- A pirate ship?
+Dialogue: 0,0:58:57.60,0:58:59.60,EN_Bottom,,0,0,0,,Get it on camera.
+Dialogue: 0,0:59:05.10,0:59:07.56,EN_Bottom,,0,0,0,,{\i1}Five, four, three...{\i0}
+Dialogue: 0,0:59:08.31,0:59:10.19,EN_Bottom,,0,0,0,,{\i1}Two, one...{\i0}
+Dialogue: 0,0:59:10.69,0:59:14.85,EN_Sign,,0,0,0,,{\i1}"Evacuation Distance 400 meters"{\i0}
+Dialogue: 0,0:59:12.10,0:59:14.10,EN_Bottom,,0,0,0,,This is insane.
+Dialogue: 0,0:59:14.98,0:59:17.56,EN_Sign,,0,0,0,,"Manager's involvement suspected"
+Dialogue: 0,0:59:14.98,0:59:17.56,EN_Bottom,,0,0,0,,- What's this?\N- A scandal?
+Dialogue: 0,0:59:18.81,0:59:20.60,EN_Bottom,,0,0,0,,But this looks real.
+Dialogue: 0,0:59:20.98,0:59:22.85,EN_Sign,,0,0,0,,"Niura City Mayor's deep ties\Nwith contractors"
+Dialogue: 0,0:59:20.98,0:59:22.85,EN_Bottom,,0,0,0,,A manager's involved?
+Dialogue: 0,0:59:22.98,0:59:24.10,EN_Bottom,,0,0,0,,I wouldn't be surprised.
+Dialogue: 0,0:59:24.23,0:59:27.35,EN_Bottom,,0,0,0,,That rat! Always causing trouble!
+Dialogue: 0,0:59:27.48,0:59:30.06,EN_Bottom,,0,0,0,,Kaoru, hurry! Go set it off now!
+Dialogue: 0,0:59:30.23,0:59:32.56,EN_Bottom,,0,0,0,,You have something against me?
+Dialogue: 0,0:59:32.73,0:59:33.60,EN_Bottom,,0,0,0,,There's no time!
+Dialogue: 0,0:59:33.73,0:59:36.10,EN_Bottom,,0,0,0,,Why evacuate?
+Dialogue: 0,0:59:36.48,0:59:39.19,EN_Bottom,,0,0,0,,- What's going on?\N- The rain stopped.
+Dialogue: 0,0:59:39.60,0:59:42.06,EN_Bottom,,0,0,0,,Sir, you should ban the cameras.
+Dialogue: 0,0:59:42.56,0:59:43.48,EN_Bottom,,0,0,0,,Stop filming!
+Dialogue: 0,0:59:43.69,0:59:45.48,EN_Bottom,,0,0,0,,- Maybe it's true.\N- A leak?
+Dialogue: 0,0:59:43.69,0:59:48.10,EN_Sign,,0,0,0,,{\i1}"First fireworks in six years."\N"Might really go off."{\i0}
+Dialogue: 0,0:59:45.69,0:59:48.10,EN_Bottom,,0,0,0,,- It's true.\N- Let's all evacuate.
+Dialogue: 0,0:59:48.48,0:59:50.06,EN_Bottom,,0,0,0,,- Evacuate!\N- Where's the manager?
+Dialogue: 0,0:59:50.23,0:59:51.81,EN_Bottom,,0,0,0,,- For real?\N- Of course not.
+Dialogue: 0,0:59:51.98,0:59:54.60,EN_Bottom,,0,0,0,,Wasn't today Firework Fest day?
+Dialogue: 0,0:59:54.73,0:59:56.48,EN_Bottom,,0,0,0,,That's Mr. Obinata's place.
+Dialogue: 0,1:00:06.85,1:00:11.06,EN_Bottom,,0,0,0,,Tell Ryota to look at the eastern sky.
+Dialogue: 0,1:00:11.23,1:00:12.85,EN_Bottom,,0,0,0,,- Your grandchild?\N- Yes.
+Dialogue: 0,1:00:13.06,1:00:17.35,EN_Bottom,,0,0,0,,Any comments on this flyer?\NPlease explain.
+Dialogue: 0,1:00:19.48,1:00:25.98,EN_Bottom,,0,0,0,,Where's Obinata?\NAlways missing when it matters the most.
+Dialogue: 0,1:00:41.81,1:00:43.31,EN_Bottom,,0,0,0,,What's wrong with this?
+Dialogue: 0,1:00:44.73,1:00:46.98,EN_Bottom,,0,0,0,,The launching tube outside is broken.
+Dialogue: 0,1:00:52.73,1:00:55.48,EN_Bottom,,0,0,0,,The eye of the typhoon is almost gone.
+Dialogue: 0,1:00:59.23,1:01:00.85,EN_Bottom,,0,0,0,,The house or the firework...
+Dialogue: 0,1:01:03.35,1:01:04.73,EN_Bottom,,0,0,0,,you need to decide now.
+Dialogue: 0,1:01:07.23,1:01:08.85,EN_Bottom,,0,0,0,,Everyone has left the premises.
+Dialogue: 0,1:01:11.06,1:01:12.44,EN_Bottom,,0,0,0,,Evacuation complete!
+Dialogue: 0,1:01:13.35,1:01:14.23,EN_Bottom,,0,0,0,,How's the wind?
+Dialogue: 0,1:01:14.44,1:01:18.69,EN_Bottom,,0,0,0,,Wind speed at 3.4 m/s.\NGradually picking up.
+Dialogue: 0,1:01:18.85,1:01:20.31,EN_Bottom,,0,0,0,,It's now or never.
+Dialogue: 0,1:01:20.48,1:01:22.23,EN_Bottom,,0,0,0,,Sorry to drag you in.
+Dialogue: 0,1:01:22.69,1:01:23.73,EN_Bottom,,0,0,0,,Too late.
+Dialogue: 0,1:01:24.23,1:01:27.10,EN_Bottom,,0,0,0,,Dad thought Shuhari won't be possible
+Dialogue: 0,1:01:27.31,1:01:29.23,EN_Bottom,,0,0,0,,without the calm sea here.
+Dialogue: 0,1:01:29.98,1:01:33.35,EN_Bottom,,0,0,0,,But here, Mom can see it from her grave.
+Dialogue: 0,1:01:33.60,1:01:37.10,EN_Bottom,,0,0,0,,And Mr. Obinata never saw\Nthe inlet filled up.
+Dialogue: 0,1:01:37.23,1:01:39.10,EN_Bottom,,0,0,0,,It's worth a try.
+Dialogue: 0,1:01:39.94,1:01:44.44,EN_Bottom,,0,0,0,,Let's show everyone our Shuhari.
+Dialogue: 0,1:02:37.73,1:02:42.10,EN_Bottom,,0,0,0,,The upper winds are twisting it\Nand clouds are hiding the shape.
+Dialogue: 0,1:02:42.48,1:02:43.44,EN_Bottom,,0,0,0,,It'll work.
+Dialogue: 0,1:03:01.35,1:03:02.85,EN_Bottom,,0,0,0,,Can you see it?
+Dialogue: 0,1:03:03.81,1:03:05.10,EN_Bottom,,0,0,0,,Not interested?
+Dialogue: 0,1:03:05.23,1:03:06.85,EN_Bottom,,0,0,0,,It's just a firework.
+Dialogue: 0,1:03:49.23,1:03:50.98,EN_Bottom,,0,0,0,,It's like a cocoon.
+Dialogue: 0,1:06:22.98,1:06:27.73,EN_Sign,,0,0,0,,{\i1}"Authorized for Development"{\i0}
+Dialogue: 0,1:06:45.06,1:06:50.48,EN_Bottom,,0,0,0,,Stay low for a while.\NNot everyone's with us.
+Dialogue: 0,1:06:50.98,1:06:54.48,EN_Bottom,,0,0,0,,I hear you.\NYou still have work tomorrow, right?
+Dialogue: 0,1:06:55.10,1:06:57.35,EN_Bottom,,0,0,0,,Thanks to your animal suit.
+Dialogue: 0,1:06:58.48,1:07:00.31,EN_Bottom,,0,0,0,,I'll be waiting in the car.
+Dialogue: 0,1:07:25.98,1:07:29.73,EN_Sign,,0,0,0,,{\i1}"Violating the permit-exempt amount\Nof fireworks"{\i0}
+Dialogue: 0,1:07:32.35,1:07:35.98,EN_Sign,,0,0,0,,{\i1}"Kaoru Shikimori\N1.09M Followers"{\i0}
+Dialogue: 0,1:07:40.98,1:07:43.23,EN_Bottom,,0,0,0,,Congratulations on a million followers.
+Dialogue: 0,1:07:44.23,1:07:49.23,EN_Bottom,,0,0,0,,Thanks to that, the university\Nfound my account and kicked me out.
+Dialogue: 0,1:07:49.48,1:07:51.85,EN_Bottom,,0,0,0,,Now I have to pay back my scholarship.
+Dialogue: 0,1:07:52.06,1:07:54.48,EN_Bottom,,0,0,0,,Sorry I couldn't get you any grants.
+Dialogue: 0,1:07:55.73,1:07:56.85,EN_Bottom,,0,0,0,,Too late.
+Dialogue: 0,1:07:58.85,1:08:00.35,EN_Bottom,,0,0,0,,Wanna come with us?
+Dialogue: 0,1:08:01.94,1:08:07.98,EN_Bottom,,0,0,0,,I'll live here as a descendant of pirates\Nand protect the land in my own way.
+Dialogue: 0,1:08:03.10,1:08:07.98,EN_Sign,,0,0,0,,"Petition for Revival of\NFirework Festival"
+Dialogue: 0,1:08:09.60,1:08:13.60,EN_Bottom,,0,0,0,,I took a day off tomorrow so\NI can take you all the way.
+Dialogue: 0,1:08:14.60,1:08:15.85,EN_Bottom,,0,0,0,,Thanks.
+Dialogue: 0,1:08:28.48,1:08:32.23,EN_Sign,,0,0,0,,{\i1}"Niura Police Station\NBus Stop"{\i0}
+Dialogue: 0,1:08:40.73,1:08:44.44,EN_Bottom,,0,0,0,,Any job is hard because\Nit always involves someone else.
+Dialogue: 0,1:08:44.60,1:08:46.10,EN_Bottom,,0,0,0,,You'll see in time.
+Dialogue: 0,1:08:46.60,1:08:48.23,EN_Bottom,,0,0,0,,Whatever.
+Dialogue: 0,1:08:48.69,1:08:50.94,EN_Bottom,,0,0,0,,- Kaoru's coming.\N- Finally.
+Dialogue: 0,1:08:51.10,1:08:52.23,EN_Bottom,,0,0,0,,Sorry.
+Dialogue: 0,1:08:53.81,1:08:55.06,EN_Bottom,,0,0,0,,You want a drink?
+Dialogue: 0,1:08:55.23,1:08:56.85,EN_Bottom,,0,0,0,,Oh, then coffee.
+Dialogue: 0,1:08:58.35,1:08:59.73,EN_Bottom,,0,0,0,,Let's get moving.
+Dialogue: 0,1:08:59.94,1:09:01.85,EN_Bottom,,0,0,0,,Hey, stop that.
+Dialogue: 0,1:09:07.48,1:09:09.35,EN_Bottom,,0,0,0,,- Here you go.\N- Thanks.
+Dialogue: 0,1:09:09.48,1:09:11.35,EN_Bottom,,0,0,0,,What are you looking at?
+Dialogue: 0,1:09:12.31,1:09:13.56,EN_Bottom,,0,0,0,,Nothing.
+Dialogue: 0,1:09:17.23,1:09:18.23,EN_Bottom,,0,0,0,,Let's go.
+Dialogue: 0,1:10:17.35,1:10:19.31,EN_Sign,,0,0,0,,{\i1}"Airport"{\i0}
+Dialogue: 0,1:10:59.52,1:11:01.60,EN_Song,,0,0,0,,♪ Swelling out the curtains
+Dialogue: 0,1:11:01.73,1:11:04.27,EN_Song,,0,0,0,,♪ Enticed by the breeze, sunlight poured in
+Dialogue: 0,1:11:04.40,1:11:10.10,EN_Song,,0,0,0,,♪ I am awake, and the world is rising too
+Dialogue: 0,1:11:10.23,1:11:13.40,EN_Song,,0,0,0,,♪ Even the steadily fading stars
+Dialogue: 0,1:11:13.52,1:11:15.98,EN_Song,,0,0,0,,♪ Within the gentle twilight
+Dialogue: 0,1:11:16.10,1:11:19.77,EN_Song,,0,0,0,,♪ Seem to drag yesterday along
+Dialogue: 0,1:11:19.90,1:11:24.35,EN_Song,,0,0,0,,♪ Through the exit
+Dialogue: 0,1:11:24.48,1:11:25.98,EN_Song,,0,0,0,,♪ Of the faint night that remains
+Dialogue: 0,1:11:26.10,1:11:31.02,EN_Song,,0,0,0,,♪ If only I could stay right here forever
+Dialogue: 0,1:11:32.10,1:11:34.60,EN_Song,,0,0,0,,♪ The remnants
+Dialogue: 0,1:11:34.73,1:11:37.14,EN_Song,,0,0,0,,♪ That I held so close
+Dialogue: 0,1:11:37.27,1:11:42.19,EN_Song,,0,0,0,,♪ Glow even brighter and fade away
+Dialogue: 0,1:11:42.31,1:11:44.69,EN_Song,,0,0,0,,♪ Opening wide
+Dialogue: 0,1:11:44.81,1:11:47.31,EN_Song,,0,0,0,,♪ Staining everything
+Dialogue: 0,1:11:47.44,1:11:52.27,EN_Song,,0,0,0,,♪ The blueness begins to bleed
+Dialogue: 0,1:11:52.73,1:11:59.77,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:11:59.90,1:12:02.60,EN_Song,,0,0,0,,♪ Blue bleeds through
+Dialogue: 0,1:12:02.73,1:12:09.98,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:12:10.10,1:12:12.44,EN_Song,,0,0,0,,♪ Bleeds
+Dialogue: 0,1:12:33.60,1:12:36.06,EN_Song,,0,0,0,,♪ A sorrow lighter than sadness
+Dialogue: 0,1:12:36.19,1:12:38.77,EN_Song,,0,0,0,,♪ A joy lighter than sorrow
+Dialogue: 0,1:12:38.90,1:12:44.48,EN_Song,,0,0,0,,♪ Always layering together in endless strata
+Dialogue: 0,1:12:44.60,1:12:47.85,EN_Song,,0,0,0,,♪ Just like a cap cloud hanging in the sky
+Dialogue: 0,1:12:47.98,1:12:50.44,EN_Song,,0,0,0,,♪ These swirling emotions
+Dialogue: 0,1:12:50.56,1:12:54.35,EN_Song,,0,0,0,,♪ Refuse to be swept away by the wind
+Dialogue: 0,1:12:54.48,1:12:58.69,EN_Song,,0,0,0,,♪ As if refusing to welcome the morning
+Dialogue: 0,1:12:58.81,1:13:00.44,EN_Song,,0,0,0,,♪ Seamlessly
+Dialogue: 0,1:13:00.56,1:13:05.69,EN_Song,,0,0,0,,♪ Spreading the clouds in gentle defiance
+Dialogue: 0,1:13:06.56,1:13:09.06,EN_Song,,0,0,0,,♪ What lies right before my eyes
+Dialogue: 0,1:13:09.19,1:13:11.60,EN_Song,,0,0,0,,♪ All the things I see
+Dialogue: 0,1:13:11.73,1:13:16.69,EN_Song,,0,0,0,,♪ Are now transparent memories
+Dialogue: 0,1:13:16.81,1:13:19.14,EN_Song,,0,0,0,,♪ Like the ocean
+Dialogue: 0,1:13:19.27,1:13:21.77,EN_Song,,0,0,0,,♪ Like the sky
+Dialogue: 0,1:13:21.90,1:13:26.56,EN_Song,,0,0,0,,♪ The farther away, the deeper the blue
+Dialogue: 0,1:13:52.52,1:13:57.52,EN_Song,,0,0,0,,♪ Glow even brighter and fade away
+Dialogue: 0,1:13:57.64,1:13:59.85,EN_Song,,0,0,0,,♪ Opening wide
+Dialogue: 0,1:13:59.98,1:14:02.60,EN_Song,,0,0,0,,♪ Staining everything
+Dialogue: 0,1:14:02.73,1:14:07.44,EN_Song,,0,0,0,,♪ The blueness begins to bleed
+Dialogue: 0,1:14:07.69,1:14:15.06,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:14:15.19,1:14:17.85,EN_Song,,0,0,0,,♪ Blue bleeds through
+Dialogue: 0,1:14:17.98,1:14:25.23,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:14:25.35,1:14:27.81,EN_Song,,0,0,0,,♪ Bleeds
+Dialogue: 0,1:14:28.14,1:14:35.48,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:14:35.60,1:14:38.23,EN_Song,,0,0,0,,♪ Blue bleeds through
+Dialogue: 0,1:14:38.35,1:14:45.69,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:14:45.81,1:14:48.23,EN_Song,,0,0,0,,♪ Bleeds
+Dialogue: 0,1:14:48.69,1:14:55.98,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:14:56.10,1:14:58.73,EN_Song,,0,0,0,,♪ Blue bleeds through
+Dialogue: 0,1:14:58.85,1:15:06.10,EN_Song,,0,0,0,,♪ At the break of dawn
+Dialogue: 0,1:15:06.23,1:15:08.64,EN_Song,,0,0,0,,♪ Bleeds
+

@@ -1,0 +1,395 @@
+[Script Info]
+Title: English (US)
+Original Script: ADK  [http://www.crunchyroll.com/user/ADK]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Default-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: DefaultLow,Trebuchet MS,24,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,-1,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0010,0
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback-Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback-Italics-Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Default,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: Natsume-note,Trebuchet MS,22,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0015,0
+Style: Natsume-title,Times New Roman,30,&H008BB2EA,&H000000FF,&H2CFFFFFF,&H002860DB,-1,0,0,0,100,100,0,0,1,1,0,1,0222,0020,0085,0
+Style: Natsume-title7,Times New Roman,14,&H006142DC,&H000000FF,&H2CFFFFFF,&H002860DB,-1,0,0,0,100,100,0,0,1,1,0,3,0020,0076,0092,0
+Style: Natsume-ep-title,Times New Roman,42,&H001C2D50,&H000000FF,&H004480C1,&H004ED9DA,0,0,0,0,100,100,0,0,1,1,2,4,0080,0020,0050,0
+Style: Natsume-ep-title-2,Times New Roman,40,&H001A2E40,&H000000FF,&H006B7392,&H8CC3DFB1,0,0,0,0,100,100,0,0,1,0,2,4,0050,0190,0020,0
+Style: Natsume-ep-title-3,Times New Roman,40,&H00005E03,&H000000FF,&H004480C1,&H635B91BF,0,0,0,0,100,100,0,0,1,0,2,6,0020,0050,0020,0
+Style: Natsume-eyecatch,Times New Roman,30,&H006FAFF2,&H000000FF,&H00E8E7A3,&H00ECE279,-1,-1,0,0,100,100,0,0,1,2,4,9,0020,0190,0020,0
+Style: Next Episode,Times New Roman,17,&H001D3233,&H000000FF,&H00FFFFFF,&H00AED0C6,0,0,0,0,100,100,0,0,1,0,1,7,0353,0020,0037,0
+Style: Natsume-end-title,Times New Roman,18,&H008BB2EA,&H000000FF,&H2CFFFFFF,&H002860DB,-1,0,0,0,100,100,0,0,1,1,0,9,0020,0040,0015,0
+Style: Next ep title,Times New Roman,35,&H000D2733,&H000000FF,&H007D9F8A,&H007F9E87,0,0,0,0,100,100,0,0,1,0,2,1,0052,0020,0085,0
+Style: Natsume-preview right,Verdana,35,&H000000AD,&H000000FF,&H10FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,3,0020,0040,0075,0
+Style: Natsume-previewleft,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0060,0020,0015,0
+Style: Natsume-preview right2,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0330,0020,0074,0
+Style: Class,Arial,25,&H003B3E27,&H000000FF,&H00464B72,&H00000000,-1,0,0,0,110,100,0,0,1,0,0,8,0010,0010,0015,0
+Style: chalk,Times New Roman,22,&H00AFB7A6,&H000000FF,&H00425837,&H00000000,0,0,0,0,100,100,0,0,1,4,0,7,0020,0050,0020,1
+Style: handwriting2,Times New Roman,15,&H00646366,&H000000FF,&H00D9D8DA,&H00000000,0,0,0,0,100,100,0,25,1,4,0,1,0020,0020,0140,1
+Style: book,Times New Roman,15,&H0030322F,&H000000FF,&HC541586B,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,7,0200,0020,0050,1
+Style: paper1,Times New Roman,20,&H00000000,&H000000FF,&H0099B8D4,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0020,0085,0020,1
+Style: nya,Arial,35,&H003D4245,&H000000FF,&H00F6FFFC,&H00192C3E,-1,0,0,0,100,100,0,0,1,0,0,7,0100,0030,0100,0
+Style: Next Day,Arial,30,&H00FFFFFF,&H000000FF,&H00000000,&H00192C3E,-1,0,0,0,100,100,0,0,1,1,0,2,0020,0020,0090,0
+Style: BookOF,Times New Roman,18,&H00869494,&H000000FF,&H00E2E9EA,&H00273821,-1,0,0,0,100,100,0,0,1,4,0,8,0040,0040,0020,0
+Style: dog,Arial,24,&H00110E1C,&H000000FF,&H006D6483,&H00000000,-1,0,0,0,110,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: hospital,Arial,25,&H00856C6B,&H000000FF,&H00C9AFB3,&H00000000,-1,0,0,0,110,100,0,354,1,4,0,7,0160,0050,0060,0
+Style: Natsume-Sign-top2,Trebuchet MS,25,&H00CCE5EC,&H000000FF,&H001E0200,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:05.17,0:00:11.47,Natsume-title,Sign,0000,0000,0000,,{\fad(800,1)\fax-0.15}N{\c&HA4B9B9&}a{\c&HA6B690&}t{\c&HBCB375&}su{\c&HBEAC28&}me{\c&HA6B690&}'{\c&HBCB375&}s {\c&HBEAC28&}Bo{\c&HBCB375&}o{\c&HA6B690&}k {\c&HA4B9B9&}o{\c&HA6B690&}f {\c&HBEAC28&}F{\c&HBCB375&}ri{\c&HA6B690&}en{\c&HA4B9B9&}d{\c&H8BB2EA&}s
+Dialogue: 0,0:00:08.63,0:00:11.47,Natsume-title7,Sign,0000,0000,0000,,{\fad(200,1)}[7]
+Dialogue: 0,0:01:31.67,0:01:33.00,Default,Girls,0000,0000,0000,,Hey, look!
+Dialogue: 0,0:01:33.00,0:01:35.22,Default,Girls,0000,0000,0000,,Is that Natori Shuichi?
+Dialogue: 0,0:01:35.22,0:01:36.81,Default,Girls,0000,0000,0000,,Wow, he's so handsome!
+Dialogue: 0,0:01:35.72,0:01:37.48,Default-Top,AD,0000,0000,0000,,Please stay a bit further back!
+Dialogue: 0,0:01:37.48,0:01:40.02,Default,Natsume,0000,0000,0000,,Sorry to bother you during filming.
+Dialogue: 0,0:01:40.02,0:01:41.64,Default,Natoir,0000,0000,0000,,It's fine.
+Dialogue: 0,0:01:41.64,0:01:46.66,Default,Natoir,0000,0000,0000,,The director can be awfully particular, \Nso I end up sitting around a lot.
+Dialogue: 0,0:01:46.66,0:01:48.94,Default,Natoir,0000,0000,0000,,It's a nice change of pace.
+Dialogue: 0,0:01:50.15,0:01:54.36,Default,Natsume,0000,0000,0000,,Oh, Toko-san said this was \Nthanks for those biwa.
+Dialogue: 0,0:01:55.28,0:01:57.81,Default,Natsume,0000,0000,0000,,They're from a new shop, and very good.
+Dialogue: 0,0:01:57.81,0:01:59.80,Default,Natori,0000,0000,0000,,Thanks, Natsume.
+Dialogue: 0,0:01:59.80,0:02:01.25,Default,Natsume,0000,0000,0000,,Anyway, I'll be going.
+Dialogue: 0,0:02:01.25,0:02:04.27,Default,Nyanko,0000,0000,0000,,Nyah! Nyah! Nyah!
+Dialogue: 0,0:02:08.66,0:02:10.53,Default,Natsume,0000,0000,0000,,Oh, fine.
+Dialogue: 0,0:02:15.59,0:02:17.67,Default,Natsume,0000,0000,0000,,Stop whining.
+Dialogue: 0,0:02:38.05,0:02:39.06,Flashback,Exorcists,0000,0000,0000,,You caught him?
+Dialogue: 0,0:02:39.72,0:02:42.07,Flashback,Exorcists,0000,0000,0000,,The one who dodged my spell?
+Dialogue: 0,0:02:44.65,0:02:46.45,Flashback,Natori,0000,0000,0000,,My name's Natori.
+Dialogue: 0,0:02:46.45,0:02:50.98,Flashback,Natori,0000,0000,0000,,I'm new here, but if you'd \Nlike to hire me, I can help.
+Dialogue: 0,0:02:54.45,0:02:57.00,Flashback,Exorcists,0000,0000,0000,,Wonderfully done.
+Dialogue: 0,0:02:54.46,0:02:58.96,paper1,Exorcists,0000,0000,0000,,{\move(345,32,345,170)\bord2\c&H363D3D&\3c&H363D3D&\3a&HC8&}Seal
+Dialogue: 0,0:02:57.00,0:02:58.96,Flashback,Exorcists,0000,0000,0000,,I could learn a thing or two from you.
+Dialogue: 0,0:03:03.34,0:03:07.64,Flashback,Exorcists,0000,0000,0000,,He's strong, but he's so new that he's not \Ngetting any normal customers, I hear.
+Dialogue: 0,0:03:07.64,0:03:10.61,Flashback,Exorcists,0000,0000,0000,,He's just a little brat who \Nwants to show off his power.
+Dialogue: 0,0:03:10.90,0:03:14.36,Flashback-Italics,Natori,0000,0000,0000,,My days are filled with useless noise.
+Dialogue: 0,0:03:16.85,0:03:18.64,Flashback,Students,0000,0000,0000,,Look, that's rare.
+Dialogue: 0,0:03:18.64,0:03:20.75,Flashback,Students,0000,0000,0000,,Natori's napping.
+Dialogue: 0,0:03:20.75,0:03:23.62,Flashback,Students,0000,0000,0000,,He probably thinks he can \Nslack off 'cause he's smart.
+Dialogue: 0,0:03:23.62,0:03:25.29,Flashback,Students,0000,0000,0000,,Lucky guy.
+Dialogue: 0,0:03:25.29,0:03:26.64,Flashback,Tomita,0000,0000,0000,,Hey, Natori.
+Dialogue: 0,0:03:27.12,0:03:28.68,Flashback,Tomita,0000,0000,0000,,Here are my notes.
+Dialogue: 0,0:03:29.38,0:03:31.49,Flashback,Tomita,0000,0000,0000,,At least write this part down.
+Dialogue: 0,0:03:31.49,0:03:34.51,Flashback,Tomita,0000,0000,0000,,It felt like it was definitely \Ngoing to be on the test.
+Dialogue: 0,0:03:34.95,0:03:37.07,Flashback,Natori,0000,0000,0000,,No, I...
+Dialogue: 0,0:03:37.07,0:03:39.35,Flashback,Friend,0000,0000,0000,,Tomita! Let's go!
+Dialogue: 0,0:03:39.35,0:03:40.53,Flashback,Tomita,0000,0000,0000,,Okay!
+Dialogue: 0,0:03:40.53,0:03:42.25,Flashback,Tomita,0000,0000,0000,,Give it back tomorrow, then.
+Dialogue: 0,0:03:42.25,0:03:45.16,Flashback,Natori,0000,0000,0000,,Hey, wait!
+Dialogue: 0,0:03:43.11,0:03:44.52,Flashback-Top,Friend,0000,0000,0000,,Let's go!
+Dialogue: 0,0:03:46.37,0:03:48.09,Flashback-Italics,Natori,0000,0000,0000,,Who was that?
+Dialogue: 0,0:03:48.09,0:03:50.21,Flashback-Italics,Natori,0000,0000,0000,,Tomita, right?
+Dialogue: 0,0:03:50.21,0:03:52.37,Flashback-Italics,Natori,0000,0000,0000,,Tomita Haruomi, right?
+Dialogue: 0,0:03:53.63,0:03:57.22,Italics,Natori,0000,0000,0000,,In a world filled with casual malice,
+Dialogue: 0,0:03:57.22,0:04:00.15,Italics,Natori,0000,0000,0000,,some people were just naturally kind.
+Dialogue: 0,0:04:00.76,0:04:03.32,Italics,Natori,0000,0000,0000,,That's the kind of person I wanted to be.
+Dialogue: 0,0:04:03.32,0:04:07.27,Flashback,Yokai,0000,0000,0000,,Meeting! Meeting!
+Dialogue: 0,0:04:17.29,0:04:19.29,paper1,Yokai,0000,0000,0000,,{\move(284,65,284,-20)\frz6}Western Plain\N Wednesday
+Dialogue: 0,0:04:17.95,0:04:19.29,Flashback-Italics,Natori,0000,0000,0000,,The western plain...
+Dialogue: 0,0:04:19.58,0:04:21.08,Flashback-Italics,Natori,0000,0000,0000,,on Wednesday.
+Dialogue: 0,0:04:24.05,0:04:28.63,Flashback-Italics,Natori,0000,0000,0000,,If he came all this way, does that \Nmean somebody wants to see me?
+Dialogue: 0,0:04:31.98,0:04:33.25,Flashback,Natori,0000,0000,0000,,I'm back.
+Dialogue: 0,0:04:33.56,0:04:37.56,Natsume-ep-title-2,Sign,0000,0000,0000,,{\pos(296,51)}The
+Dialogue: 0,0:04:33.56,0:04:37.56,Natsume-ep-title-3,Sign,0000,0000,0000,,{\an4\pos(315,176)}Outstretched
+Dialogue: 0,0:04:33.56,0:04:37.56,Natsume-ep-title-2,Sign,0000,0000,0000,,{\pos(411,304)}Hand
+Dialogue: 0,0:04:41.30,0:04:44.44,Default,Natori,0000,0000,0000,,Tomita, thanks for letting me\N borrow your notebook.
+Dialogue: 0,0:04:45.29,0:04:46.75,Default,Natori,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:04:46.75,0:04:50.33,Default,Tomita,0000,0000,0000,,I'm just not feeling well today.
+Dialogue: 0,0:04:56.43,0:04:59.30,Default,Friend,0000,0000,0000,,Tomita, let's go play soccer.
+Dialogue: 0,0:04:59.30,0:05:01.77,Default,Tomita,0000,0000,0000,,Sorry, not today.
+Dialogue: 0,0:05:01.77,0:05:04.09,Default,Friend,0000,0000,0000,,What? You're no fun.
+Dialogue: 0,0:05:04.81,0:05:06.02,Default,Tomita,0000,0000,0000,,Sorry.
+Dialogue: 0,0:05:06.02,0:05:08.76,Default,Friend,0000,0000,0000,,Oh, fine. Let's just do it next time.
+Dialogue: 0,0:05:08.76,0:05:10.07,Default,Tomita,0000,0000,0000,,Okay.
+Dialogue: 0,0:05:21.95,0:05:23.27,Default,Natori,0000,0000,0000,,Tomita?
+Dialogue: 0,0:05:24.82,0:05:27.50,Default,Natori,0000,0000,0000,,Our next class is in another room.
+Dialogue: 0,0:05:27.50,0:05:28.83,Default,Natori,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:05:30.12,0:05:32.11,Default,Tomita,0000,0000,0000,,Oh, yeah.
+Dialogue: 0,0:05:33.11,0:05:34.78,Default,Tomita,0000,0000,0000,,Thanks for coming to remind me.
+Dialogue: 0,0:05:34.78,0:05:36.70,Default,Tomita,0000,0000,0000,,You're a good guy, Natori.
+Dialogue: 0,0:05:36.70,0:05:39.14,Default,Natori,0000,0000,0000,,I just came to get something I forgot.
+Dialogue: 0,0:05:39.95,0:05:41.87,Default,Natori,0000,0000,0000,,You sure you're okay?
+Dialogue: 0,0:05:41.87,0:05:44.87,Default,Tomita,0000,0000,0000,,Yeah. I'll just take a quick nap.
+Dialogue: 0,0:05:54.28,0:05:55.58,Default,Natori,0000,0000,0000,,Stop it.
+Dialogue: 0,0:05:55.58,0:05:58.12,Default,Natori,0000,0000,0000,,Get away from him!
+Dialogue: 0,0:06:02.40,0:06:04.40,Default,Natori,0000,0000,0000,,Go someplace else!
+Dialogue: 0,0:06:16.16,0:06:16.97,Default,Tomita,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:17.84,0:06:19.17,Default,Tomita,0000,0000,0000,,Natori?
+Dialogue: 0,0:06:19.17,0:06:21.62,Default,Tomita,0000,0000,0000,,Sorry, were you waiting for me?
+Dialogue: 0,0:06:21.62,0:06:23.25,Default,Natori,0000,0000,0000,,Nope, I wasn't.
+Dialogue: 0,0:06:23.74,0:06:25.01,Default,Tomita,0000,0000,0000,,I see.
+Dialogue: 0,0:06:27.62,0:06:29.96,Default,Tomita,0000,0000,0000,,I feel a lot better after that nap.
+Dialogue: 0,0:06:36.19,0:06:37.67,Default,Voice,0000,0000,0000,,Ugly.
+Dialogue: 0,0:06:39.93,0:06:41.99,Default,Voice,0000,0000,0000,,You are ugly.
+Dialogue: 0,0:06:41.99,0:06:43.19,Default,Voice,0000,0000,0000,,Go away.
+Dialogue: 0,0:06:43.90,0:06:46.42,Default,Voice,0000,0000,0000,,How long are you going to stay there?
+Dialogue: 0,0:06:46.42,0:06:48.04,Default,Voice,0000,0000,0000,,You're useless.
+Dialogue: 0,0:06:47.38,0:06:48.44,Italics,Natori,0000,0000,0000,,Again?
+Dialogue: 0,0:06:50.01,0:06:52.44,Italics,Natori,0000,0000,0000,,I just need to ignore it.
+Dialogue: 0,0:06:52.71,0:06:55.78,Italics,Natori,0000,0000,0000,,Whether I can see it or not.
+Dialogue: 0,0:07:02.33,0:07:03.90,Default,Yokai,0000,0000,0000,,You interfered.
+Dialogue: 0,0:07:07.37,0:07:09.10,Default,Yokai,0000,0000,0000,,You interfered!
+Dialogue: 0,0:07:15.33,0:07:16.88,Default,Yokai,0000,0000,0000,,Ow...
+Dialogue: 0,0:07:19.45,0:07:21.27,Italics,Yokai,0000,0000,0000,,So it's coming after me, huh?
+Dialogue: 0,0:07:21.76,0:07:25.03,Italics,Yokai,0000,0000,0000,,I wasn't really thinking, \Nbut I guess grabbing it was a bad idea.
+Dialogue: 0,0:07:31.78,0:07:33.28,paper1,Yokai,0000,0000,0000,,{\fs18\c&H030100&\move(183,82,344,80,108,650)}South Entrance
+Dialogue: 0,0:07:41.05,0:07:44.24,Italics,Yokai,0000,0000,0000,,Nobody's really making contact with me, huh?
+Dialogue: 0,0:08:03.73,0:08:06.93,Default,Matoba,0000,0000,0000,,Oh, Shuichi-san. Hello.
+Dialogue: 0,0:08:08.25,0:08:09.91,Default,Natori,0000,0000,0000,,Matoba Se—
+Dialogue: 0,0:08:09.91,0:08:11.59,Default,Natori,0000,0000,0000,,Ow!
+Dialogue: 0,0:08:11.59,0:08:13.17,Default,Matoba,0000,0000,0000,,Get in here.
+Dialogue: 0,0:08:13.17,0:08:14.70,Default,Matoba,0000,0000,0000,,I'm trying to hide.
+Dialogue: 0,0:08:15.51,0:08:19.81,Default,Natori,0000,0000,0000,,What's the next heir to the \NMatoba clan doing hiding under a table?
+Dialogue: 0,0:08:19.81,0:08:21.95,Default,Matoba,0000,0000,0000,,I was hungry. That's all.
+Dialogue: 0,0:08:21.95,0:08:23.76,Default,Natori,0000,0000,0000,,That's not what I meant!
+Dialogue: 0,0:08:28.19,0:08:29.51,Default,Natori,0000,0000,0000,,What?
+Dialogue: 0,0:08:29.51,0:08:31.28,Default,Matoba,0000,0000,0000,,No, nothing.
+Dialogue: 0,0:08:32.04,0:08:34.87,Default,Matoba,0000,0000,0000,,I'm not supposed to be here today.
+Dialogue: 0,0:08:34.87,0:08:38.98,Default,Matoba,0000,0000,0000,,If the Matoba show up too much, \Nit puts everyone on edge.
+Dialogue: 0,0:08:38.98,0:08:43.84,Default,Matoba,0000,0000,0000,,And I don't have any real \Nhopes for this meeting.
+Dialogue: 0,0:08:44.47,0:08:49.01,Default,Matoba,0000,0000,0000,,The era when you could easily \Nfind a prodigy is long gone.
+Dialogue: 0,0:08:49.01,0:08:54.69,Default,Matoba,0000,0000,0000,,The present head of our clan says that \Neveryone here is from a declining family.
+Dialogue: 0,0:08:54.69,0:08:59.46,Default,Matoba,0000,0000,0000,,But I came anyway, since you can \Nsometimes see interesting things.
+Dialogue: 0,0:09:00.69,0:09:04.92,Default,Matoba,0000,0000,0000,,And when you're hidden, you can \Nhear interesting things, too.
+Dialogue: 0,0:09:04.92,0:09:07.48,Default,Natori,0000,0000,0000,,That's a nasty little hobby, \Nlistening under tables.
+Dialogue: 0,0:09:07.48,0:09:09.36,Default,Matoba,0000,0000,0000,,I know it's undignified,
+Dialogue: 0,0:09:09.36,0:09:12.08,Default,Matoba,0000,0000,0000,,but gathering information is part of \Nan important family's job, right?
+Dialogue: 0,0:09:12.50,0:09:14.34,Default,Matoba,0000,0000,0000,,Everybody's so stubborn.
+Dialogue: 0,0:09:14.34,0:09:16.26,Default,Matoba,0000,0000,0000,,They can't do anything on their own,
+Dialogue: 0,0:09:16.26,0:09:19.59,Default,Matoba,0000,0000,0000,,but when it gets out of hand, \Nthey come crying to us.
+Dialogue: 0,0:09:21.01,0:09:26.27,Default,Matoba,0000,0000,0000,,If you can find that cute, \Nit means you have power.
+Dialogue: 0,0:09:26.27,0:09:30.27,Default,Natori,0000,0000,0000,,So was it you who called me here?
+Dialogue: 0,0:09:30.27,0:09:34.26,Default,Matoba,0000,0000,0000,,No. Did someone call you? \NHow did they do it?
+Dialogue: 0,0:09:34.26,0:09:36.02,Default,Matoba,0000,0000,0000,,A familiar? A letter?
+Dialogue: 0,0:09:36.02,0:09:37.55,Default,Natori,0000,0000,0000,,Well...
+Dialogue: 0,0:09:38.44,0:09:40.47,Default,Natori,0000,0000,0000,,It's got nothing to do with you.
+Dialogue: 0,0:09:41.33,0:09:43.05,Default,Matoba,0000,0000,0000,,Oh, I recognize that voice.
+Dialogue: 0,0:09:43.46,0:09:46.01,Default,Matoba,0000,0000,0000,,See you around, Shuichi-san.
+Dialogue: 0,0:09:46.46,0:09:47.68,Default,Natori,0000,0000,0000,,H-Hey!
+Dialogue: 0,0:09:51.41,0:09:53.22,Default,Natori,0000,0000,0000,,Takuma-san?
+Dialogue: 0,0:09:53.22,0:09:54.67,Default,Takuma,0000,0000,0000,,Shuichi-kun?
+Dialogue: 0,0:09:56.67,0:09:58.85,Default,Takuma,0000,0000,0000,,You came to this meeting, too?
+Dialogue: 0,0:09:58.85,0:10:00.76,Default,Natori,0000,0000,0000,,Yes, I guess.
+Dialogue: 0,0:10:02.76,0:10:05.84,Default,Girls,0000,0000,0000,,Hey, make me your familiar.
+Dialogue: 0,0:10:05.84,0:10:07.97,Default,Girls,0000,0000,0000,,No, me. Okay?
+Dialogue: 0,0:10:07.97,0:10:10.19,Default,Nanase,0000,0000,0000,,You're all so annoying.
+Dialogue: 0,0:10:10.19,0:10:11.45,Default,Nanase,0000,0000,0000,,Begone.
+Dialogue: 0,0:10:11.45,0:10:13.69,Default,Girls,0000,0000,0000,,I don't like men.
+Dialogue: 0,0:10:13.69,0:10:15.94,Default,Girls,0000,0000,0000,,So make me your familiar.
+Dialogue: 0,0:10:15.94,0:10:17.94,Default,Girls,0000,0000,0000,,Come on, Nanase.
+Dialogue: 0,0:10:17.94,0:10:20.92,Default,Natori,0000,0000,0000,,Is that Nanase, from the Matoba clan?
+Dialogue: 0,0:10:20.92,0:10:21.98,Default,Takuma,0000,0000,0000,,Yes.
+Dialogue: 0,0:10:21.98,0:10:25.02,Default,Natori,0000,0000,0000,,Huh? But the Matoba aren't \Nsupposed to be here today.
+Dialogue: 0,0:10:25.02,0:10:26.45,Default,Takuma,0000,0000,0000,,I'm surprised you know that.
+Dialogue: 0,0:10:26.45,0:10:29.99,Default,Takuma,0000,0000,0000,,The head of the clan isn't supposed to come,\N but ordinary clan members are allowed.
+Dialogue: 0,0:10:29.99,0:10:33.94,Default,Takuma,0000,0000,0000,,It's unusual for Nanase-san to be here alone.
+Dialogue: 0,0:10:33.94,0:10:35.84,Default,Nanase,0000,0000,0000,,Hello, Takuma.
+Dialogue: 0,0:10:36.48,0:10:37.78,Default,Takuma,0000,0000,0000,,Good evening.
+Dialogue: 0,0:10:37.78,0:10:39.96,Default,Takuma,0000,0000,0000,,You're as popular as ever, I see.
+Dialogue: 0,0:10:39.96,0:10:42.69,Default,Nanase,0000,0000,0000,,They're just a bunch of idiot \Nmonsters who are acting up
+Dialogue: 0,0:10:42.69,0:10:45.93,Default,Nanase,0000,0000,0000,,because they know the Matoba \Nthemselves aren't coming.
+Dialogue: 0,0:10:45.93,0:10:48.51,Default,Takuma,0000,0000,0000,,You're not taking more familiars?
+Dialogue: 0,0:10:48.51,0:10:50.60,Default,Nanase,0000,0000,0000,,Don't be so mean.
+Dialogue: 0,0:10:50.83,0:10:55.40,Default,Nanase,0000,0000,0000,,Nobody good ever wants to be \Na familiar for the Matobas.
+Dialogue: 0,0:10:55.40,0:10:59.61,Default,Nanase,0000,0000,0000,,The only useful ones are the ones that \Ncame to serve the Nanase long ago.
+Dialogue: 0,0:10:59.83,0:11:05.87,Default,Nanase,0000,0000,0000,,But one of them just became \Ntainted and ran away.
+Dialogue: 0,0:11:05.87,0:11:09.81,Default,Nanase,0000,0000,0000,,It hurts to have someone you \Nwere counting on disappear.
+Dialogue: 0,0:11:09.81,0:11:10.93,Italics,Natori,0000,0000,0000,,A familiar?
+Dialogue: 0,0:11:10.93,0:11:16.09,Default,Nanase,0000,0000,0000,,Oh? Is this young man the Natori boy, \Nthe one everyone's talking about?
+Dialogue: 0,0:11:16.09,0:11:18.18,Default,Natori,0000,0000,0000,,My name is Natori Shuichi.
+Dialogue: 0,0:11:18.18,0:11:22.01,Default,Nanase,0000,0000,0000,,The young master of the Matoba \Nhas told me about you.
+Dialogue: 0,0:11:22.01,0:11:23.33,Default,Natori,0000,0000,0000,,I see.
+Dialogue: 0,0:11:23.33,0:11:25.52,Default,Natori,0000,0000,0000,,I'm sure he told you all \Nkinds of awful things.
+Dialogue: 0,0:11:26.31,0:11:27.50,Default,Nanase,0000,0000,0000,,I suppose so.
+Dialogue: 0,0:11:28.19,0:11:29.64,Default,Nanase,0000,0000,0000,,I'd like you to...
+Dialogue: 0,0:11:32.89,0:11:36.23,Default,Natori,0000,0000,0000,,Like me to what?
+Dialogue: 0,0:11:36.23,0:11:38.02,Default,Nanase,0000,0000,0000,,Nothing.
+Dialogue: 0,0:11:38.36,0:11:41.76,Default,Nanase,0000,0000,0000,,At some point, I'd like to \Nsit down and talk with you.
+Dialogue: 0,0:11:41.76,0:11:42.71,Default,Nanase,0000,0000,0000,,Now, please excuse me.
+Dialogue: 0,0:11:43.99,0:11:48.96,Default,Nanase,0000,0000,0000,,Takuma-san, is there something wrong \Nwith the Matoba clan's familiars?
+Dialogue: 0,0:11:48.96,0:11:51.05,Default,Takuma,0000,0000,0000,,Oh, yes.
+Dialogue: 0,0:11:51.40,0:11:55.06,Default,Takuma,0000,0000,0000,,The Matoba failed to fulfill a \Npromise to a great yokai,
+Dialogue: 0,0:11:55.06,0:11:57.54,Default,Takuma,0000,0000,0000,,so they've lost a great deal of trust.
+Dialogue: 0,0:11:57.93,0:12:03.78,Default,Takuma,0000,0000,0000,,They can't form a bond with any good yokai, \Nnor can anyone involved with them.
+Dialogue: 0,0:12:06.02,0:12:09.02,Natsume-title,Sign,0000,0000,0000,,{\fax-0.15\3c&H42F0ED&\blur2\pos(168,329)}N{\c&HA4B9B9&}a{\c&HA6B690&}t{\c&HBCB375&}su{\c&HBEAC28&}me{\c&HA6B690&}'{\c&HBCB375&}s {\c&HBEAC28&}Bo{\c&HBCB375&}o{\c&HA6B690&}k {\c&HA4B9B9&}o{\c&HA6B690&}f {\c&HBEAC28&}F{\c&HBCB375&}ri{\c&HA6B690&}en{\c&HA4B9B9&}d{\c&H8BB2EA&}s
+Dialogue: 0,0:12:06.02,0:12:09.02,Natsume-title7,Sign,0000,0000,0000,,{\pos(510,322)\3c&H42F0ED&\blur2}[7]
+Dialogue: 0,0:12:09.28,0:12:13.51,Italics,Natori,0000,0000,0000,,In the end, I never found out who called me.
+Dialogue: 0,0:12:13.51,0:12:16.09,Italics,Natori,0000,0000,0000,,Somebody was playing a prank.
+Dialogue: 0,0:12:16.09,0:12:17.44,Italics,Natori,0000,0000,0000,,Well, whatever.
+Dialogue: 0,0:12:17.44,0:12:20.41,Italics,Natori,0000,0000,0000,,I can take my time, little by little.
+Dialogue: 0,0:12:20.41,0:12:24.76,Italics,Natori,0000,0000,0000,,I just need to be someone \Nwho is needed by others.
+Dialogue: 0,0:12:34.57,0:12:36.24,Default,Yokai,0000,0000,0000,,You interfered.
+Dialogue: 0,0:12:39.89,0:12:41.28,Default,Yokai,0000,0000,0000,,You interfered.
+Dialogue: 0,0:12:41.77,0:12:43.35,Default,Yokai,0000,0000,0000,,An exorcist?
+Dialogue: 0,0:12:43.35,0:12:48.56,Default,Yokai,0000,0000,0000,,You're an exorcist?!
+Dialogue: 0,0:12:48.56,0:12:51.80,Default,Yokai,0000,0000,0000,,I'll make you suffer!
+Dialogue: 0,0:12:53.45,0:12:54.75,Default,Tomita,0000,0000,0000,,Natori!
+Dialogue: 0,0:12:54.75,0:12:55.81,Default,Tomita,0000,0000,0000,,You okay?
+Dialogue: 0,0:12:58.56,0:13:00.43,Default,Tomita,0000,0000,0000,,You look pale.
+Dialogue: 0,0:13:02.06,0:13:03.40,Default,Natori,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:13:03.83,0:13:05.27,Default,Tomita,0000,0000,0000,,If you say so.
+Dialogue: 0,0:13:05.27,0:13:07.06,Default,Friend,0000,0000,0000,,Hey, Tomita!
+Dialogue: 0,0:13:07.70,0:13:09.21,Default,Friend,0000,0000,0000,,Let's go to the school store.
+Dialogue: 0,0:13:09.21,0:13:10.37,Default,Tomita,0000,0000,0000,,Okay!
+Dialogue: 0,0:13:12.65,0:13:14.63,Default,Friend,0000,0000,0000,,Just ignore Natori.
+Dialogue: 0,0:13:14.63,0:13:15.75,Default,Friend,0000,0000,0000,,He's creepy.
+Dialogue: 0,0:13:15.75,0:13:17.85,Default,Tomita,0000,0000,0000,,Is he really?
+Dialogue: 0,0:13:17.85,0:13:19.19,Default,Friend,0000,0000,0000,,Let's go.
+Dialogue: 0,0:13:19.19,0:13:20.24,Default,Tomita,0000,0000,0000,,Okay.
+Dialogue: 0,0:13:21.09,0:13:22.40,Italics,Natori,0000,0000,0000,,Ow...
+Dialogue: 0,0:13:30.60,0:13:32.64,Default,Yokai,0000,0000,0000,,I'll make you suffer.
+Dialogue: 0,0:13:32.64,0:13:35.98,Default,Yokai,0000,0000,0000,,I'll make you suffer. I'll make you suffer.
+Dialogue: 0,0:13:37.99,0:13:39.85,Italics,Natori,0000,0000,0000,,My body feels so heavy.
+Dialogue: 0,0:13:40.26,0:13:41.91,Italics,Natori,0000,0000,0000,,Oh, dear.
+Dialogue: 0,0:13:42.44,0:13:44.25,Default,Urihime,0000,0000,0000,,Hey, you.
+Dialogue: 0,0:13:45.41,0:13:48.56,Default,Urihime,0000,0000,0000,,You're possessed by a yokai, aren't you?
+Dialogue: 0,0:14:02.62,0:14:04.61,Default,Natori,0000,0000,0000,,Are you the one who called me?
+Dialogue: 0,0:14:05.17,0:14:06.76,Default,Urihime,0000,0000,0000,,Can you see me?
+Dialogue: 0,0:14:07.22,0:14:09.51,Default,Urihime,0000,0000,0000,,Little brat.
+Dialogue: 0,0:14:11.91,0:14:18.27,Default,Urihime,0000,0000,0000,,I'm willing to tell you how to get \Nrid of that thing on your right arm.
+Dialogue: 0,0:14:18.67,0:14:20.65,Default,Natori,0000,0000,0000,,Do you know something?
+Dialogue: 0,0:14:20.65,0:14:24.48,Default,Urihime,0000,0000,0000,,But grant my wish in exchange.
+Dialogue: 0,0:14:24.48,0:14:27.77,Default,Natori,0000,0000,0000,,You want me to trust the words \Nof a yokai I barely know?
+Dialogue: 0,0:14:27.77,0:14:32.84,Default,Urihime,0000,0000,0000,,I'm ugly, so I can understand \Nwhy you wouldn't trust me.
+Dialogue: 0,0:14:32.84,0:14:38.29,Default,Urihime,0000,0000,0000,,But it's not often that those who \Ncan see yokai pass this way.
+Dialogue: 0,0:14:38.93,0:14:41.95,Default,Urihime,0000,0000,0000,,I have to take my chance.
+Dialogue: 0,0:14:41.95,0:14:44.26,Default,Natori,0000,0000,0000,,I can't say I'll be able to help.
+Dialogue: 0,0:14:44.26,0:14:46.67,Default,Natori,0000,0000,0000,,But what is your wish?
+Dialogue: 0,0:14:47.44,0:14:50.43,Default,Urihime,0000,0000,0000,,Exorcise me.
+Dialogue: 0,0:14:51.51,0:14:52.67,Default,Natori,0000,0000,0000,,Why?
+Dialogue: 0,0:14:53.10,0:14:57.48,Default,Urihime,0000,0000,0000,,I once served a man of power.
+Dialogue: 0,0:14:57.48,0:15:04.43,Default,Urihime,0000,0000,0000,,But he abandoned me because \NI was ugly and useless.
+Dialogue: 0,0:15:04.88,0:15:08.69,Default,Urihime,0000,0000,0000,,And ever since then,\N I've been sad, so sad...
+Dialogue: 0,0:15:09.18,0:15:11.95,Default,Urihime,0000,0000,0000,,How long am I to suffer?
+Dialogue: 0,0:15:12.52,0:15:14.83,Default,Urihime,0000,0000,0000,,I've suffered enough.
+Dialogue: 0,0:15:15.32,0:15:16.45,Default,Urihime,0000,0000,0000,,Enough.
+Dialogue: 0,0:15:18.20,0:15:20.62,Default,Natori,0000,0000,0000,,I'm sorry, but I can't.
+Dialogue: 0,0:15:22.45,0:15:26.47,Default,Natori,0000,0000,0000,,I can't exorcise one who is not evil.
+Dialogue: 0,0:15:26.95,0:15:28.21,Default,Natori,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:15:38.74,0:15:41.70,Italics,Natori,0000,0000,0000,,I feel stupid.
+Dialogue: 0,0:15:41.70,0:15:46.23,Italics,Natori,0000,0000,0000,,I should've just lied and gotten her \Nto tell me how to exorcise this thing.
+Dialogue: 0,0:15:46.71,0:15:51.49,Italics,Natori,0000,0000,0000,,I should've just ignored \Nthe yokai hurting Tomita.
+Dialogue: 0,0:15:51.81,0:15:57.01,Italics,Natori,0000,0000,0000,,I should've just had the strength of \Nheart to exorcise that poor yokai,
+Dialogue: 0,0:15:57.01,0:16:02.68,Italics,Natori,0000,0000,0000,,or the strength to get involved \Nwithout fearing reprisal.
+Dialogue: 0,0:16:06.03,0:16:10.63,Italics,Natori,0000,0000,0000,,It feels like it's getting better. \NIs there something I can do?
+Dialogue: 0,0:16:12.79,0:16:16.25,Default,Sumi,0000,0000,0000,,Shuichi-san, how are you feeling?
+Dialogue: 0,0:16:16.25,0:16:17.77,Default,Sumi,0000,0000,0000,,I made rice porridge.
+Dialogue: 0,0:16:17.77,0:16:19.77,Default,Natori,0000,0000,0000,,Thanks, Sumi-san.
+Dialogue: 0,0:16:19.77,0:16:21.79,Default,Natori,0000,0000,0000,,Leave it there.
+Dialogue: 0,0:16:21.79,0:16:26.15,Default,Sumi,0000,0000,0000,,Oh, and you have a visitor.
+Dialogue: 0,0:16:27.52,0:16:29.78,Default,Matoba,0000,0000,0000,,Hello, Shuichi-san.
+Dialogue: 0,0:16:29.78,0:16:31.27,Default,Natori,0000,0000,0000,,Matoba!
+Dialogue: 0,0:16:31.27,0:16:32.98,Default,Natori,0000,0000,0000,,What are you doing here?
+Dialogue: 0,0:16:32.98,0:16:37.89,Default,Natori,0000,0000,0000,,Wouldn't it cause trouble if someone saw \Nyou visiting the disgraced Natori family?
+Dialogue: 0,0:16:37.89,0:16:39.35,Default,Matoba,0000,0000,0000,,It would, indeed.
+Dialogue: 0,0:16:39.35,0:16:43.37,Default,Matoba,0000,0000,0000,,And the barrier here is \Nold and full of holes.
+Dialogue: 0,0:16:43.37,0:16:46.67,Default,Matoba,0000,0000,0000,,So come on, let's go.
+Dialogue: 0,0:16:47.52,0:16:49.92,Default,Matoba,0000,0000,0000,,I'm sure you're not busy,
+Dialogue: 0,0:16:49.92,0:16:53.31,Default,Matoba,0000,0000,0000,,so let's do an experiment together.
+Dialogue: 0,0:16:53.66,0:16:54.80,Default,Natori,0000,0000,0000,,An experiment?
+Dialogue: 0,0:16:54.80,0:16:58.30,Default,Matoba,0000,0000,0000,,I'll rip off that thing \Non your right shoulder.
+Dialogue: 0,0:17:00.03,0:17:01.34,Default,Matoba,0000,0000,0000,,What will you do?
+Dialogue: 0,0:17:03.29,0:17:05.06,Default,Natori,0000,0000,0000,,When did you notice?
+Dialogue: 0,0:17:05.06,0:17:09.30,Default,Matoba,0000,0000,0000,,I noticed a burning smell coming\N from you during the meeting.
+Dialogue: 0,0:17:09.30,0:17:12.57,Default,Matoba,0000,0000,0000,,I couldn't see it then, but now I can.
+Dialogue: 0,0:17:13.03,0:17:16.01,Default,Matoba,0000,0000,0000,,It's absorbing your power, right?
+Dialogue: 0,0:17:16.01,0:17:17.80,Default,Matoba,0000,0000,0000,,But this one is...
+Dialogue: 0,0:17:18.57,0:17:19.73,Default,Natori,0000,0000,0000,,What?
+Dialogue: 0,0:17:19.73,0:17:21.03,Default,Matoba,0000,0000,0000,,Never mind.
+Dialogue: 0,0:17:21.03,0:17:23.20,Default,Matoba,0000,0000,0000,,So, where did you find it?
+Dialogue: 0,0:17:23.20,0:17:26.20,Default,Natori,0000,0000,0000,,It grabbed onto me when it was \Nwandering around the school.
+Dialogue: 0,0:17:28.26,0:17:29.97,Default,Natori,0000,0000,0000,,No, sorry.
+Dialogue: 0,0:17:29.97,0:17:32.45,Default,Natori,0000,0000,0000,,It was possessing a classmate.
+Dialogue: 0,0:17:34.38,0:17:36.83,Default,Matoba,0000,0000,0000,,Did that classmate do something, you think?
+Dialogue: 0,0:17:36.83,0:17:38.96,Default,Matoba,0000,0000,0000,,Something to make it possess him?
+Dialogue: 0,0:17:39.22,0:17:41.38,Default,Natori,0000,0000,0000,,I don't think he's the type.
+Dialogue: 0,0:17:41.38,0:17:42.93,Default,Matoba,0000,0000,0000,,What is he like?
+Dialogue: 0,0:17:42.93,0:17:44.96,Default,Natori,0000,0000,0000,,His name is Tomita Haruomi.
+Dialogue: 0,0:17:45.24,0:17:47.48,Default,Natori,0000,0000,0000,,He's cheerful and kind.
+Dialogue: 0,0:17:47.48,0:17:49.48,Default,Natori,0000,0000,0000,,I don't know much else.
+Dialogue: 0,0:17:49.48,0:17:50.32,Default,Matoba,0000,0000,0000,,I see.
+Dialogue: 0,0:17:51.82,0:17:52.60,Default,Natori,0000,0000,0000,,Ow.
+Dialogue: 0,0:17:53.11,0:17:56.51,Default,Matoba,0000,0000,0000,,Huh? That didn't do it either.
+Dialogue: 0,0:17:56.51,0:17:58.75,Default,Natori,0000,0000,0000,,You really are experimenting, huh?
+Dialogue: 0,0:17:58.75,0:18:00.14,Default,Matoba,0000,0000,0000,,Of course.
+Dialogue: 0,0:18:03.25,0:18:07.74,Default,Matoba,0000,0000,0000,,I thought we might be able to use \Nthis yokai again, but I guess not.
+Dialogue: 0,0:18:07.74,0:18:09.41,Italics,Natori,0000,0000,0000,,"Again"?
+Dialogue: 0,0:18:09.41,0:18:14.62,Default,Matoba,0000,0000,0000,,It's all puffed up and can't \Nunderstand speech anymore.
+Dialogue: 0,0:18:14.62,0:18:16.87,Default,Matoba,0000,0000,0000,,It's too far gone, I'm sure.
+Dialogue: 0,0:18:17.29,0:18:20.76,Default,Matoba,0000,0000,0000,,Once it shows itself, we separate \Nit with this talisman,
+Dialogue: 0,0:18:21.28,0:18:23.51,Default,Matoba,0000,0000,0000,,and lure it into this pot.
+Dialogue: 0,0:18:24.18,0:18:25.39,Default,Natori,0000,0000,0000,,Thanks.
+Dialogue: 0,0:18:25.67,0:18:28.65,Default,Matoba,0000,0000,0000,,I'm not just here for \Nyour sake, Shuichi-san.
+Dialogue: 0,0:18:28.65,0:18:30.83,Default,Matoba,0000,0000,0000,,Our goals are merely aligned for now.
+Dialogue: 0,0:18:33.00,0:18:35.40,Default,Matoba,0000,0000,0000,,You're not going to take \Na familiar, Shuichi-san?
+Dialogue: 0,0:18:35.40,0:18:36.40,Default,Natori,0000,0000,0000,,A familiar?
+Dialogue: 0,0:18:36.66,0:18:41.08,Default,Matoba,0000,0000,0000,,I know if I had a yokai who \Nwould make a promise with me,
+Dialogue: 0,0:18:41.52,0:18:44.79,Default,Matoba,0000,0000,0000,,I would treasure it.
+Dialogue: 0,0:18:52.06,0:18:53.12,Default,Natori,0000,0000,0000,,Here it comes!
+Dialogue: 0,0:19:00.59,0:19:03.80,Default,Matoba,0000,0000,0000,,I call its name, and \Nnothing of color answers.
+Dialogue: 0,0:19:03.80,0:19:06.69,Default,Matoba,0000,0000,0000,,By this paper, be separated \Nfrom thy vessel...
+Dialogue: 0,0:19:08.30,0:19:11.68,Default,Both,0000,0000,0000,,You who taints thy vessel, begone!
+Dialogue: 0,0:19:14.05,0:19:15.62,Default,Natori,0000,0000,0000,,It came off.
+Dialogue: 0,0:19:16.32,0:19:17.72,Default,Matoba,0000,0000,0000,,Dinnertime.
+Dialogue: 0,0:19:29.70,0:19:32.45,Default,Natori,0000,0000,0000,,What is that?
+Dialogue: 0,0:19:32.45,0:19:34.50,Default,Natori,0000,0000,0000,,Matoba...
+Dialogue: 0,0:19:34.50,0:19:35.62,Default,Matoba,0000,0000,0000,,Shuichi-san?
+Dialogue: 0,0:19:37.04,0:19:41.61,Italics,Natori,0000,0000,0000,,Seeing the happy look on his face as \Nhe closed the lid, I understood.
+Dialogue: 0,0:19:42.05,0:19:45.88,Italics,Natori,0000,0000,0000,,He really didn't come to save me.
+Dialogue: 0,0:19:46.45,0:19:52.64,Italics,Natori,0000,0000,0000,,He probably just wanted to feed \Nwhatever he had in that pot.
+Dialogue: 0,0:19:58.46,0:20:00.09,Default,Natori,0000,0000,0000,,Where are we?
+Dialogue: 0,0:20:00.09,0:20:01.91,Default,Matoba,0000,0000,0000,,Your yard.
+Dialogue: 0,0:20:02.52,0:20:03.74,Default,Matoba,0000,0000,0000,,It's very nice.
+Dialogue: 0,0:20:04.04,0:20:06.11,Default,Natori,0000,0000,0000,,Did you carry me here?
+Dialogue: 0,0:20:07.21,0:20:11.50,Default,Natori,0000,0000,0000,,Seiji, what are you doing with \Nthat thing you're raising?
+Dialogue: 0,0:20:12.24,0:20:15.86,Default,Matoba,0000,0000,0000,,It listens to me, just a little.
+Dialogue: 0,0:20:16.87,0:20:18.78,Default,Matoba,0000,0000,0000,,Oh, Shuichi-san.
+Dialogue: 0,0:20:19.24,0:20:22.51,Default,Matoba,0000,0000,0000,,Don't tell Nanase about this.
+Dialogue: 0,0:20:23.09,0:20:25.01,Default,Natori,0000,0000,0000,,Don't tell Nanase-san?
+Dialogue: 0,0:20:25.01,0:20:26.73,Default,Matoba,0000,0000,0000,,See you around.
+Dialogue: 0,0:20:26.73,0:20:28.13,Default,Natori,0000,0000,0000,,Thanks for your help.
+Dialogue: 0,0:20:28.76,0:20:31.89,Default,Natori,0000,0000,0000,,If you ever get in real trouble, come here.
+Dialogue: 0,0:20:31.89,0:20:34.02,Default,Natori,0000,0000,0000,,I can at least listen to your problems.
+Dialogue: 0,0:20:35.87,0:20:37.40,Default,Matoba,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:20:38.09,0:20:40.00,Default,Matoba,0000,0000,0000,,I'm totally fine.
+Dialogue: 0,0:20:41.41,0:20:45.67,Italics,Natori,0000,0000,0000,,I was curious about what he said, \Nso I looked into it a little.
+Dialogue: 0,0:20:46.36,0:20:51.66,Italics,Natori,0000,0000,0000,,Perhaps it was Nanase who \Ncalled me to that meeting,
+Dialogue: 0,0:20:52.03,0:20:55.04,Italics,Natori,0000,0000,0000,,to exorcise the familiar that fled,
+Dialogue: 0,0:20:55.35,0:21:00.59,Italics,Natori,0000,0000,0000,,because the head of the Nanase clan \Ntwo generations ago was named "Haruomi."
+Dialogue: 0,0:21:00.99,0:21:03.26,Default,Natori,0000,0000,0000,,The same name as Tomita.
+Dialogue: 0,0:21:04.24,0:21:07.07,Italics,Natori,0000,0000,0000,,Did the name "Haruomi" attract it?
+Dialogue: 0,0:21:07.85,0:21:12.05,Italics,Natori,0000,0000,0000,,Was it longing... or hatred? \NThere's no way to know.
+Dialogue: 0,0:21:12.48,0:21:16.81,Italics,Natori,0000,0000,0000,,But perhaps Matoba took care of the problem \Nin secret, for the Nanase clan's sake?
+Dialogue: 0,0:21:18.29,0:21:23.70,Italics,Natori,0000,0000,0000,,He makes me angry, but \NI never saw that pot again.
+Dialogue: 0,0:21:24.78,0:21:27.20,Flashback,Matoba,0000,0000,0000,,You're not going to take \Na familiar, Shuichi-san?
+Dialogue: 0,0:21:27.85,0:21:28.94,Flashback,Matoba,0000,0000,0000,,I...
+Dialogue: 0,0:21:29.89,0:21:32.11,Default,Natori,0000,0000,0000,,I can't exorcise you,
+Dialogue: 0,0:21:32.11,0:21:33.95,Default,Natori,0000,0000,0000,,but will you teach me things?
+Dialogue: 0,0:21:34.95,0:21:37.30,Default,Natori,0000,0000,0000,,You can ignore me if you like,
+Dialogue: 0,0:21:37.30,0:21:40.71,Default,Natori,0000,0000,0000,,but if you'll talk to me...
+Dialogue: 0,0:21:42.00,0:21:44.62,Default,Natori,0000,0000,0000,,Those vines are snake gourd.
+Dialogue: 0,0:21:45.08,0:21:48.42,Default,Natori,0000,0000,0000,,So can I call you "Urihime" (Gourd Princess)?
+Dialogue: 0,0:21:51.69,0:21:54.01,Italics,Natori,0000,0000,0000,,I have to move forward, too.
+Dialogue: 0,0:21:54.62,0:21:57.19,Italics,Natori,0000,0000,0000,,Overcome my troubles one by one.
+Dialogue: 0,0:21:57.99,0:22:00.68,Italics,Natori,0000,0000,0000,,Striving to become the person I'd like to be.
+Dialogue: 0,0:23:34.95,0:23:40.03,Natsume-preview right,Natori,0000,0000,0000,,Watch Us Again{\i1}!
+

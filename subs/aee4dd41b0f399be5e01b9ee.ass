@@ -1,0 +1,350 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Britannic Bold,34,&H008080FF,&H008080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q1,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q2,Britannic Bold,34,&H004080FF,&H004080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q3,Times New Roman,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q4,Arial,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q5,Arial,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q6,Arial,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q7,DomBold BT,39,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q8,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q9,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q10,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q11,Britannic Bold,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q12,Britannic Bold,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q13,DomCasual BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q14,Kristen ITC,34,&H00FFFF80,&H00FFFF80,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q15,Kristen ITC,34,&H00C080FF,&H00C080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q16,Kristen ITC,34,&H0080FF80,&H0080FF80,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q17,Kristen ITC,34,&H0080FF80,&H0080FF80,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q18,Britannic Bold,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:13.85,0:00:18.48,Q0,,0,0,0,,Yuuhi Shopping District
+Dialogue: 1,0:00:18.10,0:00:20.73,Q1,,0,0,0,,Daddy... Mommy...
+Dialogue: 1,0:00:21.48,0:00:25.65,Q1,,0,0,0,,What's the matter, little lady? Are you lost?
+Dialogue: 1,0:00:25.65,0:00:27.35,Q1,,0,0,0,,Ah, a weirdo!
+Dialogue: 1,0:00:27.35,0:00:31.10,Q1,,0,0,0,,I got separated from my parents,\Nand now a weirdo is talking to me! This is bad!
+Dialogue: 1,0:00:31.10,0:00:32.94,Q1,,0,0,0,,Whoa there, modern missy.
+Dialogue: 1,0:00:32.94,0:00:34.52,Q1,,0,0,0,,Okay, I was wrong.
+Dialogue: 1,0:00:34.52,0:00:36.56,Q1,,0,0,0,,I apologize, so please stop crying.
+Dialogue: 1,0:00:36.90,0:00:38.98,Q1,,0,0,0,,You're going to try to bribe me, like,
+Dialogue: 1,0:00:38.98,0:00:41.56,Q1,,0,0,0,,"How about we spend the night together for $200?"\Naren't you?
+Dialogue: 1,0:00:41.56,0:00:42.52,Q1,,0,0,0,,How awful!
+Dialogue: 1,0:00:42.52,0:00:44.56,Q1,,0,0,0,,Of course not!\NI'm begging you, tone it down with the delusions.
+Dialogue: 1,0:00:44.56,0:00:47.90,Q1,,0,0,0,,Honestly, there's no way I'm doing anything\Nwith someone less than two-thirds my age!
+Dialogue: 1,0:00:47.90,0:00:49.56,Q1,,0,0,0,,You don't have to defend yourself so desperately.
+Dialogue: 1,0:00:49.56,0:00:55.27,Q1,,0,0,0,,I may be at the age where I'm getting interested in\Nolder men, but blue guys with four ears are a bit much.
+Dialogue: 1,0:00:55.52,0:00:57.98,Q1,,0,0,0,,Looks like I got dumped even though I wasn't trying.
+Dialogue: 1,0:00:57.98,0:01:01.56,Q1,,0,0,0,,That sure is something...\NYou modern missies are frightening.
+Dialogue: 1,0:01:03.10,0:01:07.06,Q1,,0,0,0,,Thanks for playing with me, mister.\NIt helped kill some time.
+Dialogue: 1,0:01:07.06,0:01:09.98,Q1,,0,0,0,,You hurry on home before it gets dark out, okay?
+Dialogue: 1,0:01:10.15,0:01:13.73,Q1,,0,0,0,,And there are some real weirdos\Nwho prowl around here, so you be careful.
+Dialogue: 1,0:01:14.10,0:01:15.85,Q1,,0,0,0,,You too, mister.
+Dialogue: 1,0:01:15.85,0:01:17.94,Q1,,0,0,0,,Oh right, I didn't ask your name.
+Dialogue: 1,0:01:17.94,0:01:20.56,Q1,,0,0,0,,What, to report me or something?
+Dialogue: 1,0:01:20.56,0:01:22.94,Q1,,0,0,0,,No, I'm just curious. My name is Rika.
+Dialogue: 1,0:01:23.19,0:01:24.65,Q1,,0,0,0,,That's a cute name.
+Dialogue: 1,0:01:24.65,0:01:28.31,Q1,,0,0,0,,I'm Mouseman, an invincible old-timer\Nwho works at a convenience store.
+Dialogue: 1,0:01:28.31,0:01:30.48,Q1,,0,0,0,,I'm no weirdo!
+Dialogue: 1,0:01:30.73,0:01:33.02,Q2,,0,0,0,,Yuuhi Shopping District
+Dialogue: 1,0:01:31.19,0:01:33.06,Q1,,0,0,0,,Thanks, Mouseman!
+Dialogue: 1,0:01:33.06,0:01:35.06,Q1,,0,0,0,,See you later!
+Dialogue: 1,0:01:37.98,0:01:40.27,Q1,,0,0,0,,What a weird kid.
+Dialogue: 1,0:01:48.77,0:01:50.81,Q1,,0,0,0,,Mister!
+Dialogue: 1,0:01:59.02,0:02:01.31,Q1,,0,0,0,,What just happened?
+Dialogue: 1,0:02:01.69,0:02:03.98,Q1,,0,0,0,,It seriously hurts, and I feel hot.
+Dialogue: 1,0:02:03.98,0:02:06.60,Q1,,0,0,0,,Is that the smell of my blood?
+Dialogue: 1,0:02:07.56,0:02:09.94,Q1,,0,0,0,,I seriously am an idiot...
+Dialogue: 1,0:02:10.56,0:02:12.98,Q1,,0,0,0,,Ah, that girl...
+Dialogue: 1,0:02:15.44,0:02:20.27,Q1,,0,0,0,,So today's the final day of my life, huh?
+Dialogue: 1,0:02:20.27,0:02:24.15,Q1,,0,0,0,,Well, I guess it was a pretty fun ride.
+Dialogue: 1,0:02:39.60,0:02:42.60,Q1,,0,0,0,,So I got drunk and passed out, huh?
+Dialogue: 1,0:02:42.85,0:02:46.52,Q1,,0,0,0,,That was another weirdly real dream.
+Dialogue: 1,0:02:48.52,0:02:50.90,Q1,,0,0,0,,I've been having a lot of dreams where I die lately.
+Dialogue: 1,0:02:51.56,0:02:55.90,Q1,,0,0,0,,Getting hit by a car, hanging myself, suicide with a gun...
+Dialogue: 1,0:02:55.90,0:02:57.77,Q1,,0,0,0,,I've died all sorts of ways.
+Dialogue: 1,0:02:57.77,0:03:03.73,Q1,,0,0,0,,Those dreams all feel strangely real,\Nand the sensation of dying remains into the morning.
+Dialogue: 1,0:03:04.02,0:03:05.85,Q1,,0,0,0,,I'm home.
+Dialogue: 1,0:03:08.65,0:03:10.31,Q1,,0,0,0,,Still, in the end they're just dreams.
+Dialogue: 1,0:03:10.31,0:03:12.77,Q1,,0,0,0,,Give them half a day and they slip away,
+Dialogue: 1,0:03:12.77,0:03:15.02,Q1,,0,0,0,,and it's back to everyday life.
+Dialogue: 1,0:03:18.40,0:03:21.23,Q1,,0,0,0,,A message? Oh, from her.
+Dialogue: 1,0:03:24.69,0:03:26.23,Q1,,0,0,0,,Misato?
+Dialogue: 1,0:03:26.23,0:03:28.90,Q6,,0,0,0,,From Misato
+Dialogue: 1,0:03:26.77,0:03:28.31,Q1,,0,0,0,,Right, Misato!
+Dialogue: 1,0:03:29.19,0:03:33.31,Q1,,0,0,0,,"I'll be waiting at the usual park."
+Dialogue: 1,0:03:42.10,0:03:44.85,Q1,,0,0,0,,Sorry for the wait.
+Dialogue: 1,0:03:45.73,0:03:47.10,Q1,,0,0,0,,No worries.
+Dialogue: 1,0:03:47.31,0:03:52.60,Q1,,0,0,0,,If you take one line from "wait," it turns into "samurai."
+Dialogue: 1,0:03:52.60,0:03:54.90,Q1,,0,0,0,,I'm the samurai, Mouseman.
+Dialogue: 1,0:03:56.77,0:03:58.60,Q1,,0,0,0,,What are you talking about?
+Dialogue: 1,0:03:59.48,0:04:01.98,Q1,,0,0,0,,Wait? Samurai?
+Dialogue: 1,0:04:02.94,0:04:05.56,Q1,,0,0,0,,Oh, I see.
+Dialogue: 1,0:04:10.94,0:04:14.19,Q1,,0,0,0,,I woke up in a garbage pile today.
+Dialogue: 1,0:04:14.19,0:04:16.44,Q1,,0,0,0,,You drank too much again, didn't you?
+Dialogue: 1,0:04:17.40,0:04:20.73,Q1,,0,0,0,,I felt like garbage too when I was buried in the stuff.
+Dialogue: 1,0:04:21.48,0:04:23.44,Q1,,0,0,0,,Don't worry.
+Dialogue: 1,0:04:23.44,0:04:28.40,Q1,,0,0,0,,You're not trash, and no one will throw you out.
+Dialogue: 1,0:04:28.85,0:04:31.90,Q1,,0,0,0,,You're the only one who would tell me that.
+Dialogue: 1,0:04:31.90,0:04:35.98,Q1,,0,0,0,,Really? You don't have many friends, do you?
+Dialogue: 1,0:04:36.44,0:04:39.06,Q1,,0,0,0,,It's not the number of friends you've got, but the quality.
+Dialogue: 1,0:04:39.40,0:04:44.90,Q1,,0,0,0,,You're the best female friend a guy could have.\NOr putting it in English, the perfect girl friend!
+Dialogue: 1,0:04:45.65,0:04:48.23,Q1,,0,0,0,,Don't go saying weird stuff like that.
+Dialogue: 1,0:04:48.23,0:04:52.15,Q1,,0,0,0,,Still, I guess that's part of what makes you so interesting.
+Dialogue: 1,0:04:59.23,0:05:01.60,Q1,,0,0,0,,I've been having these dreams lately.
+Dialogue: 1,0:05:01.60,0:05:03.40,Q1,,0,0,0,,Dreams?
+Dialogue: 1,0:05:03.60,0:05:05.27,Q1,,0,0,0,,Dreams where I die.
+Dialogue: 1,0:05:05.69,0:05:07.56,Q1,,0,0,0,,How awful.
+Dialogue: 1,0:05:07.56,0:05:15.10,Q1,,0,0,0,,When I'm in the dreams it feels so real, so much so\Nthat when I wake up reality feels like the dream.
+Dialogue: 1,0:05:15.10,0:05:17.81,Q1,,0,0,0,,Save the sleeptalk for when you're actually asleep.
+Dialogue: 1,0:05:17.81,0:05:21.06,Q1,,0,0,0,,You're alive and here with me, and that's what's real.
+Dialogue: 1,0:05:21.06,0:05:22.44,Q1,,0,0,0,,I guess you're right.
+Dialogue: 1,0:05:22.44,0:05:24.77,Q1,,0,0,0,,Seriously, what's the matter with me?
+Dialogue: 1,0:05:27.94,0:05:30.31,Q1,,0,0,0,,Come on, let's get to sleep.
+Dialogue: 1,0:05:30.73,0:05:32.73,Q1,,0,0,0,,Yeah, goodnight.
+Dialogue: 1,0:05:39.90,0:05:45.85,Q1,,0,0,0,,The number you have dialed is not in service...
+Dialogue: 1,0:05:45.85,0:05:48.52,Q1,,0,0,0,,Mouseman, I can't stay with you.
+Dialogue: 1,0:05:48.52,0:05:50.31,Q1,,0,0,0,,Mouseman, I can't stay with you.
+Dialogue: 1,0:05:48.52,0:05:50.31,Q8,,0,0,0,,I'm sick and tired of being with you.
+Dialogue: 1,0:05:50.31,0:05:52.15,Q1,,0,0,0,,You're the worst, the worst, the worst!
+Dialogue: 1,0:05:50.31,0:05:52.15,Q8,,0,0,0,,I'm sick and tired of being with you.
+Dialogue: 1,0:05:52.15,0:05:54.27,Q1,,0,0,0,,You're the worst, the worst, the worst!
+Dialogue: 1,0:05:54.27,0:05:54.98,Q1,,0,0,0,,You're the worst, the worst, the worst!
+Dialogue: 1,0:05:54.27,0:05:54.98,Q8,,0,0,0,,Don't drag me into your self-conceited lifestyle.
+Dialogue: 1,0:05:54.98,0:05:56.44,Q8,,0,0,0,,Don't drag me into your self-conceited lifestyle.
+Dialogue: 1,0:05:56.44,0:05:58.15,Q1,,0,0,0,,When I was in pain and suffering, you weren't there.
+Dialogue: 1,0:05:56.44,0:05:58.15,Q8,,0,0,0,,Don't drag me into your self-conceited lifestyle.
+Dialogue: 1,0:05:58.15,0:06:00.23,Q1,,0,0,0,,When I was in pain and suffering, you weren't there.
+Dialogue: 1,0:06:00.23,0:06:02.40,Q1,,0,0,0,,When I was in pain and suffering, you weren't there.
+Dialogue: 1,0:06:00.23,0:06:02.40,Q8,,0,0,0,,No, no!
+Dialogue: 1,0:06:02.40,0:06:04.27,Q1,,0,0,0,,I never want to talk to you again.
+Dialogue: 1,0:06:02.40,0:06:04.27,Q8,,0,0,0,,You only cause problems for me.
+Dialogue: 1,0:06:04.27,0:06:06.77,Q1,,0,0,0,,I never want to talk to you again.
+Dialogue: 1,0:06:04.27,0:06:06.77,Q8,,0,0,0,,I never want to talk to you again.
+Dialogue: 1,0:06:06.77,0:06:10.35,Q1,,0,0,0,,I never want to talk to you again!
+Dialogue: 1,0:06:10.35,0:06:12.77,Q1,,0,0,0,,Got it...
+Dialogue: 1,0:06:22.69,0:06:25.77,Q1,,0,0,0,,So I passed out drunk again, huh?
+Dialogue: 1,0:06:27.27,0:06:29.98,Q1,,0,0,0,,That was another realistic one.
+Dialogue: 1,0:06:29.98,0:06:31.90,Q1,,0,0,0,,Am I back in reality now?
+Dialogue: 1,0:06:32.65,0:06:35.02,Q1,,0,0,0,,Oh yeah, I've got to contact Misato.
+Dialogue: 1,0:06:36.19,0:06:38.77,Q1,,0,0,0,,I don't have any contact for Misato.
+Dialogue: 1,0:06:38.77,0:06:40.44,Q1,,0,0,0,,Did she block me?
+Dialogue: 1,0:06:41.48,0:06:43.98,Q1,,0,0,0,,So it wasn't all a dream?
+Dialogue: 1,0:06:53.56,0:06:54.98,Q1,,0,0,0,,What's with you?
+Dialogue: 1,0:06:54.98,0:06:57.98,Q1,,0,0,0,,You contact me for the first time in a while,\Nand now you're talking about another woman?
+Dialogue: 1,0:06:58.27,0:07:01.77,Q1,,0,0,0,,I've mentioned Misato to you at least a bit, haven't I?
+Dialogue: 1,0:07:01.77,0:07:03.40,Q1,,0,0,0,,Not that I remember.
+Dialogue: 1,0:07:03.40,0:07:06.60,Q1,,0,0,0,,You sure you weren't dreaming or something?\NYou're acting weird.
+Dialogue: 1,0:07:07.06,0:07:09.23,Q1,,0,0,0,,You think so too, Yurika?
+Dialogue: 1,0:07:09.23,0:07:11.56,Q1,,0,0,0,,I feel real weird, honestly.
+Dialogue: 1,0:07:11.56,0:07:17.15,Q1,,0,0,0,,You really are an oddball, contacting me\Nout of the blue after years of not seeing each other.
+Dialogue: 1,0:07:17.15,0:07:20.44,Q1,,0,0,0,,Years? Don't you mean months?
+Dialogue: 1,0:07:21.10,0:07:24.06,Q1,,0,0,0,,Nah, it's been around three years by now.
+Dialogue: 1,0:07:24.06,0:07:26.90,Q1,,0,0,0,,You were worrying about something back then too.
+Dialogue: 1,0:07:26.90,0:07:30.81,Q1,,0,0,0,,Was I mixing you up with some other woman?
+Dialogue: 1,0:07:30.81,0:07:32.60,Q1,,0,0,0,,Ugh, you're the worst...
+Dialogue: 1,0:07:33.06,0:07:36.98,Q1,,0,0,0,,Still, that part of you gets me all excited\Nand draws me in, too.
+Dialogue: 1,0:07:36.98,0:07:40.60,Q1,,0,0,0,,Want to play with fire together again\Nand get that heart pounding?
+Dialogue: 1,0:07:41.48,0:07:45.56,Q1,,0,0,0,,You were just worrying about Misato,\Nand you're already making a pass at me?
+Dialogue: 1,0:07:45.56,0:07:47.19,Q1,,0,0,0,,Isn't that taking things a little fast?
+Dialogue: 1,0:07:47.52,0:07:48.94,Q1,,0,0,0,,Misato?
+Dialogue: 1,0:07:50.48,0:07:52.73,Q1,,0,0,0,,Right, Misato.
+Dialogue: 1,0:07:52.73,0:07:56.56,Q1,,0,0,0,,I feel like I'm having trouble telling dreams\Nand reality apart lately.
+Dialogue: 1,0:07:56.56,0:07:59.19,Q1,,0,0,0,,It sort of feels like it's all a dream.
+Dialogue: 1,0:07:59.52,0:08:00.60,Q1,,0,0,0,,Oh?
+Dialogue: 1,0:08:00.60,0:08:04.15,Q1,,0,0,0,,Then how about I show you a nice dream tonight?
+Dialogue: 1,0:08:04.15,0:08:06.52,Q1,,0,0,0,,Don't tease me so much.
+Dialogue: 1,0:08:17.02,0:08:22.56,Q1,,0,0,0,,It's all a dream... a dream... a dream...?
+Dialogue: 1,0:08:23.40,0:08:25.48,Q1,,0,0,0,,Who was that woman?
+Dialogue: 1,0:08:26.81,0:08:29.15,Q1,,0,0,0,,Am I in a dream right now?
+Dialogue: 1,0:08:29.90,0:08:31.60,Q1,,0,0,0,,I'd hate that.
+Dialogue: 1,0:08:31.60,0:08:33.15,Q1,,0,0,0,,I just want this to hurry up and end.
+Dialogue: 1,0:08:36.56,0:08:41.85,Q1,,0,0,0,,Man, looks like I'm doing something real stupid.
+Dialogue: 1,0:08:51.27,0:08:54.10,Q1,,0,0,0,,They really aren't just dreams after all...
+Dialogue: 1,0:08:54.10,0:08:55.19,Q1,,0,0,0,,I've...
+Dialogue: 1,0:08:56.52,0:08:58.15,Q1,,0,0,0,,died over and over.
+Dialogue: 1,0:08:59.10,0:09:01.15,Q1,,0,0,0,,But why?
+Dialogue: 1,0:09:01.98,0:09:03.85,Q1,,0,0,0,,Looks like you've reached your limit.
+Dialogue: 1,0:09:05.44,0:09:06.69,Q1,,0,0,0,,You are...?
+Dialogue: 1,0:09:06.69,0:09:09.65,Q1,,0,0,0,,I get the feeling I've met you somewhere before.
+Dialogue: 1,0:09:09.65,0:09:11.56,Q1,,0,0,0,,It's only natural that you don't remember.
+Dialogue: 1,0:09:11.56,0:09:12.77,Q1,,0,0,0,,I'm Rika.
+Dialogue: 1,0:09:13.85,0:09:15.27,Q1,,0,0,0,,I'm...
+Dialogue: 1,0:09:15.27,0:09:17.10,Q1,,0,0,0,,You're Mouseman.
+Dialogue: 1,0:09:17.10,0:09:18.19,Q1,,0,0,0,,I know.
+Dialogue: 1,0:09:18.85,0:09:22.73,Q1,,0,0,0,,Listen, there's somewhere I'd like you to come with me.
+Dialogue: 1,0:09:22.73,0:09:23.56,Q1,,0,0,0,,Huh?
+Dialogue: 1,0:09:26.31,0:09:29.10,Q1,,0,0,0,,This is where you wanted to bring me?
+Dialogue: 1,0:09:29.10,0:09:31.02,Q1,,0,0,0,,Yes, that's right.
+Dialogue: 1,0:09:31.02,0:09:32.56,Q1,,0,0,0,,It's your room.
+Dialogue: 1,0:09:32.56,0:09:34.69,Q1,,0,0,0,,When did you move here?
+Dialogue: 1,0:09:35.98,0:09:37.65,Q1,,0,0,0,,Two or three years back.
+Dialogue: 1,0:09:37.65,0:09:39.81,Q1,,0,0,0,,No wait, around ten years?
+Dialogue: 1,0:09:40.31,0:09:41.35,Q1,,0,0,0,,Um...
+Dialogue: 1,0:09:41.35,0:09:47.27,Q1,,0,0,0,,Can you remember anything, anything at all,\Nabout your time in elementary or middle school?
+Dialogue: 1,0:09:48.35,0:09:51.60,Q1,,0,0,0,,I mean, does that really matter?
+Dialogue: 1,0:09:51.60,0:09:54.27,Q1,,0,0,0,,It seems you truly have no memory of yourself.
+Dialogue: 1,0:09:54.90,0:09:57.94,Q1,,0,0,0,,Is that so strange?
+Dialogue: 1,0:09:58.27,0:09:59.48,Q1,,0,0,0,,It's fine.
+Dialogue: 1,0:09:59.48,0:10:03.44,Q1,,0,0,0,,Even without remembering that stuff, I'm still here now.
+Dialogue: 1,0:10:06.98,0:10:09.81,Q1,,0,0,0,,Actually, I guess it is weird...
+Dialogue: 1,0:10:10.23,0:10:12.44,Q1,,0,0,0,,Normally, you need your memory.
+Dialogue: 1,0:10:14.94,0:10:21.27,Q1,,0,0,0,,Have you ever had any doubts\Nwhen looking at your own blue skin and ears?
+Dialogue: 1,0:10:22.27,0:10:24.27,Q1,,0,0,0,,What, are those strange too?
+Dialogue: 1,0:10:24.27,0:10:26.19,Q1,,0,0,0,,Yes, very much so.
+Dialogue: 1,0:10:27.85,0:10:29.40,Q1,,0,0,0,,I see.
+Dialogue: 1,0:10:29.40,0:10:35.27,Q1,,0,0,0,,When you're in a dream, you don't have any doubts\Nabout all sorts of crazy things.
+Dialogue: 1,0:10:36.27,0:10:37.81,Q1,,0,0,0,,So this is a dream.
+Dialogue: 1,0:10:38.98,0:10:42.31,Q1,,0,0,0,,You've pushed past the starting line\Ntowards waking up from the dream.
+Dialogue: 1,0:10:43.02,0:10:45.81,Q1,,0,0,0,,Do you still feel that desire?
+Dialogue: 1,0:10:47.02,0:10:50.90,Q1,,0,0,0,,The thought of not waking from a dream\Ngives me the shivers.
+Dialogue: 1,0:10:50.90,0:10:53.10,Q1,,0,0,0,,Just who in the world are you, anyway?
+Dialogue: 1,0:10:55.02,0:10:57.90,Q1,,0,0,0,,I'm someone that you know.
+Dialogue: 1,0:11:01.02,0:11:04.15,Q1,,0,0,0,,I'm trying to help wake you up.
+Dialogue: 1,0:11:04.15,0:11:06.65,Q1,,0,0,0,,You'll be fine, no matter what the real world's like.
+Dialogue: 1,0:11:08.60,0:11:10.73,Q1,,0,0,0,,I'll show you it.
+Dialogue: 1,0:11:12.06,0:11:15.56,Q1,,0,0,0,,I'm begging you, keep the bad jokes to a minimum.
+Dialogue: 1,0:11:16.90,0:11:18.31,Q1,,0,0,0,,Close your eyes.
+Dialogue: 1,0:11:30.23,0:11:32.81,Q1,,0,0,0,,What is this?
+Dialogue: 1,0:11:32.81,0:11:34.65,Q1,,0,0,0,,It's like Hell, isn't it?
+Dialogue: 1,0:11:35.35,0:11:40.69,Q1,,0,0,0,,This is your production plant, as well as your reality.
+Dialogue: 1,0:11:41.35,0:11:46.60,Q1,,0,0,0,,I'm a little worried about if I'll even be able to understand,\Nbut do you mind explaining?
+Dialogue: 1,0:11:49.27,0:11:53.52,Q1,,0,0,0,,There was a particular research project\Nthat began decades ago.
+Dialogue: 1,0:11:53.90,0:11:56.94,Q1,,0,0,0,,It was meant to create eternal life\Nusing machine technology.
+Dialogue: 1,0:11:56.94,0:11:58.60,Q1,,0,0,0,,To make a human who wouldn't die.
+Dialogue: 1,0:11:59.31,0:12:02.23,Q1,,0,0,0,,That's mankind's dream.
+Dialogue: 1,0:12:03.06,0:12:07.40,Q1,,0,0,0,,The scientists stood up and challenged God,\Nbeginning their research.
+Dialogue: 1,0:12:08.90,0:12:12.40,Q1,,0,0,0,,To cut to the chase, you're one of the results.
+Dialogue: 1,0:12:13.19,0:12:15.77,Q1,,0,0,0,,I'm immortal?
+Dialogue: 1,0:12:16.81,0:12:19.23,Q1,,0,0,0,,There's footage summarizing the research.
+Dialogue: 1,0:12:20.40,0:12:22.56,Q1,,0,0,0,,I am Dr. Re:take.
+Dialogue: 1,0:12:23.06,0:12:25.31,Q1,,0,0,0,,I am a researcher of immortality...
+Dialogue: 1,0:12:26.81,0:12:30.81,Q1,,0,0,0,,using cloning technology to create bodies.
+Dialogue: 1,0:12:30.81,0:12:35.52,Q1,,0,0,0,,However, there's no purpose\Nto just duplicating a human being.
+Dialogue: 1,0:12:35.52,0:12:41.73,Q1,,0,0,0,,It cannot be called immortality unless\Nwe can recreate them with their personality intact.
+Dialogue: 1,0:12:42.40,0:12:47.23,Q1,,0,0,0,,And so, the idea was proposed\Nto upload and download memories.
+Dialogue: 1,0:12:48.02,0:12:52.06,Q1,,0,0,0,,We then take those memories and transplant them\Ninto a half-mechanized clone body.
+Dialogue: 1,0:12:52.73,0:12:58.19,Q1,,0,0,0,,Once that clone becomes active,\Nits memories are uploaded to the server,
+Dialogue: 1,0:12:58.19,0:13:04.56,Q1,,0,0,0,,and then once it dies,\Nthey are downloaded into a new mechanical brain.
+Dialogue: 1,0:13:05.23,0:13:10.10,Q1,,0,0,0,,The downloaded memories are adjusted\Nso the subject does not feel anything is out of place.
+Dialogue: 1,0:13:10.60,0:13:16.65,Q1,,0,0,0,,It's quite simple, but this is the method\Nfor immortality that we have invented.
+Dialogue: 1,0:13:16.98,0:13:20.73,Q1,,0,0,0,,However, there is still a flaw in this technique.
+Dialogue: 1,0:13:21.81,0:13:28.19,Q1,,0,0,0,,Once the subject has died once,\Nthey will die again and again in a short span.
+Dialogue: 1,0:13:29.77,0:13:31.65,Q1,,0,0,0,,They live short lives over and over,
+Dialogue: 1,0:13:31.65,0:13:35.40,Q1,,0,0,0,,being given whatever memories\Nare convenient each time.
+Dialogue: 1,0:13:35.40,0:13:41.23,Q1,,0,0,0,,It may be no different than dreaming.
+Dialogue: 1,0:13:42.77,0:13:46.40,Q1,,0,0,0,,That was the result of our research.
+Dialogue: 1,0:13:48.23,0:13:50.56,Q1,,0,0,0,,Such a thing isn't immortality.
+Dialogue: 1,0:13:51.35,0:13:58.48,Q1,,0,0,0,,We created a monster who cannot awake\Nfrom his endless dream.
+Dialogue: 1,0:14:01.23,0:14:03.06,Q1,,0,0,0,,Our research was a failure.
+Dialogue: 1,0:14:04.27,0:14:09.60,Q1,,0,0,0,,We have taken measures in regards to the\Nsubject created as a result,
+Dialogue: 1,0:14:09.60,0:14:14.10,Q1,,0,0,0,,and stepped down from this research.
+Dialogue: 1,0:14:16.98,0:14:21.98,Q1,,0,0,0,,A monster that can't tell fact from fiction\Nand can't wake from his dream...
+Dialogue: 1,0:14:22.48,0:14:23.98,Q1,,0,0,0,,That's me.
+Dialogue: 1,0:14:24.98,0:14:27.85,Q1,,0,0,0,,I've witnessed the moment of your death countless times.
+Dialogue: 1,0:14:28.73,0:14:31.35,Q1,,0,0,0,,I grew unable to bear it.
+Dialogue: 1,0:14:31.90,0:14:34.85,Q1,,0,0,0,,And so, I thought I would stop the adjustment\Nof your memories.
+Dialogue: 1,0:14:34.85,0:14:38.35,Q1,,0,0,0,,Who in the world are you\Nthat you can do something like that?
+Dialogue: 1,0:14:38.94,0:14:40.35,Q1,,0,0,0,,I am Rika.
+Dialogue: 1,0:14:40.85,0:14:47.77,Q1,,0,0,0,,An artificial human created alongside you\Nto continue granting you convenient memories.
+Dialogue: 1,0:14:48.40,0:14:52.52,Q1,,0,0,0,,I've woken up from my dream,\Nonly for things to feel even more unreal.
+Dialogue: 1,0:14:53.19,0:14:56.15,Q1,,0,0,0,,What will you do now?
+Dialogue: 1,0:14:56.60,0:15:01.85,Q1,,0,0,0,,Nothing will surprise me at this point,\Nso I want to see what it's like outside.
+Dialogue: 1,0:15:01.85,0:15:05.15,Q1,,0,0,0,,I see. Let's go together.
+Dialogue: 1,0:15:10.31,0:15:13.52,Q1,,0,0,0,,I haven't seen any human but you for decades.
+Dialogue: 1,0:15:14.40,0:15:15.77,Q1,,0,0,0,,This sure is something.
+Dialogue: 1,0:15:16.77,0:15:21.19,Q1,,0,0,0,,Several decades back,\Nwhile I was dreaming alongside you,
+Dialogue: 1,0:15:21.19,0:15:23.85,Q1,,0,0,0,,the town became like this.
+Dialogue: 1,0:15:24.98,0:15:29.73,Q1,,0,0,0,,Guess something like this would make you\Nwant to research immortality.
+Dialogue: 1,0:15:33.77,0:15:36.44,Q1,,0,0,0,,If you could choose...
+Dialogue: 1,0:15:37.35,0:15:43.65,Q1,,0,0,0,,If you could choose between dreams\Nwhere your memories are adjusted and this reality...
+Dialogue: 1,0:15:44.94,0:15:47.65,Q1,,0,0,0,,which would you pick?
+Dialogue: 1,0:15:52.31,0:15:53.44,Q1,,0,0,0,,Come with me.
+Dialogue: 1,0:15:58.73,0:16:05.19,Q1,,0,0,0,,If you choose to die once more,\Nyou'll wake up again in that trash heap in your dreams.
+Dialogue: 1,0:16:06.40,0:16:09.98,Q1,,0,0,0,,I'm fine either way, be it dreams or reality...
+Dialogue: 1,0:16:10.77,0:16:16.85,Q1,,0,0,0,,I may even be happier in the dream,\Nbut what would happen to you?
+Dialogue: 1,0:16:17.81,0:16:23.31,Q1,,0,0,0,,I would keep on playing the role of a character\Nin your dreams as I have till now.
+Dialogue: 1,0:16:23.98,0:16:25.56,Q1,,0,0,0,,That's all.
+Dialogue: 1,0:16:26.48,0:16:28.44,Q1,,0,0,0,,Don't go saying sad stuff like that.
+Dialogue: 1,0:16:28.44,0:16:31.35,Q1,,0,0,0,,I'm an artificial human made for that purpose, after all.
+Dialogue: 1,0:16:51.27,0:16:54.52,Q1,,0,0,0,,No matter how fun it may be,\Na dream's still just a dream in the end.
+Dialogue: 1,0:16:55.44,0:17:02.48,Q1,,0,0,0,,You've gotta open your eyes,\Nand give your all to making your reality like a dream.
+Dialogue: 1,0:17:02.81,0:17:04.35,Q1,,0,0,0,,Are you really fine with this?
+Dialogue: 1,0:17:04.35,0:17:08.48,Q1,,0,0,0,,You helped bring me happiness in my dreams.
+Dialogue: 1,0:17:09.31,0:17:12.94,Q1,,0,0,0,,Now it's my turn to do that for you in the real world.
+Dialogue: 1,0:17:13.90,0:17:17.06,Q1,,0,0,0,,Don't go saying weird stuff like that...
+Dialogue: 1,0:17:18.15,0:17:23.23,Q1,,0,0,0,,As long as I can stay by your side,\Nin whatever form it may be, I'll be happy.
+Dialogue: 1,0:17:24.44,0:17:26.85,Q1,,0,0,0,,In whatever form, huh?
+Dialogue: 1,0:17:29.23,0:17:33.10,Q1,,0,0,0,,If you're returning to reality,\Nthen I need to give it back to you...
+Dialogue: 1,0:17:33.69,0:17:35.35,Q1,,0,0,0,,Give what back?
+Dialogue: 1,0:17:35.69,0:17:38.48,Q1,,0,0,0,,Your memories from when you were human.
+Dialogue: 1,0:17:40.02,0:17:43.15,Q1,,0,0,0,,My memories?
+Dialogue: 1,0:17:43.35,0:17:54.44,Q10,,0,0,0,,Memory, those seasons with you surely made such a sound
+Dialogue: 1,0:17:43.35,0:17:54.44,Q9,,0,0,0,,Memory, anata to no kisetsu ga kono oto o tashika ni suru kara
+Dialogue: 1,0:17:54.90,0:18:00.48,Q10,,0,0,0,,Don't run away anymore, no matter the world
+Dialogue: 1,0:17:54.90,0:18:00.48,Q9,,0,0,0,,Mou nigenai donna sekai demo
+Dialogue: 1,0:18:00.81,0:18:06.60,Q10,,0,0,0,,Every morning they grow hazier
+Dialogue: 1,0:18:00.81,0:18:06.60,Q9,,0,0,0,,Asa ga kuru tabi ni kasure yuku
+Dialogue: 1,0:18:06.98,0:18:11.44,Q10,,0,0,0,,That nostalgic smile and smell
+Dialogue: 1,0:18:06.98,0:18:11.44,Q9,,0,0,0,,Natsukashii egao nioi
+Dialogue: 1,0:18:11.44,0:18:19.06,Q10,,0,0,0,,I shut all my sadness away
+Dialogue: 1,0:18:11.44,0:18:19.06,Q9,,0,0,0,,Kanashimi ga subete ni futa o shite ita
+Dialogue: 1,0:18:19.06,0:18:25.06,Q10,,0,0,0,,I want to breathe the same air
+Dialogue: 1,0:18:19.06,0:18:25.06,Q9,,0,0,0,,Kono sekai de anata to mou ichido iki o shite aruite ikitai
+Dialogue: 1,0:18:25.06,0:18:30.35,Q10,,0,0,0,,And walk alongside you again in this world
+Dialogue: 1,0:18:25.06,0:18:30.35,Q9,,0,0,0,,Kono sekai de anata to mou ichido iki o shite aruite ikitai
+Dialogue: 1,0:18:29.19,0:18:32.15,Q4,,0,0,0,,Marriage Registration
+Dialogue: 1,0:18:30.35,0:18:36.94,Q10,,0,0,0,,Even when crouching down, blown by the wind
+Dialogue: 1,0:18:30.35,0:18:36.94,Q9,,0,0,0,,Kaze ni fukarete shagamikonde mo
+Dialogue: 1,0:18:36.94,0:18:48.35,Q10,,0,0,0,,I want to lock eyes with you and smile again in this world
+Dialogue: 1,0:18:36.94,0:18:48.35,Q9,,0,0,0,,Kono sekai de anata to mou ichido me o awase waraiatte itai
+Dialogue: 1,0:18:48.35,0:18:54.19,Q10,,0,0,0,,Let's keep on engraving those two sounds
+Dialogue: 1,0:18:48.35,0:18:54.19,Q9,,0,0,0,,Futatsu no oto kizamitsuzukeyou
+Dialogue: 1,0:18:54.48,0:18:56.81,Q10,,0,0,0,,Until the very end
+Dialogue: 1,0:18:54.48,0:18:56.81,Q9,,0,0,0,,Owari ga kuru made
+Dialogue: 1,0:18:57.98,0:19:03.81,Q10,,0,0,0,,Song a memory memory memory... of you
+Dialogue: 1,0:19:42.69,0:19:44.94,Q1,,0,0,0,,I'm Rika.
+Dialogue: 1,0:19:45.81,0:19:50.60,Q1,,0,0,0,,I was happy being together with you.
+Dialogue: 1,0:19:51.77,0:19:56.15,Q1,,0,0,0,,And from here on out, we'll be together again.
+Dialogue: 1,0:19:57.94,0:19:59.27,Q1,,0,0,0,,Thanks.
+Dialogue: 1,0:19:59.85,0:20:02.94,Q1,,0,0,0,,From here on out, I'll live life my way.
+Dialogue: 1,0:20:03.65,0:20:05.31,Q1,,0,0,0,,I'm Mouseman.
+Dialogue: 0,0:01:09.98,0:01:14.06,Q2,,0,0,0,,{\pos(512,266.4)}{\an7}Yuuhi Shopping District
+Dialogue: 0,0:01:46.31,0:01:48.27,Q3,,0,0,0,,{\pos(268.8,72)}{\an7}Construction
+Dialogue: 0,0:03:17.52,0:03:21.19,Q4,,0,0,0,,{\pos(499.2,439.2)}{\an7}1 New Message
+Dialogue: 0,0:03:23.23,0:03:26.23,Q5,,0,0,0,,{\pos(512,158.4)}{\an7}Sender: Misato
+Dialogue: 0,0:03:23.23,0:03:26.23,Q5,,0,0,0,,{\pos(512,201.6)}{\an7}11/9, 11:48
+Dialogue: 0,0:03:23.23,0:03:26.23,Q5,,0,0,0,,{\pos(512,244.8)}{\an7}Mouseman, are you free
+Dialogue: 0,0:03:23.23,0:03:26.23,Q5,,0,0,0,,{\pos(512,288)}{\an7}this afternoon?
+Dialogue: 0,0:03:23.23,0:03:26.23,Q5,,0,0,0,,{\pos(512,331.2)}{\an7}How about we see
+Dialogue: 0,0:03:23.23,0:03:26.23,Q5,,0,0,0,,{\pos(512,374.4)}{\an7}a movie together?
+Dialogue: 0,0:03:23.23,0:03:26.23,Q5,,0,0,0,,{\pos(563.2,417.6)}{\an7}From Misato
+Dialogue: 0,0:03:33.31,0:03:36.10,Q5,,0,0,0,,{\pos(563.2,158.4)}{\an7}Sending Message
+Dialogue: 0,0:03:47.10,0:03:51.10,Q7,,0,0,0,,{\pos(563.2,331.2)}{\an7}Wait
+Dialogue: 0,0:03:51.10,0:03:52.81,Q7,,0,0,0,,{\pos(576,331.2)}{\an7}Samurai
+Dialogue: 0,0:04:02.65,0:04:05.85,Q7,,0,0,0,,{\pos(576,331.2)}{\an7}Samurai
+Dialogue: 0,0:17:48.90,0:17:50.65,Q11,,0,0,0,,{\pos(934.4,295.2)}{\an7}Aiyokohara
+Dialogue: 0,0:17:48.90,0:17:50.65,Q11,,0,0,0,,{\pos(896,345.6)}{\an7}Middle School
+Dialogue: 0,0:17:48.90,0:17:50.65,Q12,,0,0,0,,{\pos(921.6,446.4)}{\an7}Entrance
+Dialogue: 0,0:17:48.90,0:17:50.65,Q12,,0,0,0,,{\pos(908.8,496.8)}{\an7}Ceremony
+Dialogue: 0,0:18:09.19,0:18:12.15,Q13,,0,0,0,,{\pos(499.2,237.6)}{\an7}Rika,
+Dialogue: 0,0:18:09.19,0:18:12.15,Q13,,0,0,0,,{\pos(512,288)}{\an7}I love you.
+Dialogue: 0,0:18:18.15,0:18:20.10,Q14,,0,0,0,,{\pos(396.8,57.6)}{\an7}High School Graduation
+Dialogue: 0,0:18:18.15,0:18:20.10,Q15,,0,0,0,,{\pos(153.6,216)}{\an7}Rika
+Dialogue: 0,0:18:18.15,0:18:20.10,Q16,,0,0,0,,{\pos(1049.6,316.8)}{\an7}Mikio
+Dialogue: 0,0:18:54.19,0:18:57.15,Q17,,0,0,0,,{\pos(192,57.6)}{\an7}Mikio
+Dialogue: 0,0:18:54.19,0:18:57.15,Q15,,0,0,0,,{\pos(985.6,115.2)}{\an7}Rika
+Dialogue: 0,0:20:09.98,0:20:13.98,Q18,,0,0,0,,{\pos(486.4,489.6)}{\an7}Farewell to Dreams
+

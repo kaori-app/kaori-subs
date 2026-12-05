@@ -1,0 +1,379 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+YCbCr Matrix: TV.709
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.50,0:00:05.92,Sign_Basic,title,0000,0000,0000,,{\fad(600,450)\pos(606,310)\an3\fnTimes New Roman\fs20\bord2\shad0\blur3\3c&HDCB3AC&\3a&H630&\b1\1a&HFF&}Episode 13: {\fsp1}Spring
+Dialogue: 0,0:00:00.50,0:00:05.92,Sign_Basic,title,0000,0000,0000,,{\fad(600,450)\pos(606,310)\an3\fnTimes New Roman\fs20\bord0\shad1\4a&HA0&\b1\c&HF9F0E5&}Episode 13: {\fsp1}Spring
+Dialogue: 0,0:00:16.85,0:00:20.05,Italics,Ryuji,0000,0000,0000,,Right, the third-years will graduate soon.
+Dialogue: 0,0:00:20.51,0:00:22.52,Sign_Basic,Text,0000,0000,0000,,{\pos(347,135)\fnArial\b1\c&H827B76&\frz2.786\bord2\shad0\3c&HE4DCD9&}Art Room
+Dialogue: 0,0:00:25.02,0:00:28.53,Main,Miyo,0000,0000,0000,,That song has been playing \Nin my head all day.
+Dialogue: 0,0:00:28.53,0:00:32.53,Main,Kanako,0000,0000,0000,,I mean, we keep hearing\Nour senpais practicing it.
+Dialogue: 0,0:00:33.01,0:00:34.28,Main,Kanako,0000,0000,0000,,Wait, Saki.
+Dialogue: 0,0:00:34.63,0:00:36.41,Main,Kanako,0000,0000,0000,,Did you do something to your hair?
+Dialogue: 0,0:00:36.41,0:00:38.67,Main,Kanako,0000,0000,0000,,Yeah. It's not all tangled.
+Dialogue: 0,0:00:39.76,0:00:41.54,Main,Saki,0000,0000,0000,,Good eye!
+Dialogue: 0,0:00:41.84,0:00:44.04,Flashback,SakiMom,0000,0000,0000,,You're at that age now.
+Dialogue: 0,0:00:44.04,0:00:47.79,Main,Saki,0000,0000,0000,,My mom told me to take care \Nof it and gave me a comb.
+Dialogue: 0,0:00:47.79,0:00:49.38,Main,Kanako,0000,0000,0000,,That's great!
+Dialogue: 0,0:00:49.38,0:00:51.38,Main,Miyo,0000,0000,0000,,It's like, Saki...
+Dialogue: 0,0:00:52.30,0:00:54.39,Main,Miyo,0000,0000,0000,,You look so girly now!
+Dialogue: 0,0:00:54.39,0:00:56.26,Main,Kanako,0000,0000,0000,,She's at that age now.
+Dialogue: 0,0:00:56.26,0:00:57.45,Main,Saki,0000,0000,0000,,I am.
+Dialogue: 0,0:01:18.36,0:01:19.12,Main,Makoto,0000,0000,0000,,Ryuji.
+Dialogue: 0,0:01:21.41,0:01:24.91,Italics,Song,0000,0000,0000,,If we look up,
+Dialogue: 0,0:01:24.91,0:01:28.25,Italics,Song,0000,0000,0000,,it is so precious,
+Dialogue: 0,0:01:28.25,0:01:34.13,Italics,Song,0000,0000,0000,,the gratitude for our teachers
+Dialogue: 0,0:01:59.48,0:02:01.37,Main,Makoto,0000,0000,0000,,Oh, Aoi-san.
+Dialogue: 0,0:02:02.37,0:02:03.87,Main,Ryuji,0000,0000,0000,,You made it, Shorty.
+Dialogue: 0,0:02:05.07,0:02:06.91,Main,Saki,0000,0000,0000,,It's still a little chilly.
+Dialogue: 0,0:02:06.91,0:02:08.39,Main,Ryuji,0000,0000,0000,,Don't complain.
+Dialogue: 0,0:02:08.39,0:02:09.87,Main,Makoto,0000,0000,0000,,Should we go inside then?
+Dialogue: 0,0:02:10.20,0:02:12.30,Main,Saki,0000,0000,0000,,No, the weather's nice.
+Dialogue: 0,0:02:12.30,0:02:13.54,Main,Saki,0000,0000,0000,,Let's just stay.
+Dialogue: 0,0:02:15.38,0:02:16.29,Italics,Saki(M),0000,0000,0000,,It's spring...
+Dialogue: 0,0:02:16.29,0:02:19.78,Italics,Saki(M),0000,0000,0000,,So it's been almost a year \Nsince I met Makoto-senpai.
+Dialogue: 0,0:02:22.10,0:02:30.77,Sign_Basic,Show Title,0000,0000,0000,,{\fad(2050,0)\3c&HFFFFFF&\shad0\c&HC38355&\be1\bord1.5\fs28}S{\c&HBFAB64&}e{\c&HC38355&}n{\c&HBFAB64&}p{\c&HC38355&}a{\c&HBFAB64&}i {\c&HC38355&}i{\c&HBFAB64&}s {\c&HC38355&}a{\c&HBFAB64&}n {\c&HC38355&}O{\c&HBFAB64&}t{\c&HC38355&}o{\c&HBFAB64&}k{\c&HC38355&}o{\c&HBFAB64&}n{\c&HC38355&}o{\c&HBFAB64&}k{\c&HC38355&}o\N{\fs16\fnTimes New Roman\c&H81827A&}The Movie\N"Sunshine After the Rain"
+Dialogue: 0,0:02:34.27,0:02:38.65,Main,Saki,0000,0000,0000,,Please help me, Senpais.
+Dialogue: 0,0:02:38.65,0:02:40.02,Main,Ryuji,0000,0000,0000,,I figured it out.
+Dialogue: 0,0:02:40.02,0:02:43.06,Main,Makoto,0000,0000,0000,,Oh yeah, finals are almost here.
+Dialogue: 0,0:02:43.06,0:02:44.82,Main,Saki,0000,0000,0000,,That's right.
+Dialogue: 0,0:02:44.82,0:02:47.66,Main,Saki,0000,0000,0000,,Math is too hard.
+Dialogue: 0,0:02:49.67,0:02:52.33,Main,Ryuji,0000,0000,0000,,I guess I'll help you, sheesh.
+Dialogue: 0,0:02:52.33,0:02:54.82,Main,Saki,0000,0000,0000,,Thank you sho much!
+Dialogue: 0,0:02:54.50,0:02:56.34,Sign_Basic,txt,0000,0000,0000,,{\fad(350,0)\pos(452.667,115.333)\c&H40404F&\b1\bord0\shad0}Whimper
+Dialogue: 0,0:02:56.34,0:02:58.34,Sign_Basic,txt,0000,0000,0000,,{\pos(347,135)\fnArial\b1\c&H827B76&\frz2.786\bord2\shad0\3c&HE4DCD9&}Library
+Dialogue: 0,0:02:59.29,0:03:00.34,Main,Ryuji,0000,0000,0000,,No!
+Dialogue: 0,0:03:00.34,0:03:02.72,Main,Ryuji,0000,0000,0000,,You use this formula!
+Dialogue: 0,0:03:02.72,0:03:04.31,Main,Ryuji,0000,0000,0000,,We covered this before!
+Dialogue: 0,0:03:06.32,0:03:09.60,Main,Makoto,0000,0000,0000,,Aoi-san, your listening comprehension \Nscores are really good.
+Dialogue: 0,0:03:09.89,0:03:12.87,Main,Makoto,0000,0000,0000,,Is that because you visit your dad overseas?
+Dialogue: 0,0:03:12.87,0:03:14.16,Main,Ryuji,0000,0000,0000,,You're right!
+Dialogue: 0,0:03:14.16,0:03:15.61,Main,Ryuji,0000,0000,0000,,Just listening, though.
+Dialogue: 0,0:03:18.69,0:03:21.96,Main,Ryuji,0000,0000,0000,,Don't be full of yourself just because you \Nhave a decent grade in listening comprehension.
+Dialogue: 0,0:03:21.96,0:03:22.76,Main,Saki,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:03:22.76,0:03:25.18,Main,Saki,0000,0000,0000,,I will do my best in math too, Master!
+Dialogue: 0,0:03:29.63,0:03:30.75,Main,Saki,0000,0000,0000,,Oh.
+Dialogue: 0,0:03:32.50,0:03:34.64,Main,Saki,0000,0000,0000,,I need to get home.
+Dialogue: 0,0:03:35.33,0:03:36.46,Main,Ryuji,0000,0000,0000,,Right.
+Dialogue: 0,0:03:36.46,0:03:37.96,Main,Makoto,0000,0000,0000,,Are you meeting your mom again?
+Dialogue: 0,0:03:37.96,0:03:38.96,Main,Saki,0000,0000,0000,,That's right.
+Dialogue: 0,0:03:38.96,0:03:40.84,Main,Saki,0000,0000,0000,,We're going out for yakiniku!
+Dialogue: 0,0:03:40.84,0:03:42.21,Main,Makoto,0000,0000,0000,,Lucky.
+Dialogue: 0,0:03:42.21,0:03:43.94,Main,Ryuji,0000,0000,0000,,Make sure you review this properly.
+Dialogue: 0,0:03:43.94,0:03:45.09,Main,Saki,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:03:46.69,0:03:48.33,Main,Ryuji,0000,0000,0000,,I guess we should go, too.
+Dialogue: 0,0:03:48.33,0:03:49.28,Main,Makoto,0000,0000,0000,,Yeah.
+Dialogue: 0,0:03:56.01,0:03:57.86,Main,Ryuji,0000,0000,0000,,Your hair's gotten longer.
+Dialogue: 0,0:03:58.80,0:04:00.73,Main,Makoto,0000,0000,0000,,Yeah, I guess.
+Dialogue: 0,0:04:00.73,0:04:03.51,Main,Makoto,0000,0000,0000,,Maybe I'll... grow it out.
+Dialogue: 0,0:04:03.51,0:04:04.40,Main,Ryuji,0000,0000,0000,,Cool.
+Dialogue: 0,0:04:04.40,0:04:05.49,Main,Makoto,0000,0000,0000,,Is that all right?!
+Dialogue: 0,0:04:06.50,0:04:07.84,Main,Ryuji,0000,0000,0000,,Why not?
+Dialogue: 0,0:04:07.84,0:04:09.87,Main,Ryuji,0000,0000,0000,,You should do whatever you want.
+Dialogue: 0,0:04:11.38,0:04:12.43,Main,Makoto,0000,0000,0000,,Ryuji.
+Dialogue: 0,0:04:12.87,0:04:15.62,Main,Makoto,0000,0000,0000,,Thanks for everything, really.
+Dialogue: 0,0:04:20.65,0:04:24.60,Main,Makoto,0000,0000,0000,,My dad told me how you \Nhelped with my mom, too.
+Dialogue: 0,0:04:25.74,0:04:28.40,Main,Makoto,0000,0000,0000,,You support me without ever shooting me down.
+Dialogue: 0,0:04:28.40,0:04:30.01,Main,Ryuji,0000,0000,0000,,M-Makoto...
+Dialogue: 0,0:04:30.01,0:04:33.30,Main,Makoto,0000,0000,0000,,You being there for me was so reassuring.
+Dialogue: 0,0:04:33.30,0:04:34.31,Main,Ryuji,0000,0000,0000,,Hawha...
+Dialogue: 0,0:04:35.56,0:04:38.86,Main,Makoto,0000,0000,0000,,If you hadn't been there when we \Nwere first-years, I would've...
+Dialogue: 0,0:04:38.86,0:04:39.98,Main,Makoto,0000,0000,0000,,Fhuiho...
+Dialogue: 0,0:04:40.49,0:04:43.14,Main,Ryuji,0000,0000,0000,,Seriously, it's that side of you!
+Dialogue: 0,0:04:43.14,0:04:45.00,Main,Makoto,0000,0000,0000,,Shorry?
+Dialogue: 0,0:04:45.99,0:04:47.99,Sign_Basic,Store,0000,0000,0000,,{\an8\b1\fs18\fnArial\c&HA391BA&\3c&H51475F&\shad0\frz2.867\frx20\fry358\pos(310.667,17.333)}Yakiniku
+Dialogue: 0,0:04:45.99,0:04:47.99,Sign_Basic,Store,0000,0000,0000,,{\an8\b1\fs18\fnArial\c&H87C1D8&\3c&H223E64&\shad0\frz2.867\frx20\fry358\pos(310.667,91.333)}Obuneya
+Dialogue: 0,0:04:51.87,0:04:54.87,Main,Both,0000,0000,0000,,That's so good!
+Dialogue: 0,0:04:55.42,0:04:58.13,Main,SakiMom,0000,0000,0000,,How's the comb I gave you?
+Dialogue: 0,0:04:58.98,0:05:00.63,Main,Saki,0000,0000,0000,,I use it every day!
+Dialogue: 0,0:05:00.63,0:05:04.02,Main,Saki,0000,0000,0000,,My friends even said that \Nmy hair looks different!
+Dialogue: 0,0:05:05.34,0:05:06.93,Main,SakiMom,0000,0000,0000,,Why don't you grow your hair out?
+Dialogue: 0,0:05:06.93,0:05:08.51,Main,SakiMom,0000,0000,0000,,It would look great on you.
+Dialogue: 0,0:05:09.15,0:05:10.89,Main,Saki,0000,0000,0000,,You... think so?
+Dialogue: 0,0:05:11.17,0:05:12.52,Main,SakiMom,0000,0000,0000,,Definitely!
+Dialogue: 0,0:05:12.52,0:05:15.14,Main,SakiMom,0000,0000,0000,,I'd love to see it.
+Dialogue: 0,0:05:15.78,0:05:18.42,Main,SakiMom,0000,0000,0000,,I wanted you to have long \Nhair when you were little,
+Dialogue: 0,0:05:18.42,0:05:20.48,Main,SakiMom,0000,0000,0000,,but you didn't like it.
+Dialogue: 0,0:05:20.88,0:05:23.23,Main,SakiMom,0000,0000,0000,,You said, "I hate it long!"
+Dialogue: 0,0:05:23.56,0:05:26.49,Main,SakiMom,0000,0000,0000,,There were a lot of things \Nyou didn't like back then.
+Dialogue: 0,0:05:26.78,0:05:29.74,Main,Saki,0000,0000,0000,,Really? I don't remember that at all.
+Dialogue: 0,0:05:30.90,0:05:32.79,Main,SakiMom,0000,0000,0000,,You were really small.
+Dialogue: 0,0:05:32.79,0:05:33.99,Main,Saki,0000,0000,0000,,Yeah.
+Dialogue: 0,0:05:38.17,0:05:40.00,Main,SakiGrandma,0000,0000,0000,,Do you have work tomorrow?
+Dialogue: 0,0:05:40.00,0:05:42.25,Main,SakiMom,0000,0000,0000,,No. I have a day off.
+Dialogue: 0,0:05:43.30,0:05:45.16,Main,SakiGrandma,0000,0000,0000,,Then stay the night.
+Dialogue: 0,0:05:46.01,0:05:47.65,Main,SakiMom,0000,0000,0000,,Um, well...
+Dialogue: 0,0:05:48.14,0:05:49.28,Main,SakiGrandma,0000,0000,0000,,It's fine.
+Dialogue: 0,0:05:52.26,0:05:54.40,Main,SakiMom,0000,0000,0000,,I'm sorry for the trouble.
+Dialogue: 0,0:05:54.92,0:05:56.39,Main,SakiGrandma,0000,0000,0000,,It's fine, it's fine.
+Dialogue: 0,0:05:57.14,0:05:59.23,Main,SakiGrandma,0000,0000,0000,,Since you've made the \Ndecision to be in her life,
+Dialogue: 0,0:05:59.23,0:06:01.59,Main,SakiGrandma,0000,0000,0000,,you should spend as much \Ntime together as you can.
+Dialogue: 0,0:06:02.51,0:06:03.29,Main,SakiMom,0000,0000,0000,,Right.
+Dialogue: 0,0:06:14.04,0:06:15.97,Main,SakiGrandma,0000,0000,0000,,Do you want the futon here then?
+Dialogue: 0,0:06:15.97,0:06:17.25,Main,Saki,0000,0000,0000,,Yeah!
+Dialogue: 0,0:06:17.25,0:06:20.29,Main,SakiMom,0000,0000,0000,,Oh, I can do the rest!
+Dialogue: 0,0:06:20.29,0:06:21.21,Main,SakiGrandma,0000,0000,0000,,Yes, yes.
+Dialogue: 0,0:06:21.46,0:06:24.46,Main,SakiGrandma,0000,0000,0000,,Then I'll leave you two young ones to it.
+Dialogue: 0,0:06:42.27,0:06:43.98,Main,Saki,0000,0000,0000,,Hey, Mom.
+Dialogue: 0,0:06:45.27,0:06:46.48,Main,SakiMom,0000,0000,0000,,What is it?
+Dialogue: 0,0:06:47.62,0:06:48.99,Main,Saki,0000,0000,0000,,I just wanted to call you that.
+Dialogue: 0,0:06:50.02,0:06:51.24,Main,SakiMom,0000,0000,0000,,You're so silly.
+Dialogue: 0,0:06:52.29,0:06:53.24,Main,Saki,0000,0000,0000,,Good night.
+Dialogue: 0,0:06:54.63,0:06:55.76,Main,SakiMom,0000,0000,0000,,Good night.
+Dialogue: 0,0:07:25.27,0:07:27.77,Sign_Basic,Text,0000,0000,0000,,{\move(430,138,206,138)\fnTimes New Roman\b1\bord0\shad0\c&H2C2526&}Third Term Final Exam Report Card
+Dialogue: 0,0:07:25.27,0:07:27.77,Sign_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\c&H2C2526&\move(230,242,6,242)}Name:            Ryuji Taiga
+Dialogue: 0,0:07:25.27,0:07:27.77,Sign_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\c&H2C2526&\move(592,242,368,242)}Class Rank:      1st place
+Dialogue: 0,0:07:30.78,0:07:32.28,Main,Saotome,0000,0000,0000,,Seriously?!
+Dialogue: 0,0:07:32.74,0:07:34.30,Main,Saotome,0000,0000,0000,,Seriously?!
+Dialogue: 0,0:07:34.42,0:07:35.44,Main,Ryuji,0000,0000,0000,,Seriously...
+Dialogue: 0,0:07:38.79,0:07:41.29,Sign_Basic,Text,0000,0000,0000,,{\move(430,138,206,138)\fnTimes New Roman\b1\bord0\shad0\c&H2C2526&}Third Term Final Exam Report Card
+Dialogue: 0,0:07:38.79,0:07:41.29,Sign_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\c&H2C2526&\move(250,242,26,242)}Name:          Makoto Hanaoka
+Dialogue: 0,0:07:38.79,0:07:41.29,Sign_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\c&H2C2526&\move(592,242,368,242)}Class Rank:     78th place
+Dialogue: 0,0:07:46.80,0:07:49.30,Sign_Basic,Text,0000,0000,0000,,{\move(430,138,206,138)\fnTimes New Roman\b1\bord0\shad0\c&H2C2526&}Third Term Final Exam Report Card
+Dialogue: 0,0:07:46.80,0:07:49.30,Sign_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\c&H2C2526&\move(230,242,6,242)}Name:            Saki Aoi
+Dialogue: 0,0:07:46.80,0:07:49.30,Sign_Basic,Text,0000,0000,0000,,{\fnTimes New Roman\bord0\shad0\c&H2C2526&\move(592,242,368,242)}Class Rank:    189th place
+Dialogue: 0,0:07:51.30,0:07:52.70,Main,Saki,0000,0000,0000,,I... I did it!
+Dialogue: 0,0:07:52.70,0:07:53.81,Main,Saki,0000,0000,0000,,No failed subjects!
+Dialogue: 0,0:07:53.81,0:07:55.90,Main,Saki,0000,0000,0000,,And I've moved up in the ranks!
+Dialogue: 0,0:07:55.90,0:07:58.78,Main,Teacher,0000,0000,0000,,Aoi, return to your \Nseat before you celebrate.
+Dialogue: 0,0:07:55.90,0:07:59.80,Main - Top,Saki,0000,0000,0000,,Woohoo! I did it, Senpai!
+Dialogue: 0,0:07:58.78,0:08:00.06,Main,Teacher,0000,0000,0000,,Okay, next.
+Dialogue: 0,0:08:05.56,0:08:06.68,Italics,Makoto(M),0000,0000,0000,,Aoi-san.
+Dialogue: 0,0:08:10.70,0:08:13.49,Italics,Makoto(M),0000,0000,0000,,Maybe she'll look in this direction.
+Dialogue: 0,0:08:18.49,0:08:20.50,Italics,Makoto(M),0000,0000,0000,,I wish she would.
+Dialogue: 0,0:08:22.86,0:08:25.50,Italics,Makoto(M),0000,0000,0000,,That's so... That's so... Ahhh...
+Dialogue: 0,0:08:27.59,0:08:28.71,Italics,Makoto(M),0000,0000,0000,,I see.
+Dialogue: 0,0:08:29.40,0:08:30.69,Italics,Makoto(M),0000,0000,0000,,That's what it's like.
+Dialogue: 0,0:08:31.59,0:08:33.17,Main,Saki,0000,0000,0000,,Senpai!
+Dialogue: 0,0:08:34.94,0:08:36.41,Main,Saki,0000,0000,0000,,You looked!
+Dialogue: 0,0:08:38.85,0:08:41.22,Main,Cupid,0000,0000,0000,,Hello, long time no see.
+Dialogue: 0,0:08:42.60,0:08:45.44,Main,Saki,0000,0000,0000,,So then when I told her that \NI didn't fail any subjects,
+Dialogue: 0,0:08:45.44,0:08:49.82,Main,Saki,0000,0000,0000,,Mom said we have to celebrate \Nand ordered way too many cakes.
+Dialogue: 0,0:08:51.17,0:08:53.32,Main,SakiGrandma,0000,0000,0000,,She must have been happy.
+Dialogue: 0,0:08:53.84,0:08:54.47,Main,Saki,0000,0000,0000,,Huh?
+Dialogue: 0,0:08:54.95,0:08:57.45,Main,Saki,0000,0000,0000,,Grandma, is that going to be enough?
+Dialogue: 0,0:08:57.45,0:09:00.01,Main,SakiGrandma,0000,0000,0000,,I overindulged with the rice crackers.
+Dialogue: 0,0:09:00.95,0:09:02.31,Main,Saki,0000,0000,0000,,Jeez.
+Dialogue: 0,0:09:02.92,0:09:03.45,Main,Saki,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:03.45,0:09:06.21,Sign_Basic,Phone,0000,0000,0000,,{\fad(625,0)\pos(264,41.333)\an8\bord0\shad0\fs18\frz19.63\frx2\fry4}Dad
+Dialogue: 0,0:09:03.88,0:09:05.12,Main,SakiGrandma,0000,0000,0000,,Someone calling?
+Dialogue: 0,0:09:05.12,0:09:06.21,Main,Saki,0000,0000,0000,,It's Dad.
+Dialogue: 0,0:09:06.66,0:09:07.72,Main,Saki,0000,0000,0000,,Hello!
+Dialogue: 0,0:09:07.72,0:09:09.21,Italics,SakiDad,0000,0000,0000,,Hey, Saki!
+Dialogue: 0,0:09:09.21,0:09:10.82,Main,Saki,0000,0000,0000,,What's up?
+Dialogue: 0,0:09:10.82,0:09:12.69,Italics,SakiDad,0000,0000,0000,,It's almost spring break, right?
+Dialogue: 0,0:09:12.69,0:09:14.46,Italics,SakiDad,0000,0000,0000,,Want to come visit your father?
+Dialogue: 0,0:09:15.70,0:09:18.34,Main,Saki,0000,0000,0000,,Sure, but you should say something earlier.
+Dialogue: 0,0:09:18.74,0:09:21.10,Main,Saki,0000,0000,0000,,I'd have to leave Grandma all alone,
+Dialogue: 0,0:09:21.10,0:09:23.85,Italics,Saki,0000,0000,0000,,and I was supposed to meet up with Mom, too.
+Dialogue: 0,0:09:24.60,0:09:26.90,Italics,SakiGrandma,0000,0000,0000,,I'm fine all by myself.
+Dialogue: 0,0:09:27.95,0:09:29.18,Italics,Saki,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:09:29.18,0:09:32.86,Main,SakiDad,0000,0000,0000,,Saki, is your mother back?
+Dialogue: 0,0:09:32.86,0:09:35.11,Italics,Saki,0000,0000,0000,,Yeah. We've been meeting lately.
+Dialogue: 0,0:09:36.34,0:09:37.61,Main,SakiDad,0000,0000,0000,,I see.
+Dialogue: 0,0:09:38.76,0:09:39.86,Italics,SakiDad,0000,0000,0000,,Is she well?
+Dialogue: 0,0:09:39.86,0:09:41.62,Main,Saki,0000,0000,0000,,Huh? Yeah.
+Dialogue: 0,0:09:41.62,0:09:43.12,Main,SakiDad,0000,0000,0000,,Well, that's good.
+Dialogue: 0,0:09:43.56,0:09:45.55,Main,SakiDad,0000,0000,0000,,I'll get your plane ticket then.
+Dialogue: 0,0:09:45.55,0:09:46.50,Italics,Saki,0000,0000,0000,,Okay.
+Dialogue: 0,0:10:13.64,0:10:17.63,Main,Saki,0000,0000,0000,,And, I've arrived!
+Dialogue: 0,0:10:18.65,0:10:21.16,Main,SakiDad,0000,0000,0000,,Hey, Saki!
+Dialogue: 0,0:10:21.16,0:10:23.03,Main,SakiDad,0000,0000,0000,,Over here!
+Dialogue: 0,0:10:25.36,0:10:27.08,Main,Saki,0000,0000,0000,,Thank you for having me!
+Dialogue: 0,0:10:27.08,0:10:29.04,Main,SakiDad,0000,0000,0000,,I'm very happy to have you.
+Dialogue: 0,0:11:22.97,0:11:24.05,Main,SakiDad,0000,0000,0000,,What do you think?
+Dialogue: 0,0:11:24.05,0:11:25.80,Main,SakiDad,0000,0000,0000,,The sky is close, huh?
+Dialogue: 0,0:11:25.80,0:11:26.64,Main,Saki,0000,0000,0000,,Yeah!
+Dialogue: 0,0:11:26.64,0:11:27.93,Main,Saki,0000,0000,0000,,I can almost touch it.
+Dialogue: 0,0:11:28.10,0:11:29.81,Sign_Basic,Phone,0000,0000,0000,,{\b1\fs20\fax.4\pos(263.333,137.333)\frz37.16\bord0\shad0}Marine Research Laboratory
+Dialogue: 0,0:11:32.31,0:11:33.67,Main,SakiDad,0000,0000,0000,,{\an8}Hello?
+Dialogue: 0,0:11:33.67,0:11:35.31,Main,SakiDad,0000,0000,0000,,{\an8}What's the matter?
+Dialogue: 0,0:11:35.88,0:11:36.82,Main,SakiDad,0000,0000,0000,,{\an8}What?!
+Dialogue: 0,0:11:36.82,0:11:38.86,Main,SakiDad,0000,0000,0000,,{\an8}Okay. Hold on.
+Dialogue: 0,0:11:38.86,0:11:40.94,Main,SakiDad,0000,0000,0000,,{\an8}I'll be right there!
+Dialogue: 0,0:11:45.45,0:11:50.08,Main,SakiDad,0000,0000,0000,,S-Saki, is it okay with you if I leave now?
+Dialogue: 0,0:11:50.08,0:11:51.32,Main,Saki,0000,0000,0000,,It's fine.
+Dialogue: 0,0:11:51.32,0:11:53.17,Main,Saki,0000,0000,0000,,I wanted to go to bed early anyway.
+Dialogue: 0,0:11:53.17,0:11:55.42,Main,SakiDad,0000,0000,0000,,I'm so sorry. All right, I'm off!
+Dialogue: 0,0:11:57.67,0:11:59.67,Main,Saki,0000,0000,0000,,Shee yuu lata.
+Dialogue: 0,0:12:25.47,0:12:28.02,Flashback,Teacher,0000,0000,0000,,Saki-chan, you're being picked up!
+Dialogue: 0,0:12:28.02,0:12:29.36,Flashback,Saki,0000,0000,0000,,Coming!
+Dialogue: 0,0:12:32.11,0:12:33.07,Flashback,SakiDad,0000,0000,0000,,Saki.
+Dialogue: 0,0:12:35.94,0:12:37.60,Flashback,Saki,0000,0000,0000,,Dad's here!
+Dialogue: 0,0:12:38.75,0:12:41.04,Flashback,Saki,0000,0000,0000,,How come? How come?
+Dialogue: 0,0:12:41.80,0:12:43.56,Flashback,SakiDad,0000,0000,0000,,How come, indeed!
+Dialogue: 0,0:12:45.96,0:12:49.40,Flashback,SakiMom,0000,0000,0000,,Your father made curry today.
+Dialogue: 0,0:12:49.40,0:12:50.46,Flashback,Saki,0000,0000,0000,,Curry?!
+Dialogue: 0,0:12:51.49,0:12:54.42,Flashback,SakiDad,0000,0000,0000,,Might be a little too spicy for you, Saki.
+Dialogue: 0,0:12:54.42,0:12:55.82,Flashback,Saki,0000,0000,0000,,I can handle it!
+Dialogue: 0,0:12:55.82,0:12:56.99,Flashback,SakiMom,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:12:58.74,0:13:01.07,Flashback,All,0000,0000,0000,,Let's eat!
+Dialogue: 0,0:13:03.78,0:13:05.36,Flashback,SakiDad,0000,0000,0000,,Well? It's pretty good, huh?
+Dialogue: 0,0:13:05.36,0:13:06.55,Flashback,Saki,0000,0000,0000,,It's delicious.
+Dialogue: 0,0:13:06.55,0:13:07.09,Flashback,SakiMom,0000,0000,0000,,It is.
+Dialogue: 0,0:13:07.09,0:13:08.18,Flashback,SakiDad,0000,0000,0000,,How's the spice level? Okay?
+Dialogue: 0,0:13:08.18,0:13:09.36,Flashback,Saki,0000,0000,0000,,It's fine!
+Dialogue: 0,0:13:10.43,0:13:11.74,Flashback,SakiMom,0000,0000,0000,,You've got something here.
+Dialogue: 0,0:13:11.74,0:13:13.60,Flashback,Saki,0000,0000,0000,,I like the potatoes, too!
+Dialogue: 0,0:13:13.60,0:13:17.25,Flashback,SakiDad,0000,0000,0000,,I know, this bite has a whole potato in it!
+Dialogue: 0,0:13:18.77,0:13:20.70,Flashback,SakiDad,0000,0000,0000,,And some big carrots, too.
+Dialogue: 0,0:13:20.70,0:13:22.16,Flashback,Saki,0000,0000,0000,,So big!
+Dialogue: 0,0:13:33.20,0:13:34.91,Flashback,SakiDad,0000,0000,0000,,Hey, Saki.
+Dialogue: 0,0:13:35.77,0:13:37.02,Flashback,SakiDad,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:13:37.02,0:13:39.87,Flashback,SakiDad,0000,0000,0000,,I'll get you another whale plushie.
+Dialogue: 0,0:13:50.69,0:13:54.62,Flashback,Saki,0000,0000,0000,,Why is Mom gone?
+Dialogue: 0,0:13:56.73,0:13:58.26,Main,Saki,0000,0000,0000,,Why?
+Dialogue: 0,0:14:18.06,0:14:21.98,Sign_Basic,Note,0000,0000,0000,,{\an4\fax-.3\fs10\c&H7D7A7D&\3c&HB7AEAD&\shad0\frx16\fry356\move(409,154,409,334)\frz351.6}I have to be away for work, but only today.\N I'm sorry!\N If you can't reach me on my cellphone,\N call the marine research laboratory.
+Dialogue: 0,0:14:23.74,0:14:28.74,Sign_Basic,Note,0000,0000,0000,,{\an7\3c&HE3DBD8&\shad0\bord4\c&H404040&\pos(18,18)}I have to be away for work, but only today.\N I'm sorry!\N If you can't reach me on my cellphone,\N call the marine research laboratory.
+Dialogue: 0,0:14:28.74,0:14:30.01,Main,Saki,0000,0000,0000,,It's fine.
+Dialogue: 0,0:14:30.01,0:14:32.02,Main,Saki,0000,0000,0000,,I'll just wander around this area.
+Dialogue: 0,0:14:33.49,0:14:37.00,Main,Saki,0000,0000,0000,,And now, we go explore!
+Dialogue: 0,0:14:37.00,0:14:39.50,Main,Saki,0000,0000,0000,,Let's go!
+Dialogue: 0,0:14:43.48,0:14:44.60,Main,Saki,0000,0000,0000,,Where do I go, though?
+Dialogue: 0,0:14:54.02,0:14:55.60,Main,Saki,0000,0000,0000,,The kid from yesterday.
+Dialogue: 0,0:14:55.60,0:14:57.02,Main,Saki,0000,0000,0000,,H-Hello!
+Dialogue: 0,0:14:58.94,0:15:00.02,Main,WillMom,0000,0000,0000,,Hi!
+Dialogue: 0,0:15:01.27,0:15:02.90,Main,Saki,0000,0000,0000,,H-Hi!
+Dialogue: 0,0:15:10.46,0:15:12.91,Italics,Saki(M),0000,0000,0000,,That scared me.
+Dialogue: 0,0:15:15.69,0:15:16.41,Main,Saki,0000,0000,0000,,What?
+Dialogue: 0,0:15:23.04,0:15:24.79,Main,Saki,0000,0000,0000,,Oh, you want me to come along?
+Dialogue: 0,0:15:25.29,0:15:27.92,Main,WillMom,0000,0000,0000,,{\an8}Will, don't go too far!
+Dialogue: 0,0:15:29.06,0:15:30.16,Main,Will,0000,0000,0000,,{\an8}Okay.
+Dialogue: 0,0:15:30.55,0:15:32.72,Main,Saki,0000,0000,0000,,So your name is Will.
+Dialogue: 0,0:15:32.72,0:15:36.19,Main,Saki,0000,0000,0000,,Um, my name is Saki Aoi.
+Dialogue: 0,0:15:36.19,0:15:38.06,Main,Saki,0000,0000,0000,,It's nice to meet you, Will.
+Dialogue: 0,0:15:43.06,0:15:44.41,Main,Saki,0000,0000,0000,,A whale?
+Dialogue: 0,0:15:44.41,0:15:45.56,Main,Will,0000,0000,0000,,{\an8}Whale.
+Dialogue: 0,0:15:46.02,0:15:48.19,Main,Will,0000,0000,0000,,{\an8}Aoi like whale?
+Dialogue: 0,0:15:51.79,0:15:53.02,Main,Saki,0000,0000,0000,,Not particularly.
+Dialogue: 0,0:15:54.70,0:15:58.87,Main,Saki,0000,0000,0000,,But acting like I do makes my dad happy.
+Dialogue: 0,0:16:02.83,0:16:06.08,Main,Saki,0000,0000,0000,,No, I mean, um...
+Dialogue: 0,0:16:13.09,0:16:15.05,Main,Will,0000,0000,0000,,{\an8}Aoi like this?
+Dialogue: 0,0:16:15.05,0:16:16.59,Main,Saki,0000,0000,0000,,What, crabs?
+Dialogue: 0,0:16:16.59,0:16:19.62,Italics,Saki(M),0000,0000,0000,,Do I like crabs?
+Dialogue: 0,0:16:19.62,0:16:21.73,Italics,Saki(M),0000,0000,0000,,I've never really thought about it.
+Dialogue: 0,0:16:30.67,0:16:31.74,Main,Will,0000,0000,0000,,{\an8}This?
+Dialogue: 0,0:16:32.85,0:16:33.96,Main,Saki,0000,0000,0000,,Um...
+Dialogue: 0,0:16:33.96,0:16:38.25,Italics,Saki(M),0000,0000,0000,,I wonder what... I actually really like.
+Dialogue: 0,0:16:38.25,0:16:40.56,Italics,Saki(M),0000,0000,0000,,What do I find special?
+Dialogue: 0,0:16:41.12,0:16:42.35,Main,Will,0000,0000,0000,,{\an8}This?
+Dialogue: 0,0:16:42.35,0:16:43.53,Italics,Saki(M),0000,0000,0000,,How come...
+Dialogue: 0,0:16:44.00,0:16:44.89,Main,Will,0000,0000,0000,,{\an8}This?
+Dialogue: 0,0:16:45.29,0:16:47.13,Italics,Saki(M),0000,0000,0000,,...I don't know?
+Dialogue: 0,0:16:47.13,0:16:48.08,Main,Will,0000,0000,0000,,{\an8}This?
+Dialogue: 0,0:16:48.51,0:16:50.88,Italics,Saki(M),0000,0000,0000,,I mean, it's about myself.
+Dialogue: 0,0:16:52.87,0:16:55.64,Main,Saki,0000,0000,0000,,Will, what do you like?
+Dialogue: 0,0:16:55.64,0:16:59.22,Main,Saki,0000,0000,0000,,{\an8}Um, what do you like?
+Dialogue: 0,0:16:59.22,0:17:00.01,Main,Will,0000,0000,0000,,{\an8}Bike!
+Dialogue: 0,0:17:00.66,0:17:02.31,Main,Saki,0000,0000,0000,,Oh yeah, your bike!
+Dialogue: 0,0:17:02.31,0:17:03.21,Main,Will,0000,0000,0000,,{\an8}Cool.
+Dialogue: 0,0:17:03.21,0:17:05.02,Main,Saki,0000,0000,0000,,It's very cool!
+Dialogue: 0,0:17:05.57,0:17:06.39,Main,Will,0000,0000,0000,,{\an8}This?
+Dialogue: 0,0:17:12.98,0:17:13.66,Main,Saki,0000,0000,0000,,Yeah.
+Dialogue: 0,0:17:14.26,0:17:16.51,Main,Saki,0000,0000,0000,,I guess I like the sky a little.
+Dialogue: 0,0:17:20.74,0:17:23.24,Main,SakiDad,0000,0000,0000,,Oh, so you were hanging out with Will.
+Dialogue: 0,0:17:23.24,0:17:27.00,Main,Saki,0000,0000,0000,,Yeah, he gave me a tour of \Nall the stuff he likes.
+Dialogue: 0,0:17:27.00,0:17:29.00,Main,SakiDad,0000,0000,0000,,He'sh a goof kid, righ?
+Dialogue: 0,0:17:31.60,0:17:34.45,Main,SakiDad,0000,0000,0000,,It doesn't taste good if you \Ntry to eat it all proper!
+Dialogue: 0,0:17:34.45,0:17:35.66,Main,SakiDad,0000,0000,0000,,You gotta eat it like this!
+Dialogue: 0,0:17:37.91,0:17:38.64,Main,Saki,0000,0000,0000,,Like this?
+Dialogue: 0,0:17:38.64,0:17:40.10,Main,SakiDad,0000,0000,0000,,That's it!
+Dialogue: 0,0:17:40.10,0:17:41.17,Main,Saki,0000,0000,0000,,I see!
+Dialogue: 0,0:17:44.10,0:17:48.48,Main,SakiDad,0000,0000,0000,,Saki, tomorrow I'm taking you somewhere fun.
+Dialogue: 0,0:17:49.02,0:17:50.56,Main,Saki,0000,0000,0000,,Somewhere fun?
+Dialogue: 0,0:17:50.56,0:17:53.23,Main,SakiDad,0000,0000,0000,,That's right. You're gonna love it.
+Dialogue: 0,0:17:58.05,0:17:59.24,Main,Saki,0000,0000,0000,,Isn't this the...
+Dialogue: 0,0:17:59.24,0:18:00.20,Main,SakiDad,0000,0000,0000,,That's right!
+Dialogue: 0,0:18:00.20,0:18:02.99,Main,SakiDad,0000,0000,0000,,Today, we're going to see some whales!
+Dialogue: 0,0:18:02.99,0:18:04.62,Main,SakiDad,0000,0000,0000,,Aren't you so excited?
+Dialogue: 0,0:18:08.24,0:18:10.50,Main,SakiDad,0000,0000,0000,,I mean, you love whales, too.
+Dialogue: 0,0:18:10.50,0:18:11.55,Main,Saki,0000,0000,0000,,Yeah.
+Dialogue: 0,0:18:12.05,0:18:13.10,Main,Saki,0000,0000,0000,,Right.
+Dialogue: 0,0:18:13.55,0:18:15.76,Main,SakiDad,0000,0000,0000,,Then let's go!
+Dialogue: 0,0:18:31.72,0:18:33.02,Main,SakiDad,0000,0000,0000,,You weren't expecting that, huh?
+Dialogue: 0,0:18:33.02,0:18:35.47,Main,Saki,0000,0000,0000,,I didn't think they'd just be there.
+Dialogue: 0,0:18:35.47,0:18:38.03,Main,SakiDad,0000,0000,0000,,Well, these ones are used to humans.
+Dialogue: 0,0:18:38.03,0:18:40.41,Main,Saki,0000,0000,0000,,They're a lot bigger than I expected.
+Dialogue: 0,0:18:40.41,0:18:41.53,Main,SakiDad,0000,0000,0000,,Right?
+Dialogue: 0,0:18:41.53,0:18:45.79,Main,SakiDad,0000,0000,0000,,And this is still one of the smaller ones.
+Dialogue: 0,0:18:45.79,0:18:47.34,Main,Saki,0000,0000,0000,,I see.
+Dialogue: 0,0:18:47.79,0:18:50.12,Main,SakiDad,0000,0000,0000,,Sperm whales are odontocetes,
+Dialogue: 0,0:18:50.12,0:18:51.54,Main,SakiDad,0000,0000,0000,,but they're still bigger than these guys.
+Dialogue: 0,0:18:51.83,0:18:53.98,Main,SakiDad,0000,0000,0000,,And then the blue whale!
+Dialogue: 0,0:18:53.98,0:18:56.80,Main,SakiDad,0000,0000,0000,,It's easily twice as big as this guy!
+Dialogue: 0,0:19:00.02,0:19:01.26,Main,Saki,0000,0000,0000,,Dad.
+Dialogue: 0,0:19:01.26,0:19:02.05,Main,SakiDad,0000,0000,0000,,Yeah?
+Dialogue: 0,0:19:03.75,0:19:05.48,Main,Saki,0000,0000,0000,,There's something down below.
+Dialogue: 0,0:19:51.96,0:19:52.77,Main,SakiDad,0000,0000,0000,,Saki!
+Dialogue: 0,0:19:53.86,0:19:54.87,Main,SakiDad,0000,0000,0000,,Saki!
+Dialogue: 0,0:19:58.27,0:19:59.37,Main,SakiDad,0000,0000,0000,,Saki.
+Dialogue: 0,0:20:02.28,0:20:03.56,Main,SakiDad,0000,0000,0000,,Saki...
+Dialogue: 0,0:20:05.64,0:20:08.78,Main,SakiDad,0000,0000,0000,,Thank goodness! Thank goodness.
+Dialogue: 0,0:20:10.27,0:20:11.50,Main,SakiDad,0000,0000,0000,,Thank goodness.
+Dialogue: 0,0:20:18.59,0:20:20.05,Main,SakiDad,0000,0000,0000,,Saki.
+Dialogue: 0,0:20:20.61,0:20:21.79,Main,SakiDad,0000,0000,0000,,Are you cold?
+Dialogue: 0,0:20:21.79,0:20:23.40,Main,SakiDad,0000,0000,0000,,Do you feel ill?
+Dialogue: 0,0:20:23.40,0:20:24.75,Main,SakiDad,0000,0000,0000,,Are you thirsty?
+Dialogue: 0,0:20:24.75,0:20:26.05,Main,SakiDad,0000,0000,0000,,Do you want ice cream?
+Dialogue: 0,0:20:26.62,0:20:29.26,Main,Saki,0000,0000,0000,,I'm fine. I'll have ice cream though.
+Dialogue: 0,0:20:29.62,0:20:32.96,Main,SakiDad,0000,0000,0000,,Right. I left something on the second floor.
+Dialogue: 0,0:20:35.48,0:20:37.98,Sign_Basic,Call,0000,0000,0000,,{\move(395,116,360,116)\an8\fs16\fax-.3\frx10\fry352\bord0\shad0\frz345}Marine Research Laboratory
+Dialogue: 0,0:20:38.58,0:20:41.10,Main,Saki,0000,0000,0000,,Dad, you've got a call.
+Dialogue: 0,0:20:41.10,0:20:42.36,Main,Saki,0000,0000,0000,,It's from the research lab.
+Dialogue: 0,0:20:42.36,0:20:45.11,Main,SakiDad,0000,0000,0000,,That can wait!
+Dialogue: 0,0:20:51.68,0:20:55.62,Main,SakiDad,0000,0000,0000,,Look, it's a whale plushie \Nthat you like so much. A new one—
+Dialogue: 0,0:20:57.42,0:21:00.24,Main,SakiDad,0000,0000,0000,,You probably don't like whales anymore.
+Dialogue: 0,0:21:01.16,0:21:02.21,Main,Saki,0000,0000,0000,,No.
+Dialogue: 0,0:21:03.87,0:21:06.06,Main,Saki,0000,0000,0000,,I think I like them more now.
+Dialogue: 0,0:21:38.50,0:21:40.99,Main,SakiDad,0000,0000,0000,,This isn't going to stop anytime soon.
+Dialogue: 0,0:21:40.99,0:21:42.13,Main,Saki,0000,0000,0000,,Yeah.
+Dialogue: 0,0:21:45.13,0:21:47.99,Main,SakiDad,0000,0000,0000,,I guess you're leaving tomorrow already.
+Dialogue: 0,0:21:47.99,0:21:48.82,Main,Saki,0000,0000,0000,,Yeah.
+Dialogue: 0,0:21:48.82,0:21:50.64,Main,SakiDad,0000,0000,0000,,The time passed so fast.
+Dialogue: 0,0:21:50.64,0:21:51.72,Main,Saki,0000,0000,0000,,Yeah.
+Dialogue: 0,0:21:58.32,0:21:58.82,Flashback,SakiDad,0000,0000,0000,,Hey.
+Dialogue: 0,0:21:59.88,0:22:01.74,Flashback,SakiDad,0000,0000,0000,,Will you come with me?
+Dialogue: 0,0:22:09.29,0:22:10.57,Flashback,SakiMom,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:22:12.22,0:22:13.24,Main,Saki,0000,0000,0000,,...ad.
+Dialogue: 0,0:22:14.24,0:22:15.24,Main,Saki,0000,0000,0000,,Dad!
+Dialogue: 0,0:22:15.62,0:22:18.24,Main,Saki,0000,0000,0000,,It's not that far, so why don't we run?
+Dialogue: 0,0:22:20.30,0:22:21.50,Main,Saki,0000,0000,0000,,And go!
+Dialogue: 0,0:22:34.14,0:22:37.14,Main,Saki,0000,0000,0000,,Dad, you're so slow!
+Dialogue: 0,0:22:40.14,0:22:43.52,Main,SakiDad,0000,0000,0000,,Don't underestimate the \Npower of the middle-aged!
+Dialogue: 0,0:22:43.52,0:22:45.29,Main,Saki,0000,0000,0000,,Hurry up!
+Dialogue: 0,0:22:59.78,0:23:01.02,Main,SakiDad,0000,0000,0000,,It stopped.
+Dialogue: 0,0:23:01.02,0:23:01.87,Main,Saki,0000,0000,0000,,Sure did.
+Dialogue: 0,0:23:03.00,0:23:03.91,Main,SakiDad,0000,0000,0000,,Saki.
+Dialogue: 0,0:23:03.91,0:23:04.67,Main,Saki,0000,0000,0000,,Huh?
+Dialogue: 0,0:23:04.67,0:23:06.80,Main,SakiDad,0000,0000,0000,,Do you want to come live here with me?
+
