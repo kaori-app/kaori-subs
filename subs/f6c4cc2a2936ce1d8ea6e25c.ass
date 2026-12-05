@@ -1,0 +1,1164 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 3
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Dialogue,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Overlap,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00743E15,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,225,225,60,1
+Style: Signs,Arial,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,10,1
+Style: OP - ROM,Averia Serif,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,40,1
+Style: OP - ENG,Averia Serif,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,40,1
+Style: Insert - ROM,Averia Serif,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,7,40,10,40,1
+Style: Insert - ENG,Averia Serif,50,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,1,40,10,40,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.73,0:00:29.35,Dialogue,,0,0,0,,{\fad(500,0)\i1}Man, it's raining again.
+Dialogue: 0,0:00:29.94,0:00:33.62,Dialogue,,0,0,0,,{\i1}The forecast said that today was supposed\Nto be the end of rainy season.
+Dialogue: 0,0:00:35.08,0:00:38.04,Dialogue,,0,0,0,,{\i1}My umbrella! Oh crap, I didn't bring it...
+Dialogue: 0,0:00:40.16,0:00:42.00,Dialogue,,0,0,0,,Hey, Nishikata.
+Dialogue: 0,0:00:44.15,0:00:46.00,Dialogue,,0,0,0,,What's up, Takagi-san?
+Dialogue: 0,0:00:46.82,0:00:47.96,Dialogue,,0,0,0,,You having trouble?
+Dialogue: 0,0:00:47.96,0:00:50.17,Dialogue,,0,0,0,,Huh? N-Not at all.
+Dialogue: 0,0:00:50.61,0:00:52.06,Dialogue,,0,0,0,,Oh?
+Dialogue: 0,0:00:53.61,0:00:55.71,Dialogue,,0,0,0,,It's really coming down out there.
+Dialogue: 0,0:00:56.36,0:00:59.68,Dialogue,,0,0,0,,Good thing I brought my folding umbrella with me just in case.
+Dialogue: 0,0:01:00.94,0:01:03.07,Dialogue,,0,0,0,,How about you? Did you bring an umbrella?
+Dialogue: 0,0:01:03.07,0:01:03.52,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:01:03.79,0:01:06.48,Dialogue,,0,0,0,,W-Well... the thing is...
+Dialogue: 0,0:01:08.09,0:01:09.82,Dialogue,,0,0,0,,I'm guessing that's a "no".
+Dialogue: 0,0:01:10.55,0:01:14.59,Dialogue,,0,0,0,,Wh-Whatever, it's fine. The rain will probably let up before school's done.
+Dialogue: 0,0:01:14.59,0:01:16.53,Dialogue,,0,0,0,,And what're you gonna do if it doesn't?
+Dialogue: 0,0:01:16.85,0:01:19.50,Dialogue,,0,0,0,,W-Well, then, I guess...
+Dialogue: 0,0:01:19.50,0:01:20.96,Dialogue,,0,0,0,,You guess what?
+Dialogue: 0,0:01:34.44,0:01:38.53,Dialogue,,0,0,0,,{\i1}Wh-What the heck? Takagi-san?!
+Dialogue: 0,0:01:38.53,0:01:41.48,Dialogue,,0,0,0,,{\i1}She's getting way too close!
+Dialogue: 0,0:01:39.14,0:01:41.48,Signs,,0,0,0,,{\blur1\bord0\shad0\fnChalkDust\b1\pos(489.77,248.4)\c&HF5F5F4&}Example:
+Dialogue: 0,0:01:42.57,0:01:43.69,Dialogue,,0,0,0,,Nishikata.
+Dialogue: 0,0:01:44.53,0:01:46.06,Dialogue,,0,0,0,,What do you think this is?
+Dialogue: 0,0:01:46.06,0:01:47.23,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:01:47.69,0:01:49.69,Dialogue,,0,0,0,,{\i1}Wh-Whoa!
+Dialogue: 0,0:01:50.51,0:01:52.90,Dialogue,,0,0,0,,{\i1}That's a "love umbrella" doodle!
+Dialogue: 0,0:01:53.20,0:01:54.86,Dialogue,,0,0,0,,{\i1}N-No way.
+Dialogue: 0,0:01:55.28,0:01:59.33,Dialogue,,0,0,0,,{\i1}Does this mean that Takagi-san is inviting me to\N share an umbrella with her?!
+Dialogue: 0,0:02:00.05,0:02:01.66,Dialogue,,0,0,0,,{\i1}Oh man, what do I do?!
+Dialogue: 0,0:02:02.95,0:02:05.97,Dialogue,,0,0,0,,To be honest, since I'm trying to win\Nthe award for perfect attendance,
+Dialogue: 0,0:02:03.21,0:02:06.92,Signs,,0,0,0,,{\fad(976,1000)\fs85\an8\bord0\shad6\c&H98CDB1&\4c&HC89E60&\fnGill Sans Std\b1}GOALS {\c&H6A605B&\shad0}BEFORE {\c&H599DE3&\4c&HEBD9B3&\shad6}GRADUATION!
+Dialogue: 0,0:02:05.97,0:02:09.11,Dialogue,,0,0,0,,I want to avoid getting wet in the rain\Nso that I don't catch a cold!
+Dialogue: 0,0:02:06.92,0:02:10.13,Signs,,0,0,30,,{\fad(399,0)\an8\bord1\shad1\fs70\fnFreehand575 Bold\b1\c&H393B3C&}STAY HEALTHY AND NEVER MISS SCHOOL SO THAT I GET A {\c&H2F77F5&}PERFECT ATTENDANCE {\c&H393B3C&}AWARD WITH MY GRADUATION CERTIFICATE \N- NISHIKATA
+Dialogue: 0,0:02:11.26,0:02:15.39,Dialogue,,0,0,0,,{\i1}Aw jeez, I think the best choice\Nmight be to just accept her offer!
+Dialogue: 0,0:02:15.39,0:02:20.05,Dialogue,,0,0,0,,H-Hey Takagi-san! So maybe... your u-umbrella...
+Dialogue: 0,0:02:20.05,0:02:21.65,Dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:02:21.65,0:02:23.43,Dialogue,,0,0,0,,The answer was "fish bones".
+Dialogue: 0,0:02:23.71,0:02:25.14,Dialogue,,0,0,0,,Too bad!
+Dialogue: 0,0:02:25.71,0:02:27.36,Dialogue,,0,0,0,,What's wrong, Nishikata?
+Dialogue: 0,0:02:27.90,0:02:29.76,Dialogue,,0,0,0,,Did you think that I was drawing something else?
+Dialogue: 0,0:02:51.97,0:02:54.61,Dialogue,,0,0,0,,Look at that. It stopped raining.
+Dialogue: 0,0:02:54.61,0:02:55.88,Dialogue,,0,0,0,,Y-Yeah.
+Dialogue: 0,0:02:55.88,0:02:57.34,Dialogue,,0,0,0,,What a bummer.
+Dialogue: 0,0:02:58.51,0:03:01.73,Dialogue,,0,0,0,,I was looking forward to sharing an umbrella with you again.
+Dialogue: 0,0:03:04.67,0:03:08.77,Dialogue,,0,0,0,,{\i1}I knew it! She did this whole thing just to tease me\Nabout the "love umbrella" stuff!
+Dialogue: 0,0:03:08.77,0:03:09.77,Dialogue,,0,0,0,,We got lucky, huh?
+Dialogue: 0,0:03:10.42,0:03:11.77,Dialogue,,0,0,0,,The weather cleared up.
+Dialogue: 0,0:03:11.77,0:03:14.65,Dialogue,,0,0,0,,Now we can take the long way home and have \Nthat competition you were talking about earlier.
+Dialogue: 0,0:03:17.49,0:03:20.78,Dialogue,,0,0,0,,I mean, we can't play RPS Race when\Nwe're both stuck under the same umbrella, right?
+Dialogue: 0,0:03:24.45,0:03:25.50,Dialogue,,0,0,0,,Right...
+Dialogue: 0,0:03:26.40,0:03:30.22,Dialogue,,0,0,0,,S-So... let's go home together after school today.
+Dialogue: 0,0:03:30.22,0:03:30.96,Dialogue,,0,0,0,,Kay.
+Dialogue: 0,0:03:32.08,0:03:33.06,Dialogue,,0,0,0,,Say, Nishikata?
+Dialogue: 0,0:03:36.22,0:03:38.86,Dialogue,,0,0,0,,Summer's nearly here. Are you ready for it?
+Dialogue: 0,0:03:39.97,0:03:50.44,Signs,,0,0,0,,{\blur0.5\fs100\fnBaker\b1\bord0\shad0\pos(960,712)\fad(1396,0)\c&H141722&}Teasing {\c&HA685ED&}Master Takagi-san: {\c&H141722&}The Movie
+Dialogue: 0,0:04:18.46,0:04:27.06,OP - ROM,,0,0,0,,{\fad(200,200)}mijikai kage o nukete hashagu tori no mure
+Dialogue: 0,0:04:18.46,0:04:27.06,OP - ENG,,0,0,0,,{\fad(200,200)}Casting small shadows, a flock of birds frolicked about
+Dialogue: 0,0:04:27.39,0:04:36.07,OP - ROM,,0,0,0,,{\fad(200,200)}oikakete oikoshite marude bokura no you
+Dialogue: 0,0:04:27.39,0:04:36.07,OP - ENG,,0,0,0,,{\fad(200,200)}They chased after each other, as if imitating the two of us
+Dialogue: 0,0:04:36.07,0:04:40.82,OP - ROM,,0,0,0,,{\fad(200,200)}natsu ga kita to tsugeru you ni
+Dialogue: 0,0:04:36.07,0:04:40.82,OP - ENG,,0,0,0,,{\fad(200,200)}The light reflected off the waves, making them shine,
+Dialogue: 0,0:04:40.82,0:04:45.07,OP - ROM,,0,0,0,,{\fad(200,200)}nami wa hikari sora o terasu
+Dialogue: 0,0:04:40.82,0:04:45.07,OP - ENG,,0,0,0,,{\fad(200,200)}as if heralding the start of summer
+Dialogue: 0,0:04:45.07,0:04:54.97,OP - ROM,,0,0,0,,{\fad(200,200)}nante koto no nai hi sae kirari kirari kagayaku
+Dialogue: 0,0:04:45.07,0:04:54.97,OP - ENG,,0,0,0,,{\fad(200,200)}Even an ordinary day sparkles brilliantly under the summer sun.
+Dialogue: 0,0:04:56.55,0:05:05.27,OP - ROM,,0,0,0,,{\fad(200,200)}kazoekirenai yakusoku o kawashita taiyou no shita
+Dialogue: 0,0:04:56.55,0:05:05.27,OP - ENG,,0,0,0,,{\fad(200,200)}It shined on us then, while we made countless promises,
+Dialogue: 0,0:05:05.27,0:05:09.75,OP - ROM,,0,0,0,,{\fad(200,200)}mabushikute mienai asu
+Dialogue: 0,0:05:05.27,0:05:09.75,OP - ENG,,0,0,0,,{\fad(200,200)}illuminating a bright and unseen tomorrow
+Dialogue: 0,0:05:09.75,0:05:14.25,OP - ROM,,0,0,0,,{\fad(200,200)}mada hajimari no natsu
+Dialogue: 0,0:05:09.75,0:05:14.25,OP - ENG,,0,0,0,,{\fad(200,200)}Summer has only just begun
+Dialogue: 0,0:05:14.25,0:05:18.66,OP - ROM,,0,0,0,,{\fad(200,200)}mada tsuzukimasu you ni
+Dialogue: 0,0:05:14.25,0:05:18.66,OP - ENG,,0,0,0,,{\fad(200,200)}I pray it goes on forever
+Dialogue: 0,0:05:18.66,0:05:23.43,OP - ROM,,0,0,0,,{\fad(200,200)}mada hajimari no natsu
+Dialogue: 0,0:05:18.66,0:05:23.43,OP - ENG,,0,0,0,,{\fad(200,200)}Summer has only just begun
+Dialogue: 0,0:05:51.61,0:05:55.15,Dialogue,,0,0,0,,1-2-3-4-5-6!
+Dialogue: 0,0:05:55.96,0:05:57.93,Dialogue,,0,0,0,,Rock, paper, scissors, shoot!
+Dialogue: 0,0:05:57.93,0:06:00.19,Dialogue,,0,0,0,,1-2-3!
+Dialogue: 0,0:06:00.98,0:06:03.20,Dialogue,,0,0,0,,I only need one more win and I reach the goal!
+Dialogue: 0,0:06:04.74,0:06:07.25,Dialogue,,0,0,0,,Guess what? You're not the only one.
+Dialogue: 0,0:06:07.25,0:06:08.28,Dialogue,,0,0,0,,Takagi-san.
+Dialogue: 0,0:06:08.90,0:06:13.86,Dialogue,,0,0,0,,I gotta admit, you caught me by surprise\Nby only using scissors the whole way here.
+Dialogue: 0,0:06:15.78,0:06:20.34,Dialogue,,0,0,0,,{\i1}In your face, Takagi-san! My brilliant strategy worked!
+Dialogue: 0,0:06:21.01,0:06:25.59,Dialogue,,0,0,0,,{\i1}The only way for Takagi-san to beat scissors is\Nto use rock, which lets her move 3 steps forward.
+Dialogue: 0,0:06:25.59,0:06:29.19,Dialogue,,0,0,0,,{\i1}Meanwhile, a victory using scissors lets me\Nmove 6 steps forward, which is double that!
+Dialogue: 0,0:06:29.19,0:06:32.91,Dialogue,,0,0,0,,{\i1}As long as I win 1 out of every 3 matches,\NI can keep up with ease!
+Dialogue: 0,0:06:34.58,0:06:39.73,Dialogue,,0,0,0,,{\i1}Takagi-san could have won if she just stuck\Nto using rock, but it's not so easy!
+Dialogue: 0,0:06:39.73,0:06:46.31,Dialogue,,0,0,0,,{\i1}She was totally overcome by the fear that\NI might randomly throw out rock or paper instead!
+Dialogue: 0,0:06:48.28,0:06:50.48,Dialogue,,0,0,0,,{\i1}Sucks to be you, Takagi-san!
+Dialogue: 0,0:06:50.48,0:06:55.53,Dialogue,,0,0,0,,{\i1}All of this complex psychological warfare must have\Nput you on edge and left you totally burned out!
+Dialogue: 0,0:06:55.53,0:06:57.61,Dialogue,,0,0,0,,That actually made it easy to plan my moves ahead!
+Dialogue: 0,0:06:58.68,0:07:02.10,Dialogue,,0,0,0,,Hey. Since this last match is going to decide who wins,
+Dialogue: 0,0:07:02.10,0:07:03.67,Dialogue,,0,0,0,,why don't we decide the penalty ahead of time?
+Dialogue: 0,0:07:04.19,0:07:06.79,Dialogue,,0,0,0,,Uh, sure. That sounds good.
+Dialogue: 0,0:07:07.97,0:07:09.82,Dialogue,,0,0,0,,{\i1}"Plan ahead"?!
+Dialogue: 0,0:07:09.82,0:07:11.85,Dialogue,,0,0,0,,{\i1}Hmph! That's just poor loser talk!
+Dialogue: 0,0:07:12.41,0:07:15.77,Dialogue,,0,0,0,,{\i1}There's nothing that she could hope\Nto gain from intentionally letting me win!
+Dialogue: 0,0:07:15.14,0:07:17.19,Overlap,,0,0,0,,{\an8}What to do?
+Dialogue: 0,0:07:15.77,0:07:19.19,Dialogue,,0,0,0,,{\i1}It's obvious! She just doesn't want to admit defeat!
+Dialogue: 0,0:07:19.19,0:07:22.69,Dialogue,,0,0,0,,Okay. Whoever chooses paper and\Nloses has to buy the winner a soda.
+Dialogue: 0,0:07:23.16,0:07:26.17,Dialogue,,0,0,0,,And whoever chooses rock and loses,\Ngets their forehead flicked.
+Dialogue: 0,0:07:26.17,0:07:26.91,Dialogue,,0,0,0,,How's that?
+Dialogue: 0,0:07:26.91,0:07:28.48,Dialogue,,0,0,0,,Sure. Sounds good to me!
+Dialogue: 0,0:07:28.48,0:07:31.91,Dialogue,,0,0,0,,But, uh... what's the penalty for losing with scissors?
+Dialogue: 0,0:07:33.89,0:07:34.87,Dialogue,,0,0,0,,Kissing the winner.
+Dialogue: 0,0:07:38.67,0:07:39.48,Dialogue,,0,0,0,,All right, here we go!
+Dialogue: 0,0:07:39.48,0:07:42.29,Dialogue,,0,0,0,,Huh?! W-Wait!
+Dialogue: 0,0:07:40.58,0:07:42.29,Overlap,,0,0,0,,Rock, paper, scissors,
+Dialogue: 0,0:07:42.29,0:07:44.91,Dialogue,,0,0,0,,{\fad(0,1000)}shooooooo... {look at later}
+Dialogue: 0,0:07:43.38,0:07:44.92,Overlap,,0,0,0,,{\i1}Wh-What do I do?!
+Dialogue: 0,0:07:44.91,0:07:50.97,Dialogue,,0,0,0,,{\i1}I mean, choosing scissors now would be\Nlike straight up saying that I want to kiss her!
+Dialogue: 0,0:07:50.97,0:07:55.94,Dialogue,,0,0,0,,{\i1}But wait! I've stuck with scissors\Nthis whole time and I can't just quit!
+Dialogue: 0,0:07:55.94,0:07:58.04,Dialogue,,0,0,0,,{\i1}But then...! But then...!
+Dialogue: 0,0:07:58.72,0:08:01.15,Dialogue,,0,0,0,,{\i1}DARN IT!
+Dialogue: 0,0:08:01.15,0:08:02.48,Dialogue,,0,0,0,,...oot!
+Dialogue: 0,0:08:03.31,0:08:05.42,Dialogue,,0,0,0,,Aw, shucks. I won.
+Dialogue: 0,0:08:06.05,0:08:09.96,Dialogue,,0,0,0,,1-2-3-4-5-6!
+Dialogue: 0,0:08:10.72,0:08:11.78,Dialogue,,0,0,0,,It was a close game, huh?
+Dialogue: 0,0:08:12.41,0:08:14.31,Dialogue,,0,0,0,,{\i1}It just hit me...
+Dialogue: 0,0:08:15.10,0:08:19.54,Dialogue,,0,0,0,,{\i1}I honestly thought that I was putting up\Na good fight with my strategy, but...
+Dialogue: 0,0:08:20.79,0:08:24.78,Dialogue,,0,0,0,,{\i1}I was being toyed with... the entire time...
+Dialogue: 0,0:08:25.72,0:08:28.11,Dialogue,,0,0,0,,All right! Time for you to buy me a soda.
+Dialogue: 0,0:08:28.71,0:08:29.47,Dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:08:37.78,0:08:38.28,Dialogue,,0,0,0,,Here.
+Dialogue: 0,0:08:38.28,0:08:39.31,Dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:08:41.85,0:08:44.77,Dialogue,,0,0,0,,{\i1}Curse you, Takagi-san!
+Dialogue: 0,0:08:48.44,0:08:49.49,Dialogue,,0,0,0,,Let's do this again sometime!
+Dialogue: 0,0:08:50.56,0:08:51.53,Dialogue,,0,0,0,,S-Sure...
+Dialogue: 0,0:08:52.79,0:08:53.82,Dialogue,,0,0,0,,{\i1}I won't lose next time!
+Dialogue: 0,0:08:54.08,0:08:57.91,Dialogue,,0,0,0,,So, the next time we play, we should add a rule\Nthat winning with scissors gets a kiss.
+Dialogue: 0,0:08:57.91,0:08:59.28,Dialogue,,0,0,0,,WHAT?!
+Dialogue: 0,0:09:10.84,0:09:13.22,Dialogue,,0,0,0,,Darn you, Takagi-san!
+Dialogue: 0,0:09:13.96,0:09:18.06,Dialogue,,0,0,0,,{\i1}I do 3 push ups for every time that I got teased\Nby Takagi-san during the course of the day!
+Dialogue: 0,0:09:18.06,0:09:20.52,Dialogue,,0,0,0,,{\i1}And today she really got me good!
+Dialogue: 0,0:09:21.06,0:09:23.91,Dialogue,,0,0,0,,{\i1}Not to mention, the "got teased fund" that
+Dialogue: 0,0:09:23.91,0:09:26.44,Dialogue,,0,0,0,,{\i1}I recently started paying into has\Ndrastically eaten up my allowance!
+Dialogue: 0,0:09:26.44,0:09:27.19,Dialogue,,0,0,0,,{\i1}However!
+Dialogue: 0,0:09:29.40,0:09:33.24,Dialogue,,0,0,0,,{\i1}This is how I punish myself for letting Takagi-san\Nget the better of me so often!
+Dialogue: 0,0:09:33.24,0:09:37.16,Dialogue,,0,0,0,,{\i1}It's necessary if I want to keep myself\Npsyched up enough to win the next time!
+Dialogue: 0,0:09:38.20,0:09:40.33,Dialogue,,0,0,0,,Rawr!
+Dialogue: 0,0:09:41.79,0:09:45.29,Dialogue,,0,0,0,,{\i1}I can hear the voice of my dinosaur bank telling me\Nto keep fighting the good fight!
+Dialogue: 0,0:09:48.59,0:09:52.34,Dialogue,,0,0,0,,{\i1}The next time we play, we should add a rule that\Nwinning with scissors gets a kiss.
+Dialogue: 0,0:09:54.69,0:09:58.01,Dialogue,,0,0,0,,{\i1}C-Crap! That counts as being teased in my memories!
+Dialogue: 0,0:09:58.01,0:09:59.81,Dialogue,,0,0,0,,Three more push ups to go!
+Dialogue: 0,0:09:59.81,0:10:01.14,Dialogue,,0,0,0,,One!
+Dialogue: 0,0:10:01.56,0:10:03.13,Dialogue,,0,0,0,,Two!
+Dialogue: 0,0:10:03.13,0:10:04.61,Dialogue,,0,0,0,,Three!
+Dialogue: 0,0:10:13.47,0:10:16.20,Dialogue,,0,0,0,,Nice. Now try looking straight into the camera.
+Dialogue: 0,0:10:16.20,0:10:17.94,Dialogue,,0,0,0,,Sure. Something like this?
+Dialogue: 0,0:10:17.94,0:10:20.04,Dialogue,,0,0,0,,Aw yeah! That's what I'm talking about!
+Dialogue: 0,0:10:21.48,0:10:24.21,Dialogue,,0,0,0,,What are you boneheads doing at my desk?
+Dialogue: 0,0:10:24.21,0:10:27.35,Dialogue,,0,0,0,,Well, we're on the yearbook committee.
+Dialogue: 0,0:10:27.35,0:10:29.96,Dialogue,,0,0,0,,So we're taking pictures of what\Nthe class does on a normal day.
+Dialogue: 0,0:10:29.96,0:10:34.09,Dialogue,,0,0,0,,Yep! And what I normally do is horse\Naround on your desk, Nakai.
+Dialogue: 0,0:10:37.53,0:10:40.19,Dialogue,,0,0,0,,Go ahead and check out this masterpiece, you guys.
+Dialogue: 0,0:10:43.22,0:10:44.39,Dialogue,,0,0,0,,Who the heck is that?
+Dialogue: 0,0:10:44.75,0:10:46.28,Dialogue,,0,0,0,,It's me, duh!
+Dialogue: 0,0:10:46.28,0:10:48.79,Dialogue,,0,0,0,,Takao used a photo editing app to touch it up.
+Dialogue: 0,0:10:48.79,0:10:49.99,Dialogue,,0,0,0,,But it doesn't even look like you!
+Dialogue: 0,0:10:49.99,0:10:51.86,Dialogue,,0,0,0,,Hey, check out the other pictures we took.
+Dialogue: 0,0:10:53.31,0:10:54.68,Dialogue,,0,0,0,,Go on!
+Dialogue: 0,0:10:55.71,0:10:57.14,Dialogue,,0,0,0,,Oh jeez...
+Dialogue: 0,0:10:57.14,0:10:59.35,Dialogue,,0,0,0,,There's nothing "normal" about any of this.
+Dialogue: 0,0:11:00.90,0:11:02.83,Dialogue,,0,0,0,,You turned me into some kinda weirdo!
+Dialogue: 0,0:11:02.83,0:11:04.54,Dialogue,,0,0,0,,It looks like you photographed a ghost or something!
+Dialogue: 0,0:11:06.52,0:11:09.96,Dialogue,,0,0,0,,Sorry, man. We'll cut you out of that picture later.
+Dialogue: 0,0:11:11.03,0:11:15.20,Dialogue,,0,0,0,,Nishikata, you lucky dog! Let me make it up\Nto you by enlarging the background of that one!
+Dialogue: 0,0:11:15.20,0:11:17.18,Dialogue,,0,0,0,,Photo editing is not allowed!
+Dialogue: 0,0:11:18.65,0:11:21.60,Dialogue,,0,0,0,,Takao! Kimura! You better listen up.
+Dialogue: 0,0:11:21.60,0:11:26.25,Dialogue,,0,0,0,,The pictures that you two take are permanent.\NThey're going in the yearbook forever.
+Dialogue: 0,0:11:22.68,0:11:24.72,Overlap,,0,0,0,,{\an8}Nakai-kun, do you have a minute?
+Dialogue: 0,0:11:24.72,0:11:25.64,Overlap,,0,0,0,,{\an8}Sure, what's up?
+Dialogue: 0,0:11:25.64,0:11:27.06,Overlap,,0,0,0,,{\an8}I need your help with something.
+Dialogue: 0,0:11:27.31,0:11:29.51,Dialogue,,0,0,0,,This is a time of your life\Nyou won't get to experience again.
+Dialogue: 0,0:11:29.51,0:11:32.93,Dialogue,,0,0,0,,So your job as members of the yearbook\Ncommittee is leaving a record
+Dialogue: 0,0:11:32.93,0:11:35.36,Dialogue,,0,0,0,,that everyone can look back upon in the future.
+Dialogue: 0,0:11:35.64,0:11:36.96,Dialogue,,0,0,0,,Take it seriously!
+Dialogue: 0,0:11:36.96,0:11:39.82,Dialogue,,0,0,0,,Yes, sir. We're sorry.
+Dialogue: 0,0:11:41.24,0:11:43.72,Dialogue,,0,0,0,,No fair! Get back here!
+Dialogue: 0,0:11:41.24,0:11:43.70,Overlap,,0,0,0,,{\an8}Keep going, dude! Nice!
+Dialogue: 0,0:11:43.70,0:11:45.00,Overlap,,0,0,0,,{\an8}Here goes!
+Dialogue: 0,0:11:43.72,0:11:46.14,Dialogue,,0,0,0,,Stop. No running!
+Dialogue: 0,0:11:49.21,0:11:50.19,Dialogue,,0,0,0,,Nishikata.
+Dialogue: 0,0:11:52.31,0:11:53.43,Dialogue,,0,0,0,,Nishikata?
+Dialogue: 0,0:11:57.46,0:12:00.72,Dialogue,,0,0,0,,Huh? Wh-What is it, Takagi-san?
+Dialogue: 0,0:12:01.13,0:12:03.88,Dialogue,,0,0,0,,I was just wondering why\Nyou were spacing out over here.
+Dialogue: 0,0:12:04.50,0:12:06.68,Dialogue,,0,0,0,,I wasn't spacing out, thank you very much.
+Dialogue: 0,0:12:06.89,0:12:08.18,Dialogue,,0,0,0,,Oh?
+Dialogue: 0,0:12:09.71,0:12:11.97,Dialogue,,0,0,0,,So, anyways...
+Dialogue: 0,0:12:15.49,0:12:18.56,Dialogue,,0,0,0,,H-Hey, Takagi-san. Want to have a showdown?
+Dialogue: 0,0:12:18.56,0:12:20.45,Dialogue,,0,0,0,,Fine by me. What kind?
+Dialogue: 0,0:12:21.16,0:12:21.91,Dialogue,,0,0,0,,I know just the thing.
+Dialogue: 0,0:12:22.30,0:12:23.71,Dialogue,,0,0,0,,A breath holding competition!
+Dialogue: 0,0:12:27.00,0:12:28.21,Dialogue,,0,0,0,,The rules are simple.
+Dialogue: 0,0:12:28.57,0:12:32.16,Dialogue,,0,0,0,,The winner is whoever can stay underwater the longest.
+Dialogue: 0,0:12:32.16,0:12:33.17,Dialogue,,0,0,0,,Sounds good!
+Dialogue: 0,0:12:33.62,0:12:34.94,Dialogue,,0,0,0,,{\i1}Perfect.
+Dialogue: 0,0:12:34.94,0:12:36.46,Dialogue,,0,0,0,,{\i1}The truth is that...
+Dialogue: 0,0:12:36.93,0:12:41.55,Dialogue,,0,0,0,,{\i1}I've been secretly training to hold my breath\Nby playing this game at home!
+Dialogue: 0,0:12:43.34,0:12:45.81,Dialogue,,0,0,0,,Okay. Then I'll go first.
+Dialogue: 0,0:12:46.26,0:12:48.77,Dialogue,,0,0,0,,You stay here and keep count, Takagi-san.
+Dialogue: 0,0:12:49.09,0:12:52.01,Dialogue,,0,0,0,,Then I'll count your time when you go in after me.
+Dialogue: 0,0:12:52.65,0:12:55.37,Dialogue,,0,0,0,,But it won't be any fun if we do it that way.
+Dialogue: 0,0:12:56.22,0:12:57.23,Dialogue,,0,0,0,,Why?
+Dialogue: 0,0:12:57.23,0:13:02.84,Dialogue,,0,0,0,,Because if one of us intentionally counts slowly\Nwhile the other is underwater, then it's an easy win!
+Dialogue: 0,0:13:03.55,0:13:04.20,Dialogue,,0,0,0,,Uh...
+Dialogue: 0,0:13:06.06,0:13:08.54,Dialogue,,0,0,0,,So, instead, let's both go down on the count of 3.
+Dialogue: 0,0:13:09.07,0:13:12.52,Dialogue,,0,0,0,,And whoever comes back up first is the loser, okay?
+Dialogue: 0,0:13:12.91,0:13:14.22,Dialogue,,0,0,0,,That could work.
+Dialogue: 0,0:13:16.11,0:13:18.36,Dialogue,,0,0,0,,Well, just so we're absolutely clear...
+Dialogue: 0,0:13:19.24,0:13:23.01,Dialogue,,0,0,0,,Trying to make each other laugh with\Nsilly faces while underwater is banned, okay?
+Dialogue: 0,0:13:23.01,0:13:23.73,Dialogue,,0,0,0,,Sure!
+Dialogue: 0,0:13:24.45,0:13:27.03,Dialogue,,0,0,0,,{\i1}All right. I've got my bases covered now!
+Dialogue: 0,0:13:29.15,0:13:31.01,Dialogue,,0,0,0,,{\i1}I'm not going to let my 3 years of middle school go by
+Dialogue: 0,0:13:31.01,0:13:33.85,Dialogue,,0,0,0,,{\i1}without getting a least one victory over Takagi-san!
+Dialogue: 0,0:13:34.81,0:13:35.81,Dialogue,,0,0,0,,{\i1}Today is the day!
+Dialogue: 0,0:13:36.28,0:13:37.60,Dialogue,,0,0,0,,{\i1}I WILL WIN!
+Dialogue: 0,0:13:39.14,0:13:39.90,Dialogue,,0,0,0,,Ready?
+Dialogue: 0,0:13:40.36,0:13:41.90,Dialogue,,0,0,0,,1, 2...!
+Dialogue: 0,0:14:54.16,0:14:56.08,Dialogue,,0,0,0,,Are you okay, Nishikata?
+Dialogue: 0,0:14:56.60,0:15:00.15,Dialogue,,0,0,0,,That was cheap, Takagi-san!\NMouthing such a weird word...
+Dialogue: 0,0:15:00.15,0:15:01.48,Dialogue,,0,0,0,,And what word is that?
+Dialogue: 0,0:15:01.48,0:15:05.24,Dialogue,,0,0,0,,Uh, nothing, just... you know...
+Dialogue: 0,0:15:08.40,0:15:11.37,Dialogue,,0,0,0,,I felt like my body was going\Nto start floating up, so all I said was...
+Dialogue: 0,0:15:11.37,0:15:15.65,Dialogue,,0,0,0,,"above" to try and let you know before it happened.
+Dialogue: 0,0:15:17.09,0:15:19.25,Dialogue,,0,0,0,,Let me guess. Did you think it was something else?
+Dialogue: 0,0:15:21.52,0:15:23.87,Dialogue,,0,0,0,,No way! I knew what you meant!
+Dialogue: 0,0:15:23.87,0:15:26.24,Dialogue,,0,0,0,,Okay, so you're admitting that I won?
+Dialogue: 0,0:15:27.19,0:15:27.96,Dialogue,,0,0,0,,Uh-huh.
+Dialogue: 0,0:15:30.18,0:15:33.29,Dialogue,,0,0,0,,Okay, kids, time is up! Everybody out!
+Dialogue: 0,0:15:35.34,0:15:38.54,Dialogue,,0,0,0,,Guess this is our final time playing in the pool, huh?
+Dialogue: 0,0:15:38.54,0:15:40.40,Dialogue,,0,0,0,,We'll still have one in high school, dummy.
+Dialogue: 0,0:15:40.77,0:15:43.63,Dialogue,,0,0,0,,Well, yeah, but that's a different pool.
+Dialogue: 0,0:15:44.31,0:15:48.22,Dialogue,,0,0,0,,Hey! Do you think the high school pool\Nis even bigger than this one?
+Dialogue: 0,0:15:48.33,0:15:50.30,Dialogue,,0,0,0,,Maybe it's even deeper, too!
+Dialogue: 0,0:15:50.30,0:15:51.87,Dialogue,,0,0,0,,Bigger and deeper!
+Dialogue: 0,0:15:50.74,0:15:51.87,Overlap,,0,0,0,,Cut it out, Mina! I don't wanna hear it!
+Dialogue: 0,0:15:51.87,0:15:53.20,Overlap,,0,0,0,,Cut it out, Mina! I don't wanna hear it!
+Dialogue: 0,0:15:53.78,0:15:56.50,Dialogue,,0,0,0,,You should just hurry up and learn how to swim.
+Dialogue: 0,0:15:56.50,0:15:58.92,Dialogue,,0,0,0,,I would if I could, but it's not that easy.
+Dialogue: 0,0:16:00.60,0:16:02.70,Dialogue,,0,0,0,,I wish I could go to a high school with no pool...
+Dialogue: 0,0:16:02.70,0:16:04.59,Dialogue,,0,0,0,,What? They have schools like that?
+Dialogue: 0,0:16:04.94,0:16:07.04,Dialogue,,0,0,0,,I mean, there has to be one somewhere.
+Dialogue: 0,0:16:07.71,0:16:08.68,Dialogue,,0,0,0,,But...
+Dialogue: 0,0:16:09.33,0:16:13.60,Dialogue,,0,0,0,,it doesn't matter, since I'm going to stick with\Nyou guys and attend a high school on this island.
+Dialogue: 0,0:16:13.99,0:16:16.60,Dialogue,,0,0,0,,And live the same old, daily life.
+Dialogue: 0,0:16:23.12,0:16:24.94,Dialogue,,0,0,0,,Yukari-chan! Sanae-chan!
+Dialogue: 0,0:16:25.51,0:16:28.65,Dialogue,,0,0,0,,Let's always stick together and\Nbe friends forever and ever!
+Dialogue: 0,0:16:31.90,0:16:34.62,Dialogue,,0,0,0,,W-Well, if you insist...
+Dialogue: 0,0:16:34.98,0:16:36.09,Dialogue,,0,0,0,,Yukari-chan!
+Dialogue: 0,0:16:36.09,0:16:37.19,Dialogue,,0,0,0,,What now?
+Dialogue: 0,0:16:37.19,0:16:38.53,Dialogue,,0,0,0,,Yukari-chan!
+Dialogue: 0,0:16:38.53,0:16:39.58,Dialogue,,0,0,0,,Enough already.
+Dialogue: 0,0:16:46.08,0:16:47.06,Dialogue,,0,0,0,,Hey, Mano-chan.
+Dialogue: 0,0:16:48.25,0:16:49.55,Dialogue,,0,0,0,,Wh-What is it?
+Dialogue: 0,0:16:49.55,0:16:51.02,Dialogue,,0,0,0,,Did something good happen?
+Dialogue: 0,0:16:51.02,0:16:52.00,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:16:52.00,0:16:53.42,Dialogue,,0,0,0,,It's written all over your face.
+Dialogue: 0,0:16:56.33,0:16:57.27,Dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:16:57.82,0:16:59.92,Dialogue,,0,0,0,,Have you heard the legend?
+Dialogue: 0,0:17:01.32,0:17:03.35,Dialogue,,0,0,0,,The one about the fireflies...
+Dialogue: 0,0:17:09.19,0:17:10.78,Dialogue,,0,0,0,,Cheer up, man.
+Dialogue: 0,0:17:10.78,0:17:13.57,Dialogue,,0,0,0,,You keep letting out that sigh once every 5 seconds.
+Dialogue: 0,0:17:15.43,0:17:16.47,Dialogue,,0,0,0,,What's the matter?
+Dialogue: 0,0:17:17.49,0:17:18.53,Dialogue,,0,0,0,,Nishikata...
+Dialogue: 0,0:17:19.76,0:17:21.30,Dialogue,,0,0,0,,Nishikata, you gotta listen to this!
+Dialogue: 0,0:17:22.18,0:17:24.64,Dialogue,,0,0,0,,I manned up and asked Hojo if she would come hang out
+Dialogue: 0,0:17:24.64,0:17:26.55,Dialogue,,0,0,0,,with me at the beach during summer vacation.
+Dialogue: 0,0:17:27.38,0:17:28.52,Dialogue,,0,0,0,,But then...
+Dialogue: 0,0:17:28.92,0:17:29.40,Dialogue,,0,0,0,,I can't.
+Dialogue: 0,0:17:29.40,0:17:30.02,Dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:17:31.16,0:17:32.18,Dialogue,,0,0,0,,Oh, okay.
+Dialogue: 0,0:17:32.55,0:17:35.15,Dialogue,,0,0,0,,Because I'm going to Canada over summer vacation.
+Dialogue: 0,0:17:35.15,0:17:35.60,Dialogue,,0,0,0,,What?!
+Dialogue: 0,0:17:36.58,0:17:38.02,Dialogue,,0,0,0,,For summer school.
+Dialogue: 0,0:17:38.02,0:17:39.14,Dialogue,,0,0,0,,So I can't.
+Dialogue: 0,0:17:40.97,0:17:42.73,Dialogue,,0,0,0,,Can you believe that?
+Dialogue: 0,0:17:42.73,0:17:44.61,Dialogue,,0,0,0,,Our last summer together in\Nmiddle school gone to waste...
+Dialogue: 0,0:17:45.65,0:17:47.07,Dialogue,,0,0,0,,Oh, yeah...
+Dialogue: 0,0:17:47.34,0:17:53.03,Dialogue,,0,0,0,,That's so crazy. The farthest that I've gone\Nis just off this island, and only a few times.
+Dialogue: 0,0:17:53.44,0:17:56.49,Dialogue,,0,0,0,,And they say that guys overseas are really\Nassertive with trying to pick-up girls.
+Dialogue: 0,0:17:57.92,0:17:59.85,Dialogue,,0,0,0,,Hi! What's your name?
+Dialogue: 0,0:17:59.85,0:18:01.63,Dialogue,,0,0,0,,I'm Hojo!
+Dialogue: 0,0:18:01.63,0:18:03.92,Dialogue,,0,0,0,,Oh, I love you! Come on!
+Dialogue: 0,0:18:04.34,0:18:07.34,Dialogue,,0,0,0,,Oh, yes! Kiss! Kiss, kiss, kiss!
+Dialogue: 0,0:18:07.34,0:18:09.07,Dialogue,,0,0,0,,Quit freaking him out, man!
+Dialogue: 0,0:18:09.07,0:18:10.53,Dialogue,,0,0,0,,I'm just telling the truth!
+Dialogue: 0,0:18:10.53,0:18:12.55,Dialogue,,0,0,0,,Calm down, Hamaguchi!
+Dialogue: 0,0:18:12.55,0:18:14.43,Dialogue,,0,0,0,,C'mon, you had some good news, too, right?
+Dialogue: 0,0:18:14.65,0:18:16.14,Dialogue,,0,0,0,,Oh! That's right!
+Dialogue: 0,0:18:16.65,0:18:20.08,Dialogue,,0,0,0,,Hojo said she's going shopping this weekend\Nto prepare for summer school.
+Dialogue: 0,0:18:20.08,0:18:21.60,Dialogue,,0,0,0,,And asked me to join her!
+Dialogue: 0,0:18:22.18,0:18:24.94,Dialogue,,0,0,0,,Well, it's probably just cuz\Nshe wants me to carry her stuff, but...
+Dialogue: 0,0:18:25.25,0:18:27.02,Dialogue,,0,0,0,,Nice. That's a good sign.
+Dialogue: 0,0:18:27.95,0:18:29.07,Dialogue,,0,0,0,,Oh crap.
+Dialogue: 0,0:18:29.24,0:18:31.85,Dialogue,,0,0,0,,I just remembered... I got assigned to help with the torch procession
+Dialogue: 0,0:18:31.85,0:18:34.74,Dialogue,,0,0,0,,at the Mushiokuri festival that day...
+Dialogue: 0,0:18:38.13,0:18:43.16,Dialogue,,0,0,0,,I'd switch with you, but that's the day\Nmy family is going out for BBQ. Sorry, dude.
+Dialogue: 0,0:18:43.50,0:18:46.88,Dialogue,,0,0,0,,There's an event in my online game that day. Sorry.
+Dialogue: 0,0:18:47.63,0:18:50.50,Dialogue,,0,0,0,,Are you free on Saturday by any chance, Nishikata...?
+Dialogue: 0,0:18:50.81,0:18:52.92,Dialogue,,0,0,0,,I can do it. I don't have any plans that day, anyway.
+Dialogue: 0,0:18:52.92,0:18:55.17,Dialogue,,0,0,0,,Nishikata! Thank you!
+Dialogue: 0,0:18:55.17,0:18:58.23,Dialogue,,0,0,0,,My summer is pretty much over after that one day.
+Dialogue: 0,0:18:58.23,0:19:01.14,Dialogue,,0,0,0,,But you get out there and enjoy your last summer\Nin middle school with Takagi-san!
+Dialogue: 0,0:19:01.43,0:19:02.73,Dialogue,,0,0,0,,Make it special!
+Dialogue: 0,0:19:02.73,0:19:04.60,Dialogue,,0,0,0,,Wh-What the heck does that mean?!
+Dialogue: 0,0:19:05.21,0:19:07.81,Dialogue,,0,0,0,,Back on White Day, you didn't manage\Nto confess your love, right?
+Dialogue: 0,0:19:10.89,0:19:14.19,Dialogue,,0,0,0,,Yeah, well... I don't really...
+Dialogue: 0,0:19:25.78,0:19:26.83,Dialogue,,0,0,0,,Hey, Nishikata.
+Dialogue: 0,0:19:25.79,0:19:26.83,Overlap,,0,0,0,,Hey, Takagi-san.
+Dialogue: 0,0:19:26.83,0:19:29.71,Dialogue,,0,0,0,,Oh, what is it? You go first.
+Dialogue: 0,0:19:31.70,0:19:34.64,Dialogue,,0,0,0,,Have you seen any fireflies this year, Nishikata?
+Dialogue: 0,0:19:34.64,0:19:35.67,Dialogue,,0,0,0,,Fireflies?
+Dialogue: 0,0:19:36.32,0:19:37.13,Dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:19:37.13,0:19:42.02,Dialogue,,0,0,0,,Uh, well, no. To be honest, I don't think\NI've seen any for a few years now.
+Dialogue: 0,0:19:42.02,0:19:44.26,Dialogue,,0,0,0,,I used to go see them with my parents\Nwhen I was younger.
+Dialogue: 0,0:19:44.26,0:19:45.42,Dialogue,,0,0,0,,Same here.
+Dialogue: 0,0:19:45.42,0:19:46.79,Dialogue,,0,0,0,,So, you haven't seen any yet.
+Dialogue: 0,0:19:47.45,0:19:49.35,Dialogue,,0,0,0,,Why are you asking anyway?
+Dialogue: 0,0:19:50.30,0:19:52.32,Dialogue,,0,0,0,,Because I was hoping that\Nwe could go see them together.
+Dialogue: 0,0:19:52.32,0:19:53.02,Dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:19:53.52,0:19:54.48,Dialogue,,0,0,0,,Now it's your turn!
+Dialogue: 0,0:19:55.58,0:19:57.22,Dialogue,,0,0,0,,What were you trying to say earlier?
+Dialogue: 0,0:19:57.22,0:20:01.95,Dialogue,,0,0,0,,Er! Um, ah, well, uh, gosh...
+Dialogue: 0,0:20:02.41,0:20:04.66,Dialogue,,0,0,0,,I guess I kinda forgot.
+Dialogue: 0,0:20:04.66,0:20:06.32,Dialogue,,0,0,0,,Your face is all red, Nishikata.
+Dialogue: 0,0:20:06.32,0:20:08.31,Dialogue,,0,0,0,,No, it's not.
+Dialogue: 0,0:20:08.31,0:20:09.18,Dialogue,,0,0,0,,Oh?
+Dialogue: 0,0:20:09.18,0:20:10.93,Dialogue,,0,0,0,,The sunset just makes it look like that.
+Dialogue: 0,0:20:15.42,0:20:17.66,Dialogue,,0,0,0,,Rawr!
+Dialogue: 0,0:20:21.80,0:20:26.00,Dialogue,,0,0,0,,{\i1}But you get out there and enjoy your last summer\Nin middle school with Takagi-san!
+Dialogue: 0,0:20:27.00,0:20:28.42,Dialogue,,0,0,0,,{\i1}Make it special!
+Dialogue: 0,0:20:42.43,0:20:44.66,Dialogue,,0,0,0,,{\i1}Because I was hoping that\Nwe could go see them together.
+Dialogue: 0,0:20:44.66,0:20:52.92,Signs,,0,40,40,,{\fs70\an9\blur0.8\bord0\shad0\fnChocICG\b1\c&H000000&}MAINTAIN THE\NSTATUS QUO
+Dialogue: 0,0:20:44.97,0:20:48.13,Dialogue,,0,0,0,,{\i1}Back on White Day, you didn't manage\Nto confess your love, right?
+Dialogue: 0,0:20:48.13,0:20:50.28,Dialogue,,0,0,0,,{\i1}Yeah, well... I don't really...
+Dialogue: 0,0:20:50.28,0:20:52.92,Dialogue,,0,0,0,,{\i1}Oh, hey! You should go to the torch procession together!
+Dialogue: 0,0:21:05.90,0:21:08.74,Dialogue,,0,0,0,,{\i1}Have you heard? That one legend?
+Dialogue: 0,0:21:09.43,0:21:11.69,Dialogue,,0,0,0,,You know, about the fireflies.
+Dialogue: 0,0:21:12.60,0:21:17.00,Dialogue,,0,0,0,,If you're together with the person you love\Nwhen you first see fireflies this year,
+Dialogue: 0,0:21:17.00,0:21:18.69,Dialogue,,0,0,0,,legend says that you'll be bound to them forever.
+Dialogue: 0,0:21:19.09,0:21:20.55,Dialogue,,0,0,0,,Yeah, I've heard that one!
+Dialogue: 0,0:21:20.55,0:21:22.16,Dialogue,,0,0,0,,Did you go and see them with Nakai-kun?
+Dialogue: 0,0:21:23.78,0:21:25.71,Dialogue,,0,0,0,,Yeah. We did.
+Dialogue: 0,0:21:25.71,0:21:26.66,Dialogue,,0,0,0,,And guess what?
+Dialogue: 0,0:21:27.20,0:21:29.31,Dialogue,,0,0,0,,There's this movie I wanted us to see together,
+Dialogue: 0,0:21:29.31,0:21:31.53,Dialogue,,0,0,0,,but he actually invited me to it before I said anything!
+Dialogue: 0,0:21:31.53,0:21:33.27,Dialogue,,0,0,0,,Wow!
+Dialogue: 0,0:21:33.27,0:21:36.81,Dialogue,,0,0,0,,Takagi-chan, you should make plans\Nto go see the fireflies with Nishikata-kun!
+Dialogue: 0,0:21:36.81,0:21:38.30,Dialogue,,0,0,0,,I mean, aren't you worried?!
+Dialogue: 0,0:21:38.56,0:21:43.11,Dialogue,,0,0,0,,After we go to high school, how can we be sure that\Nthings are going to stay the same as they are now?
+Dialogue: 0,0:21:55.15,0:21:56.73,Signs,,0,0,0,,{\an7\blur1\bord0\shad0\fscx100\fscy100\pos(0,0)\p1}m 784 619 b 764 621 731 610 715 600 721 623 737 650 787 677 l 789 980 b 793 1000 783 1038 827 1045 l 1407 1044 b 1443 1043 1436 1016 1439 987 l 1443 603 b 1441 586 1434 555 1399 548 l 832 543 b 822 540 794 549 789 585
+Dialogue: 2,0:21:55.15,0:21:56.73,Signs,,0,0,0,,{\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1116.4,878)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:55.15,0:21:56.73,Signs,,0,0,0,,{\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.6,507.6)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 1,0:21:55.15,0:21:56.90,Signs,,0,0,0,,{\fad(0,300)\fs40\blur1\bord0\shad0\an7\c&HFFFFFF&\fnGotham Rounded Medium\b0\pos(1038,360)}TODAY
+Dialogue: 0,0:21:55.15,0:21:56.90,Signs,,0,0,0,,{\fad(0,300)\an4\fscy34\fscx50\bord0\shad0\blur1\p1\c&H3A4E43&\pos(1100,427.34)}m -100 -100 b -45 -155 45 -155 100 -100 b 155 -45 155 45 100 100 b 46 155 -45 155 -100 100 b -155 45 -155 -45 -100 -100
+Dialogue: 2,0:21:56.73,0:21:56.77,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1116.4,878)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:56.73,0:21:56.77,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.6,507.6)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:56.77,0:21:56.81,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1116.36,878)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:56.77,0:21:56.81,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.56,507.6)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:56.81,0:21:56.85,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1116.31,877.99)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:56.81,0:21:56.85,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.51,507.59)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:56.85,0:21:56.89,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1116.27,877.99)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:56.85,0:21:56.89,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.47,507.59)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:56.89,0:21:56.94,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1116.04,858.1)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:56.89,0:21:56.94,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.24,487.7)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:56.94,0:21:56.98,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1116.41,824.29)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:56.94,0:21:56.98,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.61,453.89)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:56.98,0:21:57.02,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1115.92,763.75)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:56.98,0:21:57.02,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(921.12,393.35)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 0,0:21:56.98,0:21:57.02,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(4,679)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.02,0:21:57.06,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1115.36,698.82)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.02,0:21:57.06,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(920.56,328.42)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.02,0:21:57.07,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1116,1098)} There may be fireflies, too
+Dialogue: 0,0:21:57.02,0:21:57.07,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(4,615)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.06,0:21:57.10,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1114.8,635.45)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.06,0:21:57.10,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(920,265.05)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.07,0:21:57.11,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1113.35,1055.64)} There may be fireflies, too
+Dialogue: 0,0:21:57.07,0:21:57.11,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(4,555)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.10,0:21:57.14,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1114.32,577.66)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.10,0:21:57.14,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(919.52,207.26)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 0,0:21:57.10,0:21:57.14,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(3.35,502.64)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.14,0:21:57.19,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.92,527.99)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.14,0:21:57.19,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(919.12,157.59)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.14,0:21:57.19,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1112.73,965.23)} There may be fireflies, too
+Dialogue: 0,0:21:57.14,0:21:57.19,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(2.73,454.23)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.19,0:21:57.23,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.59,488.09)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.19,0:21:57.23,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.79,117.69)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.19,0:21:57.23,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1112.19,940.36)} There may be fireflies, too
+Dialogue: 0,0:21:57.19,0:21:57.23,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(2.19,415.35)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.23,0:21:57.27,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.35,459.02)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.23,0:21:57.27,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.55,88.62)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.23,0:21:57.27,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.73,911.98)} There may be fireflies, too
+Dialogue: 0,0:21:57.23,0:21:57.27,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.74,386.98)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.27,0:21:57.31,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.21,441.39)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.27,0:21:57.31,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.41,70.99)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.27,0:21:57.31,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.57,894.82)} There may be fireflies, too
+Dialogue: 0,0:21:57.27,0:21:57.31,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.57,369.82)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.31,0:21:57.35,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.15,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.31,0:21:57.35,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.35,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.31,0:21:57.35,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.53,889.07)} There may be fireflies, too
+Dialogue: 0,0:21:57.31,0:21:57.35,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.53,364.07)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.35,0:21:57.39,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.16,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.35,0:21:57.39,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.36,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.35,0:21:57.73,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.53,889.08)} There may be fireflies, too
+Dialogue: 0,0:21:57.35,0:21:57.73,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.53,364.08)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.39,0:21:57.48,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.15,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.39,0:21:57.48,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.35,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.48,0:21:57.52,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.16,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.48,0:21:57.52,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.36,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.52,0:21:57.64,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.15,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.52,0:21:57.64,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.35,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.64,0:21:57.81,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.15,435.47)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.64,0:21:57.81,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.35,65.07)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.73,0:21:57.77,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.53,889.09)} There may be fireflies, too
+Dialogue: 0,0:21:57.73,0:21:57.77,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.53,364.09)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.77,0:21:58.02,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.53,889.08)} There may be fireflies, too
+Dialogue: 0,0:21:57.77,0:21:58.02,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.53,364.08)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:57.81,0:21:57.98,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.15,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.81,0:21:57.98,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.35,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:57.98,0:21:58.06,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.16,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:57.98,0:21:58.06,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.36,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:58.02,0:21:58.06,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.54,889.08)} There may be fireflies, too
+Dialogue: 0,0:21:58.02,0:21:58.06,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.54,364.08)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:58.06,0:21:58.14,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.15,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:58.06,0:21:58.14,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.35,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:58.06,0:21:58.14,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.53,889.09)} There may be fireflies, too
+Dialogue: 0,0:21:58.06,0:21:58.14,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.53,364.09)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:58.14,0:21:58.19,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.53,889.08)} There may be fireflies, too
+Dialogue: 0,0:21:58.14,0:21:58.19,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.53,364.08)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:58.14,0:21:58.23,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.16,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:58.14,0:21:58.23,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.36,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:58.19,0:21:58.23,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.54,889.08)} There may be fireflies, too
+Dialogue: 0,0:21:58.19,0:21:58.23,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.54,364.08)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 2,0:21:58.23,0:21:58.48,Signs,,0,0,0,,{=4}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs64\fnGotham Rounded Bold\pos(1113.15,435.48)}Takagi-san, would you \Nbe interested in going \Nto a torch procession?
+Dialogue: 1,0:21:58.23,0:21:58.48,Signs,,0,0,0,,{=3}{\alpha&H00&\an7\blur1\bord0\shad0\fscx100\fscy100\pos(918.35,65.08)\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41
+Dialogue: 2,0:21:58.23,0:21:58.48,Signs,,0,0,0,,{=8}{\fscx100\fscy100\alpha&H00&\blur1\bord0\shad0\c&H151515&\fs56\fnGotham Rounded Bold\pos(1111.53,889.08)} There may be fireflies, too
+Dialogue: 0,0:21:58.23,0:21:58.48,Signs,,0,0,0,,{=7}{\alpha&H00&\an1\blur1\bord0\shad0\fscx100\fscy100\p1\pos(1.53,364.08)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721
+Dialogue: 0,0:22:01.36,0:22:03.11,Dialogue,,0,0,0,,{\i1}I actually sent it...
+Dialogue: 0,0:22:04.11,0:22:08.45,Dialogue,,0,0,0,,{\i1}Whatever. I only invited Takagi-san because\Nshe said all that stuff about wanting to see fireflies.
+Dialogue: 0,0:22:08.45,0:22:11.12,Dialogue,,0,0,0,,{\i1}But maybe she's already got plans that day...
+Dialogue: 0,0:22:11.54,0:22:12.71,Signs,,0,0,0,,{=18}{\fad(0,0)\blur1\fs100\fscx138.47\fscy132.22\frz31.6894\frx-1.9681\fry-1.0813\xbord0.00\ybord0.00\xshad0.00\yshad0.00\org(848.85,-188.32)\fnBaker\b1\pos(547.31,413.4)}Takagi-san
+Dialogue: 0,0:22:11.54,0:22:12.71,Signs,,0,0,0,,{\fad(0,0)\fs60\bord0\shad0\blur0.8\fnBaker\frz29.87\pos(1320,920)}Slide To Answer
+Dialogue: 0,0:22:11.54,0:22:12.71,Signs,,0,0,0,,{\fad(0,0)\blur0.8\bord0\shad0\fnBaker\org(1221.6,523.1)\fry-1.88\frx1.48\frz32.26\pos(1262,670)}Message
+Dialogue: 0,0:22:11.54,0:22:12.71,Signs,,0,0,0,,{\fad(0,0)\blur0.8\bord0\shad0\fnBaker\b0\org(795.3,884.3)\fry-12\frx4.89\frz30.72\pos(834,908)}Remind Me
+Dialogue: 0,0:22:12.08,0:22:14.28,Dialogue,,0,0,0,,Huh? Takagi-sa...
+Dialogue: 0,0:22:14.28,0:22:15.11,Dialogue,,0,0,0,,I'm in!
+Dialogue: 0,0:22:16.70,0:22:19.07,Dialogue,,0,0,0,,I'll go to the torch procession with you, Nishikata.
+Dialogue: 0,0:22:20.68,0:22:26.36,Dialogue,,0,0,0,,W-Well, I only sent you the invite because\NI know you were interested in seeing fireflies.
+Dialogue: 0,0:22:26.36,0:22:26.96,Dialogue,,0,0,0,,Right.
+Dialogue: 0,0:22:26.96,0:22:30.20,Dialogue,,0,0,0,,Don't like... read into it or anything.
+Dialogue: 0,0:22:30.20,0:22:30.83,Dialogue,,0,0,0,,Right.
+Dialogue: 0,0:22:32.05,0:22:34.19,Dialogue,,0,0,0,,Be straight, are you teasing me?
+Dialogue: 0,0:22:34.53,0:22:36.65,Dialogue,,0,0,0,,Not at all. I'm really happy!
+Dialogue: 0,0:22:38.90,0:22:41.77,Dialogue,,0,0,0,,I'll send you another message\Nwith details on when we'll meet up.
+Dialogue: 0,0:22:41.77,0:22:42.42,Dialogue,,0,0,0,,Okay.
+Dialogue: 0,0:22:42.99,0:22:44.78,Dialogue,,0,0,0,,Cool... bye then.
+Dialogue: 0,0:22:45.29,0:22:46.07,Dialogue,,0,0,0,,Bye.
+Dialogue: 0,0:23:12.00,0:23:13.04,Dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:23:13.04,0:23:13.98,Dialogue,,0,0,0,,You're very welcome.
+Dialogue: 0,0:23:14.34,0:23:16.09,Dialogue,,0,0,0,,{\an8}Welcome, please come this way.
+Dialogue: 0,0:23:26.40,0:23:27.24,Dialogue,,0,0,0,,Let's go!
+Dialogue: 0,0:23:47.90,0:23:54.89,Dialogue,,0,0,0,,{\an8}Light it up! Light it up! Light it up...
+Dialogue: 0,0:23:58.12,0:24:02.52,Dialogue,,0,0,0,,{\an8}Light it up! Light it up!
+Dialogue: 0,0:24:00.88,0:24:01.46,Dialogue,,0,0,0,,Here.
+Dialogue: 0,0:24:01.46,0:24:02.52,Dialogue,,0,0,0,,Got it.
+Dialogue: 0,0:24:03.10,0:24:03.79,Dialogue,,0,0,0,,Here you are.
+Dialogue: 0,0:24:03.79,0:24:04.88,Dialogue,,0,0,0,,Thank you.
+Dialogue: 0,0:24:04.88,0:24:07.76,Dialogue,,0,0,0,,No! No! I wanna go home!
+Dialogue: 0,0:24:07.76,0:24:09.04,Dialogue,,0,0,0,,Oh dear. What's wrong?
+Dialogue: 0,0:24:09.04,0:24:11.17,Dialogue,,0,0,0,,I dun wanna!
+Dialogue: 0,0:24:11.17,0:24:13.14,Dialogue,,0,0,0,,No! No!
+Dialogue: 0,0:24:11.53,0:24:13.16,Overlap,,0,0,0,,I'm so sorry.
+Dialogue: 0,0:24:13.14,0:24:13.85,Dialogue,,0,0,0,,It's no problem.
+Dialogue: 0,0:24:13.85,0:24:16.41,Dialogue,,0,0,0,,Let's go home! Please!
+Dialogue: 0,0:24:14.70,0:24:15.91,Overlap,,0,0,0,,Please wait a moment.
+Dialogue: 0,0:24:15.91,0:24:16.41,Overlap,,0,0,0,,Sure.
+Dialogue: 0,0:24:17.43,0:24:18.71,Dialogue,,0,0,0,,What's the problem?
+Dialogue: 0,0:24:22.24,0:24:24.17,Dialogue,,0,0,0,,I... I'm scared.
+Dialogue: 0,0:24:24.69,0:24:28.47,Dialogue,,0,0,0,,Everybody at school said... that spirits would come out...
+Dialogue: 0,0:24:28.75,0:24:30.39,Dialogue,,0,0,0,,Spirits?
+Dialogue: 0,0:24:30.39,0:24:32.43,Dialogue,,0,0,0,,Oh, you mean the Kawauso?
+Dialogue: 0,0:24:34.78,0:24:36.02,Dialogue,,0,0,0,,You know about them?
+Dialogue: 0,0:24:36.32,0:24:38.02,Dialogue,,0,0,0,,Yep. I sure do.
+Dialogue: 0,0:24:38.61,0:24:43.19,Dialogue,,0,0,0,,The Kawauso like to play tricks.
+Dialogue: 0,0:24:43.19,0:24:45.31,Dialogue,,0,0,0,,On nights like these, when there are many humans out,
+Dialogue: 0,0:24:45.31,0:24:47.49,Dialogue,,0,0,0,,they mimic our voices and try to prank us.
+Dialogue: 0,0:24:47.49,0:24:52.72,Dialogue,,0,0,0,,But it's okay, because despite that,\Nthey're actually good spirits who have kind hearts.
+Dialogue: 0,0:24:55.46,0:24:56.93,Dialogue,,0,0,0,,Oh yeah?
+Dialogue: 0,0:24:56.93,0:24:59.65,Dialogue,,0,0,0,,My friend said they have really hairy fur with bulging eyes
+Dialogue: 0,0:24:59.65,0:25:02.92,Dialogue,,0,0,0,,and fangs that are super long and pointy to scare us!
+Dialogue: 0,0:25:02.92,0:25:05.70,Dialogue,,0,0,0,,Like gwaaah! Gwaaah!
+Dialogue: 0,0:25:06.03,0:25:10.13,Dialogue,,0,0,0,,{\an8}There, there. It's okay. Daddy's right here.
+Dialogue: 0,0:25:06.43,0:25:10.13,Dialogue,,0,0,0,,W-Well, I think your friend was exaggerating.\NOh, I forgot to mention!
+Dialogue: 0,0:25:10.13,0:25:10.41,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:25:10.41,0:25:14.66,Dialogue,,0,0,0,,To tell you the truth, I'm actually\Nclose friends with the Kawauso.
+Dialogue: 0,0:25:14.66,0:25:17.22,Dialogue,,0,0,0,,I'll make sure they know not to scare you.\NDoes that sound good?
+Dialogue: 0,0:25:18.93,0:25:20.31,Dialogue,,0,0,0,,You mean it?
+Dialogue: 0,0:25:22.70,0:25:23.48,Dialogue,,0,0,0,,Fine.
+Dialogue: 0,0:25:23.83,0:25:25.19,Dialogue,,0,0,0,,Can you pinky promise?
+Dialogue: 0,0:25:29.23,0:25:36.24,Dialogue,,0,0,0,,Pinky, pinky, bow-bell. Whoever tells a lie will sink\Ndown to a bad place and never rise up again!
+Dialogue: 0,0:25:36.24,0:25:40.54,Dialogue,,0,0,0,,And get stepped on by an elephant,\Nand chased by bears through a forest,
+Dialogue: 0,0:25:40.54,0:25:42.12,Dialogue,,0,0,0,,and also by tigers and lions!
+Dialogue: 0,0:25:42.49,0:25:43.83,Dialogue,,0,0,0,,Don't you think that's enough?
+Dialogue: 0,0:25:46.26,0:25:48.30,Dialogue,,0,0,0,,It's a pinky promise!
+Dialogue: 0,0:25:49.19,0:25:50.63,Dialogue,,0,0,0,,Bye bye!
+Dialogue: 0,0:25:51.03,0:25:52.59,Dialogue,,0,0,0,,Bye bye!
+Dialogue: 0,0:25:55.66,0:25:57.21,Dialogue,,0,0,0,,I had no idea.
+Dialogue: 0,0:25:59.08,0:26:00.39,Dialogue,,0,0,0,,That's so impressive.
+Dialogue: 0,0:26:01.34,0:26:03.10,Dialogue,,0,0,0,,How'd you get to be friends with spirits, Nishikata?
+Dialogue: 0,0:26:03.75,0:26:05.36,Dialogue,,0,0,0,,You heard all that?
+Dialogue: 0,0:26:05.36,0:26:07.57,Dialogue,,0,0,0,,Well, you see, those were special circumstances so...
+Dialogue: 0,0:26:07.57,0:26:09.53,Dialogue,,0,0,0,,I gotta say, you looked cool!
+Dialogue: 0,0:26:10.51,0:26:11.84,Dialogue,,0,0,0,,Almost like a dad!
+Dialogue: 0,0:26:13.03,0:26:13.70,Dialogue,,0,0,0,,All righty.
+Dialogue: 0,0:26:13.70,0:26:15.22,Dialogue,,0,0,0,,{\an8}Much appreciated!
+Dialogue: 0,0:26:13.70,0:26:15.22,Dialogue,,0,0,0,,A dad?!
+Dialogue: 0,0:26:22.28,0:26:25.99,Dialogue,,0,0,0,,W-Wait a little longer, okay?\NI just need to go report back and I'm done.
+Dialogue: 0,0:26:28.96,0:26:29.92,Dialogue,,0,0,0,,Aoki-san!
+Dialogue: 0,0:26:29.92,0:26:30.73,Dialogue,,0,0,0,,Hey.
+Dialogue: 0,0:26:30.73,0:26:32.76,Dialogue,,0,0,0,,Um, I've got to get going soon.
+Dialogue: 0,0:26:32.76,0:26:35.64,Dialogue,,0,0,0,,You were a huge help today, boyo. Thank you.
+Dialogue: 0,0:26:42.67,0:26:43.61,Dialogue,,0,0,0,,Is that your girlfriend?
+Dialogue: 0,0:26:43.61,0:26:45.31,Dialogue,,0,0,0,,Y-You've got the wrong idea!
+Dialogue: 0,0:26:46.90,0:26:48.79,Dialogue,,0,0,0,,Ah, to be young!
+Dialogue: 0,0:26:48.79,0:26:51.53,Dialogue,,0,0,0,,I remember way back in the day,\Nthe missus and I went to a festival just like this...
+Dialogue: 0,0:26:51.53,0:26:53.47,Dialogue,,0,0,0,,I'm telling you she's not my girlfriend!
+Dialogue: 0,0:26:53.47,0:26:55.61,Dialogue,,0,0,0,,She just tagged along to see fireflies.
+Dialogue: 0,0:26:55.93,0:26:57.10,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:26:57.10,0:26:58.24,Dialogue,,0,0,0,,Fireflies?
+Dialogue: 0,0:27:50.87,0:27:52.21,Dialogue,,0,0,0,,Sure is pretty, huh?
+Dialogue: 0,0:28:02.95,0:28:05.19,Dialogue,,0,0,0,,Hey, Takagi-san...
+Dialogue: 0,0:28:06.63,0:28:09.23,Dialogue,,0,0,0,,Why are you interested in seeing fireflies?
+Dialogue: 0,0:28:11.57,0:28:14.30,Dialogue,,0,0,0,,Because I feel like my dream might come true if I do.
+Dialogue: 0,0:28:14.30,0:28:17.26,Dialogue,,0,0,0,,Huh? You mean like a shooting star?
+Dialogue: 0,0:28:19.56,0:28:21.13,Dialogue,,0,0,0,,Something like that.
+Dialogue: 0,0:28:23.45,0:28:26.20,Dialogue,,0,0,0,,Sorry. I just found this out myself, but...
+Dialogue: 0,0:28:27.00,0:28:30.17,Dialogue,,0,0,0,,the locals said that by the time they have this festival,
+Dialogue: 0,0:28:30.17,0:28:31.92,Dialogue,,0,0,0,,the fireflies have mostly all died out.
+Dialogue: 0,0:28:36.19,0:28:38.42,Dialogue,,0,0,0,,Huh? Wait, did you already know?
+Dialogue: 0,0:28:40.73,0:28:41.43,Dialogue,,0,0,0,,Yeah.
+Dialogue: 0,0:28:42.23,0:28:46.40,Dialogue,,0,0,0,,But I was confident that I could still find them\Nwith your help, Nishikata.
+Dialogue: 0,0:28:49.87,0:28:54.57,Dialogue,,0,0,0,,W-Well, I'll look over on this side.\NSo you keep watch on that side, okay?
+Dialogue: 0,0:29:23.35,0:29:24.84,Dialogue,,0,0,0,,Thanks for everything today.
+Dialogue: 0,0:29:25.37,0:29:27.90,Dialogue,,0,0,0,,Let's search for fireflies against next year, okay?
+Dialogue: 0,0:29:30.35,0:29:33.85,Dialogue,,0,0,0,,When that time comes, we'll both be in high school, huh?
+Dialogue: 0,0:29:35.75,0:29:37.98,Dialogue,,0,0,0,,It doesn't feel real to me yet...
+Dialogue: 0,0:29:39.04,0:29:40.45,Dialogue,,0,0,0,,Same here.
+Dialogue: 0,0:29:53.86,0:29:55.34,Dialogue,,0,0,0,,Oh, there's the bus.
+Dialogue: 0,0:30:21.70,0:30:24.06,Dialogue,,0,0,0,,{\an8}Summer vacation starts tomorrow.
+Dialogue: 0,0:30:24.06,0:30:27.00,Dialogue,,0,0,0,,{\an8}But I expect you all to act like proper 3rd year middle schoolers
+Dialogue: 0,0:30:26.04,0:30:28.57,Dialogue,,0,0,0,,{\i1}Tomorrow is the start of summer vacation...
+Dialogue: 0,0:30:27.00,0:30:30.92,Dialogue,,0,0,0,,{\an8}and not go crazy just because you have time off of school.
+Dialogue: 0,0:30:28.57,0:30:29.66,Dialogue,,0,0,0,,{\i1}Tomorrow...
+Dialogue: 0,0:30:31.87,0:30:32.96,Dialogue,,0,0,0,,You get me?
+Dialogue: 0,0:30:32.96,0:30:34.76,Dialogue,,0,0,0,,Yes sir.
+Dialogue: 0,0:30:34.76,0:30:35.78,Dialogue,,0,0,0,,Yes sir.
+Dialogue: 0,0:30:37.34,0:30:38.64,Dialogue,,0,0,0,,Hey, everybody!
+Dialogue: 0,0:30:38.64,0:30:41.13,Dialogue,,0,0,0,,We're gonna take a picture together\Nbefore our big vacation starts!
+Dialogue: 0,0:30:41.13,0:30:43.80,Dialogue,,0,0,0,,Gather up in front of the backboard!
+Dialogue: 0,0:30:44.07,0:30:47.01,Dialogue,,0,0,0,,Three... two... one!
+Dialogue: 0,0:30:45.76,0:30:47.01,Signs,,0,0,0,,{\fs70\an8\fnAlperton\b1\shad0\bord3\c&HC4B79C&}CLASS {\c&HFFFFFF&}3-2 {\c&H8F90EF&}STARTS {\c&HC4B79C&}THEIR {\c&H8F90EF&}SUMMER {\c&HC4B79C&}VACATION
+Dialogue: 0,0:30:47.39,0:30:50.26,Signs,,0,0,0,,{\fs70\an8\fnAlperton\b1\shad0\bord3\c&HC4B79C&}CLASS {\c&HFFFFFF&}3-2 {\c&H8F90EF&}STARTS {\c&HC4B79C&}THEIR {\c&H8F90EF&}SUMMER {\c&HC4B79C&}VACATION
+Dialogue: 0,0:30:51.86,0:30:53.20,Dialogue,,0,0,0,,Yukari-chan!
+Dialogue: 0,0:30:53.99,0:30:55.44,Dialogue,,0,0,0,,Do you have a minute?
+Dialogue: 0,0:30:57.60,0:30:58.92,Dialogue,,0,0,0,,I've got bad news.
+Dialogue: 0,0:30:58.92,0:31:03.35,Dialogue,,0,0,0,,Sanae-chan said she's gonna start getting serious\Nabout track & field when we start high school.
+Dialogue: 0,0:31:03.35,0:31:05.78,Dialogue,,0,0,0,,Oh? That sounds like good news to me.
+Dialogue: 0,0:31:06.27,0:31:08.12,Dialogue,,0,0,0,,Why do you think it's bad?
+Dialogue: 0,0:31:08.12,0:31:09.56,Dialogue,,0,0,0,,Don't you get it?
+Dialogue: 0,0:31:12.58,0:31:13.83,Dialogue,,0,0,0,,She's considering a different school...
+Dialogue: 0,0:31:14.30,0:31:17.15,Dialogue,,0,0,0,,one in the city that has a good track & field team.
+Dialogue: 0,0:31:28.61,0:31:31.01,Dialogue,,0,0,0,,So... that means...
+Dialogue: 0,0:31:31.40,0:31:35.02,Dialogue,,0,0,0,,our group that's always been together might break apart.
+Dialogue: 0,0:31:35.64,0:31:38.57,Dialogue,,0,0,0,,It was bound to happen sooner or later.
+Dialogue: 0,0:31:38.57,0:31:41.98,Dialogue,,0,0,0,,We'd be in trouble if nothing had changed\Nand we were still like this in our 50s.
+Dialogue: 0,0:31:42.66,0:31:44.54,Dialogue,,0,0,0,,You're not wrong, but...
+Dialogue: 0,0:32:05.73,0:32:07.42,Dialogue,,0,0,0,,Hey, Nishikata.
+Dialogue: 0,0:32:07.42,0:32:08.72,Dialogue,,0,0,0,,What are you thinking about?
+Dialogue: 0,0:32:08.72,0:32:09.09,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:32:09.52,0:32:11.60,Dialogue,,0,0,0,,"We won't see each other after tomorrow..."
+Dialogue: 0,0:32:12.34,0:32:13.22,Dialogue,,0,0,0,,Am I right?
+Dialogue: 0,0:32:14.41,0:32:15.63,Dialogue,,0,0,0,,Is that a "yes"?
+Dialogue: 0,0:32:17.32,0:32:19.55,Dialogue,,0,0,0,,Well, I was thinking about something similar.
+Dialogue: 0,0:32:20.01,0:32:22.36,Dialogue,,0,0,0,,Like reasons that I could meet up with you over vacation.
+Dialogue: 0,0:32:25.81,0:32:29.76,Dialogue,,0,0,0,,It would be weird to suggest we practice\Nriding tandem on a bike again.
+Dialogue: 0,0:32:29.76,0:32:32.88,Dialogue,,0,0,0,,And although studying together at the library\Nis an option, we'd have to keep quiet.
+Dialogue: 0,0:32:32.88,0:32:37.37,Dialogue,,0,0,0,,Uh, Takagi-san? I don't see why we have to come up\Nwith silly excuses like that...
+Dialogue: 0,0:32:37.37,0:32:38.12,Dialogue,,0,0,0,,Good point!
+Dialogue: 0,0:32:38.89,0:32:42.05,Dialogue,,0,0,0,,We just need to establish a relationship\Nthat requires no excuses to meet up!
+Dialogue: 0,0:32:43.93,0:32:46.44,Dialogue,,0,0,0,,{\i1}"A relationship that requires no excuses to meet up"?!
+Dialogue: 0,0:32:46.44,0:32:47.76,Dialogue,,0,0,0,,{\i1}Hold up, that would basically mean...
+Dialogue: 0,0:32:47.76,0:32:49.72,Dialogue,,0,0,0,,{\i1}D-D-Datin...!
+Dialogue: 0,0:32:49.94,0:32:51.18,Dialogue,,0,0,0,,I have a good idea.
+Dialogue: 0,0:32:51.18,0:32:53.39,Dialogue,,0,0,0,,Wh-Wh-Wh-What's that?
+Dialogue: 0,0:32:55.74,0:32:58.56,Dialogue,,0,0,0,,We could have a radio calisthenics contest\Nevery morning, or something!
+Dialogue: 0,0:32:58.93,0:33:00.52,Dialogue,,0,0,0,,Who the heck does that...?
+Dialogue: 0,0:33:14.78,0:33:15.59,Dialogue,,0,0,0,,Wow!
+Dialogue: 0,0:33:15.59,0:33:17.18,Dialogue,,0,0,0,,She's so cute!
+Dialogue: 0,0:33:20.73,0:33:21.75,Dialogue,,0,0,0,,Whoa!
+Dialogue: 0,0:33:22.14,0:33:24.21,Dialogue,,0,0,0,,Her fur is so fluffy!
+Dialogue: 0,0:33:24.21,0:33:26.96,Dialogue,,0,0,0,,I can hardly believe it.\NCats usually just run away from you, Nishikata.
+Dialogue: 0,0:33:26.96,0:33:29.49,Dialogue,,0,0,0,,She's so docile!
+Dialogue: 0,0:33:29.49,0:33:31.06,Dialogue,,0,0,0,,Aw, who's a good kitty?
+Dialogue: 0,0:33:41.06,0:33:43.82,Dialogue,,0,0,0,,You are such a cutie patootie!
+Dialogue: 0,0:33:46.32,0:33:47.32,Dialogue,,0,0,0,,D'aww, hugs!
+Dialogue: 0,0:33:53.02,0:33:54.48,Dialogue,,0,0,0,,Where's the mommy cat?
+Dialogue: 0,0:33:56.78,0:33:58.76,Dialogue,,0,0,0,,Meow! Meow!
+Dialogue: 0,0:33:59.50,0:34:01.54,Dialogue,,0,0,0,,Miss Mommy Cat?
+Dialogue: 0,0:34:01.54,0:34:04.54,Dialogue,,0,0,0,,Hello? Where are you?
+Dialogue: 0,0:34:05.78,0:34:07.67,Dialogue,,0,0,0,,Please come out!
+Dialogue: 0,0:34:08.93,0:34:11.17,Dialogue,,0,0,0,,{\fad(0,393)}Mommy Cat?
+Dialogue: 0,0:34:13.02,0:34:14.36,Dialogue,,0,0,0,,No sign of her.
+Dialogue: 0,0:34:14.36,0:34:16.43,Dialogue,,0,0,0,,I wonder if they got separated.
+Dialogue: 0,0:34:16.43,0:34:18.30,Dialogue,,0,0,0,,But this kitty is so small.
+Dialogue: 0,0:34:18.80,0:34:20.64,Dialogue,,0,0,0,,Did you lose your way somewhere?
+Dialogue: 0,0:34:21.66,0:34:26.61,Dialogue,,0,0,0,,I wish I could just take her home with me,\Nbut my mom has a cat allergy...
+Dialogue: 0,0:34:26.99,0:34:29.07,Dialogue,,0,0,0,,My dad has a similar problem.
+Dialogue: 0,0:34:29.07,0:34:32.83,Dialogue,,0,0,0,,I heard that he got scratched up by a cat\Nwhen he was young, so he doesn't like them.
+Dialogue: 0,0:34:40.64,0:34:43.71,Dialogue,,0,0,0,,Takagi-san! Let's work together\Nand find this kitten's owner!
+Dialogue: 0,0:34:45.88,0:34:46.71,Dialogue,,0,0,0,,Sure!
+Dialogue: 0,0:34:46.92,0:34:50.14,Dialogue,,0,0,0,,Until we find them, I'll come up here\Nto take care of her every day!
+Dialogue: 0,0:34:50.14,0:34:50.92,Dialogue,,0,0,0,,Me too!
+Dialogue: 0,0:34:56.76,0:34:59.77,Dialogue,,0,0,0,,Hey there, cut it out. That tickles!
+Dialogue: 0,0:35:01.07,0:35:02.90,Dialogue,,0,0,0,,Do you think she's hungry?
+Dialogue: 0,0:35:02.90,0:35:04.81,Dialogue,,0,0,0,,Oh, probably.
+Dialogue: 0,0:35:05.68,0:35:06.40,Dialogue,,0,0,0,,Takagi-san!
+Dialogue: 0,0:35:06.75,0:35:09.70,Dialogue,,0,0,0,,I know a place that we can go\Nafter we swing by my house first!
+Dialogue: 0,0:35:12.61,0:35:17.57,Signs,,0,0,40,,{\fs70\an8\bord0\shad0\fnFOT Comic Reggae Std Stripped\b1\c&H534F42&}PET SHOP
+Dialogue: 0,0:35:18.06,0:35:20.03,Dialogue,,0,0,0,,Hey! A customer is coming!
+Dialogue: 0,0:35:20.32,0:35:21.74,Dialogue,,0,0,0,,Okaaaay!
+Dialogue: 0,0:35:23.78,0:35:24.90,Dialogue,,0,0,0,,Welcome in!
+Dialogue: 0,0:35:24.90,0:35:27.26,Dialogue,,0,0,0,,U-Um, may I have a minute of your time?
+Dialogue: 0,0:35:27.26,0:35:30.86,Dialogue,,0,0,0,,Lucky for you, Ota! The first customer in 100 years!
+Dialogue: 0,0:35:30.86,0:35:32.73,Dialogue,,0,0,0,,Watch your mouth!
+Dialogue: 0,0:35:32.73,0:35:34.58,Dialogue,,0,0,0,,Sorry, just ignore that jokester.
+Dialogue: 0,0:35:34.58,0:35:35.42,Dialogue,,0,0,0,,Please, come in.
+Dialogue: 0,0:35:35.79,0:35:37.10,Dialogue,,0,0,0,,Come in, come in.
+Dialogue: 0,0:35:37.10,0:35:39.03,Dialogue,,0,0,0,,Uh, okay.
+Dialogue: 0,0:35:39.03,0:35:42.89,Dialogue,,0,0,0,,So, we found this kitten at a nearby shrine...
+Dialogue: 0,0:35:43.22,0:35:45.23,Dialogue,,0,0,0,,And she seemed pretty hungry.
+Dialogue: 0,0:35:47.06,0:35:49.65,Dialogue,,0,0,0,,We've never seen a kitten so little before.
+Dialogue: 0,0:35:49.65,0:35:55.24,Dialogue,,0,0,0,,We didn't know what kind of food is okay to give it.\NSo we came here in the hopes that you could help us.
+Dialogue: 0,0:35:55.64,0:35:56.95,Dialogue,,0,0,0,,All righty, then.
+Dialogue: 0,0:35:57.89,0:35:59.91,Dialogue,,0,0,0,,Do you mind if I take her for a moment?
+Dialogue: 0,0:35:59.91,0:36:00.91,Dialogue,,0,0,0,,Sure.
+Dialogue: 0,0:36:01.65,0:36:03.15,Dialogue,,0,0,0,,Such a good kitty.
+Dialogue: 0,0:36:03.15,0:36:04.51,Dialogue,,0,0,0,,Aren't you adorable?
+Dialogue: 0,0:36:04.51,0:36:05.87,Dialogue,,0,0,0,,Oh, it is a girl!
+Dialogue: 0,0:36:06.19,0:36:07.46,Dialogue,,0,0,0,,Hey! Don't eat her!
+Dialogue: 0,0:36:09.11,0:36:10.54,Dialogue,,0,0,0,,Hush, you!
+Dialogue: 0,0:36:10.54,0:36:12.74,Dialogue,,0,0,0,,I'm so sorry, he's painfully unfunny.
+Dialogue: 0,0:36:12.74,0:36:15.23,Dialogue,,0,0,0,,"I'm so sorry, he's painfully unfunny"!
+Dialogue: 0,0:36:15.23,0:36:17.33,Dialogue,,0,0,0,,I told you to be quiet, Katsuo!
+Dialogue: 0,0:36:17.33,0:36:20.16,Dialogue,,0,0,0,,Hello, I'm Katsuo! Nice to meet you!
+Dialogue: 0,0:36:20.16,0:36:21.27,Dialogue,,0,0,0,,Mew!
+Dialogue: 0,0:36:21.27,0:36:22.91,Dialogue,,0,0,0,,Mew!
+Dialogue: 0,0:36:25.10,0:36:28.69,Dialogue,,0,0,0,,Looking at her teeth, I'd wager that it's been\Nabout a month since she was born.
+Dialogue: 0,0:36:29.05,0:36:30.45,Dialogue,,0,0,0,,One month old...
+Dialogue: 0,0:36:31.08,0:36:34.63,Dialogue,,0,0,0,,She seems a little thin, but healthy enough\Nthere's nothing to worry about!
+Dialogue: 0,0:36:34.63,0:36:37.26,Dialogue,,0,0,0,,Most female cats like her have a slender figure!
+Dialogue: 0,0:36:37.26,0:36:39.03,Dialogue,,0,0,0,,So she's in good shape?
+Dialogue: 0,0:36:39.03,0:36:40.27,Dialogue,,0,0,0,,Yes indeed.
+Dialogue: 0,0:36:40.27,0:36:42.70,Dialogue,,0,0,0,,She's almost old enough to eat cat food, but...
+Dialogue: 0,0:36:43.30,0:36:44.66,Dialogue,,0,0,0,,let's start with milk!
+Dialogue: 0,0:36:46.52,0:36:48.62,Dialogue,,0,0,0,,This is milk designed for baby cats to drink.
+Dialogue: 0,0:36:49.62,0:36:51.50,Dialogue,,0,0,0,,We can't use regular milk?
+Dialogue: 0,0:36:51.50,0:36:52.60,Dialogue,,0,0,0,,No siree!
+Dialogue: 0,0:36:53.96,0:36:57.80,Dialogue,,0,0,0,,Kittens can't digest regular milk at that age,\Nso it would give her a tummy ache.
+Dialogue: 0,0:36:59.05,0:37:01.01,Dialogue,,0,0,0,,Here you go. I promise it's yummy.
+Dialogue: 0,0:37:09.96,0:37:12.61,Dialogue,,0,0,0,,So she really was feeling hungry!
+Dialogue: 0,0:37:12.97,0:37:14.57,Dialogue,,0,0,0,,Eat up, girl!
+Dialogue: 0,0:37:15.00,0:37:16.66,Dialogue,,0,0,0,,She's really enjoying it.
+Dialogue: 0,0:37:18.05,0:37:20.28,Dialogue,,0,0,0,,It's tasty! It's tasty!
+Dialogue: 0,0:37:25.91,0:37:30.12,Dialogue,,0,0,0,,Okay, so with the milk and the bottle...\Nit comes to 2,300 yen!
+Dialogue: 0,0:37:30.37,0:37:31.58,Dialogue,,0,0,0,,Here.
+Dialogue: 0,0:37:32.50,0:37:36.33,Dialogue,,0,0,0,,I never imagined all the savings from\Nmy "got teased fund" would come in handy like this!
+Dialogue: 0,0:37:36.33,0:37:38.03,Dialogue,,0,0,0,,"Got teased fund"?
+Dialogue: 0,0:37:38.03,0:37:40.78,Dialogue,,0,0,0,,Ah crap! I didn't mean to say that out loud!
+Dialogue: 0,0:37:42.35,0:37:44.54,Dialogue,,0,0,0,,Nice to meet you, Mr. Got Teased Fund!
+Dialogue: 0,0:37:44.54,0:37:46.60,Dialogue,,0,0,0,,The name's Nishikata!
+Dialogue: 0,0:37:48.87,0:37:52.85,Dialogue,,0,0,0,,Feel free to bring her back if\Nshe ever starts feeling under the weather.
+Dialogue: 0,0:37:52.85,0:37:55.77,Dialogue,,0,0,0,,I can take you to a vet that will help her right away.
+Dialogue: 0,0:37:56.03,0:37:57.11,Dialogue,,0,0,0,,Thanks.
+Dialogue: 0,0:37:57.11,0:37:58.48,Dialogue,,0,0,0,,Come visit us again, okay?
+Dialogue: 0,0:38:02.02,0:38:03.24,Dialogue,,0,0,0,,D'aww...
+Dialogue: 0,0:38:07.14,0:38:09.04,Dialogue,,0,0,0,,Yukari-chan! Sanae-chan!
+Dialogue: 0,0:38:11.69,0:38:12.83,Dialogue,,0,0,0,,Ta-da!
+Dialogue: 0,0:38:12.08,0:38:16.54,Signs,,0,0,30,,{\fs70\an8\bord4\shad0\c&H63787F&\blur0.8\fnHand of Diesel}Our Trio's Summer Vacation\N“100 Things To Do” List!!
+Dialogue: 0,0:38:13.85,0:38:16.54,Dialogue,,0,0,0,,Our trio's summer vacation "100 things to do" list!
+Dialogue: 0,0:38:18.49,0:38:20.05,Dialogue,,0,0,0,,C'mon, don't be shy!
+Dialogue: 0,0:38:21.98,0:38:24.01,Dialogue,,0,0,0,,Tell me what you want to do!
+Dialogue: 0,0:38:24.27,0:38:25.83,Dialogue,,0,0,0,,Do we really need 100 of them...?
+Dialogue: 0,0:38:25.83,0:38:26.97,Dialogue,,0,0,0,,Of course!
+Dialogue: 0,0:38:27.63,0:38:31.99,Dialogue,,0,0,0,,We gotta hurry, the last summer of\Nmiddle school only comes once in a lifetime!
+Dialogue: 0,0:38:31.99,0:38:34.21,Dialogue,,0,0,0,,C'mon! Let's do it!
+Dialogue: 0,0:38:34.21,0:38:35.44,Dialogue,,0,0,0,,Just spit it out!
+Dialogue: 0,0:38:37.21,0:38:38.37,Dialogue,,0,0,0,,Watermelon.
+Dialogue: 0,0:38:41.09,0:38:43.49,Dialogue,,0,0,0,,Watermelon seeds. Let's spit some.
+Dialogue: 0,0:38:44.96,0:38:45.82,Dialogue,,0,0,0,,Yeah! Yeah!
+Dialogue: 0,0:38:46.43,0:38:48.87,Dialogue,,0,0,0,,I also wanna win a free popsicle.
+Dialogue: 0,0:38:48.87,0:38:50.41,Dialogue,,0,0,0,,Nice, that's a good one!
+Dialogue: 0,0:38:50.41,0:38:53.79,Dialogue,,0,0,0,,Keep it coming, we're not holding\Nanything back this summer!
+Dialogue: 0,0:38:56.47,0:38:57.88,Dialogue,,0,0,0,,I want to find a cicada husk and...
+Dialogue: 0,0:38:58.32,0:38:59.81,Dialogue,,0,0,0,,turn it into a broach.
+Dialogue: 0,0:39:00.49,0:39:01.83,Dialogue,,0,0,0,,Great!
+Dialogue: 0,0:39:01.83,0:39:03.97,Dialogue,,0,0,0,,Okay! Your turn, Yukari-chan!
+Dialogue: 0,0:39:04.18,0:39:05.34,Dialogue,,0,0,0,,My turn?
+Dialogue: 0,0:39:05.34,0:39:06.54,Dialogue,,0,0,0,,That's right!
+Dialogue: 0,0:39:08.97,0:39:11.07,Dialogue,,0,0,0,,Well, let's see here.
+Dialogue: 0,0:39:11.07,0:39:14.02,Dialogue,,0,0,0,,Personally, I want to fall in love...
+Dialogue: 0,0:39:14.02,0:39:17.51,Dialogue,,0,0,0,,Or, rather, I want to swap love stories together.
+Dialogue: 0,0:39:17.51,0:39:21.27,Dialogue,,0,0,0,,You know, like having a sleepover where\Nwe talk about our crushes all night and stuff!
+Dialogue: 0,0:39:21.27,0:39:24.47,Dialogue,,0,0,0,,It would be so exciting to share the secrets of our hearts!
+Dialogue: 0,0:39:24.47,0:39:26.81,Dialogue,,0,0,0,,That's the kind of stuff that tickles me pink!
+Dialogue: 0,0:39:27.66,0:39:30.23,Dialogue,,0,0,0,,I wanna tie two somen noodles together in my mouth.
+Dialogue: 0,0:39:30.81,0:39:32.32,Dialogue,,0,0,0,,Oh yeah, that would be a riot!
+Dialogue: 0,0:39:34.40,0:39:35.66,Dialogue,,0,0,0,,{\an8}I wanna go stargazing...
+Dialogue: 0,0:39:35.35,0:39:35.66,Dialogue,,0,0,0,,Yeah?
+Dialogue: 0,0:39:35.66,0:39:38.38,Dialogue,,0,0,0,,Hey, why aren't you listening to me?!
+Dialogue: 0,0:39:35.66,0:39:38.38,Dialogue,,0,0,0,,{\an8}...while eating taiyaki.
+Dialogue: 0,0:39:40.75,0:39:41.64,Dialogue,,0,0,0,,Sorry, girl.
+Dialogue: 0,0:39:41.64,0:39:45.15,Dialogue,,0,0,0,,But until we can find your home,\Nthis is where you'll have to live.
+Dialogue: 0,0:39:45.15,0:39:46.51,Dialogue,,0,0,0,,Oh! Are you okay?
+Dialogue: 0,0:39:48.93,0:39:49.94,Dialogue,,0,0,0,,That's a good girl.
+Dialogue: 0,0:39:50.96,0:39:53.97,Dialogue,,0,0,0,,I guess you must like it, huh, Whitey?
+Dialogue: 0,0:39:54.20,0:39:54.98,Dialogue,,0,0,0,,Whitey?
+Dialogue: 0,0:39:54.98,0:39:57.11,Dialogue,,0,0,0,,Uh... yeah.
+Dialogue: 0,0:39:58.11,0:40:00.19,Dialogue,,0,0,0,,So, is that your idea for her name?
+Dialogue: 0,0:40:00.51,0:40:02.93,Dialogue,,0,0,0,,Yep. She's pure white so Whitey!
+Dialogue: 0,0:40:02.93,0:40:04.57,Dialogue,,0,0,0,,What do you think? Whitey?
+Dialogue: 0,0:40:07.53,0:40:09.16,Dialogue,,0,0,0,,She doesn't seem to like it.
+Dialogue: 0,0:40:10.07,0:40:12.45,Dialogue,,0,0,0,,I have a great idea!\NThis calls for a showdown, Takagi-san!
+Dialogue: 0,0:40:12.78,0:40:13.39,Dialogue,,0,0,0,,What?
+Dialogue: 0,0:40:13.39,0:40:15.05,Dialogue,,0,0,0,,A naming contest!
+Dialogue: 0,0:40:15.05,0:40:17.31,Dialogue,,0,0,0,,We both think of a name and then try calling her by it.
+Dialogue: 0,0:40:17.31,0:40:20.38,Dialogue,,0,0,0,,The winner is whoever she "mews" a response to.
+Dialogue: 0,0:40:25.88,0:40:26.80,Dialogue,,0,0,0,,Sounds good.
+Dialogue: 0,0:40:31.62,0:40:33.65,Dialogue,,0,0,0,,{\i1}She purrs a lot so how about "Purrcy"?
+Dialogue: 0,0:40:33.65,0:40:35.72,Dialogue,,0,0,0,,{\i1}No, that sounds too much like a guy's name.
+Dialogue: 0,0:40:36.28,0:40:38.51,Dialogue,,0,0,0,,{\i1}Maybe something inspired by\Nher cute meowing, like "Mew"?
+Dialogue: 0,0:40:38.51,0:40:41.69,Dialogue,,0,0,0,,{\i1}Yeah, but that might turn into\N"mrow" when she gets older.
+Dialogue: 0,0:40:44.80,0:40:47.04,Dialogue,,0,0,0,,{\i1}I just came up with something amazing!
+Dialogue: 0,0:40:47.04,0:40:49.70,Dialogue,,0,0,0,,{\i1}Nice job, me! This is a winner for sure!
+Dialogue: 0,0:40:50.39,0:40:52.77,Dialogue,,0,0,0,,Takagi-san! I came up with a good one.
+Dialogue: 0,0:40:52.77,0:40:54.35,Dialogue,,0,0,0,,Oh? That was quick.
+Dialogue: 0,0:40:54.35,0:40:55.70,Dialogue,,0,0,0,,Okay. Then you can go first.
+Dialogue: 0,0:40:56.81,0:40:58.42,Dialogue,,0,0,0,,Ahem.
+Dialogue: 0,0:41:01.20,0:41:02.16,Dialogue,,0,0,0,,Snowy!
+Dialogue: 0,0:41:04.80,0:41:05.63,Dialogue,,0,0,0,,Snowy?
+Dialogue: 0,0:41:12.57,0:41:14.66,Dialogue,,0,0,0,,Snowy as in winter weather?
+Dialogue: 0,0:41:14.66,0:41:16.18,Dialogue,,0,0,0,,Yeah... I guess.
+Dialogue: 0,0:41:16.50,0:41:17.89,Dialogue,,0,0,0,,That is a good name.
+Dialogue: 0,0:41:17.89,0:41:18.64,Dialogue,,0,0,0,,It's really cute.
+Dialogue: 0,0:41:20.14,0:41:21.44,Dialogue,,0,0,0,,Sure... but...
+Dialogue: 0,0:41:21.44,0:41:23.43,Dialogue,,0,0,0,,She didn't reply to it.
+Dialogue: 0,0:41:23.43,0:41:25.22,Dialogue,,0,0,0,,What's the deal?
+Dialogue: 0,0:41:26.97,0:41:32.07,Dialogue,,0,0,0,,Snow is white and beautiful, you know.\NThat's why I thought it was a perfect name for you.
+Dialogue: 0,0:41:35.30,0:41:39.15,Dialogue,,0,0,0,,Don't take it so hard, Nishikata.\NShe's only been alive for a month.
+Dialogue: 0,0:41:39.15,0:41:42.26,Dialogue,,0,0,0,,She doesn't know what snow is\Nbecause she hasn't seen it.
+Dialogue: 0,0:41:42.26,0:41:43.00,Dialogue,,0,0,0,,Right?
+Dialogue: 0,0:41:43.31,0:41:48.16,Dialogue,,0,0,0,,Oh yeah... I guess you haven't seen any yet, huh?
+Dialogue: 0,0:41:48.71,0:41:54.49,Dialogue,,0,0,0,,Your first experience with snow will be this winter.\NI wonder how big you'll have gotten by then?
+Dialogue: 0,0:41:57.05,0:41:58.66,Dialogue,,0,0,0,,Okay, now it's my turn!
+Dialogue: 0,0:41:58.66,0:41:59.46,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:41:59.46,0:42:00.24,Dialogue,,0,0,0,,Mew!
+Dialogue: 0,0:42:00.24,0:42:00.93,Dialogue,,0,0,0,,Huh?!
+Dialogue: 0,0:42:01.32,0:42:04.69,Dialogue,,0,0,0,,{\i1}Seriously, Takagi-san? I already ruled that name out!
+Dialogue: 0,0:42:05.79,0:42:06.65,Dialogue,,0,0,0,,Hey Mew!
+Dialogue: 0,0:42:08.46,0:42:10.78,Dialogue,,0,0,0,,Mew? Are you listening?
+Dialogue: 0,0:42:11.14,0:42:12.92,Dialogue,,0,0,0,,Mew! Little Mew!
+Dialogue: 0,0:42:12.92,0:42:14.56,Dialogue,,0,0,0,,Uh... that's enough, Takagi-san!
+Dialogue: 0,0:42:14.56,0:42:17.71,Dialogue,,0,0,0,,She's bound to reply if you just\Nkeep saying it over and over!
+Dialogue: 0,0:42:17.71,0:42:21.41,Dialogue,,0,0,0,,Besides, I bet you chose the name "Mew"\Nbecause that's the sound she makes, right?
+Dialogue: 0,0:42:21.85,0:42:23.37,Dialogue,,0,0,0,,That's right.
+Dialogue: 0,0:42:23.91,0:42:28.23,Dialogue,,0,0,0,,Well, listen, Takagi-san.\NCats only say "mew" when they're kittens.
+Dialogue: 0,0:42:28.23,0:42:31.86,Dialogue,,0,0,0,,When she grows up, it'll sound more\Nlike a "mrow". Or whatever.
+Dialogue: 0,0:42:31.86,0:42:33.59,Dialogue,,0,0,0,,You're okay with a name that\Nmight not make sense later?
+Dialogue: 0,0:42:35.64,0:42:36.51,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:42:37.11,0:42:39.47,Dialogue,,0,0,0,,Because I always want to remember what she was like...
+Dialogue: 0,0:42:40.06,0:42:41.48,Dialogue,,0,0,0,,as this little kitten.
+Dialogue: 0,0:42:50.42,0:42:51.30,Dialogue,,0,0,0,,Snowy!
+Dialogue: 0,0:42:57.16,0:43:00.93,Dialogue,,0,0,0,,Whoa, girl! You really surprised us\Nby dashing off like that!
+Dialogue: 0,0:43:00.93,0:43:05.03,Dialogue,,0,0,0,,We're happy you have so much energy,\Nbut it's dangerous if you run into the street like that.
+Dialogue: 0,0:43:05.03,0:43:05.62,Dialogue,,0,0,0,,Exactly!
+Dialogue: 0,0:43:07.58,0:43:09.09,Dialogue,,0,0,0,,You sure like flowers, huh?
+Dialogue: 0,0:43:11.51,0:43:12.63,Dialogue,,0,0,0,,Flower{Hana}!
+Dialogue: 0,0:43:12.63,0:43:14.84,Dialogue,,0,0,0,,We'll call her "Flower" because she likes flowers!
+Dialogue: 0,0:43:16.34,0:43:17.30,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:43:21.56,0:43:22.22,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:43:23.43,0:43:24.68,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:43:26.41,0:43:30.32,Dialogue,,0,0,0,,Whoa, Flower! That tickles!
+Dialogue: 0,0:43:26.39,0:43:27.69,Overlap,,0,0,0,,Flower!
+Dialogue: 0,0:43:32.15,0:43:33.22,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:44:01.46,0:44:03.42,Dialogue,,0,0,0,,Good morning, Takagi-san!
+Dialogue: 0,0:44:04.59,0:44:05.93,Dialogue,,0,0,0,,Good morning, Nishikata.
+Dialogue: 0,0:44:05.93,0:44:06.94,Dialogue,,0,0,0,,Where's Flower?
+Dialogue: 0,0:44:07.57,0:44:10.90,Dialogue,,0,0,0,,I gave her milk and then she went to the bathroom.\NNow she's fallen asleep.
+Dialogue: 0,0:44:10.90,0:44:12.82,Dialogue,,0,0,0,,Oh... sorry for yelling.
+Dialogue: 0,0:44:14.37,0:44:15.92,Dialogue,,0,0,0,,I'm glad she's doing well.
+Dialogue: 0,0:44:15.92,0:44:19.57,Dialogue,,0,0,0,,She was staying inside of\Nher little house when I showed up.
+Dialogue: 0,0:44:19.57,0:44:21.57,Dialogue,,0,0,0,,Wow, that's great.
+Dialogue: 0,0:44:21.57,0:44:22.87,Dialogue,,0,0,0,,You're the best, Flower.
+Dialogue: 0,0:44:24.76,0:44:25.29,Dialogue,,0,0,0,,Flower.
+Dialogue: 0,0:44:26.16,0:44:27.00,Dialogue,,0,0,0,,Little Flower.
+Dialogue: 0,0:44:28.59,0:44:30.73,Dialogue,,0,0,0,,Flower. Little Flower.
+Dialogue: 0,0:44:32.11,0:44:32.95,Dialogue,,0,0,0,,Flower.
+Dialogue: 0,0:44:35.01,0:44:36.17,Dialogue,,0,0,0,,I just remembered, Takagi-san!
+Dialogue: 0,0:44:38.69,0:44:39.59,Dialogue,,0,0,0,,Look!
+Dialogue: 0,0:44:39.90,0:44:42.55,Dialogue,,0,0,0,,Let's make a flier to find an owner for Flower!
+Dialogue: 0,0:44:42.84,0:44:47.02,Dialogue,,0,0,0,,We can hang it up all over town.\NLike in stores or even at the local vet!
+Dialogue: 0,0:44:51.59,0:44:55.19,Dialogue,,0,0,0,,Uh, did I say something funny or what?
+Dialogue: 0,0:44:58.22,0:44:59.11,Dialogue,,0,0,0,,It's just...
+Dialogue: 0,0:45:00.74,0:45:03.78,Dialogue,,0,0,0,,I was happy that we were thinking\Nabout the exact same thing!
+Dialogue: 0,0:45:04.49,0:45:08.96,Dialogue,,0,0,0,,Wh-Whatever, fliers are the first thing\Nthat everybody thinks of.
+Dialogue: 0,0:45:10.65,0:45:11.91,Dialogue,,0,0,0,,Let's make them together!
+Dialogue: 0,0:45:12.46,0:45:14.46,Signs,,0,0,0,,{\blur1\fs100\bord0\shad0\c&H53C43B&\fnBrushzerker BB\b1\frz22.56\pos(340,428)}PLEASE ADOPT ME
+Dialogue: 0,0:45:12.46,0:45:14.46,Signs,,0,0,0,,{\fs55\blur1\bord0\shad0\fnBrushzerker BB\b1\c&H45A8E9&\frz24.65\org(736,346)\pos(735.6,348.4)}NAME:
+Dialogue: 2,0:45:12.46,0:45:14.46,Signs,,0,0,0,,{\blur1\fs45\bord0\shad0\fnBrushzerker BB\b1\c&H3ADCEC&\frz23.37\pos(880,431.6)}Flower
+Dialogue: 1,0:45:12.46,0:45:14.46,Signs,,0,0,0,,{\fs45\bord5\shad0\fnBrushzerker BB\b1\c&H3ADCEC&\frz23.37\pos(880,431.6)\1a&H00&\4c&H000000&\3c&H2A231E&}Flower
+Dialogue: 0,0:45:12.46,0:45:14.46,Signs,,0,0,0,,{\blur1\bord0\shad0\fnpencilPete FONT\b1\c&H241C1D&\frz29.05\pos(405.33,857.33)}Picture
+Dialogue: 0,0:45:27.49,0:45:31.73,Insert - ROM,,0,0,0,,{\fad(250,250)}hamabou no hana
+Dialogue: 0,0:45:27.49,0:45:31.73,Insert - ENG,,0,0,0,,{\fad(250,250)}The Hamabou flowers
+Dialogue: 0,0:45:32.45,0:45:37.42,Insert - ROM,,0,0,0,,{\fad(250,250)}mujaki ni yureteiru
+Dialogue: 0,0:45:32.45,0:45:37.42,Insert - ENG,,0,0,0,,{\fad(250,250)}are swaying gently back and forth
+Dialogue: 0,0:45:37.42,0:45:46.33,Insert - ROM,,0,0,0,,{\fad(250,250)}nigiyaka na irodori Itsumo no sanpomichi
+Dialogue: 0,0:45:37.42,0:45:46.33,Insert - ENG,,0,0,0,,{\fad(250,250)}Their lively, beautiful colors line our path as we walk
+Dialogue: 0,0:45:47.30,0:45:51.48,Insert - ROM,,0,0,0,,{\fad(250,250)}kimi no ushiro de
+Dialogue: 0,0:45:47.30,0:45:51.48,Insert - ENG,,0,0,0,,{\fad(250,250)}Our game today is hide-and-seek
+Dialogue: 0,0:45:52.26,0:45:57.01,Insert - ROM,,0,0,0,,{\fad(250,250)}chiisana kakurenbo
+Dialogue: 0,0:45:52.26,0:45:57.01,Insert - ENG,,0,0,0,,{\fad(250,250)}I find a spot close behind you
+Dialogue: 0,0:45:57.01,0:46:02.08,Insert - ROM,,0,0,0,,{\fad(250,250)}sugu mitsukete kureru
+Dialogue: 0,0:45:57.01,0:46:02.08,Insert - ENG,,0,0,0,,{\fad(250,250)}But I have this sinking feeling
+Dialogue: 0,0:46:02.08,0:46:06.01,Insert - ROM,,0,0,0,,{\fad(250,250)}sonna ki ga suru kara
+Dialogue: 0,0:46:02.08,0:46:06.01,Insert - ENG,,0,0,0,,{\fad(250,250)}you'll find me out in no time
+Dialogue: 0,0:46:07.26,0:46:16.77,Insert - ROM,,0,0,0,,{\fad(250,250)}hidamari no naka de bokura itsumade mo
+Dialogue: 0,0:46:07.26,0:46:16.77,Insert - ENG,,0,0,0,,{\fad(250,250)}Amidst a sun-drenched field, we'd always play
+Dialogue: 0,0:46:16.97,0:46:21.68,Insert - ROM,,0,0,0,,{\fad(250,250)}oikakekko korogatte
+Dialogue: 0,0:46:16.97,0:46:21.68,Insert - ENG,,0,0,0,,{\fad(250,250)}Just rolling around, or a game of tag
+Dialogue: 0,0:46:21.97,0:46:26.95,Insert - ROM,,0,0,0,,{\fad(250,250)}biidama mitai na hibi yo
+Dialogue: 0,0:46:21.97,0:46:26.95,Insert - ENG,,0,0,0,,{\fad(250,250)}Our days glittered, like precious marbles
+Dialogue: 0,0:46:26.95,0:46:39.05,Insert - ROM,,0,0,0,,{\fad(250,250)}yuruyaka na sakamichi no saki ni wa nani ga aru no kana
+Dialogue: 0,0:46:26.95,0:46:39.05,Insert - ENG,,0,0,0,,{\fad(250,250)}Let's follow that gentle hill. I wonder what awaits at its end?
+Dialogue: 0,0:46:46.71,0:46:56.56,Insert - ROM,,0,0,0,,{\fad(250,250)}tatoebanashi o chizu mitai ni hirogete
+Dialogue: 0,0:46:46.71,0:46:56.56,Insert - ENG,,0,0,0,,{\fad(250,250)}We'll open up that fable, and follow it like a map
+Dialogue: 0,0:46:56.56,0:47:01.56,Insert - ROM,,0,0,0,,{\fad(250,250)}takaramono no arika
+Dialogue: 0,0:46:56.56,0:47:01.56,Insert - ENG,,0,0,0,,{\fad(250,250)}It might tell us where to find treasure
+Dialogue: 0,0:47:01.56,0:47:05.81,Insert - ROM,,0,0,0,,{\fad(250,250)}isshoni sagashiteru
+Dialogue: 0,0:47:01.56,0:47:05.81,Insert - ENG,,0,0,0,,{\fad(250,250)}We can look for it together
+Dialogue: 0,0:47:06.48,0:47:11.08,Insert - ROM,,0,0,0,,{\fad(250,250)}komorebi no you ni
+Dialogue: 0,0:47:06.48,0:47:11.08,Insert - ENG,,0,0,0,,{\fad(250,250)}We just might find something elusive,
+Dialogue: 0,0:47:11.37,0:47:16.36,Insert - ROM,,0,0,0,,{\fad(250,250)}tsukamenai mono
+Dialogue: 0,0:47:11.37,0:47:16.36,Insert - ENG,,0,0,0,,{\fad(250,250)}like sunlight filtered through trees
+Dialogue: 0,0:47:16.36,0:47:21.36,Insert - ROM,,0,0,0,,{\fad(250,250)}oikakekko korogatta
+Dialogue: 0,0:47:16.36,0:47:21.36,Insert - ENG,,0,0,0,,{\fad(250,250)}We'd have a game of tag, or roll around playfully
+Dialogue: 0,0:47:21.36,0:47:26.31,Insert - ROM,,0,0,0,,{\fad(250,250)}biidama ni utsuru sora yo
+Dialogue: 0,0:47:21.36,0:47:26.31,Insert - ENG,,0,0,0,,{\fad(250,250)}while the sky above glistened like a marble
+Dialogue: 0,0:47:26.31,0:47:39.09,Insert - ROM,,0,0,0,,{\fad(250,250)}subete o tojikomete bokura no natsu no omoi de o
+Dialogue: 0,0:47:26.31,0:47:39.09,Insert - ENG,,0,0,0,,{\fad(250,250)}It enclosed us all inside, storing away our memories of summer
+Dialogue: 0,0:47:42.11,0:47:43.82,Dialogue,,0,0,0,,You're amazing, Flower!
+Dialogue: 0,0:47:43.82,0:47:45.81,Dialogue,,0,0,0,,Way to go!
+Dialogue: 0,0:47:46.47,0:47:48.20,Dialogue,,0,0,0,,Has anybody contacted you about her, Nishikata?
+Dialogue: 0,0:47:50.07,0:47:52.57,Dialogue,,0,0,0,,Nope. Not yet.
+Dialogue: 0,0:47:52.57,0:47:53.73,Dialogue,,0,0,0,,I see.
+Dialogue: 0,0:47:56.15,0:48:00.65,Dialogue,,0,0,0,,Apparently, it's pretty hard\Nto find people willing to adopt pets.
+Dialogue: 0,0:48:02.14,0:48:03.97,Dialogue,,0,0,0,,But I know it'll be okay!
+Dialogue: 0,0:48:04.41,0:48:06.31,Dialogue,,0,0,0,,Because Flower is super adorable!
+Dialogue: 0,0:48:06.31,0:48:07.55,Dialogue,,0,0,0,,Right, Flower?
+Dialogue: 0,0:48:38.34,0:48:42.86,Insert - ROM,,0,0,0,,{\fad(250,250)}kimi to sugosu hi wa
+Dialogue: 0,0:48:38.34,0:48:42.86,Insert - ENG,,0,0,0,,{\fad(250,250)}Why is it that on days I'm with you,
+Dialogue: 0,0:48:43.30,0:48:47.26,Insert - ROM,,0,0,0,,{\fad(250,250)}tokei ga naze daka
+Dialogue: 0,0:48:43.30,0:48:47.26,Insert - ENG,,0,0,0,,{\fad(250,250)}time goes by so fast?
+Dialogue: 0,0:48:47.61,0:48:55.87,Insert - ROM,,0,0,0,,{\fad(250,250)}kowareta mitai ni toki ga tatteiku
+Dialogue: 0,0:48:47.61,0:48:55.87,Insert - ENG,,0,0,0,,{\fad(250,250)}The clock seems broken It keeps ticking faster
+Dialogue: 0,0:49:02.80,0:49:07.60,Insert - ROM,,0,0,0,,{\fad(250,250)}yuruyaka na sakamichi no
+Dialogue: 0,0:49:02.80,0:49:07.60,Insert - ENG,,0,0,0,,{\fad(250,250)}I'll keep following that gentle hill
+Dialogue: 0,0:49:07.60,0:49:12.80,Insert - ROM,,0,0,0,,{\fad(250,250)}saki ni tadoritsuku made
+Dialogue: 0,0:49:07.60,0:49:12.80,Insert - ENG,,0,0,0,,{\fad(250,250)}And even after I've reached the end,
+Dialogue: 0,0:49:12.80,0:49:22.67,Insert - ROM,,0,0,0,,{\fad(250,250)}bokura wa kawaranai mujaki ni asobimawarunda
+Dialogue: 0,0:49:12.80,0:49:22.67,Insert - ENG,,0,0,0,,{\fad(250,250)}I won't change at all. I'll still play with you innocently
+Dialogue: 0,0:49:22.67,0:49:27.54,Insert - ROM,,0,0,0,,{\fad(250,250)}oikakekko korogattta
+Dialogue: 0,0:49:22.67,0:49:27.54,Insert - ENG,,0,0,0,,{\fad(250,250)}We'll play tag, or roll around freely
+Dialogue: 0,0:49:27.54,0:49:32.47,Insert - ROM,,0,0,0,,{\fad(250,250)}biidama ni utsuru keshiki
+Dialogue: 0,0:49:27.54,0:49:32.47,Insert - ENG,,0,0,0,,{\fad(250,250)}This colorful scenery, reflected inside the marble,
+Dialogue: 0,0:49:32.47,0:49:36.87,Insert - ROM,,0,0,0,,{\fad(250,250)}subete o tojikomete
+Dialogue: 0,0:49:32.47,0:49:36.87,Insert - ENG,,0,0,0,,{\fad(250,250)}will be stored away inside it
+Dialogue: 0,0:49:36.87,0:49:43.39,Insert - ROM,,0,0,0,,{\fad(250,250)}itsudemo omoidaseru you ni
+Dialogue: 0,0:49:36.87,0:49:43.39,Insert - ENG,,0,0,0,,{\fad(250,250)}So that we can always remember
+Dialogue: 0,0:49:43.39,0:49:50.01,Insert - ROM,,0,0,0,,{\fad(250,250)}itsumo omoidaseru you ni
+Dialogue: 0,0:49:43.39,0:49:50.01,Insert - ENG,,0,0,0,,{\fad(250,250)}We'll always remember
+Dialogue: 0,0:50:08.67,0:50:11.13,Dialogue,,0,0,0,,Hey Flower. You wanna have a contest against me?
+Dialogue: 0,0:50:11.13,0:50:12.76,Dialogue,,0,0,0,,We're gonna play "Whac-a-mole"!
+Dialogue: 0,0:50:13.23,0:50:15.17,Dialogue,,0,0,0,,You've really outdone yourself with this one.
+Dialogue: 0,0:50:15.17,0:50:16.12,Dialogue,,0,0,0,,I know, right?
+Dialogue: 0,0:50:16.12,0:50:19.31,Dialogue,,0,0,0,,Here's the deal, I win if Flower\Ndoesn't hit any within one minute.
+Dialogue: 0,0:50:19.31,0:50:22.02,Dialogue,,0,0,0,,But if Flower hits just one,\Nthen she'll be the winner.
+Dialogue: 0,0:50:22.02,0:50:23.65,Dialogue,,0,0,0,,I'll give her a special snack as a reward.
+Dialogue: 0,0:50:24.08,0:50:25.90,Dialogue,,0,0,0,,And you'll treat me to a soda!
+Dialogue: 0,0:50:26.30,0:50:28.03,Dialogue,,0,0,0,,Sure, sounds good!
+Dialogue: 0,0:50:28.03,0:50:29.96,Dialogue,,0,0,0,,Wait, why would I give anything to you?!
+Dialogue: 0,0:50:29.96,0:50:32.56,Dialogue,,0,0,0,,Hooray! He's gonna treat both of us!
+Dialogue: 0,0:50:32.56,0:50:34.53,Dialogue,,0,0,0,,Make sure you beat him, Flower!
+Dialogue: 0,0:50:35.65,0:50:38.99,Dialogue,,0,0,0,,{\i1}It's not gonna be that easy, Flower and Takagi-san!
+Dialogue: 0,0:50:38.99,0:50:40.00,Dialogue,,0,0,0,,{\i1}All right. Here we go!
+Dialogue: 0,0:50:43.34,0:50:46.99,Dialogue,,0,0,0,,{\i1}Howdya like that? No mole has ever been quicker!
+Dialogue: 0,0:50:46.99,0:50:50.30,Dialogue,,0,0,0,,{\i1}But gosh, Flower sure is cute!
+Dialogue: 0,0:50:50.93,0:50:53.28,Dialogue,,0,0,0,,Wow, so they're actually not moles.
+Dialogue: 0,0:50:53.28,0:50:54.83,Dialogue,,0,0,0,,{\i1}That's what you're impressed by?!
+Dialogue: 0,0:50:54.83,0:50:57.10,Dialogue,,0,0,0,,{\i1}Whatever. I've totally got this in the bag!
+Dialogue: 0,0:50:58.26,0:50:59.72,Dialogue,,0,0,0,,These little Nishikatas are so adorable!
+Dialogue: 0,0:51:05.58,0:51:07.31,Dialogue,,0,0,0,,Wow! You're amazing, Flower!
+Dialogue: 0,0:51:08.01,0:51:08.90,Dialogue,,0,0,0,,One more time!
+Dialogue: 0,0:51:12.22,0:51:14.62,Dialogue,,0,0,0,,Now you owe us double the snacks and soda!
+Dialogue: 0,0:51:18.18,0:51:20.72,Dialogue,,0,0,0,,{\i1}Curse you, Flower and Takagi-san!
+Dialogue: 0,0:51:20.72,0:51:21.87,Dialogue,,0,0,0,,Hey, Nishikata?
+Dialogue: 0,0:51:24.24,0:51:26.92,Dialogue,,0,0,0,,I'm thinking about asking my parents one more time.
+Dialogue: 0,0:51:27.44,0:51:27.88,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:51:28.72,0:51:31.71,Dialogue,,0,0,0,,They might let me keep Flower at my place.
+Dialogue: 0,0:51:33.25,0:51:34.92,Dialogue,,0,0,0,,Yes! Nice idea!
+Dialogue: 0,0:51:34.92,0:51:37.10,Dialogue,,0,0,0,,That would be really awesome!
+Dialogue: 0,0:51:37.10,0:51:39.35,Dialogue,,0,0,0,,Then you can stay together with Flower all the time!
+Dialogue: 0,0:51:40.87,0:51:46.52,Dialogue,,0,0,0,,But, uh, I hope you don't mind\Nif I come over... occasionally.
+Dialogue: 0,0:51:46.92,0:51:47.73,Dialogue,,0,0,0,,To see me?
+Dialogue: 0,0:51:48.42,0:51:51.44,Dialogue,,0,0,0,,O-Obviously not! I was talking\Nabout coming to see Flower!
+Dialogue: 0,0:51:51.82,0:51:53.21,Dialogue,,0,0,0,,Aw, shucks.
+Dialogue: 0,0:51:53.21,0:51:55.99,Dialogue,,0,0,0,,Did you hear that? Nishikata doesn't want to see me.
+Dialogue: 0,0:51:56.25,0:51:57.74,Dialogue,,0,0,0,,That is not what I said!
+Dialogue: 0,0:52:00.91,0:52:04.04,Dialogue,,0,0,0,,Argh, darn you!
+Dialogue: 0,0:52:11.68,0:52:14.05,Dialogue,,0,0,0,,I don't remember the last time I blew bubbles.
+Dialogue: 0,0:52:14.05,0:52:14.80,Dialogue,,0,0,0,,Same.
+Dialogue: 0,0:52:15.25,0:52:17.57,Dialogue,,0,0,0,,So, what's next on our list of things to do?
+Dialogue: 0,0:52:17.57,0:52:18.31,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,0:52:19.58,0:52:20.39,Dialogue,,0,0,0,,Oh...
+Dialogue: 0,0:52:20.39,0:52:24.35,Signs,,40,20,20,,{\fs60\blur0\bord2\shad0\c&H342F2B&\fnBrushzerker BB}{\an7\3c&HFFFFFF&}Go See A Fireworks Show \NWatch A Sea Turtle Lay Eggs \NFind A Heart Shaped Olive Leaf To Fulfill Yukari-chan's Wish
+Dialogue: 0,0:52:24.88,0:52:25.77,Dialogue,,0,0,0,,Well...
+Dialogue: 0,0:52:27.60,0:52:29.15,Dialogue,,0,0,0,,I think we've done enough.
+Dialogue: 0,0:52:29.15,0:52:31.40,Dialogue,,0,0,0,,Huh? What does that mean?
+Dialogue: 0,0:52:31.40,0:52:33.42,Dialogue,,0,0,0,,You're the one who came up with this idea.
+Dialogue: 0,0:52:34.45,0:52:36.07,Dialogue,,0,0,0,,I know I did, but...
+Dialogue: 0,0:52:36.65,0:52:39.31,Dialogue,,0,0,0,,I think that we should see it through to the end.
+Dialogue: 0,0:52:39.31,0:52:41.28,Dialogue,,0,0,0,,Spoken like a true athlete.
+Dialogue: 0,0:52:42.77,0:52:43.85,Dialogue,,0,0,0,,But then...
+Dialogue: 0,0:52:44.75,0:52:48.92,Dialogue,,0,0,0,,If we do everything on this list,\Nour final summer in middle school will be over.
+Dialogue: 0,0:52:50.53,0:52:52.32,Dialogue,,0,0,0,,I don't want it to end!
+Dialogue: 0,0:52:52.93,0:52:56.13,Dialogue,,0,0,0,,I want it to keep going on forever and ever!
+Dialogue: 0,0:53:12.79,0:53:15.28,Dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:53:15.50,0:53:18.37,Dialogue,,0,0,0,,Hello!
+Dialogue: 0,0:53:16.03,0:53:18.36,Overlap,,0,0,0,,Hey!
+Dialogue: 0,0:53:19.49,0:53:21.76,Dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:53:21.76,0:53:23.99,Dialogue,,0,0,0,,Hey!
+Dialogue: 0,0:53:23.99,0:53:26.20,Dialogue,,0,0,0,,Bye!
+Dialogue: 0,0:53:26.20,0:53:28.41,Dialogue,,0,0,0,,Bye!
+Dialogue: 0,0:53:28.41,0:53:31.75,Dialogue,,0,0,0,,Bye!
+Dialogue: 0,0:54:14.50,0:54:16.07,Dialogue,,0,0,0,,I sure hope that Flower can find an owner.
+Dialogue: 0,0:54:16.07,0:54:17.46,Dialogue,,0,0,0,,Ota-san!
+Dialogue: 0,0:54:17.80,0:54:18.92,Dialogue,,0,0,0,,Hello there!
+Dialogue: 0,0:54:18.92,0:54:20.65,Dialogue,,0,0,0,,Hey kids!
+Dialogue: 0,0:54:20.65,0:54:22.05,Dialogue,,0,0,0,,How's Flower doing?
+Dialogue: 0,0:54:22.05,0:54:23.13,Dialogue,,0,0,0,,Is she good?
+Dialogue: 0,0:54:23.51,0:54:24.84,Dialogue,,0,0,0,,Yes, very good!
+Dialogue: 0,0:54:25.20,0:54:28.93,Dialogue,,0,0,0,,Guess what! It turns out that my parents\Nare going to let me keep her at home!
+Dialogue: 0,0:54:30.22,0:54:32.82,Dialogue,,0,0,0,,We wanted to tell you right away, Ota-san!
+Dialogue: 0,0:54:32.82,0:54:33.88,Dialogue,,0,0,0,,And Katsuo, too.
+Dialogue: 0,0:54:33.88,0:54:35.23,Dialogue,,0,0,0,,Hooray! That is such great news!
+Dialogue: 0,0:54:35.23,0:54:37.90,Dialogue,,0,0,0,,Watch it! Your voice is like a bomb in my ear!
+Dialogue: 0,0:54:38.91,0:54:41.34,Dialogue,,0,0,0,,I'm sorry. I got a little overexcited.
+Dialogue: 0,0:54:41.34,0:54:43.15,Dialogue,,0,0,0,,Flower has been on my mind a lot lately!
+Dialogue: 0,0:54:43.15,0:54:46.41,Dialogue,,0,0,0,,I was hoping that she could find\Nan owner to take her home soon.
+Dialogue: 0,0:54:46.41,0:54:47.95,Dialogue,,0,0,0,,How lucky.
+Dialogue: 0,0:54:51.12,0:54:53.21,Dialogue,,0,0,0,,Well, let me congratulate you two with a gift!
+Dialogue: 0,0:54:53.21,0:54:55.27,Dialogue,,0,0,0,,Take any one of these that you like!
+Dialogue: 0,0:54:55.86,0:54:57.21,Dialogue,,0,0,0,,Thank you so much!
+Dialogue: 0,0:54:58.06,0:54:59.42,Dialogue,,0,0,0,,Which color is best for her?
+Dialogue: 0,0:54:59.69,0:55:01.39,Dialogue,,0,0,0,,That's a good question.
+Dialogue: 0,0:55:01.39,0:55:04.13,Dialogue,,0,0,0,,I think she'd look good with any color, really.
+Dialogue: 0,0:55:04.13,0:55:06.23,Dialogue,,0,0,0,,But I want to find the very best for her.
+Dialogue: 0,0:55:06.23,0:55:08.05,Dialogue,,0,0,0,,Let's see...
+Dialogue: 0,0:55:08.05,0:55:09.35,Dialogue,,0,0,0,,Hey, look at this!
+Dialogue: 0,0:55:09.69,0:55:12.73,Dialogue,,0,0,0,,It's decorated with the flowers that Flower loves!
+Dialogue: 0,0:55:12.73,0:55:13.40,Dialogue,,0,0,0,,Yeah!
+Dialogue: 0,0:55:13.40,0:55:15.51,Dialogue,,0,0,0,,Flower is gonna be so excited!
+Dialogue: 0,0:55:17.24,0:55:19.05,Dialogue,,0,0,0,,Such a perfect couple.
+Dialogue: 0,0:55:19.05,0:55:19.96,Dialogue,,0,0,0,,Hush!
+Dialogue: 0,0:55:21.04,0:55:22.74,Dialogue,,0,0,0,,Flower! We have a present for you!
+Dialogue: 0,0:55:23.99,0:55:25.45,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:55:28.79,0:55:29.91,Dialogue,,0,0,0,,Flower?
+Dialogue: 0,0:55:33.28,0:55:35.79,Dialogue,,0,0,0,,She must be out chasing butterflies again.
+Dialogue: 0,0:55:38.10,0:55:39.54,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:55:39.91,0:55:44.26,Dialogue,,0,0,0,,Oh jeez. Once you start living at Takagi-san's house,\Nnaughty behavior like this will get you a timeout!
+Dialogue: 0,0:55:44.88,0:55:45.95,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:55:46.56,0:55:47.78,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:55:49.16,0:55:50.72,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:55:51.21,0:55:52.18,Dialogue,,0,0,0,,Flower...!
+Dialogue: 0,0:55:55.26,0:55:56.82,Dialogue,,0,0,0,,Flower?
+Dialogue: 0,0:55:57.97,0:55:59.56,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:56:00.02,0:56:01.77,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:56:02.42,0:56:03.99,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:56:04.47,0:56:07.16,Dialogue,,0,0,0,,Flower! Flower?!
+Dialogue: 0,0:56:07.68,0:56:09.15,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:56:09.15,0:56:10.62,Dialogue,,0,0,0,,Flower!
+Dialogue: 0,0:56:14.20,0:56:16.13,Dialogue,,0,0,0,,Do you think maybe she went for a walk?
+Dialogue: 0,0:56:16.13,0:56:18.56,Dialogue,,0,0,0,,I really hope she didn't run out into the street...
+Dialogue: 0,0:56:23.34,0:56:25.97,Dialogue,,0,0,0,,I'll go down and search the area\Naround the assembly hall.
+Dialogue: 0,0:56:25.97,0:56:28.23,Dialogue,,0,0,0,,Okay, I'll go search further up on the hill.
+Dialogue: 0,0:56:28.23,0:56:30.00,Dialogue,,0,0,0,,Look, mommy! Look!
+Dialogue: 0,0:56:30.00,0:56:30.98,Dialogue,,0,0,0,,What is it, darling?
+Dialogue: 0,0:56:30.98,0:56:33.27,Dialogue,,0,0,0,,Big brother found a kitty!
+Dialogue: 0,0:56:33.27,0:56:33.93,Dialogue,,0,0,0,,Oh my.
+Dialogue: 0,0:56:35.35,0:56:38.10,Dialogue,,0,0,0,,It was playing on the stairs to the shrine over there.
+Dialogue: 0,0:56:38.48,0:56:40.76,Dialogue,,0,0,0,,It's so cute! Can we take it home?
+Dialogue: 0,0:56:40.76,0:56:41.47,Dialogue,,0,0,0,,What?
+Dialogue: 0,0:56:41.47,0:56:42.73,Dialogue,,0,0,0,,Pretty please!
+Dialogue: 0,0:56:42.94,0:56:43.88,Dialogue,,0,0,0,,Well...
+Dialogue: 0,0:56:43.88,0:56:45.45,Dialogue,,0,0,0,,I'm gonna go talk with them!
+Dialogue: 0,0:56:45.45,0:56:48.86,Dialogue,,0,0,0,,You know, this kitty looks exactly\Nlike Flora did before she went to heaven!
+Dialogue: 0,0:56:49.18,0:56:50.84,Dialogue,,0,0,0,,So white and fluffy!
+Dialogue: 0,0:56:50.84,0:56:52.83,Dialogue,,0,0,0,,And her round eyes look just the same!
+Dialogue: 0,0:56:53.05,0:56:55.13,Dialogue,,0,0,0,,Yeah, she does look a lot like Flora.
+Dialogue: 0,0:56:58.62,0:57:02.98,Dialogue,,0,0,0,,I think this kitty must be Flora coming back to us!
+Dialogue: 0,0:57:02.98,0:57:04.36,Dialogue,,0,0,0,,It just has to be!
+Dialogue: 0,0:57:04.36,0:57:06.61,Dialogue,,0,0,0,,Yeah, it's totally her! Right, Flora?
+Dialogue: 0,0:57:07.13,0:57:08.35,Dialogue,,0,0,0,,See?
+Dialogue: 0,0:57:08.35,0:57:09.56,Dialogue,,0,0,0,,We were right!
+Dialogue: 0,0:57:09.56,0:57:11.18,Dialogue,,0,0,0,,Welcome home, Flora!
+Dialogue: 0,0:57:13.08,0:57:14.35,Dialogue,,0,0,0,,Flora!
+Dialogue: 0,0:57:14.74,0:57:16.51,Dialogue,,0,0,0,,You're right.
+Dialogue: 0,0:57:16.51,0:57:17.86,Dialogue,,0,0,0,,Now we're together again.
+Dialogue: 0,0:57:18.88,0:57:21.81,Dialogue,,0,0,0,,I'm so glad that we kept Flora's old toys around!
+Dialogue: 0,0:57:22.14,0:57:24.42,Dialogue,,0,0,0,,Let's have lots of fun, Flora!
+Dialogue: 0,0:57:27.01,0:57:30.61,Dialogue,,0,0,0,,We're gonna be together forever, Flora!
+Dialogue: 0,0:57:29.57,0:57:30.61,Overlap,,0,0,0,,Flora.
+Dialogue: 0,0:58:48.66,0:58:49.65,Dialogue,,0,0,0,,I'm glad...
+Dialogue: 0,0:58:56.78,0:58:57.73,Dialogue,,0,0,0,,Flower looked...
+Dialogue: 0,0:58:59.62,0:59:01.95,Dialogue,,0,0,0,,She looked really happy... right?
+Dialogue: 0,0:59:04.67,0:59:10.35,Dialogue,,0,0,0,,And now... she'll stay happy... forever and ever...
+Dialogue: 0,0:59:10.35,0:59:11.96,Dialogue,,0,0,0,,Don't you think so?
+Dialogue: 0,0:59:25.90,0:59:28.56,Dialogue,,0,0,0,,Flower will be happy. I'm positive.
+Dialogue: 0,0:59:30.49,0:59:32.53,Dialogue,,0,0,0,,And you're going to be happy, too, Takagi-san.
+Dialogue: 0,0:59:33.80,0:59:35.49,Dialogue,,0,0,0,,I guarantee you'll be happy.
+Dialogue: 0,0:59:39.68,0:59:40.91,Dialogue,,0,0,0,,Because I am...
+Dialogue: 0,0:59:41.48,0:59:42.90,Dialogue,,0,0,0,,going to make you happy.
+Dialogue: 0,0:59:54.93,0:59:57.11,Dialogue,,0,0,0,,I promise you. Forever.
+Dialogue: 0,0:59:57.92,0:59:58.43,Dialogue,,0,0,0,,Always.
+Dialogue: 0,1:00:11.07,1:00:15.90,Signs,,0,0,40,,{\fs100\blur1\fad(700,0)\an8\shad0\bord0\c&H483F2D&\fnBubble Rainbow\b1}TONOSHO SUMMER FESTIVAL
+Dialogue: 0,1:00:18.80,1:00:20.75,Dialogue,,0,0,0,,Rock, paper, scissors, shoot!
+Dialogue: 0,1:00:20.75,1:00:23.67,Dialogue,,0,0,0,,1, 2, 3, 4, 5, 6!
+Dialogue: 0,1:00:25.02,1:00:26.61,Dialogue,,0,0,0,,Rock, paper, scissor—
+Dialogue: 0,1:00:32.22,1:00:33.32,Dialogue,,0,0,0,,Mewskie!
+Dialogue: 0,1:00:38.72,1:00:41.30,Dialogue,,0,0,0,,Rock, paper, scissors, shoot!
+Dialogue: 0,1:00:41.30,1:00:44.00,Dialogue,,0,0,0,,I see you're using the paper strategy\Ninstead of scissors today.
+Dialogue: 0,1:00:44.78,1:00:45.93,Dialogue,,0,0,0,,Maybe.
+Dialogue: 0,1:00:54.91,1:00:57.61,Dialogue,,0,0,0,,Oh! Now there's a couple I remember from last year!
+Dialogue: 0,1:00:58.05,1:01:00.02,Dialogue,,0,0,0,,Don't you go getting separated again!
+Dialogue: 0,1:01:00.02,1:01:00.95,Dialogue,,0,0,0,,Right...
+Dialogue: 0,1:01:01.51,1:01:04.15,Dialogue,,0,0,0,,Your face looks redder than my apples do, kid!
+Dialogue: 0,1:01:05.02,1:01:06.58,Dialogue,,0,0,0,,Just joking!
+Dialogue: 0,1:01:10.35,1:01:12.31,Dialogue,,0,0,0,,Oh good, they seem to be doing okay.
+Dialogue: 0,1:01:12.31,1:01:13.73,Dialogue,,0,0,0,,Is something the matter?
+Dialogue: 0,1:01:13.73,1:01:15.20,Dialogue,,0,0,0,,Ah, it's nothing.
+Dialogue: 0,1:01:17.35,1:01:18.72,Dialogue,,0,0,0,,What?!
+Dialogue: 0,1:01:19.44,1:01:22.55,Dialogue,,0,0,0,,So you're not going to a high school in the city, Sanae?
+Dialogue: 0,1:01:23.76,1:01:26.77,Dialogue,,0,0,0,,But I thought you wanted to seriously\Ninvest yourself in track & field!
+Dialogue: 0,1:01:26.77,1:01:29.88,Dialogue,,0,0,0,,Well, our homeroom teacher suggested\Nthat's what I do, but...
+Dialogue: 0,1:01:29.88,1:01:32.98,Dialogue,,0,0,0,,I can do track & field seriously\Nat a high school that's here.
+Dialogue: 0,1:01:39.53,1:01:42.03,Dialogue,,0,0,0,,What a relief!
+Dialogue: 0,1:01:44.29,1:01:47.96,Dialogue,,0,0,0,,Jeez... way to go and freak us out.
+Dialogue: 0,1:01:50.02,1:01:52.30,Dialogue,,0,0,0,,That means we're gonna be together like always!
+Dialogue: 0,1:01:52.30,1:01:57.62,Dialogue,,0,0,0,,Forget about a 100 things to do list,\Nnow we can a thousand or a million things together!
+Dialogue: 0,1:01:57.62,1:01:59.90,Dialogue,,0,0,0,,I don't know if I'd go that far...
+Dialogue: 0,1:01:59.90,1:02:03.34,Dialogue,,0,0,0,,All right! We're gonna start with doing the ring toss!
+Dialogue: 0,1:02:03.58,1:02:06.89,Dialogue,,0,0,0,,Ready? Toss those rings with all you got!
+Dialogue: 0,1:02:07.33,1:02:08.60,Dialogue,,0,0,0,,Here goes!
+Dialogue: 0,1:02:12.56,1:02:13.96,Dialogue,,0,0,0,,Oh yeah, that's the stuff.
+Dialogue: 0,1:02:13.96,1:02:15.15,Dialogue,,0,0,0,,Okay, one more.
+Dialogue: 0,1:02:17.74,1:02:20.55,Dialogue,,0,0,0,,Uh, guys? Why do you look like pro photographers?
+Dialogue: 0,1:02:21.60,1:02:23.09,Dialogue,,0,0,0,,Let's just say we got hooked on it.
+Dialogue: 0,1:02:23.09,1:02:23.51,Dialogue,,0,0,0,,Oh yeah?
+Dialogue: 0,1:02:23.51,1:02:26.08,Dialogue,,0,0,0,,Okay, dude. Let's go snap some shots of the fireworks!
+Dialogue: 0,1:02:26.72,1:02:31.19,Dialogue,,0,0,0,,We've got dibs on the best seats in the house,\Nwhich are hidden up these stairs!
+Dialogue: 0,1:02:32.35,1:02:33.21,Dialogue,,0,0,0,,Takao.
+Dialogue: 0,1:02:33.21,1:02:33.83,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,1:02:34.22,1:02:35.56,Dialogue,,0,0,0,,C'mon, we're going this way.
+Dialogue: 0,1:02:35.56,1:02:36.39,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,1:02:36.39,1:02:39.05,Dialogue,,0,0,0,,We're gonna take pictures from\Nfurther up this path instead.
+Dialogue: 0,1:02:39.49,1:02:40.42,Dialogue,,0,0,0,,Right?
+Dialogue: 0,1:02:45.04,1:02:45.97,Dialogue,,0,0,0,,Right!
+Dialogue: 0,1:02:46.41,1:02:47.34,Dialogue,,0,0,0,,Of course!
+Dialogue: 0,1:02:50.42,1:02:51.14,Dialogue,,0,0,0,,Let's move!
+Dialogue: 0,1:02:51.14,1:02:52.50,Dialogue,,0,0,0,,Okay!
+Dialogue: 0,1:02:58.10,1:02:59.30,Dialogue,,0,0,0,,Let's go check it out.
+Dialogue: 0,1:02:59.77,1:03:00.44,Dialogue,,0,0,0,,Kay.
+Dialogue: 0,1:03:17.13,1:03:19.97,Dialogue,,0,0,0,,They were right. These are the best seats in the house!
+Dialogue: 0,1:03:31.43,1:03:33.48,Dialogue,,0,0,0,,So, hey. Nishikata?
+Dialogue: 0,1:03:35.50,1:03:38.13,Dialogue,,0,0,0,,I promise I'm going to make you happy, too.
+Dialogue: 0,1:10:24.21,1:10:28.58,Dialogue,,0,0,0,,{\an8}Light it up! Light it up!
+Dialogue: 0,1:10:28.58,1:10:32.90,Dialogue,,0,0,0,,{\an8}Light it up! Light it up!
+Dialogue: 0,1:10:32.90,1:10:37.47,Dialogue,,0,0,0,,Light it up! Light it up!
+Dialogue: 0,1:10:41.62,1:10:42.37,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,1:10:45.31,1:10:48.03,Dialogue,,0,0,0,,Oh! I wanna go join the line with those kids over there!
+Dialogue: 0,1:10:48.03,1:10:48.87,Dialogue,,0,0,0,,Hey, hold on there.
+Dialogue: 0,1:10:48.87,1:10:50.49,Dialogue,,0,0,0,,Huh? What kids? Chi!
+Dialogue: 0,1:10:55.00,1:10:56.67,Dialogue,,0,0,0,,Huh? The fire went out!
+Dialogue: 0,1:10:56.96,1:10:59.13,Dialogue,,0,0,0,,Shoot. I guess we'll have to have\Nthe people up there relight it for us.
+Dialogue: 0,1:10:59.33,1:11:01.13,Dialogue,,0,0,0,,Hey, honey? Chi?
+Dialogue: 0,1:11:16.91,1:11:19.63,Dialogue,,0,0,0,,Wow! Look at the fireflies!
+Dialogue: 0,1:11:19.63,1:11:21.40,Dialogue,,0,0,0,,They're so pretty!
+Dialogue: 0,1:11:29.59,1:11:33.61,Dialogue,,0,0,0,,Huh? That's weird. Hello?
+Dialogue: 0,1:11:33.61,1:11:34.33,Dialogue,,0,0,0,,What's wrong?
+Dialogue: 0,1:11:34.70,1:11:37.79,Dialogue,,0,0,0,,I heard a voice saying "Chi". They called me over here!
+Dialogue: 0,1:11:38.16,1:11:41.43,Dialogue,,0,0,0,,Oh, I'm betting that must have been the Kawauso spirits!
+Dialogue: 0,1:11:41.43,1:11:42.37,Dialogue,,0,0,0,,Wait, those are...
+Dialogue: 0,1:11:42.37,1:11:44.74,Dialogue,,0,0,0,,Yeah! The Kawauso! The Kawauso!
+Dialogue: 0,1:11:44.74,1:11:45.24,Dialogue,,0,0,0,,Huh?
+Dialogue: 0,1:11:45.24,1:11:47.50,Dialogue,,0,0,0,,What's wrong, daddy? Are you scared?
+Dialogue: 0,1:11:47.50,1:11:48.72,Dialogue,,0,0,0,,Not at all!
+Dialogue: 0,1:11:49.04,1:11:51.63,Dialogue,,0,0,0,,I'm good friends with the Kawauso, after all!
+Dialogue: 0,1:11:51.63,1:11:52.00,Dialogue,,0,0,0,,Yep.
+Dialogue: 0,1:11:52.00,1:11:53.21,Dialogue,,0,0,0,,Are you really?
+Dialogue: 0,1:11:53.21,1:11:56.93,Dialogue,,0,0,0,,Yes! Jeez, why don't you two ever\Ngive me a break from the teasing?!
+Dialogue: 0,1:12:01.07,1:12:03.93,Dialogue,,0,0,0,,I wish Blossom could have come with us to see this!
+Dialogue: 0,1:12:05.51,1:12:08.64,Dialogue,,0,0,0,,I hope she's being good and\Nnot causing trouble at home.
+Dialogue: 0,1:12:25.04,1:12:26.30,Dialogue,,0,0,0,,We're back!
+Comment: 2,0:29:12.61,0:29:14.61,Signs,,0,0,0,,{\fs45\bord0\shad0\c&H253758&\fnArial Rounded MT Bold\blur2\pos(742,238)\1a&H1E&}BUS STOP
+Comment: 1,0:29:12.61,0:29:14.61,Signs,,0,0,0,,{\fs45\bord2\shad0\c&H223455&\fnArial Rounded MT Bold\blur\pos(742,238)\3c&H1E3448&\3a&H6A&\1a&HFF&}BUS STOP
+Comment: 1,0:29:12.61,0:29:14.61,Signs,,0,0,0,,{\fs35\bord0\shad0\c&H2A7988&\pos(940.44,596.86\blur1)\fnArial Rounded MT Bold}THE OLIVE BUS
+Comment: 0,0:29:12.61,0:29:14.61,Signs,,0,0,0,,{\fs35\bord3\shad0\c&H2A7988&\pos(940.44,596.86)\3c&H061D1B&\3a&HA2&\fnArial Rounded MT Bold}THE OLIVE BUS
+Comment: 0,0:43:11.49,0:43:12.61,Dialogue,,0,0,0,,{\an8}Note: They call her "Hana" which means "Flower"
+
+[Aegisub Extradata]
+Data: 3,a-mo,e{"originalText"#3A"{\\an7\\blur1\\bord0\\shad0\\fscx100\\fscy100\\pos(921.6#2C507.6)\\p1}m -48 39 l -98 40 b -137 51 -136 93 -136 111 -159 115 -190 98 -208 94 -201 115 -196 146 -138 170 l -132 479 b -129 519 -128 532 -93 537 l 484 534 b 508 528 520 495 516 478 l 519 87 b 522 37 500 40 470 41"#2C"uuid"#3A"fd867b75-c174-43bb-bdf4-ebfd67de1326"}
+Data: 4,a-mo,e{"originalText"#3A"{\\blur1\\bord0\\shad0\\c&H151515&\\fs64\\fnGotham Rounded Bold\\pos(1116.4#2C878)}Takagi-san#2C would you \\Nbe interested in going \\Nto a torch procession?"#2C"uuid"#3A"36261091-73d3-47a8-8a41-b12cf02572db"}
+Data: 7,a-mo,e{"originalText"#3A"{\\an1\\blur1\\bord0\\shad0\\fscx100\\fscy100\\p1\\pos(4#2C559)}m 788 734 l 788 776 b 742 779 731 761 712 756 731 776 745 824 788 834 l 790 1012 b 799 1023 782 1058 824 1058 l 1395 1057 b 1435 1056 1434 1031 1440 1024 l 1438 742 b 1426 698 1411 715 1402 706 l 822 704 b 817 706 804 709 792 721"#2C"uuid"#3A"4f559f17-fb05-4a8b-981e-d4db5a27b722"}
+Data: 8,a-mo,e{"originalText"#3A"{\\blur1\\bord0\\shad0\\c&H151515&\\fs56\\fnGotham Rounded Bold\\pos(1114#2C1084)} There may be fireflies#2C too"#2C"uuid"#3A"2a61e581-e09b-4303-8454-a6df5a062349"}
+Data: 9,_aegi_perspective_ambient_plane,e582.14;342.00#7C1033.45;248.79#7C1033.79;344.67#7C608.81;344.67
+Data: 10,_aegi_perspective_ambient_plane,e582.14;342.00#7C1046.78;150.13#7C1033.79;344.67#7C608.81;344.67
+Data: 11,_aegi_perspective_ambient_plane,e582.14;342.00#7C1046.78;150.13#7C1073.79;230.00#7C608.81;344.67
+Data: 12,_aegi_perspective_ambient_plane,e582.14;342.00#7C1046.78;150.13#7C1073.79;230.00#7C624.81;475.33
+Data: 13,_aegi_perspective_ambient_plane,e560.81;379.33#7C1046.78;150.13#7C1073.79;230.00#7C624.81;475.33
+Data: 14,_aegi_perspective_ambient_plane,e560.81;379.33#7C1022.78;118.13#7C1073.79;230.00#7C624.81;475.33
+Data: 15,_aegi_perspective_ambient_plane,e560.81;379.33#7C1022.78;118.13#7C1087.12;222.00#7C624.81;475.33
+Data: 16,_aegi_perspective_ambient_plane,e558.85;376.38#7C1017.99;116.53#7C1084.30;223.54#7C624.82;475.33
+Data: 17,_aegi_perspective_ambient_plane,e554.17;379.03#7C1017.99;116.53#7C1082.58;220.77#7C618.42;475.33
+Data: 18,_aegi_perspective_ambient_plane,e554.18;379.03#7C1017.99;116.54#7C1082.58;220.77#7C618.42;475.32
+

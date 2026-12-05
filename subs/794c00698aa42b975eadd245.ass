@@ -1,0 +1,438 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q1,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q2,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q3,Mom´sTypewriter,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q4,Arabic Transparent,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q5,Calligraph421 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q6,Tahoma,29,&H008080FF,&H008080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q7,Tahoma,29,&H008080FF,&H008080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q8,Tahoma,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q9,Arial,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q10,Arial,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q11,VAGRounded BT,23,&H008080FF,&H008080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q12,VAGRounded BT,34,&H008000FF,&H008000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q13,VAGRounded BT,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q14,VAGRounded BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q15,VAGRounded BT,34,&H00C080FF,&H00C080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q16,VAGRounded BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q17,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q18,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q19,Tahoma,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q20,Tahoma,23,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q21,Arial,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q22,Tonic,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q23,Tonic,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q24,Calligraph421 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q25,Japanese Brush,23,&H0080FF80,&H0080FF80,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:09.48,0:00:10.15,Q0,,0,0,0,,Ball!
+Dialogue: 1,0:00:10.15,0:00:12.56,Q0,,0,0,0,,Aw, c'mon, that was in the zone.
+Dialogue: 1,0:00:12.56,0:00:13.81,Q0,,0,0,0,,I said "ball"!
+Dialogue: 1,0:00:15.85,0:00:17.90,Q0,,0,0,0,,Okay, here comes the next one.
+Dialogue: 1,0:00:17.90,0:00:20.85,Q0,,0,0,0,,Finisher: Limp 'n Lazy Miracle Pitch!
+Dialogue: 1,0:00:22.60,0:00:23.69,Q0,,0,0,0,,Ball!
+Dialogue: 1,0:00:23.69,0:00:25.56,Q0,,0,0,0,,Where the heck are you throwing?
+Dialogue: 1,0:00:27.81,0:00:29.85,Q0,,0,0,0,,Forget it! I quit!
+Dialogue: 1,0:00:29.85,0:00:31.56,Q0,,0,0,0,,What? Why?
+Dialogue: 1,0:00:31.56,0:00:33.65,Q0,,0,0,0,,Because it's no fun!
+Dialogue: 1,0:00:33.65,0:00:36.35,Q0,,0,0,0,,Hey, throw it lower for her.
+Dialogue: 1,0:00:36.35,0:00:37.73,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:00:37.73,0:00:38.94,Q0,,0,0,0,,Just do it!
+Dialogue: 1,0:00:38.94,0:00:40.44,Q0,,0,0,0,,Boo.
+Dialogue: 1,0:00:41.02,0:00:41.94,Q0,,0,0,0,,Yuzu.
+Dialogue: 1,0:00:42.94,0:00:45.69,Q0,,0,0,0,,Keep your eye on the ball. Don't be scared.
+Dialogue: 1,0:00:45.69,0:00:47.40,Q0,,0,0,0,,If it hits me, it'll hurt.
+Dialogue: 1,0:00:47.77,0:00:49.60,Q0,,0,0,0,,But it's a great feeling when you hit it.
+Dialogue: 1,0:00:50.81,0:00:52.35,Q0,,0,0,0,,I can't hit it.
+Dialogue: 1,0:00:52.94,0:00:56.98,Q0,,0,0,0,,Okay, here comes my Super Micro Curveball!
+Dialogue: 1,0:00:56.98,0:00:58.19,Q0,,0,0,0,,What the heck is that?
+Dialogue: 1,0:00:58.19,0:00:59.81,Q0,,0,0,0,,Watch the ball.
+Dialogue: 1,0:00:59.90,0:01:01.69,Q0,,0,0,0,,Go!
+Dialogue: 1,0:01:06.81,0:01:08.10,Q0,,0,0,0,,Yuzu, run!
+Dialogue: 1,0:01:21.40,0:01:23.35,Q0,,0,0,0,,Takanashi, slide!
+Dialogue: 1,0:01:27.06,0:01:30.69,Q2,,0,0,0,,I love those eyes of yours
+Dialogue: 1,0:01:27.06,0:01:30.69,Q1,,0,0,0,,Sono manazashi ga suki da yo
+Dialogue: 1,0:01:30.69,0:01:36.35,Q2,,0,0,0,,because they reach straight into my heart
+Dialogue: 1,0:01:30.69,0:01:36.35,Q1,,0,0,0,,Mune no oku made massugu todoku kara
+Dialogue: 1,0:01:44.69,0:01:48.81,Q2,,0,0,0,,Does growing up mean
+Dialogue: 1,0:01:44.69,0:01:48.81,Q1,,0,0,0,,Kokoro ni uso o tsuite made
+Dialogue: 1,0:01:48.81,0:01:53.15,Q2,,0,0,0,,I have to lie to my own heart?
+Dialogue: 1,0:01:48.81,0:01:53.15,Q1,,0,0,0,,Otona ni naranakucha ikenai no?
+Dialogue: 1,0:01:53.15,0:01:56.52,Q2,,0,0,0,,Don't give up on your dreams
+Dialogue: 1,0:01:53.15,0:01:56.52,Q1,,0,0,0,,Yume o akiramenaide
+Dialogue: 1,0:01:56.52,0:02:01.85,Q2,,0,0,0,,I feel like I've grown wings
+Dialogue: 1,0:01:56.52,0:02:01.85,Q1,,0,0,0,,Kono senaka tsubasa ga haeta ki ga shita yo
+Dialogue: 1,0:02:01.85,0:02:09.94,Q2,,0,0,0,,All I can hear is that voice calling for me
+Dialogue: 1,0:02:01.85,0:02:09.94,Q1,,0,0,0,,Yobu koe ga suru hoka ni nani mo kikoenai
+Dialogue: 1,0:02:10.69,0:02:14.27,Q2,,0,0,0,,I love those eyes of yours
+Dialogue: 1,0:02:10.69,0:02:14.27,Q1,,0,0,0,,Sono manazashi ga suki da yo
+Dialogue: 1,0:02:14.27,0:02:19.02,Q2,,0,0,0,,because they reach straight into my heart
+Dialogue: 1,0:02:14.27,0:02:19.02,Q1,,0,0,0,,Mune no oku made massugu todoku kara
+Dialogue: 1,0:02:19.02,0:02:22.73,Q2,,0,0,0,,The second I start to run
+Dialogue: 1,0:02:19.02,0:02:22.73,Q1,,0,0,0,,Hashiridasu shunkan ni
+Dialogue: 1,0:02:22.73,0:02:27.69,Q2,,0,0,0,,I feel you push at my back
+Dialogue: 1,0:02:22.73,0:02:27.69,Q1,,0,0,0,,Senaka o oshite kureru aa
+Dialogue: 1,0:02:27.69,0:02:31.27,Q2,,0,0,0,,I swear I won't forget
+Dialogue: 1,0:02:27.69,0:02:31.27,Q1,,0,0,0,,Wasureru koto wa nai yo
+Dialogue: 1,0:02:31.27,0:02:38.27,Q2,,0,0,0,,these days I sprinted through
+Dialogue: 1,0:02:31.27,0:02:38.27,Q1,,0,0,0,,Kakenuketa kono hibi o
+Dialogue: 1,0:03:00.35,0:03:02.52,Q0,,0,0,0,,Infield! Go for the double play at second!
+Dialogue: 1,0:03:02.90,0:03:04.81,Q0,,0,0,0,,Nail it, Yuzu!
+Dialogue: 1,0:03:13.85,0:03:15.44,Q0,,0,0,0,,Takanashi...
+Dialogue: 1,0:03:15.94,0:03:17.40,Q0,,0,0,0,,Sorry.
+Dialogue: 1,0:03:17.40,0:03:18.56,Q0,,0,0,0,,Don't worry about it.
+Dialogue: 1,0:03:21.52,0:03:22.15,Q0,,0,0,0,,Play!
+Dialogue: 1,0:03:22.73,0:03:24.98,Q0,,0,0,0,,Come on, hit it!
+Dialogue: 1,0:03:24.98,0:03:26.40,Q0,,0,0,0,,Whoa, there it goes!
+Dialogue: 1,0:03:26.40,0:03:27.65,Q0,,0,0,0,,Left field!
+Dialogue: 1,0:03:32.31,0:03:34.65,Q0,,0,0,0,,She can just catch hits like that.
+Dialogue: 1,0:03:35.02,0:03:37.06,Q0,,0,0,0,,Nice catch, left fielder!
+Dialogue: 1,0:03:38.48,0:03:41.56,Q0,,0,0,0,,Runa Kusakari is definitely amazing.
+Dialogue: 1,0:03:49.94,0:03:50.69,Q0,,0,0,0,,Play!
+Dialogue: 1,0:04:03.02,0:04:04.15,Q0,,0,0,0,,Don't worry about it.
+Dialogue: 1,0:04:04.15,0:04:05.90,Q0,,0,0,0,,S-sorry.
+Dialogue: 1,0:04:08.77,0:04:10.15,Q0,,0,0,0,,Sorry...
+Dialogue: 1,0:04:14.77,0:04:17.23,Q0,,0,0,0,,Hey! Bring it on!
+Dialogue: 1,0:04:20.56,0:04:22.44,Q0,,0,0,0,,I don't want it coming this way...
+Dialogue: 1,0:04:22.94,0:04:25.31,Q0,,0,0,0,,Don't hit it... Don't hit it...
+Dialogue: 1,0:04:29.19,0:04:30.19,Q0,,0,0,0,,Yo, third!
+Dialogue: 1,0:04:30.90,0:04:32.48,Q0,,0,0,0,,Link with second!
+Dialogue: 1,0:04:40.73,0:04:42.15,Q0,,0,0,0,,Keep it up!
+Dialogue: 1,0:04:42.15,0:04:44.02,Q0,,0,0,0,,Aim for their shortstop!
+Dialogue: 1,0:04:44.94,0:04:46.73,Q0,,0,0,0,,I hate this...
+Dialogue: 1,0:04:50.02,0:04:51.52,Q0,,0,0,0,,Maybe I'll just quit.
+Dialogue: 1,0:04:53.77,0:04:57.44,Q0,,0,0,0,,Hey, Sora-chan, have you decided\Nwhich high school you're going to?
+Dialogue: 1,0:04:57.73,0:05:00.31,Q0,,0,0,0,,No, not yet.
+Dialogue: 1,0:05:01.19,0:05:05.02,Q0,,0,0,0,,It's already December, y'know.\NWe have future plans counseling tomorrow.
+Dialogue: 1,0:05:06.10,0:05:08.48,Q0,,0,0,0,,Heh. It'll be the same, no matter where I go.
+Dialogue: 1,0:05:10.44,0:05:12.02,Q0,,0,0,0,,The same?
+Dialogue: 1,0:05:14.31,0:05:17.52,Q0,,0,0,0,,We're going to high school to play baseball.
+Dialogue: 1,0:05:18.56,0:05:22.60,Q0,,0,0,0,,The ultimate battery of\NSora Agatsuma and Chiyo Sakurada
+Dialogue: 1,0:05:22.60,0:05:25.56,Q0,,0,0,0,,can make the starting roster at any school!
+Dialogue: 1,0:05:26.65,0:05:28.35,Q0,,0,0,0,,You've got a point there.
+Dialogue: 1,0:05:30.60,0:05:33.35,Q0,,0,0,0,,If you're worried, I'll help you study!
+Dialogue: 1,0:05:33.35,0:05:35.90,Q0,,0,0,0,,Well, you do get good grades.
+Dialogue: 1,0:05:35.90,0:05:39.02,Q0,,0,0,0,,Even if you normally come across\Nlike your brain is all muscle, too.
+Dialogue: 1,0:05:39.02,0:05:41.23,Q0,,0,0,0,,Hey! Do you have to put it like that?!
+Dialogue: 1,0:05:46.06,0:05:47.27,Q0,,0,0,0,,Nice pitch!
+Dialogue: 1,0:06:01.48,0:06:03.60,Q0,,0,0,0,,You don't want to play in the seniors anymore?
+Dialogue: 1,0:06:03.73,0:06:04.94,Q0,,0,0,0,,I retired.
+Dialogue: 1,0:06:05.77,0:06:07.52,Q0,,0,0,0,,I'm here because I had time to kill.
+Dialogue: 1,0:06:07.73,0:06:08.77,Q0,,0,0,0,,I see.
+Dialogue: 1,0:06:09.15,0:06:11.19,Q0,,0,0,0,,Mind if I practice with you?
+Dialogue: 1,0:06:11.73,0:06:16.02,Q0,,0,0,0,,I'm starting at Kaio High in the spring,\Nso I want to get used to this level early.
+Dialogue: 1,0:06:16.35,0:06:17.19,Q0,,0,0,0,,Nope.
+Dialogue: 1,0:06:17.19,0:06:20.60,Q0,,0,0,0,,You have entrance exams soon.\NFocus on studying.
+Dialogue: 1,0:06:20.60,0:06:23.10,Q0,,0,0,0,,My grades won't be a problem.
+Dialogue: 1,0:06:23.48,0:06:26.40,Q0,,0,0,0,,I want to watch you play up close, Onee-chan.
+Dialogue: 1,0:06:26.98,0:06:28.56,Q0,,0,0,0,,So can I come over there?
+Dialogue: 1,0:06:28.56,0:06:30.44,Q0,,0,0,0,,Runa, listen to me.
+Dialogue: 1,0:06:32.02,0:06:34.48,Q0,,0,0,0,,You shouldn't come to Kaio.
+Dialogue: 1,0:06:35.19,0:06:36.06,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:06:36.35,0:06:37.90,Q0,,0,0,0,,What do you mean by that?
+Dialogue: 1,0:06:38.06,0:06:39.81,Q0,,0,0,0,,Exactly what I said.
+Dialogue: 1,0:06:40.06,0:06:43.40,Q0,,0,0,0,,If you want to keep playing baseball,\Ngo to a different high school.
+Dialogue: 1,0:06:43.85,0:06:46.77,Q0,,0,0,0,,Why? I want to play with you at Kaio!
+Dialogue: 1,0:06:46.77,0:06:48.56,Q0,,0,0,0,,And I'm saying you can't.
+Dialogue: 1,0:06:48.56,0:06:49.60,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:06:50.15,0:06:54.94,Q0,,0,0,0,,All you ever do is copy me.\NAre you going to keep that up forever?
+Dialogue: 1,0:06:54.94,0:06:57.06,Q0,,0,0,0,,Is being a copy of me enough for you?
+Dialogue: 1,0:06:57.94,0:06:59.10,Q0,,0,0,0,,A copy?
+Dialogue: 1,0:06:59.48,0:07:00.65,Q0,,0,0,0,,What does that mean?
+Dialogue: 1,0:07:00.69,0:07:03.15,Q0,,0,0,0,,You need to broaden your horizons.
+Dialogue: 1,0:07:03.44,0:07:06.60,Q0,,0,0,0,,There are plenty of good teams out there besides Kaio.
+Dialogue: 1,0:07:08.48,0:07:09.65,Q0,,0,0,0,,Let's see...
+Dialogue: 1,0:07:09.85,0:07:14.06,Q0,,0,0,0,,How about Satogahama High,\Nthe team you played in the tournament?
+Dialogue: 1,0:07:14.90,0:07:17.48,Q0,,0,0,0,,No way! Why should I have to go there?
+Dialogue: 1,0:07:17.48,0:07:19.81,Q0,,0,0,0,,There's nothing special about that school!
+Dialogue: 1,0:07:19.81,0:07:22.06,Q0,,0,0,0,,It's on a totally different level than Kaio,\Nand the environment—
+Dialogue: 1,0:07:22.56,0:07:25.90,Q0,,0,0,0,,If that's what you think, go check it out for yourself.
+Dialogue: 1,0:07:26.31,0:07:29.27,Q0,,0,0,0,,That's the kind of thing you need to do more of.
+Dialogue: 1,0:07:40.52,0:07:42.85,Q0,,0,0,0,,Yuzu, give me a bite.
+Dialogue: 1,0:07:42.85,0:07:45.27,Q0,,0,0,0,,Jeez, you're so greedy.
+Dialogue: 1,0:07:45.27,0:07:46.98,Q0,,0,0,0,,Oh, man, I forgot!
+Dialogue: 1,0:07:47.65,0:07:50.06,Q0,,0,0,0,,We're starting intensive lessons\Nat cram school tomorrow.
+Dialogue: 1,0:07:50.06,0:07:52.73,Q0,,0,0,0,,Ugh, what a drag.
+Dialogue: 1,0:07:56.81,0:07:59.65,Q0,,0,0,0,,Which high school are you trying to get into, Yuzu?
+Dialogue: 1,0:08:00.06,0:08:02.52,Q0,,0,0,0,,Huh? Uh...
+Dialogue: 1,0:08:02.90,0:08:05.90,Q0,,0,0,0,,I think I'll try for West High. The uniforms are adorable!
+Dialogue: 1,0:08:05.98,0:08:09.56,Q0,,0,0,0,,Oh, yeah. Their uniforms are great.
+Dialogue: 1,0:08:10.35,0:08:12.40,Q0,,0,0,0,,I'll go with West High, too, then.
+Dialogue: 1,0:08:12.73,0:08:16.85,Q0,,0,0,0,,Yuzu, you're always changing your\Nmind to go along with the crowd.
+Dialogue: 1,0:08:16.85,0:08:18.48,Q0,,0,0,0,,Huh? What's wrong with that?
+Dialogue: 1,0:08:18.48,0:08:21.35,Q0,,0,0,0,,Okay, then let's all go to West High together!
+Dialogue: 1,0:08:21.35,0:08:23.15,Q0,,0,0,0,,Yeah, that'd be fun.
+Dialogue: 1,0:08:23.15,0:08:24.19,Q0,,0,0,0,,Yeah!
+Dialogue: 1,0:08:24.56,0:08:26.48,Q0,,0,0,0,,I'll have to study hard.
+Dialogue: 1,0:08:34.27,0:08:35.98,Q0,,0,0,0,,West High, huh?
+Dialogue: 1,0:08:39.15,0:08:41.77,Q0,,0,0,0,,They don't have a girls' baseball team.
+Dialogue: 1,0:08:44.98,0:08:47.60,Q0,,0,0,0,,See? It's just for boys.
+Dialogue: 1,0:09:00.10,0:09:02.35,Q0,,0,0,0,,Huh? This girl...
+Dialogue: 1,0:09:13.10,0:09:16.23,Q0,,0,0,0,,I guess the good players stick with it.
+Dialogue: 1,0:09:17.02,0:09:19.69,Q0,,0,0,0,,They just start baseball teams.
+Dialogue: 1,0:09:22.35,0:09:23.15,Q0,,0,0,0,,Here it comes!
+Dialogue: 1,0:09:23.15,0:09:25.31,Q0,,0,0,0,,The Satogahama Girls' Baseball Team
+Dialogue: 1,0:09:25.31,0:09:29.10,Q0,,0,0,0,,is an emerging team that only\Nstarted playing six months ago.
+Dialogue: 1,0:09:29.27,0:09:29.65,Q17,,0,0,0,,Next!
+Dialogue: 1,0:09:29.65,0:09:30.31,Q17,,0,0,0,,Next!
+Dialogue: 1,0:09:29.65,0:09:30.31,Q18,,0,0,0,,But now, after participating in a tournament,\Ntheir list of members is growing rapidly.
+Dialogue: 1,0:09:30.31,0:09:30.90,Q18,,0,0,0,,But now, after participating in a tournament,\Ntheir list of members is growing rapidly.
+Dialogue: 1,0:09:30.90,0:09:32.10,Q17,,0,0,0,,Okay!
+Dialogue: 1,0:09:30.90,0:09:32.10,Q18,,0,0,0,,But now, after participating in a tournament,\Ntheir list of members is growing rapidly.
+Dialogue: 1,0:09:32.10,0:09:34.52,Q18,,0,0,0,,But now, after participating in a tournament,\Ntheir list of members is growing rapidly.
+Dialogue: 1,0:09:34.52,0:09:34.77,Q17,,0,0,0,,Huh?
+Dialogue: 1,0:09:34.52,0:09:34.77,Q18,,0,0,0,,But now, after participating in a tournament,\Ntheir list of members is growing rapidly.
+Dialogue: 1,0:09:34.77,0:09:35.10,Q17,,0,0,0,,Huh?
+Dialogue: 1,0:09:34.77,0:09:35.10,Q18,,0,0,0,,Most of them are completely new to baseball.
+Dialogue: 1,0:09:35.10,0:09:36.44,Q17,,0,0,0,,Ow! Hey!
+Dialogue: 1,0:09:35.10,0:09:36.44,Q18,,0,0,0,,Most of them are completely new to baseball.
+Dialogue: 1,0:09:36.44,0:09:37.40,Q17,,0,0,0,,I'm sorry!
+Dialogue: 1,0:09:36.44,0:09:37.40,Q18,,0,0,0,,Most of them are completely new to baseball.
+Dialogue: 1,0:09:38.35,0:09:41.02,Q0,,0,0,0,,Do you have any experience playing baseball?
+Dialogue: 1,0:09:41.10,0:09:42.31,Q0,,0,0,0,,No.
+Dialogue: 1,0:09:42.60,0:09:45.73,Q0,,0,0,0,,I watched a tournament and thought I'd like to try it out.
+Dialogue: 1,0:09:46.10,0:09:50.19,Q0,,0,0,0,,Isn't it difficult to play official\Ngames without any experience?
+Dialogue: 1,0:09:50.40,0:09:53.90,Q0,,0,0,0,,Well, yes. There are a lot of things I'm still not used to,
+Dialogue: 1,0:09:53.90,0:09:55.56,Q0,,0,0,0,,but that's all part of the fun.
+Dialogue: 1,0:09:55.90,0:09:58.35,Q0,,0,0,0,,It's like our captain, Arihara-san, says:
+Dialogue: 1,0:09:58.52,0:10:00.44,Q0,,0,0,0,,"Experience doesn't matter."
+Dialogue: 1,0:10:00.44,0:10:03.73,Q0,,0,0,0,,"It's more fun for everyone to\Ntake a step forward together."
+Dialogue: 1,0:10:04.40,0:10:06.23,Q0,,0,0,0,,Fun...
+Dialogue: 1,0:11:11.15,0:11:15.06,Q0,,0,0,0,,57, 58, 59... One minute!
+Dialogue: 1,0:11:15.31,0:11:17.44,Q0,,0,0,0,,You're in the home stretch! Keep it up!
+Dialogue: 1,0:11:23.85,0:11:26.90,Q0,,0,0,0,,Uh, excuse me! Do you know where the baseball field—
+Dialogue: 1,0:11:29.27,0:11:31.10,Q0,,0,0,0,,Kusakari-san?
+Dialogue: 1,0:11:38.44,0:11:42.52,Q0,,0,0,0,,The field is on top of a mountain?\NThat's kind of amazing.
+Dialogue: 1,0:11:43.56,0:11:44.77,Q0,,0,0,0,,So, Runa-chan...
+Dialogue: 1,0:11:44.77,0:11:45.77,Q0,,0,0,0,,"Chan"?
+Dialogue: 1,0:11:45.90,0:11:47.35,Q0,,0,0,0,,Oh, sorry.
+Dialogue: 1,0:11:47.35,0:11:48.27,Q0,,0,0,0,,What?
+Dialogue: 1,0:11:48.27,0:11:53.23,Q0,,0,0,0,,Well, um... Kusakari-san...\NYou're trying to get into Satogahama?
+Dialogue: 1,0:11:53.23,0:11:55.98,Q0,,0,0,0,,I thought you'd go to a school with a stronger team.
+Dialogue: 1,0:11:55.98,0:11:58.94,Q0,,0,0,0,,No, I'm not. I just thought I'd check this place out.
+Dialogue: 1,0:11:59.27,0:12:00.48,Q0,,0,0,0,,I see.
+Dialogue: 1,0:12:00.94,0:12:02.15,Q0,,0,0,0,,You, Takanashi-san?
+Dialogue: 1,0:12:02.15,0:12:04.06,Q0,,0,0,0,,Oh, you can call me Yuzu.
+Dialogue: 1,0:12:04.06,0:12:05.77,Q0,,0,0,0,,Why'd you come here, Takanashi?
+Dialogue: 1,0:12:08.48,0:12:12.81,Q0,,0,0,0,,I'm not really sure. Why did I, huh?
+Dialogue: 1,0:12:16.10,0:12:17.31,Q0,,0,0,0,,Actually...
+Dialogue: 1,0:12:17.98,0:12:20.98,Q0,,0,0,0,,I was thinking about quitting baseball.
+Dialogue: 1,0:12:21.48,0:12:25.81,Q0,,0,0,0,,I'm just not that good at it,\Nso I figured enough was enough.
+Dialogue: 1,0:12:26.65,0:12:31.65,Q0,,0,0,0,,But I was looking into Satogahama,\Nand I guess it just caught my interest.
+Dialogue: 1,0:12:31.98,0:12:33.31,Q0,,0,0,0,,I wonder why...
+Dialogue: 1,0:12:35.65,0:12:38.52,Q0,,0,0,0,,You probably thought you could\Nget by on a newly formed team.
+Dialogue: 1,0:12:40.48,0:12:42.98,Q0,,0,0,0,,Well, in any case, I thought I'd come take a look.
+Dialogue: 1,0:12:42.98,0:12:46.52,Q0,,0,0,0,,It might help me figure out what to do, yeah!
+Dialogue: 1,0:12:48.94,0:12:52.10,Q0,,0,0,0,,We're finally here! But...
+Dialogue: 1,0:12:52.48,0:12:54.94,Q0,,0,0,0,,What?! They're on break?!
+Dialogue: 1,0:13:03.98,0:13:06.98,Q0,,0,0,0,,Oh, excuse me! Are you on the baseball team?
+Dialogue: 1,0:13:07.90,0:13:09.56,Q0,,0,0,0,,Who are you two?
+Dialogue: 1,0:13:11.15,0:13:14.06,Q0,,0,0,0,,Um... We're here to observe.
+Dialogue: 1,0:13:14.35,0:13:17.35,Q0,,0,0,0,,Oh. Sorry, the team's on break today.
+Dialogue: 1,0:13:21.15,0:13:23.94,Q0,,0,0,0,,Well, we already have one person here to observe,
+Dialogue: 1,0:13:23.94,0:13:26.77,Q0,,0,0,0,,so you can watch too if you don't\Nmind that it'll be a free practice.
+Dialogue: 1,0:13:38.90,0:13:43.73,Q0,,0,0,0,,Shinonome-senpai here helped me out when\Nwe were at Kuramoto Chuo Senior together.
+Dialogue: 1,0:13:43.73,0:13:44.85,Q0,,0,0,0,,I'm Lihua Lin.
+Dialogue: 1,0:13:45.35,0:13:47.06,Q0,,0,0,0,,You're trying to get into Satogahama?
+Dialogue: 1,0:13:47.35,0:13:48.35,Q0,,0,0,0,,Yes.
+Dialogue: 1,0:13:48.81,0:13:50.23,Q0,,0,0,0,,Baseball is science.
+Dialogue: 1,0:13:50.35,0:13:53.65,Q0,,0,0,0,,Research and analysis lead a team to victory.
+Dialogue: 1,0:13:53.65,0:14:00.56,Q0,,0,0,0,,I plan to join the team as a manager and guide\Nthis team from a sports science perspective.
+Dialogue: 1,0:14:00.56,0:14:01.94,Q0,,0,0,0,,Sports science?
+Dialogue: 1,0:14:01.94,0:14:03.56,Q0,,0,0,0,,This is a surprise, though.
+Dialogue: 1,0:14:03.56,0:14:07.85,Q0,,0,0,0,,I never thought I'd see the younger sister\Nof Kaio's captain, Rena Kusakari, here.
+Dialogue: 1,0:14:08.60,0:14:09.73,Q0,,0,0,0,,Her younger sister?
+Dialogue: 1,0:14:10.19,0:14:12.60,Q0,,0,0,0,,Even with that jacket on, I can tell.
+Dialogue: 1,0:14:12.60,0:14:16.19,Q0,,0,0,0,,Your latissimus dorsi is magnificent,\Nand your upper arms are perfectly lean.
+Dialogue: 1,0:14:16.19,0:14:18.85,Q0,,0,0,0,,If you're like this now,\NI can't wait to see you after you join the team.
+Dialogue: 1,0:14:18.85,0:14:19.77,Q0,,0,0,0,,Stop that!
+Dialogue: 1,0:14:20.27,0:14:22.98,Q0,,0,0,0,,Don't just assume things. I'm not joining Satogahama.
+Dialogue: 1,0:14:23.10,0:14:23.77,Q0,,0,0,0,,What?
+Dialogue: 1,0:14:24.02,0:14:25.31,Q0,,0,0,0,,You're not?
+Dialogue: 1,0:14:25.60,0:14:28.52,Q0,,0,0,0,,I only came here to see how good they are.
+Dialogue: 1,0:14:28.69,0:14:30.69,Q0,,0,0,0,,I know they're nothing special, though.
+Dialogue: 1,0:14:31.85,0:14:33.60,Q0,,0,0,0,,You underestimate us.
+Dialogue: 1,0:14:34.44,0:14:36.44,Q0,,0,0,0,,Uh, this looks bad...
+Dialogue: 1,0:14:36.44,0:14:38.52,Q0,,0,0,0,,No, this is fantastic.
+Dialogue: 1,0:14:38.69,0:14:41.85,Q0,,0,0,0,,Shinonome-senpai, why don't you two have a contest?
+Dialogue: 1,0:14:41.85,0:14:44.23,Q0,,0,0,0,,You can play as a pitcher, too, right?
+Dialogue: 1,0:14:44.23,0:14:45.65,Q0,,0,0,0,,A contest?
+Dialogue: 1,0:14:45.69,0:14:47.02,Q0,,0,0,0,,Hang on...
+Dialogue: 1,0:14:47.02,0:14:47.69,Q0,,0,0,0,,Fine with me.
+Dialogue: 1,0:14:47.69,0:14:48.48,Q0,,0,0,0,,Huh?!
+Dialogue: 1,0:14:48.56,0:14:50.98,Q0,,0,0,0,,There, you see, Senpai?
+Dialogue: 1,0:14:51.65,0:14:52.60,Q0,,0,0,0,,All right.
+Dialogue: 1,0:14:52.60,0:14:54.77,Q0,,0,0,0,,It should be good practice, at least.
+Dialogue: 1,0:14:54.94,0:14:58.60,Q0,,0,0,0,,Didn't Satogahama lose to Kaio in that tournament?
+Dialogue: 1,0:14:58.81,0:15:00.77,Q0,,0,0,0,,I won't lose to anyone that weak.
+Dialogue: 1,0:15:01.60,0:15:03.15,Q0,,0,0,0,,You're awfully confident.
+Dialogue: 1,0:15:19.48,0:15:21.60,Q0,,0,0,0,,You'll each get one chance at bat.
+Dialogue: 1,0:15:23.40,0:15:25.35,Q0,,0,0,0,,Okay, Senpai, go ahead.
+Dialogue: 1,0:15:35.60,0:15:36.60,Q0,,0,0,0,,Ball one.
+Dialogue: 1,0:15:41.65,0:15:43.73,Q0,,0,0,0,,She threw it high inside on purpose.
+Dialogue: 1,0:15:47.73,0:15:48.73,Q0,,0,0,0,,Ball two.
+Dialogue: 1,0:15:51.85,0:15:53.77,Q0,,0,0,0,,Next one will be low on the inside corner.
+Dialogue: 1,0:15:58.60,0:15:59.02,Q0,,0,0,0,,Foul!
+Dialogue: 1,0:15:59.02,0:16:01.02,Q0,,0,0,0,,That pitch curved, didn't it?
+Dialogue: 1,0:16:01.10,0:16:06.65,Q0,,0,0,0,,I'm impressed you responded so well to that.\NYou're definitely Rena Kusakari's sister.
+Dialogue: 1,0:16:06.65,0:16:09.85,Q0,,0,0,0,,Stop already. Anyone could do that much.
+Dialogue: 1,0:16:09.85,0:16:10.73,Q0,,0,0,0,,Uh-huh...
+Dialogue: 1,0:16:14.06,0:16:17.06,Q0,,0,0,0,,Okay, I get it. Miracle pitches are allowed.
+Dialogue: 1,0:16:17.52,0:16:19.10,Q0,,0,0,0,,Two balls, one strike.
+Dialogue: 1,0:16:19.27,0:16:22.23,Q0,,0,0,0,,What? She's gonna throw a miracle pitch?
+Dialogue: 1,0:16:25.85,0:16:26.65,Q0,,0,0,0,,Foul.
+Dialogue: 1,0:16:27.48,0:16:28.98,Q0,,0,0,0,,Two and two.
+Dialogue: 1,0:16:32.56,0:16:35.69,Q0,,0,0,0,,Your form looks a lot like your sister's.
+Dialogue: 1,0:16:36.73,0:16:37.90,Q0,,0,0,0,,So what?
+Dialogue: 1,0:16:38.19,0:16:38.98,Q0,,0,0,0,,Nothing.
+Dialogue: 1,0:16:39.27,0:16:41.48,Q0,,0,0,0,,You look alike because you're sisters.
+Dialogue: 1,0:16:41.69,0:16:44.52,Q0,,0,0,0,,My sister has nothing to do with this.\NJust throw it already.
+Dialogue: 1,0:16:46.94,0:16:49.65,Q0,,0,0,0,,All you ever do is copy me.
+Dialogue: 1,0:16:50.31,0:16:52.48,Q0,,0,0,0,,Is being a copy of me enough for you?
+Dialogue: 1,0:16:53.02,0:16:55.19,Q0,,0,0,0,,I'm not the same as you, Onee-chan.
+Dialogue: 1,0:16:55.77,0:16:57.90,Q0,,0,0,0,,I'm not a copy.
+Dialogue: 1,0:17:02.06,0:17:04.35,Q0,,0,0,0,,I'll surpass you. Just you watch.
+Dialogue: 1,0:17:04.73,0:17:06.48,Q0,,0,0,0,,She changed her stance.
+Dialogue: 1,0:17:19.48,0:17:20.48,Q0,,0,0,0,,Stri—
+Dialogue: 1,0:17:20.48,0:17:21.69,Q0,,0,0,0,,Ball! Ball!
+Dialogue: 1,0:17:22.23,0:17:24.40,Q0,,0,0,0,,No, she swung. She struck out swinging.
+Dialogue: 1,0:17:24.60,0:17:27.81,Q0,,0,0,0,,No swing. She stopped the bat.
+Dialogue: 1,0:17:27.81,0:17:29.35,Q0,,0,0,0,,The count is three and two.
+Dialogue: 1,0:17:33.31,0:17:36.56,Q0,,0,0,0,,That was amazing.\NI would've made that a swing and a miss.
+Dialogue: 1,0:17:38.52,0:17:39.94,Q0,,0,0,0,,That was too close.
+Dialogue: 1,0:17:40.60,0:17:42.77,Q0,,0,0,0,,I will get a hit. I will.
+Dialogue: 1,0:17:43.48,0:17:45.06,Q0,,0,0,0,,Satogahama?
+Dialogue: 1,0:17:45.52,0:17:47.73,Q0,,0,0,0,,Why would I ever go to a school like this?
+Dialogue: 1,0:17:49.56,0:17:51.60,Q0,,0,0,0,,There's no way I can lose.
+Dialogue: 1,0:18:02.31,0:18:03.10,Q0,,0,0,0,,Foul!
+Dialogue: 1,0:18:05.06,0:18:07.77,Q0,,0,0,0,,You'll be getting those balls back for us later.
+Dialogue: 1,0:18:08.52,0:18:12.15,Q0,,0,0,0,,Well, stop throwing such wimpy pitches!\NCompete against me head-on!
+Dialogue: 1,0:18:15.23,0:18:17.02,Q0,,0,0,0,,What's that about competing?
+Dialogue: 1,0:18:17.31,0:18:19.65,Q0,,0,0,0,,I'm not competing with you at all.
+Dialogue: 1,0:18:21.06,0:18:26.02,Q0,,0,0,0,,I only came here today to observe,\Nbut this has turned into something a lot bigger.
+Dialogue: 1,0:18:30.69,0:18:33.90,Q0,,0,0,0,,I see. So you want to compete that badly?
+Dialogue: 1,0:18:40.19,0:18:43.15,Q0,,0,0,0,,So... what's coming down next?
+Dialogue: 1,0:18:43.15,0:18:45.65,Q0,,0,0,0,,Oh, man, I don't think I like this.
+Dialogue: 1,0:18:45.94,0:18:48.48,Q0,,0,0,0,,It's gonna be straight this time.
+Dialogue: 1,0:18:48.48,0:18:51.60,Q0,,0,0,0,,Or is she gonna try to dodge me with a curveball again?
+Dialogue: 1,0:19:15.85,0:19:17.27,Q0,,0,0,0,,I caught it...
+Dialogue: 1,0:19:17.40,0:19:19.19,Q0,,0,0,0,,Strike! You're out!
+Dialogue: 1,0:19:23.35,0:19:25.06,Q0,,0,0,0,,Well done, Senpai.
+Dialogue: 1,0:19:25.48,0:19:28.73,Q0,,0,0,0,,You kept her guessing with curveballs,\Nand then, in the end...
+Dialogue: 1,0:19:28.73,0:19:29.60,Q0,,0,0,0,,Runa-chan...
+Dialogue: 1,0:19:35.31,0:19:36.90,Q0,,0,0,0,,Let's just go.
+Dialogue: 1,0:19:36.90,0:19:37.81,Q0,,0,0,0,,Not yet.
+Dialogue: 1,0:19:39.73,0:19:40.81,Q0,,0,0,0,,I can't leave yet.
+Dialogue: 1,0:19:48.52,0:19:50.52,Q0,,0,0,0,,If you want to leave, go by yourself.
+Dialogue: 1,0:19:52.94,0:19:55.56,Q0,,0,0,0,,One more time. I want to go again.
+Dialogue: 1,0:19:55.56,0:19:58.65,Q0,,0,0,0,,But the contest was just one turn at bat for each of you.
+Dialogue: 1,0:19:58.98,0:20:01.19,Q0,,0,0,0,,It's better than practicing with just the two of you, isn't it?
+Dialogue: 1,0:20:03.48,0:20:06.94,Q0,,0,0,0,,In that case, if you lose, you'll join Satogahama.
+Dialogue: 1,0:20:06.94,0:20:09.19,Q0,,0,0,0,,Why should I?! You don't get to decide that!
+Dialogue: 1,0:20:09.19,0:20:10.27,Q0,,0,0,0,,What do you say, Senpai?
+Dialogue: 1,0:20:10.27,0:20:11.35,Q0,,0,0,0,,No way I'll agree to that!
+Dialogue: 1,0:20:11.35,0:20:13.23,Q0,,0,0,0,,Well, if she insists...
+Dialogue: 1,0:20:13.23,0:20:14.35,Q0,,0,0,0,,Shall we, then?
+Dialogue: 1,0:20:15.94,0:20:19.40,Q0,,0,0,0,,I'm not joining Sato High! I'll get a hit!
+Dialogue: 1,0:20:37.81,0:20:39.69,Q0,,0,0,0,,The day has finally come!
+Dialogue: 1,0:20:39.73,0:20:44.35,Q0,,0,0,0,,Our ultimate battery is here to knock on the\Ndoor of the Sato High girls' baseball team!
+Dialogue: 1,0:20:44.35,0:20:45.94,Q0,,0,0,0,,I can't wait.
+Dialogue: 1,0:20:46.40,0:20:50.81,Q0,,0,0,0,,Just you wait, senpai girls!\NI'm gonna take over as your ace!
+Dialogue: 1,0:20:50.81,0:20:53.19,Q0,,0,0,0,,Wait, the club building is that way.
+Dialogue: 1,0:20:54.48,0:20:55.77,Q0,,0,0,0,,Yuzu Takanashi.
+Dialogue: 1,0:20:56.31,0:20:58.35,Q0,,0,0,0,,Why do you want to join our baseball team?
+Dialogue: 1,0:20:58.35,0:21:02.40,Q0,,0,0,0,,I've been playing baseball since I was little,
+Dialogue: 1,0:21:02.40,0:21:04.94,Q0,,0,0,0,,but I thought I'd quit after middle school.
+Dialogue: 1,0:21:05.73,0:21:08.90,Q0,,0,0,0,,I felt like I couldn't keep it up forever just because I like it.
+Dialogue: 1,0:21:15.94,0:21:17.02,Q0,,0,0,0,,But...
+Dialogue: 1,0:21:17.90,0:21:20.44,Q0,,0,0,0,,Quitting even though I don't dislike it would be...
+Dialogue: 1,0:21:22.27,0:21:24.56,Q0,,0,0,0,,How should I put it?
+Dialogue: 1,0:21:28.40,0:21:32.65,Q0,,0,0,0,,Um, I thought if I played with this team, I could have fun.
+Dialogue: 1,0:21:33.52,0:21:38.40,Q0,,0,0,0,,I guess... I really do love baseball.
+Dialogue: 1,0:21:38.56,0:21:41.98,Q0,,0,0,0,,Uh... Sorry I'm being so vague here...
+Dialogue: 1,0:21:43.19,0:21:46.94,Q0,,0,0,0,,I think it's fine.\NWe have all kinds of people on our team.
+Dialogue: 1,0:21:47.06,0:21:49.94,Q0,,0,0,0,,Oh! You're gonna join our baseball team?
+Dialogue: 1,0:21:49.94,0:21:52.94,Q0,,0,0,0,,I know our captain will welcome you with open arms.
+Dialogue: 1,0:21:54.35,0:21:56.44,Q0,,0,0,0,,Well, come in, come in!
+Dialogue: 1,0:22:00.06,0:22:02.31,Q0,,0,0,0,,This new student wants to join the team!
+Dialogue: 1,0:22:02.31,0:22:03.77,Q0,,0,0,0,,Oh, are you joining, too?
+Dialogue: 1,0:22:05.15,0:22:06.10,Q0,,0,0,0,,Yes!
+Dialogue: 1,0:22:08.69,0:22:11.06,Q0,,0,0,0,,Is this the baseball club room?
+Dialogue: 1,0:22:11.06,0:22:13.19,Q0,,0,0,0,,You're new students, too?
+Dialogue: 1,0:22:13.19,0:22:15.15,Q0,,0,0,0,,Nice to meet you.
+Dialogue: 1,0:22:15.15,0:22:17.06,Q0,,0,0,0,,Please, come on in!
+Dialogue: 0,0:02:56.19,0:03:00.02,Q3,,0,0,0,,{\pos(396.8,403.2)}{\an7}The Story Continues
+Dialogue: 0,0:03:00.06,0:03:02.85,Q4,,0,0,0,,{\pos(102.4,57.6)}{\an7}Fujimachi Senior
+Dialogue: 0,0:03:00.06,0:03:02.85,Q4,,0,0,0,,{\pos(102.4,360)}{\an7}Hakudo Senior
+Dialogue: 0,0:04:52.90,0:04:56.23,Q5,,0,0,0,,{\pos(550.4,475.2)}{\an7}December
+Dialogue: 0,0:05:29.52,0:05:30.27,Q6,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:30.27,0:05:32.27,Q7,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:30.27,0:05:32.27,Q8,,0,0,0,,{\pos(588.8,216)}{\an7}Rabbit
+Dialogue: 0,0:05:32.27,0:05:36.60,Q6,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:36.60,0:05:38.60,Q7,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:36.60,0:05:38.60,Q8,,0,0,0,,{\pos(601.6,216)}{\an7}Dog
+Dialogue: 0,0:05:38.60,0:05:39.81,Q6,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:39.81,0:05:41.81,Q7,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:39.81,0:05:41.81,Q8,,0,0,0,,{\pos(588.8,216)}{\an7}Horse
+Dialogue: 0,0:05:41.81,0:05:45.77,Q6,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:45.77,0:05:47.44,Q7,,0,0,0,,{\pos(499.2,57.6)}{\an7}Last Pitch Speed
+Dialogue: 0,0:05:45.77,0:05:47.44,Q8,,0,0,0,,{\pos(576,216)}{\an7}Cheetah
+Dialogue: 0,0:05:47.48,0:05:49.90,Q9,,0,0,0,,{\pos(115.2,86.4)}{\an7}Champions Kaio High
+Dialogue: 0,0:05:47.48,0:05:49.90,Q9,,0,0,0,,{\pos(166.4,136.8)}{\an7}School Ball Field 2
+Dialogue: 0,0:05:47.48,0:05:49.90,Q9,,0,0,0,,{\pos(832,561.6)}{\an7}Girls' Baseball Team:
+Dialogue: 0,0:05:47.48,0:05:49.90,Q9,,0,0,0,,{\pos(844.8,612)}{\an7}National Tournament
+Dialogue: 0,0:08:05.94,0:08:26.48,Q10,,0,0,0,,{\pos(742.4,57.6)}{\an7}Future Plans Questionnaire
+Dialogue: 0,0:08:05.94,0:08:26.48,Q10,,0,0,0,,{\pos(768,129.6)}{\an7}Year
+Dialogue: 0,0:08:05.94,0:08:26.48,Q10,,0,0,0,,{\pos(320,180)}{\an7}Circle One of the below                                           Class
+Dialogue: 0,0:08:05.94,0:08:26.48,Q10,,0,0,0,,{\pos(166.4,230.4)}{\an7}First Choice                                       School or business name                     Name
+Dialogue: 0,0:08:05.94,0:08:26.48,Q10,,0,0,0,,{\pos(115.2,295.2)}{\an7}Second Choice                                                                                        Department or job type
+Dialogue: 0,0:08:05.94,0:08:26.48,Q10,,0,0,0,,{\pos(102.4,388.8)}{\an7}Third Choice
+Dialogue: 0,0:08:36.60,0:08:38.52,Q11,,0,0,0,,{\pos(448,468)}{\an7}The All-Stars of
+Dialogue: 0,0:08:36.60,0:08:38.52,Q11,,0,0,0,,{\pos(332.8,518.4)}{\an7}Professional Women's Baseball
+Dialogue: 0,0:08:43.94,0:08:45.85,Q12,,0,0,0,,{\pos(435.2,223.2)}{\an7}West High Club Introductions
+Dialogue: 0,0:08:43.94,0:08:45.85,Q13,,0,0,0,,{\pos(332.8,396)}{\an7}Hardball Baseball Club
+Dialogue: 0,0:08:43.94,0:08:45.85,Q14,,0,0,0,,{\pos(678.4,468)}{\an7}*Shooting for Koshien!*
+Dialogue: 0,0:08:48.44,0:08:50.31,Q9,,0,0,0,,{\pos(537.6,338.4)}{\an7}girls baseball
+Dialogue: 0,0:08:50.31,0:08:52.19,Q9,,0,0,0,,{\pos(422.4,338.4)}{\an7}Girls' Baseball high school
+Dialogue: 0,0:08:52.19,0:08:52.85,Q9,,0,0,0,,{\pos(422.4,338.4)}{\an7}Girls' Baseball High School
+Dialogue: 0,0:08:58.85,0:08:59.44,Q9,,0,0,0,,{\pos(268.8,237.6)}{\an7}Satogahama High School Girls' Baseball Team
+Dialogue: 0,0:09:20.27,0:09:22.23,Q15,,0,0,0,,{\pos(102.4,57.6)}{\an7}Satogahama High School Girls' Baseball
+Dialogue: 0,0:09:20.27,0:09:22.23,Q16,,0,0,0,,{\pos(448,216)}{\an7}Even the Newbies
+Dialogue: 0,0:09:20.27,0:09:22.23,Q16,,0,0,0,,{\pos(448,266.4)}{\an7}Keep Improving!!
+Dialogue: 0,0:09:20.27,0:09:22.23,Q16,,0,0,0,,{\pos(832,324)}{\an7}Club Report
+Dialogue: 0,0:09:20.27,0:09:22.23,Q16,,0,0,0,,{\pos(396.8,547.2)}{\an7}Schedule
+Dialogue: 0,0:09:38.77,0:09:41.10,Q19,,0,0,0,,{\pos(358.4,489.6)}{\an7}Q. Do you have baseball experience?
+Dialogue: 0,0:09:46.73,0:09:50.40,Q20,,0,0,0,,{\pos(294.4,489.6)}{\an7}Q. Isn't it difficult to play with no experience?
+Dialogue: 0,0:10:06.60,0:10:07.52,Q21,,0,0,0,,{\pos(422.4,237.6)}{\an7}Satogahama high scho
+Dialogue: 0,0:10:07.52,0:10:09.15,Q21,,0,0,0,,{\pos(268.8,237.6)}{\an7}Satogahama High School girls baseball
+Dialogue: 0,0:10:09.15,0:10:10.02,Q21,,0,0,0,,{\pos(256,237.6)}{\an7}Satogahama High School Girls' Baseball
+Dialogue: 0,0:10:18.52,0:10:21.69,Q10,,0,0,0,,{\pos(102.4,64.8)}{\an7}Satogahama
+Dialogue: 0,0:10:18.52,0:10:21.69,Q10,,0,0,0,,{\pos(153.6,115.2)}{\an7}Seishiro
+Dialogue: 0,0:11:08.02,0:11:10.81,Q22,,0,0,0,,{\pos(960,144)}{\an7}Satogahama
+Dialogue: 0,0:11:08.02,0:11:10.81,Q22,,0,0,0,,{\pos(1024,194.4)}{\an7}High
+Dialogue: 0,0:11:08.02,0:11:10.81,Q22,,0,0,0,,{\pos(1024,244.8)}{\an7}School
+Dialogue: 0,0:20:35.31,0:20:36.56,Q22,,0,0,0,,{\pos(960,144)}{\an7}Satogahama
+Dialogue: 0,0:20:35.31,0:20:36.56,Q22,,0,0,0,,{\pos(1024,194.4)}{\an7}High
+Dialogue: 0,0:20:35.31,0:20:36.56,Q22,,0,0,0,,{\pos(1024,244.8)}{\an7}School
+Dialogue: 0,0:20:36.56,0:20:39.69,Q23,,0,0,0,,{\pos(960,151.2)}{\an7}Satogahama
+Dialogue: 0,0:20:36.56,0:20:39.69,Q23,,0,0,0,,{\pos(1024,201.6)}{\an7}High
+Dialogue: 0,0:20:36.56,0:20:39.69,Q23,,0,0,0,,{\pos(1024,252)}{\an7}School
+Dialogue: 0,0:20:36.56,0:20:39.69,Q24,,0,0,0,,{\pos(601.6,432)}{\an7}April
+Dialogue: 0,0:20:55.90,0:21:05.31,Q25,,0,0,0,,{\pos(243.2,108)}{\an7}Welcome!!
+Dialogue: 0,0:20:55.90,0:21:05.31,Q25,,0,0,0,,{\pos(166.4,158.4)}{\an7}To the Sato High
+Dialogue: 0,0:20:55.90,0:21:05.31,Q25,,0,0,0,,{\pos(192,208.8)}{\an7}Girls'Baseball
+Dialogue: 0,0:20:55.90,0:21:05.31,Q25,,0,0,0,,{\pos(358.4,259.2)}{\an7}Team!!
+

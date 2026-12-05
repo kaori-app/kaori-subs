@@ -1,0 +1,82 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+
+ScriptType: v4.00+
+ScaledBorderAndShadow: yes
+Collisions: Normal
+PlayResX: 192
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,30,100,0,0,1,2,2,2,0003,0003,0010,1
+Style: Yami_Main,Trebuchet MS,20,&H00BEDCF0,&H000000FF,&H00141E32,&H00141E32,0,0,0,0,70,100,0,0,1,1,1,2,0003,0003,0018,1
+Style: Yami_Italics,Trebuchet MS,20,&H00BEDCF0,&H000000FF,&H00141E32,&H00141E32,0,-1,0,0,70,100,0,0,1,1,1,2,0003,0003,0018,1
+Style: Yami_Show_Title,Times New Roman,30,&H00263859,&H000000FF,&H00000000,&H00000000,-1,0,0,0,50,100,0,0,1,0,0,8,0003,0003,0030,1
+Style: Yami_Ep_Title,Times New Roman,16,&H00202B3D,&H000000FF,&H00000000,&H00000000,0,0,0,0,50,100,0,0,1,0,0,8,0003,0003,0090,1
+Style: Yami_Flashback,Trebuchet MS,24,&H00C7D9E6,&H000000FF,&H00475473,&H00475473,0,0,0,0,30,100,0,0,1,2,1,2,0003,0003,0018,1
+Style: Yami_Flashback_Italics,Trebuchet MS,24,&H00C7D9E6,&H000000FF,&H00475473,&H00475473,0,-1,0,0,30,100,0,0,1,2,1,2,0003,0003,0018,1
+Style: Yami_Live_Show_Title,Times New Roman,50,&H00919CB7,&H000000FF,&H00000000,&H00000000,-1,0,0,0,30,100,0,0,1,0,0,8,0003,0003,0060,1
+Style: Yami_Live_Seg_Title,Times New Roman,22,&H00ABCBE5,&H000000FF,&H00000000,&H00000000,-1,0,0,0,30,100,0,0,1,0,0,8,0003,0003,0090,1
+Style: sign_10995_49_The_End,Times New Roman,30,&H00ABCBE5,&H000000FF,&H00000000,&H00000000,-1,0,0,0,30,100,0,0,1,0,0,8,0077,0077,0090,1
+Style: sign_34259_229_Next_Episode_Pre,Times New Roman,16,&H009FA4C4,&H000000FF,&H0004061D,&H00000000,-1,0,0,0,30,100,0,0,1,1,0,8,0010,0134,0020,1
+Style: Preview_Titles,Times New Roman,40,&H009EC0D6,&H000000FF,&HDC000000,&H00141E32,-1,0,0,0,30,100,0,0,1,1,0,1,0114,0007,0100,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.45,0:00:15.55,Yami_Show_Title,,0000,0000,0000,,{\fad(5326,557)\c&H192D47&\pos(96,40)}Yamishibai
+Dialogue: 0,0:00:04.92,0:00:08.08,Yami_Main,Intro,0000,0000,0000,,Step right up and \Nhave a look...
+Dialogue: 1,0:00:08.08,0:00:12.56,Yami_Main,Intro,0000,0000,0000,,It's time for Yamishibai.
+Dialogue: 0,0:00:10.38,0:00:15.55,Yami_Ep_Title,Eptitle sign,0000,0000,0000,,{\fad(317,557)\pos(96,300)}The Old Well
+Dialogue: 1,0:00:15.39,0:00:19.07,Yami_Main,Narr,0000,0000,0000,,This is the story of a \Ncertain college student
+Dialogue: 1,0:00:19.07,0:00:21.14,Yami_Main,Narr,0000,0000,0000,,who went camping...
+Dialogue: 0,0:00:24.61,0:00:26.85,Yami_Main,Misaka,0000,0000,0000,,Hey! Is anyone there?
+Dialogue: 0,0:00:30.26,0:00:33.25,Yami_Main,Misaka,0000,0000,0000,,I'm down here! Help!
+Dialogue: 0,0:00:39.22,0:00:40.59,Yami_Italics,Misaka,0000,0000,0000,,How?
+Dialogue: 0,0:00:40.59,0:00:43.65,Yami_Italics,Misaka,0000,0000,0000,,How did I fall into some old \Nwell as soon as we got here?
+Dialogue: 0,0:00:49.07,0:00:52.05,Yami_Italics,Misaka,0000,0000,0000,,They haven't even \Nnoticed I'm gone.
+Dialogue: 0,0:00:52.05,0:00:53.32,Yami_Italics,Misaka,0000,0000,0000,,That makes sense, though.
+Dialogue: 0,0:00:53.32,0:00:55.65,Yami_Italics,Misaka,0000,0000,0000,,I do tend to fade into \Nthe background...
+Dialogue: 0,0:00:55.65,0:00:57.85,Yami_Italics,Misaka,0000,0000,0000,,I bet Nishiwaki-kun \Nhasn't noticed, either.
+Dialogue: 0,0:00:57.85,0:01:01.26,Yami_Italics,Misaka,0000,0000,0000,,I bet no one cares \Nthat I'm gone...
+Dialogue: 0,0:01:03.25,0:01:05.06,Yami_Main,Misaka,0000,0000,0000,,What was that sound?
+Dialogue: 0,0:01:08.69,0:01:11.97,Yami_Main,Misaka,0000,0000,0000,,No! I don't want to die by \Nmyself in a place like this!
+Dialogue: 0,0:01:11.97,0:01:12.68,Yami_Main,Misaka,0000,0000,0000,,I can't!
+Dialogue: 0,0:01:12.68,0:01:15.43,Yami_Main,Misaka,0000,0000,0000,,This can't be happening! \NSomebody help!
+Dialogue: 0,0:01:15.43,0:01:17.79,Yami_Main,Misaka,0000,0000,0000,,Anyone, please! Please!
+Dialogue: 0,0:01:17.79,0:01:19.27,Yami_Main,Nishiwaki,0000,0000,0000,,Is someone down there?
+Dialogue: 0,0:01:20.69,0:01:22.07,Yami_Main,Misaka,0000,0000,0000,,Nishiwaki-kun?!
+Dialogue: 0,0:01:22.45,0:01:25.40,Yami_Main,Nishiwaki,0000,0000,0000,,Misaka? Are you okay? \NAre you injured?
+Dialogue: 0,0:01:26.07,0:01:27.51,Yami_Main,Misaka,0000,0000,0000,,I'm okay!
+Dialogue: 0,0:01:27.97,0:01:30.50,Yami_Main,Nishiwaki,0000,0000,0000,,All right, I'm gonna toss \Na rope down there!
+Dialogue: 0,0:01:30.50,0:01:34.03,Yami_Italics,Misaka,0000,0000,0000,,Nishiwaki-kun came to \Nsave me, after all!
+Dialogue: 0,0:01:42.21,0:01:43.01,Yami_Main,Misaka,0000,0000,0000,,No—
+Dialogue: 0,0:01:43.01,0:01:44.10,Yami_Main,Nishiwaki,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:01:44.10,0:01:47.30,Yami_Main,Misaka,0000,0000,0000,,W-Water! The well has \Nstarted to fill up!
+Dialogue: 0,0:01:47.30,0:01:49.19,Yami_Main,Nishiwaki,0000,0000,0000,,Stay calm! It's all right!
+Dialogue: 0,0:01:49.57,0:01:52.02,Yami_Main,Misaka,0000,0000,0000,,B-But the water is \Nalready rising!
+Dialogue: 0,0:01:54.12,0:01:57.53,Yami_Main,Nishiwaki,0000,0000,0000,,Sorry, I don't think the rope \NI have is long enough!
+Dialogue: 0,0:01:58.63,0:02:00.95,Yami_Main,Nishiwaki,0000,0000,0000,,I'll get another from \Nthe car. Hang in there!
+Dialogue: 0,0:02:02.37,0:02:05.06,Yami_Main,Misaka,0000,0000,0000,,Wait! Don't leave me alone!
+Dialogue: 0,0:02:06.98,0:02:08.61,Yami_Main,Misaka,0000,0000,0000,,Wh-What now?!
+Dialogue: 0,0:02:08.61,0:02:10.69,Yami_Main,Misaka,0000,0000,0000,,The water just keeps \Ngetting higher!
+Dialogue: 0,0:02:13.32,0:02:15.01,Yami_Main,Misaka,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:02:15.01,0:02:16.97,Yami_Main,Misaka,0000,0000,0000,,It's like there's something \Nelse in the well...
+Dialogue: 0,0:02:27.66,0:02:28.79,Yami_Main,Misaka,0000,0000,0000,,There's someone here!
+Dialogue: 0,0:02:28.79,0:02:30.69,Yami_Main,Misaka,0000,0000,0000,,There's someone else \Nin the well!
+Dialogue: 0,0:02:30.69,0:02:33.17,Yami_Main,Misaka,0000,0000,0000,,Nishiwaki-kun! \NNishiwaki-kun?!
+Dialogue: 0,0:02:39.20,0:02:40.30,Yami_Main,Misaka,0000,0000,0000,,Help me!
+Dialogue: 0,0:02:48.44,0:02:49.87,Yami_Main,Misaka,0000,0000,0000,,No!
+Dialogue: 0,0:02:59.26,0:03:01.16,Yami_Italics,Misaka,0000,0000,0000,,No! Stay away!
+Dialogue: 0,0:03:05.42,0:03:07.81,Yami_Italics,Misaka,0000,0000,0000,,I can get out! \NJust a little farther!
+Dialogue: 0,0:03:14.58,0:03:15.57,Yami_Italics,Misaka,0000,0000,0000,,No!
+Dialogue: 0,0:03:24.67,0:03:26.70,Yami_Italics,Misaka,0000,0000,0000,,How am I still \Ninside the well?!
+Dialogue: 0,0:03:30.99,0:03:32.09,Yami_Italics,Misaka,0000,0000,0000,,Was that me?
+Dialogue: 0,0:03:34.63,0:03:36.61,Yami_Main,Misaka,0000,0000,0000,,No... This can't...
+Dialogue: 0,0:03:44.53,0:03:48.37,Yami_Italics,Misaka,0000,0000,0000,,Wait! Don't go! \NI'll be trapped!
+Dialogue: 0,0:03:48.37,0:03:51.18,Yami_Italics,Misaka,0000,0000,0000,,I'll be trapped in here \Nfor the rest of my life!
+Dialogue: 0,0:03:54.23,0:03:58.32,Yami_Show_Title,,0000,0000,0000,,{\fad(232,897)\c&H192D47&\pos(96,40)}Yamishibai
+Dialogue: 0,0:03:55.00,0:03:57.11,Yami_Main,Narr,0000,0000,0000,,The end.
+
