@@ -1,0 +1,1419 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:42.18,0:00:43.81,Default,,0,0,0,,Release clasp Formation!
+Dialogue: 0,0:00:55.56,0:00:56.77,Default,,0,0,0,,Found you!
+Dialogue: 0,0:01:04.10,0:01:05.31,Default,,0,0,0,,Take this!
+Dialogue: 0,0:01:09.35,0:01:10.39,Default,,0,0,0,,You penetrated the core!
+Dialogue: 0,0:01:10.60,0:01:12.72,Default,,0,0,0,,Gauna disintegrated!
+Dialogue: 0,0:01:24.43,0:01:25.97,Default,,0,0,0,," Predicted core Location "
+Dialogue: 0,0:01:35.85,0:01:38.89,Default,,0,0,0,,Eight down. Nine. Ten.
+Dialogue: 0,0:01:39.10,0:01:42.43,Default,,0,0,0,,You're not out here just\Nto rack up kills, Hamagata!
+Dialogue: 0,0:01:53.02,0:01:55.56,Default,,0,0,0,,--Ha shine!\N--I'm fine. I can dodge it.
+Dialogue: 0,0:02:08.77,0:02:10.89,Default,,0,0,0,,You guys in the front shouldn't\Ntry to do it all by yourselves.
+Dialogue: 0,0:02:11.10,0:02:12.52,Default,,0,0,0,,We're behind you. Remember that.
+Dialogue: 0,0:02:12.72,0:02:16.06,Default,,0,0,0,,Right! Thank you, Tanikaze-{\i1}san.{\i0}
+Dialogue: 0,0:02:18.18,0:02:18.85,Default,,0,0,0,,"Virtual Garde Training System "
+Dialogue: 0,0:02:18.85,0:02:19.85,Default,,0,0,0,,"Virtual Garde Training System "\N"Virtual Training Complete "
+Dialogue: 0,0:02:19.85,0:02:20.31,Default,,0,0,0,,"Virtual Garde Training System " "Virtual\NTraining Complete " You destroyed the Gauna Pod.
+Dialogue: 0,0:02:20.31,0:02:21.68,Default,,0,0,0,,You destroyed the Gauna Pod.
+Dialogue: 0,0:02:21.68,0:02:22.85,Default,,0,0,0,,"Training Rank #1 Kairi Hamagata\N" You destroyed the Gauna Pod.
+Dialogue: 0,0:02:22.85,0:02:23.06,Default,,0,0,0,,"Training Rank\N#1 Kairi Hamagata "
+Dialogue: 0,0:02:23.06,0:02:24.89,Default,,0,0,0,,"Training Rank #1 Kairi Hamagata\N" The mission is a success.
+Dialogue: 0,0:02:24.89,0:02:25.10,Default,,0,0,0,,"Training Rank\N#1 Kairi Hamagata "
+Dialogue: 0,0:02:25.10,0:02:26.18,Default,,0,0,0,,"Training Rank #1 Kairi\NHamagata " Okay, everybody out!
+Dialogue: 0,0:02:26.18,0:02:27.72,Default,,0,0,0,,Okay, everybody out!
+Dialogue: 0,0:02:51.18,0:02:55.22,Default,,0,0,0,,Your mission completion\Ntime was 29 minutes.
+Dialogue: 0,0:02:55.43,0:02:57.18,Default,,0,0,0,,A new record!
+Dialogue: 0,0:02:57.39,0:02:58.64,Default,,0,0,0,,Instructor Tsuruuchi!
+Dialogue: 0,0:02:58.85,0:03:02.97,Default,,0,0,0,,With the results I got today, I could\Ntake down a Gauna twice that size!
+Dialogue: 0,0:03:03.18,0:03:06.56,Default,,0,0,0,,Hamagata, you're a good pilot,
+Dialogue: 0,0:03:06.77,0:03:09.68,Default,,0,0,0,,so you need to fix\Nthat cockiness of yours.
+Dialogue: 0,0:03:30.06,0:03:31.72,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,0:03:35.64,0:03:38.14,Default,,0,0,0,,Good work, Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,0:03:38.35,0:03:39.43,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,0:03:39.64,0:03:43.39,Default,,0,0,0,,I thought you might be hungry,\Nso I made you this.
+Dialogue: 0,0:03:48.97,0:03:50.56,Default,,0,0,0,,Thank you, Tsumugi!
+Dialogue: 0,0:03:54.22,0:03:55.68,Default,,0,0,0,,It's so good!
+Dialogue: 0,0:04:03.89,0:04:08.72,Default,,0,0,0,," Knights of Sidonia:\NLove Woven in the Stars"
+Dialogue: 0,0:04:14.77,0:04:21.72,Default,,0,0,0,,{\i1}Sidonia{\i0} has now spent ten years\Nin the Planet Nine region.
+Dialogue: 0,0:04:21.93,0:04:27.43,Default,,0,0,0,,I'm sure some of you wish this\Npeace would continue forever.
+Dialogue: 0,0:04:27.64,0:04:33.22,Default,,0,0,0,,But I want you to remember\Nthe reason why we came.
+Dialogue: 0,0:04:33.43,0:04:36.14,Default,,0,0,0,,To colonize Planet Seven.
+Dialogue: 0,0:04:36.35,0:04:39.18,Default,,0,0,0,,That is our great task as humanity's\NSeed Ship. Our common dream.
+Dialogue: 0,0:04:39.18,0:04:42.64,Default,,0,0,0,,"To Seven, the Land of Safety and Peace " That is our\Ngreat task as humanity's Seed Ship. Our common dream.
+Dialogue: 0,0:04:42.64,0:04:42.81,Default,,0,0,0,,That is our great task as humanity's\NSeed Ship. Our common dream.
+Dialogue: 0,0:04:43.02,0:04:47.56,Default,,0,0,0,,But the Large Gauna Cluster\Nis blocking our path.
+Dialogue: 0,0:04:47.77,0:04:52.89,Default,,0,0,0,,We've spent a decade\Nplanning a way to destroy it.
+Dialogue: 0,0:04:53.10,0:04:57.14,Default,,0,0,0,,And now, we're ready.
+Dialogue: 0,0:04:57.35,0:04:59.14,Default,,0,0,0,,The time is now!
+Dialogue: 0,0:04:59.35,0:05:04.14,Default,,0,0,0,,{\i1}Sidonia{\i0} will now begin its war\Nagainst the Large Gauna Cluster!
+Dialogue: 0,0:05:08.31,0:05:10.81,Default,,0,0,0,,Given the distance to the\NLarge Gauna Cluster,
+Dialogue: 0,0:05:11.02,0:05:15.31,Default,,0,0,0,,we believe it will take a\Nyear for the war to end.
+Dialogue: 0,0:05:15.52,0:05:18.43,Default,,0,0,0,,Our plan is already in place!
+Dialogue: 0,0:05:18.64,0:05:21.27,Default,,0,0,0,,Now is the time to win\Nthe war against the Gauna,
+Dialogue: 0,0:05:21.47,0:05:24.18,Default,,0,0,0,,and realize humanity's great dream!
+Dialogue: 0,0:05:24.39,0:05:29.14,Default,,0,0,0,,I expect all of you to go above and\Nbeyond in fulfilling your duty.
+Dialogue: 0,0:05:40.97,0:05:42.39,Default,,0,0,0,,Want to go over there?
+Dialogue: 0,0:05:45.31,0:05:46.77,Default,,0,0,0,,Hey there.
+Dialogue: 0,0:05:46.97,0:05:49.77,Default,,0,0,0,,Tsumugi, are you ready?
+Dialogue: 0,0:05:49.97,0:05:51.47,Default,,0,0,0,,Hooray!
+Dialogue: 0,0:05:55.97,0:05:58.81,Default,,0,0,0,,Tsumugi came up with the\Nidea and made it herself.
+Dialogue: 0,0:06:04.64,0:06:05.47,Default,,0,0,0,,It's perfect.
+Dialogue: 0,0:06:05.68,0:06:08.10,Default,,0,0,0,,Really? I'm so happy!
+Dialogue: 0,0:06:26.72,0:06:28.68,Default,,0,0,0,,It's beautiful!
+Dialogue: 0,0:06:28.89,0:06:32.64,Default,,0,0,0,,Did you use to have\Nfestivals like this every year?
+Dialogue: 0,0:06:32.85,0:06:34.31,Default,,0,0,0,,That's right.
+Dialogue: 0,0:06:34.52,0:06:38.14,Default,,0,0,0,,But then the war with the Gauna began,
+Dialogue: 0,0:06:38.35,0:06:41.27,Default,,0,0,0,,and we had bigger problems.
+Dialogue: 0,0:06:41.47,0:06:45.81,Default,,0,0,0,,We haven't had one since\Nthe year we met Na gate.
+Dialogue: 0,0:06:46.02,0:06:47.27,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:06:50.52,0:06:52.93,Default,,0,0,0,,I think it was really nice\Nof the captain to let us
+Dialogue: 0,0:06:53.14,0:06:55.39,Default,,0,0,0,,bring back the Gravity Festival.
+Dialogue: 0,0:06:57.89,0:07:01.81,Default,,0,0,0,,Look at this, Tanikaze-{\i1}san!{\i0} This is me!
+Dialogue: 0,0:07:03.35,0:07:04.72,Default,,0,0,0,,It's cute!
+Dialogue: 0,0:07:09.39,0:07:12.14,Default,,0,0,0,,Hello there, Tanikaze-{\i1}kun.{\i0}
+Dialogue: 0,0:07:12.35,0:07:14.52,Default,,0,0,0,,H-Hoshijiro?
+Dialogue: 0,0:07:18.52,0:07:20.43,Default,,0,0,0,,Hey, Tanikaze.
+Dialogue: 0,0:07:20.64,0:07:22.77,Default,,0,0,0,,En? Ren? And--
+Dialogue: 0,0:07:22.97,0:07:26.64,Default,,0,0,0,,Let me introduce you to our new sisters.
+Dialogue: 0,0:07:26.85,0:07:27.97,Default,,0,0,0,,They're so tiny.
+Dialogue: 0,0:07:28.18,0:07:29.22,Default,,0,0,0,,And young!
+Dialogue: 0,0:07:29.43,0:07:33.47,Default,,0,0,0,,They were rolled out\Na year early this time,
+Dialogue: 0,0:07:33.68,0:07:35.77,Default,,0,0,0,,but the progress we've made\Nwith compressed education
+Dialogue: 0,0:07:35.97,0:07:38.81,Default,,0,0,0,,means they make fine pilots.
+Dialogue: 0,0:07:39.02,0:07:40.27,Default,,0,0,0,,Hello, everyone.
+Dialogue: 0,0:07:40.47,0:07:42.06,Default,,0,0,0,,I'm Ryo Honoka.
+Dialogue: 0,0:07:42.27,0:07:43.56,Default,,0,0,0,,I'll introduce you.
+Dialogue: 0,0:07:43.77,0:07:48.18,Default,,0,0,0,,From the right, Nen Honoka, Raku, Kan,
+Dialogue: 0,0:07:48.39,0:07:51.81,Default,,0,0,0,,Shoku, Sui, Kei,
+Dialogue: 0,0:07:52.02,0:07:56.02,Default,,0,0,0,,Baku, Sen, Kun, To.
+Dialogue: 0,0:07:56.22,0:07:57.18,Default,,0,0,0,,And...
+Dialogue: 0,0:07:57.39,0:08:02.39,Default,,0,0,0,,Nen, Raku, Kan, Shoku...
+Dialogue: 0,0:08:02.60,0:08:06.14,Default,,0,0,0,,It's no good. I can't remember them all.
+Dialogue: 0,0:08:06.35,0:08:08.22,Default,,0,0,0,,Well, give it time.
+Dialogue: 0,0:08:11.35,0:08:12.72,Default,,0,0,0,,It's Tsumugi-{\i1}chan!{\i0}
+Dialogue: 0,0:08:15.35,0:08:16.89,Default,,0,0,0,,Tsumugi-{\i1}chan,{\i0} Clasp with me!
+Dialogue: 0,0:08:17.10,0:08:18.39,Default,,0,0,0,,Okay!
+Dialogue: 0,0:08:27.47,0:08:29.31,Default,,0,0,0,,It's Tsumugi-{\i1}chan!{\i0}
+Dialogue: 0,0:08:30.56,0:08:32.14,Default,,0,0,0,,Izana-{\i1}san,{\i0} look!
+Dialogue: 0,0:08:32.14,0:08:32.35,Default,,0,0,0,," 513th Final Round "
+Dialogue: 0,0:08:32.35,0:08:34.06,Default,,0,0,0,," 513th Final Round "\NOh, it's the Gravity Cup.
+Dialogue: 0,0:08:34.06,0:08:34.27,Default,,0,0,0,," 513th Final Round "
+Dialogue: 0,0:08:34.27,0:08:36.02,Default,,0,0,0,," 513th Final Round " Tsuruuchi-{\i1}san{\i0}\Nmade it all the way to the finals!
+Dialogue: 0,0:08:36.02,0:08:37.39,Default,,0,0,0,,Tsuruuchi-{\i1}san{\i0} made it\Nall the way to the finals!
+Dialogue: 0,0:08:37.60,0:08:39.35,Default,,0,0,0,,Wow, Tsuruuchi-{\i1}san!{\i0}
+Dialogue: 0,0:08:39.56,0:08:42.31,Default,,0,0,0,,This year's your chance to win, Tsuruuchi.
+Dialogue: 0,0:08:42.52,0:08:44.47,Default,,0,0,0,,He always loses at the last minute.
+Dialogue: 0,0:08:44.68,0:08:46.10,Default,,0,0,0,,Don't say that!
+Dialogue: 0,0:08:46.31,0:08:49.56,Default,,0,0,0,,I'm not who I used to be!
+Dialogue: 0,0:08:51.10,0:08:52.52,Default,,0,0,0,,Right, Samari?
+Dialogue: 0,0:08:52.72,0:08:57.52,Default,,0,0,0,,If I win, this time you have to\Nphotosynthesize with {\i1}me...{\i0}
+Dialogue: 0,0:09:03.77,0:09:05.64,Default,,0,0,0,,What?
+Dialogue: 0,0:09:05.85,0:09:07.10,Default,,0,0,0,,Down!
+Dialogue: 0,0:09:07.31,0:09:09.18,Default,,0,0,0,,Photosynthesis...
+Dialogue: 0,0:09:10.43,0:09:11.27,Default,,0,0,0,,That's game!
+Dialogue: 0,0:09:11.47,0:09:14.64,Default,,0,0,0,,The winner is Toutarou Yamano, the new kid!
+Dialogue: 0,0:09:14.85,0:09:20.14,Default,,0,0,0,,Tsuruuchi is denied the victory\Nby a young entrant once more!
+Dialogue: 0,0:09:23.22,0:09:23.68,Default,,0,0,0,," 513th Gravity Cup\NToutarou Yamano "
+Dialogue: 0,0:09:23.68,0:09:25.02,Default,,0,0,0,," 513th Gravity Cup\NToutarou Yamano " Huh?
+Dialogue: 0,0:09:25.02,0:09:26.06,Default,,0,0,0,," 513th Gravity Cup\NToutarou Yamano "
+Dialogue: 0,0:09:28.02,0:09:30.31,Default,,0,0,0,,The new kids seem to be having fun.
+Dialogue: 0,0:09:30.52,0:09:31.93,Default,,0,0,0,,Right?
+Dialogue: 0,0:09:34.52,0:09:35.81,Default,,0,0,0,,Hey!
+Dialogue: 0,0:09:36.02,0:09:37.68,Default,,0,0,0,,You're such a kid...
+Dialogue: 0,0:09:37.89,0:09:39.22,Default,,0,0,0,,That hurt!
+Dialogue: 0,0:09:42.52,0:09:43.77,Default,,0,0,0,,Tsumugi?
+Dialogue: 0,0:09:48.27,0:09:49.52,Default,,0,0,0,,We will now begin
+Dialogue: 0,0:09:49.68,0:09:49.72,Default,,0,0,0,," Planet Ten "
+Dialogue: 0,0:09:49.72,0:09:50.52,Default,,0,0,0,," Planet Ten " the operations phase of our\Nplan to destroy the Large Gauna Cluster!
+Dialogue: 0,0:09:50.52,0:09:51.14,Default,,0,0,0,," Planet Pour" the operations phase of our\Nplan to destroy the Large Gauna Cluster!
+Dialogue: 0,0:09:51.14,0:09:52.93,Default,,0,0,0,," Planet Six" the operations phase of our\Nplan to destroy the Large Gauna Cluster!
+Dialogue: 0,0:09:52.93,0:09:53.06,Default,,0,0,0,,The operations phase of our plan to\Ndestroy the Large Gauna Cluster!
+Dialogue: 0,0:09:56.02,0:09:59.77,Default,,0,0,0,,{\i1}Sidonia{\i0} entered the region around\NPlanet Nine, remaining in a position
+Dialogue: 0,0:09:59.97,0:10:02.72,Default,,0,0,0,,on the exact opposite side of the star\NLem from the Large Gauna Cluster.
+Dialogue: 0,0:10:02.93,0:10:08.64,Default,,0,0,0,,We've been in a stalemate. They can't\Neasily reach us, but we can't reach them.
+Dialogue: 0,0:10:08.85,0:10:14.31,Default,,0,0,0,,But Toha Heavy industries has developed\Na weapon that will change that forever!
+Dialogue: 0,0:10:14.52,0:10:15.72,Default,,0,0,0,,Director Sasaki!
+Dialogue: 0,0:10:15.93,0:10:18.97,Default,,0,0,0,,The Graviton Radiation Emitter.
+Dialogue: 0,0:10:20.47,0:10:23.77,Default,,0,0,0,,The Graviton Radiation... what?
+Dialogue: 0,0:10:23.97,0:10:27.02,Default,,0,0,0,,The one capable of piercing\Neven superstructures?
+Dialogue: 0,0:10:27.22,0:10:29.89,Default,,0,0,0,,I thought its existence\Nwas entirely theoretical.
+Dialogue: 0,0:10:30.10,0:10:33.81,Default,,0,0,0,,We built it using the data\Nleft behind by the scientist Ochiai.
+Dialogue: 0,0:10:35.14,0:10:37.52,Default,,0,0,0,,The scientist... Ochiai?
+Dialogue: 0,0:10:37.72,0:10:44.35,Default,,0,0,0,,But... we managed to get the thing built,\Nthough there are still problems.
+Dialogue: 0,0:10:44.56,0:10:46.72,Default,,0,0,0,,Particularly the energy it consumes.
+Dialogue: 0,0:10:46.93,0:10:52.77,Default,,0,0,0,,So to fire one shot, you {\i1}need...{\i0}\Nlemme count the zeroes on that number...
+Dialogue: 0,0:10:54.02,0:10:54.97,Default,,0,0,0,,You're kidding!
+Dialogue: 0,0:10:55.18,0:10:59.18,Default,,0,0,0,,This is the limit of our\Ncurrent technology.
+Dialogue: 0,0:10:59.39,0:11:03.10,Default,,0,0,0,,But where are we supposed\Nto get this much energy?
+Dialogue: 0,0:11:03.31,0:11:06.22,Default,,0,0,0,,We use the energy of the star Lem.
+Dialogue: 0,0:11:06.43,0:11:10.89,Default,,0,0,0,,We'll place the Stellar Energy\NCollectors near Lem.
+Dialogue: 0,0:11:11.10,0:11:13.18,Default,,0,0,0,,It will take about a year to fill them.
+Dialogue: 0,0:11:13.39,0:11:15.10,Default,,0,0,0,,Wow...
+Dialogue: 0,0:11:15.31,0:11:17.56,Default,,0,0,0,,We can shoot it as many times as we want!
+Dialogue: 0,0:11:17.77,0:11:20.27,Default,,0,0,0,,Is there a risk the Gauna will find it?
+Dialogue: 0,0:11:20.47,0:11:23.52,Default,,0,0,0,,The system uses no Heigus particles.
+Dialogue: 0,0:11:23.72,0:11:27.56,Default,,0,0,0,,That's right. Gauna respond\Nto Heigus particles and Kabi.
+Dialogue: 0,0:11:29.10,0:11:31.93,Default,,0,0,0,,So it's invisible to them?
+Dialogue: 0,0:11:32.14,0:11:33.47,Default,,0,0,0,,But due to its simple construction,\Nall it can do is gather energy.
+Dialogue: 0,0:11:33.47,0:11:36.56,Default,,0,0,0,," Planet Five " But due to its simple\Nconstruction, all it can do is gather energy.
+Dialogue: 0,0:11:36.56,0:11:37.64,Default,,0,0,0,,But due to its simple construction,\Nall it can do is gather energy.
+Dialogue: 0,0:11:37.64,0:11:37.85,Default,,0,0,0,," Collector Sphere 2 "
+Dialogue: 0,0:11:37.85,0:11:38.72,Default,,0,0,0,," Collector Sphere 2 " We'll need a separate\Nsystem to actually send the energy to the emitters.
+Dialogue: 0,0:11:38.72,0:11:43.10,Default,,0,0,0,," Collector Sphere 2 " " Collector Sphere 1 " We'll need a\Nseparate system to actually send the energy to the emitters.
+Dialogue: 0,0:11:43.10,0:11:44.31,Default,,0,0,0,," Collector Sphere 1 " We'll need a separate\Nsystem to actually send the energy to the emitters.
+Dialogue: 0,0:11:44.31,0:11:44.43,Default,,0,0,0,," Collector Sphere 1 "
+Dialogue: 0,0:11:44.52,0:11:48.22,Default,,0,0,0,,For that, we'll deploy a network\Nof transmitters and relays.
+Dialogue: 0,0:11:48.43,0:11:52.64,Default,,0,0,0,,Oh, so they're going to find it anyway.
+Dialogue: 0,0:11:52.85,0:11:54.72,Default,,0,0,0,,Thus, we deploy the transmitters
+Dialogue: 0,0:11:54.93,0:11:57.10,Default,,0,0,0,,only after the energy has\Nbeen sufficiently charged.
+Dialogue: 0,0:11:57.31,0:12:01.52,Default,,0,0,0,,We do it right before we fire,\Nand in an extremely short time span.
+Dialogue: 0,0:12:01.72,0:12:05.14,Default,,0,0,0,,That's why We're making a new Garde Unit,
+Dialogue: 0,0:12:05.35,0:12:09.02,Default,,0,0,0,,the Series 20 {\i1}Yukimori,{\i0}\Nwith a new type of engine.
+Dialogue: 0,0:12:09.22,0:12:13.97,Default,,0,0,0,,This unit can carry the transmitters\Nto Lem extremely quickly.
+Dialogue: 0,0:12:14.18,0:12:17.81,Default,,0,0,0,,Tanikaze, you ' ll be our\Npilot for the {\i1}Yukimori.{\i0}
+Dialogue: 0,0:12:18.02,0:12:18.64,Default,,0,0,0,,Yes, ma 'am.
+Dialogue: 0,0:12:18.85,0:12:22.77,Default,,0,0,0,,First, we'll take Planet Eight in\Norder to establish the transmitter.
+Dialogue: 0,0:12:22.97,0:12:23.60,Default,,0,0,0,,Planet Eight is hidden from the\NLarge Gauna Cluster by Lem right now.
+Dialogue: 0,0:12:23.60,0:12:27.22,Default,,0,0,0,," Large Gauna Cluster" Planet Eight is hidden\Nfrom the Large Gauna Cluster by Lem right now.
+Dialogue: 0,0:12:27.22,0:12:27.43,Default,,0,0,0,," Large Gauna Cluster"
+Dialogue: 0,0:12:27.43,0:12:29.10,Default,,0,0,0,," Large Gauna Cluster"\NThis is our chance.
+Dialogue: 0,0:12:29.10,0:12:30.35,Default,,0,0,0,," Large Gauna Cluster"
+Dialogue: 0,0:12:30.35,0:12:34.18,Default,,0,0,0,," Large Gauna Cluster" We have another\Ntrick up our sleeve that's almost done.
+Dialogue: 0,0:12:34.18,0:12:34.22,Default,,0,0,0,,We have another trick up\Nour sleeve that's almost done.
+Dialogue: 0,0:12:34.43,0:12:35.64,Default,,0,0,0,,Kunato?
+Dialogue: 0,0:12:35.85,0:12:37.47,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:12:37.68,0:12:39.89,Default,,0,0,0,,Hybrid 2.
+Dialogue: 0,0:12:51.39,0:12:57.68,Default,,0,0,0,,Did you know that Kunato\Nwas creating a second Hybrid?
+Dialogue: 0,0:12:57.89,0:13:02.64,Default,,0,0,0,,The captain told me\Njust before the briefing.
+Dialogue: 0,0:13:05.43,0:13:09.93,Default,,0,0,0,,I guess this means a new\Nsibling for Tsumugi.
+Dialogue: 0,0:13:18.85,0:13:22.06,Default,,0,0,0,,Yeah. That's right.
+Dialogue: 0,0:13:22.97,0:13:27.81,Default,,0,0,0,,Kanata's brain waves are normal.\NEna mass is stable.
+Dialogue: 0,0:13:28.02,0:13:31.43,Default,,0,0,0,,It took a long time to complete it.
+Dialogue: 0,0:13:31.64,0:13:33.10,Default,,0,0,0,,Of course.
+Dialogue: 0,0:13:33.31,0:13:39.22,Default,,0,0,0,,We were trying to make an immortal,\Nperfect life form.
+Dialogue: 0,0:13:43.35,0:13:46.31,Default,,0,0,0,,You! Hurry! And don't smack into anything!
+Dialogue: 0,0:13:52.47,0:13:56.02,Default,,0,0,0,," Men's Changing Room "
+Dialogue: 0,0:13:56.10,0:13:59.31,Default,,0,0,0,,I will never get used to this.
+Dialogue: 0,0:13:59.52,0:14:02.06,Default,,0,0,0,,All control systems and sensors normal.
+Dialogue: 0,0:14:02.27,0:14:03.97,Default,,0,0,0,,Propulsion operating normally.
+Dialogue: 0,0:14:04.18,0:14:06.64,Default,,0,0,0,,Garde Units are being\Nloaded into the hangar.
+Dialogue: 0,0:14:06.85,0:14:10.77,Default,,0,0,0,,All Gardes, as well as Hybrid Tsumugi,\Nplease hurry with your work.
+Dialogue: 0,0:14:10.97,0:14:13.22,Default,,0,0,0,,Left and right loading devices\Nfunctioning normally.
+Dialogue: 0,0:14:13.43,0:14:17.93,Default,,0,0,0,,Garde Unit techs, do your final checks\Non the Series 19s and Upgraded Series 18.
+Dialogue: 0,0:14:18.14,0:14:18.97,Default,,0,0,0,,Operating as normal.
+Dialogue: 0,0:14:19.18,0:14:21.14,Default,,0,0,0,,Launch preparations complete!
+Dialogue: 0,0:14:22.64,0:14:25.72,Default,,0,0,0,,High Commander Kobayashi,\Nthe {\i1}Mizuki{\i0} is taking off.
+Dialogue: 0,0:14:25.93,0:14:30.43,Default,,0,0,0,,Understood. Make sure this attack\Nis a success, XO Midorikawa.
+Dialogue: 0,0:14:30.64,0:14:31.52,Default,,0,0,0,,Roger that.
+Dialogue: 0,0:14:31.72,0:14:34.27,Default,,0,0,0,,Tactical defense\Ncruiser {\i1}Mizuki,{\i0} taking off!
+Dialogue: 0,0:14:34.47,0:14:37.14,Default,,0,0,0,,The area around Planet Eight!
+Dialogue: 0,0:14:37.35,0:14:38.10,Default,,0,0,0,,Roger.
+Dialogue: 0,0:14:38.31,0:14:40.47,Default,,0,0,0,,Releasing output on\NHeigus propulsion engine.
+Dialogue: 0,0:14:40.68,0:14:42.35,Default,,0,0,0,,Initiating special acceleration!
+Dialogue: 0,0:14:52.31,0:14:53.68,Default,,0,0,0,,Attention all personnel.
+Dialogue: 0,0:14:53.89,0:14:58.27,Default,,0,0,0,,The goal of this operation is take over\NPlanet Eight, our optimal relay point,
+Dialogue: 0,0:14:58.47,0:15:00.47,Default,,0,0,0,,and place the relay units.
+Dialogue: 0,0:15:00.68,0:15:03.81,Default,,0,0,0,,Gardes, your task will be to\Ndestroy all the Gauna on Eight.
+Dialogue: 0,0:15:04.02,0:15:05.27,Default,,0,0,0,,Roger!
+Dialogue: 0,0:15:05.77,0:15:09.35,Default,,0,0,0,,Bridge to hangar control, you are\Ncleared to launch your Gardes.
+Dialogue: 0,0:15:09.56,0:15:11.85,Default,,0,0,0,,--Opening left and right launch ports.\NNo obstacles on the launch path.
+Dialogue: 0,0:15:11.85,0:15:13.85,Default,,0,0,0,,--Garde launcher, begin launching all Gardes!\N--Opening left and right launch ports. No obstacles on the launch path.
+Dialogue: 0,0:15:13.85,0:15:15.56,Default,,0,0,0,,--Garde launcher, begin launching all Gardes!\N--One-zero until the Heigus propulsion engines reach their launch values.
+Dialogue: 0,0:15:15.56,0:15:17.43,Default,,0,0,0,,--One-zero until the Heigus propulsion\Nengines reach their launch values.
+Dialogue: 0,0:15:17.64,0:15:18.81,Default,,0,0,0,,Fire!
+Dialogue: 0,0:15:47.77,0:15:51.14,Default,,0,0,0,,Release all bulkheads on\Nthe Hybrid launch port.
+Dialogue: 0,0:15:51.35,0:15:55.52,Default,,0,0,0,,Hybrid Tsumugi's pulse and\Nbrain waves are stabilized.
+Dialogue: 0,0:15:58.31,0:16:00.35,Default,,0,0,0,,Tsumugi, you protect this ship.
+Dialogue: 0,0:16:00.56,0:16:01.93,Default,,0,0,0,,Roger.
+Dialogue: 0,0:16:10.93,0:16:12.39,Default,,0,0,0,,{\i1}Mizuki{\i0} to all personnel.
+Dialogue: 0,0:16:12.60,0:16:15.85,Default,,0,0,0,,We will now begin the assault on\Nthe enemy-controlled Planet Eight.
+Dialogue: 0,0:16:16.06,0:16:17.72,Default,,0,0,0,,This is Tanikaze. Roger!
+Dialogue: 0,0:16:17.93,0:16:20.02,Default,,0,0,0,,Observation team, begin identifying the\Nlocation of the primary core immediately.
+Dialogue: 0,0:16:20.02,0:16:21.02,Default,,0,0,0,," Switching Visual Perception Area " Observation team, begin\Nidentifying the location of the primary core immediately.
+Dialogue: 0,0:16:21.02,0:16:21.06,Default,,0,0,0,,Observation team, begin identifying the\Nlocation of the primary core immediately.
+Dialogue: 0,0:16:23.77,0:16:26.14,Default,,0,0,0,,Gauna Pod Ga-708!
+Dialogue: 0,0:16:26.35,0:16:28.56,Default,,0,0,0,,Approximately 1 ,000 kilometers\Nuntil the encounter begins!
+Dialogue: 0,0:16:32.18,0:16:35.56,Default,,0,0,0,,Ga-708 has launched multiple Gauna.
+Dialogue: 0,0:16:35.77,0:16:37.27,Default,,0,0,0,,Eww...
+Dialogue: 0,0:16:37.47,0:16:39.52,Default,,0,0,0,,It's not like what we saw in training!
+Dialogue: 0,0:16:39.72,0:16:43.14,Default,,0,0,0,,I can do this! I can do this!\NI can do this!
+Dialogue: 0,0:16:43.35,0:16:45.85,Default,,0,0,0,,Calm down! Focus!
+Dialogue: 0,0:16:46.06,0:16:47.89,Default,,0,0,0,,You beat him a bunch of times in training!
+Dialogue: 0,0:16:48.10,0:16:50.47,Default,,0,0,0,,There are fewer than in training!\NWe can do this!
+Dialogue: 0,0:16:50.68,0:16:52.43,Default,,0,0,0,,All units, Release Clasp Formation!
+Dialogue: 0,0:16:52.64,0:16:53.85,Default,,0,0,0,,Roger!
+Dialogue: 0,0:17:13.22,0:17:14.72,Default,,0,0,0,,Open fire!
+Dialogue: 0,0:17:21.43,0:17:22.64,Default,,0,0,0,,Yes!
+Dialogue: 0,0:17:31.35,0:17:33.60,Default,,0,0,0,,Almost all the Gauna that were\Nlaunched have been destroyed.
+Dialogue: 0,0:17:33.81,0:17:35.52,Default,,0,0,0,,No sign of a second wave!
+Dialogue: 0,0:17:35.72,0:17:36.77,Default,,0,0,0,,This is the observation team!
+Dialogue: 0,0:17:36.97,0:17:38.85,Default,,0,0,0,,We've identified the location of\Nthe Gauna Pod's primary core!
+Dialogue: 0,0:17:39.06,0:17:43.10,Default,,0,0,0,,Okay, everyone on the forward team,\Nget close and strip off its Ena!
+Dialogue: 0,0:17:43.31,0:17:44.52,Default,,0,0,0,,Roger!
+Dialogue: 0,0:17:46.85,0:17:50.52,Default,,0,0,0,,Core is {\i1}70%{\i0} broken through!\NPrimary core exposed!
+Dialogue: 0,0:17:50.72,0:17:53.22,Default,,0,0,0,,Everyone, fire your core-piercing rounds!
+Dialogue: 0,0:18:04.93,0:18:07.31,Default,,0,0,0,,Ga-708 has disintegrated!
+Dialogue: 0,0:18:07.52,0:18:09.47,Default,,0,0,0,,The Gauna Pod was destroyed!
+Dialogue: 0,0:18:12.85,0:18:15.81,Default,,0,0,0,,The Gauna were just easy targets!
+Dialogue: 0,0:18:16.02,0:18:17.60,Default,,0,0,0,,I won!
+Dialogue: 0,0:18:17.81,0:18:18.77,Default,,0,0,0,,Wait!
+Dialogue: 0,0:18:18.97,0:18:20.35,Default,,0,0,0,,There's still a Gauna signal!
+Dialogue: 0,0:18:20.56,0:18:23.18,Default,,0,0,0,,One... Two... No, four!
+Dialogue: 0,0:18:23.39,0:18:25.85,Default,,0,0,0,,There's more? Let's hit them!
+Dialogue: 0,0:18:26.06,0:18:27.27,Default,,0,0,0,,Roger!
+Dialogue: 0,0:18:28.47,0:18:30.02,Default,,0,0,0,,Just a little {\i1}more...{\i0}
+Dialogue: 0,0:18:36.35,0:18:37.18,Default,,0,0,0,,All personnel, stay on alert!
+Dialogue: 0,0:18:37.39,0:18:38.06,Default,,0,0,0,,Where'd it come from?
+Dialogue: 0,0:18:38.27,0:18:40.43,Default,,0,0,0,,What? What happened?
+Dialogue: 0,0:18:43.89,0:18:45.77,Default,,0,0,0,,Forward units, fall back!
+Dialogue: 0,0:18:51.27,0:18:53.35,Default,,0,0,0,,One unit down.
+Dialogue: 0,0:18:53.56,0:18:54.47,Default,,0,0,0,,What is this?
+Dialogue: 0,0:18:54.68,0:18:56.43,Default,,0,0,0,,What is this voice?
+Dialogue: 0,0:18:56.64,0:18:58.31,Default,,0,0,0,,Sister?
+Dialogue: 0,0:18:58.52,0:19:00.39,Default,,0,0,0,,A transmission from the Gauna?
+Dialogue: 0,0:19:00.72,0:19:01.47,Default,,0,0,0,,"Analyzing "
+Dialogue: 0,0:19:01.47,0:19:01.77,Default,,0,0,0,,"Analyzing "\NThis is...
+Dialogue: 0,0:19:01.77,0:19:02.77,Default,,0,0,0,,"Analyzing " " Eiko\NYamano " This is...
+Dialogue: 0,0:19:02.77,0:19:03.31,Default,,0,0,0,,This is...
+Dialogue: 0,0:19:03.52,0:19:05.14,Default,,0,0,0,,What is this?
+Dialogue: 0,0:19:05.35,0:19:08.52,Default,,0,0,0,,Release Clasp Formation.
+Dialogue: 0,0:19:08.72,0:19:13.22,Default,,0,0,0,,Begin attack on all Gardes.
+Dialogue: 0,0:19:25.39,0:19:26.89,Default,,0,0,0,,Unit 843 badly damaged!
+Dialogue: 0,0:19:27.10,0:19:30.22,Default,,0,0,0,,Pilot seat shell is lightly damaged.\NThe pilot is alive!
+Dialogue: 0,0:19:30.43,0:19:33.31,Default,,0,0,0,,Core exposed.
+Dialogue: 0,0:19:36.39,0:19:38.31,Default,,0,0,0,,The pilot has {\i1}died...{\i0}
+Dialogue: 0,0:19:39.97,0:19:41.68,Default,,0,0,0,,Nishinaka-{\i1}kun...{\i0}
+Dialogue: 0,0:19:41.89,0:19:43.81,Default,,0,0,0,,Core destroyed.
+Dialogue: 0,0:19:44.02,0:19:45.68,Default,,0,0,0,,One unit down.
+Dialogue: 0,0:19:45.89,0:19:49.43,Default,,0,0,0,,They're attacking us with\Nour own combat doctrine!
+Dialogue: 0,0:19:49.64,0:19:55.52,Default,,0,0,0,,The Gauna didn't fight\Nlike this in virtual training!
+Dialogue: 0,0:20:05.47,0:20:07.60,Default,,0,0,0,,Release Heigus particles!
+Dialogue: 0,0:20:10.27,0:20:11.22,Default,,0,0,0,,They dispersed it!
+Dialogue: 0,0:20:11.43,0:20:15.52,Default,,0,0,0,,They even copied the\NGarde's anti-Heigus coating...
+Dialogue: 0,0:20:25.18,0:20:27.22,Default,,0,0,0,,Get off me, damn it!
+Dialogue: 0,0:20:35.35,0:20:36.60,Default,,0,0,0,,Ha shine!
+Dialogue: 0,0:20:50.31,0:20:52.06,Default,,0,0,0,,Tanikaze has taken one down!
+Dialogue: 0,0:20:52.27,0:20:53.39,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,0:20:53.60,0:20:54.72,Default,,0,0,0,,That's a Gauna!
+Dialogue: 0,0:20:54.93,0:20:57.77,Default,,0,0,0,,Don't be deceived by its appearance!\NFight like you always do!
+Dialogue: 0,0:21:00.06,0:21:02.85,Default,,0,0,0,,It's an old type, not even autonomous...
+Dialogue: 0,0:21:03.06,0:21:04.18,Default,,0,0,0,,He's amazing!
+Dialogue: 0,0:21:04.39,0:21:06.14,Default,,0,0,0,,Damn it! I can't hit it!
+Dialogue: 0,0:21:06.35,0:21:08.39,Default,,0,0,0,,Ryo, keep firing!
+Dialogue: 0,0:21:08.60,0:21:09.43,Default,,0,0,0,,Bring it here!
+Dialogue: 0,0:21:09.64,0:21:10.85,Default,,0,0,0,,Sister!
+Dialogue: 0,0:21:30.14,0:21:31.10,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,0:21:31.31,0:21:33.52,Default,,0,0,0,,Okay, just two left!
+Dialogue: 0,0:21:35.47,0:21:37.27,Default,,0,0,0,,Don't eat me!
+Dialogue: 0,0:21:40.56,0:21:42.39,Default,,0,0,0,,Nakama is badly damaged!\NCommunication lost!
+Dialogue: 0,0:21:42.60,0:21:44.60,Default,,0,0,0,,The intelligent-Type Gauna\Nhave captured Nakama's unit
+Dialogue: 0,0:21:44.81,0:21:46.02,Default,,0,0,0,,--No!\N--and are leaving the battlefield!
+Dialogue: 0,0:21:46.02,0:21:47.60,Default,,0,0,0,,--Tsumugi, stop!\N--and are leaving the battlefield!
+Dialogue: 0,0:21:53.89,0:21:55.47,Default,,0,0,0,,Tanikaze-{\i1}san...{\i0}
+Dialogue: 0,0:22:04.10,0:22:08.02,Default,,0,0,0,,They ate a person!
+Dialogue: 0,0:22:08.22,0:22:13.47,Default,,0,0,0,,We learned in class that there are Gauna\Nthat copy the form of the pilots they eat.
+Dialogue: 0,0:22:17.72,0:22:21.60,Default,,0,0,0,,We took so much damage\Nfrom just four Gauna...
+Dialogue: 0,0:22:21.81,0:22:27.60,Default,,0,0,0,,The Series 19s and Upgraded Series 18s\Ndidn't stand a chance against {\i1}them...{\i0}
+Dialogue: 0,0:22:27.81,0:22:30.39,Default,,0,0,0,,It was like it could tell what their\Nautonomous mode would do.
+Dialogue: 0,0:22:30.60,0:22:36.56,Default,,0,0,0,,We haven't seen an intelligent-Type\NGauna since the Crimson Hawk Moth.
+Dialogue: 0,0:22:36.77,0:22:40.22,Default,,0,0,0,,But... now it can Clasp?
+Dialogue: 0,0:22:40.43,0:22:44.56,Default,,0,0,0,,It may actually be specialized\Nfor hunting Gardes...
+Dialogue: 0,0:22:49.60,0:22:50.81,Default,,0,0,0,,What is this?
+Dialogue: 0,0:22:53.31,0:22:54.06,Default,,0,0,0,," Planet Seven Lem\NPlanet Eight Planet Nine "
+Dialogue: 0,0:22:54.06,0:22:54.68,Default,,0,0,0,," Unconfirmed "
+Dialogue: 0,0:22:54.68,0:22:56.27,Default,,0,0,0,," Unconfirmed " " Planet Seven\NLarge Gauna Cluster Lem "
+Dialogue: 0,0:23:02.02,0:23:04.10,Default,,0,0,0,,The Large Gauna Cluster has moved.
+Dialogue: 0,0:23:04.31,0:23:06.35,Default,,0,0,0,,And it's faster than estimated!
+Dialogue: 0,0:23:06.56,0:23:10.39,Default,,0,0,0,,It may have generated new\Npropulsion units with its Ena.
+Dialogue: 0,0:23:10.60,0:23:11.81,Default,,0,0,0,,How much time do we have?
+Dialogue: 0,0:23:12.02,0:23:17.52,Default,,0,0,0,,Six months at this rate. It will intercept\N{\i1}Sidonia{\i0} in orbit around Planet Eight.
+Dialogue: 0,0:23:17.72,0:23:21.89,Default,,0,0,0,,If we leave Nine now,\Nwe can dodge it. Captain!
+Dialogue: 0,0:23:22.10,0:23:24.60,Default,,0,0,0,,If they want a final battle,\Nthey can have it.
+Dialogue: 0,0:23:24.81,0:23:28.72,Default,,0,0,0,,The {\i1}Sidonia{\i0} remains in\Norbit around Planet Nine.
+Dialogue: 0,0:23:32.56,0:23:36.77,Default,,0,0,0,,We will begin the Sector 32\NDismantling Experiment as planned.
+Dialogue: 0,0:23:36.97,0:23:39.89,Default,,0,0,0,,Maintain gravity balance in your tower!
+Dialogue: 0,0:23:47.22,0:23:49.31,Default,,0,0,0,,That was dangerous, Hamagata!
+Dialogue: 0,0:23:51.14,0:23:52.35,Default,,0,0,0,,Oops!
+Dialogue: 0,0:23:55.97,0:23:58.64,Default,,0,0,0,,Hamagata-kun, I know We're not in combat,
+Dialogue: 0,0:23:58.85,0:24:01.27,Default,,0,0,0,,but that doesn't give you\Nan excuse to play around.
+Dialogue: 0,0:24:01.47,0:24:02.97,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:24:03.18,0:24:04.39,Default,,0,0,0,,Huh?
+Dialogue: 0,0:24:07.18,0:24:08.93,Default,,0,0,0,,Tsumugi, what's wrong?
+Dialogue: 0,0:24:09.14,0:24:12.68,Default,,0,0,0,,You always get excited\Nduring these things.
+Dialogue: 0,0:24:12.89,0:24:16.43,Default,,0,0,0,,I'm not always going to be a kid, okay?
+Dialogue: 0,0:24:34.06,0:24:36.56,Default,,0,0,0,,Is this going to make it in time?
+Dialogue: 0,0:24:38.31,0:24:40.06,Default,,0,0,0,,The Large Gauna Cluster started moving
+Dialogue: 0,0:24:40.27,0:24:42.89,Default,,0,0,0,,and moved up the\Nschedule six months, right?
+Dialogue: 0,0:24:43.10,0:24:46.02,Default,,0,0,0,,We haven't even finished the Series 20.
+Dialogue: 0,0:24:46.22,0:24:49.60,Default,,0,0,0,,So we have to fight before\Nthe collectors finish charging?
+Dialogue: 0,0:24:49.81,0:24:53.31,Default,,0,0,0,,We paid a high price to\Nbe able to build them.
+Dialogue: 0,0:24:53.52,0:24:55.18,Default,,0,0,0,,It has to work...
+Dialogue: 0,0:24:56.85,0:24:59.35,Default,,0,0,0,,I'm sure it will be fine, everyone!
+Dialogue: 0,0:25:08.39,0:25:11.81,Default,,0,0,0,,Stellar Energy Collector\NSpheres 1 through 3
+Dialogue: 0,0:25:12.02,0:25:14.64,Default,,0,0,0,,have successfully been placed\Nin orbit around Lem.
+Dialogue: 0,0:25:14.85,0:25:16.81,Default,,0,0,0,,The others will be arriving shortly.
+Dialogue: 0,0:25:22.39,0:25:23.60,Default,,0,0,0,,Okay.
+Dialogue: 0,0:25:34.18,0:25:35.85,Default,,0,0,0,,Our next top story.
+Dialogue: 0,0:25:36.06,0:25:38.31,Default,,0,0,0,,Command announced today that\Nthey successfully took Planet Eight.
+Dialogue: 0,0:25:38.31,0:25:40.60,Default,,0,0,0,," Planet Eight Taken " Command announced today\Nthat they successfully took Planet Eight.
+Dialogue: 0,0:25:40.60,0:25:40.81,Default,,0,0,0,," Planet Eight Taken "
+Dialogue: 0,0:25:40.81,0:25:42.22,Default,,0,0,0,," Planet Eight Taken " Planet Eight\Nis a strategically important planet in
+Dialogue: 0,0:25:42.22,0:25:43.64,Default,,0,0,0,,Planet Eight is a strategically\Nimportant planet in
+Dialogue: 0,0:25:43.85,0:25:45.47,Default,,0,0,0,,--So will we not have to be\N--our war against the Large Gauna Cluster.
+Dialogue: 0,0:25:45.47,0:25:46.39,Default,,0,0,0,,--Scared of the Gauna anymore?\N--our war against the Large Gauna Cluster.
+Dialogue: 0,0:25:46.39,0:25:50.06,Default,,0,0,0,,{\i1}--But...{\i0} can we really beat the\N--our war against the Large Gauna Cluster.
+Dialogue: 0,0:25:50.06,0:25:52.39,Default,,0,0,0,,--Large Gauna Cluster head on?\N--our war against the Large Gauna Cluster.
+Dialogue: 0,0:25:52.39,0:25:53.35,Default,,0,0,0,,--I'm scared...\N--our war against the Large Gauna Cluster.
+Dialogue: 0,0:25:53.56,0:25:57.56,Default,,0,0,0,,This assault was the first step.
+Dialogue: 0,0:25:57.77,0:26:01.06,Default,,0,0,0,,Everything is proceeding as planned...
+Dialogue: 0,0:26:01.27,0:26:07.22,Default,,0,0,0,,The move-up of the time line is scaring\Nthe people on board the ship.
+Dialogue: 0,0:26:07.43,0:26:12.72,Default,,0,0,0,,We can fire the Graviton Radiation Emitter\Neven without fully filling the collectors.
+Dialogue: 0,0:26:12.93,0:26:15.60,Default,,0,0,0,,Have Toha finish the Series 20\Nas fast as possible.
+Dialogue: 0,0:26:15.81,0:26:17.27,Default,,0,0,0,,Of course.
+Dialogue: 0,0:26:17.47,0:26:20.10,Default,,0,0,0,,Captain, we need to talk.
+Dialogue: 0,0:26:20.31,0:26:22.43,Default,,0,0,0,,{\i1}Mizuki{\i0} to {\i1}Sidonia{\i0} Central Command.
+Dialogue: 0,0:26:22.64,0:26:25.97,Default,,0,0,0,,The relay base around Planet Eight has\Nbeen set up, and we are returning to base.
+Dialogue: 0,0:26:26.18,0:26:27.39,Default,,0,0,0,,Permission granted.
+Dialogue: 0,0:26:27.60,0:26:29.52,Default,,0,0,0,,Whew, we're finally done!
+Dialogue: 0,0:26:29.72,0:26:32.06,Default,,0,0,0,,Time for some nice\Nrelaxing photosynthesis!
+Dialogue: 0,0:26:44.97,0:26:45.89,Default,,0,0,0,,Kunato?
+Dialogue: 0,0:26:46.10,0:26:50.35,Default,,0,0,0,,Tanikaze, it's not good\Nto get too sentimental.
+Dialogue: 0,0:26:50.56,0:26:55.10,Default,,0,0,0,,Human emotions are useless\Nin the battle against the Gauna.
+Dialogue: 0,0:26:55.31,0:26:59.43,Default,,0,0,0,,The Gauna won't wait\Nfor us to stop crying.
+Dialogue: 0,0:27:01.97,0:27:03.47,Default,,0,0,0,,Na gate?
+Dialogue: 0,0:27:03.68,0:27:06.43,Default,,0,0,0,,Hiyama-{\i1}san?{\i0} What are you doing here?
+Dialogue: 0,0:27:09.52,0:27:11.02,Default,,0,0,0,,Well, you know...
+Dialogue: 0,0:27:13.89,0:27:17.81,Default,,0,0,0,,I know Kunato's right, but...
+Dialogue: 0,0:27:19.72,0:27:24.10,Default,,0,0,0,,You remind me of people\NI knew who were much like you...
+Dialogue: 0,0:27:24.31,0:27:29.60,Default,,0,0,0,,One of them was someone who fought\Na long time to protect {\i1}Sidonia.{\i0}
+Dialogue: 0,0:27:29.81,0:27:35.93,Default,,0,0,0,,The other saved me when I almost died.
+Dialogue: 0,0:27:36.14,0:27:42.72,Default,,0,0,0,,They both had different ways of thinking,\Nbut they both cared deeply for {\i1}Sidonia.{\i0}
+Dialogue: 0,0:27:46.64,0:27:49.22,Default,,0,0,0,,It's been almost two months\Nsince we took over Eight,
+Dialogue: 0,0:27:49.43,0:27:51.81,Default,,0,0,0,,but the Large Gauna Cluster\Nhasn't changed its course.
+Dialogue: 0,0:27:52.02,0:27:56.93,Default,,0,0,0,,If we'd changed course immediately,\Nwe could 've escaped. But not now.
+Dialogue: 0,0:27:57.14,0:28:00.72,Default,,0,0,0,,And our new weapon,\Nthe Series 20, isn't finished.
+Dialogue: 0,0:28:02.52,0:28:03.64,Default,,0,0,0,,Captain!
+Dialogue: 0,0:28:03.85,0:28:06.77,Default,,0,0,0,,We will attempt to boot up\Nthe Hybrid, Kanata.
+Dialogue: 0,0:28:06.97,0:28:10.14,Default,,0,0,0,,Kanata? This soon?
+Dialogue: 0,0:28:10.35,0:28:14.47,Default,,0,0,0,,We will have her generate a propulsion\Ndevice like the one in the Series 20.
+Dialogue: 0,0:28:21.81,0:28:24.39,Default,,0,0,0,,Are you ready, Kunato?
+Dialogue: 0,0:28:24.60,0:28:28.02,Default,,0,0,0,,We're ready, Captain.
+Dialogue: 0,0:28:28.22,0:28:30.56,Default,,0,0,0,,Kunato-kun, what are you doing?
+Dialogue: 0,0:28:30.77,0:28:32.39,Default,,0,0,0,,It's dangerous to be up there!
+Dialogue: 0,0:28:32.60,0:28:34.18,Default,,0,0,0,,If something happens...
+Dialogue: 0,0:28:34.39,0:28:38.89,Default,,0,0,0,,I'm here just in case something happens.
+Dialogue: 0,0:28:40.52,0:28:42.89,Default,,0,0,0,,It's fine. Go ahead.
+Dialogue: 0,0:28:43.10,0:28:47.02,Default,,0,0,0,,We will now initiate a boot-up\Ntest for the Hybrid, Kanata.
+Dialogue: 0,0:28:47.02,0:28:48.39,Default,,0,0,0,," Hybrid Kanata Test Activation " We will now\Ninitiate a boot-up test for the Hybrid, Kanata.
+Dialogue: 0,0:28:48.39,0:28:48.72,Default,,0,0,0,," Hybrid Kanata Test Activation "
+Dialogue: 0,0:28:49.47,0:28:52.56,Default,,0,0,0,,Hybrid Kanata is in boot-up sequence 1.
+Dialogue: 0,0:28:52.77,0:28:55.89,Default,,0,0,0,,Vitals are stable. Brain waves normal.\NNo issues.
+Dialogue: 0,0:28:56.10,0:28:58.47,Default,,0,0,0,,Ena mass has reached expected values.
+Dialogue: 0,0:28:58.68,0:29:01.14,Default,,0,0,0,,Remote control routes established\Nfor all nerve circuitry
+Dialogue: 0,0:29:01.35,0:29:02.89,Default,,0,0,0,,from the center to the edges.
+Dialogue: 0,0:29:03.10,0:29:04.56,Default,,0,0,0,,Move to boot-up sequence 2.
+Dialogue: 0,0:29:04.77,0:29:07.27,Default,,0,0,0,,Roger. Releasing safeties!
+Dialogue: 0,0:29:13.02,0:29:13.93,Default,,0,0,0,,Kunato-kun!
+Dialogue: 0,0:29:14.14,0:29:15.64,Default,,0,0,0,,Disabling hibernation.
+Dialogue: 0,0:29:15.85,0:29:18.10,Default,,0,0,0,,Kanata is awakening.
+Dialogue: 0,0:29:27.31,0:29:31.02,Default,,0,0,0,,Brain waves stable.\NHybrid Kanata boot-up successful.
+Dialogue: 0,0:29:31.22,0:29:32.47,Default,,0,0,0,,Is Kunato-{\i1}kun{\i0} okay?
+Dialogue: 0,0:29:32.68,0:29:35.18,Default,,0,0,0,,He seems to simply be unconscious.
+Dialogue: 0,0:29:42.02,0:29:44.27,Default,,0,0,0,,It's been a century since then?
+Dialogue: 0,0:29:45.89,0:29:50.14,Default,,0,0,0,,Would you be willing to\Nforgive me at last, Kobayashi?
+Dialogue: 0,0:29:51.68,0:29:52.89,Default,,0,0,0,,This voice...
+Dialogue: 0,0:30:04.89,0:30:08.64,Default,,0,0,0,,I have my immortal body!
+Dialogue: 0,0:30:08.85,0:30:14.39,Default,,0,0,0,,I've finally been freed from the\Nvery concept of a species!
+Dialogue: 0,0:30:14.60,0:30:16.89,Default,,0,0,0,,Ochiai, you bastard...
+Dialogue: 0,0:30:17.10,0:30:20.06,Default,,0,0,0,,You almost destroyed {\i1}Sidonia!{\i0}\NWhy are you here?
+Dialogue: 0,0:30:20.27,0:30:22.27,Default,,0,0,0,,A century ago...
+Dialogue: 0,0:30:22.47,0:30:24.56,Default,,0,0,0,,Is that the scientist Ochiai?
+Dialogue: 0,0:30:24.77,0:30:27.89,Default,,0,0,0,,Ochiai? The one who started\Nthe 4th Gauna War?
+Dialogue: 0,0:30:28.10,0:30:29.10,Default,,0,0,0,,--Him?\N--The one who threw away the Kabizashi and let the Gauna in?
+Dialogue: 0,0:30:29.10,0:30:33.10,Default,,0,0,0,,--The one who threw away the\NKabizashi and let the Gauna in?
+Dialogue: 0,0:30:34.43,0:30:34.47,Default,,0,0,0,,Kanata's Ena mass is expanding\Nbeyond predicted values!
+Dialogue: 0,0:30:34.47,0:30:36.97,Default,,0,0,0,," Heigus Particle Signal " Kanata's Ena\Nmass is expanding beyond predicted values!
+Dialogue: 0,0:30:36.97,0:30:37.18,Default,,0,0,0,," Heigus Particle Signal "
+Dialogue: 0,0:30:37.18,0:30:38.72,Default,,0,0,0,," Heigus Particle Signal "\NHeigus particle density is rising rapidly!
+Dialogue: 0,0:30:38.72,0:30:38.93,Default,,0,0,0,," Heigus Particle Signal "
+Dialogue: 0,0:30:38.93,0:30:42.22,Default,,0,0,0,,It's absorbing unexpected amounts\Nfrom the ship's Heigus ducts!
+Dialogue: 0,0:30:47.72,0:30:49.97,Default,,0,0,0,,We're destroying Kanata.
+Dialogue: 0,0:30:50.97,0:30:54.18,Default,,0,0,0,,Gardes on duty, equip Hyper Velocity\NProjectile Accelerator Devices
+Dialogue: 0,0:30:54.39,0:30:55.64,Default,,0,0,0,,and head there immediately!
+Dialogue: 0,0:30:55.85,0:30:56.72,Default,,0,0,0,,Roger!
+Dialogue: 0,0:30:56.93,0:30:59.31,Default,,0,0,0,,Tanikaze, Samari, get both\Nyour teams ready to go!
+Dialogue: 0,0:31:02.27,0:31:03.39,Default,,0,0,0,,This is impossible...
+Dialogue: 0,0:31:03.60,0:31:06.27,Default,,0,0,0,,I need to stop him!
+Dialogue: 0,0:31:06.47,0:31:11.60,Default,,0,0,0,,Command, Kanata is using its Ena\Nto create a Graviton Radiation Emitter!
+Dialogue: 0,0:31:11.81,0:31:14.39,Default,,0,0,0,,Did you say Graviton Radiation Emitter?
+Dialogue: 0,0:31:16.35,0:31:16.97,Default,,0,0,0,,What happened?
+Dialogue: 0,0:31:17.18,0:31:20.60,Default,,0,0,0,,Primary and backup controls for the\Nexperiment lab sector are down!
+Dialogue: 0,0:31:24.22,0:31:25.43,Default,,0,0,0,,What is this?
+Dialogue: 0,0:31:25.64,0:31:27.31,Default,,0,0,0,,Gravity vibration waves detected!
+Dialogue: 0,0:31:36.27,0:31:39.02,Default,,0,0,0,,A gravity warning is in effect!\NA gravity warning is in effect!
+Dialogue: 0,0:31:39.22,0:31:39.97,Default,,0,0,0,,--Gravitational anomalies\Noccurring across the ship!
+Dialogue: 0,0:31:39.97,0:31:41.60,Default,,0,0,0,,--What is this?\N--Gravitational anomalies occuring across the ship!
+Dialogue: 0,0:31:42.47,0:31:45.06,Default,,0,0,0,,Begin safety procedures immediately!
+Dialogue: 0,0:31:45.27,0:31:48.06,Default,,0,0,0,,A gravity warning is in effect!\NA gravity warning is in effect!
+Dialogue: 0,0:31:48.27,0:31:49.47,Default,,0,0,0,,Gravitational anomalies--
+Dialogue: 0,0:31:51.89,0:31:52.89,Default,,0,0,0,,--Begin safety procedures immediately!
+Dialogue: 0,0:31:52.89,0:31:54.47,Default,,0,0,0,,--Tanikaze!\N--Begin safety procedures immediately!
+Dialogue: 0,0:31:59.06,0:32:00.10,Default,,0,0,0,,We have a wounded pilot!
+Dialogue: 0,0:32:00.31,0:32:01.64,Default,,0,0,0,,Requesting assistance!
+Dialogue: 0,0:32:04.47,0:32:09.22,Default,,0,0,0,,Fire in Garde Hangar 7!\NFirefighting teams, head there now!
+Dialogue: 0,0:32:09.43,0:32:12.10,Default,,0,0,0,,Explosions have occurred\Nin multiple Garde Hangars!
+Dialogue: 0,0:32:12.31,0:32:13.68,Default,,0,0,0,,Upgraded {\i1}Tsugumori II{\i0} damaged!
+Dialogue: 0,0:32:13.89,0:32:15.97,Default,,0,0,0,,The internals around the\Npilot seat are badly damaged!
+Dialogue: 0,0:32:16.18,0:32:18.43,Default,,0,0,0,,It cannot launch, and its\Npilot is badly injured!
+Dialogue: 0,0:32:18.64,0:32:21.18,Default,,0,0,0,,What's going on here?
+Dialogue: 0,0:32:26.14,0:32:27.10,Default,,0,0,0,," Unconscious"
+Dialogue: 0,0:32:27.31,0:32:28.72,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,0:32:34.77,0:32:36.35,Default,,0,0,0,,An explosion?
+Dialogue: 0,0:32:36.56,0:32:39.18,Default,,0,0,0,,Command, what the hell is going on?
+Dialogue: 0,0:32:39.39,0:32:41.97,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:32:42.18,0:32:43.89,Default,,0,0,0,,Izana-{\i1}san,{\i0} is Tanikaze-{\i1}san{\i0} okay?
+Dialogue: 0,0:32:44.10,0:32:45.39,Default,,0,0,0,,I don't know either!
+Dialogue: 0,0:32:45.60,0:32:47.14,Default,,0,0,0,,No!
+Dialogue: 0,0:32:48.68,0:32:52.10,Default,,0,0,0,,This is Tsumugi! Open the\Ndoor to my launch port!
+Dialogue: 0,0:32:54.89,0:32:55.56,Default,,0,0,0,,Hurry!
+Dialogue: 0,0:32:55.77,0:32:59.10,Default,,0,0,0,,We can't get it open here!\NWe're investigating why!
+Dialogue: 0,0:32:59.31,0:33:01.18,Default,,0,0,0,,Give us some time!
+Dialogue: 0,0:33:01.39,0:33:04.06,Default,,0,0,0,,I can't! I'm destroying this door!
+Dialogue: 0,0:33:05.18,0:33:06.56,Default,,0,0,0,,Tsumugi, calm down!
+Dialogue: 0,0:33:06.77,0:33:09.27,Default,,0,0,0,,Hybrid Tsumugi's launch port won't open!
+Dialogue: 0,0:33:09.47,0:33:11.22,Default,,0,0,0,,Someone has sealed it!
+Dialogue: 0,0:33:11.43,0:33:13.56,Default,,0,0,0,,We had bombs planted here too!
+Dialogue: 0,0:33:13.77,0:33:15.52,Default,,0,0,0,,The Series 20 was damaged!
+Dialogue: 0,0:33:16.68,0:33:19.39,Default,,0,0,0,,Ochiai, you bastard...
+Dialogue: 0,0:33:20.43,0:33:23.10,Default,,0,0,0,,Have every crew member,\Nincluding civilians,
+Dialogue: 0,0:33:23.31,0:33:25.06,Default,,0,0,0,,search the ship from top to bottom!
+Dialogue: 0,0:33:25.06,0:33:25.22,Default,,0,0,0,," Communications Lost "\Nsearch the ship from top to bottom!
+Dialogue: 0,0:33:25.22,0:33:25.43,Default,,0,0,0,," Communications Lost "
+Dialogue: 0,0:33:25.43,0:33:28.56,Default,,0,0,0,," Communications Lost "\NIt doesn't matter what you do, Kobayashi.
+Dialogue: 0,0:33:28.56,0:33:28.60,Default,,0,0,0,," Communications Lost "
+Dialogue: 0,0:33:28.77,0:33:31.56,Default,,0,0,0,,Captain, Kanata has forced his way into\Nthe ship's communications system
+Dialogue: 0,0:33:31.77,0:33:33.56,Default,,0,0,0,,and is leaking information.
+Dialogue: 0,0:33:33.77,0:33:37.52,Default,,0,0,0,,I've been reborn into\Nthe ultimate life form!
+Dialogue: 0,0:33:37.72,0:33:39.10,Default,,0,0,0,,Ochiai!
+Dialogue: 0,0:33:46.27,0:33:49.10,Default,,0,0,0,,Hey! There's wounded over there!
+Dialogue: 0,0:33:49.31,0:33:51.14,Default,,0,0,0,,Shit!
+Dialogue: 0,0:33:51.35,0:33:53.43,Default,,0,0,0,,Hey, you! What are you doing?
+Dialogue: 0,0:34:20.43,0:34:21.68,Default,,0,0,0,,Target sighted!
+Dialogue: 0,0:34:21.89,0:34:23.10,Default,,0,0,0,,Opening fire!
+Dialogue: 0,0:34:23.81,0:34:25.02,Default,,0,0,0,,Fire!
+Dialogue: 0,0:34:28.81,0:34:29.64,Default,,0,0,0,,It didn't work!
+Dialogue: 0,0:34:29.85,0:34:32.72,Default,,0,0,0,,That'{\i1}s...{\i0} a Superstructure?
+Dialogue: 0,0:34:42.35,0:34:43.77,Default,,0,0,0,,783 badly damaged!
+Dialogue: 0,0:34:43.97,0:34:45.06,Default,,0,0,0,,Pilot unconscious!
+Dialogue: 0,0:34:45.27,0:34:46.18,Default,,0,0,0,,A mass cannon...
+Dialogue: 0,0:34:46.39,0:34:47.89,Default,,0,0,0,,That shell was so fast!
+Dialogue: 0,0:34:48.10,0:34:50.14,Default,,0,0,0,,Displaying analysis!
+Dialogue: 0,0:34:51.85,0:34:55.72,Default,,0,0,0,,{\i1}No...{\i0} normal Garde weapons\Ncan't destroy it!
+Dialogue: 0,0:35:00.35,0:35:04.64,Default,,0,0,0,,I told you, it's useless, Kobayashi.
+Dialogue: 0,0:35:04.85,0:35:08.31,Default,,0,0,0,,We'll use the Graviton\NRadiation Emitter too.
+Dialogue: 0,0:35:08.52,0:35:11.43,Default,,0,0,0,,Captain, with the amount of Heigus\Nparticles we have aboard the {\i1}Sidonia,{\i0}
+Dialogue: 0,0:35:11.64,0:35:14.06,Default,,0,0,0,,we need to get real close\Nor it won't work!
+Dialogue: 0,0:35:14.27,0:35:18.31,Default,,0,0,0,,If we don't use it now, We'll lose\Nthe ability to use it forever.
+Dialogue: 0,0:35:18.52,0:35:19.72,Default,,0,0,0,,Get it ready.
+Dialogue: 0,0:35:20.72,0:35:24.35,Default,,0,0,0,,She wants us to fire the\NGraviton Radiation Emitter?
+Dialogue: 0,0:35:24.56,0:35:27.77,Default,,0,0,0,,How are we supposed to get the energy?
+Dialogue: 0,0:35:27.97,0:35:31.93,Default,,0,0,0,,Captain's orders! We have to fire it,\Neven at minimum power!
+Dialogue: 0,0:35:32.14,0:35:37.77,Default,,0,0,0,,How are we even supposed\Nto hit it from there?
+Dialogue: 0,0:35:37.97,0:35:39.43,Default,,0,0,0,,What do we do?
+Dialogue: 0,0:35:39.64,0:35:43.22,Default,,0,0,0,,The emitter is the only weapon that can\Npenetrate Hybrid 2's Superstructure,
+Dialogue: 0,0:35:43.43,0:35:46.52,Default,,0,0,0,,but we can't use it.
+Dialogue: 0,0:35:46.72,0:35:50.97,Default,,0,0,0,,But he has a Graviton Radiation Emitter\Nof his own, made from Ena...
+Dialogue: 0,0:35:52.97,0:35:53.43,Default,,0,0,0,,Communications restored!
+Dialogue: 0,0:35:53.43,0:35:54.43,Default,,0,0,0,," Hybrid Kanata "\NCommunications restored!
+Dialogue: 0,0:35:54.43,0:35:54.64,Default,,0,0,0,," Hybrid Kanata "
+Dialogue: 0,0:35:54.64,0:35:58.47,Default,,0,0,0,," Hybrid Kanata " Commander, Kanata's firing\Ndevice will be ready in a few minutes!
+Dialogue: 0,0:35:58.47,0:35:59.06,Default,,0,0,0,,Commander, Kanata's firing device\Nwill be ready in a few minutes!
+Dialogue: 0,0:36:01.72,0:36:06.56,Default,,0,0,0,,So you're making the exact same\Nmistake you made last time, Ochiai?
+Dialogue: 0,0:36:06.77,0:36:09.52,Default,,0,0,0,,I'm not what I was before.
+Dialogue: 0,0:36:09.72,0:36:13.31,Default,,0,0,0,,And now there's no Hiroki Saito.
+Dialogue: 0,0:36:13.52,0:36:15.56,Default,,0,0,0,,He left behind an heir.
+Dialogue: 0,0:36:15.77,0:36:18.22,Default,,0,0,0,,You mean Na gate Tanikaze?
+Dialogue: 0,0:36:24.31,0:36:27.97,Default,,0,0,0,,I never thought I'd hear\Nthose words from you.
+Dialogue: 0,0:36:31.39,0:36:34.93,Default,,0,0,0,,She's crazy, you know that?
+Dialogue: 0,0:36:35.14,0:36:37.68,Default,,0,0,0,,Time to show us your skills, then!
+Dialogue: 0,0:36:48.47,0:36:49.72,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,0:36:52.35,0:36:56.64,Default,,0,0,0,,Even assuming you somehow beat the Gauna,
+Dialogue: 0,0:36:56.85,0:36:59.18,Default,,0,0,0,,how long do you think you\Ncan keep your species alive
+Dialogue: 0,0:36:59.39,0:37:01.97,Default,,0,0,0,,by passing the seed down the generations?
+Dialogue: 0,0:37:02.18,0:37:06.85,Default,,0,0,0,,A few hundred million years at best?\NNo, a few thousand?
+Dialogue: 0,0:37:07.93,0:37:09.77,Default,,0,0,0,,I'm different.
+Dialogue: 0,0:37:09.97,0:37:14.02,Default,,0,0,0,,Now, I can even talk to the Gauna.
+Dialogue: 0,0:37:15.64,0:37:18.06,Default,,0,0,0,,Understanding the Gauna is impossible.
+Dialogue: 0,0:37:18.27,0:37:21.27,Default,,0,0,0,,Don't you want to know what they want?
+Dialogue: 0,0:37:23.06,0:37:27.27,Default,,0,0,0,,Where they came from?\NWhat they're trying to do?
+Dialogue: 0,0:37:27.47,0:37:29.68,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,0:37:29.89,0:37:31.89,Default,,0,0,0,,Seventy seconds.
+Dialogue: 0,0:37:32.10,0:37:37.22,Default,,0,0,0,,If you insist on trying\Nto eliminate the Gauna...
+Dialogue: 0,0:37:38.52,0:37:40.14,Default,,0,0,0,,...I ' ll show you no mercy.
+Dialogue: 0,0:37:41.43,0:37:43.56,Default,,0,0,0,,I'll destroy the {\i1}Sidonia.{\i0}
+Dialogue: 0,0:37:44.85,0:37:51.31,Default,,0,0,0,,Kobayashi, I can keep\Nhumanity alive all by myself--
+Dialogue: 0,0:37:51.52,0:37:53.85,Default,,0,0,0,,That's impossible, Ochiai.
+Dialogue: 0,0:37:54.06,0:37:56.56,Default,,0,0,0,,You're going to die {\i1}here.{\i0}
+Dialogue: 0,0:37:56.77,0:38:00.14,Default,,0,0,0,,But there's no need to fear.
+Dialogue: 0,0:38:00.35,0:38:04.39,Default,,0,0,0,,As you leave this world, know you\Ncan believe in the next generation!
+Dialogue: 0,0:38:06.14,0:38:07.60,Default,,0,0,0,,You leave me no choice then.
+Dialogue: 0,0:38:07.81,0:38:12.89,Default,,0,0,0,,Kanata's Graviton Radiation\NEmitter will be online soon!
+Dialogue: 0,0:38:13.10,0:38:15.27,Default,,0,0,0,,Thirty seconds until it fires!
+Dialogue: 0,0:38:19.93,0:38:21.72,Default,,0,0,0,,The ducts are connected!
+Dialogue: 0,0:38:21.93,0:38:23.72,Default,,0,0,0,,Do we have the barrel ready yet?
+Dialogue: 0,0:38:23.93,0:38:25.43,Default,,0,0,0,,We need three minutes!
+Dialogue: 0,0:38:25.64,0:38:27.06,Default,,0,0,0,,That's not enough time!
+Dialogue: 0,0:38:29.06,0:38:31.47,Default,,0,0,0,,Let me help!
+Dialogue: 0,0:38:35.31,0:38:38.43,Default,,0,0,0,,Tsumugi, don't tell me you're going\Nto serve as a support pillar?
+Dialogue: 0,0:38:38.64,0:38:41.39,Default,,0,0,0,,The tip isn't shielded! It's not safe!
+Dialogue: 0,0:38:41.60,0:38:43.64,Default,,0,0,0,,Five seconds until Kanata fires!
+Dialogue: 0,0:38:45.56,0:38:46.77,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,0:38:49.18,0:38:52.47,Default,,0,0,0,,Tanikaze-{\i1}san,{\i0} I'll protect {\i1}Sidonia...{\i0}
+Dialogue: 0,0:38:54.31,0:38:56.35,Default,,0,0,0,,Stop, Ochiai!
+Dialogue: 0,0:39:00.39,0:39:01.60,Default,,0,0,0,,Lalah?
+Dialogue: 0,0:39:11.43,0:39:13.47,Default,,0,0,0,,Why were they able to fire?
+Dialogue: 0,0:39:13.68,0:39:15.64,Default,,0,0,0,,And through the hull?
+Dialogue: 0,0:39:22.10,0:39:23.31,Default,,0,0,0,,Old man!
+Dialogue: 0,0:39:26.02,0:39:28.10,Default,,0,0,0,,Tsumugi! Tsumugi!
+Dialogue: 0,0:39:32.85,0:39:34.85,Default,,0,0,0,,The disintegration stopped!
+Dialogue: 0,0:39:35.06,0:39:36.47,Default,,0,0,0,,There's still Ena left!
+Dialogue: 0,0:39:36.68,0:39:39.27,Default,,0,0,0,,Why? We destroyed the core!
+Dialogue: 0,0:39:39.47,0:39:40.68,Default,,0,0,0,,Look.
+Dialogue: 0,0:39:42.47,0:39:44.14,Default,,0,0,0,,There's still core left!
+Dialogue: 0,0:39:44.35,0:39:46.27,Default,,0,0,0,,There was another he was hiding!
+Dialogue: 0,0:39:50.18,0:39:52.72,Default,,0,0,0,,I told you, Kobayashi.
+Dialogue: 0,0:39:52.93,0:39:55.72,Default,,0,0,0,,If something's really important,\Nyou need a spare!
+Dialogue: 0,0:40:07.85,0:40:11.02,Default,,0,0,0,,Kanata is heading away from\Nthe {\i1}Sidonia{\i0} at high speed!
+Dialogue: 0,0:40:22.22,0:40:26.06,Default,,0,0,0,,Wow, it blasted a hole clean through here!
+Dialogue: 0,0:40:26.27,0:40:28.85,Default,,0,0,0,,It's the only weapon capable of\Npenetrating a Superstructure.
+Dialogue: 0,0:40:29.06,0:40:31.60,Default,,0,0,0,,Even with the bare minimum of power we\Nwere able to scrape up from the {\i1}Sidonia,{\i0}
+Dialogue: 0,0:40:31.81,0:40:32.56,Default,,0,0,0,,it hit this hard.
+Dialogue: 0,0:40:32.77,0:40:38.68,Default,,0,0,0,,But our enemy, the Hybrid Kanata,\Nhas this same weapon.
+Dialogue: 0,0:40:45.89,0:40:48.35,Default,,0,0,0,,Tsumugi saved us again, huh?
+Dialogue: 0,0:40:48.56,0:40:49.52,Default,,0,0,0,,Yes.
+Dialogue: 0,0:40:49.72,0:40:53.97,Default,,0,0,0,,The civilian crew have sent\Na lot of thank you messages.
+Dialogue: 0,0:40:54.18,0:40:57.06,Default,,0,0,0,,Get well soon, Tsumugi.
+Dialogue: 0,0:40:57.27,0:41:01.27,Default,,0,0,0,,It's not just her. It's you too.
+Dialogue: 0,0:41:03.02,0:41:04.64,Default,,0,0,0,,You saved us all again.
+Dialogue: 0,0:41:04.85,0:41:06.77,Default,,0,0,0,,Everyone's grateful.
+Dialogue: 0,0:41:09.02,0:41:11.43,Default,,0,0,0,,Oh, how's Na gate?
+Dialogue: 0,0:41:14.14,0:41:16.43,Default,,0,0,0,,Still in the lCU.
+Dialogue: 0,0:41:16.64,0:41:22.10,Default,,0,0,0,,He's not in any danger, but it'll take two\Nto three weeks to get him back on his {\i1}feet.{\i0}
+Dialogue: 0,0:41:24.56,0:41:29.56,Default,,0,0,0,,Why do the exams take so long\Nfor a tiny injury like this?
+Dialogue: 0,0:41:29.77,0:41:31.77,Default,,0,0,0,,--Yamano-{\i1}san!{\i0}\N--Yamano-{\i1}senpai!{\i0}
+Dialogue: 0,0:41:31.97,0:41:34.72,Default,,0,0,0,,You caught the one who\Nattacked Tanikaze-{\i1}san,{\i0} right?
+Dialogue: 0,0:41:34.93,0:41:36.14,Default,,0,0,0,,Wow!
+Dialogue: 0,0:41:36.35,0:41:39.35,Default,,0,0,0,,Not entirely, no.
+Dialogue: 0,0:41:39.56,0:41:41.60,Default,,0,0,0,,Do you know what happened to her?
+Dialogue: 0,0:41:41.81,0:41:45.68,Default,,0,0,0,,Her body is still alive.\NIt was sent to Shinatose Labs.
+Dialogue: 0,0:41:45.89,0:41:49.85,Default,,0,0,0,,They found some kind of bug in her body...
+Dialogue: 0,0:41:50.06,0:41:51.43,Default,,0,0,0,,Bug?
+Dialogue: 0,0:41:53.64,0:41:55.35,Default,,0,0,0,,I got you!
+Dialogue: 0,0:41:58.77,0:42:01.68,Default,,0,0,0,,So they're thinking that other crew\Nmembers may be being controlled
+Dialogue: 0,0:42:01.89,0:42:03.72,Default,,0,0,0,,by the scientist Ochiai.
+Dialogue: 0,0:42:03.93,0:42:06.60,Default,,0,0,0,,We just got examined ourselves.
+Dialogue: 0,0:42:06.81,0:42:08.56,Default,,0,0,0,,Scary, huh?
+Dialogue: 0,0:42:08.77,0:42:10.77,Default,,0,0,0,,Both that woman and Norio Kunato
+Dialogue: 0,0:42:10.97,0:42:14.06,Default,,0,0,0,,were taken over by Ochiai\Nwithout even knowing it!
+Dialogue: 0,0:42:15.14,0:42:17.47,Default,,0,0,0,,Norio Kunato?
+Dialogue: 0,0:42:17.68,0:42:20.22,Default,,0,0,0,,Yes. From Kunato Developments.
+Dialogue: 0,0:42:20.43,0:42:23.89,Default,,0,0,0,,The scientist Ochiai had moved\Nhimself inside his body!
+Dialogue: 0,0:42:25.68,0:42:31.06,Default,,0,0,0,,His body was recovered and\Nis at Shinatose Labs too.
+Dialogue: 0,0:42:31.27,0:42:33.10,Default,,0,0,0,,I {\i1}see.{\i0}
+Dialogue: 0,0:42:33.31,0:42:35.27,Default,,0,0,0,,Inside Norio Kunato?
+Dialogue: 0,0:42:37.52,0:42:39.85,Default,,0,0,0,,Do we have to fight?
+Dialogue: 0,0:42:40.06,0:42:41.60,Default,,0,0,0,,Give it up, Lalah.
+Dialogue: 0,0:42:41.81,0:42:45.60,Default,,0,0,0,,We can't allow anything\Nto threaten {\i1}Sidonia.{\i0}
+Dialogue: 0,0:42:45.81,0:42:49.72,Default,,0,0,0,,Ochiai should still care about us!
+Dialogue: 0,0:42:49.93,0:42:52.39,Default,,0,0,0,,Captain, XO Midorikawa is {\i1}here.{\i0}
+Dialogue: 0,0:42:52.60,0:42:53.27,Default,,0,0,0,,Send her in.
+Dialogue: 0,0:42:53.47,0:42:54.85,Default,,0,0,0,,Excuse {\i1}me.{\i0}
+Dialogue: 0,0:42:55.89,0:42:57.64,Default,,0,0,0,,{\i1}Um...{\i0} excuse me!
+Dialogue: 0,0:42:59.85,0:43:01.47,Default,,0,0,0,,Hiyama-{\i1}san?{\i0}
+Dialogue: 0,0:43:03.31,0:43:08.97,Default,,0,0,0,,Midorikawa, what do we know about Ochiai,\NI mean, the Hybrid Kanata?
+Dialogue: 0,0:43:09.18,0:43:10.22,Default,,0,0,0,,We don't know where it is.
+Dialogue: 0,0:43:10.43,0:43:14.35,Default,,0,0,0,,It seems to have left Lem.
+Dialogue: 0,0:43:14.56,0:43:18.60,Default,,0,0,0,,It'll take time for him\Nto recover his Ena.
+Dialogue: 0,0:43:18.81,0:43:22.06,Default,,0,0,0,,He probably wanted to avoid the risk\Nof running into the Gauna before them.
+Dialogue: 0,0:43:22.27,0:43:27.77,Default,,0,0,0,,Right. Um, Captain,\Nmay I ask you something?
+Dialogue: 0,0:43:27.97,0:43:28.81,Default,,0,0,0,,Go ahead.
+Dialogue: 0,0:43:29.02,0:43:33.02,Default,,0,0,0,,Um, it's about Ochiai.
+Dialogue: 0,0:43:34.68,0:43:39.43,Default,,0,0,0,,He's supposed to be dead. Why is he alive?
+Dialogue: 0,0:43:39.64,0:43:44.35,Default,,0,0,0,,I thought you might know...
+Dialogue: 0,0:43:48.64,0:43:54.35,Default,,0,0,0,,Because... we are the immortal Council.
+Dialogue: 0,0:43:54.56,0:43:55.22,Default,,0,0,0,,Lalah!
+Dialogue: 0,0:43:55.43,0:43:57.39,Default,,0,0,0,,The immortal Council?
+Dialogue: 0,0:43:57.60,0:44:00.81,Default,,0,0,0,,The highest governing body on {\i1}Sidonia,{\i0}\Ncomprised of immortals...
+Dialogue: 0,0:44:01.02,0:44:04.39,Default,,0,0,0,,It wasn't an urban legend?
+Dialogue: 0,0:44:04.60,0:44:07.18,Default,,0,0,0,,We can't keep it a secret\Nany longer, Kobayashi.
+Dialogue: 0,0:44:07.39,0:44:10.47,Default,,0,0,0,,We should tel I her, at least.
+Dialogue: 0,0:44:16.60,0:44:17.93,Default,,0,0,0,,True.
+Dialogue: 0,0:44:20.10,0:44:22.77,Default,,0,0,0,,The material that can pierce\Na Gauna {\i1}core...{\i0} the Kabi...
+Dialogue: 0,0:44:22.97,0:44:26.14,Default,,0,0,0,,Do you know how it was discovered?
+Dialogue: 0,0:44:26.35,0:44:32.02,Default,,0,0,0,,Yes. Six hundred years ago, the {\i1}Sidonia{\i0}\Nencountered a mysterious ruin in space,
+Dialogue: 0,0:44:32.22,0:44:34.52,Default,,0,0,0,,where it was discovered by chance.
+Dialogue: 0,0:44:34.72,0:44:38.60,Default,,0,0,0,,We were the ones who investigated it.
+Dialogue: 0,0:44:40.18,0:44:44.81,Default,,0,0,0,,It was a special space that\Ncut off Heigus particles.
+Dialogue: 0,0:44:45.02,0:44:47.97,Default,,0,0,0,,We found the Gauna there.
+Dialogue: 0,0:44:48.18,0:44:49.39,Default,,0,0,0,,Gauna!
+Dialogue: 0,0:44:52.35,0:44:53.93,Default,,0,0,0,,--Run, Kobayashi!\N--Saito-kun!
+Dialogue: 0,0:44:54.14,0:44:55.02,Default,,0,0,0,,Suzuki was eaten!
+Dialogue: 0,0:44:55.22,0:44:58.77,Default,,0,0,0,,Ochiai, give the order to retreat!
+Dialogue: 0,0:44:58.97,0:45:04.56,Default,,0,0,0,,We didn't have a way to fight back.\NWe had no choice but to go further in.
+Dialogue: 0,0:45:04.77,0:45:09.22,Default,,0,0,0,,In that space, with nowhere to run,\Nwe saw it for the first time.
+Dialogue: 0,0:45:09.43,0:45:14.18,Default,,0,0,0,,We discovered the one way to\Ndefeat the Gauna, the Kabi,
+Dialogue: 0,0:45:14.39,0:45:19.14,Default,,0,0,0,,and became heroes, the first in\N{\i1}Sidonia{\i0}'s history to defeat them.
+Dialogue: 0,0:45:20.52,0:45:22.02,Default,,0,0,0,,And...
+Dialogue: 0,0:45:22.22,0:45:25.43,Default,,0,0,0,,That's where the research\Ninto immortality began.
+Dialogue: 0,0:45:28.52,0:45:31.85,Default,,0,0,0,,Ochiai dedicated himself\Nto researching the Gauna.
+Dialogue: 0,0:45:32.06,0:45:36.14,Default,,0,0,0,,He came to believe that they\Nmay be the ultimate life form.
+Dialogue: 0,0:45:36.35,0:45:40.43,Default,,0,0,0,,And at last, he tried to\Nfuse human and Gauna.
+Dialogue: 0,0:45:40.64,0:45:44.47,Default,,0,0,0,,Ochiai was obsessed with the Gauna.
+Dialogue: 0,0:45:44.68,0:45:51.64,Default,,0,0,0,,And a century ago, when he created the\NHybrid, he parted ways with the {\i1}Sidonia.{\i0}
+Dialogue: 0,0:45:51.85,0:45:59.93,Default,,0,0,0,,He ejected the Kabizashi and allowed the\NGauna inside, causing the 4th Gauna War.
+Dialogue: 0,0:46:00.14,0:46:01.31,Default,,0,0,0,,You know that much, right?
+Dialogue: 0,0:46:01.52,0:46:06.97,Default,,0,0,0,,That was... because he wanted to prove\Nthe Gauna were after the Kabi!
+Dialogue: 0,0:46:07.18,0:46:09.93,Default,,0,0,0,,In fact, the Gauna are\Ndrawn not just by the Kabi,
+Dialogue: 0,0:46:10.14,0:46:13.52,Default,,0,0,0,,but by anything that uses\Nthe Heigus particles.
+Dialogue: 0,0:46:13.72,0:46:15.27,Default,,0,0,0,,That's why the {\i1}Sidonia{\i0} was in danger.
+Dialogue: 0,0:46:15.47,0:46:18.31,Default,,0,0,0,,We captured Ochiai and\Ntook his research data,
+Dialogue: 0,0:46:18.52,0:46:22.27,Default,,0,0,0,,locking them both securely away\Nbeneath Kunato Developments.
+Dialogue: 0,0:46:22.47,0:46:26.56,Default,,0,0,0,,But he rebelled against us again.
+Dialogue: 0,0:46:26.77,0:46:29.85,Default,,0,0,0,,The blood worm that we\Nfound in Kunato's body
+Dialogue: 0,0:46:30.06,0:46:33.72,Default,,0,0,0,,was used as a medium\Nto take over his body.
+Dialogue: 0,0:46:44.43,0:46:45.68,Default,,0,0,0,,What day is it?
+Dialogue: 0,0:46:46.77,0:46:49.93,Default,,0,0,0,,I've been out for that long?
+Dialogue: 0,0:46:50.14,0:46:52.39,Default,,0,0,0,,Wait, Tanikaze!
+Dialogue: 0,0:46:52.60,0:46:53.89,Default,,0,0,0,,I'm fine!
+Dialogue: 0,0:47:00.39,0:47:01.60,Default,,0,0,0,,I'm home!
+Dialogue: 0,0:47:06.64,0:47:08.22,Default,,0,0,0,,Nobody's here?
+Dialogue: 0,0:47:13.02,0:47:13.39,Default,,0,0,0,,"Tsumugi "
+Dialogue: 0,0:47:13.39,0:47:14.64,Default,,0,0,0,,"Tsumugi "\NTsumugi?
+Dialogue: 0,0:47:14.64,0:47:20.85,Default,,0,0,0,,"Tsumugi "
+Dialogue: 0,0:47:20.85,0:47:21.93,Default,,0,0,0,,"Tsumugi "\Nls somebody here? ls somebody here?
+Dialogue: 0,0:47:21.93,0:47:24.27,Default,,0,0,0,,Is somebody here? ls somebody here?
+Dialogue: 0,0:47:36.93,0:47:38.18,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,0:47:42.60,0:47:44.18,Default,,0,0,0,,Tanikaze-{\i1}san...{\i0}
+Dialogue: 0,0:47:47.97,0:47:50.06,Default,,0,0,0,,I'm so glad.
+Dialogue: 0,0:47:50.27,0:47:53.35,Default,,0,0,0,,You're safe.
+Dialogue: 0,0:47:53.56,0:47:55.27,Default,,0,0,0,,I'm so glad...
+Dialogue: 0,0:48:00.10,0:48:04.68,Default,,0,0,0,,Me too... I thought you were {\i1}gone...{\i0}
+Dialogue: 0,0:48:08.35,0:48:12.72,Default,,0,0,0,,Thank you, Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,0:48:12.93,0:48:15.18,Default,,0,0,0,,Are you okay now?
+Dialogue: 0,0:48:15.39,0:48:17.14,Default,,0,0,0,,I heard you did something crazy!
+Dialogue: 0,0:48:17.35,0:48:19.77,Default,,0,0,0,,I wasn't even really thinking...
+Dialogue: 0,0:48:19.97,0:48:24.89,Default,,0,0,0,,Are you worried about me, Tanikaze-{\i1}san?{\i0}
+Dialogue: 0,0:48:25.10,0:48:26.81,Default,,0,0,0,,Of course!
+Dialogue: 0,0:48:30.39,0:48:37.10,Default,,0,0,0,,And that'{\i1}s...{\i0} because I'm needed\Nas a weapon for {\i1}Sidonia?{\i0}
+Dialogue: 0,0:48:37.31,0:48:38.81,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:48:39.02,0:48:41.72,Default,,0,0,0,,I'm sorry! I know it's\Nnot the time, but--
+Dialogue: 0,0:48:41.93,0:48:45.72,Default,,0,0,0,,No, I want to hear you say it!
+Dialogue: 0,0:48:48.52,0:48:53.31,Default,,0,0,0,,If I died, would you...?
+Dialogue: 0,0:48:53.52,0:48:56.22,Default,,0,0,0,,That won't happen! I Fromise!
+Dialogue: 0,0:49:00.27,0:49:01.85,Default,,0,0,0,,Never talk...
+Dialogue: 0,0:49:03.64,0:49:05.56,Default,,0,0,0,,...about dying again,
+Dialogue: 0,0:49:07.64,0:49:08.97,Default,,0,0,0,,Tsumugi...
+Dialogue: 0,0:49:15.77,0:49:17.14,Default,,0,0,0,,Fromise {\i1}me.{\i0}
+Dialogue: 0,0:49:19.72,0:49:20.93,Default,,0,0,0,,Okay!
+Dialogue: 0,0:49:42.68,0:49:49.89,Default,,0,0,0,,...will be moving. We thank those\Nof you in the residential block.
+Dialogue: 0,0:49:52.06,0:49:53.64,Default,,0,0,0,,See, it's open.
+Dialogue: 0,0:49:53.85,0:49:56.06,Default,,0,0,0,,O-Okay!
+Dialogue: 0,0:49:56.27,0:49:58.97,Default,,0,0,0,,You don't need to be so nervous.
+Dialogue: 0,0:49:59.18,0:50:00.93,Default,,0,0,0,,Now let's go.
+Dialogue: 0,0:50:04.22,0:50:06.97,Default,,0,0,0,,D-Don't let me go!
+Dialogue: 0,0:50:23.47,0:50:27.43,Default,,0,0,0,,Wow! I'm flying!
+Dialogue: 0,0:50:28.31,0:50:30.35,Default,,0,0,0,,Hasn't that happened a lot of times?
+Dialogue: 0,0:50:33.72,0:50:35.77,Default,,0,0,0,,You seem fine now, huh?
+Dialogue: 0,0:50:38.56,0:50:39.77,Default,,0,0,0,,Yes!
+Dialogue: 0,0:50:48.35,0:50:53.60,Default,,0,0,0,,Tanikaze-{\i1}san,{\i0} how'd you get permission\Nfor me to go to the residential block?
+Dialogue: 0,0:50:53.81,0:50:56.39,Default,,0,0,0,,The captain gave special permission.
+Dialogue: 0,0:51:02.14,0:51:04.93,Default,,0,0,0,,Is it okay for me to get\Nthis close to a building?
+Dialogue: 0,0:51:05.14,0:51:06.18,Default,,0,0,0,,It's fine.
+Dialogue: 0,0:51:06.39,0:51:10.02,Default,,0,0,0,,This is the oldest part of {\i1}Sidonia.{\i0}
+Dialogue: 0,0:51:10.22,0:51:12.35,Default,,0,0,0,,Nobody lives {\i1}here.{\i0}
+Dialogue: 0,0:51:12.56,0:51:16.14,Default,,0,0,0,,If you sit there,\Nthe building will collapse!
+Dialogue: 0,0:51:17.56,0:51:19.06,Default,,0,0,0,,It's fine.
+Dialogue: 0,0:51:29.27,0:51:31.43,Default,,0,0,0,,Looks like someone else was here first.
+Dialogue: 0,0:51:31.64,0:51:33.56,Default,,0,0,0,,We'll be going.
+Dialogue: 0,0:51:33.77,0:51:35.22,Default,,0,0,0,,Take your time!
+Dialogue: 0,0:51:44.22,0:51:46.06,Default,,0,0,0,,Wh-Where are we?
+Dialogue: 0,0:51:46.27,0:51:49.60,Default,,0,0,0,,It's the sea. You said you\Nwanted to swim, right?
+Dialogue: 0,0:51:52.31,0:51:53.52,Default,,0,0,0,,The sea!
+Dialogue: 0,0:51:57.31,0:51:59.18,Default,,0,0,0,,It smells so good, right En?
+Dialogue: 0,0:51:59.39,0:52:02.89,Default,,0,0,0,,I decided to use some fancy tea,\Njust for today.
+Dialogue: 0,0:52:03.10,0:52:06.81,Default,,0,0,0,,Hey! Hey, hey!
+Dialogue: 0,0:52:21.97,0:52:24.56,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,0:52:24.77,0:52:28.89,Default,,0,0,0,,It's the pleasant scent\Nof the sea, right En?
+Dialogue: 0,0:52:33.89,0:52:38.06,Default,,0,0,0,,Tanikaze-{\i1}san,{\i0} thank you so much!
+Dialogue: 0,0:52:38.27,0:52:42.72,Default,,0,0,0,,I. {\i1}. .{\i0} never thought I'd get a chance\Nto do something like this.
+Dialogue: 0,0:52:42.93,0:52:49.93,Default,,0,0,0,,When I saw the residential block today,\NI was so excited, I forgot I could fly!
+Dialogue: 0,0:52:51.89,0:52:53.89,Default,,0,0,0,,That's why you were so scared?
+Dialogue: 0,0:52:54.10,0:52:55.43,Default,,0,0,0,,Yes.
+Dialogue: 0,0:52:55.64,0:52:59.93,Default,,0,0,0,,But it was a new experience,\NI had so much fun!
+Dialogue: 0,0:53:00.14,0:53:02.22,Default,,0,0,0,,I'm so happy I could die...
+Dialogue: 0,0:53:04.52,0:53:07.43,Default,,0,0,0,,I did it again...
+Dialogue: 0,0:53:07.64,0:53:09.14,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:53:17.43,0:53:19.02,Default,,0,0,0,,What's wrong, Tsumugi?
+Dialogue: 0,0:53:25.56,0:53:27.10,Default,,0,0,0,,It's nothing!
+Dialogue: 0,0:53:30.43,0:53:31.64,Default,,0,0,0,,Tsumugi?
+Dialogue: 0,0:53:34.52,0:53:35.72,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:53:39.10,0:53:44.77,Default,,0,0,0,,You were trying so hard\Nto let me have fun...
+Dialogue: 0,0:53:48.43,0:53:49.68,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:53:50.77,0:53:55.14,Default,,0,0,0,,I'll protect you no matter what, Tsumugi.
+Dialogue: 0,0:53:55.35,0:53:56.89,Default,,0,0,0,,So don't cry.
+Dialogue: 0,0:53:58.27,0:53:59.68,Default,,0,0,0,,I...
+Dialogue: 0,0:54:02.14,0:54:06.18,Default,,0,0,0,,I'm not scared of dying in battle at all!
+Dialogue: 0,0:54:11.81,0:54:16.47,Default,,0,0,0,,But... if... if...
+Dialogue: 0,0:54:17.52,0:54:22.31,Default,,0,0,0,,If I could be a normal size,
+Dialogue: 0,0:54:22.52,0:54:24.39,Default,,0,0,0,,be human...
+Dialogue: 0,0:54:26.39,0:54:31.47,Default,,0,0,0,,...and then be with you, just {\i1}once...{\i0}
+Dialogue: 0,0:54:31.68,0:54:35.10,Default,,0,0,0,,When I think about that...\NI can't stop crying!
+Dialogue: 0,0:54:45.22,0:54:47.35,Default,,0,0,0,,What am I saying?
+Dialogue: 0,0:54:49.85,0:54:52.02,Default,,0,0,0,,It doesn't matter whether you're human!
+Dialogue: 0,0:54:54.93,0:54:56.89,Default,,0,0,0,,You're fine as you are!
+Dialogue: 0,0:54:57.10,0:54:58.97,Default,,0,0,0,,It doesn't matter how big you are!
+Dialogue: 0,0:54:59.18,0:55:02.22,Default,,0,0,0,,You're only 15 meters\Ntaller than me, anyway!
+Dialogue: 0,0:55:02.43,0:55:06.56,Default,,0,0,0,,I'm going to live a long time,
+Dialogue: 0,0:55:06.77,0:55:10.47,Default,,0,0,0,,so that I can be with you as\Nlong as possible until I die!
+Dialogue: 0,0:55:16.14,0:55:18.14,Default,,0,0,0,,I love you, Tsumugi!
+Dialogue: 0,0:55:27.93,0:55:31.02,Default,,0,0,0,,Tanikaze, I'm feeling dizzy...
+Dialogue: 0,0:55:31.22,0:55:32.43,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:55:37.68,0:55:40.10,Default,,0,0,0,,T-Tanikaze-{\i1}san?{\i0}
+Dialogue: 0,0:55:50.06,0:55:51.52,Default,,0,0,0,,A-Are you okay?
+Dialogue: 0,0:56:38.14,0:56:49.72,Default,,0,0,0,,Binding memories together,\Nfar beyond the horizon
+Dialogue: 0,0:56:49.93,0:56:51.18,Default,,0,0,0,,--What?\N--What's going on?
+Dialogue: 0,0:56:51.18,0:56:52.02,Default,,0,0,0,,The two are connected by a life they know is real --What?\N--What's going on?
+Dialogue: 0,0:56:52.02,0:56:52.22,Default,,0,0,0,,The two are connected by\Na life they know is real
+Dialogue: 0,0:56:52.22,0:56:54.68,Default,,0,0,0,,The two are connected by a life they know is real\NThere's music throughout the whole residential block...
+Dialogue: 0,0:56:54.68,0:56:56.35,Default,,0,0,0,,The two are connected by\Na life they know is real
+Dialogue: 0,0:56:56.35,0:56:59.10,Default,,0,0,0,,The two are connected by a life they\Nknow is real It's kind of a sad song...
+Dialogue: 0,0:56:59.10,0:56:59.31,Default,,0,0,0,,The two are connected by\Na life they know is real
+Dialogue: 0,0:56:59.31,0:57:02.52,Default,,0,0,0,,The two are connected by a life they know\Nis real Yes. It was popular back on Earth.
+Dialogue: 0,0:57:02.52,0:57:03.10,Default,,0,0,0,,Yes. It was popular back on Earth.
+Dialogue: 0,0:57:03.93,0:57:04.81,Default,,0,0,0,,Heart and heart, a brief ephemeral moment
+Dialogue: 0,0:57:04.81,0:57:08.89,Default,,0,0,0,,Heart and heart, a brief ephemeral moment\NThis voice... It couldn't {\i1}be.{\i0}
+Dialogue: 0,0:57:08.89,0:57:13.81,Default,,0,0,0,,Heart and heart, a brief ephemeral moment
+Dialogue: 0,0:57:13.81,0:57:16.39,Default,,0,0,0,,Heart and heart, a brief ephemeral moment\Nizana-{\i1}san,{\i0} let's make sure we come back safe.
+Dialogue: 0,0:57:16.39,0:57:16.60,Default,,0,0,0,,Izana-{\i1}san,{\i0} let's make\Nsure we come back safe.
+Dialogue: 0,0:57:16.60,0:57:17.18,Default,,0,0,0,,I will protect you, and weave the threads of life\Nizana-{\i1}san,{\i0} let's make sure we come back safe.
+Dialogue: 0,0:57:17.18,0:57:18.27,Default,,0,0,0,,I will protect you,\Nand weave the threads of life
+Dialogue: 0,0:57:18.27,0:57:19.47,Default,,0,0,0,,I will protect you, and\Nweave the threads of life Yeah.
+Dialogue: 0,0:57:19.47,0:57:29.10,Default,,0,0,0,,I will protect you,\Nand weave the threads of life
+Dialogue: 0,0:57:45.18,0:57:48.18,Default,,0,0,0,,I heard you left the hospital\Nand went back to being a pilot.
+Dialogue: 0,0:57:48.39,0:57:52.06,Default,,0,0,0,,The Doctor proved my innocence.
+Dialogue: 0,0:57:53.72,0:57:56.89,Default,,0,0,0,,Will Mozuku go back to normal?
+Dialogue: 0,0:57:57.10,0:58:01.43,Default,,0,0,0,,We won't know how much of her mind and\Nmemories we can bring back until we try.
+Dialogue: 0,0:58:01.64,0:58:04.27,Default,,0,0,0,,But we can regenerate her body.
+Dialogue: 0,0:58:04.47,0:58:07.06,Default,,0,0,0,,I'm the one who broke Ochiai's seal,
+Dialogue: 0,0:58:07.27,0:58:13.31,Default,,0,0,0,,for my own glory and to get at Tanikaze.
+Dialogue: 0,0:58:13.52,0:58:16.52,Default,,0,0,0,,Mozuku did nothing wrong!
+Dialogue: 0,0:58:16.72,0:58:21.56,Default,,0,0,0,,{\i1}Please...{\i0} save her!
+Dialogue: 0,0:58:21.77,0:58:23.39,Default,,0,0,0,,Kunato-{\i1}kun...{\i0}
+Dialogue: 0,0:58:29.72,0:58:32.52,Default,,0,0,0,," Upgraded Tsugumori"
+Dialogue: 0,0:58:34.60,0:58:39.85,Default,,0,0,0,,Are you thinking that there's\Nno place for you on the {\i1}Sidonia?{\i0}
+Dialogue: 0,0:58:41.14,0:58:42.85,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:58:43.06,0:58:46.77,Default,,0,0,0,,I used to think the same thing, {\i1}so...{\i0}
+Dialogue: 0,0:58:49.02,0:58:51.56,Default,,0,0,0,,I'm Toutarou Yamano.
+Dialogue: 0,0:58:51.77,0:58:53.06,Default,,0,0,0,,Yamano?
+Dialogue: 0,0:58:53.27,0:58:58.93,Default,,0,0,0,,Yes. Eiko Yamano, the one who\Nthe Gauna ate, was my sister.
+Dialogue: 0,0:58:59.93,0:59:03.39,Default,,0,0,0,,She was on your team,\Nalong with you and Tanikaze.
+Dialogue: 0,0:59:05.14,0:59:07.68,Default,,0,0,0,,She had a brother?
+Dialogue: 0,0:59:07.89,0:59:11.10,Default,,0,0,0,,I was still young when she died.
+Dialogue: 0,0:59:13.81,0:59:17.31,Default,,0,0,0,,Do you know how many years\Nit's been since then?
+Dialogue: 0,0:59:17.52,0:59:22.39,Default,,0,0,0,,Hah, hah, hah! Your sister's a Gauna!
+Dialogue: 0,0:59:22.60,0:59:25.22,Default,,0,0,0,,You should just throw\Nyourself into the reactor!
+Dialogue: 0,0:59:28.02,0:59:29.97,Default,,0,0,0,,Sister...
+Dialogue: 0,0:59:30.18,0:59:31.81,Default,,0,0,0,,Suppression Force down!
+Dialogue: 0,0:59:32.02,0:59:34.60,Default,,0,0,0,,The Gauna have breached\Nour final defense line!
+Dialogue: 0,0:59:37.97,0:59:39.56,Default,,0,0,0,,I {\i1}see...{\i0}
+Dialogue: 0,0:59:39.77,0:59:42.47,Default,,0,0,0,,It felt like it was yesterday.
+Dialogue: 0,0:59:42.68,0:59:45.93,Default,,0,0,0,,I had you join my team.
+Dialogue: 0,0:59:46.14,0:59:47.22,Default,,0,0,0,,I look forward to working with you.
+Dialogue: 0,0:59:47.43,0:59:50.60,Default,,0,0,0,,Yes, me too.
+Dialogue: 0,0:59:55.06,0:59:57.77,Default,,0,0,0,,We need to get this thing\Nrunning in 60 hours!
+Dialogue: 0,0:59:57.97,1:00:00.60,Default,,0,0,0,,You there! No slacking!
+Dialogue: 0,1:00:00.81,1:00:04.85,Default,,0,0,0,,The Large Gauna Cluster is close,\Nbut I think we'll make it.
+Dialogue: 0,1:00:11.64,1:00:14.89,Default,,0,0,0,,The Large Gauna Cluster\Nhas passed Planet Eight.
+Dialogue: 0,1:00:15.10,1:00:18.52,Default,,0,0,0,,It will reach us in 240 hours.
+Dialogue: 0,1:00:18.72,1:00:20.43,Default,,0,0,0,,If the {\i1}Yukimori{\i0} gets built,
+Dialogue: 0,1:00:20.64,1:00:25.02,Default,,0,0,0,,we can fire the Graviton Radiation\NEmitter before the enemy arrives.
+Dialogue: 0,1:00:25.22,1:00:27.77,Default,,0,0,0,,All we have to do now\Nis find the primary {\i1}core...{\i0}
+Dialogue: 0,1:00:28.89,1:00:29.27,Default,,0,0,0,,The Large Gauna Cluster\Nis sending Gauna to Lem!
+Dialogue: 0,1:00:29.27,1:00:32.68,Default,,0,0,0,,"Warning " The Large Gauna\NCluster is sending Gauna to Lem!
+Dialogue: 0,1:00:32.68,1:00:32.89,Default,,0,0,0,,"Warning "
+Dialogue: 0,1:00:32.89,1:00:33.81,Default,,0,0,0,,"Warning "\NAre they...?
+Dialogue: 0,1:00:33.81,1:00:34.02,Default,,0,0,0,,"Warning "
+Dialogue: 0,1:00:34.02,1:00:34.39,Default,,0,0,0,,"Warning " A large number of\NGauna Pods are heading for Lem!
+Dialogue: 0,1:00:34.39,1:00:37.89,Default,,0,0,0,,A large number of Gauna Pods\Nare heading for Lem!
+Dialogue: 0,1:00:38.10,1:00:40.18,Default,,0,0,0,,They're after the collectors!
+Dialogue: 0,1:00:40.39,1:00:44.93,Default,,0,0,0,,At their current rate of speed,\Nthey'll reach Lem within 48 hours!
+Dialogue: 0,1:00:45.14,1:00:50.60,Default,,0,0,0,,Did they analyze the brain of the pilot\Nthe lntelligent-Type Gauna devoured,
+Dialogue: 0,1:00:50.81,1:00:53.14,Default,,0,0,0,,and learn our plans?
+Dialogue: 0,1:00:53.35,1:00:57.60,Default,,0,0,0,,Midorikawa, form a Suppression Force\Ncomprised of all {\i1}Mizukis{\i0} and Series 19s,
+Dialogue: 0,1:00:57.81,1:00:58.93,Default,,0,0,0,,and launch immediately.
+Dialogue: 0,1:01:02.18,1:01:03.39,Default,,0,0,0,,Yes ma 'am!
+Dialogue: 0,1:01:07.93,1:01:12.43,Default,,0,0,0,,XO Midorikawa to all ships\Nin the {\i1}Mizuki fleet.{\i0}
+Dialogue: 0,1:01:12.64,1:01:18.47,Default,,0,0,0,,We are heading to Lem to defend\Nthe Stellar Energy Collectors.
+Dialogue: 0,1:01:19.93,1:01:23.81,Default,,0,0,0,,Is it okay to send this many ships with\Nthe Large Gauna Cluster so close?
+Dialogue: 0,1:01:24.02,1:01:26.85,Default,,0,0,0,,If we lose the collectors, we lose anyway.
+Dialogue: 0,1:01:27.06,1:01:29.31,Default,,0,0,0,,I thought they weren't\Ngoing to attack them.
+Dialogue: 0,1:01:29.52,1:01:32.52,Default,,0,0,0,,Well, it's the Gauna. Who knows?
+Dialogue: 0,1:01:32.72,1:01:35.14,Default,,0,0,0,,The Suppression Force has\Ncompleted their nine-ship linkage.
+Dialogue: 0,1:01:35.35,1:01:36.56,Default,,0,0,0,,Go!
+Dialogue: 0,1:01:42.31,1:01:43.72,Default,,0,0,0,,Tanikaze-{\i1}san...{\i0}
+Dialogue: 0,1:01:45.60,1:01:46.81,Default,,0,0,0,,Tsumugi.
+Dialogue: 0,1:01:48.06,1:01:50.22,Default,,0,0,0,,You want it done in two days?
+Dialogue: 0,1:01:50.43,1:01:52.27,Default,,0,0,0,,It's not that easy!
+Dialogue: 0,1:01:52.47,1:01:53.56,Default,,0,0,0,,We'll do what we have to.
+Dialogue: 0,1:01:53.77,1:01:56.68,Default,,0,0,0,,Our top priority is tuning up the rear\Npropulsion system, and {\i1}then...{\i0}
+Dialogue: 0,1:01:56.81,1:01:59.39,Default,,0,0,0,,"Tsumugi "
+Dialogue: 0,1:02:12.93,1:02:14.14,Default,,0,0,0,,Tsumugi.
+Dialogue: 0,1:02:20.27,1:02:21.56,Default,,0,0,0,,Captain?
+Dialogue: 0,1:02:21.77,1:02:23.56,Default,,0,0,0,,I want to talk to you.
+Dialogue: 0,1:02:23.77,1:02:25.02,Default,,0,0,0,,Do you have a moment?
+Dialogue: 0,1:02:32.64,1:02:34.18,Default,,0,0,0,,Captain?
+Dialogue: 0,1:02:35.97,1:02:38.56,Default,,0,0,0,,Where do I start?
+Dialogue: 0,1:02:38.77,1:02:40.72,Default,,0,0,0,,It was so long ago...
+Dialogue: 0,1:02:42.06,1:02:47.56,Default,,0,0,0,,I was in my teens, so about 700 years ago.
+Dialogue: 0,1:02:47.77,1:02:49.31,Default,,0,0,0,,Seven hundred years?
+Dialogue: 0,1:02:49.52,1:02:54.39,Default,,0,0,0,,Yes, I guess it's been that long...
+Dialogue: 0,1:02:56.77,1:03:01.89,Default,,0,0,0,,Back then, I was just a\Ngirl who became a pilot,
+Dialogue: 0,1:03:02.10,1:03:04.77,Default,,0,0,0,,because there was a pilot I looked up to.
+Dialogue: 0,1:03:04.97,1:03:09.64,Default,,0,0,0,,They were a better pilot than anyone {\i1}else.{\i0}
+Dialogue: 0,1:03:09.85,1:03:12.60,Default,,0,0,0,,They'd even managed to defeat a Gauna,
+Dialogue: 0,1:03:12.81,1:03:14.43,Default,,0,0,0,,back when the Gardes\Nwere far less powerful
+Dialogue: 0,1:03:14.64,1:03:17.31,Default,,0,0,0,,and there was no Kabi.
+Dialogue: 0,1:03:17.31,1:03:17.60,Default,,0,0,0,," Hiroki Saito defeats another Gauna! "\Nand there was no Kabi.
+Dialogue: 0,1:03:17.60,1:03:17.81,Default,,0,0,0,," Hiroki Saito defeats another Gauna! "
+Dialogue: 0,1:03:17.81,1:03:21.22,Default,,0,0,0,," Hiroki Saito defeats another Gauna! " A true\Ngenius, head and shoulders above everyone {\i1}else.{\i0}
+Dialogue: 0,1:03:21.22,1:03:21.43,Default,,0,0,0,," Hiroki Saito defeats another Gauna! "
+Dialogue: 0,1:03:21.43,1:03:26.72,Default,,0,0,0,," Hiroki Saito defeats another Gauna! " There was even a\Nplan to take their personality and memories and copy them.
+Dialogue: 0,1:03:26.72,1:03:27.35,Default,,0,0,0,,There was even a plan to take their\Npersonality and memories and copy them.
+Dialogue: 0,1:03:27.56,1:03:31.64,Default,,0,0,0,,That was Hiroki Saito.
+Dialogue: 0,1:03:31.85,1:03:34.68,Default,,0,0,0,,The one who raised you underground.
+Dialogue: 0,1:03:34.89,1:03:37.72,Default,,0,0,0,,M-My grandfather?
+Dialogue: 0,1:03:37.93,1:03:40.06,Default,,0,0,0,,But... 700 years ago...
+Dialogue: 0,1:03:40.27,1:03:42.89,Default,,0,0,0,,He wasn't your grandfather.
+Dialogue: 0,1:03:43.10,1:03:48.39,Default,,0,0,0,,You are Hiroki Saito's clone.
+Dialogue: 0,1:03:48.60,1:03:52.35,Default,,0,0,0,,A special version, made using\Nmany forbidden...
+Dialogue: 0,1:03:53.89,1:03:55.56,Default,,0,0,0,,...genetic technologies.
+Dialogue: 0,1:03:55.77,1:03:59.56,Default,,0,0,0,,She told me everything.
+Dialogue: 0,1:04:00.64,1:04:06.64,Default,,0,0,0,,My grandfather, her, and Hiyama-{\i1}san,{\i0}\Nand the scientist Ochiai.
+Dialogue: 0,1:04:08.02,1:04:11.18,Default,,0,0,0,,The captain had seemed\Nso far away and out of reach,
+Dialogue: 0,1:04:11.39,1:04:16.64,Default,,0,0,0,,but now she seemed like someone\NI'd known for a long time.
+Dialogue: 0,1:04:18.02,1:04:20.97,Default,,0,0,0,,Thank you for telling {\i1}me.{\i0}
+Dialogue: 0,1:04:21.18,1:04:27.14,Default,,0,0,0,,I've done whatever it took\Nto keep {\i1}Sidonia{\i0} alive.
+Dialogue: 0,1:04:27.35,1:04:30.72,Default,,0,0,0,,But Saito denied immortality.
+Dialogue: 0,1:04:30.93,1:04:34.10,Default,,0,0,0,,He raised you in the usual way.
+Dialogue: 0,1:04:36.14,1:04:42.02,Default,,0,0,0,,Maybe what I've done is the same\Nas Ochiai, just to a lesser {\i1}degree.{\i0}
+Dialogue: 0,1:04:42.22,1:04:43.60,Default,,0,0,0,,Captain...
+Dialogue: 0,1:04:44.85,1:04:50.52,Default,,0,0,0,,Even now, I'm sending you and\Nthe other pilots to your deaths,
+Dialogue: 0,1:04:50.72,1:04:54.97,Default,,0,0,0,,and telling myself it's\Nto protect {\i1}Sidonia.{\i0}
+Dialogue: 0,1:05:02.27,1:05:06.10,Default,,0,0,0,,Maybe I'm a little tired.
+Dialogue: 0,1:05:06.31,1:05:10.10,Default,,0,0,0,,{\i1}Sidonia{\i0} only made it\Nthis far because of you!
+Dialogue: 0,1:05:15.35,1:05:19.93,Default,,0,0,0,,Grandpa looked really satisfied,\Nnear the end.
+Dialogue: 0,1:05:20.14,1:05:21.56,Default,,0,0,0,,Tanikaze...
+Dialogue: 0,1:05:21.77,1:05:25.02,Default,,0,0,0,,I believe in you, Captain!
+Dialogue: 0,1:05:28.77,1:05:32.93,Default,,0,0,0,,This will be our last battle.
+Dialogue: 0,1:05:33.14,1:05:36.22,Default,,0,0,0,,I'm counting on you, Tanikaze.
+Dialogue: 0,1:05:36.43,1:05:37.64,Default,,0,0,0,,Yes ma 'am!
+Dialogue: 0,1:05:41.35,1:05:44.31,Default,,0,0,0,,The Gauna force heading\Nto Lem has split up!
+Dialogue: 0,1:05:44.52,1:05:46.06,Default,,0,0,0,,One is heading towards us!
+Dialogue: 0,1:05:46.27,1:05:48.43,Default,,0,0,0,,--How many?\N--Multiple Gauna Pods,
+Dialogue: 0,1:05:48.64,1:05:52.02,Default,,0,0,0,,containing approximately\N6,000 in each one of them!
+Dialogue: 0,1:05:54.85,1:05:58.14,Default,,0,0,0,,They want to delay us. Which means...
+Dialogue: 0,1:05:58.35,1:05:59.97,Default,,0,0,0,,We'll shake them off at full speed.
+Dialogue: 0,1:06:00.18,1:06:02.31,Default,,0,0,0,,All ships, move to high alert!
+Dialogue: 0,1:06:05.52,1:06:07.81,Default,,0,0,0,,Ga-729 is firing a Heigus Particle Cannon!
+Dialogue: 0,1:06:11.14,1:06:12.35,Default,,0,0,0,,Evasive maneuvers!
+Dialogue: 0,1:06:21.02,1:06:23.31,Default,,0,0,0,,This is the Suppression Force.\NWe have engaged the Gauna!
+Dialogue: 0,1:06:23.52,1:06:24.35,Default,,0,0,0,,What's the situation?
+Dialogue: 0,1:06:24.56,1:06:26.31,Default,,0,0,0,,The {\i1}Mizuki{\i0}'s link has been broken.
+Dialogue: 0,1:06:26.52,1:06:27.68,Default,,0,0,0,,Their speed is dropping!
+Dialogue: 0,1:06:27.89,1:06:29.60,Default,,0,0,0,,The Suppression Force\Nwas attacked en route?
+Dialogue: 0,1:06:29.81,1:06:32.35,Default,,0,0,0,,The Garde Units and\NTsumugi are engaging them!
+Dialogue: 0,1:06:34.68,1:06:35.89,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:06:42.97,1:06:45.85,Default,,0,0,0,,They keep aiming for us specifically!
+Dialogue: 0,1:06:46.06,1:06:48.10,Default,,0,0,0,,Link up the {\i1}Mizukis{\i0} again!
+Dialogue: 0,1:06:50.85,1:06:52.60,Default,,0,0,0,,Ship #8 is falling behind!
+Dialogue: 0,1:06:52.81,1:06:54.06,Default,,0,0,0,,Our propulsion system is damaged.
+Dialogue: 0,1:06:54.27,1:06:55.77,Default,,0,0,0,,Go on without us!
+Dialogue: 0,1:06:58.06,1:07:01.68,Default,,0,0,0,,Garde Units, return to your ships!
+Dialogue: 0,1:07:01.89,1:07:03.81,Default,,0,0,0,,There's no end of them!
+Dialogue: 0,1:07:04.02,1:07:05.68,Default,,0,0,0,,They're leaving us!
+Dialogue: 0,1:07:05.89,1:07:07.35,Default,,0,0,0,,It's over!
+Dialogue: 0,1:07:08.39,1:07:09.68,Default,,0,0,0,,They're leaving!
+Dialogue: 0,1:07:09.89,1:07:12.02,Default,,0,0,0,,Don't give up, everyone!
+Dialogue: 0,1:07:12.22,1:07:13.39,Default,,0,0,0,,Let's go back together!
+Dialogue: 0,1:07:13.60,1:07:14.81,Default,,0,0,0,,Tsumugi-{\i1}san!{\i0}
+Dialogue: 0,1:07:21.02,1:07:21.31,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:07:21.31,1:07:21.64,Default,,0,0,0,," Contact Lost "\NTsumugi!
+Dialogue: 0,1:07:21.64,1:07:21.85,Default,,0,0,0,," Contact Lost "
+Dialogue: 0,1:07:21.85,1:07:23.85,Default,,0,0,0,," Contact Lost " We've lost contact\Nwith {\i1}Mizuki{\i0} Ship #8 and Tsumugi!
+Dialogue: 0,1:07:23.85,1:07:25.31,Default,,0,0,0,,We've lost contact with\N{\i1}Mizuki{\i0} Ship #8 and Tsumugi!
+Dialogue: 0,1:07:27.77,1:07:30.97,Default,,0,0,0,,The Suppression fleet has escaped,\Nexcept for Ship #8.
+Dialogue: 0,1:07:31.18,1:07:36.47,Default,,0,0,0,,But at their current speed,\Nthe Gauna will reach Lem before them!
+Dialogue: 0,1:07:36.68,1:07:39.10,Default,,0,0,0,,Launch the Series 20.
+Dialogue: 0,1:07:39.31,1:07:40.68,Default,,0,0,0,,But it's not finished.
+Dialogue: 0,1:07:40.89,1:07:42.10,Default,,0,0,0,,I don't care!
+Dialogue: 0,1:07:43.31,1:07:46.47,Default,,0,0,0,,Yesterday you said I had two days!
+Dialogue: 0,1:07:46.68,1:07:50.43,Default,,0,0,0,,We did those welds fast,\Nand we haven't tested them!
+Dialogue: 0,1:07:51.56,1:07:53.64,Default,,0,0,0,,Another change with the\NLarge Gauna Cluster!
+Dialogue: 0,1:07:53.85,1:07:56.18,Default,,0,0,0,,It's accelerating towards {\i1}Sidonia{\i0} again!
+Dialogue: 0,1:07:56.39,1:08:00.18,Default,,0,0,0,,Impossible... It still had\Nthe power to accelerate?
+Dialogue: 0,1:08:00.39,1:08:04.02,Default,,0,0,0,,It's moved its Ena to the rear\Nto increase its propulsion!
+Dialogue: 0,1:08:11.27,1:08:15.10,Default,,0,0,0,,A huge number of Gauna have launched\Nfrom the Large Gauna Cluster!
+Dialogue: 0,1:08:15.31,1:08:16.31,Default,,0,0,0,,There {\i1}are...{\i0}
+Dialogue: 0,1:08:16.52,1:08:19.85,Default,,0,0,0,,There are an estimated 100,000\Nenemies in the group!
+Dialogue: 0,1:08:20.06,1:08:23.47,Default,,0,0,0,,At their head is Ga-722,\Nintelligent-Type Gauna!
+Dialogue: 0,1:08:28.93,1:08:30.35,Default,,0,0,0,,There's so many...
+Dialogue: 0,1:08:30.56,1:08:32.43,Default,,0,0,0,,They're attacking us, too?
+Dialogue: 0,1:08:32.64,1:08:37.22,Default,,0,0,0,,And our autonomized Gardes can't\Nhandle that Intelligent- Type. {\i1}..{\i0}
+Dialogue: 0,1:08:41.10,1:08:45.85,Default,,0,0,0,,Even if the Series 20 is fast,\Nit can't protect them both!
+Dialogue: 0,1:08:47.35,1:08:51.31,Default,,0,0,0,,Do we prioritize defending {\i1}Sidonia,{\i0}\Nand regroup...
+Dialogue: 0,1:08:51.52,1:08:53.85,Default,,0,0,0,,{\i1}...or{\i0} bet on the Suppression Force?
+Dialogue: 0,1:08:56.31,1:09:00.31,Default,,0,0,0,,We'll intercept the Gauna. Turn the\Nship and prepare a bombardment!
+Dialogue: 0,1:09:00.52,1:09:01.72,Default,,0,0,0,,Deploy our defense units!
+Dialogue: 0,1:09:01.93,1:09:05.31,Default,,0,0,0,,The Series 20 will proceed\Nto Lem as planned.
+Dialogue: 0,1:09:10.60,1:09:13.35,Default,,0,0,0,,I'm sorry, {\i1}everyone...{\i0}
+Dialogue: 0,1:09:14.52,1:09:17.22,Default,,0,0,0,,I didn't want to let any of you {\i1}die...{\i0}
+Dialogue: 0,1:09:18.85,1:09:21.77,Default,,0,0,0,,I want to go to Tsumugi now.
+Dialogue: 0,1:09:21.97,1:09:26.43,Default,,0,0,0,,But I can't leave {\i1}Sidonia now...{\i0}
+Dialogue: 0,1:09:26.64,1:09:27.60,Default,,0,0,0,,Captain!
+Dialogue: 0,1:09:27.81,1:09:29.60,Default,,0,0,0,,The Series 20 will join the defense.
+Dialogue: 0,1:09:29.81,1:09:31.93,Default,,0,0,0,,I can still make it after I take out\Nthe intelligent-Type Gauna...
+Dialogue: 0,1:09:32.14,1:09:34.10,Default,,0,0,0,,There isn't time.
+Dialogue: 0,1:09:34.31,1:09:36.10,Default,,0,0,0,,If we want to take out the\NLarge Gauna Cluster,
+Dialogue: 0,1:09:36.31,1:09:38.77,Default,,0,0,0,,the Series 20 needs to go to Lem, now.
+Dialogue: 0,1:09:38.97,1:09:41.02,Default,,0,0,0,,But then {\i1}Sidonia{\i0} will...
+Dialogue: 0,1:09:41.22,1:09:45.89,Default,,0,0,0,,Director Sasaki, let me use\Nthe Upgraded {\i1}Tsugumori II.{\i0}
+Dialogue: 0,1:09:46.93,1:09:50.39,Default,,0,0,0,,You know that not just\Nanybody can use that, right?
+Dialogue: 0,1:09:50.60,1:09:55.27,Default,,0,0,0,,This is unofficial, but it's my training\Nrecords with the {\i1}Tsugumori.{\i0}
+Dialogue: 0,1:09:55.47,1:09:56.93,Default,,0,0,0,,What is this?
+Dialogue: 0,1:09:57.14,1:10:00.68,Default,,0,0,0,,You've been training\Nsince you were a child?
+Dialogue: 0,1:10:00.89,1:10:03.02,Default,,0,0,0,,And look at these amazing ratings!
+Dialogue: 0,1:10:03.22,1:10:05.68,Default,,0,0,0,,The Upgraded {\i1}Tsugumori II{\i0}\Nisn't autonomous.
+Dialogue: 0,1:10:05.89,1:10:08.18,Default,,0,0,0,,It can fight the lntelligent-Type.
+Dialogue: 0,1:10:12.47,1:10:13.68,Default,,0,0,0,,Pine.
+Dialogue: 0,1:10:15.02,1:10:18.27,Default,,0,0,0,,Get the Upgraded {\i1}Tsugumori 11{\i0} ready, now!
+Dialogue: 0,1:10:18.47,1:10:20.27,Default,,0,0,0,,Kunato...
+Dialogue: 0,1:10:20.47,1:10:21.77,Default,,0,0,0,,Go.
+Dialogue: 0,1:10:21.97,1:10:24.35,Default,,0,0,0,,Leave {\i1}Sidonia{\i0} to {\i1}me.{\i0}
+Dialogue: 0,1:10:24.56,1:10:25.77,Default,,0,0,0,,Right.
+Dialogue: 0,1:10:32.22,1:10:34.31,Default,,0,0,0,,You can do it, {\i1}Yukimori!{\i0}
+Dialogue: 0,1:10:36.31,1:10:37.47,Default,,0,0,0,,Tsumugi...
+Dialogue: 0,1:10:37.68,1:10:43.10,Default,,0,0,0,,Listen, it's sturdy, but it can't take a\Nhit from a Graviton Radiation Emitter.
+Dialogue: 0,1:10:43.31,1:10:44.27,Default,,0,0,0,,Understood!
+Dialogue: 0,1:10:44.47,1:10:47.68,Default,,0,0,0,,I'm telling you this because\Nyou've never understood!
+Dialogue: 0,1:10:49.02,1:10:50.85,Default,,0,0,0,,Tanikaze, heading out!
+Dialogue: 0,1:10:51.06,1:10:53.35,Default,,0,0,0,,Upgraded {\i1}Tsugumori 11,{\i0} launching!
+Dialogue: 0,1:11:36.47,1:11:38.47,Default,,0,0,0,,Releasing propulsion device!
+Dialogue: 0,1:12:18.89,1:12:20.39,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,1:12:26.43,1:12:28.56,Default,,0,0,0,,You fell asleep, huh?
+Dialogue: 0,1:12:56.10,1:12:57.81,Default,,0,0,0,,Tsumugi-{\i1}san!{\i0} Wake up!
+Dialogue: 0,1:12:58.02,1:12:59.93,Default,,0,0,0,,She lost an important organ,
+Dialogue: 0,1:13:00.14,1:13:03.10,Default,,0,0,0,,but this ship doesn't have\Nthe facilities to fix it anymore!
+Dialogue: 0,1:13:03.31,1:13:08.14,Default,,0,0,0,,No! If it weren't for her,\Nwe'd be long {\i1}dead...{\i0}
+Dialogue: 0,1:13:11.56,1:13:14.47,Default,,0,0,0,,Ga-729 is heading back to us.
+Dialogue: 0,1:13:14.68,1:13:17.89,Default,,0,0,0,,Anybody who still has ammo,\Nget ready to intercept!
+Dialogue: 0,1:13:18.10,1:13:19.14,Default,,0,0,0,,It's hopeless...
+Dialogue: 0,1:13:19.35,1:13:20.68,Default,,0,0,0,,We don't have enough firepower...
+Dialogue: 0,1:13:20.89,1:13:25.43,Default,,0,0,0,,We need to defeat every Gauna\Nwe can, for {\i1}Sidonia{\i0}'s future!
+Dialogue: 0,1:13:25.64,1:13:28.85,Default,,0,0,0,,Yeah. How else can we repay Tsumugi-{\i1}san?{\i0}
+Dialogue: 0,1:13:29.06,1:13:31.68,Default,,0,0,0,,That's right! Don't give up yet!
+Dialogue: 0,1:13:31.89,1:13:34.81,Default,,0,0,0,,Ga-729 will arrive shortly!
+Dialogue: 0,1:13:37.39,1:13:38.60,Default,,0,0,0,,Fire!
+Dialogue: 0,1:13:46.56,1:13:48.18,Default,,0,0,0,,There's not enough firepower!
+Dialogue: 0,1:13:49.10,1:13:52.89,Default,,0,0,0,,"Warning: No Core-Piercing Rounds Remaining "
+Dialogue: 0,1:14:03.72,1:14:06.35,Default,,0,0,0,,Ga-729 is disintegrating!
+Dialogue: 0,1:14:06.56,1:14:07.97,Default,,0,0,0,,What was that?
+Dialogue: 0,1:14:08.18,1:14:11.97,Default,,0,0,0,,Something just pierced through\Nthe Gauna Pod's primary core!
+Dialogue: 0,1:14:14.43,1:14:16.22,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,1:14:16.43,1:14:18.93,Default,,0,0,0,,Ram attack successful!
+Dialogue: 0,1:14:24.43,1:14:25.68,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:14:27.68,1:14:30.39,Default,,0,0,0,,Tanikaze-{\i1}san...{\i0}
+Dialogue: 0,1:14:32.02,1:14:34.89,Default,,0,0,0,,Where are you?
+Dialogue: 0,1:14:35.10,1:14:37.10,Default,,0,0,0,,Right {\i1}here.{\i0}
+Dialogue: 0,1:14:37.31,1:14:39.77,Default,,0,0,0,,I'm right here!
+Dialogue: 0,1:14:39.97,1:14:41.27,Default,,0,0,0,,I...
+Dialogue: 0,1:14:43.31,1:14:44.52,Default,,0,0,0,,...I don't...
+Dialogue: 0,1:14:47.43,1:14:50.77,Default,,0,0,0,,...want to be apart...
+Dialogue: 0,1:14:53.85,1:14:59.10,Default,,0,0,0,,...from you anymore...
+Dialogue: 0,1:15:01.18,1:15:04.35,Default,,0,0,0,,Tanikaze-{\i1}san...{\i0}
+Dialogue: 0,1:15:06.43,1:15:09.68,Default,,0,0,0,,Tanikaze-{\i1}san,{\i0} get Tsumugi-{\i1}san{\i0}\Nto {\i1}Sidonia,{\i0} now!
+Dialogue: 0,1:15:09.89,1:15:14.77,Default,,0,0,0,,Ha shine, Tanikaze-{\i1}san{\i0} needs to meet up\Nwith the main Suppression Force!
+Dialogue: 0,1:15:18.27,1:15:19.93,Default,,0,0,0,,What are you doing?
+Dialogue: 0,1:15:20.14,1:15:21.93,Default,,0,0,0,,Taking her with {\i1}me.{\i0}
+Dialogue: 0,1:15:22.14,1:15:24.18,Default,,0,0,0,,There's a bio-tank on the primary {\i1}Mizuki.{\i0}
+Dialogue: 0,1:15:24.39,1:15:26.02,Default,,0,0,0,,But in the state she's {\i1}in...{\i0}
+Dialogue: 0,1:15:26.22,1:15:28.35,Default,,0,0,0,,It's too dangerous!
+Dialogue: 0,1:15:28.56,1:15:30.31,Default,,0,0,0,,It's the only way.
+Dialogue: 0,1:15:43.89,1:15:48.02,Default,,0,0,0,,The fleet has taken 63% casualties!
+Dialogue: 0,1:15:48.22,1:15:51.47,Default,,0,0,0,,Ships #2 and #4, hold off the\NGauna Pods on the starboard side!
+Dialogue: 0,1:15:51.68,1:15:54.47,Default,,0,0,0,,Captain, Collector Sphere 4 was destroyed!
+Dialogue: 0,1:15:54.68,1:15:57.64,Default,,0,0,0,,Forget it. For now, we focus on defending\NSphere 7, the one right in front of us!
+Dialogue: 0,1:15:57.85,1:15:58.52,Default,,0,0,0,,Roger!
+Dialogue: 0,1:15:58.72,1:16:02.27,Default,,0,0,0,,Only Spheres 6 and 7 made it.
+Dialogue: 0,1:16:02.47,1:16:05.52,Default,,0,0,0,,We need to defend them no matter what.
+Dialogue: 0,1:16:12.72,1:16:13.81,Default,,0,0,0,,Maintain speed!
+Dialogue: 0,1:16:14.02,1:16:16.60,Default,,0,0,0,,If you lose too much speed,\NLem's gravity well will draw you in!
+Dialogue: 0,1:16:16.81,1:16:18.02,Default,,0,0,0,,Right!
+Dialogue: 0,1:16:24.43,1:16:25.47,Default,,0,0,0,," Communication Request"
+Dialogue: 0,1:16:25.68,1:16:28.39,Default,,0,0,0,,One Garde down.
+Dialogue: 0,1:16:28.60,1:16:31.18,Default,,0,0,0,,Ga-721 , intelligent-Type Gauna!
+Dialogue: 0,1:16:31.39,1:16:32.81,Default,,0,0,0,,Die!
+Dialogue: 0,1:16:36.10,1:16:36.77,Default,,0,0,0,,Shit!
+Dialogue: 0,1:16:36.97,1:16:38.18,Default,,0,0,0,,Don't let it get away!
+Dialogue: 0,1:16:41.27,1:16:43.68,Default,,0,0,0,,High-density Heigus signal\Ndetected from Ga-721!
+Dialogue: 0,1:16:43.89,1:16:47.89,Default,,0,0,0,,No! It's going to destroy the collector!
+Dialogue: 0,1:16:48.10,1:16:50.77,Default,,0,0,0,,High-speed flying object approaching\Nfrom outside the combat area!
+Dialogue: 0,1:16:50.97,1:16:52.31,Default,,0,0,0,,Its speed is incredible!
+Dialogue: 0,1:16:56.18,1:16:58.06,Default,,0,0,0,,The intelligent-Type Gauna disintegrated!
+Dialogue: 0,1:16:58.27,1:17:00.06,Default,,0,0,0,,The high-speed object rammed it!
+Dialogue: 0,1:17:00.27,1:17:01.56,Default,,0,0,0,,The {\i1}Yukimori?{\i0}
+Dialogue: 0,1:17:01.81,1:17:03.06,Default,,0,0,0,,Tanikaze?
+Dialogue: 0,1:17:04.56,1:17:06.97,Default,,0,0,0,,No, that's...!
+Dialogue: 0,1:17:13.97,1:17:16.18,Default,,0,0,0,,The Hybrid Kanata...
+Dialogue: 0,1:17:16.39,1:17:18.02,Default,,0,0,0,,No, Ochiai!
+Dialogue: 0,1:17:18.22,1:17:19.02,Default,,0,0,0,,Impossible!
+Dialogue: 0,1:17:19.22,1:17:22.77,Default,,0,0,0,,He was still outside the\Nstar system when we left!
+Dialogue: 0,1:17:26.68,1:17:28.14,Default,,0,0,0,,Shoot him down, Gardes!
+Dialogue: 0,1:17:28.35,1:17:29.93,Default,,0,0,0,,He's after the Collector Spheres!
+Dialogue: 0,1:17:45.43,1:17:46.64,Default,,0,0,0,,Get him!
+Dialogue: 0,1:17:48.27,1:17:50.56,Default,,0,0,0,,Honoka team, 3-1 Clasp!
+Dialogue: 0,1:17:50.77,1:17:51.97,Default,,0,0,0,,Roger!
+Dialogue: 0,1:18:06.39,1:18:07.60,Default,,0,0,0,,Got him!
+Dialogue: 0,1:18:13.31,1:18:14.56,Default,,0,0,0,,He's tough!
+Dialogue: 0,1:18:18.43,1:18:19.97,Default,,0,0,0,,The collector!
+Dialogue: 0,1:18:20.18,1:18:23.27,Default,,0,0,0,,Ochiai's Ena is expanding rapidly!
+Dialogue: 0,1:18:23.47,1:18:25.10,Default,,0,0,0,,He's absorbed the {\i1}energy...{\i0}
+Dialogue: 0,1:18:25.31,1:18:26.77,Default,,0,0,0,,No! Destroy it now!
+Dialogue: 0,1:18:26.97,1:18:28.14,Default,,0,0,0,,But...
+Dialogue: 0,1:18:28.35,1:18:29.93,Default,,0,0,0,,It's better than giving it all to him!
+Dialogue: 0,1:18:30.14,1:18:31.35,Default,,0,0,0,,Roger!
+Dialogue: 0,1:18:40.39,1:18:42.10,Default,,0,0,0,,Ship #4 is badly damaged!
+Dialogue: 0,1:18:42.31,1:18:44.02,Default,,0,0,0,,One hundred twenty Gardes were destroyed!
+Dialogue: 0,1:18:44.22,1:18:46.60,Default,,0,0,0,,Multiple enemy Gauna disintegrated!
+Dialogue: 0,1:18:46.81,1:18:50.02,Default,,0,0,0,,He's hitting friend and foe {\i1}alike...{\i0}
+Dialogue: 0,1:18:55.14,1:18:56.52,Default,,0,0,0,,"Warning: Heigus Particle Signal "
+Dialogue: 0,1:18:56.52,1:18:57.97,Default,,0,0,0,,"Warning: Heigus Particle Signal "\NOh no! The flagship!
+Dialogue: 0,1:18:57.97,1:18:58.47,Default,,0,0,0,,Oh no! The flagship!
+Dialogue: 0,1:19:05.77,1:19:06.97,Default,,0,0,0,,Ochiai!
+Dialogue: 0,1:19:12.10,1:19:13.56,Default,,0,0,0,,Get him!
+Dialogue: 0,1:19:17.85,1:19:19.10,Default,,0,0,0,,Tanikaze!
+Dialogue: 0,1:19:20.52,1:19:22.27,Default,,0,0,0,,Get Tsumugi to a bio-tank!
+Dialogue: 0,1:19:24.52,1:19:26.35,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,1:19:26.56,1:19:29.68,Default,,0,0,0,,It's okay now, Tsumugi!
+Dialogue: 0,1:19:34.81,1:19:38.02,Default,,0,0,0,,Ochiai's heading for Collector Sphere 7!
+Dialogue: 0,1:19:40.77,1:19:41.60,Default,,0,0,0,,Tanikaze!
+Dialogue: 0,1:19:41.81,1:19:44.52,Default,,0,0,0,,Let me handle Ochiai!
+Dialogue: 0,1:19:44.72,1:19:45.47,Default,,0,0,0,,What are you going to do?
+Dialogue: 0,1:19:45.68,1:19:47.72,Default,,0,0,0,,Normal weapons can't penetrate his armor!
+Dialogue: 0,1:19:47.93,1:19:50.97,Default,,0,0,0,,He has a Graviton Radiation Emitter, too!
+Dialogue: 0,1:19:51.18,1:19:51.85,Default,,0,0,0,,Even the {\i1}Yukimori...{\i0}
+Dialogue: 0,1:19:52.06,1:19:53.81,Default,,0,0,0,,I have a plan!
+Dialogue: 0,1:19:58.85,1:20:00.14,Default,,0,0,0,,Ochiai!
+Dialogue: 0,1:20:02.10,1:20:04.52,Default,,0,0,0,,You came after me alone?
+Dialogue: 0,1:20:04.72,1:20:08.31,Default,,0,0,0,,You must be Saito's clone,\NNa gate Tanikaze.
+Dialogue: 0,1:20:10.22,1:20:13.27,Default,,0,0,0,,It's just like it was a\Nhundred years ago, huh?
+Dialogue: 0,1:20:15.77,1:20:16.97,Default,,0,0,0,,Then...
+Dialogue: 0,1:20:19.77,1:20:22.68,Default,,0,0,0,,The collector is falling into Lem!
+Dialogue: 0,1:20:22.89,1:20:24.64,Default,,0,0,0,,He shot it down himself?
+Dialogue: 0,1:20:24.85,1:20:26.43,Default,,0,0,0,,I thought he was after its energy!
+Dialogue: 0,1:20:26.64,1:20:29.10,Default,,0,0,0,,Ochiai is still going after\Nthe Collector Sphere!
+Dialogue: 0,1:20:29.31,1:20:34.47,Default,,0,0,0,,A Series 19's propulsion system\Ncan't handle that gravity.
+Dialogue: 0,1:20:34.68,1:20:39.22,Default,,0,0,0,,Tanikaze, only you and the\N{\i1}Yukimori{\i0} can follow him.
+Dialogue: 0,1:20:39.43,1:20:42.27,Default,,0,0,0,,Defeat Ochiai and protect the collector!
+Dialogue: 0,1:20:42.47,1:20:43.68,Default,,0,0,0,,Roger!
+Dialogue: 0,1:20:47.72,1:20:49.68,Default,,0,0,0,,Our second defense line\Nis about to be breached!
+Dialogue: 0,1:20:49.89,1:20:51.68,Default,,0,0,0,,The Large Gauna Cluster\Nis still approaching!
+Dialogue: 0,1:20:51.89,1:20:53.27,Default,,0,0,0,,It's on a collision course with us!
+Dialogue: 0,1:20:53.47,1:20:55.81,Default,,0,0,0,,Observation team, have we\Nidentified its primary core?
+Dialogue: 0,1:20:56.02,1:20:59.43,Default,,0,0,0,,We've narrowed it down to 60 candidates,
+Dialogue: 0,1:20:59.64,1:21:01.77,Default,,0,0,0,,but We're not sure which is the real one!
+Dialogue: 0,1:21:01.97,1:21:04.22,Default,,0,0,0,,Even with the energy from the collectors,
+Dialogue: 0,1:21:04.43,1:21:07.27,Default,,0,0,0,,we can't fire the emitter that many times!
+Dialogue: 0,1:21:07.47,1:21:08.64,Default,,0,0,0,,Narrow it down further!
+Dialogue: 0,1:21:08.85,1:21:09.56,Default,,0,0,0,,Roger!
+Dialogue: 0,1:21:09.77,1:21:11.77,Default,,0,0,0,,Deploy all our defensive units!
+Dialogue: 0,1:21:11.97,1:21:14.35,Default,,0,0,0,,Stop them at the last defense line,\Nno matter the cost!
+Dialogue: 0,1:21:23.81,1:21:25.02,Default,,0,0,0,,Gauna...
+Dialogue: 0,1:21:29.85,1:21:33.52,Default,,0,0,0,,Kunato unit, Ga-490 is approaching!\NBe careful!
+Dialogue: 0,1:21:34.81,1:21:36.72,Default,,0,0,0,,Stop it, Hoshijiro!
+Dialogue: 0,1:21:38.47,1:21:40.06,Default,,0,0,0,,Stay away!
+Dialogue: 0,1:21:44.47,1:21:47.97,Default,,0,0,0,,I can finally get revenge, sister...
+Dialogue: 0,1:21:51.14,1:21:53.56,Default,,0,0,0,,All units, open fire!
+Dialogue: 0,1:22:02.10,1:22:06.06,Default,,0,0,0,,Ga-722 has broken through the defense line\Non its own and is continuing the fight!
+Dialogue: 0,1:22:10.64,1:22:13.27,Default,,0,0,0,,I'll delay the intelligent-Type Gauna\Nwith the Upgraded {\i1}Tsugumori II.{\i0}
+Dialogue: 0,1:22:13.47,1:22:14.14,Default,,0,0,0,,Okay!
+Dialogue: 0,1:22:14.35,1:22:16.10,Default,,0,0,0,,Yamano team, turn off\Nyour autonomous mode!
+Dialogue: 0,1:22:16.31,1:22:18.89,Default,,0,0,0,,We'll fight the lntelligent-Type!
+Dialogue: 0,1:22:19.10,1:22:20.31,Default,,0,0,0,,Roger!
+Dialogue: 0,1:22:26.81,1:22:29.85,Default,,0,0,0,,Multiple enemy Gauna have\Nlanded on the Garde launch port!
+Dialogue: 0,1:22:30.06,1:22:31.68,Default,,0,0,0,,Gauna intrusion warning is in effect!
+Dialogue: 0,1:22:31.89,1:22:36.97,Default,,0,0,0,,All crew, get to shelters,\Nand connect your safety belts!
+Dialogue: 0,1:22:37.18,1:22:38.64,Default,,0,0,0,,Everybody, stay cal m!
+Dialogue: 0,1:22:38.85,1:22:40.77,Default,,0,0,0,,--I'm scared!\N--Oh no...
+Dialogue: 0,1:22:40.97,1:22:42.31,Default,,0,0,0,,It's okay!
+Dialogue: 0,1:22:50.89,1:22:52.89,Default,,0,0,0,,Multiple Gauna have entered\Nthe residential block!
+Dialogue: 0,1:22:53.10,1:22:54.72,Default,,0,0,0,,The Kabizashi vault has been destroyed!
+Dialogue: 0,1:22:54.93,1:22:57.77,Default,,0,0,0,,The Gardes can't stop them in time!
+Dialogue: 0,1:22:57.97,1:23:02.77,Default,,0,0,0,,Heigus. Particle. Cannon.
+Dialogue: 0,1:23:16.22,1:23:17.43,Default,,0,0,0,,Get down!
+Dialogue: 0,1:23:23.43,1:23:25.60,Default,,0,0,0,,The Upgraded {\i1}Tsugumori 11!{\i0}
+Dialogue: 0,1:23:25.81,1:23:27.10,Default,,0,0,0,,Get out of here!
+Dialogue: 0,1:23:40.85,1:23:42.68,Default,,0,0,0,,It's fast! But...
+Dialogue: 0,1:23:48.35,1:23:49.89,Default,,0,0,0,,There!
+Dialogue: 0,1:23:50.10,1:23:51.31,Default,,0,0,0,,Damn it!
+Dialogue: 0,1:23:54.02,1:23:56.31,Default,,0,0,0,,One Gauna down!
+Dialogue: 0,1:23:58.43,1:23:59.64,Default,,0,0,0,,Toutarou!
+Dialogue: 0,1:24:00.72,1:24:03.22,Default,,0,0,0,,Go, Kunato-{\i1}san!{\i0}
+Dialogue: 0,1:24:03.43,1:24:04.43,Default,,0,0,0,,Roger!
+Dialogue: 0,1:24:20.47,1:24:21.68,Default,,0,0,0,,Shit!
+Dialogue: 0,1:24:42.72,1:24:44.93,Default,,0,0,0,,I can do this! Just a bit more!
+Dialogue: 0,1:24:47.81,1:24:48.77,Default,,0,0,0,," No Ammo Remaining "
+Dialogue: 0,1:24:48.89,1:24:50.10,Default,,0,0,0,,What?
+Dialogue: 0,1:24:57.77,1:24:59.52,Default,,0,0,0,,Is this the end?
+Dialogue: 0,1:25:00.97,1:25:02.18,Default,,0,0,0,,Toutarou?
+Dialogue: 0,1:25:03.39,1:25:07.43,Default,,0,0,0,,I won't let you have all\Nthe glory for yourself!
+Dialogue: 0,1:25:14.47,1:25:16.89,Default,,0,0,0,,The intelligent-Type Gauna\Nhas disintegrated!
+Dialogue: 0,1:25:17.10,1:25:21.47,Default,,0,0,0,,Kunato and Yamano have destroyed\Nthe Gauna inside the residential block!
+Dialogue: 0,1:25:29.02,1:25:31.64,Default,,0,0,0,,I did it, sis...
+Dialogue: 0,1:25:33.72,1:25:36.43,Default,,0,0,0,,Well done, Yamano.
+Dialogue: 0,1:25:49.77,1:25:52.52,Default,,0,0,0,,You're pretending to be right\Nin my firing line, aren't you?
+Dialogue: 0,1:25:52.72,1:25:58.10,Default,,0,0,0,,I suppose you want me to fire\Nand expose my firing port?
+Dialogue: 0,1:26:02.77,1:26:05.14,Default,,0,0,0,,The {\i1}Yukimori{\i0} has entered\Nthe convective envelope!
+Dialogue: 0,1:26:05.35,1:26:07.68,Default,,0,0,0,,The pilot seat of Tanikaze's Garde\Nis rising in temperature!
+Dialogue: 0,1:26:07.89,1:26:10.10,Default,,0,0,0,,His heart rate is exceeding 180!
+Dialogue: 0,1:26:11.56,1:26:14.56,Default,,0,0,0,,Tanikaze, stay away from Lem's core!
+Dialogue: 0,1:26:14.77,1:26:17.77,Default,,0,0,0,,He knows the max temperature\Nthe {\i1}Yukimori{\i0} can handle!
+Dialogue: 0,1:26:23.35,1:26:26.35,Default,,0,0,0,,The Large Gauna Cluster is\Nabout to hit the satel lite!
+Dialogue: 0,1:26:37.39,1:26:40.68,Default,,0,0,0,,It's {\i1}like...{\i0} the whole\Nsatellite's just a toy...
+Dialogue: 0,1:26:47.47,1:26:49.39,Default,,0,0,0,,Observation team, let's go!
+Dialogue: 0,1:26:49.60,1:26:50.68,Default,,0,0,0,,Deploy the observation network!
+Dialogue: 0,1:26:50.89,1:26:52.72,Default,,0,0,0,,Begin searching for the primary core!
+Dialogue: 0,1:26:56.10,1:26:59.02,Default,,0,0,0,," Linking Observation information "
+Dialogue: 0,1:26:59.02,1:27:01.68,Default,,0,0,0,," Releasing Amplification Limits (Not\NRecommended) (Not Recommended) (Not Recommended) "
+Dialogue: 0,1:27:06.14,1:27:07.56,Default,,0,0,0,,I found the primary core!
+Dialogue: 0,1:27:07.77,1:27:09.35,Default,,0,0,0,,We can get out of here, everyone!
+Dialogue: 0,1:27:11.35,1:27:14.02,Default,,0,0,0,,Na gate, it's all up to you now!
+Dialogue: 0,1:27:19.14,1:27:21.89,Default,,0,0,0,,How long will you be able\Nto move like that?
+Dialogue: 0,1:27:24.43,1:27:26.72,Default,,0,0,0,,Tanikaze is entering the radiative layer.
+Dialogue: 0,1:27:26.93,1:27:29.14,Default,,0,0,0,,The temperature of his\Npilot's seat is rising rapidly!
+Dialogue: 0,1:27:29.35,1:27:30.18,Default,,0,0,0,,He can't keep this up!
+Dialogue: 0,1:27:30.39,1:27:31.27,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,1:27:31.47,1:27:34.85,Default,,0,0,0,,Even the {\i1}Yukimori{\i0} won't last much longer!
+Dialogue: 0,1:27:35.06,1:27:38.10,Default,,0,0,0,,His cooling systems can't keep up!
+Dialogue: 0,1:27:38.31,1:27:41.06,Default,,0,0,0,,His engines may be fine,\Nbut he won't last!
+Dialogue: 0,1:27:44.64,1:27:47.89,Default,,0,0,0,,Your human body can't last any longer.
+Dialogue: 0,1:27:51.52,1:27:52.72,Default,,0,0,0,,You're mine.
+Dialogue: 0,1:28:06.68,1:28:07.89,Default,,0,0,0,,What?
+Dialogue: 0,1:28:24.56,1:28:25.93,Default,,0,0,0,,You...
+Dialogue: 0,1:28:26.89,1:28:28.85,Default,,0,0,0,,You pretended to slow down?
+Dialogue: 0,1:28:29.06,1:28:30.64,Default,,0,0,0,,Secondary detonation successful.
+Dialogue: 0,1:28:31.93,1:28:33.56,Default,,0,0,0,,Primary core sighted!
+Dialogue: 0,1:28:35.60,1:28:36.81,Default,,0,0,0,,Lalah...
+Dialogue: 0,1:28:38.77,1:28:43.27,Default,,0,0,0,,The Ena in your body has\Nattached to your brain.
+Dialogue: 0,1:28:43.47,1:28:46.93,Default,,0,0,0,,Outside this life support device,\Nyou ' ll die.
+Dialogue: 0,1:28:49.68,1:28:51.64,Default,,0,0,0,,I'm sorry, Lalah!
+Dialogue: 0,1:28:53.52,1:28:56.39,Default,,0,0,0,,This is all I can do right now.
+Dialogue: 0,1:28:56.60,1:28:58.77,Default,,0,0,0,,But someday, I swear...
+Dialogue: 0,1:28:58.97,1:29:00.97,Default,,0,0,0,,...I ' ll get you out of that!
+Dialogue: 0,1:29:01.18,1:29:03.97,Default,,0,0,0,,I love this!
+Dialogue: 0,1:29:04.18,1:29:07.06,Default,,0,0,0,,Thank you, Ochiai!
+Dialogue: 0,1:29:16.22,1:29:19.97,Default,,0,0,0,,So you're going to kill me, Tanikaze?
+Dialogue: 0,1:29:21.72,1:29:27.14,Default,,0,0,0,,Does anyone think about\Nhumanity's future as much as me?
+Dialogue: 0,1:29:27.35,1:29:32.81,Default,,0,0,0,,For a thousand years, no one has\Nbeen able to speak to the Gauna.
+Dialogue: 0,1:29:33.89,1:29:37.22,Default,,0,0,0,,And I succeeded in talking to them.
+Dialogue: 0,1:29:37.43,1:29:40.47,Default,,0,0,0,,You can't destroy the Large Gauna Cluster!
+Dialogue: 0,1:29:41.72,1:29:46.14,Default,,0,0,0,,That'{\i1}s...{\i0} a memory device!
+Dialogue: 0,1:29:46.35,1:29:50.27,Default,,0,0,0,,A collection of all the information\Nabout the universe...
+Dialogue: 0,1:29:50.47,1:29:53.97,Default,,0,0,0,,It would take thousands of years\Nto understand it all...
+Dialogue: 0,1:29:54.18,1:29:57.31,Default,,0,0,0,,Now that I've become\Nthe ultimate life form,
+Dialogue: 0,1:29:57.52,1:30:00.93,Default,,0,0,0,,I can solve its mysteries...
+Dialogue: 0,1:30:01.14,1:30:06.35,Default,,0,0,0,,I can even leave\Nhumanity's seed forever...
+Dialogue: 0,1:30:07.72,1:30:10.47,Default,,0,0,0,,With my existence,
+Dialogue: 0,1:30:10.68,1:30:14.60,Default,,0,0,0,,humanity has surpassed its\Nincompleteness as a life form...
+Dialogue: 0,1:30:17.64,1:30:20.14,Default,,0,0,0,,And you would...
+Dialogue: 0,1:30:20.35,1:30:24.06,Default,,0,0,0,,...ruin it all?
+Dialogue: 0,1:30:24.27,1:30:29.81,Default,,0,0,0,,You don't have the right\Nto end our species!
+Dialogue: 0,1:30:31.68,1:30:33.72,Default,,0,0,0,,I am a Knight of {\i1}Sidonia.{\i0}
+Dialogue: 0,1:30:35.22,1:30:39.89,Default,,0,0,0,,I have to kill you.
+Dialogue: 0,1:30:40.10,1:30:41.81,Default,,0,0,0,,Wait!
+Dialogue: 0,1:30:42.02,1:30:46.02,Default,,0,0,0,,You don't want to {\i1}see{\i0}\NShizuka Hoshijiro again?
+Dialogue: 0,1:30:47.10,1:30:51.31,Default,,0,0,0,,I can grant your wish!
+Dialogue: 0,1:31:04.72,1:31:09.14,Default,,0,0,0,,Tanikaze has destroyed Kanata\Nand secured the collector!
+Dialogue: 0,1:31:09.35,1:31:11.39,Default,,0,0,0,,I'm returning to base!
+Dialogue: 0,1:31:11.60,1:31:12.39,Default,,0,0,0,,We did it!
+Dialogue: 0,1:31:12.60,1:31:13.77,Default,,0,0,0,,Tanikaze!
+Dialogue: 0,1:31:14.85,1:31:18.39,Default,,0,0,0,,The temperature is still rising\Ninside Tanikaze's Garde!
+Dialogue: 0,1:31:18.60,1:31:21.52,Default,,0,0,0,,The damage is destroying\Nits airtightness!
+Dialogue: 0,1:31:21.77,1:31:22.85,Default,,0,0,0,," Garde Pilot Survival Limit Reached "
+Dialogue: 0,1:31:22.85,1:31:24.64,Default,,0,0,0,," Garde Pilot Survival Limit Reached "\N" Switching to Autonomous Mode "
+Dialogue: 0,1:31:30.31,1:31:32.10,Default,,0,0,0,,It's up to you now...
+Dialogue: 0,1:31:33.72,1:31:34.97,Default,,0,0,0,,{\i1}...everyone.{\i0}
+Dialogue: 0,1:31:35.18,1:31:37.56,Default,,0,0,0,,The {\i1}Yukimori{\i0} has switched\Nto autonomous mode!
+Dialogue: 0,1:31:37.77,1:31:39.72,Default,,0,0,0,,It's 50,000 kilometers from the {\i1}Mizuki!{\i0}
+Dialogue: 0,1:31:39.93,1:31:40.85,Default,,0,0,0,,Autonomous...?
+Dialogue: 0,1:31:41.06,1:31:42.77,Default,,0,0,0,,He's willing to die?
+Dialogue: 0,1:31:42.97,1:31:46.47,Default,,0,0,0,,The Garde will be okay,\Nbut its pilot won't...
+Dialogue: 0,1:31:46.68,1:31:50.27,Default,,0,0,0,,It was the only way to defeat Ochiai...
+Dialogue: 0,1:31:50.47,1:31:54.47,Default,,0,0,0,,Tanikaze? You knew this would happen?
+Dialogue: 0,1:31:54.68,1:31:56.31,Default,,0,0,0,,Don't give up, Tanikaze!
+Dialogue: 0,1:31:56.52,1:32:00.35,Default,,0,0,0,,You always came home alive, right?
+Dialogue: 0,1:32:06.43,1:32:09.77,Default,,0,0,0,,Bye, Tsumugi...
+Dialogue: 0,1:32:09.97,1:32:11.47,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,1:32:21.64,1:32:24.39,Default,,0,0,0,,Tsu-Tsumugi left her bio-tank!
+Dialogue: 0,1:32:24.60,1:32:28.56,Default,,0,0,0,,Tsumugi, your Ena can't help you\Ninside the star! Come back!
+Dialogue: 0,1:32:36.89,1:32:37.60,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:32:37.81,1:32:39.68,Default,,0,0,0,,You can't do it in the shape you're in!
+Dialogue: 0,1:32:49.64,1:32:52.47,Default,,0,0,0,,No, stay away, Tsumugi!
+Dialogue: 0,1:32:53.64,1:32:55.10,Default,,0,0,0,,Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,1:32:57.27,1:32:58.72,Default,,0,0,0,,Her mass is dropping!
+Dialogue: 0,1:32:58.93,1:33:00.22,Default,,0,0,0,,The Ena's being worn away!
+Dialogue: 0,1:33:00.43,1:33:01.56,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:33:01.77,1:33:03.22,Default,,0,0,0,,Go back, Tsumugi!
+Dialogue: 0,1:33:03.43,1:33:04.68,Default,,0,0,0,,I'm fine!
+Dialogue: 0,1:33:08.56,1:33:10.14,Default,,0,0,0,,Tanikaze-{\i1}san.{\i0}
+Dialogue: 0,1:33:10.35,1:33:13.43,Default,,0,0,0,,Tsumugi... Why?
+Dialogue: 0,1:33:14.81,1:33:18.89,Default,,0,0,0,,Please let me help you.
+Dialogue: 0,1:33:21.77,1:33:25.35,Default,,0,0,0,,The temperature in\NTanikaze's Garde is dropping!
+Dialogue: 0,1:33:25.56,1:33:28.18,Default,,0,0,0,,Its airtightness is recovering?
+Dialogue: 0,1:33:28.39,1:33:30.02,Default,,0,0,0,,She used her Ena to seal it?
+Dialogue: 0,1:33:30.22,1:33:31.14,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:33:31.35,1:33:34.39,Default,,0,0,0,,L-I'm fine!
+Dialogue: 0,1:33:34.60,1:33:35.97,Default,,0,0,0,,Please, Tsumugi!
+Dialogue: 0,1:33:36.18,1:33:37.93,Default,,0,0,0,,Go back!
+Dialogue: 0,1:33:40.77,1:33:43.35,Default,,0,0,0,,No... No! No!
+Dialogue: 0,1:33:43.56,1:33:44.77,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:33:44.97,1:33:46.39,Default,,0,0,0,,Tanikaze-{\i1}san...{\i0}
+Dialogue: 0,1:33:48.27,1:33:49.77,Default,,0,0,0,,I...
+Dialogue: 0,1:33:51.60,1:33:54.18,Default,,0,0,0,,I'm glad...
+Dialogue: 0,1:33:55.72,1:33:57.22,Default,,0,0,0,,...I was born.
+Dialogue: 0,1:34:00.97,1:34:02.39,Default,,0,0,0,,Thank you.
+Dialogue: 0,1:34:02.97,1:34:04.31,Default,,0,0,0,," Disintegration Confirmed "
+Dialogue: 0,1:34:17.14,1:34:22.56,Default,,0,0,0,,Tsumugi!
+Dialogue: 0,1:34:30.85,1:34:32.27,Default,,0,0,0,,Collectors connected!
+Dialogue: 0,1:34:32.47,1:34:33.85,Default,,0,0,0,,Energy transmission beginning!
+Dialogue: 0,1:34:37.89,1:34:40.89,Default,,0,0,0,,That's the collector Tanikaze-{\i1}san{\i0}\Nand Tsumugi protected...
+Dialogue: 0,1:34:41.10,1:34:43.81,Default,,0,0,0,,Please, protect {\i1}Sidonia!{\i0}
+Dialogue: 0,1:34:44.02,1:34:46.22,Default,,0,0,0,,It's so close...
+Dialogue: 0,1:34:46.43,1:34:48.06,Default,,0,0,0,,It won't make it in time.
+Dialogue: 0,1:34:48.27,1:34:50.22,Default,,0,0,0,,{\i1}Sidonia{\i0} will {\i1}be...{\i0}
+Dialogue: 0,1:34:50.43,1:34:52.85,Default,,0,0,0,,The Large Gauna Cluster\Nwill make contact imminently!
+Dialogue: 0,1:34:58.68,1:35:00.89,Default,,0,0,0,,Energy is coming in from the collector!
+Dialogue: 0,1:35:01.10,1:35:03.27,Default,,0,0,0,,Energy charge 93%
+Dialogue: 0,1:35:03.47,1:35:05.31,Default,,0,0,0,,It's surpassed the criticality point!
+Dialogue: 0,1:35:05.52,1:35:07.85,Default,,0,0,0,,Target the primary core\Nof the Large Gauna Cluster!
+Dialogue: 0,1:35:08.06,1:35:09.64,Default,,0,0,0,,Target locked!
+Dialogue: 0,1:35:09.85,1:35:12.02,Default,,0,0,0,,Graviton Radiation Emitter,\Nfinal safety device, released!
+Dialogue: 0,1:35:17.97,1:35:19.18,Default,,0,0,0,,Fire.
+Dialogue: 0,1:35:34.14,1:35:36.31,Default,,0,0,0,,The core's still there!
+Dialogue: 0,1:35:36.52,1:35:37.77,Default,,0,0,0,,It didn't disintegrate!
+Dialogue: 0,1:35:37.97,1:35:39.85,Default,,0,0,0,,There's a huge gravity wave\Nright in front of us!
+Dialogue: 0,1:35:40.06,1:35:42.43,Default,,0,0,0,,Did it use gravity to deflect it?
+Dialogue: 0,1:35:42.64,1:35:44.97,Default,,0,0,0,,Prepare the Heavy Mass Cannon.
+Dialogue: 0,1:35:45.18,1:35:46.85,Default,,0,0,0,,The Primary Core Shaft Mass Cannon?
+Dialogue: 0,1:35:47.06,1:35:49.89,Default,,0,0,0,,We'll fire while their primary\Ncore is exposed. Hurry!
+Dialogue: 0,1:35:50.10,1:35:52.64,Default,,0,0,0,,Roger! Five hundred\Nkilometers until impact!
+Dialogue: 0,1:35:52.85,1:35:54.85,Default,,0,0,0,,Primary Core Shaft Barrel is ready to use!
+Dialogue: 0,1:35:55.06,1:35:58.06,Default,,0,0,0,,Okay, everyone out of the barrel! Hurry!
+Dialogue: 0,1:35:58.27,1:35:59.85,Default,,0,0,0,,Artificial Kabi Mass Round, loaded!
+Dialogue: 0,1:36:00.06,1:36:02.72,Default,,0,0,0,,This barrel and round were\Na gift from our ancestors...
+Dialogue: 0,1:36:02.93,1:36:05.43,Default,,0,0,0,,Please, protect {\i1}Sidonia!{\i0}
+Dialogue: 0,1:36:05.52,1:36:05.68,Default,,0,0,0,," Round Loading Complete "
+Dialogue: 0,1:36:05.68,1:36:08.35,Default,,0,0,0,," Round Loading Complete "\NPrimary Core Shaft Mass Cannon loaded!
+Dialogue: 0,1:36:08.35,1:36:08.47,Default,,0,0,0,," Round Loading Complete "
+Dialogue: 0,1:36:08.56,1:36:11.39,Default,,0,0,0,,Heigus ducts and bullet\Naccelerator device connected!
+Dialogue: 0,1:36:11.60,1:36:13.02,Default,,0,0,0,,Activate the main engines!
+Dialogue: 0,1:36:13.22,1:36:15.35,Default,,0,0,0,,The Large Gauna Cluster!
+Dialogue: 0,1:36:15.56,1:36:17.43,Default,,0,0,0,,Open Gun port 1!
+Dialogue: 0,1:36:26.64,1:36:27.85,Default,,0,0,0,,Fire.
+Dialogue: 0,1:36:52.27,1:36:55.56,Default,,0,0,0,,The Large Gauna Cluster has disintegrated!
+Dialogue: 0,1:37:04.10,1:37:05.77,Default,,0,0,0,,Footage from the {\i1}Sidonia!{\i0}
+Dialogue: 0,1:37:05.97,1:37:07.93,Default,,0,0,0,,They've destroyed the Large Gauna Cluster!
+Dialogue: 0,1:37:08.14,1:37:09.39,Default,,0,0,0,,We won.
+Dialogue: 0,1:37:09.60,1:37:12.06,Default,,0,0,0,,We did {\i1}it... We{\i0} really did it.
+Dialogue: 0,1:37:12.27,1:37:12.89,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:37:13.10,1:37:16.39,Default,,0,0,0,,We won. We won!
+Dialogue: 0,1:37:30.47,1:37:33.68,Default,,0,0,0,,It's okay now. Drink this.
+Dialogue: 0,1:37:33.89,1:37:34.64,Default,,0,0,0,,Thank you.
+Dialogue: 0,1:37:34.85,1:37:36.85,Default,,0,0,0,,There she is. Over there.
+Dialogue: 0,1:37:37.06,1:37:38.64,Default,,0,0,0,,Captain, we brought a stretcher!
+Dialogue: 0,1:37:38.85,1:37:40.35,Default,,0,0,0,,Captain?
+Dialogue: 0,1:37:40.56,1:37:42.14,Default,,0,0,0,,No way...
+Dialogue: 0,1:37:42.35,1:37:44.31,Default,,0,0,0,,It's an honor! I'm fine!
+Dialogue: 0,1:37:44.52,1:37:46.10,Default,,0,0,0,,Just don't move.
+Dialogue: 0,1:37:46.31,1:37:48.56,Default,,0,0,0,,Hey, what's wrong?
+Dialogue: 0,1:37:48.77,1:37:51.77,Default,,0,0,0,,The mask? It was in the way,\Nso I took it off.
+Dialogue: 0,1:38:01.02,1:38:05.77,Default,,0,0,0,,It's been centuries since I've seen\Nthat expression on your {\i1}face...{\i0}
+Dialogue: 0,1:38:11.68,1:38:12.97,Default,,0,0,0,,Tanikaze...
+Dialogue: 0,1:38:17.18,1:38:18.68,Default,,0,0,0,,Tsumugi...
+Dialogue: 0,1:38:23.60,1:38:27.27,Default,,0,0,0,,Ena pollution of Planet Seven\Nwas found to be minimal.
+Dialogue: 0,1:38:27.47,1:38:30.35,Default,,0,0,0,,The authorities have announced\Ntheir intent to immediately
+Dialogue: 0,1:38:30.56,1:38:33.97,Default,,0,0,0,,begin improving the environment\Nand begin colonization.
+Dialogue: 0,1:38:35.85,1:38:38.77,Default,,0,0,0,,She figured out how the blood worm's\Npersonality copy technology works?
+Dialogue: 0,1:38:38.97,1:38:40.93,Default,,0,0,0,,Wow, Grandma...
+Dialogue: 0,1:38:41.14,1:38:47.27,Default,,0,0,0,,And this Ena was clinging to a deep,\Ndeep gap in the {\i1}Yukimori.{\i0}
+Dialogue: 0,1:38:47.47,1:38:49.56,Default,,0,0,0,,Does that {\i1}mean...{\i0}
+Dialogue: 0,1:39:04.27,1:39:09.27,Default,,0,0,0,,Um, we found this during\Nthe rebuilding efforts.
+Dialogue: 0,1:39:21.06,1:39:22.31,Default,,0,0,0,,Tsumugi...
+Dialogue: 0,1:39:23.47,1:39:27.72,Default,,0,0,0,,Tanikaze-{\i1}san,{\i0} are you okay?
+Dialogue: 0,1:39:31.47,1:39:34.02,Default,,0,0,0,,I'm sorry, this is embarrassing.
+Dialogue: 0,1:39:34.22,1:39:36.10,Default,,0,0,0,,No...
+Dialogue: 0,1:39:36.31,1:39:38.27,Default,,0,0,0,,--Bye!\N--I'm sorry...
+Dialogue: 0,1:39:39.81,1:39:41.52,Default,,0,0,0,,--Was he okay?\N--Yeah!
+Dialogue: 0,1:39:46.97,1:39:48.31,Default,,0,0,0,,Tanikaze-{\i1}san.{\i0}
+Dialogue: 0,1:39:59.97,1:40:01.52,Default,,0,0,0,,Are you really okay?
+Dialogue: 0,1:40:01.72,1:40:04.81,Default,,0,0,0,,Yes. I can walk on my own.
+Dialogue: 0,1:40:09.89,1:40:13.27,Default,,0,0,0,,One, two.
+Dialogue: 0,1:40:13.47,1:40:14.52,Default,,0,0,0,,One...
+Dialogue: 0,1:40:22.22,1:40:28.60,Default,,0,0,0,,No... Is that you, Tsumugi?
+Dialogue: 0,1:40:35.89,1:40:40.35,Default,,0,0,0,,Grandma figured out how Ochiai's\Npersonality transfer worked easily.
+Dialogue: 0,1:40:40.56,1:40:42.97,Default,,0,0,0,,For her, transferring Tsumugi's\Npersonality to the body of Hoshijiro
+Dialogue: 0,1:40:43.18,1:40:48.35,Default,,0,0,0,,that the Gauna had regenerated was simple.
+Dialogue: 0,1:40:51.52,1:40:56.10,Default,,0,0,0,,I thought I'd never {\i1}see{\i0} you again...
+Dialogue: 0,1:41:02.18,1:41:03.64,Default,,0,0,0,,Tanikaze-{\i1}san?{\i0}
+Dialogue: 0,1:41:05.39,1:41:08.18,Default,,0,0,0,,Um... I'm...
+Dialogue: 0,1:41:08.39,1:41:10.35,Default,,0,0,0,,I'm human now!
+Dialogue: 0,1:41:10.56,1:41:13.02,Default,,0,0,0,,Do you still like me in this form?
+Dialogue: 0,1:41:15.64,1:41:18.31,Default,,0,0,0,,Welcome back, Tsumugi!
+Dialogue: 0,1:41:19.68,1:41:22.35,Default,,0,0,0,,Hooray! Tanikaze-{\i1}san!{\i0}
+Dialogue: 0,1:41:22.56,1:41:25.02,Default,,0,0,0,,Hooray! Hooray!
+Dialogue: 0,1:41:39.77,1:41:40.85,Default,,0,0,0,,No!
+Dialogue: 0,1:41:41.06,1:41:44.60,Default,,0,0,0,,We said we'd all go when Daddy got back!
+Dialogue: 0,1:41:45.77,1:41:47.18,Default,,0,0,0,,I can go on my own!
+Dialogue: 0,1:41:47.39,1:41:49.47,Default,,0,0,0,,Wait, Nodoka!
+Dialogue: 0,1:41:50.06,1:41:52.56,Default,,0,0,0,," Environmental Bureau "
+Dialogue: 0,1:41:53.31,1:41:54.68,Default,,0,0,0,,Nodoka!
+Dialogue: 0,1:41:59.47,1:42:04.35,Default,,0,0,0,,Day 26, Month 13 of Seven-Year 4.
+Dialogue: 0,1:42:04.56,1:42:09.22,Default,,0,0,0,,{\i1}Sidonia{\i0} is leaving on its journey again,
+Dialogue: 0,1:42:09.43,1:42:11.52,Default,,0,0,0,,with about half the ship\Ndeciding to stay behind.
+Dialogue: 0,1:42:18.60,1:42:20.72,Default,,0,0,0,,Nodoka-{\i1}chan!{\i0}
+Dialogue: 0,1:42:20.93,1:42:22.35,Default,,0,0,0,,Izana-{\i1}chan!{\i0}
+Dialogue: 0,1:42:25.81,1:42:27.22,Default,,0,0,0,,Yuhata!
+Dialogue: 0,1:42:27.43,1:42:28.89,Default,,0,0,0,,It's been a long time.
+Dialogue: 0,1:42:32.81,1:42:36.35,Default,,0,0,0,,I'm going to be a great pilot like you!
+Dialogue: 0,1:42:36.56,1:42:37.43,Default,,0,0,0,,Good luck.
+Dialogue: 0,1:42:37.64,1:42:39.35,Default,,0,0,0,,Leave {\i1}Sidonia{\i0} to {\i1}me.{\i0}
+Dialogue: 0,1:42:39.56,1:42:41.52,Default,,0,0,0,,I'm counting on you, Kunato.
+Dialogue: 0,1:42:46.64,1:42:50.52,Default,,0,0,0,,Izana-{\i1}chan,{\i0} when will we meet again?
+Dialogue: 0,1:42:50.72,1:42:52.56,Default,,0,0,0,,When will it be, I wonder?
+Dialogue: 0,1:42:52.77,1:42:57.85,Default,,0,0,0,,I don't know, but if you're in trouble,\NI Fromise I'll be there for you.
+Dialogue: 0,1:42:58.06,1:43:02.27,Default,,0,0,0,,So when I'm in trouble,\Ncome to help me, okay?
+Dialogue: 0,1:43:02.47,1:43:03.68,Default,,0,0,0,,Okay!
+Dialogue: 0,1:43:04.89,1:43:08.97,Default,,0,0,0,,Captain Midorikawa, the departure\Nceremony is about to begin!
+Dialogue: 0,1:43:20.18,1:43:24.14,Default,,0,0,0,,Seed Ship {\i1}Sidonia{\i0} will now\Nset off in search of new lands!
+
