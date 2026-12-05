@@ -1,0 +1,406 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,10,10,18,0
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,8,10,10,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:02.87,Default,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Pulreide Fortress, Province of Seitz
+Dialogue: 0,0:00:10.34,0:00:11.94,Default,Borotz,0,0,0,,Are you the one I asked for?
+Dialogue: 0,0:00:11.94,0:00:13.38,Default,Assassin,0,0,0,,I am.
+Dialogue: 0,0:00:13.38,0:00:16.08,Default,Assassin,0,0,0,,Shall we discuss the job?
+Dialogue: 0,0:00:17.71,0:00:21.52,Default,Borotz,0,0,0,,The target is the headman \Nof Canarre, Ars Louvent.
+Dialogue: 0,0:00:21.83,0:00:23.69,Default,Assassin,0,0,0,,For a man of your station…
+Dialogue: 0,0:00:23.69,0:00:27.14,Default,Assassin,0,0,0,,I would have expected it to \Nbe the governor of Missian.
+Dialogue: 0,0:00:27.14,0:00:29.52,Default,Borotz,0,0,0,,He's far worse.
+Dialogue: 0,0:00:29.80,0:00:33.00,Default,Borotz,0,0,0,,He's assembled a truly \Nformidable band of retainers.
+Dialogue: 0,0:00:33.00,0:00:35.03,Default,Borotz,0,0,0,,They're all incredible.
+Dialogue: 0,0:00:35.72,0:00:37.60,Default,Borotz,0,0,0,,It's almost unbelievable.
+Dialogue: 0,0:00:38.43,0:00:41.52,Default,Borotz,0,0,0,,He's even recruited from total unknowns.
+Dialogue: 0,0:00:41.52,0:00:43.86,Default,Borotz,0,0,0,,He must have some kind of special skill.
+Dialogue: 0,0:00:44.29,0:00:48.29,Default,Borotz,0,0,0,,Even someone of your talents \Nwon't have an easy time of this.
+Dialogue: 0,0:00:49.41,0:00:50.64,Default,Assassin,0,0,0,,I see.
+Dialogue: 0,0:00:51.48,0:00:56.05,Default,Assassin,0,0,0,,It's possible the target has special eyes.
+Dialogue: 0,0:02:26.02,0:02:28.89,Default,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Castle Samkh, Samkh District
+Dialogue: 0,0:02:32.31,0:02:33.39,Main - Top,Lupa,0,0,0,,Lord Ars!
+Dialogue: 0,0:02:32.31,0:02:35.57,Default,sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}Episode 34   {\fs16}Two Exceptional Talents
+Dialogue: 0,0:02:34.86,0:02:36.28,Main - Top,Lupa,0,0,0,,It's been a while.
+Dialogue: 0,0:02:35.57,0:02:38.28,Default,sign,0,0,0,,{\fad(480,400)\fs14\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(325,270)}Former Commander of Fort Vardosen, Current Headman of Samkh\N{\fs18}Lupa Luzton
+Dialogue: 0,0:02:36.63,0:02:38.28,Main - Top,Ars,0,0,0,,Lord Lupa!
+Dialogue: 0,0:02:38.58,0:02:41.57,Default,Ars,0,0,0,,Since before you became \NSamkh's headman, right?
+Dialogue: 0,0:02:41.57,0:02:45.66,Default,Lupa,0,0,0,,Indeed. Please make yourselves \Nat home in my castle.
+Dialogue: 0,0:02:46.28,0:02:47.41,Default,Lupa,0,0,0,,Come here, now!
+Dialogue: 0,0:02:49.41,0:02:50.46,Default,Ars,0,0,0,,Maria!
+Dialogue: 0,0:02:50.46,0:02:51.40,Default,Licia,0,0,0,,Oh, my!
+Dialogue: 0,0:02:51.40,0:02:52.42,Default,Ars,0,0,0,,And this is…
+Dialogue: 0,0:02:53.17,0:02:55.02,Default,Pham,0,0,0,,That little baby?!
+Dialogue: 0,0:02:56.55,0:02:58.91,Default,Maria,0,0,0,,I can't thank you enough \Nfor your help back then.
+Dialogue: 0,0:02:58.91,0:03:00.58,Default,Pham,0,0,0,,He got huge!
+Dialogue: 0,0:03:00.58,0:03:02.55,Default,Maria,0,0,0,,You can hold him if you'd like.
+Dialogue: 0,0:03:07.63,0:03:09.85,Default,Ars,0,0,0,,Looks like he remembers you!
+Dialogue: 0,0:03:11.65,0:03:13.46,Default,Lupa,0,0,0,,You must be tired from your journey.
+Dialogue: 0,0:03:13.46,0:03:15.38,Default,Lupa,0,0,0,,Please, come in.
+Dialogue: 0,0:03:19.16,0:03:21.61,Default,Licia,0,0,0,,You really are amazing.
+Dialogue: 0,0:03:22.47,0:03:26.02,Default,Licia,0,0,0,,Raising a child while \Nsupporting Lord Lupa…
+Dialogue: 0,0:03:26.02,0:03:29.59,Default,Licia,0,0,0,,When I think about taking on \Nthe role of motherhood someday,
+Dialogue: 0,0:03:29.59,0:03:31.46,Default,Licia,0,0,0,,I don't know how I'll handle it…
+Dialogue: 0,0:03:32.05,0:03:34.88,Default,Maria,0,0,0,,You'll be a wonderful mother, Lady Licia.
+Dialogue: 0,0:03:34.88,0:03:36.28,Default,Licia,0,0,0,,Do you think so?
+Dialogue: 0,0:03:36.28,0:03:37.13,Default,Maria,0,0,0,,Yes.
+Dialogue: 0,0:03:37.52,0:03:39.84,Default,Maria,0,0,0,,Lord Ars chose you, after all.
+Dialogue: 0,0:03:39.84,0:03:41.67,Default,Maria,0,0,0,,There's no doubt about it.
+Dialogue: 0,0:03:46.06,0:03:48.82,Default,Ars,0,0,0,,How are you doing as headman of Samkh?
+Dialogue: 0,0:03:48.82,0:03:50.47,Default,Lupa,0,0,0,,I'm still not used to it.
+Dialogue: 0,0:03:50.47,0:03:53.29,Default,Lupa,0,0,0,,I can tell I have much more to learn.
+Dialogue: 0,0:03:53.29,0:03:58.93,Default,Lupa,0,0,0,,But Samkh's natural blessings, its \Ntraditions, its warm-hearted people…
+Dialogue: 0,0:03:58.93,0:04:01.82,Default,Lupa,0,0,0,,I treasure them all as \NI do those of my home.
+Dialogue: 0,0:04:02.33,0:04:06.69,Default,Lupa,0,0,0,,I hope to continue to protect this land.
+Dialogue: 0,0:04:09.42,0:04:12.67,Default,Lupa,0,0,0,,Lord Ars, I cannot thank you enough.
+Dialogue: 0,0:04:12.67,0:04:15.73,Default,Lupa,0,0,0,,Let me know if you ever need anything.
+Dialogue: 0,0:04:15.73,0:04:17.42,Default,Lupa,0,0,0,,I will always be here for you.
+Dialogue: 0,0:04:17.73,0:04:19.20,Default,Ars,0,0,0,,I appreciate that.
+Dialogue: 0,0:04:20.30,0:04:21.51,Default,Samkh Soldier A,0,0,0,,Lord Lupa!
+Dialogue: 0,0:04:21.51,0:04:25.51,Default,Samkh Soldier A,0,0,0,,A man claiming to be your \Ndistant relation is here.
+Dialogue: 0,0:04:27.83,0:04:32.52,Default,Varge,0,0,0,,I'm telling you, I'm related \Nto Samkh's headman!
+Dialogue: 0,0:04:32.52,0:04:35.39,Default,Samkh Butler,0,0,0,,I'm afraid this is all a bit sudden…
+Dialogue: 0,0:04:35.76,0:04:37.35,Default,Varge,0,0,0,,Hey, there's the man!
+Dialogue: 0,0:04:38.86,0:04:40.74,Default,Varge,0,0,0,,So good to meet you, Lord Lupa!
+Dialogue: 0,0:04:40.74,0:04:42.61,Default,Varge,0,0,0,,I'm Varge Summard!
+Dialogue: 0,0:04:42.61,0:04:45.24,Default,Varge,0,0,0,,I was wondering if you \Nmight have work for me!
+Dialogue: 0,0:04:46.88,0:04:49.78,Default,Varge,0,0,0,,I may not look like much, but I \Nwas born into Paradille nobility!
+Dialogue: 0,0:04:49.78,0:04:53.38,Default,Varge,0,0,0,,But we fell on hard times, and \Nnow I'm wandering the empire…
+Dialogue: 0,0:04:53.38,0:04:56.62,Default,Varge,0,0,0,,And we're distant relatives, Lord Lupa!
+Dialogue: 0,0:04:56.94,0:05:00.25,Default,Lupa,0,0,0,,Summard? I've never\Nheard that name before.
+Dialogue: 0,0:05:00.25,0:05:02.25,Default,Varge,0,0,0,,Just have a look at this!
+Dialogue: 0,0:05:02.98,0:05:07.65,Default,Varge,0,0,0,,Your second cousin's second cousin's \Nsecond cousin is my mother!
+Dialogue: 0,0:05:07.65,0:05:09.80,Default,Varge,0,0,0,,See? Totally related!
+Dialogue: 0,0:05:09.80,0:05:12.26,Default,Varge,0,0,0,,You wouldn't leave family \Nout on the street, right?
+Dialogue: 0,0:05:12.26,0:05:14.14,Default,Lupa,0,0,0,,Take this stranger away.
+Dialogue: 0,0:05:14.14,0:05:14.74,Default,Samkh Soldier B,0,0,0,,Sir.
+Dialogue: 0,0:05:14.74,0:05:16.50,Default,Varge,0,0,0,,Hey, don't be like that…
+Dialogue: 0,0:05:16.50,0:05:20.15,Default,Lupa,0,0,0,,Where exactly did you get \Nthat forged family tree?
+Dialogue: 0,0:05:20.48,0:05:22.53,Default,Varge,0,0,0,,Please, this is the genuine article!
+Dialogue: 0,0:05:22.53,0:05:24.78,Default,Varge,0,0,0,,Wait, is that there…
+Dialogue: 0,0:05:24.78,0:05:27.65,Default,Varge,0,0,0,,Lord Ars Louvent, headman of Canarre?!
+Dialogue: 0,0:05:27.65,0:05:29.70,Default,Varge,0,0,0,,I've heard all about you!
+Dialogue: 0,0:05:29.70,0:05:32.59,Default,Varge,0,0,0,,Your career trajectory is pure up, up, up!
+Dialogue: 0,0:05:32.59,0:05:34.69,Default,Ars,0,0,0,,Er, th-thank you…
+Dialogue: 0,0:05:34.69,0:05:37.50,Default,Varge,0,0,0,,Well? You need help around the castle?
+Dialogue: 0,0:05:38.58,0:05:40.75,Main - Italics,Ars,0,0,0,,Wh-Who is this man?!
+Dialogue: 0,0:05:40.75,0:05:44.26,Default,Ars,0,0,0,,W-Well, I am looking for talented people,
+Dialogue: 0,0:05:44.26,0:05:46.63,Default,Ars,0,0,0,,but this is all a bit abrupt to…
+Dialogue: 0,0:05:47.44,0:05:50.33,Default,Lupa,0,0,0,,Lord Ars, don't encourage him.
+Dialogue: 0,0:05:50.33,0:05:53.47,Default,Varge,0,0,0,,House Louvent, eh? In that case…
+Dialogue: 0,0:05:53.47,0:06:00.06,Default,Varge,0,0,0,,Look! Your mother's brother's aunt's \Ncousin is my grandfather's brother!
+Dialogue: 0,0:06:00.06,0:06:01.98,Default,Varge,0,0,0,,Who'd have thunk it?!
+Dialogue: 0,0:06:02.41,0:06:03.48,Default,Ars,0,0,0,,Right…
+Dialogue: 0,0:06:03.80,0:06:06.61,Default,Varge,0,0,0,,Well? Would you be willing to hire me?
+Dialogue: 0,0:06:08.33,0:06:10.10,Default,Lupa,0,0,0,,This is absurd.
+Dialogue: 0,0:06:10.10,0:06:11.87,Default,Lupa,0,0,0,,Let's go, Lord Ars.
+Dialogue: 0,0:06:11.87,0:06:13.33,Default,Ars,0,0,0,,R-Right…
+Dialogue: 0,0:06:15.26,0:06:16.88,Main - Italics,Ars,0,0,0,,I might as well appraise him…
+Dialogue: 0,0:06:17.37,0:06:19.37,Default,sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs20\b1\3c&HC0DA59&\4c&HCFDB77&\c&HF1EBBA&\move(320,305,320,290)\t(\fs18)}Varge Summard   23   Male
+Dialogue: 0,0:06:22.40,0:06:24.90,Default,sign,0,0,0,,{\fad(330,1)\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Diplomacy 71/90
+Dialogue: 0,0:06:19.37,0:06:22.68,Main - Italics,Ars,0,0,0,,His stats are just a bit above average…
+Dialogue: 0,0:06:22.68,0:06:24.88,Main - Italics,Ars,0,0,0,,No, his Diplomacy is out of this world!
+Dialogue: 0,0:06:25.25,0:06:26.67,Default,Ars,0,0,0,,E-Excuse me, Varge!
+Dialogue: 0,0:06:26.67,0:06:29.54,Default,Ars,0,0,0,,Could I ask why you want\N a government post?
+Dialogue: 0,0:06:29.54,0:06:31.51,Default,Varge,0,0,0,,I'm so glad you asked!
+Dialogue: 0,0:06:31.51,0:06:35.10,Default,Varge,0,0,0,,See, I was a noble in Paradille…
+Dialogue: 0,0:06:35.10,0:06:39.39,Default,Varge,0,0,0,,but our family fell deeply \Ninto debt! It was so hard!
+Dialogue: 0,0:06:40.02,0:06:42.98,Default,Varge,0,0,0,,Every month, yet another maid had to quit,
+Dialogue: 0,0:06:42.98,0:06:45.44,Default,Varge,0,0,0,,and we hocked the horses, \Nso I had to walk to balls.
+Dialogue: 0,0:06:45.77,0:06:47.60,Default,Ars,0,0,0,,That does sound rough…
+Dialogue: 0,0:06:47.60,0:06:49.74,Main - Italics,Ars,0,0,0,,He was still attending balls?
+Dialogue: 0,0:06:49.74,0:06:54.75,Default,Varge,0,0,0,,That's why I'm traveling the empire \Nlooking for a government post.
+Dialogue: 0,0:06:54.75,0:06:58.11,Default,Varge,0,0,0,,But Sheutz and Seitz had nothing for me…
+Dialogue: 0,0:06:58.65,0:07:01.30,Default,Rietz,0,0,0,,His connection to Seitz is suspicious.
+Dialogue: 0,0:07:01.30,0:07:03.36,Default,Ars,0,0,0,,His abilities are such\Nthat I'd like to hire him,
+Dialogue: 0,0:07:03.36,0:07:05.47,Default,Ars,0,0,0,,but we can't overlook\Nthat he may be an assassin.
+Dialogue: 0,0:07:05.47,0:07:07.29,Default,Varge,0,0,0,,Don't you feel bad for me?!
+Dialogue: 0,0:07:07.29,0:07:10.89,Default,Varge,0,0,0,,C'mon, help your fam out with \Na nice, steady job, won't you?
+Dialogue: 0,0:07:11.90,0:07:14.05,Default,Ars,0,0,0,,I'm very sorry, but I can't.
+Dialogue: 0,0:07:14.05,0:07:15.85,Default,Varge,0,0,0,,Aw, shucks!
+Dialogue: 0,0:07:17.85,0:07:19.35,Default,Ars,0,0,0,,Thank you for your hospitality.
+Dialogue: 0,0:07:19.68,0:07:21.72,Default,Lupa,0,0,0,,We'll follow you later.
+Dialogue: 0,0:07:21.72,0:07:23.17,Default,Lupa,0,0,0,,See you at the ceremony.
+Dialogue: 0,0:07:23.17,0:07:24.74,Default,Ars,0,0,0,,Yes, see you then!
+Dialogue: 0,0:07:26.23,0:07:28.79,Default,Ars,0,0,0,,Our next destination is Arcantez, then?
+Dialogue: 0,0:07:28.79,0:07:30.26,Default,Licia,0,0,0,,Are you nervous?
+Dialogue: 0,0:07:30.26,0:07:31.40,Default,Ars,0,0,0,,Yes.
+Dialogue: 0,0:07:31.93,0:07:37.26,Default,Ars,0,0,0,,But such a populous city should be \Nhome to lots of talented people.
+Dialogue: 0,0:07:37.26,0:07:39.54,Default,Ars,0,0,0,,I can't wait to see what we find!
+Dialogue: 0,0:07:39.91,0:07:44.11,Default,Rietz,0,0,0,,Once we arrive, let's spend our time \Nbefore the ceremony walking around town.
+Dialogue: 0,0:07:44.11,0:07:44.91,Default,Ars,0,0,0,,Right!
+Dialogue: 0,0:07:45.50,0:07:46.54,Default,Rietz,0,0,0,,By the way…
+Dialogue: 0,0:07:47.38,0:07:50.05,Default,Rietz,0,0,0,,Why are you following us, Varge?
+Dialogue: 0,0:07:50.30,0:07:55.00,Default,Varge,0,0,0,,You said no to a job yesterday,\N but you may yet change your mind!
+Dialogue: 0,0:07:55.00,0:07:55.80,Default,Ars,0,0,0,,Right…
+Dialogue: 0,0:07:56.12,0:07:58.11,Default,Braham,0,0,0,,You wanna be a retainer?
+Dialogue: 0,0:07:58.11,0:07:59.62,Default,Braham,0,0,0,,You a good fighter, then?
+Dialogue: 0,0:07:59.62,0:08:02.30,Default,Varge,0,0,0,,Nah, I'm no fighter.
+Dialogue: 0,0:08:02.30,0:08:04.69,Default,Varge,0,0,0,,My talent is my silver tongue!
+Dialogue: 0,0:08:04.69,0:08:08.02,Default,Varge,0,0,0,,Right? Aren't I easy to talk to?
+Dialogue: 0,0:08:08.02,0:08:12.50,Default,Varge,0,0,0,,I've been all around the empire, \Nmaking friends and forming connections!
+Dialogue: 0,0:08:12.50,0:08:16.16,Default,Varge,0,0,0,,I know things about people \Nthat no one else does!
+Dialogue: 0,0:08:16.16,0:08:18.01,Default,Varge,0,0,0,,Well? You wanna hear my stories?
+Dialogue: 0,0:08:20.97,0:08:23.64,Default,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Provincial Capital Arcantez
+Dialogue: 0,0:08:26.02,0:08:27.92,Default,Varge,0,0,0,,That's the provincial capital for you!
+Dialogue: 0,0:08:27.92,0:08:31.05,Default,Varge,0,0,0,,You can feel the Missian\N spirit flowing through it!
+Dialogue: 0,0:08:31.05,0:08:32.55,Default,Varge,0,0,0,,Right, Lord Ars?
+Dialogue: 0,0:08:32.80,0:08:33.53,Default,Varge,0,0,0,,Why…
+Dialogue: 0,0:08:33.53,0:08:37.88,Default,Ars,0,0,0,,Varge, we'll be staying at this inn, \Nso if you don't mind…
+Dialogue: 0,0:08:37.88,0:08:39.31,Default,Varge,0,0,0,,What a coinky-dink!
+Dialogue: 0,0:08:39.31,0:08:41.31,Default,Varge,0,0,0,,I'm staying here, too!
+Dialogue: 0,0:08:41.31,0:08:44.01,Default,Pham,0,0,0,,He's been going on nonstop for three days.
+Dialogue: 0,0:08:44.01,0:08:46.21,Default,Zaht,0,0,0,,He truly has a terrifying talent for talk.
+Dialogue: 0,0:08:46.21,0:08:50.32,Default,Varge,0,0,0,,What do you say? Maybe we could \Ncontinue this convo over lunch…
+Dialogue: 0,0:08:50.32,0:08:52.32,Default,Ars,0,0,0,,Sorry, no thank you!
+Dialogue: 0,0:08:55.17,0:08:56.46,Default,Varge,0,0,0,,Oh, dear.
+Dialogue: 0,0:09:00.58,0:09:02.63,Default,Rietz,0,0,0,,It's finally quiet.
+Dialogue: 0,0:09:02.63,0:09:04.54,Default,Licia,0,0,0,,I still have a headache!
+Dialogue: 0,0:09:04.82,0:09:08.29,Default,Rietz,0,0,0,,But the stories themselves \Nwere quite interesting.
+Dialogue: 0,0:09:08.58,0:09:13.46,Default,Licia,0,0,0,,Yes. The story of Minister Tomath's stark \Nnaked escape was particularly amusing!
+Dialogue: 0,0:09:14.62,0:09:18.38,Main - Italics,Ars,0,0,0,,He's a challenging personality, \Nbut he has real talent.
+Dialogue: 0,0:09:18.38,0:09:21.96,Main - Italics,Ars,0,0,0,,If harnessed, his gift of gab \Ncould be a true asset…
+Dialogue: 0,0:09:25.63,0:09:28.19,Default,Ars,0,0,0,,There are even more stores than \Nthe last time we were here!
+Dialogue: 0,0:09:28.61,0:09:32.19,Default,Licia,0,0,0,,Everyone seems very excited \Nfor the independence ceremony!
+Dialogue: 0,0:09:32.59,0:09:35.00,Default,Rietz,0,0,0,,The ceremony was just for nobles before,
+Dialogue: 0,0:09:35.00,0:09:38.55,Default,Rietz,0,0,0,,but it's much more exciting with \Nthe common people involved.
+Dialogue: 0,0:09:38.55,0:09:39.57,Default,Ars,0,0,0,,Agreed!
+Dialogue: 0,0:09:41.85,0:09:44.58,Default,Rietz,0,0,0,,What's with that crowd?
+Dialogue: 0,0:09:46.09,0:09:48.71,Default,Ars,0,0,0,,People love to gather around fresh talent!
+Dialogue: 0,0:09:48.71,0:09:50.02,Default,Ars,0,0,0,,Let's check it out!
+Dialogue: 0,0:10:03.15,0:10:04.14,Default,Licia,0,0,0,,Oh, my!
+Dialogue: 0,0:10:04.44,0:10:06.41,Default,Licia,0,0,0,,Look at the wonderful paintings!
+Dialogue: 0,0:10:09.16,0:10:10.27,Default,Citizen A,0,0,0,,Miss!
+Dialogue: 0,0:10:10.27,0:10:12.46,Default,Citizen A,0,0,0,,Care for a painting to \Ncommemorate your trip?
+Dialogue: 0,0:10:12.46,0:10:16.18,Default,Citizen B,0,0,0,,This boy does portraits. He's very good!
+Dialogue: 0,0:10:16.18,0:10:17.49,Default,Kief,0,0,0,,Hello.
+Dialogue: 0,0:10:17.76,0:10:21.06,Default,Licia,0,0,0,,Would you mind painting my companion here?
+Dialogue: 0,0:10:21.06,0:10:22.60,Default,Ars,0,0,0,,What, me?!
+Dialogue: 0,0:10:22.60,0:10:24.62,Default,Ars,0,0,0,,Well, if you would…
+Dialogue: 0,0:10:26.01,0:10:28.00,Default,Kief,0,0,0,,It would be my pleasure.
+Dialogue: 0,0:10:42.42,0:10:43.76,Default,Kief,0,0,0,,It's done.
+Dialogue: 0,0:10:48.76,0:10:50.04,Default,Licia,0,0,0,,It looks just like you!
+Dialogue: 0,0:10:50.04,0:10:51.40,Default,Rietz,0,0,0,,Let's hang it in the castle!
+Dialogue: 0,0:10:51.73,0:10:53.58,Default,Ars,0,0,0,,Thank you very much.
+Dialogue: 0,0:10:53.58,0:10:56.32,Default,Ars,0,0,0,,Kief, have you always been an artist?
+Dialogue: 0,0:10:56.64,0:10:59.72,Default,Kief,0,0,0,,Yes, though I haven't sold much, \Nsince I'm not very good…
+Dialogue: 0,0:10:59.72,0:11:01.66,Default,Kief,0,0,0,,Wait, how did you know my name?
+Dialogue: 0,0:11:01.94,0:11:02.91,Default,Ars,0,0,0,,Please!
+Dialogue: 0,0:11:02.91,0:11:05.41,Default,Ars,0,0,0,,Will you become my retainer?!
+Dialogue: 0,0:11:06.24,0:11:08.58,Default,Ars,0,0,0,,I'm sorry. I should have \Nintroduced myself first.
+Dialogue: 0,0:11:08.58,0:11:12.04,Default,Ars,0,0,0,,I'm Ars Louvent,\N headman of Canarre District.
+Dialogue: 0,0:11:12.64,0:11:14.57,Default,Citizen B,0,0,0,,Ars Louvent?
+Dialogue: 0,0:11:14.57,0:11:17.97,Default,Citizen A,0,0,0,,The hero of the Missian Succession War?!
+Dialogue: 0,0:11:19.67,0:11:22.08,Default,Kief,0,0,0,,I-I'm honored!
+Dialogue: 0,0:11:22.08,0:11:24.64,Default,Kief,0,0,0,,If I'd known, I would have \Ntried to do a better job…
+Dialogue: 0,0:11:24.92,0:11:29.27,Default,Kief,0,0,0,,But why would someone like you \Nwant to make me a retainer?
+Dialogue: 0,0:11:29.27,0:11:31.83,Default,Ars,0,0,0,,Your talents are incredible!
+Dialogue: 0,0:11:31.83,0:11:33.90,Default,Kief,0,0,0,,You mean… my art?
+Dialogue: 0,0:11:36.22,0:11:37.88,Default,Ars,0,0,0,,No, Kief.
+Dialogue: 0,0:11:37.88,0:11:38.86,Default,Ars,0,0,0,,You…
+Dialogue: 0,0:11:38.86,0:11:44.91,Default,sign,0,0,0,,{\shad0\fnArial\blur2\bord3\fs30\b1\3c&HEDFA5D&\4c&HCFDB77&\c&HFAFFCD&\move(320,305,320,270)\t(\fs20)}Kief Venzi   13   Male
+Dialogue: 0,0:11:39.32,0:11:43.88,Main - Top,Ars,0,0,0,,You have the makings of a \Ngreat strategist or general!
+Dialogue: 0,0:11:44.91,0:11:47.48,Main - Italics,Ars,0,0,0,,He's still got a long way to go,
+Dialogue: 0,0:11:47.48,0:11:50.40,Main - Italics,Ars,0,0,0,,but all his stats have an \Nincredibly high upper limit!
+Dialogue: 0,0:11:44.91,0:11:47.91,Default,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Leadership 32/89
+Dialogue: 0,0:11:47.91,0:11:50.91,Default,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Prowess 46/85
+Dialogue: 0,0:11:50.91,0:11:53.92,Default,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H8B8546&\3c&HF8FF62&}Ingenuity 55/98
+Dialogue: 0,0:11:53.92,0:11:56.92,Default,sign,0,0,0,,{\shad0\bord2\fnTimes New Roman\b1\an8\c&H989169&\3c&HECF288&}Diplomacy 56/95
+Dialogue: 0,0:11:56.92,0:12:01.42,Main - Italics,Ars,0,0,0,,With proper cultivation, \Nhe could be as good as Rietz!
+Dialogue: 0,0:12:01.75,0:12:04.26,Default,Citizen B,0,0,0,,Isn't that wonderful, Kief?
+Dialogue: 0,0:12:04.26,0:12:07.21,Default,Citizen A,0,0,0,,Opportunity like that doesn't \Ncome knocking every day!
+Dialogue: 0,0:12:07.89,0:12:08.93,Default,Kief,0,0,0,,Um…
+Dialogue: 0,0:12:09.30,0:12:10.74,Default,Kief,0,0,0,,I'm sorry.
+Dialogue: 0,0:12:10.74,0:12:12.93,Default,Kief,0,0,0,,I can't accept.
+Dialogue: 0,0:12:14.11,0:12:15.69,Default,Ars,0,0,0,,Could I ask why?
+Dialogue: 0,0:12:16.88,0:12:18.83,Default,Kief,0,0,0,,Though it's not much of a living,
+Dialogue: 0,0:12:18.83,0:12:21.07,Default,Kief,0,0,0,,I still love making art.
+Dialogue: 0,0:12:21.43,0:12:23.80,Default,Rietz,0,0,0,,You can still make art with us.
+Dialogue: 0,0:12:25.60,0:12:29.03,Default,Kief,0,0,0,,Lord Ars, what do you \Nthink of my paintings?
+Dialogue: 0,0:12:31.38,0:12:33.66,Default,Ars,0,0,0,,I think they're wonderfully done.
+Dialogue: 0,0:12:33.66,0:12:35.53,Default,Ars,0,0,0,,You've really captured my likeness.
+Dialogue: 0,0:12:36.10,0:12:40.33,Default,Kief,0,0,0,,I know I have a long way to go.
+Dialogue: 0,0:12:40.33,0:12:44.11,Default,Kief,0,0,0,,So I want to practice a lot \Nand get even better.
+Dialogue: 0,0:12:44.59,0:12:49.02,Default,Kief,0,0,0,,Even if you ask me, \Neven if I have other talents,
+Dialogue: 0,0:12:49.02,0:12:51.60,Default,Kief,0,0,0,,I want to focus on the things I love.
+Dialogue: 0,0:12:53.48,0:13:05.49,Default,Sign,0,0,0,,{\bord1\fnArial Black\fs16\an8\c&H139CC9&\3c&HFFFFFF&\4c&H3BE8F7&}Born on the 21st day of the 12th month of year 191 \Nof the Imperial Calender in Arcantez City, Arcantez District.\N Worked at his parents' inn since he was a child. Four older brothers, \Ntwo older sisters. Self-determined. Likes painting and kind women.
+Dialogue: 0,0:12:53.98,0:12:57.21,Main - Italics,Ars,0,0,0,,If he helps his parents with the inn,
+Dialogue: 0,0:12:57.21,0:12:59.97,Main - Italics,Ars,0,0,0,,does that mean he's never left Missian?
+Dialogue: 0,0:12:59.97,0:13:04.64,Main - Italics,Ars,0,0,0,,Which makes it extremely unlikely \Nthat he's a Seitz spy…
+Dialogue: 0,0:13:05.93,0:13:10.57,Main - Italics,Ars,0,0,0,,It would be a waste to lose my \Nconnection to someone this promising.
+Dialogue: 0,0:13:11.34,0:13:15.77,Default,Licia,0,0,0,,Lord Ars, we'll be in Arcantez \Nfor a few days more.
+Dialogue: 0,0:13:15.77,0:13:18.75,Default,Licia,0,0,0,,Why not commission a portrait \Nto be done in that time?
+Dialogue: 0,0:13:19.22,0:13:22.05,Default,Licia,0,0,0,,You could ask for one of your father.
+Dialogue: 0,0:13:24.54,0:13:25.26,Default,Ars,0,0,0,,But…
+Dialogue: 0,0:13:25.62,0:13:30.01,Default,Ars,0,0,0,,Is it possible to ask for a portrait \Nof someone you've never met?
+Dialogue: 0,0:13:30.01,0:13:32.54,Default,Kief,0,0,0,,Oh, I've done that before.
+Dialogue: 0,0:13:32.54,0:13:36.83,Default,Kief,0,0,0,,It will take time, but if you describe\Ntheir likeness and go over my sketches,
+Dialogue: 0,0:13:36.83,0:13:37.77,Default,Kief,0,0,0,,I can do it.
+Dialogue: 0,0:13:37.77,0:13:40.32,Default,Ars,0,0,0,,Wow! I'd love that!
+Dialogue: 0,0:13:40.32,0:13:41.87,Default,Kief,0,0,0,,Thank you very much.
+Dialogue: 0,0:13:41.87,0:13:44.99,Default,Kief,0,0,0,,Could I ask about his main features, then?
+Dialogue: 0,0:13:44.99,0:13:47.87,Default,Ars,0,0,0,,Sure. First of all, he had a mustache…
+Dialogue: 0,0:13:47.87,0:13:48.51,Default,Kief,0,0,0,,Right, right.
+Dialogue: 0,0:13:48.51,0:13:50.48,Default,Ars,0,0,0,,He was always very put-together…
+Dialogue: 0,0:13:51.66,0:13:54.45,Default,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Castle Arcantez
+Dialogue: 0,0:13:55.00,0:13:59.00,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Independence Ceremony
+Dialogue: 0,0:14:20.42,0:14:21.47,Default,Noble A,0,0,0,,That's…
+Dialogue: 0,0:14:21.47,0:14:23.65,Default,Noble B,0,0,0,,The raiment forbidden to \Nbe worn in the empire…
+Dialogue: 0,0:14:24.26,0:14:28.50,Default,Noble B,0,0,0,,That which adorned the historical \Nmonarchs of the Kingdom of Missian…
+Dialogue: 0,0:14:28.50,0:14:29.89,Default,Noble D,0,0,0,,The royal crown!
+Dialogue: 0,0:14:33.82,0:14:38.16,Default,Couran,0,0,0,,On this day, the 21st of the fifth month \Nof year 213 of the Imperial Calendar…
+Dialogue: 0,0:14:38.16,0:14:43.52,Default,Couran,0,0,0,,I hereby declare Missian's independence \Nfrom the Summerforth Empire!
+Dialogue: 0,0:14:45.76,0:14:52.72,Default,Couran,0,0,0,,I'm sure some of you believe I'm \Nentering this war for myself.
+Dialogue: 0,0:14:53.74,0:14:58.97,Default,Couran,0,0,0,,Some of you may think I seek independence\Nto be rid of our neighboring provinces.
+Dialogue: 0,0:14:59.56,0:15:01.41,Default,Couran,0,0,0,,That is not true!
+Dialogue: 0,0:15:02.20,0:15:05.04,Default,Couran,0,0,0,,I believe that after over 200 \Nyears of Summerforth rule,
+Dialogue: 0,0:15:05.04,0:15:09.07,Default,Couran,0,0,0,,we have entered an era where all \Nprovinces will seek independence!
+Dialogue: 0,0:15:09.52,0:15:13.75,Default,Couran,0,0,0,,To take back our love of \Nand pride in our motherlands,
+Dialogue: 0,0:15:13.75,0:15:17.47,Default,Couran,0,0,0,,and exist as equal kingdoms,
+Dialogue: 0,0:15:17.47,0:15:19.08,Default,Couran,0,0,0,,is the true path to peace!
+Dialogue: 0,0:15:20.42,0:15:24.35,Default,Couran,0,0,0,,This independence is the first \Nstep to changing history!
+Dialogue: 0,0:15:25.25,0:15:30.05,Default,Couran,0,0,0,,Let us work together to \Nmake true peace a reality!
+Dialogue: 0,0:15:30.39,0:15:33.22,Default,Nobles,0,0,0,,Long live King Couran!
+Dialogue: 0,0:15:33.22,0:15:35.97,Default,Nobles,0,0,0,,Long live the Kingdom of Missian!
+Dialogue: 0,0:15:36.72,0:15:39.53,Default,Nobles,0,0,0,,Long live King Couran!
+Dialogue: 0,0:15:39.53,0:15:43.03,Default,Nobles,0,0,0,,Long live the Kingdom of Missian!
+Dialogue: 0,0:15:45.48,0:15:46.72,Main - Italics,Ars,0,0,0,,Peace…
+Dialogue: 0,0:15:47.22,0:15:51.49,Main - Italics,Ars,0,0,0,,Being born into a world at war genuinely \Nmade me appreciate it for the first time.
+Dialogue: 0,0:15:52.80,0:15:55.35,Main - Italics,Ars,0,0,0,,In my old world,\N I never even thought about it.
+Dialogue: 0,0:15:57.33,0:15:59.61,Main - Italics,Ars,0,0,0,,It seemed like a distant concept.
+Dialogue: 0,0:15:59.61,0:16:02.41,Main - Italics,Ars,0,0,0,,Something that had nothing to do with me.
+Dialogue: 0,0:16:03.05,0:16:04.75,Main - Italics,Ars,0,0,0,,History will change…
+Dialogue: 0,0:16:05.26,0:16:09.53,Main - Italics,Ars,0,0,0,,Yet we still fight for peace, \Nand more tragedies will occur.
+Dialogue: 0,0:16:10.66,0:16:15.91,Main - Italics,Ars,0,0,0,,Will we ever find true peace this way?
+Dialogue: 0,0:16:17.21,0:16:18.40,Main - Italics,Ars,0,0,0,,Father…
+Dialogue: 0,0:16:19.18,0:16:22.31,Main - Italics,Ars,0,0,0,,What would you think if you were here?
+Dialogue: 0,0:16:24.02,0:16:27.62,Main - Italics,Narrator,0,0,0,,Couran's independence ceremony
+Dialogue: 0,0:16:27.62,0:16:32.60,Main - Italics,Narrator,0,0,0,,would be the first turning point
+Dialogue: 0,0:16:32.60,0:16:35.04,Main - Italics,Narrator,0,0,0,,for the centuries-old united continent.
+Dialogue: 0,0:16:40.37,0:16:43.87,Default,sign,0,0,0,,{\fad(500,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Varge Summard
+Dialogue: 0,0:16:41.42,0:16:43.42,Main - Top,Ars,0,0,0,,We finally made it back to the inn.
+Dialogue: 0,0:16:43.42,0:16:45.21,Main - Top,Ars,0,0,0,,Let's turn in early.
+Dialogue: 0,0:16:45.21,0:16:46.66,Default,Rietz,0,0,0,,Yes, let's.
+Dialogue: 0,0:16:46.66,0:16:48.38,Default,Butler,0,0,0,,Pardon me…
+Dialogue: 0,0:16:51.88,0:16:54.55,Default,Ars,0,0,0,,Um, who might you be?
+Dialogue: 0,0:16:55.65,0:17:00.64,Default,Butler,0,0,0,,I served House Summard \Nas Master Varge's butler.
+Dialogue: 0,0:17:01.04,0:17:02.54,Default,Ars,0,0,0,,Varge's butler?!
+Dialogue: 0,0:17:02.54,0:17:05.94,Default,Ars,0,0,0,,I'm sorry I'm unable to \Nemploy him as he asked…
+Dialogue: 0,0:17:05.94,0:17:08.54,Default,Butler,0,0,0,,Well, it's not about that…
+Dialogue: 0,0:17:08.54,0:17:12.98,Default,Butler,0,0,0,,But would you mind if I told you \Na bit about the young master?
+Dialogue: 0,0:17:14.99,0:17:20.69,Default,Butler,0,0,0,,I suppose he's shared about\N House Summard's collapse into debt?
+Dialogue: 0,0:17:20.69,0:17:22.62,Default,Ars,0,0,0,,Yes, a bit…
+Dialogue: 0,0:17:23.17,0:17:25.18,Default,Butler,0,0,0,,Despite their fall from grace,
+Dialogue: 0,0:17:25.18,0:17:30.42,Default,Butler,0,0,0,,House Summard was a wealthy \Nhouse with copious lands.
+Dialogue: 0,0:17:30.42,0:17:34.42,Default,Butler,0,0,0,,The reason they ended up buried in debt…
+Dialogue: 0,0:17:35.01,0:17:42.43,Default,Butler,0,0,0,,was because Master Varge himself paid \Nto support the household servants.
+Dialogue: 0,0:17:43.97,0:17:48.94,Default,Butler,0,0,0,,But I alone refused to \Naccept his generosity.
+Dialogue: 0,0:17:49.31,0:17:52.96,Default,Butler,0,0,0,,I've watched over the dear young \Nmaster since he was a boy.
+Dialogue: 0,0:17:53.66,0:17:57.20,Default,Butler,0,0,0,,All I wanted was to serve him.
+Dialogue: 0,0:17:57.20,0:18:01.45,Default,Butler,0,0,0,,That alone was enough to make me happy.
+Dialogue: 0,0:18:04.02,0:18:05.95,Default,Butler,0,0,0,,Forgive me.
+Dialogue: 0,0:18:05.95,0:18:09.67,Default,Butler,0,0,0,,The young master is \Ndoing this for my sake.
+Dialogue: 0,0:18:09.67,0:18:11.96,Default,Butler,0,0,0,,Please forgive his rudeness.
+Dialogue: 0,0:18:11.96,0:18:13.94,Default,Ars,0,0,0,,I had no idea.
+Dialogue: 0,0:18:13.94,0:18:14.96,Default,Varge,0,0,0,,Butler!
+Dialogue: 0,0:18:14.96,0:18:16.27,Default,Butler,0,0,0,,Young master!
+Dialogue: 0,0:18:16.27,0:18:19.22,Default,Varge,0,0,0,,Stop this! You're bothering Lord Ars!
+Dialogue: 0,0:18:19.22,0:18:22.09,Default,Varge,0,0,0,,Look, I'm very sorry, Lord Ars.
+Dialogue: 0,0:18:22.09,0:18:25.56,Default,Ars,0,0,0,,I'm sorry, too. \NI didn't know the whole story.
+Dialogue: 0,0:18:25.56,0:18:27.60,Default,Ars,0,0,0,,It sounds like you've been through a lot.
+Dialogue: 0,0:18:27.60,0:18:30.51,Default,Varge,0,0,0,,My dear old butler's just \Ntrying to help me out.
+Dialogue: 0,0:18:30.51,0:18:32.68,Default,Varge,0,0,0,,I'm a real failure.
+Dialogue: 0,0:18:32.68,0:18:33.61,Default,Varge,0,0,0,,Lord Ars…
+Dialogue: 0,0:18:34.49,0:18:38.53,Default,Varge,0,0,0,,Once I've repaid my debts, \NI'll restore my house.
+Dialogue: 0,0:18:38.53,0:18:43.41,Default,Varge,0,0,0,,Then I hope to reemploy my old butler.
+Dialogue: 0,0:18:43.70,0:18:45.38,Default,Butler,0,0,0,,I'm too old for that now.
+Dialogue: 0,0:18:45.38,0:18:47.88,Default,Butler,0,0,0,,I don't know if I can \Nserve you as I once did.
+Dialogue: 0,0:18:47.88,0:18:50.75,Default,Varge,0,0,0,,Hey, that's fine. As long as I have you…
+Dialogue: 0,0:18:52.30,0:18:53.99,Default,Varge,0,0,0,,Sorry, Lord Ars.
+Dialogue: 0,0:18:53.99,0:18:56.27,Default,Varge,0,0,0,,Don't worry about any of this.
+Dialogue: 0,0:18:58.95,0:19:00.30,Default,Varge,0,0,0,,Lord Ars?
+Dialogue: 0,0:19:00.30,0:19:04.89,Default,Ars,0,0,0,,Varge… you're a wonderfully kind man!
+Dialogue: 0,0:19:05.36,0:19:07.02,Default,Ars,0,0,0,,I take back what I said!
+Dialogue: 0,0:19:07.02,0:19:10.11,Default,Ars,0,0,0,,Varge, please become my retainer!
+Dialogue: 0,0:19:10.11,0:19:11.69,Default,Varge,0,0,0,,What? Y-You're sure?!
+Dialogue: 0,0:19:11.69,0:19:14.46,Default,Ars,0,0,0,,I know you're extremely skilled!
+Dialogue: 0,0:19:14.46,0:19:16.32,Default,Ars,0,0,0,,Please work for me!
+Dialogue: 0,0:19:16.61,0:19:19.65,Default,Ars,0,0,0,,Then make life easier \Nfor your dear old butler!
+Dialogue: 0,0:19:19.96,0:19:22.54,Default,Varge,0,0,0,,Thank you very much! I'll work hard!
+Dialogue: 0,0:19:22.54,0:19:24.24,Default,Varge,0,0,0,,So, just to be sure…
+Dialogue: 0,0:19:24.52,0:19:28.33,Default,Varge,0,0,0,,Would you mind signing \Nthis employment contract?
+Dialogue: 0,0:19:28.33,0:19:29.44,Default,Ars,0,0,0,,Of course!
+Dialogue: 0,0:19:31.25,0:19:33.00,Default,Butler,0,0,0,,All right now, young'un.
+Dialogue: 0,0:19:33.36,0:19:37.50,Default,Butler,0,0,0,,I played my part, right? Go on, pay up.
+Dialogue: 0,0:19:37.81,0:19:38.72,Default,Ars,0,0,0,,Pay up?
+Dialogue: 0,0:19:38.72,0:19:40.42,Default,Varge,0,0,0,,Not yet, dum-dum!
+Dialogue: 0,0:19:40.42,0:19:42.48,Default,Butler,0,0,0,,I did what you asked for!
+Dialogue: 0,0:19:42.48,0:19:45.18,Default,Butler,0,0,0,,You said we were done once \Nhe signed the contract!
+Dialogue: 0,0:19:45.18,0:19:47.01,Default,Varge,0,0,0,,Fine, fine.
+Dialogue: 0,0:19:48.18,0:19:49.02,Default,Butler,0,0,0,,Thankee!
+Dialogue: 0,0:19:50.37,0:19:53.23,Default,Butler,0,0,0,,Time to get drinking!
+Dialogue: 0,0:19:55.14,0:19:56.69,Default,Ars,0,0,0,,What in the…
+Dialogue: 0,0:19:56.69,0:19:57.81,Default,Licia,0,0,0,,Lord Ars!
+Dialogue: 0,0:19:57.81,0:19:59.19,Default,Rietz,0,0,0,,He's a con artist!
+Dialogue: 0,0:19:59.59,0:20:01.26,Default,Rietz,0,0,0,,That was all a performance!
+Dialogue: 0,0:20:01.26,0:20:03.28,Default,Rietz,0,0,0,,He arranged the whole \Nthing so you'd hire him!
+Dialogue: 0,0:20:03.28,0:20:04.75,Default,Ars,0,0,0,,What?!
+Dialogue: 0,0:20:05.06,0:20:07.21,Default,Varge,0,0,0,,Guess the jig's up, huh?
+Dialogue: 0,0:20:07.21,0:20:09.60,Default,Varge,0,0,0,,But I guess it was worth the investment.
+Dialogue: 0,0:20:09.60,0:20:10.75,Default,Varge,0,0,0,,Right, Lord Ars?
+Dialogue: 0,0:20:10.75,0:20:12.98,Default,Licia,0,0,0,,You disgusting pig! You tricked Lord Ars!
+Dialogue: 0,0:20:12.98,0:20:14.75,Default,Licia,0,0,0,,This contract is null and void!
+Dialogue: 0,0:20:15.21,0:20:18.02,Default,Varge,0,0,0,,Hey, this here's a legit contract!
+Dialogue: 0,0:20:18.02,0:20:20.99,Default,Rietz,0,0,0,,I won't accept it! Tear it up at once!
+Dialogue: 0,0:20:21.87,0:20:25.79,Default,Varge,0,0,0,,I knew you were a soft touch, Lord Ars…
+Dialogue: 0,0:20:25.79,0:20:29.43,Default,Varge,0,0,0,,and that you'd hire me the \Nsecond you heard that story!
+Dialogue: 0,0:20:29.43,0:20:31.93,Main - Top,Rietz,0,0,0,,You're a dead man!
+Dialogue: 0,0:20:31.93,0:20:34.44,Main - Top,Rietz,0,0,0,,Give me that contract!
+Dialogue: 0,0:20:32.38,0:20:34.44,Default,Licia,0,0,0,,Lord Ars, what shall we do?
+Dialogue: 0,0:20:38.36,0:20:41.51,Default,Ars,0,0,0,,Gosh, he really had us fooled!
+Dialogue: 0,0:20:41.51,0:20:42.80,Default,Ars,0,0,0,,I have to respect that!
+Dialogue: 0,0:20:42.80,0:20:43.70,Default,Licia/Rietz,0,0,0,,Lord Ars?!
+Dialogue: 0,0:20:43.70,0:20:46.39,Default,Ars,0,0,0,,His gift of persuasion\N is truly remarkable!
+Dialogue: 0,0:20:46.39,0:20:47.95,Default,Ars,0,0,0,,I really do want him as a retainer!
+Dialogue: 0,0:20:49.45,0:20:52.95,Default,Rietz,0,0,0,,Wait a minute! We can't trust this liar!
+Dialogue: 0,0:20:52.95,0:20:56.42,Default,Ars,0,0,0,,But there aren't many people \Nwith talent like that!
+Dialogue: 0,0:20:56.42,0:20:59.29,Default,Ars,0,0,0,,His research skills, his smooth \Ntalk, his gift for acting…
+Dialogue: 0,0:20:59.29,0:21:01.09,Default,Ars,0,0,0,,They're all proof of how useful he is!
+Dialogue: 0,0:21:03.99,0:21:05.84,Default,Varge,0,0,0,,Right, right?!
+Dialogue: 0,0:21:06.16,0:21:09.56,Default,Varge,0,0,0,,You can't get along in this world\N with force of arms alone!
+Dialogue: 0,0:21:09.56,0:21:14.85,Default,Varge,0,0,0,,Skill in the art of conversation \Nis the most precious gift there is!
+Dialogue: 0,0:21:14.85,0:21:18.06,Default,Varge,0,0,0,,You'll definitely have purpose \Nfor a shrewd man like me!
+Dialogue: 0,0:21:18.06,0:21:21.48,Default,Varge,0,0,0,,I swear I'll be of use to you, Lord Ars!
+Dialogue: 0,0:21:22.90,0:21:24.49,Default,Rietz/Licia,0,0,0,,He's doubling down?
+Dialogue: 0,0:21:24.74,0:21:28.34,Default,Rietz,0,0,0,,I'm worried. I hope nothing \Nbad comes of this…
+Dialogue: 0,0:21:28.34,0:21:30.74,Default,Licia,0,0,0,,It'll be all right, Rietz.
+Dialogue: 0,0:21:31.39,0:21:34.42,Default,Licia,0,0,0,,Lord Ars chose him, warts and all.
+Dialogue: 0,0:21:34.42,0:21:35.75,Default,Licia,0,0,0,,Let's trust him.
+Dialogue: 0,0:21:36.79,0:21:38.00,Default,Rietz,0,0,0,,Indeed.
+Dialogue: 0,0:21:40.85,0:21:46.51,Main - Italics,Rietz/Licia,0,0,0,,And if he does anything to \Nharm Lord Ars… well, then…
+Dialogue: 0,0:21:46.89,0:21:48.51,Default,Ars,0,0,0,,Now, officially…
+Dialogue: 0,0:21:48.51,0:21:51.70,Default,Ars,0,0,0,,Varge, I look forward to working with you!
+Dialogue: 0,0:21:51.70,0:21:53.40,Default,Varge,0,0,0,,Likewise!
+Dialogue: 0,0:23:25.62,0:23:28.17,Default,Charlotte,0,0,0,,I feel like I've been consigned \Nto the background lately!
+Dialogue: 0,0:23:28.17,0:23:29.88,Default,Rosell,0,0,0,,Really? I'm sure that's not true…
+Dialogue: 0,0:23:29.88,0:23:32.07,Default,Charlotte,0,0,0,,No, Ars is getting all the attention!
+Dialogue: 0,0:23:32.07,0:23:34.32,Default,Charlotte,0,0,0,,I'll kill him and become\N the main character!
+Dialogue: 0,0:23:34.32,0:23:36.41,Default,Rosell,0,0,0,,Wait, the real assassin was Charlotte?!
+Dialogue: 0,0:23:36.41,0:23:37.83,Default,Charlotte,0,0,0,,Next time: "Assassin."
+Dialogue: 0,0:23:37.83,0:23:40.04,Default,Charlotte,0,0,0,,Where the hell is Ars?!
+Dialogue: 0,0:23:37.68,0:23:40.04,Default,Sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Next Time   {\fs16}Assassin
+

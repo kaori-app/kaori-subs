@@ -1,0 +1,405 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H6E000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H96000000,0,0,0,0,100,100,0,0,1,2.1,1,8,10,10,20,1
+Style: Flashback,Trebuchet MS,24,&H00E1E1E4,&H000000FF,&H00450504,&H96100201,0,0,0,0,100,100,0,0,1,1.9,1,2,10,10,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.41,0:00:06.47,Default,NORIKO,0,0,0,,Sorry to ask this of you, Hana-chan.
+Dialogue: 0,0:00:08.38,0:00:21.15,Default,SIGN,0,0,0,,{\fs10\bord0\shad0\blur0.5\b1\fax-1.06\move(253,178,253,297.5)\c&H797979&\frz349\frx34\fry358}Ms. Aoi Noriko (age 36)
+Dialogue: 0,0:00:08.38,0:00:21.15,Default,SIGN,0,0,0,,{\fs15\bord0\shad0\blur0.5\b1\fnArial\fscx80\fax-0.86\c&H797979&\frz345\frx34\fry358\move(217.5,227,217.5,346.5)}Ehime/Matsuyama
+Dialogue: 0,0:00:08.38,0:00:21.15,Default,SIGN,0,0,0,,{\fs22\bord0\shad0\blur0.5\b1\fnArial\fscx80\fax-0.06\c&H5D5D5D&\frz339\move(408,268,408,387.5)\frx55\fry358}Tokyo/Haneda
+Dialogue: 0,0:00:08.38,0:00:21.15,Default,SIGN,0,0,0,,{\fs14\bord0\shad0\blur0.5\b1\fnArial\fscx80\fax-0.66\c&H797979&\frz344\frx34\fry358\move(264,275,264,394.5)}If you change your flight, you may have to pay the difference.
+Dialogue: 1,0:00:06.47,0:00:13.83,Default,NORIKO,0,0,0,,The regulars at my bar generously \Nbought me a plane ticket to Tokyo,
+Dialogue: 1,0:00:13.83,0:00:16.21,Default,NORIKO,0,0,0,,and told me to check up on Ashito.
+Dialogue: 1,0:00:16.21,0:00:19.12,Default,NORIKO,0,0,0,,It's a great opportunity, \Nso I want to drop by.
+Dialogue: 1,0:00:19.12,0:00:21.15,Default,NORIKO,0,0,0,,I'd like to speak to his teachers, too.
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\bord0.85\shad0\fs13\b1\blur3\c&HE4E4E4&\frz3.3\3c&H8A8A8C&\move(135,38,170.5,101)}Esperion Youth\NSeptember Match Schedule
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.391\move(192.5,83.5,228,146.5)}Sat. September 9th
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.391\move(289.5,76,325,139)}Tokyo VANS
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.7\move(199,124.5,234.5,187.5)}Sat. September 16th
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.8\move(301.5,117,337,178.5)}Omiya Aranciano
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.8\move(204.5,165,240,228)}Wed. September 20th
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.8\move(310,156,345.5,219)}Funabashi Academy
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.8\move(207.5,205.5,243,268.5)}Sat. September 30th
+Dialogue: 0,0:00:21.15,0:00:28.40,Default,SIGN,0,0,0,,{\an8\bord0\shad0\fs9\b1\blur0.2\c&H7C8180&\frz3.8\move(298.5,198,334,261)}FC Kashima
+Dialogue: 0,0:00:21.63,0:00:24.95,Default,NORIKO,0,0,0,,So anyway, I want to come\N and watch a game.
+Dialogue: 0,0:00:24.95,0:00:27.96,Default,NORIKO,0,0,0,,But I'm wondering if maybe \NI shouldn't see him just yet.
+Dialogue: 0,0:00:28.70,0:00:32.50,Default,NORIKO,0,0,0,,I've called the dorm, \Nbut he refuses to come to the phone.
+Dialogue: 0,0:00:34.13,0:00:37.16,Italics,NORIKO/I,0,0,0,,So I'd like you to ask him for me.
+Dialogue: 0,0:00:41.63,0:00:44.17,Default,HANA,0,0,0,,W-Well…
+Dialogue: 0,0:00:44.41,0:00:48.00,Default,HANA,0,0,0,,I, uh, don't think I should see him either.
+Dialogue: 0,0:00:48.00,0:00:51.30,Italics,NORIKO/I,0,0,0,,What's happened, Hana-chan?\NDid that idiot do something to you?
+Dialogue: 0,0:00:52.04,0:00:56.31,Default,HANA,0,0,0,,W-Well, you see, Noriko-san…
+Dialogue: 0,0:00:56.31,0:00:58.31,Italics,HANA/I,0,0,0,,I know zilch about soccer,
+Dialogue: 0,0:00:58.31,0:01:03.07,Italics,HANA/I,0,0,0,,and every time I see him,\NI feel like I'm interrupting.
+Dialogue: 0,0:01:04.64,0:01:08.82,Default,HANA,0,0,0,,He needs to focus on his soccer, you know?\NI don't want to be a distraction.
+Dialogue: 0,0:01:08.82,0:01:11.07,Default,NORIKO,0,0,0,,There's no way you're a distraction.
+Dialogue: 0,0:01:12.64,0:01:14.57,Italics,NORIKO/I,0,0,0,,Obviously not.
+Dialogue: 0,0:01:16.81,0:01:17.82,Default,NORIKO,0,0,0,,Do it for me?
+Dialogue: 0,0:02:54.05,0:02:58.07,Default,SIGN,0,0,0,,{\fad(500,525)\fnArial\shad0.7\fs22\fscx90\b1\bord1.6\fsp0.5\blur0.2\3c&H9E4D24&\4c&H744B35&\c&HFFFFFF&\pos(258,316)}Premier League Match 13: Tokyo VANS Youth
+Dialogue: 0,0:02:56.54,0:02:59.21,Top,OHTOMO,0,0,0,,Guess we'll have to stop \Nour night training for a bit.
+Dialogue: 0,0:02:59.21,0:03:01.12,Default,OHTOMO,0,0,0,,We've finally seized our chance.
+Dialogue: 0,0:03:01.12,0:03:03.47,Default,OHTOMO,0,0,0,,We need to be fully ready to go.
+Dialogue: 0,0:03:03.79,0:03:04.84,Default,KURODA,0,0,0,,You're right.
+Dialogue: 0,0:03:04.84,0:03:06.93,Default,KURODA,0,0,0,,We'll be on the bench, too.
+Dialogue: 0,0:03:06.93,0:03:09.06,Default,TACHIBANA,0,0,0,,We've done everything we could.
+Dialogue: 0,0:03:09.36,0:03:10.08,Default,YUMA,0,0,0,,Huh?
+Dialogue: 0,0:03:10.59,0:03:11.61,Default,YUMA,0,0,0,,Where's Ashito?
+Dialogue: 0,0:03:15.16,0:03:17.80,Default,KANEKO,0,0,0,,Aoi-kun! You're a starter, right?
+Dialogue: 0,0:03:17.80,0:03:19.88,Default,KANEKO,0,0,0,,I think you need to stop now!
+Dialogue: 0,0:03:19.88,0:03:21.64,Default,ASHITO,0,0,0,,I know, I know!
+Dialogue: 0,0:03:21.64,0:03:23.08,Default,ASHITO,0,0,0,,Just a little longer!
+Dialogue: 0,0:03:23.46,0:03:25.30,Default,KANEKO,0,0,0,,I can't believe his stamina.
+Dialogue: 0,0:03:26.43,0:03:27.08,Default,KANEKO,0,0,0,,Huh?
+Dialogue: 0,0:03:27.08,0:03:28.51,Default,KANEKO,0,0,0,,Where are you going?
+Dialogue: 0,0:03:29.25,0:03:33.88,Default,ASHITO,0,0,0,,Ground hours are over, \Nso I'm going for a run outside.
+Dialogue: 0,0:03:33.88,0:03:35.59,Default,ASHITO,0,0,0,,You two should head on home soon!
+Dialogue: 0,0:03:37.19,0:03:42.60,Default,KANEKO,0,0,0,,I get that he's happy about being a starter,\N but he's like a wild kid.
+Dialogue: 0,0:03:43.53,0:03:46.10,Italics,ASHITO/I,0,0,0,,A match. A match!
+Dialogue: 0,0:03:46.61,0:03:49.16,Italics,ASHITO/I,0,0,0,,The U-18 Premier League. \NThe U-18 Premier League!
+Dialogue: 0,0:03:50.25,0:03:53.61,Italics,ASHITO/I,0,0,0,,I get to play on that stage again.
+Dialogue: 0,0:03:54.21,0:03:58.12,Italics,ASHITO/I,0,0,0,,We'll win. We'll win. We'll win!
+Dialogue: 0,0:04:05.60,0:04:06.87,Default,HANA,0,0,0,,And stop.
+Dialogue: 0,0:04:11.26,0:04:13.83,Default,ASHITO,0,0,0,,Huh? Huh?
+Dialogue: 0,0:04:13.83,0:04:16.38,Default,HANA,0,0,0,,Stop running. Go home.
+Dialogue: 0,0:04:16.38,0:04:18.78,Default,HANA,0,0,0,,Here's your bicycle.
+Dialogue: 0,0:04:18.78,0:04:20.24,Default,HANA,0,0,0,,I brought it over for you.
+Dialogue: 0,0:04:20.59,0:04:24.83,Default,HANA,0,0,0,,I was waiting for you at the bike racks,\N but you never showed.
+Dialogue: 0,0:04:33.20,0:04:36.03,Default,ASHITO,0,0,0,,Wh-Why are you here all of a sudden?
+Dialogue: 0,0:04:36.74,0:04:40.53,Default,ASHITO,0,0,0,,I'm a starter this weekend.
+Dialogue: 0,0:04:41.15,0:04:42.91,Default,ASHITO,0,0,0,,Why did you come here {\i1}now?{\i0}
+Dialogue: 0,0:05:02.36,0:05:03.10,Default,HANA,0,0,0,,I'm sorry.
+Dialogue: 0,0:05:07.54,0:05:08.35,Default,ASHITO,0,0,0,,Did…
+Dialogue: 0,0:05:08.93,0:05:10.99,Default,ASHITO,0,0,0,,Did you need to talk to me?
+Dialogue: 0,0:05:10.99,0:05:12.79,Default,HANA,0,0,0,,Y-Yes, uh, I do.
+Dialogue: 0,0:05:12.79,0:05:14.45,Default,HANA,0,0,0,,And I'll leave right after.
+Dialogue: 0,0:05:15.74,0:05:18.90,Default,HANA,0,0,0,,Here. These should last you a while.
+Dialogue: 0,0:05:14.90,0:05:15.40,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\fs8\c&H4E5B57&\frz24\move(240,2,229,83.5)}September Edition
+Dialogue: 0,0:05:15.40,0:05:15.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\fs8\c&H4E5B57&\frz24\move(229,83.5,228,94.5)}September Edition
+Dialogue: 0,0:05:15.56,0:05:18.90,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\fs8\c&H4E5B57&\frz24\pos(228,95)}September Edition
+Dialogue: 0,0:05:23.86,0:05:26.34,Default,HANA,0,0,0,,And, uh, Noriko—
+Dialogue: 0,0:05:25.38,0:05:26.79,Top,ASHITO,0,0,0,,Is Kuribayashi's…
+Dialogue: 0,0:05:33.45,0:05:34.55,Default,HANA,0,0,0,,Kuribayashi-san?
+Dialogue: 0,0:05:34.55,0:05:36.62,Default,ASHITO,0,0,0,,U-Uh, no, it's just…
+Dialogue: 0,0:05:38.71,0:05:41.69,Default,ASHITO,0,0,0,,Are these the same as Kuribayashi-san's?
+Dialogue: 0,0:05:42.01,0:05:45.64,Default,HANA,0,0,0,,No way. Your body types and \Npreferences are different.
+Dialogue: 0,0:05:45.64,0:05:47.78,Default,HANA,0,0,0,,I take all that into consideration.
+Dialogue: 0,0:05:47.78,0:05:50.14,Default,HANA,0,0,0,,I make sure I get it right.
+Dialogue: 0,0:05:57.54,0:06:00.05,Default,HANA,0,0,0,,I'll go. I'll leave you alone.
+Dialogue: 0,0:06:01.26,0:06:03.67,Default,HANA,0,0,0,,I'm sorry. Okay?
+Dialogue: 0,0:06:05.84,0:06:08.58,Default,HANA,0,0,0,,I'll go, so don't make a face like that.
+Dialogue: 0,0:06:10.41,0:06:12.37,Default,HANA,0,0,0,,Be sure to follow those meal plans.
+Dialogue: 0,0:06:12.37,0:06:15.31,Default,HANA,0,0,0,,I'm rooting for you. I really am, okay?
+Dialogue: 0,0:06:15.31,0:06:17.17,Default,ASHITO,0,0,0,,H-Hey.
+Dialogue: 0,0:06:17.17,0:06:18.15,Default,ASHITO,0,0,0,,Hana!
+Dialogue: 0,0:06:20.30,0:06:21.42,Default,ASHITO,0,0,0,,You, uh…
+Dialogue: 0,0:06:23.10,0:06:24.34,Default,ASHITO,0,0,0,,Why…
+Dialogue: 0,0:06:24.93,0:06:26.72,Default,ASHITO,0,0,0,,Why did you kiss me?
+Dialogue: 0,0:06:36.93,0:06:37.86,Default,HANA,0,0,0,,That…
+Dialogue: 0,0:06:44.28,0:06:45.36,Default,HANA,0,0,0,,I'm sorry.
+Dialogue: 0,0:07:03.63,0:07:05.01,Default,HANA,0,0,0,,A-Anri?
+Dialogue: 0,0:07:05.71,0:07:08.91,Default,ANRI,0,0,0,,Hana-san, did you speak with Aoi?
+Dialogue: 0,0:07:09.33,0:07:10.14,Default,HANA,0,0,0,,Huh?
+Dialogue: 0,0:07:10.14,0:07:11.78,Default,HANA,0,0,0,,Y-Yeah.
+Dialogue: 0,0:07:12.96,0:07:17.26,Default,ANRI,0,0,0,,Um, may I ask what kind of relationship \Nyou have with Kuribayashi?
+Dialogue: 0,0:07:21.15,0:07:23.87,Default,HANA,0,0,0,,Wh-What kind of relationship?
+Dialogue: 0,0:07:23.87,0:07:26.03,Default,HANA,0,0,0,,I make his meal plans.
+Dialogue: 0,0:07:26.03,0:07:31.66,Default,HANA,0,0,0,,And in exchange, he gives me the results \Nof his monthly blood work at Esperion.
+Dialogue: 0,0:07:31.66,0:07:38.12,Default,HANA,0,0,0,,Using that data, I analyze how \Ntraining load and diet affect a J1 player—
+Dialogue: 0,0:07:38.12,0:07:39.70,Default,ANRI,0,0,0,,Do you meet up with him often?
+Dialogue: 0,0:07:40.22,0:07:42.96,Default,HANA,0,0,0,,No, I don't. Why should I?
+Dialogue: 0,0:07:43.27,0:07:45.69,Default,HANA,0,0,0,,We communicate through the office staff.
+Dialogue: 0,0:07:46.51,0:07:51.68,Default,HANA,0,0,0,,But I did meet up with him once in front\N of the train station to say thank you.
+Dialogue: 0,0:07:51.68,0:07:55.78,Default,ANRI,0,0,0,,Aoi is a starter for this week's\N U-18 Premier League matches.
+Dialogue: 0,0:07:56.56,0:07:58.43,Default,ANRI,0,0,0,,Please let him focus.
+Dialogue: 0,0:07:59.29,0:08:00.44,Default,ANRI,0,0,0,,When you're around,
+Dialogue: 0,0:08:01.06,0:08:03.55,Default,ANRI,0,0,0,,Aoi's rhythm gets disrupted.
+Dialogue: 0,0:08:27.46,0:08:38.98,Default,SIGN,0,0,0,,{\an1\bord0\shad0\fax-0.05\blur0.2\fs18\c&H3D2C21&\frz342.5\move(252,85,252,-33)}Noriko-san wants to know if it's okay for her to come
+Dialogue: 0,0:08:27.46,0:08:38.98,Default,SIGN,0,0,0,,{\an1\bord2\shad0\fax-0.05\blur0.2\fs18\c&H3D2C21&\frz342.5\3c&HB29479&\move(227.5,153,227.5,35)}to the Funabashi match on September 20th.
+Dialogue: 0,0:08:27.46,0:08:38.98,Default,SIGN,0,0,0,,{\an1\bord0\shad0\fax-0.05\blur0.2\fs18\c&H3D2C21&\frz342.5\move(209,209,209,91)}You have to answer when she calls you at the dorm!
+Dialogue: 0,0:08:27.46,0:08:38.98,Default,SIGN,0,0,0,,{\an1\bord0\shad0\fax-0.05\blur0.2\fs18\c&H3D2C21&\frz342.5\move(182,274.5,182,156.5)}Make sure you talk to Noriko-san.
+Dialogue: 0,0:08:27.46,0:08:38.98,Default,SIGN,0,0,0,,{\an1\bord0\shad0\fax-0.06\b1\blur0.2\fs22\c&H3D2C21&\frz342.5\move(530,412,530,294)}Hana
+Dialogue: 1,0:08:27.79,0:08:30.89,Italics,HANA/I,0,0,0,,"Noriko-san wants to know \Nif it's okay for her to come"
+Dialogue: 1,0:08:30.89,0:08:32.93,Italics,HANA/I,0,0,0,,"to the Funabashi match\N on September 20th."
+Dialogue: 1,0:08:32.93,0:08:35.13,Italics,HANA/I,0,0,0,,"You have to answer\Nwhen she calls you at the dorm!"
+Dialogue: 1,0:08:35.64,0:08:38.29,Italics,HANA/I,0,0,0,,"Make sure you talk to Noriko-san. Hana."
+Dialogue: 0,0:08:39.24,0:08:42.73,Italics,ASHITO/I,0,0,0,,Sorry, Hana. It was my fault.
+Dialogue: 0,0:08:44.44,0:08:46.96,Italics,ASHITO/I,0,0,0,,But I need to focus on soccer.
+Dialogue: 0,0:08:47.62,0:08:48.99,Italics,ASHITO/I,0,0,0,,So this is fine.
+Dialogue: 0,0:08:49.63,0:08:51.63,Italics,ASHITO/I,0,0,0,,All I have is soccer.
+Dialogue: 0,0:08:52.66,0:08:55.21,Italics,ASHITO/I,0,0,0,,I'll win. I'll win!
+Dialogue: 0,0:09:05.04,0:09:08.33,Default,BENZEN,0,0,0,,Today's opponent, Tokyo VANS Youth,
+Dialogue: 0,0:09:08.33,0:09:13.26,Default,BENZEN,0,0,0,,uses the two wing-backs to create\Noverloads by overlapping the forwards.
+Dialogue: 0,0:09:13.69,0:09:17.01,Default,BENZEN,0,0,0,,That job falls to third-years\NSakai Gento and Tatsumi Juri.
+Dialogue: 0,0:09:17.39,0:09:19.64,Default,BENZEN,0,0,0,,The two of them are lightning-fast.
+Dialogue: 0,0:09:20.04,0:09:21.27,Default,BENZEN,0,0,0,,So watch out.
+Dialogue: 0,0:09:21.77,0:09:27.09,Default,BENZEN,0,0,0,,This means it's key for our full-backs\N to win those duels.
+Dialogue: 0,0:09:28.50,0:09:33.34,Default,BENZEN,0,0,0,,By the way, Tatsumi and Sakai are \Nmoving up to the first team next year.
+Dialogue: 0,0:09:33.34,0:09:35.21,Default,BENZEN,0,0,0,,They're J.League-level players.
+Dialogue: 0,0:09:35.54,0:09:39.29,Default,BENZEN,0,0,0,,So, first-years, do all you can \Nto learn from a stronger team.
+Dialogue: 0,0:09:42.30,0:09:44.04,Default,KOBAYAKAWA,0,0,0,,He's talking about you guys.
+Dialogue: 0,0:09:46.26,0:09:48.55,Default,KOBAYAKAWA,0,0,0,,Are you going to be okay,\N looking like that?
+Dialogue: 0,0:09:50.00,0:09:54.05,Italics,ASARI/I,0,0,0,,The U-18 Premier League.\N I finally made it here.
+Dialogue: 0,0:09:54.05,0:09:56.85,Italics,TAKESHIMA/I,0,0,0,,I might not get a second chance.
+Dialogue: 0,0:09:57.30,0:09:59.06,Italics,TAKESHIMA/I,0,0,0,,Failure isn't an option.
+Dialogue: 0,0:09:59.27,0:10:02.72,Italics,TACHIBANA/I,0,0,0,,Even a sub like me \Ncan feel the pressure.
+Dialogue: 0,0:10:03.16,0:10:05.81,Italics,TACHIBANA/I,0,0,0,,This is the top league \Nfor high school-age players.
+Dialogue: 0,0:10:09.12,0:10:11.43,Default,OHTOMO,0,0,0,,The subs are all tense.
+Dialogue: 0,0:10:12.12,0:10:15.70,Default,OHTOMO,0,0,0,,But I probably won't get \Nany minutes, so I'm relaxed.
+Dialogue: 0,0:10:16.18,0:10:19.07,Default,FUKUDA,0,0,0,,We want the first-years \Nto fully showcase their abilities.
+Dialogue: 0,0:10:19.76,0:10:20.70,Default,FUKUDA,0,0,0,,As such…
+Dialogue: 0,0:10:21.62,0:10:24.58,Default,FUKUDA,0,0,0,,I've brought along someone \Nyou're all very familiar with.
+Dialogue: 0,0:10:29.72,0:10:31.27,Default,ASHITO,0,0,0,,Coach Nozomi!
+Dialogue: 0,0:10:34.92,0:10:37.54,Default,DATE,0,0,0,,This is an emergency\N situation for Esperion.
+Dialogue: 0,0:10:37.93,0:10:40.59,Default,DATE,0,0,0,,So I asked to be on the bench.
+Dialogue: 0,0:10:41.23,0:10:43.40,Default,DATE,0,0,0,,I'll observe and decide who to demote.
+Dialogue: 0,0:10:43.82,0:10:45.60,Default,DATE,0,0,0,,I will not tolerate poor play.
+Dialogue: 0,0:10:54.29,0:10:55.64,Default,DATE,0,0,0,,What's the applause for?
+Dialogue: 0,0:10:56.49,0:10:59.37,Default,FUKUDA,0,0,0,,Now a word from the defenders. Ashito.
+Dialogue: 0,0:11:00.44,0:11:02.42,Default,FUKUDA,0,0,0,,Tell Nozomi about your commitment.
+Dialogue: 0,0:11:04.86,0:11:06.50,Default,ASHITO,0,0,0,,We won't concede a single goal.
+Dialogue: 0,0:11:06.83,0:11:08.87,Default,ASHITO,0,0,0,,We'll stop Tokyo VANS from scoring.
+Dialogue: 0,0:11:09.58,0:11:10.88,Default,ASHITO,0,0,0,,We'll defend perfectly.
+Dialogue: 0,0:11:11.25,0:11:13.63,Default,ASHITO,0,0,0,,We want the seniors \Nto leave our goal to us
+Dialogue: 0,0:11:13.63,0:11:17.03,Default,ASHITO,0,0,0,,and push up and attack with confidence.
+Dialogue: 0,0:11:18.64,0:11:20.55,Default,ASHITO,0,0,0,,And if we do our jobs well,
+Dialogue: 0,0:11:20.55,0:11:23.89,Default,ASHITO,0,0,0,,please use us again even after\Nthe national team players are back.
+Dialogue: 0,0:11:28.40,0:11:30.27,Default,AKIYAMA,0,0,0,,Rousing speech, first-years.
+Dialogue: 0,0:11:30.27,0:11:32.42,Default,AKIYAMA,0,0,0,,But you're just gonna ignore\N the goalie, huh?
+Dialogue: 0,0:11:32.42,0:11:34.65,Default,ASHITO,0,0,0,,Oh, no, that wasn't my intention.
+Dialogue: 0,0:11:36.10,0:11:39.46,Default,ASARI,0,0,0,,I never expected you \Nto be so into defending, Aoi.
+Dialogue: 0,0:11:47.08,0:11:50.19,Default,FUKUDA,0,0,0,,Kiriki, you're captain today.
+Dialogue: 0,0:11:50.63,0:11:51.79,Default,FUKUDA,0,0,0,,Got any words for us?
+Dialogue: 0,0:11:53.89,0:11:57.30,Default,KIRIKI,0,0,0,,I'll take them up on that and push up.
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(393,72)}Prediction
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(278.5,98.5)}Hoshino
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(372.5,97.5)}Yuyama
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(323.5,139.5)}Minato
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(235.5,197.5)}Sakai
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(287,197)}Hidaka
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(336,197)}Yamagishi
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(391,196)}Tatsumi
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(261.5,257)}Nakamune
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(321.5,252)}Ebihara
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(385,252.5)}Koseki
+Dialogue: 0,0:11:58.05,0:12:03.56,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.2\b1\fs12\c&H0B492F&\pos(317,296)}Oguri
+Dialogue: 1,0:11:58.79,0:12:03.56,Default,YUMA,0,0,0,,It was a stroke of luck for us\Nthat Kiriki-san stayed.
+Dialogue: 0,0:12:04.35,0:12:06.35,Default,YUMA,0,0,0,,It's a shame for him\N he didn't get called up,
+Dialogue: 0,0:12:06.35,0:12:09.81,Default,YUMA,0,0,0,,but in terms of skills, \Nhe's second only to Kuribayashi-san.
+Dialogue: 0,0:12:11.53,0:12:16.45,Default,ASHITO,0,0,0,,Coach Benzen said to focus our setup play\Naround Kiriki-san and Kobayakawa-san.
+Dialogue: 0,0:12:17.11,0:12:22.32,Default,ASARI,0,0,0,,If they can put in a goal, \Nwe'll take care of the rest.
+Dialogue: 0,0:12:29.85,0:12:32.88,Default,KURIBAYASHI,0,0,0,,You're always so dedicated, Ms. Sponsor.
+Dialogue: 0,0:12:34.12,0:12:35.80,Default,KANEKO,0,0,0,,K-Kuribayashi-kun?
+Dialogue: 0,0:12:35.80,0:12:37.89,Default,KANEKO,0,0,0,,Wh-Wh-What are you doing here?
+Dialogue: 0,0:12:38.38,0:12:43.17,Default,KURIBAYASHI,0,0,0,,The first team has a J1 game tomorrow,\Nso we only had morning training.
+Dialogue: 0,0:12:43.17,0:12:44.62,Default,KURIBAYASHI,0,0,0,,I've got time to kill.
+Dialogue: 0,0:12:46.35,0:12:49.26,Default,KURIBAYASHI,0,0,0,,And I was also a little curious.
+Dialogue: 0,0:12:51.57,0:12:53.25,Default,KURIBAYASHI,0,0,0,,By the way, where's Hana-san?
+Dialogue: 0,0:12:59.20,0:13:04.35,Default,KOBAYAKAWA,0,0,0,,As Coach Benzen already mentioned,\N Tatsumi and Sakai are lightning-fast.
+Dialogue: 0,0:13:04.84,0:13:07.74,Default,KOBAYAKAWA,0,0,0,,If we can't contain them, \Nthere's no way we can win.
+Dialogue: 0,0:13:08.04,0:13:09.76,Default,KOBAYAKAWA,0,0,0,,We're counting on you, full-backs.
+Dialogue: 0,0:13:11.52,0:13:14.25,Default,KOBAYAKAWA,0,0,0,,And on the center backs, too.
+Dialogue: 0,0:13:15.73,0:13:19.81,Default,MATSUNAGA,0,0,0,,Hey, Kiriki. Why's Kobayakawa-san\N doing the pep talk?
+Dialogue: 0,0:13:19.81,0:13:21.30,Default,MATSUNAGA,0,0,0,,You're the captain.
+Dialogue: 0,0:13:22.34,0:13:24.76,Default,KOBAYAKAWA,0,0,0,,Kiriki is a man of few words.
+Dialogue: 0,0:13:25.37,0:13:27.01,Default,KOBAYAKAWA,0,0,0,,All right. Let's do this.
+Dialogue: 0,0:13:27.26,0:13:28.41,Default,ESPERION,0,0,0,,Yeah!
+Dialogue: 0,0:13:33.97,0:13:34.81,Italics,ASHITO/I,0,0,0,,It'll be fine.
+Dialogue: 0,0:13:35.85,0:13:38.53,Italics,ASHITO/I,0,0,0,,I've done two months\N of excellent training.
+Dialogue: 0,0:13:39.38,0:13:41.49,Italics,ASHITO/I,0,0,0,,I know I'm good enough.
+Dialogue: 0,0:13:42.75,0:13:45.99,Italics,ASHITO/I,0,0,0,,The four of us will do this.
+Dialogue: 0,0:14:03.76,0:14:06.51,Default,SIGN,0,0,0,,{\an8\fnArial\bord0\shad0\blur0.2\b1\fs22\fscx75\fax0.12\fay-0.019\c&H3D423A&\frz352\move(216,114,216,98.5)\frx350\fry344}Esperion
+Dialogue: 0,0:14:03.76,0:14:06.51,Default,SIGN,0,0,0,,{\an8\fnArial\bord0\shad0\blur0.2\b1\fs25\fscx75\fax0.15\fay-0.014\c&H3D423A&\frz352\frx350\fry344\move(395,147,395,131.5)}Tokyo V
+Dialogue: 0,0:14:09.80,0:14:10.82,Top,MOB,0,0,0,,Push up!
+Dialogue: 0,0:14:10.82,0:14:11.39,Top,MOB,0,0,0,,Over here!
+Dialogue: 0,0:14:11.39,0:14:12.53,Top,MOB,0,0,0,,One more!
+Dialogue: 0,0:14:12.53,0:14:13.39,Top,MOB,0,0,0,,Let's go!
+Dialogue: 0,0:14:13.77,0:14:14.74,Top,MOB,0,0,0,,Calm it down!
+Dialogue: 0,0:14:14.74,0:14:15.40,Top,MOB,0,0,0,,Out here!
+Dialogue: 0,0:14:15.84,0:14:16.50,Top,MOB,0,0,0,,Look out!
+Dialogue: 0,0:14:16.50,0:14:17.40,Top,MOB,0,0,0,,Slice through!
+Dialogue: 0,0:14:17.40,0:14:19.15,Top,MOB,0,0,0,,Take this!
+Dialogue: 0,0:14:21.65,0:14:24.48,Italics,ASHITO/I,0,0,0,,They're going through the middle,\N not down the wings.
+Dialogue: 0,0:14:25.44,0:14:29.16,Italics,ASHITO/I,0,0,0,,But just in case, \NI'll keep an eye on the wing-back.
+Dialogue: 0,0:14:29.96,0:14:31.66,Italics,ASHITO/I,0,0,0,,It's fine. He's still far away.
+Dialogue: 0,0:14:32.41,0:14:33.33,Top,MOB,0,0,0,,Close in!
+Dialogue: 0,0:14:33.33,0:14:33.96,Top,MOB,0,0,0,,Here goes!
+Dialogue: 0,0:14:33.96,0:14:34.41,Top,MOB,0,0,0,,Push up!
+Dialogue: 0,0:14:34.41,0:14:36.48,Default,OHTOMO,0,0,0,,Man, they're good.
+Dialogue: 0,0:14:36.48,0:14:39.42,Default,OHTOMO,0,0,0,,They got through without \Ngoing out to the wings at all.
+Dialogue: 0,0:14:41.92,0:14:43.14,Italics,ASHITO/I,0,0,0,,Stay calm.
+Dialogue: 0,0:14:43.14,0:14:44.67,Italics,ASHITO/I,0,0,0,,We'll crowd the middle.
+Dialogue: 0,0:14:44.67,0:14:47.45,Default,TOGASHI,0,0,0,,Ashito! Don't leave the wing-back free!
+Dialogue: 0,0:14:47.45,0:14:48.39,Default,ASHITO,0,0,0,,What?
+Dialogue: 0,0:14:48.39,0:14:51.07,Italics,ASHITO/I,0,0,0,,S-So fast! When did he get {\i0}there?{\i1}
+Dialogue: 0,0:14:52.34,0:14:53.28,Italics,ASHITO,0,0,0,,Damn it.
+Dialogue: 0,0:14:56.24,0:14:57.19,Italics,ASHITO/I,0,0,0,,It'll be fine.
+Dialogue: 0,0:14:58.39,0:15:00.19,Italics,ASHITO/I,0,0,0,,Wait for him here.
+Dialogue: 0,0:15:04.19,0:15:05.23,Default,TATSUMI,0,0,0,,Hup.
+Dialogue: 0,0:15:07.52,0:15:08.45,Default,KANEKO,0,0,0,,He's taking a shot.
+Dialogue: 0,0:15:27.43,0:15:28.74,Top,MOB,0,0,0,,They went long! Get back!
+Dialogue: 0,0:15:29.60,0:15:30.36,Default,TAE,0,0,0,,Wow.
+Dialogue: 0,0:15:30.36,0:15:31.14,Default,KANEKO,0,0,0,,Awesome!
+Dialogue: 0,0:15:31.14,0:15:32.49,Default,TACHIBANA,0,0,0,,Nice clearance!
+Dialogue: 0,0:15:32.99,0:15:33.64,Default,KURODA,0,0,0,,But…
+Dialogue: 0,0:15:33.64,0:15:34.20,Top,MOB,0,0,0,,Hey!
+Dialogue: 0,0:15:34.20,0:15:34.64,Top,MOB,0,0,0,,Mark him!
+Dialogue: 0,0:15:35.64,0:15:36.69,Top,MOB,0,0,0,,Stay on him!
+Dialogue: 0,0:15:36.69,0:15:37.69,Top,MOB,0,0,0,,Get the ball!
+Dialogue: 0,0:15:37.69,0:15:40.06,Italics,ASHITO/I,0,0,0,,They're quick to attack\N from the throw-in, too.
+Dialogue: 0,0:15:44.10,0:15:45.32,Default,KURIBAYASHI,0,0,0,,Good job, first-years.
+Dialogue: 0,0:15:45.67,0:15:47.11,Default,KURIBAYASHI,0,0,0,,Impeccable sense of distance.
+Dialogue: 0,0:15:47.89,0:15:49.82,Italics,TAKESHIMA/I,0,0,0,,I'm watching him.
+Dialogue: 0,0:15:49.82,0:15:51.83,Italics,TAKESHIMA/I,0,0,0,,We just need to slow him down a little.
+Dialogue: 0,0:15:52.32,0:15:53.74,Default,TAKESHIMA,0,0,0,,Togashi!
+Dialogue: 0,0:16:08.51,0:16:11.51,Italics,ASHITO/I,0,0,0,,It's working. It's working!
+Dialogue: 0,0:16:11.80,0:16:13.51,Italics,ASARI/I,0,0,0,,Even in the U-18 Premier League…
+Dialogue: 0,0:16:13.85,0:16:15.64,Italics,TAKESHIMA/I,0,0,0,,It's working perfectly.
+Dialogue: 0,0:16:15.64,0:16:17.57,Top,MOB,0,0,0,,Let's switch gears!
+Dialogue: 0,0:16:18.60,0:16:22.27,Default,BENZEN,0,0,0,,Yuma! Baba! Press higher!
+Dialogue: 0,0:16:24.52,0:16:28.74,Default,KANEKO,0,0,0,,Look! The four first-years are repelling\Nthe fierce attacks by VANS Youth,
+Dialogue: 0,0:16:28.74,0:16:30.57,Default,KANEKO,0,0,0,,who are mostly third-years.
+Dialogue: 0,0:16:30.57,0:16:34.35,Default,ANRI,0,0,0,,Yes. The sense of distance \Nbetween the four of them is perfect.
+Dialogue: 0,0:16:34.33,0:16:42.29,Default,SIGN,0,0,0,,{\fad(650,0)\fnArial\b1\blur0.2\fscx85\bord2\shad0\an8\fs10\3c&H4D4FD8&\c&H333251&\pos(479,271)}Opponent
+Dialogue: 0,0:16:34.35,0:16:37.09,Default,ANRI,0,0,0,,Not too close. Not too far away.
+Dialogue: 0,0:16:37.09,0:16:39.58,Default,ANRI,0,0,0,,It means two players \Ncan mark one opponent.
+Dialogue: 0,0:16:39.97,0:16:42.29,Default,ANRI,0,0,0,,And they're able to maintain it.
+Dialogue: 0,0:16:42.81,0:16:47.50,Default,ANRI,0,0,0,,A compact defense is an effective approach\Nagainst a much stronger opponent.
+Dialogue: 0,0:16:48.26,0:16:51.28,Default,BENZEN,0,0,0,,They're surprisingly calm.
+Dialogue: 0,0:16:51.28,0:16:53.68,Default,BENZEN,0,0,0,,Compact, safe defending.
+Dialogue: 0,0:16:53.68,0:16:55.38,Default,BENZEN,0,0,0,,It gives a sense of security.
+Dialogue: 0,0:16:55.77,0:16:56.68,Default,DATE,0,0,0,,Right.
+Dialogue: 0,0:16:57.16,0:16:59.18,Default,DATE,0,0,0,,It's very "safe."
+Dialogue: 0,0:16:59.63,0:17:00.43,Top,MOB,0,0,0,,Stop him!
+Dialogue: 0,0:17:00.43,0:17:01.19,Top,MOB,0,0,0,,Keep going!
+Dialogue: 0,0:17:01.19,0:17:01.87,Top,MOB,0,0,0,,Let's go!
+Dialogue: 0,0:17:01.87,0:17:02.85,Top,MOB,0,0,0,,To me!
+Dialogue: 0,0:17:03.11,0:17:05.21,Italics,TAKESHIMA/I,0,0,0,,We won't let them score, no matter what.
+Dialogue: 0,0:17:05.61,0:17:08.86,Italics,TAKESHIMA/I,0,0,0,,That's the bare minimum today.
+Dialogue: 0,0:17:08.86,0:17:12.26,Italics,ASARI/I,0,0,0,,We're putting everything into this match.
+Dialogue: 0,0:17:14.99,0:17:16.62,Default,ASHITO,0,0,0,,Asari! Over here!
+Dialogue: 0,0:17:16.83,0:17:17.74,Default,KOZEKI,0,0,0,,Sakai!
+Dialogue: 0,0:17:17.74,0:17:19.00,Default,TOKYO VANS A,0,0,0,,Switch gears!
+Dialogue: 0,0:17:19.31,0:17:20.87,Default,TOKYO VANS B,0,0,0,,Now it's our turn!
+Dialogue: 0,0:17:20.87,0:17:25.35,Default,OHTOMO,0,0,0,,Hey, c'mon. The front line needs \Nto keep hold of the ball a little more.
+Dialogue: 0,0:17:25.35,0:17:26.27,Default,KURODA,0,0,0,,No.
+Dialogue: 0,0:17:27.48,0:17:30.73,Default,KURODA,0,0,0,,Look at the defense. \NVANS have narrowed their focus.
+Dialogue: 0,0:17:30.73,0:17:33.26,Default,KURODA,0,0,0,,They're targeting a specific type of ball.
+Dialogue: 0,0:17:33.54,0:17:36.01,Default,KOBAYAKAWA,0,0,0,,Yuma! Baba! Get back and defend!
+Dialogue: 0,0:17:36.24,0:17:38.01,Italics,ASARI/I,0,0,0,,Damn it. What {\i0}is{\i1} this?
+Dialogue: 0,0:17:38.44,0:17:40.52,Italics,ASHITO/I,0,0,0,,Why are we under so much pressure?
+Dialogue: 0,0:17:40.52,0:17:41.48,Top,MOB,0,0,0,,In the middle!
+Dialogue: 0,0:17:43.07,0:17:47.48,Italics,TAKESHIMA/I,0,0,0,,S-So good. He spotted my habit of \Nshifting my weight from my dominant leg.
+Dialogue: 0,0:17:49.84,0:17:51.41,Default,TACHIBANA,0,0,0,,A p-penalty?
+Dialogue: 0,0:17:51.41,0:17:52.86,Default,KURODA,0,0,0,,No. No foul's been given.
+Dialogue: 0,0:17:52.86,0:17:53.99,Default,OHTOMO,0,0,0,,Too close.
+Dialogue: 0,0:17:54.32,0:17:58.99,Italics,ASHITO/I,0,0,0,,But how? How are VANS \Nretaining the ball so much?
+Dialogue: 0,0:17:58.99,0:18:00.33,Default,YUMA,0,0,0,,Ryuichi, in front!
+Dialogue: 0,0:18:00.87,0:18:02.08,Default,ASHITO,0,0,0,,Wait, that's wrong.
+Dialogue: 0,0:18:06.54,0:18:07.68,Top,MOB,0,0,0,,Man in behind!
+Dialogue: 0,0:18:07.68,0:18:08.55,Top,MOB,0,0,0,,Get ready!
+Dialogue: 0,0:18:08.55,0:18:10.30,Default,TAKESHIMA,0,0,0,,Don't let him into the area!
+Dialogue: 0,0:18:10.30,0:18:12.20,Default,ASARI,0,0,0,,Think safety. Safety first.
+Dialogue: 0,0:18:12.20,0:18:13.38,Default,ASARI,0,0,0,,Get something on it.
+Dialogue: 0,0:18:13.38,0:18:15.64,Default,ASHITO,0,0,0,,That's wrong, Takeshima! Asari!
+Dialogue: 0,0:18:18.81,0:18:19.51,Italics,ASARI,0,0,0,,Crap.
+Dialogue: 0,0:18:19.78,0:18:20.82,Italics,TAKESHIMA,0,0,0,,Aw, hell.
+Dialogue: 0,0:18:25.98,0:18:27.50,Default,OHTOMO,0,0,0,,He saved it!
+Dialogue: 0,0:18:27.50,0:18:29.23,Default,TACHIBANA,0,0,0,,Go, Akiyama-san!
+Dialogue: 0,0:18:29.53,0:18:30.54,Italics,YAMAGISHI,0,0,0,,Damn it.
+Dialogue: 0,0:18:33.15,0:18:34.75,Default,ASHITO,0,0,0,,Great! Nice!
+Dialogue: 0,0:18:34.75,0:18:36.98,Default,ASARI,0,0,0,,Kick it into touch, Togashi!
+Dialogue: 0,0:18:42.94,0:18:46.17,Flashback,FUKUDA/I,0,0,0,,Don't look at things \Nand just assume, Togashi.
+Dialogue: 0,0:18:50.90,0:18:52.48,Default,ASARI,0,0,0,,D-Dead center?
+Dialogue: 0,0:18:52.48,0:18:53.67,Default,OHTOMO,0,0,0,,A counter?!
+Dialogue: 0,0:18:53.67,0:18:57.26,Default,KURODA,0,0,0,,Aiming for such a small gap\N is extremely audacious.
+Dialogue: 0,0:19:01.73,0:19:03.10,Default,OHTOMO,0,0,0,,He got a card.
+Dialogue: 0,0:19:03.10,0:19:05.69,Default,KURODA,0,0,0,,VANS had no option but to take him out.
+Dialogue: 0,0:19:05.93,0:19:07.94,Default,TOGASHI,0,0,0,,Takeshima! Asari!
+Dialogue: 0,0:19:08.36,0:19:12.19,Default,TOGASHI,0,0,0,,Ya were supposed \Nto put everythin' into this game!
+Dialogue: 0,0:19:12.19,0:19:13.99,Default,TOGASHI,0,0,0,,This is the U-18 Premier League.
+Dialogue: 0,0:19:13.99,0:19:17.16,Default,TOGASHI,0,0,0,,Of {\i1}course{\i0} they'd be straight back\N after a safe clearance.
+Dialogue: 0,0:19:17.16,0:19:22.58,Default,TOGASHI,0,0,0,,VANS is targetin' yer mediocre clearances\N and the balls ya kick into touch.
+Dialogue: 0,0:19:22.79,0:19:24.55,Default,TOGASHI,0,0,0,,Defendin' ain't the end of it.
+Dialogue: 0,0:19:24.55,0:19:27.59,Default,TOGASHI,0,0,0,,We've gotta turn defense into \Nthe startin' point of an attack.
+Dialogue: 0,0:19:27.59,0:19:29.85,Default,TOGASHI,0,0,0,,So pass it even to risky areas.
+Dialogue: 0,0:19:29.85,0:19:32.71,Default,TOGASHI,0,0,0,,That's how we can help them\Nkeep the ball up front.
+Dialogue: 0,0:19:33.05,0:19:34.65,Default,TOGASHI,0,0,0,,Don't take the easy way out.
+Dialogue: 0,0:19:34.65,0:19:38.47,Default,TOGASHI,0,0,0,,Ya gotta take a risk and make yer mark,\N or ya ain't gettin' a second chance.
+Dialogue: 0,0:19:38.83,0:19:40.47,Default,TOGASHI,0,0,0,,I ain't gonna run.
+Dialogue: 0,0:19:40.47,0:19:43.56,Default,TOGASHI,0,0,0,,So don't ya dare run either!
+Dialogue: 0,0:19:47.57,0:19:50.72,Default,TAKESHIMA,0,0,0,,You're too loud. Jeez.
+Dialogue: 0,0:19:53.98,0:19:54.80,Default,ASHITO,0,0,0,,Togashi.
+Dialogue: 0,0:20:02.57,0:20:07.66,Italics,TOGASHI/I,0,0,0,,I can keep playing soccer because \NI met Fukuda-san back then.
+Dialogue: 0,0:20:13.69,0:20:15.33,Default,DATE,0,0,0,,What a loud voice.
+Dialogue: 0,0:20:16.14,0:20:20.34,Default,DATE,0,0,0,,He must've done a lot of thinking while \Nhe wasn't getting minutes on the A team.
+Dialogue: 0,0:20:21.74,0:20:23.10,Default,DATE,0,0,0,,Well said.
+Dialogue: 0,0:20:23.84,0:20:26.10,Default,DATE,0,0,0,,You've grown, Togashi.
+Dialogue: 0,0:20:27.41,0:20:31.18,Default,ASHITO,0,0,0,,We were defending and defending, \Nbut the pressure from VANS never let up.
+Dialogue: 0,0:20:31.90,0:20:34.51,Default,ASHITO,0,0,0,,We were unconsciously \Ntaking the easy option.
+Dialogue: 0,0:20:35.80,0:20:37.54,Default,ASHITO,0,0,0,,But it's easier said than done.
+Dialogue: 0,0:20:37.90,0:20:40.32,Default,ASHITO,0,0,0,,Give it away in a dangerous spot?\N Instant goal.
+Dialogue: 0,0:20:42.12,0:20:47.77,Italics,ASHITO/I,0,0,0,,And does hitting it forward mean we need\Nto improve the accuracy of that final pass?
+Dialogue: 0,0:20:47.77,0:20:50.12,Italics,ASHITO/I,0,0,0,,I feel like there's another issue.
+Dialogue: 0,0:20:50.12,0:20:51.89,Default,AKIYAMA,0,0,0,,First-years!
+Dialogue: 0,0:20:52.29,0:20:55.00,Default,AKIYAMA,0,0,0,,Let's also be aware \Nof the vertical distance!
+Dialogue: 0,0:20:55.36,0:20:56.57,Default,ASHITO,0,0,0,,Akiyama-san?
+Dialogue: 0,0:20:56.57,0:21:00.05,Default,AKIYAMA,0,0,0,,Your horizontal spacing is great.
+Dialogue: 0,0:21:00.05,0:21:01.88,Default,AKIYAMA,0,0,0,,So your next focus is the vertical.
+Dialogue: 0,0:21:01.88,0:21:02.74,Default,TOGASHI,0,0,0,,Vertical?
+Dialogue: 0,0:21:03.13,0:21:08.51,Default,AKIYAMA,0,0,0,,You've got to keep it compact with \Nthe goalie, midfielders, and forwards,
+Dialogue: 0,0:21:08.51,0:21:11.14,Default,AKIYAMA,0,0,0,,so that both defending and \Nattacking get smoother.
+Dialogue: 0,0:21:04.55,0:21:11.14,Default,SIGN,0,0,0,,{\fad(150,0)\bord2.2\shad0\blur0.2\b1\fs9\pos(498,269)\3c&HF7F7F7&\c&H8D9699&}Horizontal
+Dialogue: 0,0:21:05.93,0:21:11.14,Default,SIGN,0,0,0,,{\fad(150,0)\bord2.2\shad0\blur0.2\b1\fs9\3c&HF7F7F7&\c&H8D9699&\pos(399.5,131)}Vertical
+Dialogue: 0,0:21:11.62,0:21:15.40,Default,AKIYAMA,0,0,0,,Kobayakawa-san and I will maintain\Nthe team's balance, so don't worry.
+Dialogue: 0,0:21:15.86,0:21:18.01,Default,AKIYAMA,0,0,0,,Play freely, like you are now.
+Dialogue: 0,0:21:18.44,0:21:19.46,Default,ASHITO,0,0,0,,Yessir.
+Dialogue: 0,0:21:18.70,0:21:19.46,Top,TAKESHIMA/ASARI,0,0,0,,Right.
+Dialogue: 0,0:21:20.40,0:21:22.16,Default,SIGN,0,0,0,,{\an8\fnArial\bord0\shad0\blur0.2\b1\fs22\fscx75\fax0.12\fay-0.019\c&H3D423A&\frz352\pos(216,114)\frx350\fry344}Esperion
+Dialogue: 0,0:21:20.40,0:21:22.16,Default,SIGN,0,0,0,,{\an8\fnArial\bord0\shad0\blur0.2\b1\fs25\fscx75\fax0.15\fay-0.014\c&H3D423A&\frz352\frx350\fry344\pos(395,147)}Tokyo V
+Dialogue: 0,0:21:23.56,0:21:25.00,Default,KURIBAYASHI,0,0,0,,He's so crafty.
+Dialogue: 0,0:21:25.31,0:21:25.94,Default,KANEKO,0,0,0,,Huh?
+Dialogue: 0,0:21:26.56,0:21:28.40,Default,KURIBAYASHI,0,0,0,,"Watch the vertical distance, too."
+Dialogue: 0,0:21:28.40,0:21:34.42,Default,KURIBAYASHI,0,0,0,,He could've told them that sooner, \Nbut he chose to let them play freely.
+Dialogue: 0,0:21:34.82,0:21:36.78,Default,ANRI,0,0,0,,Why did he do that?
+Dialogue: 0,0:21:37.32,0:21:42.18,Default,KURIBAYASHI,0,0,0,,The first-years lack experience. \NI'm sure he didn't want to throw them off.
+Dialogue: 0,0:21:45.89,0:21:49.60,Italics,ASHITO/I,0,0,0,,He covered for our inexperience \Nwithout saying a word.
+Dialogue: 0,0:21:50.44,0:21:52.20,Italics,ASHITO/I,0,0,0,,Our senior players are amazing.
+Dialogue: 0,0:21:52.74,0:21:57.19,Italics,ASHITO/I,0,0,0,,This team truly is the best.
+Dialogue: 0,0:21:57.57,0:21:58.94,Top,MOB,0,0,0,,Keep the line high!
+Dialogue: 0,0:22:01.74,0:22:04.42,Italics,ASARI/I,0,0,0,,"Don't run"? "Take a risk"?
+Dialogue: 0,0:22:04.42,0:22:05.95,Italics,ASARI/I,0,0,0,,Fine. Watch this.
+Dialogue: 0,0:22:06.18,0:22:07.37,Top,TOKYO VANS C,0,0,0,,Get the ball!
+Dialogue: 0,0:22:07.37,0:22:09.04,Top,TOKYO VANS C,0,0,0,,Switch gears! Run!
+Dialogue: 0,0:22:15.42,0:22:19.57,Italics,ASARI/I,0,0,0,,But initiating an attack\N with a pass isn't easy.
+Dialogue: 0,0:22:19.57,0:22:22.01,Italics,ASARI/I,0,0,0,,They kill my options\Nevery chance they get.
+Dialogue: 0,0:22:22.29,0:22:26.51,Italics,TAKESHIMA/I,0,0,0,,Even if we manage to slip past and pass it,\N it's all over if it's intercepted.
+Dialogue: 0,0:22:26.94,0:22:28.00,Default,TOGASHI,0,0,0,,Asari!
+Dialogue: 0,0:22:38.11,0:22:38.98,Default,KANEKO,0,0,0,,It got through!
+Dialogue: 0,0:22:38.98,0:22:41.05,Default,OHTOMO,0,0,0,,Go, Kiriki-san!
+Dialogue: 0,0:22:46.53,0:22:50.03,Default,CREDITS,0,0,0,,{\fad(500,500)\an7\fnArial\b1\fs16\4a&H00&\shad1.5\bord1.2\3c&H2D1718&\4c&H2D1718&\c&HC5969E&\pos(365,20)}Translation: Tomoko Takedani Sater\NTiming: Andy Ellis\NEditing: SMR\NQuality Control: William Haggard\NTranslation Check: David Saylor
+Dialogue: 0,0:24:15.25,0:24:17.08,Default,FUKUDA,0,0,0,,That was a good talk, you guys.
+Dialogue: 0,0:24:17.08,0:24:18.46,Default,ASHITO,0,0,0,,There can only be one answer.
+Dialogue: 0,0:24:18.46,0:24:19.83,Default,AKIYAMA,0,0,0,,I'm in!
+Dialogue: 0,0:24:19.83,0:24:21.33,Default,HOSHO,0,0,0,,They truly are a young team.
+Dialogue: 0,0:24:21.33,0:24:23.17,Default,HIDAKA,0,0,0,,Damn. He's another pain in the neck.
+Dialogue: 0,0:24:23.17,0:24:24.13,Default,TATSUMI,0,0,0,,I'll take care of him.
+Dialogue: 0,0:24:24.13,0:24:25.34,Default,KIRIKI,0,0,0,,Why are you here?
+Dialogue: 0,0:24:25.34,0:24:28.01,Top,ASHITO,0,0,0,,This is the U-18 Premier League!
+Dialogue: 0,0:24:26.38,0:24:30.27,Default,SIGN,0,0,0,,{\fnArial\fs16\b1\fsp0.5\shad1.1\bord1.5\fscy105\blur0.2\3c&H954823&\4c&H954823&\pos(320,127)}Next Episode
+Dialogue: 0,0:24:26.38,0:24:30.27,Default,SIGN,0,0,0,,{\fnArial\fs22\b1\fsp0.5\shad1.1\bord1.5\fscy105\blur0.32\3c&H954823&\4c&H954823&\pos(320,226)}Collapse
+Dialogue: 0,0:24:26.38,0:24:30.27,Default,SIGN,0,0,0,,{\fs12\pos(320,326)\bord1.2\shad0\blur0.2}This is a work of fiction, and bears no relation to any actual persons, organizations, or names.
+

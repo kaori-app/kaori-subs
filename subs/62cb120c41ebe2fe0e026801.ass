@@ -1,0 +1,365 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,18,1
+Style: cr_sign_1,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.04,0:00:02.91,cr_sign_1,sign,0,0,0,,{\fad(500,1)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Castle Arcantez
+Dialogue: 0,0:00:03.79,0:00:07.21,cr_sign_1,sign,0,0,0,,{\fad(550,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(170,307)}The Intention of the Seitz Army
+Dialogue: 0,0:00:03.41,0:00:06.19,Default,Vasmarque,0,0,0,,{\an8}A toast to our alliance
+Dialogue: 0,0:00:06.19,0:00:09.92,Default,Vasmarque,0,0,0,,{\an8}and your ascendance to the \Ngovernorship of Seitz Province.
+Dialogue: 0,0:00:09.92,0:00:13.55,cr_sign_1,sign,0,0,0,,{\fad(480,400)\fs14\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(320,270)}Governor of Seitz\N{\fs18}Grenda Domatheson
+Dialogue: 0,0:00:10.23,0:00:13.55,Default,Grenda,0,0,0,,{\an8}I'm still getting used to the title.
+Dialogue: 0,0:00:14.11,0:00:17.68,cr_sign_1,sign,0,0,0,,{\fad(480,400)\fs18\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(320,290)}Vasmarque Salamakhia
+Dialogue: 0,0:00:14.04,0:00:19.56,Default,Vasmarque,0,0,0,,{\an8}I'm grateful you're willing to work \Nwith us, unlike your predecessor.
+Dialogue: 0,0:00:19.56,0:00:25.21,Default,Grenda,0,0,0,,We seek good relations with the \Nfuture governor of Missian.
+Dialogue: 0,0:00:25.21,0:00:27.96,Default,Grenda,0,0,0,,Our interests are aligned.
+Dialogue: 0,0:00:27.96,0:00:34.20,Default,Grenda,0,0,0,,I pledge on the honor of Seitz\N to work with you.
+Dialogue: 0,0:00:34.20,0:00:38.08,Default,Vasmarque,0,0,0,,My hope is to isolate Canarre \Nfrom the main force.
+Dialogue: 0,0:00:38.56,0:00:42.85,Default,Vasmarque,0,0,0,,Canarre has too much power \Nfor a single district.
+Dialogue: 0,0:00:42.85,0:00:45.83,Default,Vasmarque,0,0,0,,I want you to lock them down.
+Dialogue: 0,0:00:52.34,0:00:54.92,Default,Grenda,0,0,0,,{\an8}My right hand, Borotz.
+Dialogue: 0,0:00:53.88,0:00:58.09,cr_sign_1,sign,0,0,0,,{\fad(480,400)\fs18\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(320,290)}Borotz Heygand
+Dialogue: 0,0:00:54.92,0:00:57.88,Default,Grenda,0,0,0,,{\an8}He was my commander \Nduring the insurrection.
+Dialogue: 0,0:00:57.88,0:01:00.35,Default,Borotz,0,0,0,,{\an8}It is an honor to meet you.
+Dialogue: 0,0:01:00.67,0:01:03.96,Default,Grenda,0,0,0,,He'll lead the upcoming \Ninvasion of Canarre, as well.
+Dialogue: 0,0:01:03.96,0:01:07.48,Default,Grenda,0,0,0,,We intend to send 80,000 soldiers.
+Dialogue: 0,0:01:07.48,0:01:10.20,Default,Vasmarque,0,0,0,,Impressive dedication.
+Dialogue: 0,0:01:10.20,0:01:12.36,Default,Vasmarque,0,0,0,,That's ten times Canarre's army.
+Dialogue: 0,0:01:13.03,0:01:17.36,Default,Grenda,0,0,0,,There's something in Canarre \NI'm quite eager to obtain.
+Dialogue: 0,0:01:18.87,0:01:22.88,Default,Vasmarque,0,0,0,,And so, in exchange for victory,\Nyou want food, resources,
+Dialogue: 0,0:01:22.88,0:01:27.25,Default,Vasmarque,0,0,0,,and all spoils from \Nthe invasion of Canarre?
+Dialogue: 0,0:01:27.64,0:01:29.75,Default,Grenda,0,0,0,,Yes, if you please.
+Dialogue: 0,0:01:29.75,0:01:32.99,Default,Vasmarque,0,0,0,,Is it their troops you're after?
+Dialogue: 0,0:01:32.99,0:01:34.61,Default,Grenda,0,0,0,,I'll be going now.
+Dialogue: 0,0:01:35.56,0:01:38.66,Default,Grenda,0,0,0,,I'd like to begin\Npreparations immediately.
+Dialogue: 0,0:01:39.46,0:01:41.26,Default,Grenda,0,0,0,,If you don't mind, I've been curious...
+Dialogue: 0,0:01:41.77,0:01:46.02,Default,Grenda,0,0,0,,What do you seek to accomplish \Nby becoming governor of Missian?
+Dialogue: 0,0:01:46.02,0:01:47.52,Default,Grenda,0,0,0,,Independence?
+Dialogue: 0,0:01:48.61,0:01:53.03,Default,Vasmarque,0,0,0,,Couran is a sad man, incapable of trust.
+Dialogue: 0,0:01:53.03,0:01:55.78,Default,Vasmarque,0,0,0,,Even if he is family.
+Dialogue: 0,0:01:56.37,0:02:00.30,Default,Vasmarque,0,0,0,,I want to protect our land \Nand people as my father did.
+Dialogue: 0,0:02:00.30,0:02:01.66,Default,Vasmarque,0,0,0,,That is all.
+Dialogue: 0,0:02:02.98,0:02:05.81,Default,Grenda,0,0,0,,Don't worry. We'll take down Canarre.
+Dialogue: 0,0:02:05.81,0:02:10.12,Default,Grenda,0,0,0,,You can focus on settling accounts \Nbetween you and your brother.
+Dialogue: 0,0:02:16.59,0:02:20.88,Default,Grenda,0,0,0,,Borotz, round up soldiers \Nfrom all regions of Seitz.
+Dialogue: 0,0:02:20.88,0:02:23.04,Default,Borotz,0,0,0,,If I may, Governor...
+Dialogue: 0,0:02:23.04,0:02:27.35,Default,Borotz,0,0,0,,This conquest in Canarre\Nis pointless for us.
+Dialogue: 0,0:02:28.23,0:02:32.36,Default,Borotz,0,0,0,,It will not win us much in the \Nway of territory or provisions.
+Dialogue: 0,0:02:32.36,0:02:34.25,Default,Borotz,0,0,0,,Especially right after the insurrection...
+Dialogue: 0,0:02:34.25,0:02:36.02,Default,Borotz,0,0,0,,Should you not have asked for more?
+Dialogue: 0,0:02:36.02,0:02:37.36,Default,Grenda,0,0,0,,Borotz.
+Dialogue: 0,0:02:37.81,0:02:41.07,Default,Grenda,0,0,0,,Are you aware of a man named Ars Louvent?
+Dialogue: 0,0:02:41.70,0:02:44.25,Default,Borotz,0,0,0,,The current headman \Nof Canarre? What of him?
+Dialogue: 0,0:02:44.25,0:02:46.63,Default,Grenda,0,0,0,,He's but thirteen years old.
+Dialogue: 0,0:02:46.63,0:02:49.19,Default,Grenda,0,0,0,,Don't you find that strange?
+Dialogue: 0,0:02:49.19,0:02:53.88,Default,Grenda,0,0,0,,I've heard he has a curious ability \Nto perceive the talents of others.
+Dialogue: 0,0:02:54.32,0:02:56.67,Default,Borotz,0,0,0,,Perceive their talents?
+Dialogue: 0,0:02:56.67,0:03:01.84,Default,Grenda,0,0,0,,I looked into it, and he {\i1}does{\i0} have a \Nnumber of extremely talented retainers.
+Dialogue: 0,0:03:02.24,0:03:08.39,Default,Grenda,0,0,0,,I want to occupy Canarre and \Ntake Ars Louvent for myself!
+Dialogue: 0,0:03:08.39,0:03:12.58,Default,Grenda,0,0,0,,I also value you as my right hand.
+Dialogue: 0,0:03:12.58,0:03:14.70,Default,Grenda,0,0,0,,I'm counting on you.
+Dialogue: 0,0:03:18.93,0:03:20.99,Default,Borotz,0,0,0,,Ars Louvent...
+Dialogue: 0,0:03:21.71,0:03:24.40,Default,Borotz,0,0,0,,Just what kind of man is he?
+Dialogue: 0,0:04:55.04,0:05:00.09,cr_sign_1,sign,0,0,0,,{\fad(520,480)\fs14\an3\shad1\bord1\fnTimes New Roman\b1\c&HCACAC9&\3c&H302F2E&\4c&H302F2E&\pos(605.83,316.351)}Episode 26   {\fs16}Canarre in Crisis
+Dialogue: 0,0:04:56.40,0:04:59.38,Default,Ars,0,0,0,,{\an8}I'll read the message Krall has sent us.
+Dialogue: 0,0:04:59.82,0:05:06.62,Default,Ars,0,0,0,,{\an8}"Seitz is mustering 80,000 soldiers \Non the border with Missian.
+Dialogue: 0,0:05:06.62,0:05:09.39,Default,Ars,0,0,0,,We request urgent action."
+Dialogue: 0,0:05:09.39,0:05:12.42,Default,Rosell,0,0,0,,Eighty thousand? Can that really be true?
+Dialogue: 0,0:05:12.42,0:05:14.64,Default,Rosell,0,0,0,,That's ten times what Canarre has!
+Dialogue: 0,0:05:15.20,0:05:20.52,Default,Rietz,0,0,0,,If it is true, Coumeire's forces alone\N won't be enough to halt their advance.
+Dialogue: 0,0:05:20.88,0:05:23.56,Default,Ars,0,0,0,,But why is Seitz being so aggressive?
+Dialogue: 0,0:05:23.56,0:05:26.76,Default,Ars,0,0,0,,They had their own civil war \Nnot long ago, didn't they?
+Dialogue: 0,0:05:26.76,0:05:27.57,Default,Rietz,0,0,0,,Yes.
+Dialogue: 0,0:05:28.52,0:05:34.13,Default,Rietz,0,0,0,,We signed a secret peace treaty \Nwith Seitz during the war.
+Dialogue: 0,0:05:34.13,0:05:41.72,Default,Rietz,0,0,0,,But it appears the former governor's \Nretainers staged a coup and overthrew him.
+Dialogue: 0,0:05:41.72,0:05:44.43,Default,Rietz,0,0,0,,Which means that treaty is null and void.
+Dialogue: 0,0:05:45.54,0:05:48.00,Default,Rietz,0,0,0,,But why now, I wonder?
+Dialogue: 0,0:05:48.00,0:05:52.26,Default,Rietz,0,0,0,,They're only just recovering, \Nso things must be still chaotic.
+Dialogue: 0,0:05:52.26,0:05:54.60,Default,Mireille,0,0,0,,I don't like it.
+Dialogue: 0,0:05:55.21,0:05:59.78,Default,Mireille,0,0,0,,Your forces are set to rendezvous\Nwith Couran's, right?
+Dialogue: 0,0:05:59.78,0:06:00.48,Default,Ars,0,0,0,,Yes.
+Dialogue: 0,0:06:00.98,0:06:04.53,Default,Mireille,0,0,0,,I don't get the feeling\N Seitz is being strong-armed.
+Dialogue: 0,0:06:04.53,0:06:06.82,Default,Mireille,0,0,0,,Someone behind the scenes has a plan.
+Dialogue: 0,0:06:07.95,0:06:09.66,Default,Pham,0,0,0,,Sorry I'm late.
+Dialogue: 0,0:06:09.66,0:06:10.96,Default,Ars,0,0,0,,Pham!
+Dialogue: 0,0:06:10.96,0:06:13.24,Default,Ars,0,0,0,,What did you see of Seitz's army?
+Dialogue: 0,0:06:13.90,0:06:15.37,Default,Pham,0,0,0,,In a word...
+Dialogue: 0,0:06:15.80,0:06:19.40,Default,Pham,0,0,0,,It's bad. I've never seen\N a camp that large.
+Dialogue: 0,0:06:19.40,0:06:21.25,Default,Pham,0,0,0,,And their commander is excellent.
+Dialogue: 0,0:06:21.25,0:06:26.69,Default,Pham,0,0,0,,In the insurrection, they took out \Na force of 100,000 with half that.
+Dialogue: 0,0:06:26.69,0:06:27.63,Default,Pham,0,0,0,,Also...
+Dialogue: 0,0:06:28.58,0:06:32.45,Default,Rietz,0,0,0,,Is that a flame magistone?
+Dialogue: 0,0:06:32.45,0:06:33.22,Default,Rietz,0,0,0,,Don't tell me...
+Dialogue: 0,0:06:33.55,0:06:38.54,Default,Pham,0,0,0,,Indeed, you can't mine flame \Nmagistones in Seitz.
+Dialogue: 0,0:06:38.54,0:06:41.38,Default,Pham,0,0,0,,That gave me a hunch, so I looked into it,
+Dialogue: 0,0:06:41.38,0:06:42.79,Default,Pham,0,0,0,,and I was right.
+Dialogue: 0,0:06:42.79,0:06:48.49,Default,Pham,0,0,0,,While Seitz is marching on us, Vasmarque \Nwill be sending soldiers to Verzud.
+Dialogue: 0,0:06:48.49,0:06:54.87,Default,Mireille,0,0,0,,Sounds like Vasmarque's signed an alliance\Nwith the new governor of Seitz.
+Dialogue: 0,0:06:55.24,0:06:57.15,Default,Charlotte,0,0,0,,What, is that bad?
+Dialogue: 0,0:06:57.15,0:07:00.98,Default,Rietz,0,0,0,,Lord Couran won't be able to send aid.
+Dialogue: 0,0:07:01.72,0:07:06.63,Default,Rietz,0,0,0,,We'll have to fight Seitz's 80,000 troops\N with what we have on hand.
+Dialogue: 0,0:07:07.31,0:07:10.66,Default,Ars,0,0,0,,H-How are Canarre's defenses?
+Dialogue: 0,0:07:10.66,0:07:12.93,Default,Rietz,0,0,0,,Though we'll naturally have\Nthe advantage defending,
+Dialogue: 0,0:07:12.93,0:07:15.76,Default,Rietz,0,0,0,,Canarre's infrastructure isn't excellent.
+Dialogue: 0,0:07:16.81,0:07:19.39,Default,Rietz,0,0,0,,We can hold out... a year, I'd expect.
+Dialogue: 0,0:07:22.19,0:07:24.98,Default,Ars,0,0,0,,{\i1}Canarre's going to fall at this rate.
+Dialogue: 0,0:07:24.98,0:07:26.40,Default,Ars,0,0,0,,{\i1}What do I do?
+Dialogue: 0,0:07:27.57,0:07:29.65,Default,Pham,0,0,0,,Betrayal's always an option.
+Dialogue: 0,0:07:32.65,0:07:36.77,Default,Pham,0,0,0,,Obviously, if we surrender, \Nthe enemy will occupy Canarre.
+Dialogue: 0,0:07:36.77,0:07:40.00,Default,Pham,0,0,0,,But it might at least save your life.
+Dialogue: 0,0:07:40.91,0:07:44.05,Default,Pham,0,0,0,,With your Appraisal power, \Nyou can still make your way,
+Dialogue: 0,0:07:44.05,0:07:46.67,Default,Pham,0,0,0,,which may save your retainers, as well.
+Dialogue: 0,0:07:47.86,0:07:48.96,Default,Ars,0,0,0,,Unacceptable.
+Dialogue: 0,0:07:49.70,0:07:52.28,Default,Ars,0,0,0,,Canarre is the land \NLord Couran entrusted to me.
+Dialogue: 0,0:07:52.28,0:07:54.74,Default,Ars,0,0,0,,I inherited it from Lord Lumeire.
+Dialogue: 0,0:07:54.74,0:07:58.43,Default,Ars,0,0,0,,And most of all, this is the \Nland my father protected.
+Dialogue: 0,0:07:58.93,0:08:03.34,Default,Ars,0,0,0,,The reason I serve here as lord \Nis to defend my homeland.
+Dialogue: 0,0:08:03.34,0:08:06.19,Default,Ars,0,0,0,,It would be all too easy\N to hand this place over.
+Dialogue: 0,0:08:06.69,0:08:10.65,Default,Ars,0,0,0,,But what if the enemy pillages,\Nravages, and makes my people suffer?
+Dialogue: 0,0:08:11.19,0:08:14.70,Default,Ars,0,0,0,,Everything I've done so far \Nhas been to prevent that.
+Dialogue: 0,0:08:15.20,0:08:17.86,Default,Ars,0,0,0,,That is the one option I will not accept.
+Dialogue: 0,0:08:17.86,0:08:21.70,Default,Ars,0,0,0,,For me and the people who have \Nprotected Canarre all this time...
+Dialogue: 0,0:08:22.27,0:08:24.83,Default,Ars,0,0,0,,This is a battle we can't afford to lose!
+Dialogue: 0,0:08:27.17,0:08:29.20,Default,Pham,0,0,0,,I thought you might say that.
+Dialogue: 0,0:08:29.78,0:08:33.68,Default,Pham,0,0,0,,It looks like the enemy will \Nmake their move in a few weeks.
+Dialogue: 0,0:08:36.57,0:08:39.90,Default,Ars,0,0,0,,Put out a meeting call \Nto the lords of Canarre.
+Dialogue: 0,0:08:39.90,0:08:43.25,Default,Ars,0,0,0,,In one week, we'll make \Nfor Coumeire Domain.
+Dialogue: 0,0:08:43.25,0:08:44.36,Default,All,0,0,0,,Yes, sir!
+Dialogue: 0,0:08:45.24,0:08:48.71,Default,Ars,0,0,0,,{\i1}The new House Louvent has \Nonly existed a few months...
+Dialogue: 0,0:08:48.71,0:08:50.91,Default,Ars,0,0,0,,{\i1}and we're already being tested!
+Dialogue: 0,0:08:52.40,0:08:55.07,cr_sign_1,sign,0,0,0,,{\fad(500,440)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}One Week Later
+Dialogue: 0,0:08:54.83,0:08:55.99,Default,Rietz,0,0,0,,{\an8}Lord Ars!
+Dialogue: 0,0:08:56.36,0:08:58.10,Default,Rietz,0,0,0,,Word from Lord Couran!
+Dialogue: 0,0:08:58.10,0:08:58.99,Default,Rietz,0,0,0,,And...
+Dialogue: 0,0:09:01.41,0:09:03.22,Default,Couran,0,0,0,,{\i1}I understand your situation.
+Dialogue: 0,0:09:03.78,0:09:06.87,Default,Couran,0,0,0,,{\i1}The defense of Canarre \Nis crucial to all of us.
+Dialogue: 0,0:09:06.87,0:09:10.24,Default,Couran,0,0,0,,{\i1}You'll be facing a harder battle \Nthan any you've faced before,
+Dialogue: 0,0:09:10.24,0:09:12.78,Default,Couran,0,0,0,,{\i1}but I believe you and your \Npeople can overcome it.
+Dialogue: 0,0:09:13.86,0:09:17.67,Default,Couran,0,0,0,,{\i1}Perhaps I'm being overprotective, \Nbut I've sent a few soldiers your way.
+Dialogue: 0,0:09:17.67,0:09:19.15,Default,Couran,0,0,0,,{\i1}Put them to good use.
+Dialogue: 0,0:09:22.06,0:09:25.23,Default,Rietz,0,0,0,,Twenty thousand reinforcements \Nfrom Lord Couran!
+Dialogue: 0,0:09:26.19,0:09:27.44,Default,Ars,0,0,0,,Amazing!
+Dialogue: 0,0:09:30.71,0:09:32.36,Default,Ars,0,0,0,,Clamant!
+Dialogue: 0,0:09:32.36,0:09:34.27,Default,Rietz,0,0,0,,The Maitraw company!
+Dialogue: 0,0:09:34.27,0:09:36.28,Default,Rietz,0,0,0,,What a boon they will be!
+Dialogue: 0,0:09:36.28,0:09:40.10,Default,Ars,0,0,0,,But Lord Couran has his own battle \Nagainst Lord Vasmarque to fight...
+Dialogue: 0,0:09:40.10,0:09:41.37,Default,Hammond,0,0,0,,Ars!
+Dialogue: 0,0:09:41.37,0:09:44.41,Default,Hammond,0,0,0,,Hammond Pleide, \Nlord of Torbequista Domain,
+Dialogue: 0,0:09:44.41,0:09:47.00,Default,Hammond,0,0,0,,has come to aid Canarre\N in its hour of need!
+Dialogue: 0,0:09:47.30,0:09:49.14,Default,Ars,0,0,0,,Hammond!
+Dialogue: 0,0:09:49.14,0:09:50.13,Default,Ars,0,0,0,,And...
+Dialogue: 0,0:09:52.71,0:09:54.88,Default,Mireille,0,0,0,,I brought the boys, kiddo.
+Dialogue: 0,0:09:54.88,0:09:59.01,Default,Mireille,0,0,0,,They were all raring to go. \NWouldn't stop asking.
+Dialogue: 0,0:10:00.61,0:10:03.93,Default,Mireille,0,0,0,,Deputy lord of Lamburg, Mireille Grangeon,
+Dialogue: 0,0:10:03.93,0:10:06.14,Default,Mireille,0,0,0,,has arrived to serve her lord.
+Dialogue: 0,0:10:06.61,0:10:10.90,Default,Reitz,0,0,0,,You're not the only one who \Nthinks this battle is crucial!
+Dialogue: 0,0:10:12.63,0:10:13.69,Default,Ars,0,0,0,,Yes!
+Dialogue: 0,0:10:15.83,0:10:17.08,Default,Ars,0,0,0,,Everyone!
+Dialogue: 0,0:10:17.08,0:10:18.90,Default,Ars,0,0,0,,I'm glad to have you!
+Dialogue: 0,0:10:29.93,0:10:31.92,Default,Mireille,0,0,0,,Let's hear it, Rosell.
+Dialogue: 0,0:10:32.20,0:10:36.05,Default,Mireille,0,0,0,,How do you take down an army of \N80,000 with a mere 28,000 troops?
+Dialogue: 0,0:10:36.05,0:10:39.05,Default,Rosell,0,0,0,,We don't need to take them down.
+Dialogue: 0,0:10:39.05,0:10:41.18,Default,Ars,0,0,0,,What do you mean?
+Dialogue: 0,0:10:41.57,0:10:44.27,Default,Rosell,0,0,0,,Their forces have just come \Noff a prolonged conflict.
+Dialogue: 0,0:10:44.27,0:10:47.41,Default,Rosell,0,0,0,,Their soldiers aren't likely \Nto be at their best.
+Dialogue: 0,0:10:47.41,0:10:51.78,Default,Rosell,0,0,0,,Plus, this invasion is \Na conquest for them.
+Dialogue: 0,0:10:51.78,0:10:55.82,Default,Rosell,0,0,0,,It's not existential like \Ntheir civil war was.
+Dialogue: 0,0:10:56.18,0:10:58.55,Default,Rosell,0,0,0,,In other words, their morale will be low!
+Dialogue: 0,0:10:59.74,0:11:02.39,Default,Rosell,0,0,0,,The only reason they would \Nally with Lord Vasmarque
+Dialogue: 0,0:11:02.39,0:11:07.26,Default,Rosell,0,0,0,,is because they think there's something \Nto be gained by invading us.
+Dialogue: 0,0:11:07.26,0:11:11.75,Default,Rosell,0,0,0,,So we need to convince \Nthem that this isn't true.
+Dialogue: 0,0:11:12.16,0:11:16.50,Default,Rosell,0,0,0,,What we should focus on \Nisn't beating 80,000 foes.
+Dialogue: 0,0:11:16.50,0:11:19.33,Default,Rosell,0,0,0,,It's using our 28,000 \Ntroops the right way
+Dialogue: 0,0:11:19.33,0:11:23.06,Default,Rosell,0,0,0,,to make Seitz think they'll lose \Nmore than they have to gain
+Dialogue: 0,0:11:23.06,0:11:24.64,Default,Rosell,0,0,0,,so that they give up!
+Dialogue: 0,0:11:24.95,0:11:29.32,Default,Mireille,0,0,0,,For better or worse, \Nthis isn't a simple math equation.
+Dialogue: 0,0:11:29.32,0:11:31.85,Default,Mireille,0,0,0,,That's what's interesting \Nabout combat, right?
+Dialogue: 0,0:11:32.44,0:11:39.14,Default,Ars,0,0,0,,So this isn't a fight to defeat the \Nenemy, but to break their spirit!
+Dialogue: 0,0:11:39.14,0:11:42.00,Default,Ars,0,0,0,,Not least of all for Couran, \Nwho sent us backup...
+Dialogue: 0,0:11:42.00,0:11:44.24,Default,Ars,0,0,0,,Let's give this our best, everyone!
+Dialogue: 0,0:11:45.67,0:11:47.12,Default,Ars,0,0,0,,Wow!
+Dialogue: 0,0:11:47.49,0:11:49.31,Default,Ars,0,0,0,,It fits perfectly and everything!
+Dialogue: 0,0:11:49.31,0:11:50.33,Default,Rietz,0,0,0,,Yes.
+Dialogue: 0,0:11:52.36,0:11:56.40,Default,Rietz,0,0,0,,I won't be able to stay by your \Nside during this operation.
+Dialogue: 0,0:11:56.40,0:12:01.19,Default,Rietz,0,0,0,,But that armor will surely \Nprotect you in my stead.
+Dialogue: 0,0:12:02.04,0:12:03.32,Default,Ars,0,0,0,,Thank you!
+Dialogue: 0,0:12:03.32,0:12:04.48,Default,Licia,0,0,0,,Lord Ars!
+Dialogue: 0,0:12:05.67,0:12:07.81,Default,Licia,0,0,0,,I have something for you, as well.
+Dialogue: 0,0:12:09.03,0:12:10.76,Default,Ars,0,0,0,,What are you doing, Licia?!
+Dialogue: 0,0:12:10.76,0:12:13.91,Default,Licia,0,0,0,,I'm cleansing you with \Nrulla leaves and petals.
+Dialogue: 0,0:12:13.91,0:12:16.69,Default,Licia,0,0,0,,It's an old Torbequistan good luck ritual.
+Dialogue: 0,0:12:18.46,0:12:23.90,Default,Licia,0,0,0,,They say if you then embrace the subject\Nlike so, it guarantees their safe return.
+Dialogue: 0,0:12:24.40,0:12:27.53,Default,Rietz,0,0,0,,I believe the Torbequistan \Ncustom only requires water...
+Dialogue: 0,0:12:27.53,0:12:29.13,Default,Licia,0,0,0,,R-Regardless...
+Dialogue: 0,0:12:29.67,0:12:33.66,Default,Licia,0,0,0,,I'll look after Canarre in \Nyour absence, Lord Ars.
+Dialogue: 0,0:12:35.06,0:12:36.27,Default,Ars,0,0,0,,I'll see you again soon.
+Dialogue: 0,0:12:39.69,0:12:45.28,Default,Rosell,0,0,0,,The battlefield will be the Coumeire \NRiver between Missian and Seitz.
+Dialogue: 0,0:12:45.28,0:12:49.61,Default,Rosell,0,0,0,,We collapsed all the bridges, \Nso the enemy will likely cross here.
+Dialogue: 0,0:12:49.61,0:12:52.56,Default,Rosell,0,0,0,,It's where the river is narrow \Nand relatively shallow.
+Dialogue: 0,0:12:53.26,0:12:56.06,Default,Rosell,0,0,0,,It's the only place 80,000 \Nsoldiers could ford it.
+Dialogue: 0,0:12:56.48,0:13:01.12,Default,Rosell,0,0,0,,Our main force of 20,000 has already \Nmet up with Coumeire's army.
+Dialogue: 0,0:13:01.62,0:13:05.65,Default,Rosell,0,0,0,,They'll establish camp along the river \Nto hold off the enemy vanguard.
+Dialogue: 0,0:13:06.07,0:13:09.33,Default,Rosell,0,0,0,,The rest will provide assistance \Nfrom Coumeire Fortress,
+Dialogue: 0,0:13:09.33,0:13:13.52,Default,Rosell,0,0,0,,including intercepting any forces \Ncoming the long way around.
+Dialogue: 0,0:13:16.14,0:13:19.79,Default,Ars,0,0,0,,I'll entrust command of \Nthe main force to you, Rietz.
+Dialogue: 0,0:13:20.75,0:13:24.17,cr_sign_1,sign,0,0,0,,{\fad(550,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}The Night Before the Battle
+Dialogue: 0,0:13:23.92,0:13:26.79,Default,Rietz,0,0,0,,{\an8}You've done a fantastic job \Nholding them off so far.
+Dialogue: 0,0:13:27.82,0:13:30.47,Default,Krall,0,0,0,,Well, I know how to handle \Na defensive battle.
+Dialogue: 0,0:13:30.47,0:13:32.14,Default,Krall,0,0,0,,But the real thing's soon to come.
+Dialogue: 0,0:13:32.81,0:13:34.98,Default,Krall,0,0,0,,We have the terrain advantage.
+Dialogue: 0,0:13:34.98,0:13:37.87,Default,Krall,0,0,0,,You've composed an \Nexcellent plan, as well.
+Dialogue: 0,0:13:41.21,0:13:43.79,Default,Rietz,0,0,0,,Tomorrow, we'll reach the Coumeire River.
+Dialogue: 0,0:13:43.79,0:13:46.40,Default,Rietz,0,0,0,,Everyone, rest well so \Nyou'll be ready for combat!
+Dialogue: 0,0:13:46.84,0:13:50.19,Default,New Recruit A,0,0,0,,There's no way I can rest \Nbefore my first real battle.
+Dialogue: 0,0:13:50.19,0:13:53.79,Default,New Recruit B,0,0,0,,When we arrive at the battlefield, \Nwe'll check our equipment, and then...
+Dialogue: 0,0:13:54.76,0:13:55.87,Default,Messenger,0,0,0,,It's addressed to you.
+Dialogue: 0,0:13:55.87,0:13:58.04,Default,Musia,0,0,0,,Th-Thank you.
+Dialogue: 0,0:14:01.42,0:14:04.28,Default,New Recruit D,0,0,0,,What made you decide \Nto serve a lord?!
+Dialogue: 0,0:14:04.28,0:14:06.43,Default,Zaht,0,0,0,,Why would you ask that?
+Dialogue: 0,0:14:06.43,0:14:08.01,Default,Zaht,0,0,0,,It's not like it's a big deal.
+Dialogue: 0,0:14:08.01,0:14:11.63,Default,New Recruit D,0,0,0,,But you're a dang celebrity, man!
+Dialogue: 0,0:14:11.63,0:14:14.97,Default,New Recruit E,0,0,0,,You led the shock troops of \Nthe famous Riven company!
+Dialogue: 0,0:14:14.97,0:14:17.14,Default,New Recruit E,0,0,0,,I can't believe you're with us!
+Dialogue: 0,0:14:17.14,0:14:20.15,Default,New Recruit E,0,0,0,,Is there some big dream you're chasing?!
+Dialogue: 0,0:14:20.66,0:14:22.65,Default,Zaht,0,0,0,,Money, I guess.
+Dialogue: 0,0:14:22.93,0:14:23.88,Default,New Recruit D,0,0,0,,Money?
+Dialogue: 0,0:14:24.39,0:14:29.22,Default,Zaht,0,0,0,,I just thought serving a noble would \Nbe a good way to make money.
+Dialogue: 0,0:14:29.22,0:14:30.78,Default,New Recruit E,0,0,0,,Right...
+Dialogue: 0,0:14:30.78,0:14:35.29,Default,Charlotte,0,0,0,,Hey, you guys! You won't get much \Nsleep once the battle starts.
+Dialogue: 0,0:14:35.84,0:14:38.62,Default,Charlotte,0,0,0,,Anyway, I'm gonna head to bed.
+Dialogue: 0,0:14:39.06,0:14:41.23,Default,New Recruit A,0,0,0,,Charlotte's amazing.
+Dialogue: 0,0:14:41.23,0:14:43.41,Default,New Recruit A,0,0,0,,It's like nothing fazes her.
+Dialogue: 0,0:14:43.41,0:14:46.47,Default,Lamberg Mage,0,0,0,,Charlotte's always been that way.
+Dialogue: 0,0:14:46.47,0:14:48.78,Default,New Recruit A,0,0,0,,She's made of sterner stuff than us!
+Dialogue: 0,0:14:51.78,0:14:55.26,Default,Musia's Mother,0,0,0,,{\i1}Musia, I truly worry for you, my daughter.
+Dialogue: 0,0:14:55.83,0:14:59.30,Default,Musia's Mother,0,0,0,,{\i1}You're simply not cut out for battle.
+Dialogue: 0,0:14:59.30,0:15:02.52,Default,Musia's Mother,0,0,0,,{\i1}You're clumsy, just like I am.
+Dialogue: 0,0:15:03.97,0:15:10.01,Default,Musia's Mother,0,0,0,,{\i1}You have beautiful hair and fine features, \Nso I know you could find a good husband.
+Dialogue: 0,0:15:10.83,0:15:15.35,Default,Musia's Mother,0,0,0,,{\i1}Leave the fighting to the men \Nand come home. I beg you.
+Dialogue: 0,0:15:20.14,0:15:21.37,Default,Musia,0,0,0,,I have to sleep.
+Dialogue: 0,0:15:22.12,0:15:25.67,cr_sign_1,sign,0,0,0,,{\fad(550,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(170,307)}Fear
+Dialogue: 0,0:15:29.61,0:15:31.17,Default,Musia,0,0,0,,Charlotte?
+Dialogue: 0,0:15:31.52,0:15:34.50,Default,Charlotte,0,0,0,,Oh, it's just you, Musia. You startled me.
+Dialogue: 0,0:15:34.50,0:15:36.34,Default,Musia,0,0,0,,You're still awake?
+Dialogue: 0,0:15:36.34,0:15:39.14,Default,Charlotte,0,0,0,,Just maintaining my weapon for tomorrow.
+Dialogue: 0,0:15:39.14,0:15:41.64,Default,Charlotte,0,0,0,,I always do this stuff before a battle.
+Dialogue: 0,0:15:41.64,0:15:45.27,Default,Charlotte,0,0,0,,I don't want messed-up gear \Nholding back my true power, y'know?
+Dialogue: 0,0:15:45.27,0:15:48.82,Default,Charlotte,0,0,0,,I'll be turning in soon, \Nso make sure you do the same.
+Dialogue: 0,0:15:48.82,0:15:50.85,Default,Charlotte,0,0,0,,Don't wanna collapse \Non your first deployment.
+Dialogue: 0,0:15:50.85,0:15:52.09,Default,Musia,0,0,0,,Right...
+Dialogue: 0,0:15:54.61,0:15:58.49,Default,Musia,0,0,0,,Charlotte, don't you fear battle?
+Dialogue: 0,0:15:58.92,0:16:04.16,Default,Musia,0,0,0,,I... I left my village hoping \Nto be useful to someone...
+Dialogue: 0,0:16:04.16,0:16:06.83,Default,Musia,0,0,0,,I've worked hard in my training, too.
+Dialogue: 0,0:16:06.83,0:16:08.89,Default,Musia,0,0,0,,But... I'm afraid.
+Dialogue: 0,0:16:09.78,0:16:12.26,Default,Musia,0,0,0,,How can I stop feeling scared?
+Dialogue: 0,0:16:14.38,0:16:15.72,Default,Charlotte,0,0,0,,I'm scared, too.
+Dialogue: 0,0:16:16.09,0:16:17.26,Default,Musia,0,0,0,,Huh? But...
+Dialogue: 0,0:16:17.26,0:16:21.14,Default,Charlotte,0,0,0,,Oh, I'm not afraid of dying. \NLike hell am I getting defeated.
+Dialogue: 0,0:16:22.65,0:16:26.48,Default,Charlotte,0,0,0,,But I've spent a long time on the \Nbattlefield. I've killed a lot of people.
+Dialogue: 0,0:16:26.94,0:16:30.06,Default,Charlotte,0,0,0,,I've lived a good life.\N I'd have no regrets if I fell.
+Dialogue: 0,0:16:30.06,0:16:33.17,Default,Charlotte,0,0,0,,The thing I'm a lot more afraid of...
+Dialogue: 0,0:16:33.61,0:16:35.74,Default,Charlotte,0,0,0,,is betraying Ars's faith in me.
+Dialogue: 0,0:16:37.70,0:16:41.15,Default,Musia,0,0,0,,{\i1}I've always been focused on myself...
+Dialogue: 0,0:16:41.15,0:16:44.25,Default,Musia,0,0,0,,{\i1}on changing myself, \Non having more confidence...
+Dialogue: 0,0:16:44.25,0:16:46.75,Default,Musia,0,0,0,,{\i1}But she's different.
+Dialogue: 0,0:16:47.10,0:16:48.69,Default,Musia,0,0,0,,{\i1}That's why she's so strong.
+Dialogue: 0,0:16:49.32,0:16:50.25,Default,Musia,0,0,0,,Excuse me.
+Dialogue: 0,0:16:50.88,0:16:53.13,Default,Musia,0,0,0,,Can I join you?
+Dialogue: 0,0:16:54.10,0:16:56.51,Default,Charlotte,0,0,0,,Hell yeah. I'll teach you.
+Dialogue: 0,0:16:57.22,0:17:01.19,Default,Musia,0,0,0,,{\i1}I hope I can be like her someday.
+Dialogue: 0,0:17:04.39,0:17:07.15,Default,Zaht,0,0,0,,It's like he's sawing logs...
+Dialogue: 0,0:17:07.15,0:17:10.18,Default,New Recruit D,0,0,0,,You have to do something, Zaht!
+Dialogue: 0,0:17:10.18,0:17:12.40,Default,New Recruit E,0,0,0,,We'll never be able to sleep like this!
+Dialogue: 0,0:17:12.88,0:17:15.65,Default,Zaht,0,0,0,,Captain, you gotta quiet down—
+Dialogue: 0,0:17:17.98,0:17:19.41,Default,Braham,0,0,0,,Big Bro...
+Dialogue: 0,0:17:20.24,0:17:21.03,Default,Braham,0,0,0,,Dad...
+Dialogue: 0,0:17:23.78,0:17:26.61,Default,New Recruit E,0,0,0,,He's never gonna sleep soundly \Nclutching that thing.
+Dialogue: 0,0:17:26.61,0:17:28.58,Default,New Recruit D,0,0,0,,I'll deal with it.
+Dialogue: 0,0:17:29.22,0:17:30.98,Default,Zaht,0,0,0,,We won't hear him like this.
+Dialogue: 0,0:17:30.98,0:17:33.51,Default,New Recruit E,0,0,0,,What? We totally still can!
+Dialogue: 0,0:17:33.51,0:17:34.85,Default,Zaht,0,0,0,,C'mon, get to bed.
+Dialogue: 0,0:17:34.85,0:17:37.18,Default,New Recruit D,0,0,0,,But those were our blankets!
+Dialogue: 0,0:17:37.18,0:17:38.82,Default,New Recruit E,0,0,0,,Yeah!
+Dialogue: 0,0:17:40.26,0:17:44.27,cr_sign_1,sign,0,0,0,,{\fad(500,500)\shad0\bord1\blur1\fnArial Black\c&HD6D1D2&\pos(320,292)\3c&H161B1A&}Coumeire River
+Dialogue: 0,0:17:46.35,0:17:49.02,cr_sign_1,sign,0,0,0,,{\fad(480,1)\fs14\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\pos(320,270)}Enemy General\N{\fs18}Lantorque Lodder
+Dialogue: 0,0:17:46.35,0:17:49.02,Default,Lantark,0,0,0,,{\an8}For Lord Borotz!
+Dialogue: 0,0:17:49.02,0:17:52.04,Default,Lantark,0,0,0,,Charge!
+Dialogue: 0,0:17:52.77,0:17:54.69,Default,Rietz,0,0,0,,We keep them from crossing.
+Dialogue: 0,0:17:54.69,0:17:56.94,Default,Rietz,0,0,0,,That is our mission!
+Dialogue: 0,0:17:57.87,0:18:02.42,Default,Rietz,0,0,0,,Bring victory to Canarre—to Lord Ars!
+Dialogue: 0,0:18:02.42,0:18:05.12,Default,Rietz,0,0,0,,Long-range unit at the ready!
+Dialogue: 0,0:18:05.39,0:18:07.01,Default,Lantark,0,0,0,,Loose arrows!
+Dialogue: 0,0:18:07.79,0:18:09.83,Default,Lantark,0,0,0,,Trebuchet unit, advance!
+Dialogue: 0,0:18:14.09,0:18:16.40,Default,Lantark,0,0,0,,Release!
+Dialogue: 0,0:18:21.20,0:18:23.61,Default,Rietz,0,0,0,,Magic unit, barrier spells!
+Dialogue: 0,0:18:30.44,0:18:33.46,Default,Lantark,0,0,0,,Vanguard, advance!
+Dialogue: 0,0:18:35.36,0:18:37.99,Default,Rietz,0,0,0,,Long-range unit, target their infantry!
+Dialogue: 0,0:18:44.16,0:18:46.59,Default,Long-Range Captain,0,0,0,,They're blocking our attacks with magic!
+Dialogue: 0,0:18:46.59,0:18:48.79,Default,Rietz,0,0,0,,So be it! Don't let up!
+Dialogue: 0,0:18:49.56,0:18:51.78,Default,Rietz,0,0,0,,Charlotte, Musia...
+Dialogue: 0,0:18:51.78,0:18:53.54,Default,Rietz,0,0,0,,We're counting on you.
+Dialogue: 0,0:18:54.04,0:18:57.05,Default,Charlotte,0,0,0,,Looks like they've warmed \Nthings up for us.
+Dialogue: 0,0:18:57.68,0:18:59.20,Default,Charlotte,0,0,0,,{\an8}Time to get to work.
+Dialogue: 0,0:18:58.46,0:19:01.84,cr_sign_1,sign,0,0,0,,{\fad(550,430)\shad1\bord0\fnTimes New Roman\b1\fs18\c&HC6CCCE&\3c&H161B1A&\pos(175,307)}Musia's Determination
+Dialogue: 0,0:18:59.20,0:19:00.98,Default,Charlotte,0,0,0,,{\an8}Sorry to put pressure on you,
+Dialogue: 0,0:19:00.98,0:19:03.60,Default,Charlotte,0,0,0,,{\an8}but this all comes down to us.
+Dialogue: 0,0:19:03.60,0:19:04.72,Default,Charlotte,0,0,0,,You ready?
+Dialogue: 0,0:19:04.72,0:19:06.16,Default,Musia,0,0,0,,Yes!
+Dialogue: 0,0:19:06.16,0:19:07.06,Default,Musia,0,0,0,,{\i1}It's okay.
+Dialogue: 0,0:19:07.70,0:19:09.43,Default,Musia,0,0,0,,{\i1}My comrades' lives are riding on this.
+Dialogue: 0,0:19:09.43,0:19:11.48,Default,Musia,0,0,0,,{\i1}It'll be okay!
+Dialogue: 0,0:19:11.48,0:19:14.15,Default,Musia,0,0,0,,{\i1}I was just a normal village \Ngirl a few months ago...
+Dialogue: 0,0:19:14.15,0:19:15.31,Default,Musia,0,0,0,,{\i1}I can do this!
+Dialogue: 0,0:19:15.31,0:19:16.69,Default,Musia,0,0,0,,{\i1}I don't know what I can do...
+Dialogue: 0,0:19:16.69,0:19:17.69,Default,Musia,0,0,0,,{\i1}But...
+Dialogue: 0,0:19:18.08,0:19:19.86,Default,Musia,0,0,0,,{\i1}I know that I can do it!
+Dialogue: 0,0:19:20.98,0:19:22.07,Default,Musia,0,0,0,,Forma...
+Dialogue: 0,0:19:28.74,0:19:30.83,Default,Musia,0,0,0,,I-I can't...
+Dialogue: 0,0:19:31.78,0:19:33.83,Default,Musia,0,0,0,,Someone made a mistake somewhere.
+Dialogue: 0,0:19:34.11,0:19:38.21,Default,Musia,0,0,0,,I've been incompetent my whole life.
+Dialogue: 0,0:19:38.73,0:19:39.65,Default,Musia,0,0,0,,So I...
+Dialogue: 0,0:19:40.55,0:19:41.50,Default,Musia,0,0,0,,So I...
+Dialogue: 0,0:19:44.75,0:19:47.18,Default,Charlotte,0,0,0,,I believe in you, Musia.
+Dialogue: 0,0:19:47.58,0:19:49.70,Default,Charlotte,0,0,0,,You have all the power you need.
+Dialogue: 0,0:19:49.70,0:19:52.02,Default,Charlotte,0,0,0,,Ars said so, so I know it's true.
+Dialogue: 0,0:19:55.54,0:19:56.80,Default,Charlotte,0,0,0,,Have faith.
+Dialogue: 0,0:19:59.66,0:20:03.61,Default,Musia,0,0,0,,I want to be like you, Charlotte!
+Dialogue: 0,0:20:06.70,0:20:09.08,Default,Musia,0,0,0,,Um, give me a knife, please!
+Dialogue: 0,0:20:10.42,0:20:13.32,Default,Musia,0,0,0,,{\i1}I've never believed in myself before.
+Dialogue: 0,0:20:13.32,0:20:15.92,Default,Musia,0,0,0,,{\i1}But I want to believe in myself someday.
+Dialogue: 0,0:20:15.92,0:20:18.28,Default,Musia,0,0,0,,{\i1}I want to become strong enough that I can.
+Dialogue: 0,0:20:18.74,0:20:19.67,Default,Musia,0,0,0,,{\i1}So...
+Dialogue: 0,0:20:27.39,0:20:31.39,Default,Musia,0,0,0,,{\i1}For now, I'll believe in Charlotte,\N who believes in me!
+Dialogue: 0,0:20:32.45,0:20:37.36,Default,Musia,0,0,0,,Forma Terra Akos Magnus!
+Dialogue: 0,0:20:48.82,0:20:49.53,Default,Seitz,0,0,0,,What the...
+Dialogue: 0,0:20:52.66,0:20:53.66,Default,Lantark,0,0,0,,The water...
+Dialogue: 0,0:20:53.66,0:20:56.04,Default,Rietz,0,0,0,,Long-range unit, loose!
+Dialogue: 0,0:20:56.37,0:21:00.46,Default,Charlotte,0,0,0,,Forma Igni Erupt!
+Dialogue: 0,0:21:00.46,0:21:04.38,Default,Seitz,0,0,0,,Now's our chance! Charge as fast as you can!
+Dialogue: 0,0:21:11.53,0:21:13.35,Default,Braham,0,0,0,,All right, it's our turn!
+Dialogue: 0,0:21:13.72,0:21:16.09,Default,Braham,0,0,0,,Zaht! Keep up, okay?!
+Dialogue: 0,0:21:16.09,0:21:18.73,Default,Zaht,0,0,0,,Don't rush too far ahead!
+Dialogue: 0,0:21:27.85,0:21:30.20,Default,Lantark,0,0,0,,Wh-What's going on here?
+Dialogue: 0,0:21:33.20,0:21:37.21,Default,Lantark,0,0,0,,R-Retreat!
+Dialogue: 0,0:21:46.74,0:21:47.99,Default,Charlotte,0,0,0,,Nice work.
+Dialogue: 0,0:21:53.01,0:21:54.48,Default,Musia,0,0,0,,Thank you!
+Dialogue: 0,0:23:26.23,0:23:29.38,Default,Charlotte,0,0,0,,Well, Rietz? My Musia's \Npretty awesome, huh?!
+Dialogue: 0,0:23:29.38,0:23:32.16,Default,Rietz,0,0,0,,Indeed. And she's a nice girl, \Nunlike someone I know.
+Dialogue: 0,0:23:32.16,0:23:34.41,Default,Charlotte,0,0,0,,Hey, I'm a nice girl, too!
+Dialogue: 0,0:23:34.41,0:23:36.83,Default,Rietz,0,0,0,,But enough talk. \NIt looks like they're up next.
+Dialogue: 0,0:23:37.14,0:23:39.23,Default,Rietz,0,0,0,,Next time: "Zaht and Braham."
+Dialogue: 0,0:23:37.62,0:23:40.08,cr_sign_1,sign,0,0,0,,{\fad(480,1)\fs12\an3\shad1\bord1\fnTimes New Roman\b1\c&HC8CCC9&\3c&H232C28&\4c&H232C28&\fs14\pos(605,165.957)}Next Time   {\fs16}Zaht and Braham
+
