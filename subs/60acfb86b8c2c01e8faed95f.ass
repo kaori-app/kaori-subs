@@ -1,0 +1,1637 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Top Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Name Sign,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H3C000000,-1,0,0,0,100,100,0,0,1,1,0,2,20,20,62,1
+Style: Ep title,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H3C000000,-1,0,0,0,100,100,0,0,1,1,0,1,10,10,60,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:15.68,0:01:19.20,Default,NOZOMI,0,0,0,,Okay, time to settle this.
+Dialogue: 0,0:01:49.94,0:02:06.43,Default,TITLE,0,0,0,,{\fad(1441,890)\an2\c&HE59235&\t(0,1441,\c&H0D0D0D&)\fscy120\fnGeorgia\bord0\shad0\t(\fscx115\fscy135)\move(326,150.769,326,146)}Farewell, My Dear Cramer
+Dialogue: 0,0:02:10.92,0:02:13.42,Default,SIGN BLUE,0,0,0,,{\an7\fnArial\c&H8861D4&\blur0.35\fscx75\fs18\fay-0.09\3c&HFFE3EC&\shad0\pos(220,128.462)\frx358\fry8}12th Southern Saitama Youth Soccer Tournament
+Dialogue: 0,0:02:18.00,0:02:19.68,Default,KAWAGUCHI 1,0,0,0,,Number 10's coming!
+Dialogue: 0,0:02:19.90,0:02:21.05,Default,KAWAGUCHI 1,0,0,0,,Taniccho, stop him!
+Dialogue: 0,0:02:30.19,0:02:30.81,Default,TOZUKA 10,0,0,0,,What?
+Dialogue: 0,0:02:38.17,0:02:40.35,Default,SAWA,0,0,0,,Non-chan, you can do it!
+Dialogue: 0,0:02:44.78,0:02:45.62,Default,NOZOMI,0,0,0,,Yeah!
+Dialogue: 0,0:02:46.42,0:02:47.87,Default,JUNPEI,0,0,0,,Go, sis!
+Dialogue: 0,0:02:51.85,0:02:53.63,Default,MOB,0,0,0,,She got past a junior team player!
+Dialogue: 0,0:02:55.55,0:02:56.20,Default,YAMADA,0,0,0,,Hey!
+Dialogue: 0,0:02:59.89,0:03:00.59,Default,TAKEI,0,0,0,,Over here!
+Dialogue: 0,0:03:09.01,0:03:10.14,Default,SAWA,0,0,0,,Non-chan, go for it!
+Dialogue: 0,0:03:18.12,0:03:20.18,Default,MOB,0,0,0,,Wow, she plays like a pro!
+Dialogue: 0,0:03:18.95,0:03:20.18,Top,MOB,0,0,0,,Golazo!
+Dialogue: 0,0:03:20.98,0:03:22.57,Default,SAWA,0,0,0,,All right, Non-chan!
+Dialogue: 0,0:03:22.87,0:03:24.58,Default,JUNPEI,0,0,0,,That was amazing!
+Dialogue: 0,0:03:24.58,0:03:25.53,Default,KAWAGUCHI,0,0,0,,You're doing great.
+Dialogue: 0,0:03:25.53,0:03:27.45,Default,KAWAGUCHI,0,0,0,,Yeah. All right.
+Dialogue: 0,0:03:27.67,0:03:29.60,Top,KAWAGUCHI,0,0,0,,You're way better than the boys.
+Dialogue: 0,0:03:28.61,0:03:31.58,Default,MOB,0,0,0,,She's incredible. She's \Nnothing like the other kids.
+Dialogue: 0,0:03:31.58,0:03:33.58,Default,MOB,0,0,0,,She'll be playing for \NNadeshiko Japan in the future.
+Dialogue: 0,0:03:37.59,0:03:41.00,Default,NOZOMI,0,0,0,,288. 289. 290.
+Dialogue: 0,0:03:41.00,0:03:44.04,Default,YAMADA,0,0,0,,65. 66. 67.
+Dialogue: 0,0:03:44.04,0:03:47.18,Default,NOZOMI,0,0,0,,296. 297.
+Dialogue: 0,0:03:48.10,0:03:51.99,Default,NOZOMI,0,0,0,,298. 299. 300.
+Dialogue: 0,0:03:55.13,0:04:00.61,Default,NOZOMI,0,0,0,,301. 302. 303. 304.
+Dialogue: 0,0:04:00.89,0:04:02.31,Default,NAMEK,0,0,0,,Boss, that's amazing!
+Dialogue: 0,0:04:02.31,0:04:04.11,Default,NOZOMI,0,0,0,,This is nothing.
+Dialogue: 0,0:04:04.11,0:04:06.99,Default,NAMEK,0,0,0,,How can I learn to play like you?
+Dialogue: 0,0:04:05.20,0:04:06.99,Top,NOZOMI,0,0,0,,Huh? 309.
+Dialogue: 0,0:04:06.99,0:04:12.12,Default,NOZOMI,0,0,0,,You wanna know how... \N310... to play like me? 311.
+Dialogue: 0,0:04:10.90,0:04:12.12,Top,NAMEK,0,0,0,,Tell me!
+Dialogue: 0,0:04:12.43,0:04:14.87,Default,NAMEK,0,0,0,,I want to be as good as you.
+Dialogue: 0,0:04:13.26,0:04:14.87,Top,NOZOMI,0,0,0,,315.
+Dialogue: 0,0:04:14.87,0:04:16.13,Default,NOZOMI,0,0,0,,How?
+Dialogue: 0,0:04:16.45,0:04:18.94,Default,NOZOMI,0,0,0,,I don't know how to answer that question.
+Dialogue: 0,0:04:24.63,0:04:26.22,Default,NAMEK,0,0,0,,Boss!
+Dialogue: 0,0:04:30.85,0:04:33.98,Top,BOTH,0,0,0,,{\an7\pos(28,20)}100. 101. 102.
+Dialogue: 0,0:04:30.85,0:04:33.98,Top,BOTH,0,0,0,,{\an9\pos(600,20)}96. 97. 98.
+Dialogue: 0,0:04:32.48,0:04:36.06,Default,NOZOMI,0,0,0,,I lost! Damn it!
+Dialogue: 0,0:04:37.47,0:04:39.60,Default,NOZOMI,0,0,0,,Sacchan, don't laugh so hard.
+Dialogue: 0,0:04:39.60,0:04:42.39,Default,SAWA,0,0,0,,But I can't help it.
+Dialogue: 0,0:04:42.39,0:04:44.82,Default,SAWA,0,0,0,,Today's game was amazing.
+Dialogue: 0,0:04:45.84,0:04:50.46,Default,SAWA,0,0,0,,After all, nothing beats playing \Nsoccer with your friends.
+Dialogue: 0,0:04:50.93,0:04:54.07,Default,YAMADA,0,0,0,,No way. I'm not assisting you.
+Dialogue: 0,0:04:54.07,0:04:56.14,Default,TAKEI,0,0,0,,Then I'll break through myself next time.
+Dialogue: 0,0:04:56.14,0:04:57.29,Default,YAMADA,0,0,0,,Can you even do that?
+Dialogue: 0,0:04:57.29,0:04:58.42,Default,TAKEI,0,0,0,,Next time, I'll score five.
+Dialogue: 0,0:04:58.42,0:04:59.74,Top,YAMADA,0,0,0,,Hey, quit it.
+Dialogue: 0,0:04:58.74,0:05:00.77,Default,NAMEK,0,0,0,,I hope you get to play next time, Heicho.
+Dialogue: 0,0:05:00.77,0:05:02.05,Default,JUNPEI,0,0,0,,I really wanna play!
+Dialogue: 0,0:05:15.64,0:05:20.02,Italics,NOMI,0,0,0,,Well... I'm glad we won.
+Dialogue: 0,0:05:20.43,0:05:21.32,Italics,NOMI,0,0,0,,I'm relieved.
+Dialogue: 0,0:05:22.14,0:05:26.54,Top Italics,NOMI,0,0,0,,If we'd lost this match, it would've meant\N the end of women's soccer in Japan.
+Dialogue: 0,0:05:23.19,0:05:26.54,Default,SAWA,0,0,0,,I'm glad they won. Aren't you, Non-chan?
+Dialogue: 0,0:05:26.54,0:05:27.32,Default,NOZOMI,0,0,0,,Is it over?
+Dialogue: 0,0:05:27.83,0:05:29.95,Default,NOZOMI,0,0,0,,Okay, let's watch the rest of Zizou's game.
+Dialogue: 0,0:05:29.95,0:05:32.14,Top Italics,ANNOUNCE,0,0,0,,Beckham crosses it. Will it reach?
+Dialogue: 0,0:05:32.14,0:05:35.58,Top Italics,ANNOUNCE,0,0,0,,Ronaldo's in behind, and... Zidane!
+Dialogue: 0,0:05:33.77,0:05:35.03,Default,NOZOMI,0,0,0,,Zizou!
+Dialogue: 0,0:05:35.79,0:05:38.40,Top Italics,ANNOUNCE,0,0,0,,Zidane! Zidane!
+Dialogue: 0,0:05:36.03,0:05:40.22,Default,KAEDE,0,0,0,,Nozomi, I just got a call \Nfrom Yasuaki-kun's mom.
+Dialogue: 0,0:05:38.40,0:05:40.37,Top Italics,ANNOUNCE,0,0,0,,What an incredible shot.
+Dialogue: 0,0:05:40.37,0:05:42.85,Top Italics,ANNOUNCE,0,0,0,,That was truly marvelous.
+Dialogue: 0,0:05:42.85,0:05:43.84,Top Italics,ANNOUNCE,0,0,0,,I'm truly moved.
+Dialogue: 0,0:05:48.56,0:05:51.09,Default,NAMEK MOM,0,0,0,,Everyone came to see you off. Go on.
+Dialogue: 0,0:05:56.39,0:05:59.93,Default,NOZOMI,0,0,0,,Namek, you can play soccer \Nno matter where you go.
+Dialogue: 0,0:06:03.28,0:06:07.74,Default,NAMEK,0,0,0,,But I want to play with you, boss.
+Dialogue: 0,0:06:09.23,0:06:12.37,Default,NOZOMI,0,0,0,,Then we'll play together again.
+Dialogue: 0,0:06:18.10,0:06:21.88,Default,NAMEK,0,0,0,,What is this? Is it for me?
+Dialogue: 0,0:06:21.88,0:06:25.60,Default,NOZOMI,0,0,0,,Yeah. They're different \Nnumbers, but we're matching.
+Dialogue: 0,0:06:29.09,0:06:30.19,Default,NAMEK,0,0,0,,Thanks!
+Dialogue: 0,0:06:33.64,0:06:34.43,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\pos(134.615,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:33.64,0:06:34.43,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\pos(134.615,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:34.43,0:06:35.18,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\move(134.615,211.846,117,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:34.43,0:06:35.18,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\move(134.615,211.846,117,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:35.18,0:06:35.56,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\move(116.7,211.846,78,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:35.18,0:06:35.56,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\move(116.7,211.846,78,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:35.56,0:06:36.43,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\move(77.7,211.846,-98,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:35.56,0:06:36.43,Default,SIGN TRUCK,0,0,0,,{\an1\bord0\shad0\blur0.25\i1\fnArial\fs16\c&H425366&\move(77.7,211.846,-98,211.846)}Warabi\NMoving Center
+Dialogue: 0,0:06:41.33,0:06:42.96,Default,NAMEK,0,0,0,,Boss!
+Dialogue: 0,0:06:43.65,0:06:46.15,Default,NOZOMI,0,0,0,,Let's play soccer again someday!
+Dialogue: 0,0:06:46.45,0:06:49.15,Default,NAMEK,0,0,0,,It's a promise, boss!
+Dialogue: 0,0:06:59.16,0:07:01.17,Default,KAEDE,0,0,0,,Come on, you two. Get closer together.
+Dialogue: 0,0:07:01.17,0:07:04.54,Top,YOHEI,0,0,0,,I'm taking the picture now. Say cheese.
+Dialogue: 0,0:07:01.17,0:07:05.17,Default,SIGN,0,0,0,,{\fs11\fscx75\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(411.538,170.769)}Entrance
+Dialogue: 0,0:07:01.17,0:07:05.17,Default,SIGN,0,0,0,,{\fs11\fscx75\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(411.538,170.769)}Entrance
+Dialogue: 0,0:07:01.17,0:07:05.17,Default,SIGN,0,0,0,,{\fs11\fscx70\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(408.462,228.462)}Ceremony
+Dialogue: 0,0:07:01.17,0:07:05.17,Default,SIGN,0,0,0,,{\fs11\fscx70\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(408.462,228.462)}Ceremony
+Dialogue: 0,0:07:01.17,0:07:05.17,Name Sign,TEXT,0,0,0,,{\bord1.5\blur2\1a&HFF&\fscx90\3a&50&\pos(320,288.462)}3 Years Later
+Dialogue: 0,0:07:01.17,0:07:05.17,Name Sign,TEXT,0,0,0,,{\bord0.5\blur0.5\fscx90\pos(320,288.462)}3 Years Later
+Dialogue: 0,0:07:06.57,0:07:08.67,Default,TAKEI,0,0,0,,Onda! Echizen!
+Dialogue: 0,0:07:09.87,0:07:10.67,Default,SAWA,0,0,0,,Take-chan.
+Dialogue: 0,0:07:10.67,0:07:13.18,Default,SIGN,0,0,0,,{\fs11\fscx75\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(133.154,157.455)}Entrance
+Dialogue: 0,0:07:10.67,0:07:13.18,Default,SIGN,0,0,0,,{\fs11\fscx75\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(133.154,157.455)}Entrance
+Dialogue: 0,0:07:10.67,0:07:13.18,Default,SIGN,0,0,0,,{\fs11\fscx70\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(130.078,215.148)}Ceremony
+Dialogue: 0,0:07:10.67,0:07:13.18,Default,SIGN,0,0,0,,{\fs11\fscx70\fscy120\fnTimes New Roman\an8\blur0.26\bord0\shad0\c&H3D413E&\pos(130.078,215.148)}Ceremony
+Dialogue: 0,0:07:10.94,0:07:12.57,Default,TAKEI,0,0,0,,You look weird in a skirt.
+Dialogue: 0,0:07:12.57,0:07:13.57,Default,NOZOMI,0,0,0,,Shut up.
+Dialogue: 0,0:07:13.57,0:07:16.62,Default,SAWA,0,0,0,,There's a club info session\N after the ceremony.
+Dialogue: 0,0:07:17.03,0:07:17.98,Default,SAWA,0,0,0,,You're going, right?
+Dialogue: 0,0:07:20.93,0:07:22.13,Top,COACH,0,0,0,,Someone block him off!
+Dialogue: 0,0:07:21.02,0:07:27.02,Name Sign,SIGN,0,0,0,,{\fad(480,488)\blur2\1a&HFF&\3a&H50&\fs20\bord1.5\fscx85\pos(320,296)}1st Year of Middle School\NNewbie Game
+Dialogue: 0,0:07:21.02,0:07:27.02,Name Sign,SIGN,0,0,0,,{\fad(480,488)\blur0.5\fs20\3a&H50&\bord1\fscx85\pos(320,296)}1st Year of Middle School\NNewbie Game
+Dialogue: 0,0:07:22.13,0:07:23.81,Top,COACH,0,0,0,,Stop their passes and close in!
+Dialogue: 0,0:07:23.81,0:07:24.81,Top,COACH,0,0,0,,Fill the space!
+Dialogue: 0,0:07:24.81,0:07:26.78,Top,AKAGI 2,0,0,0,,They're behind you! Block them!
+Dialogue: 0,0:07:26.78,0:07:27.44,Top,AKAGI 10,0,0,0,,Cover him!
+Dialogue: 0,0:07:27.68,0:07:29.17,Default,AKAGI 10,0,0,0,,Number 10's coming!
+Dialogue: 0,0:07:27.68,0:07:29.17,Top,AKAGI 9,0,0,0,,Watch your marks! They're on the wing!
+Dialogue: 0,0:07:29.17,0:07:31.82,Top,COACH,0,0,0,,Don't let her through the\Nmiddle! Push her out wide!
+Dialogue: 0,0:07:31.82,0:07:33.59,Top,COACH,0,0,0,,Don't charge in recklessly!
+Dialogue: 0,0:07:32.37,0:07:33.59,Default,NOZOMI,0,0,0,,That's one.
+Dialogue: 0,0:07:33.88,0:07:36.06,Default,SAMEJIMA,0,0,0,,Don't try to do it all by yourself!
+Dialogue: 0,0:07:37.79,0:07:40.59,Default,YAMADA,0,0,0,,She's getting carried away.
+Dialogue: 0,0:07:40.59,0:07:43.99,Default,TAKEI,0,0,0,,She may be the only first-year picked\N to play, but she's ball-hogging.
+Dialogue: 0,0:07:46.34,0:07:47.63,Default,NOZOMI,0,0,0,,That's two.
+Dialogue: 0,0:07:50.09,0:07:51.17,Default,NOZOMI,0,0,0,,That's three.
+Dialogue: 0,0:07:51.17,0:07:52.20,Default,AKAGI 5,0,0,0,,No girl's getting past me!
+Dialogue: 0,0:07:52.20,0:07:53.39,Default,NOZOMI,0,0,0,,And four. Yeah!
+Dialogue: 0,0:07:53.39,0:07:54.80,Default,MOB,0,0,0,,She's taking on a fifth guy!
+Dialogue: 0,0:07:55.18,0:07:56.68,Default,AKAGI 1,0,0,0,,Slow down, Number 10!
+Dialogue: 0,0:08:07.58,0:08:08.79,Default,NOZOMI,0,0,0,,Over here!
+Dialogue: 0,0:08:16.29,0:08:16.74,Default,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,0:08:17.03,0:08:17.87,Default,TAKEI,0,0,0,,Go!
+Dialogue: 0,0:08:17.03,0:08:18.41,Top,YAMADA,0,0,0,,Blast it in!
+Dialogue: 0,0:08:49.58,0:08:50.44,Default,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,0:08:50.86,0:08:53.87,Default,SAMEJIMA,0,0,0,,Get something cold!\NA spray will do. Hurry up!
+Dialogue: 0,0:08:53.87,0:08:55.71,Default,TEAMMATES,0,0,0,,Hey, are you okay?
+Dialogue: 0,0:08:57.21,0:08:58.03,Default,TEAMMATES,0,0,0,,Someone get help.
+Dialogue: 0,0:09:06.27,0:09:08.54,Default,SAWA,0,0,0,,I'm so glad it was only a bruise.
+Dialogue: 0,0:09:08.91,0:09:11.58,Default,NOZOMI,0,0,0,,We won. All's well that ends well, right?
+Dialogue: 0,0:09:12.12,0:09:13.55,Default,NOZOMI,0,0,0,,Either way, I'm glad.
+Dialogue: 0,0:09:13.55,0:09:15.92,Default,SAWA,0,0,0,,You should be more careful in the future.
+Dialogue: 0,0:09:17.12,0:09:18.83,Default,SAWA,0,0,0,,It won't take long to heal, will it?
+Dialogue: 0,0:09:18.83,0:09:21.02,Default,NOZOMI,0,0,0,,It's no big deal.
+Dialogue: 0,0:09:21.02,0:09:24.45,Default,NOZOMI,0,0,0,,Next time I get past five guys, \NI'm definitely scoring a goal.
+Dialogue: 0,0:09:24.45,0:09:27.56,Default,NOZOMI,0,0,0,,Official games are so intense and fun.
+Dialogue: 0,0:09:27.56,0:09:29.48,Default,SAWA,0,0,0,,You were amazing out there.
+Dialogue: 0,0:09:29.48,0:09:31.78,Default,SAWA,0,0,0,,It's mostly second-years \Nwho play in the newbie game.
+Dialogue: 0,0:09:31.78,0:09:34.71,Default,SAWA,0,0,0,,You were the only first-year to be given a kit.
+Dialogue: 0,0:09:34.71,0:09:37.07,Default,SAWA,0,0,0,,And you made a splash when\Nyou came on in the second half.
+Dialogue: 0,0:09:37.07,0:09:38.96,Default,NOZOMI,0,0,0,,Aw, stop it.
+Dialogue: 0,0:09:42.24,0:09:43.08,Default,SAMEJIMA,0,0,0,,Onda.
+Dialogue: 0,0:09:43.34,0:09:44.58,Default,NOZOMI,0,0,0,,Coach.
+Dialogue: 0,0:09:46.45,0:09:48.08,Default,SAMEJIMA,0,0,0,,We need to talk. It's important.
+Dialogue: 0,0:09:53.80,0:09:55.44,Default,SOKA 4,0,0,0,,Defense, pull yourselves together!
+Dialogue: 0,0:09:55.44,0:09:57.22,Default,OKAMUNE,0,0,0,,Let me hear you!
+Dialogue: 0,0:09:57.47,0:09:59.72,Default,SAMEJIMA,0,0,0,,We've got six minutes left. \NLet's get a goal back.
+Dialogue: 0,0:10:00.01,0:10:02.45,Default,YAMADA,0,0,0,,Take, get inside.
+Dialogue: 0,0:10:02.45,0:10:03.72,Default,TAKEI,0,0,0,,Okay.
+Dialogue: 0,0:10:05.49,0:10:09.78,Default,OPPONENT 1,0,0,0,,Hey. Isn't that the girl who \Nplayed in the newbie game?
+Dialogue: 0,0:10:09.78,0:10:10.23,Default,OPPONENT 2,0,0,0,,Huh?
+Dialogue: 0,0:10:10.23,0:10:11.56,Top,NOZOMI,0,0,0,,You can do it!
+Dialogue: 0,0:10:11.34,0:10:14.22,Default,OPPONENT 2,0,0,0,,Oh, yeah, it is. Her dribbling was amazing.
+Dialogue: 0,0:10:14.22,0:10:15.87,Default,OPPONENT 2,0,0,0,,She went past four guys.
+Dialogue: 0,0:10:15.87,0:10:17.79,Top,NOZOMI,0,0,0,,Pay attention to your surroundings!
+Dialogue: 0,0:10:16.66,0:10:18.36,Default,OPPONENT 1,0,0,0,,Did they bench her?
+Dialogue: 0,0:10:18.36,0:10:20.58,Default,OPPONENT 2,0,0,0,,That guy sent her flying.
+Dialogue: 0,0:10:20.58,0:10:21.88,Top,NOZOMI,0,0,0,,What are you doing?
+Dialogue: 0,0:10:20.58,0:10:23.16,Default,OPPONENT 2,0,0,0,,Her coach probably can't risk playing her.
+Dialogue: 0,0:10:28.00,0:10:29.09,Default,MIURA,0,0,0,,Yes!
+Dialogue: 0,0:10:29.09,0:10:30.08,Default,MOTOMURA,0,0,0,,Nice, Take!
+Dialogue: 0,0:10:33.90,0:10:36.63,Top,MIURA,0,0,0,,Watch your angles! Make yourself open!
+Dialogue: 0,0:10:36.63,0:10:38.74,Top,NOTO,0,0,0,,Keep the ball out of reach!
+Dialogue: 0,0:10:38.74,0:10:40.74,Top,KISHI,0,0,0,,Pass it direct!
+Dialogue: 0,0:10:39.09,0:10:43.31,Default,NOZOMI,0,0,0,,Over here. Come on, this way.
+Dialogue: 0,0:10:43.31,0:10:45.85,Default,SAMEJIMA,0,0,0,,Don't let the ball get away \Nfrom you. Move faster.
+Dialogue: 0,0:10:49.80,0:10:51.24,Top,TOJO,0,0,0,,Nice shot!
+Dialogue: 0,0:10:55.51,0:10:57.36,Default,HAYASHI,0,0,0,,Take, aim {\i1}inside{\i0} the goalposts!
+Dialogue: 0,0:10:57.36,0:10:58.40,Default,ICHIKAWA,0,0,0,,Watch your trajectory!
+Dialogue: 0,0:11:01.21,0:11:02.49,Default,NOZOMI,0,0,0,,Yes!
+Dialogue: 0,0:11:01.43,0:11:02.49,Top,ENDO,0,0,0,,Nice shot!
+Dialogue: 0,0:11:02.49,0:11:03.24,Top,Tamotsu,0,0,0,,That's it!
+Dialogue: 0,0:11:03.24,0:11:04.53,Top,OKAMUNE,0,0,0,,One more!
+Dialogue: 0,0:11:04.28,0:11:05.82,Default,NOZOMI,0,0,0,,If you shoot, you gotta score.
+Dialogue: 0,0:11:05.82,0:11:07.37,Default,TAKEI,0,0,0,,Damn it!
+Dialogue: 0,0:11:09.91,0:11:15.04,Name Sign,SIGN,0,0,0,,{\fad(480,1)\blur2\1a&HFF&\3a&H50&\fs20\bord1.5\fscx85\pos(320,296)}2nd Year of Middle School\NEarly Summer
+Dialogue: 0,0:11:09.91,0:11:15.04,Name Sign,SIGN,0,0,0,,{\fad(480,1)\blur0.5\fs20\3a&H50&\bord1\fscx85\pos(320,296)}2nd Year of Middle School\NEarly Summer
+Dialogue: 0,0:11:10.25,0:11:12.54,Top,MOB,0,0,0,,Fujiichi, you can do it!
+Dialogue: 0,0:11:13.11,0:11:15.04,Top,MOB,0,0,0,,You've still got time!
+Dialogue: 0,0:11:15.32,0:11:17.45,Default,YAMADA,0,0,0,,Calm down. Let's just score one.
+Dialogue: 0,0:11:17.45,0:11:18.72,Default,YAMADA,0,0,0,,Let's get one back.
+Dialogue: 0,0:11:20.72,0:11:22.23,Default,SAWATARI,0,0,0,,You can still catch up!
+Dialogue: 0,0:11:22.23,0:11:23.22,Default,TADANO,0,0,0,,You've still got time!
+Dialogue: 0,0:11:23.22,0:11:25.07,Top,COACH,0,0,0,,Keep running to the final whistle!
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN TOP LEFT,0,0,0,,{\fnArial\blur0.25\shad0\bord0\fs26\fay0.14\fax0.15\an8\fscx90\blur0.24\c&H403E37&\pos(100.769,53.077)\frx358\fry16}Fujiichi
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN BOTTOM LEFT,0,0,0,,{\fnArial\blur0.25\shad0\bord0\fs22\fay0.00\fax0.13\an8\fscx90\blur0.24\c&H403E37&\pos(120.769,235.384)\frx358\fry14}Toda West
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.25\fay0.05\fax0.065\fs16\pos(117.693,184.616)\frx0\fry12}Team
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN,0,0,0,,{\bord3\shad0\blur0.35\fay0.065\fax0.085\fs16\3c&H49612E&\pos(218.462,176.154)\frx0\fry14}First Half
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN,0,0,0,,{\bord3\shad0\blur0.35\fay0.055\fscx82\fax0.115\fs15.5\frx0\fry12\3c&H49612E&\pos(289.847,180.769)}Second Half
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN,0,0,0,,{\bord3\shad0\blur0.35\fay0.055\fscx82\fax0.115\fs13\frx0\fry12\3c&H49612E&\pos(385.385,186.154)}Extra Time
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN,0,0,0,,{\bord2\shad0\blur0.35\fay0.035\fscx82\fax0.115\fs11\3c&H49612E&\pos(349.231,197.692)\frx0\fry20}First Half
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN,0,0,0,,{\bord2\shad0\blur0.35\fay0.035\fscx70\fax0.185\fs11\3c&H49612E&\pos(423.385,200.769)\frx0\fry26}Second Half
+Dialogue: 0,0:11:23.22,0:11:26.22,Default,SIGN,0,0,0,,{\bord3\shad0\blur0.35\fay0.055\fscx82\fax0.155\fs13\3c&H49612E&\pos(498.255,196.103)\frx0\fry18}Final Score
+Dialogue: 0,0:11:23.91,0:11:25.69,Default,MOB,0,0,0,,You can win this!
+Dialogue: 0,0:11:25.07,0:11:26.22,Top,COACH,0,0,0,,Keep the center compact!
+Dialogue: 0,0:11:27.73,0:11:30.94,Default,NOZOMI,0,0,0,,The right wing's wide open.\N What are they doing?
+Dialogue: 0,0:11:36.53,0:11:39.34,Default,NOZOMI,0,0,0,,Junpei? You're kidding.
+Dialogue: 0,0:11:39.34,0:11:41.86,Default,NOZOMI,0,0,0,,I'd be a better choice.
+Dialogue: 0,0:12:31.48,0:12:32.92,Default,TADANO,0,0,0,,That's it! Get past him!
+Dialogue: 0,0:12:32.92,0:12:34.88,Default,KISHI,0,0,0,,Wipe the floor with them!
+Dialogue: 0,0:12:34.88,0:12:37.62,Default,MIURA,0,0,0,,Eyes on the ball! Take it to them!
+Dialogue: 0,0:12:37.62,0:12:38.96,Default,OKAMUNE,0,0,0,,Oh, wow!
+Dialogue: 0,0:12:40.01,0:12:42.21,Top,MOTOMURA,0,0,0,,One last guy!
+Dialogue: 0,0:12:40.44,0:12:42.21,Default,MAN,0,0,0,,She's so nimble.
+Dialogue: 0,0:12:42.45,0:12:44.59,Default,TAKEI,0,0,0,,Tetsu, you'd better stop her,\N even if it kills you.
+Dialogue: 0,0:12:44.59,0:12:46.59,Default,MOTOMURA,0,0,0,,If she gets past you, you're no longer captain.
+Dialogue: 0,0:12:46.17,0:12:47.59,Top,KUMADA,0,0,0,,Get past him!
+Dialogue: 0,0:12:47.59,0:12:49.79,Top,KITAZAWA,0,0,0,,Onda, show us your turn!
+Dialogue: 0,0:12:49.79,0:12:51.31,Top,HAYASHI,0,0,0,,Go for it!
+Dialogue: 0,0:12:50.31,0:12:51.31,Default,YAMADA,0,0,0,,Not good enough!
+Dialogue: 0,0:13:00.41,0:13:00.94,Top,JUNPEI,0,0,0,,All right!
+Dialogue: 0,0:13:01.40,0:13:03.70,Default,NOZOMI,0,0,0,,Th-That was a foul!
+Dialogue: 0,0:13:03.70,0:13:05.96,Default,YAMADA,0,0,0,,Nope, it was a perfectly legal tackle.
+Dialogue: 0,0:13:06.39,0:13:08.24,Default,YAMADA,0,0,0,,You're just too weak.
+Dialogue: 0,0:13:08.54,0:13:10.61,Default,NOZOMI,0,0,0,,My build has nothing to do with it.
+Dialogue: 0,0:13:10.61,0:13:12.02,Default,NOZOMI,0,0,0,,It was a foul.
+Dialogue: 0,0:13:12.02,0:13:15.07,Default,YAMADA,0,0,0,,Nope, no foul. It's your own \Nfault for getting knocked down.
+Dialogue: 0,0:13:15.07,0:13:16.75,Default,NOZOMI,0,0,0,,It was definitely a foul!
+Dialogue: 0,0:13:16.75,0:13:18.08,Default,SAMEJIMA,0,0,0,,Shut up.
+Dialogue: 0,0:13:19.22,0:13:22.50,Default,NOZOMI,0,0,0,,Please. I promise I'll do my best.
+Dialogue: 0,0:13:25.10,0:13:27.01,Default,SAMEJIMA,0,0,0,,How many times do I have to tell you?
+Dialogue: 0,0:13:27.63,0:13:31.83,Default,SAMEJIMA,0,0,0,,If you run into a boy during a competitive \Ngame, you'll get injured again.
+Dialogue: 0,0:13:31.83,0:13:33.71,Default,SAMEJIMA,0,0,0,,I'm not playing you in \Nany more official games.
+Dialogue: 0,0:13:33.71,0:13:34.39,Default,NOZOMI,0,0,0,,But...
+Dialogue: 0,0:13:34.39,0:13:36.18,Default,JUNPEI,0,0,0,,Sis, give it up already.
+Dialogue: 0,0:13:36.60,0:13:38.37,Default,JUNPEI,0,0,0,,This is why you don't have a boyfriend.
+Dialogue: 0,0:13:38.37,0:13:40.72,Default,JUNPEI,0,0,0,,It's not just because of your chest.
+Dialogue: 0,0:13:44.44,0:13:46.03,Default,KITAZAWA,0,0,0,,Move away!
+Dialogue: 0,0:13:46.03,0:13:47.06,Default,MIURA,0,0,0,,Look the other way!
+Dialogue: 0,0:13:47.06,0:13:48.13,Default,Tamotsu,0,0,0,,I'm open!
+Dialogue: 0,0:13:47.39,0:13:49.45,Default,ICHIMURA,0,0,0,,Don't pass it to his feet! Pass it into space!
+Dialogue: 0,0:13:50.03,0:13:51.09,Default,KUMADA,0,0,0,,The wings are open!
+Dialogue: 0,0:13:51.09,0:13:52.35,Default,KANEDA,0,0,0,,Pass and move!
+Dialogue: 0,0:13:52.83,0:13:56.28,Default,NOZOMI,0,0,0,,It's already been a year \Nsince last year's newbie game.
+Dialogue: 0,0:13:58.19,0:14:00.69,Default,NOZOMI,0,0,0,,I'll definitely get my revenge.
+Dialogue: 0,0:14:03.46,0:14:06.34,Default,SIGN TOP,0,0,0,,{\bord0\shad0\fnTimes New Roman\fscx80\fay-0.18\fax0.58\c&H969696&\fs12\blur0.26\pos(171.811,40.795)\frx4\fry8\frz0.4866}Advance to Prefectural Tournament
+Dialogue: 0,0:14:03.46,0:14:06.34,Default,SIGN,0,0,0,,{\bord0\shad0\fnTimes New Roman\fscx80\fay-0.18\fax0.58\c&H969696&\fs12\blur0.26\frx4\fry8\pos(157.495,191.809)\frz1.652}Toda\h\h\hWest
+Dialogue: 0,0:14:03.46,0:14:06.34,Default,SIGN,0,0,0,,{\bord0\shad0\fnTimes New Roman\fscx80\fay-0.18\fax0.58\c&H969696&\fs11.5\blur0.26\frx4\fry8\frz2.606\pos(216.913,176.063)}Meisei\h\h\hTakeo
+Dialogue: 0,0:14:03.46,0:14:06.34,Default,SIGN,0,0,0,,{\bord0\shad0\fnTimes New Roman\fscx80\fay-0.18\fax0.58\c&H969696&\fs11\blur0.26\frx4\fry8\frz2.376\pos(279.911,157.455)}Fuji\h\h\hDaiichi
+Dialogue: 0,0:14:03.46,0:14:06.34,Default,SIGN,0,0,0,,{\bord0\shad0\fnTimes New Roman\fscx80\fay-0.18\fax0.58\c&H969696&\fs10.8\blur0.26\frx4\fry8\pos(329.307,143.141)\frz1.181}Egami\h\h\hWest
+Dialogue: 0,0:14:03.46,0:14:06.34,Default,SIGN,0,0,0,,{\bord0\shad0\fnTimes New Roman\fscx86\fsp0.2\an1\fay-0.265\fax0.62\c&H969696&\fs12.5\blur0.26\frx4\fry8\frz0.4866\pos(186.846,286.998)}Games still level after extra time will be determined by penalty shootout.
+Dialogue: 0,0:14:03.46,0:14:06.34,Default,SIGN,0,0,0,,{\bord0\shad0\fnTimes New Roman\fscx86\fsp0.2\an1\fay-0.275\fax0.56\c&H969696&\fs12.5\blur0.26\frx4\fry8\frz0.4866\pos(197.584,314.91)}Teams that make it to the third round will advance to the prefectural tournament.
+Dialogue: 0,0:14:04.26,0:14:06.97,Default,SAWA,0,0,0,,We're playing Egami West in the first round.
+Dialogue: 0,0:14:06.97,0:14:09.26,Default,SAWA,0,0,0,,Rumor is they're good this year.
+Dialogue: 0,0:14:09.71,0:14:12.56,Default,NOZOMI,0,0,0,,Sacchan, remember what Junpei said.
+Dialogue: 0,0:14:13.57,0:14:15.12,Default,NOZOMI,0,0,0,,I'm stubborn.
+Dialogue: 0,0:14:15.97,0:14:20.10,Default,NOZOMI,0,0,0,,I'm definitely going to be one of the \N18 registered players on the roster.
+Dialogue: 0,0:14:22.72,0:14:26.81,Default,SAWA,0,0,0,,I wonder if Coach is counting on Junpei-chan.
+Dialogue: 0,0:14:27.87,0:14:31.98,Default,SAWA,0,0,0,,Junpei-chan's attacking play from\N the wing is certainly effective.
+Dialogue: 0,0:14:32.32,0:14:36.54,Default,SAWA,0,0,0,,And he's been practicing \Nwith you this whole time.
+Dialogue: 0,0:14:37.71,0:14:41.38,Default,SAWA,0,0,0,,I'm sure he'll play hard for the both of you.
+Dialogue: 0,0:14:45.47,0:14:49.18,Default,NOZOMI,0,0,0,,Well, I did train Junpei.
+Dialogue: 0,0:14:52.99,0:14:57.60,Default,NOZOMI,0,0,0,,Can't you ask Coach to let me \Nplay in the newbie game, too?
+Dialogue: 0,0:14:58.34,0:14:59.97,Default,YAMADA,0,0,0,,There's no way he'll agree to it.
+Dialogue: 0,0:14:59.97,0:15:02.16,Default,NOZOMI,0,0,0,,But you're the captain. He trusts you.
+Dialogue: 0,0:15:02.16,0:15:03.41,Default,YAMADA,0,0,0,,Are you being sarcastic?
+Dialogue: 0,0:15:03.83,0:15:06.24,Default,YAMADA,0,0,0,,Anyway, stop coming in while I'm changing.
+Dialogue: 0,0:15:06.24,0:15:07.61,Default,NOZOMI,0,0,0,,I'm tired of looking at your body.
+Dialogue: 0,0:15:07.61,0:15:09.22,Default,SAWA,0,0,0,,Non-chan, please.
+Dialogue: 0,0:15:09.22,0:15:11.99,Default,YAMADA,0,0,0,,Nothing you say to me will change the roster.
+Dialogue: 0,0:15:13.28,0:15:14.75,Default,YAMADA,0,0,0,,It's just common sense.
+Dialogue: 0,0:15:15.22,0:15:19.24,Default,YAMADA,0,0,0,,Coach told you clearly that he's not letting \Nyou play in official games anymore.
+Dialogue: 0,0:15:19.97,0:15:23.96,Default,NOZOMI,0,0,0,,Common sense. Rules. You're too serious.
+Dialogue: 0,0:15:23.96,0:15:25.63,Default,NOZOMI,0,0,0,,You're no fun.
+Dialogue: 0,0:15:25.63,0:15:28.00,Default,TAKEI,0,0,0,,Just show up without telling \Nhim. He won't find out.
+Dialogue: 0,0:15:28.28,0:15:29.23,Default,YAMADA,0,0,0,,He totally will.
+Dialogue: 0,0:15:29.23,0:15:30.12,Default,NOZOMI,0,0,0,,He totally will.
+Dialogue: 0,0:15:30.12,0:15:31.71,Default,SAWA,0,0,0,,He definitely will.
+Dialogue: 0,0:15:31.71,0:15:33.17,Default,TAKEI,0,0,0,,You just have to win.
+Dialogue: 0,0:15:33.17,0:15:35.63,Default,NOZOMI,0,0,0,,Exactly! That's what I've been trying to say.
+Dialogue: 0,0:15:35.63,0:15:38.93,Default,YAMADA,0,0,0,,You sound like idiots. You guys are dreaming.
+Dialogue: 0,0:15:38.93,0:15:40.27,Default,TAKEI,0,0,0,,You're a square.
+Dialogue: 0,0:15:40.27,0:15:44.93,Default,YAMADA,0,0,0,,If you want to play that badly, \Nyou should play futsal.
+Dialogue: 0,0:15:44.93,0:15:47.73,Default,YAMADA,0,0,0,,There's no physical contact \Nallowed. You'd be great at it.
+Dialogue: 0,0:15:47.73,0:15:51.40,Default,SAWA,0,0,0,,Non-chan's banned from \Nplaying in local futsal games.
+Dialogue: 0,0:15:51.85,0:15:55.34,Default,SAWA,0,0,0,,Non-chan once gave a heckler \Na kung fu kick to the face.
+Dialogue: 0,0:15:55.77,0:15:59.29,Default,SAWA,0,0,0,,It earned her the nickname\N "the Eric Cantona of Fujiichi."
+Dialogue: 0,0:15:59.29,0:16:04.15,Default,NOZOMI,0,0,0,,In any case, I want to play in the newbie \Ngame so I can get revenge for last year.
+Dialogue: 0,0:16:05.54,0:16:09.80,Default,YAMADA,0,0,0,,The physical difference between a \Ngirl like you and the boys is too great.
+Dialogue: 0,0:16:10.31,0:16:12.06,Default,YAMADA,0,0,0,,You know that.
+Dialogue: 0,0:16:20.00,0:16:22.18,Default,NOZOMI,0,0,0,,I need to eat so I can get stronger.
+Dialogue: 0,0:16:22.18,0:16:27.79,Default,SAWA,0,0,0,,In extreme terms, the difference between men\N and women is just their size and muscle mass.
+Dialogue: 0,0:16:28.54,0:16:35.07,Default,NOZOMI,0,0,0,,But those muscles generate speed, \Nkicking power, and toughness.
+Dialogue: 0,0:16:37.20,0:16:42.64,Default,NOZOMI,0,0,0,,When people act like those things \Nalone make men better than women,
+Dialogue: 0,0:16:42.64,0:16:45.20,Default,NOZOMI,0,0,0,,it makes me want to tell them they're wrong.
+Dialogue: 0,0:16:46.64,0:16:48.62,Default,NOZOMI,0,0,0,,Physical strength isn't everything.
+Dialogue: 0,0:16:52.30,0:16:56.48,Default,NOZOMI,0,0,0,,But physical strength is \Nstill a part of the whole.
+Dialogue: 0,0:17:01.63,0:17:04.60,Default,NOZOMI,0,0,0,,I probably don't have enough time.
+Dialogue: 0,0:17:08.00,0:17:12.46,Default,NOZOMI,0,0,0,,Tetsu and Take, who I played with \Non the kids' team, have grown.
+Dialogue: 0,0:17:12.91,0:17:17.58,Default,NOZOMI,0,0,0,,I was the biggest at the time, \Nbut they keep overtaking me.
+Dialogue: 0,0:17:18.67,0:17:21.77,Default,NOZOMI,0,0,0,,It feels like I'm the only \None being left behind.
+Dialogue: 0,0:17:28.59,0:17:30.95,Default,SAWA,0,0,0,,This isn't like you! It's creeping me out!
+Dialogue: 0,0:17:30.95,0:17:31.63,Default,NOZOMI,0,0,0,,What?
+Dialogue: 0,0:17:31.63,0:17:35.84,Default,SAWA,0,0,0,,Who cares about physical strength?\NOverly physical soccer is boring to watch.
+Dialogue: 0,0:17:35.84,0:17:37.26,Default,SAWA,0,0,0,,There's no spectacle to it.
+Dialogue: 0,0:17:37.58,0:17:39.26,Default,NOZOMI,0,0,0,,S-Sacchan?
+Dialogue: 0,0:17:39.26,0:17:42.82,Default,SAWA,0,0,0,,You practiced harder than anyone to build up
+Dialogue: 0,0:17:42.82,0:17:46.14,Default,SAWA,0,0,0,,techniques and artistry \Nno one else can imitate.
+Dialogue: 0,0:17:46.60,0:17:49.64,Default,SAWA,0,0,0,,Your soccer is inspiring.
+Dialogue: 0,0:17:52.21,0:17:56.46,Default,SAWA,0,0,0,,There's no one who can stop you \Nwhen you're giving your all.
+Dialogue: 0,0:18:02.79,0:18:03.91,Default,NOZOMI,0,0,0,,Thanks.
+Dialogue: 0,0:18:04.19,0:18:05.10,Default,SAWA,0,0,0,,Oh, right.
+Dialogue: 0,0:18:10.05,0:18:10.67,Default,SAWA,0,0,0,,Look.
+Dialogue: 0,0:18:10.67,0:18:13.17,Default,SIGN,0,0,0,,{\fs12\fscx80\bord0\shad0\blur0.25\c&H021526&\frx8\fry0\pos(378.461,262.713)}I wish for Non-chan to be given a kit!!
+Dialogue: 0,0:18:10.67,0:18:13.17,Default,SIGN,0,0,0,,{\fs8\fscx80\bord0\shad0\blur0.25\c&H25547B&\frx8\fry0\pos(232,190.667)\frz354}You can do it!
+Dialogue: 0,0:18:13.95,0:18:14.96,Default,SAWA,0,0,0,,Can I hang it up?
+Dialogue: 0,0:18:14.96,0:18:18.33,Default,NOZOMI,0,0,0,,I don't believe in that kind of thing.
+Dialogue: 0,0:18:18.33,0:18:19.63,Default,SAWA,0,0,0,,Just appreciate the sentiment.
+Dialogue: 0,0:18:44.77,0:18:46.21,Default,SAWA,0,0,0,,Anyway, Non-chan—
+Dialogue: 0,0:18:45.39,0:18:46.21,Top,NAMEK,0,0,0,,Onda?
+Dialogue: 0,0:18:59.97,0:19:02.97,Default,SAWA,0,0,0,,Nakkun? It's been a while!
+Dialogue: 0,0:19:03.46,0:19:05.94,Default,SAWA,0,0,0,,I didn't recognize you. How long has it been?
+Dialogue: 0,0:19:05.94,0:19:07.18,Default,SAWA,0,0,0,,Have you been well?
+Dialogue: 0,0:19:07.18,0:19:08.85,Default,NAMEK,0,0,0,,Yeah, same old.
+Dialogue: 0,0:19:09.31,0:19:11.15,Default,NAMEK,0,0,0,,You seem to be doing well, Echizen-san.
+Dialogue: 0,0:19:11.68,0:19:12.35,Default,NOZOMI,0,0,0,,What?
+Dialogue: 0,0:19:13.15,0:19:17.40,Flashback,NAMEK,0,0,0,,But I want to play with you, boss.
+Dialogue: 0,0:19:17.92,0:19:19.15,Default,NOZOMI,0,0,0,,Namek?!
+Dialogue: 0,0:19:21.91,0:19:25.78,Default,NAMEK,0,0,0,,Yeah. Good to see you again, Onda.
+Dialogue: 0,0:19:33.27,0:19:34.42,Italics,NOZOMI,0,0,0,,Onda?
+Dialogue: 0,0:19:35.06,0:19:38.56,Default,SAWA,0,0,0,,You got so big. You must be \Nabout 170 centimeters, right?
+Dialogue: 0,0:19:38.56,0:19:42.24,Default,SAWA,0,0,0,,Ah, I see that bag. You still play soccer?
+Dialogue: 0,0:19:42.24,0:19:44.68,Default,NAMEK,0,0,0,,Yeah. I'm doing my best at Egami West.
+Dialogue: 0,0:19:45.12,0:19:47.50,Default,NOZOMI,0,0,0,,What? Egami West?
+Dialogue: 0,0:19:47.50,0:19:52.00,Default,SAWA,0,0,0,,Which means you'll be \Nplaying us in the first round?
+Dialogue: 0,0:19:52.71,0:19:55.74,Default,SHIMOMURA,0,0,0,,Tani-senpai is captain of \Nthe prestigious Egami West.
+Dialogue: 0,0:19:55.74,0:19:57.30,Default,SHIMOMURA,0,0,0,,He's our unshakable center-back.
+Dialogue: 0,0:19:57.30,0:19:59.60,Default,NOZOMI,0,0,0,,Captain? And a defender?
+Dialogue: 0,0:19:59.60,0:20:01.74,Default,SHIMOMURA,0,0,0,,I'm his junior, Shimomura.
+Dialogue: 0,0:20:01.74,0:20:02.91,Default,KATO,0,0,0,,I'm Kato.
+Dialogue: 0,0:20:02.91,0:20:03.57,Default,SAWA,0,0,0,,Hello.
+Dialogue: 0,0:20:05.53,0:20:08.83,Default,NAMEK,0,0,0,,Uh, so are you still playing soccer, too, Onda?
+Dialogue: 0,0:20:09.29,0:20:10.79,Italics,NOZOMI,0,0,0,,Onda...
+Dialogue: 0,0:20:10.79,0:20:13.22,Default,SAWA,0,0,0,,Non-chan's still doing the same thing.
+Dialogue: 0,0:20:13.22,0:20:15.74,Default,SAWA,0,0,0,,She's still playing with the guys.
+Dialogue: 0,0:20:16.24,0:20:17.83,Default,SAWA,0,0,0,,She hasn't changed a bit, huh?
+Dialogue: 0,0:20:17.83,0:20:19.88,Default,NAMEK,0,0,0,,She's playing with the boys?
+Dialogue: 0,0:20:19.88,0:20:22.30,Default,NAMEK,0,0,0,,With that build? You're crazy.
+Dialogue: 0,0:20:23.23,0:20:27.01,Default,NOZOMI,0,0,0,,"That build"? Onda?
+Dialogue: 0,0:20:29.87,0:20:31.81,Default,NAMEK,0,0,0,,I guess that's Onda for you.
+Dialogue: 0,0:20:35.81,0:20:37.84,Default,NAMEK,0,0,0,,Huh? What was that for?
+Dialogue: 0,0:20:37.84,0:20:41.15,Default,NOZOMI,0,0,0,,You've grown quite impudent, haven't you?
+Dialogue: 0,0:20:41.15,0:20:44.70,Default,NOZOMI,0,0,0,,You used to be a snot-nosed kid who \Ncouldn't even use the inside of your foot.
+Dialogue: 0,0:20:49.53,0:20:50.80,Default,NAMEK,0,0,0,,Sh-Shut up.
+Dialogue: 0,0:20:50.80,0:20:51.47,Default,NOZOMI,0,0,0,,What was that?!
+Dialogue: 0,0:20:51.47,0:20:55.04,Default,NAMEK,0,0,0,,I can use the inside of my foot just \Nfine now. And the outside, too.
+Dialogue: 0,0:20:55.04,0:20:56.03,Default,NOZOMI,0,0,0,,And your instep?
+Dialogue: 0,0:20:56.03,0:20:56.83,Default,NAMEK,0,0,0,,Yeah, I can.
+Dialogue: 0,0:20:56.83,0:20:57.71,Default,NOZOMI,0,0,0,,Liar!
+Dialogue: 0,0:20:57.71,0:20:59.18,Default,SAWA,0,0,0,,Why are you guys arguing?
+Dialogue: 0,0:20:59.18,0:21:01.97,Default,NAMEK,0,0,0,,I'm better than you now, Onda.
+Dialogue: 0,0:21:01.97,0:21:02.59,Default,NOZOMI,0,0,0,,What?!
+Dialogue: 0,0:21:03.18,0:21:06.46,Default,NAMEK,0,0,0,,I'm not the kid who used \Nto call you "boss" anymore.
+Dialogue: 0,0:21:06.46,0:21:08.59,Default,NAMEK,0,0,0,,I've surpassed your level.
+Dialogue: 0,0:21:12.67,0:21:15.23,Default,NAMEK,0,0,0,,Stop slapping me when I'm talking to you.
+Dialogue: 0,0:21:15.23,0:21:16.47,Default,NAMEK,0,0,0,,Listen to what I'm saying.
+Dialogue: 0,0:21:18.05,0:21:21.21,Default,NAMEK,0,0,0,,You listening, Onda? \NSoccer's a physical sport.
+Dialogue: 0,0:21:21.21,0:21:24.51,Default,NAMEK,0,0,0,,I'm bigger than you. A girl like you \Ndoesn't stand a chance against me.
+Dialogue: 0,0:21:24.51,0:21:26.70,Default,NOZOMI,0,0,0,,You don't know that until we try!
+Dialogue: 0,0:21:28.63,0:21:30.95,Default,NAMEK,0,0,0,,What can you do, then?
+Dialogue: 0,0:21:31.48,0:21:32.08,Default,NOZOMI,0,0,0,,What?
+Dialogue: 0,0:21:39.86,0:21:41.27,Default,NAMEK,0,0,0,,What can you do...
+Dialogue: 0,0:21:42.50,0:21:43.71,Default,NAMEK,0,0,0,,with that body?
+Dialogue: 0,0:21:44.82,0:21:46.72,Default,NAMEK,0,0,0,,Just by being a man,
+Dialogue: 0,0:21:47.27,0:21:49.21,Default,NAMEK,0,0,0,,I've surpassed you.
+Dialogue: 0,0:21:51.95,0:21:53.34,Default,YAMADA,0,0,0,,Namek?
+Dialogue: 0,0:21:53.34,0:21:56.60,Default,YAMADA,0,0,0,,Oh, Namek! I remember \Nhim from the kids' team.
+Dialogue: 0,0:21:56.60,0:21:58.73,Default,YAMADA,0,0,0,,He's the kid who barfed up boiled eggs.
+Dialogue: 0,0:21:59.26,0:22:04.11,Default,TAKEI,0,0,0,,Oh, yeah! Your henchman who \Ntransferred away during fourth grade.
+Dialogue: 0,0:22:04.11,0:22:05.86,Default,TAKEI,0,0,0,,He plays for Egami West?
+Dialogue: 0,0:22:06.08,0:22:10.00,Default,SAWA,0,0,0,,Yeah. I hadn't seen him since fourth \Ngrade either, so I was surprised.
+Dialogue: 0,0:22:10.00,0:22:14.08,Default,SAWA,0,0,0,,He's so big now, and he's their captain.
+Dialogue: 0,0:22:14.08,0:22:16.62,Default,YAMADA,0,0,0,,Huh. What position does he play?
+Dialogue: 0,0:22:17.07,0:22:17.99,Default,SAWA,0,0,0,,Center-back.
+Dialogue: 0,0:22:17.99,0:22:18.87,Default,TAKEI,0,0,0,,Him?!
+Dialogue: 0,0:22:19.45,0:22:23.36,Default,TAKEI,0,0,0,,Didn't he want to play midfield \Nbecause he looked up to Onda?
+Dialogue: 0,0:22:23.36,0:22:26.93,Default,SAWA,0,0,0,,Hey, you're right. Nakkun \Nmust've changed positions.
+Dialogue: 0,0:22:26.93,0:22:29.52,Default,YAMADA,0,0,0,,You were always dragging him \Naround everywhere, Onda.
+Dialogue: 0,0:22:29.52,0:22:32.39,Default,NOZOMI,0,0,0,,I was helping him train.
+Dialogue: 0,0:22:32.76,0:22:35.39,Default,TAKEI,0,0,0,,Either way, you guys used to be close.
+Dialogue: 0,0:22:36.00,0:22:40.45,Default,TAKEI,0,0,0,,Namek followed you around like a puppy.
+Dialogue: 0,0:22:42.70,0:22:44.93,Default,SAWA,0,0,0,,But Nakkun asked Non-chan,
+Dialogue: 0,0:22:45.51,0:22:48.22,Default,SAWA,0,0,0,,"What can you do with that body?"
+Dialogue: 0,0:22:48.22,0:22:50.53,Default,TAKEI,0,0,0,,Those are fighting words.
+Dialogue: 0,0:22:50.94,0:22:55.03,Default,SAWA,0,0,0,,It turned into a verbal sparring match. \NNeither one of them would back down.
+Dialogue: 0,0:22:57.37,0:22:59.29,Flashback,NAMEK,0,0,0,,I've surpassed your level.
+Dialogue: 0,0:22:59.88,0:23:01.29,Flashback,NAMEK,0,0,0,,What can you do, then?
+Dialogue: 0,0:23:03.01,0:23:07.80,Default,NOZOMI,0,0,0,,This might be my only chance \Nto fight back against him.
+Dialogue: 0,0:23:07.80,0:23:08.55,Default,YAMADA,0,0,0,,Huh?
+Dialogue: 0,0:23:10.55,0:23:16.01,Default,NOZOMI,0,0,0,,Bring it on. I'll show him what I can do.
+Dialogue: 0,0:23:16.80,0:23:23.56,Default,NOZOMI,0,0,0,,I'll do whatever it takes to get a kit and \Ncrush Namek during the newbie game.
+Dialogue: 0,0:23:24.58,0:23:26.46,Default,YAMADA,0,0,0,,I told you, you're not gonna play.
+Dialogue: 0,0:23:26.46,0:23:29.24,Default,NOZOMI,0,0,0,,I'm gonna crush his \Narrogant legs with my feet.
+Dialogue: 0,0:23:29.24,0:23:30.32,Default,TAKEI,0,0,0,,That's against the rules.
+Dialogue: 0,0:23:46.67,0:23:51.67,Default,SIGN,0,0,0,,{\fnArial\bord0\shad0\fs10\fay0.39\fax0.2\c&H4D4D32&\pos(210.666,99.333)\frx0\fry0}Faculty Office
+Dialogue: 0,0:23:47.01,0:23:49.66,Default,SAWA,0,0,0,,Non-chan, this is a bad idea.
+Dialogue: 0,0:23:57.56,0:23:59.10,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.26\c&H1D1D1D&\fs15\fscx90\fay-0.193\fax0.2\pos(292.666,111.334)}Saitama Prefecture Middle School Newbie Sports Tournament Soccer Division Roster
+Dialogue: 0,0:23:59.10,0:23:59.31,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.26\c&H1D1D1D&\fs15\fscx90\fay-0.193\fax0.2\move(293.333,112.668,290,94,0,191)}Saitama Prefecture Middle School Newbie Sports Tournament Soccer Division Roster
+Dialogue: 0,0:23:59.31,0:23:59.52,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.26\c&H1D1D1D&\fs15\fscx90\fay-0.193\fax0.2\move(288.666,92.335,276,40.333)}Saitama Prefecture Middle School Newbie Sports Tournament Soccer Division Roster
+Dialogue: 0,0:23:59.52,0:23:59.64,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.26\c&H1D1D1D&\fs15\fscx90\fay-0.193\fax0.2\move(276,38.335,268,-1.333)}Saitama Prefecture Middle School Newbie Sports Tournament Soccer Division Roster
+Dialogue: 0,0:24:18.83,0:24:20.33,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.26\fscx90\fs15\c&H2D5960&\frz2.582\pos(294,120)}Dear Coach
+Dialogue: 0,0:24:18.83,0:24:20.33,Default,SIGN,0,0,0,,{\an1\bord0\fscx85\shad0\blur0.26\fs14\c&H2C4E54&\frz2.582\pos(241.999,194)}Help yourself to these snacks!
+Dialogue: 0,0:24:18.83,0:24:20.33,Default,SIGN,0,0,0,,{\an1\bord0\fscx85\shad0\blur0.26\fs14\c&H2C4E54&\frz2.582\pos(238.667,261.333)}I want a kit
+Dialogue: 0,0:24:18.83,0:24:20.33,Default,SIGN,0,0,0,,{\an1\bord0\fscx85\shad0\blur0.26\fs15\c&H2C4E54&\frz2.582\pos(332.667,260)}From Nozomi
+Dialogue: 0,0:24:20.85,0:24:25.83,Default,TEACHER,0,0,0,,Oh, my. Samejima-sensei, \NI didn't realize you had a sweet tooth.
+Dialogue: 0,0:24:26.08,0:24:29.76,Default,SAMEJIMA,0,0,0,,Oh, I don't. You're welcome to them.
+Dialogue: 0,0:24:29.76,0:24:31.49,Default,TEACHER,0,0,0,,Really?
+Dialogue: 0,0:24:31.49,0:24:34.84,Top,TEACHER,0,0,0,,Oh, but I couldn't. Are you sure?
+Dialogue: 0,0:24:33.31,0:24:34.84,Default,SAWA,0,0,0,,We didn't do enough research.
+Dialogue: 0,0:24:35.18,0:24:39.60,Default,NOZOMI,0,0,0,,That's it! I need to bribe him with \Nsomething he's more likely to like.
+Dialogue: 0,0:24:48.98,0:24:50.98,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.26\fs14\c&HA6AAAC&\frz1.204\pos(338,174.667)}Samejima
+Dialogue: 0,0:24:48.98,0:24:50.98,Default,TEXT,0,0,0,,{\bord0\shad0\blur0.26\fs18\c&HA6AAAC&\pos(260,223.334)\frz356.5}From Mbappé
+Dialogue: 0,0:24:51.24,0:24:53.24,Default,SAMEJIMA,0,0,0,,Mbappé can't write in katakana!
+Dialogue: 0,0:24:53.50,0:24:54.53,Default,NOZOMI,0,0,0,,Crap!
+Dialogue: 0,0:24:53.50,0:24:55.74,Top,NOZOMI,0,0,0,,What the heck are they doing?
+Dialogue: 0,0:24:54.53,0:24:55.74,Default,SAWA,0,0,0,,Rookie mistake!
+Dialogue: 0,0:25:07.01,0:25:10.45,Default,PRINCIPAL,0,0,0,,What's all this, Samejima-sensei?
+Dialogue: 0,0:25:10.45,0:25:13.39,Default,SAMEJIMA,0,0,0,,It's not what it looks like.
+Dialogue: 0,0:25:13.39,0:25:14.42,Default,SAMEJIMA,0,0,0,,Uh, I...
+Dialogue: 0,0:25:14.42,0:25:16.68,Default,PRINCIPAL,0,0,0,,Can I borrow these when you're done with them?
+Dialogue: 0,0:25:16.68,0:25:19.17,Top,PRINCIPAL,0,0,0,,My daughter is a huge fan!
+Dialogue: 0,0:25:19.17,0:25:20.73,Top,PRINCIPAL,0,0,0,,Who's your favorite?
+Dialogue: 0,0:25:19.18,0:25:23.68,Default,NOZOMI,0,0,0,,This wasn't the outcome I was going for,\Nbut I hope you get along with the principal.
+Dialogue: 0,0:25:20.73,0:25:23.68,Top,PRINCIPAL,0,0,0,,I like Mina, but my daughter prefers Yuna.
+Dialogue: 0,0:25:23.91,0:25:25.00,Default,SAMEJIMA,0,0,0,,Onda!
+Dialogue: 0,0:25:25.00,0:25:26.68,Default,NOZOMI,0,0,0,,Run for it!
+Dialogue: 0,0:25:27.33,0:25:29.39,Default,YAMADA,0,0,0,,What are they doing?
+Dialogue: 0,0:25:29.39,0:25:30.82,Default,TAKEI,0,0,0,,Who knows?
+Dialogue: 0,0:25:30.82,0:25:33.07,Default,SIGN,0,0,0,,{\bord1\shad0\blur0.26\fs18\fscx80\frz0.227\c&H3A5875&\3c&H1F1D22&\pos(323.334,144)\frx2\fry354}Egami West Private {\3c&H32292D&}Middle {\3c&H3D342A&}School
+Dialogue: 0,0:25:33.07,0:25:35.57,Default,RIGHT SIGN,0,0,0,,{\blur0.4\yshad2\xshad-3\an7\fay0.21\fax-0.01\fscx80\4a&H80&\3a&H60&\bord0.2\fscy60\p1\c&HB3D7DE&\3c&H485851&\4c&H485851&\pos(158.667,20.667)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 0,0:25:33.07,0:25:35.57,Default,RIGHT SIGN,0,0,0,,{\blur0.4\yshad2\xshad-3\an7\fay0.23\fax-0.01\fscx78\4a&H80&\3a&H60&\bord0.2\fscy56\p1\c&HCAEAEE&\3c&H485851&\4c&H485851&\pos(436,70.667)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 0,0:25:33.07,0:25:35.57,Default,RIGHT SIGN,0,0,0,,{\blur0.4\yshad2\xshad-3\an7\fay0.215\fax-0.01\fscx77\4a&H80&\3a&H60&\bord0.2\fscy55.5\p1\c&HE0F9FB&\3c&H485851&\4c&H7B8582&\pos(525.334,86.667)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 0,0:25:33.07,0:25:35.57,Default,SIGN RIGHT,0,0,0,,{\an8\fs11\fscx80\fscy90\fay0.139\fax-0.01\bord0\shad0\c&H5E76AD&\pos(198,26.666)}Congratulations \N{\c&H62807D&}on Advancing to \Nthe Prefectural\NTournament\N{\fs16\c&H999A8F&}Soccer Team
+Dialogue: 0,0:25:33.07,0:25:35.57,Default,SIGN CENTER,0,0,0,,{\an8\fs10.5\fscx80\fscy90\fay0.145\fax-0.01\bord0\shad0\c&H5E76AD&\pos(474.666,74.667)}Congratulations \N{\c&H62807D&}on Advancing \Nto the Kanto \NTournament\N {\fs15.5\c&H999A8F&}Soccer Team
+Dialogue: 0,0:25:33.07,0:25:35.57,Default,SIGN LEFT,0,0,0,,{\an8\fs10.2\fscx80\fscy90\fay0.148\fax-0.01\bord0\shad0\c&H5E76AD&\pos(564,90.667)}Congratulations \N{\c&H62807D&}on Advancing to \Nthe National \NTournament \N{\fs15.2\c&H999A8F&}Tennis Team
+Dialogue: 0,0:25:35.57,0:25:38.07,Default,SIGN WHITE,0,0,0,,{\fnTimes New Roman\fs12\bord3.5\blur0.35\fay0.07\shad0\c&H43616C&\3c&HB7D6DF&\pos(529.333,164)}Indomitable
+Dialogue: 0,0:25:35.57,0:25:38.07,Default,SIGN RED,0,0,0,,{\shad0\blur0.35\bord1.2\fnTimes New Roman\fs16\3c&H7E9FB0&\c&H1C4C8A&\frz358.2\pos(166,135.333)}Ever-{\c&H012529&}Victorious
+Dialogue: 0,0:25:41.68,0:25:45.33,Default,TERADA,0,0,0,,Tani, you're the captain, aren't you?
+Dialogue: 0,0:25:45.33,0:25:46.00,Default,NAMEK,0,0,0,,Yes, sir.
+Dialogue: 0,0:25:46.64,0:25:48.00,Default,TERADA,0,0,0,,You've been slacking, haven't you?
+Dialogue: 0,0:25:48.00,0:25:49.08,Default,NAMEK,0,0,0,,No, sir.
+Dialogue: 0,0:25:49.08,0:25:51.34,Default,SIGN RED,0,0,0,,{\shad0\blur0.35\bord1.2\fax-0.38\fnTimes New Roman\an9\fs36\3c&H7E9FB0&\c&H165189&\pos(402,-15.333)\frz24.48}Ever-{\c&H193954&}Victorious
+Dialogue: 0,0:25:49.49,0:25:51.34,Default,TERADA,0,0,0,,Finish up with ten laps around the field.
+Dialogue: 0,0:25:51.57,0:25:52.19,Default,NAMEK,0,0,0,,Huh?
+Dialogue: 0,0:25:52.90,0:25:55.63,Default,TERADA,0,0,0,,What? Do you want to run even more?
+Dialogue: 0,0:25:55.63,0:25:56.68,Default,NAMEK,0,0,0,,No, sir.
+Dialogue: 0,0:25:56.68,0:25:59.34,Default,NAMEK,0,0,0,,Come on, guys! We're finishing\N with ten laps around the field!
+Dialogue: 0,0:25:59.34,0:26:00.63,Default,NAMEK,0,0,0,,Let's run!
+Dialogue: 0,0:26:00.63,0:26:01.52,Default,ALL,0,0,0,,Yes, sir!
+Dialogue: 0,0:26:11.15,0:26:14.16,Default,SHIMOMURA,0,0,0,,Coach Terada is a real hard-ass.
+Dialogue: 0,0:26:14.61,0:26:16.73,Default,SHIMOMURA,0,0,0,,Don't you think he pushes us too hard?
+Dialogue: 0,0:26:16.73,0:26:20.57,Default,NAMEK,0,0,0,,Thanks to him, we've gotten stronger.\NWe just have to keep up.
+Dialogue: 0,0:26:22.83,0:26:27.67,Default,KATO,0,0,0,,By the way, Senpai, those girls from Fujiichi\N we ran into the other day were cute.
+Dialogue: 0,0:26:27.67,0:26:28.96,Default,SHIMOMURA,0,0,0,,You said it.
+Dialogue: 0,0:26:28.96,0:26:31.96,Default,SHIMOMURA,0,0,0,,Don't you think you went \Na bit overboard, though?
+Dialogue: 0,0:26:31.96,0:26:33.98,Default,SHIMOMURA,0,0,0,,You were a little harsh.
+Dialogue: 0,0:26:35.31,0:26:40.45,Default,NAMEK,0,0,0,,You think so? You have to \Nbe tough with insolent girls.
+Dialogue: 0,0:26:40.45,0:26:42.03,Default,KATO,0,0,0,,Of course, Senpai!
+Dialogue: 0,0:26:42.03,0:26:43.60,Default,NAMEK,0,0,0,,You're a real man!
+Dialogue: 0,0:26:56.89,0:26:59.10,Default,KATO,0,0,0,,Senpai, what is it?
+Dialogue: 0,0:26:59.97,0:27:02.14,Default,NAMEK,0,0,0,,Oh... nothing.
+Dialogue: 0,0:28:06.52,0:28:08.98,Flashback,BULLY 1,0,0,0,,Quit crying, transfer student.
+Dialogue: 0,0:28:08.98,0:28:10.10,Flashback,BULLY 2,0,0,0,,Come on, do it.
+Dialogue: 0,0:28:10.10,0:28:11.40,Flashback,BULLY 1,0,0,0,,Hurry up and do it.
+Dialogue: 0,0:28:11.40,0:28:12.94,Flashback,BULLY 2,0,0,0,,Imitate a dump truck.
+Dialogue: 0,0:28:14.33,0:28:16.39,Flashback,BULLY 1,0,0,0,,If it's not a good impression, \Nwe'll punch you.
+Dialogue: 0,0:28:22.48,0:28:23.34,Flashback,BULLY 1,0,0,0,,Who's doing that?!
+Dialogue: 0,0:28:24.92,0:28:26.41,Flashback,BULLY 2,0,0,0,,Damn it!
+Dialogue: 0,0:28:26.41,0:28:27.12,Flashback,BULLY 2,0,0,0,,Ow!
+Dialogue: 0,0:28:35.38,0:28:36.79,Flashback,BULLY 3,0,0,0,,Run!
+Dialogue: 0,0:28:36.79,0:28:38.04,Flashback,BULLY 1,0,0,0,,Mommy!
+Dialogue: 0,0:28:38.67,0:28:42.08,Flashback,NOZOMI,0,0,0,,I keep the peace at this temple.
+Dialogue: 0,0:28:46.07,0:28:50.81,Flashback,NOZOMI,0,0,0,,Don't let them bully you. \NYou should've hit them.
+Dialogue: 0,0:29:01.48,0:29:03.57,Flashback,NOZOMI,0,0,0,,I'm about to meet up with my friends.
+Dialogue: 0,0:29:04.39,0:29:06.97,Flashback,NOZOMI,0,0,0,,You can't be busy if you've \Ngot time to be bullied, right?
+Dialogue: 0,0:29:12.04,0:29:14.79,Flashback,NOZOMI,0,0,0,,Come play soccer with us.
+Dialogue: 0,0:29:24.75,0:29:27.05,Flashback,NOZOMI,0,0,0,,Go on. Kick it as hard as you can.
+Dialogue: 0,0:29:28.05,0:29:28.84,Flashback,NAMEK,0,0,0,,Okay.
+Dialogue: 0,0:29:45.81,0:29:48.61,Flashback,NOZOMI,0,0,0,,How'd the ball fly in the opposite direction?!
+Dialogue: 0,0:29:48.61,0:29:51.03,Flashback,NAMEK,0,0,0,,I-I'm sorry!
+Dialogue: 0,0:29:56.50,0:29:59.00,Default,SIGN,0,0,0,,{\bord0\shad0\fs9\blur0.26\c&H7E909D&\pos(282.667,171.333)}Yasuaki Ta{\c&H607086&}ni
+Dialogue: 0,0:30:11.65,0:30:14.84,Flashback,NAMEK,0,0,0,,Boss... Let's go home already.
+Dialogue: 0,0:30:14.84,0:30:15.98,Flashback,NOZOMI,0,0,0,,Just a little longer.
+Dialogue: 0,0:30:17.89,0:30:20.81,Flashback,NOZOMI,0,0,0,,When I'm kicking dead balls, \NI'm the best in the universe.
+Dialogue: 0,0:30:22.83,0:30:26.07,Flashback,NAMEK,0,0,0,,Boss, why do you practice so much?
+Dialogue: 0,0:30:27.80,0:30:29.97,Flashback,NOZOMI,0,0,0,,Because I don't want to lose.
+Dialogue: 0,0:30:31.29,0:30:34.74,Flashback,NAMEK,0,0,0,,Boss, why did you start playing soccer?
+Dialogue: 0,0:30:37.71,0:30:41.64,Flashback,NOZOMI,0,0,0,,I'm pretty sure it was some silly reason.
+Dialogue: 0,0:30:41.64,0:30:42.46,Flashback,NOZOMI,0,0,0,,What about you?
+Dialogue: 0,0:30:42.97,0:30:48.82,Flashback,NAMEK,0,0,0,,Huh? I-I started playing because \Nyou invited me to play with you!
+Dialogue: 0,0:30:48.82,0:30:50.80,Flashback,NOZOMI,0,0,0,,Oh? Is that right?
+Dialogue: 0,0:30:52.13,0:30:53.35,Flashback,NAMEK,0,0,0,,You don't remember?
+Dialogue: 0,0:30:54.27,0:30:58.36,Flashback,NOZOMI,0,0,0,,More importantly, why \Ndon't you try kicking a few?
+Dialogue: 0,0:30:58.36,0:31:01.02,Flashback,NOZOMI,0,0,0,,I'll see if you've improved.
+Dialogue: 0,0:31:02.35,0:31:04.92,Flashback,NOZOMI,0,0,0,,Look at the goal to memorize its position.
+Dialogue: 0,0:31:04.92,0:31:06.86,Flashback,NOZOMI,0,0,0,,Then keep your eyes on the ball and kick it.
+Dialogue: 0,0:31:06.86,0:31:07.36,Flashback,NAMEK,0,0,0,,Okay.
+Dialogue: 0,0:31:10.06,0:31:12.15,Flashback,NAMEK,0,0,0,,Eyes on the ball...
+Dialogue: 0,0:31:16.90,0:31:17.85,Flashback,NOZOMI,0,0,0,,Again?!
+Dialogue: 0,0:31:21.76,0:31:24.01,Flashback,NOZOMI,0,0,0,,You're so clumsy.
+Dialogue: 0,0:31:25.36,0:31:30.04,Flashback,NOZOMI,0,0,0,,But you're serious and\N surprisingly stubborn.
+Dialogue: 0,0:31:30.04,0:31:32.51,Flashback,NOZOMI,0,0,0,,You might actually make \Na pretty good defender.
+Dialogue: 0,0:31:33.87,0:31:35.73,Flashback,NAMEK,0,0,0,,No way am I doing that!
+Dialogue: 0,0:31:39.50,0:31:44.17,Flashback,NAMEK,0,0,0,,I want... to be like you, boss.
+Dialogue: 0,0:31:53.36,0:31:55.51,Default,NAMEK,0,0,0,,I'm an idiot!
+Dialogue: 0,0:31:55.51,0:31:58.14,Default,MOM,0,0,0,,Yasuaki, hurry up and take a bath.
+Dialogue: 0,0:32:00.50,0:32:02.50,Default,SIGN TOP,0,0,0,,{\bord1\fsp2\yshad2\xshad0\blur0.26\pos(253.333,78.667)\3c&H374983&\4c&H2D3B5F&\c&H7671C3&}No{\3c&H766B53&\c&HC3C59E&\4c&H626453&}zo{\c&H76BE83&\3c&H629357&\4c&H425943&}mi
+Dialogue: 0,0:32:00.50,0:32:02.50,Default,SIGN RIGHT,0,0,0,,{\bord0\shad0\b0\blur0.26\fs17\c&H53514F&\frz4.356\pos(482,222)}Enter and {\fs18\c&HC24E96&\u1}Die
+Dialogue: 0,0:32:00.50,0:32:02.50,Default,SIGN CENTER,0,0,0,,{\bord0\shad0\b0\blur0.26\fs17\c&H4A4945&\frz4.356\pos(315.333,175.333)}Do Not {\b1\c&H482FBB&}Enter!
+Dialogue: 0,0:32:00.50,0:32:02.50,Default,SIGN LEFT,0,0,0,,{\bord0\shad0\b0\blur0.26\fs15\c&H5B5856&\pos(150.667,233.333)\frz15.82}1 Million Yen Fine!!
+Dialogue: 0,0:32:08.47,0:32:10.83,Default,JUNPEI,0,0,0,,What is she doing?
+Dialogue: 0,0:32:21.85,0:32:23.85,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.24\an1\fay-0.31\fax0.4\fs11\fscx90\c&H706C5E&\pos(251.334,195.334)}Unregistered Sender
+Dialogue: 0,0:32:28.23,0:32:30.73,Default,SIGN,0,0,0,,{\bord0\shad0\blur0.25\fscx80\fay-0.2\fax0.288\fs10\c&H7C7B81&\pos(222,120.666)}(No Subject)
+Dialogue: 0,0:32:30.73,0:32:34.88,Default,NOZOMI,0,0,0,,"If you don't want this image \Nspread all over the place..."
+Dialogue: 0,0:32:34.88,0:32:36.24,Default,SAMEJIMA,0,0,0,,Hey, Onda!
+Dialogue: 0,0:32:36.51,0:32:38.66,Default,SAMEJIMA,0,0,0,,It's obviously an edited image!
+Dialogue: 0,0:32:43.42,0:32:46.21,Default,SAWA,0,0,0,,I don't think these kinds of \Nstrategies are going to work.
+Dialogue: 0,0:32:47.19,0:32:50.65,Default,NOZOMI,0,0,0,,Sacchan, sorry for making \Nyou do this with me.
+Dialogue: 0,0:32:50.65,0:32:52.32,Default,SAWA,0,0,0,,I don't mind.
+Dialogue: 0,0:32:53.29,0:32:55.16,Default,NOZOMI,0,0,0,,Next, I'll try brainwashing him!
+Dialogue: 0,0:32:55.16,0:32:56.37,Default,SAWA,0,0,0,,I don't think that'll work.
+Dialogue: 0,0:32:57.17,0:33:00.79,Default,NOZOMI,0,0,0,,You're right. I'm out of options.
+Dialogue: 0,0:33:03.49,0:33:08.27,Default,SAWA,0,0,0,,Hey, Non-chan. More importantly, aren't \Nyou curious to see how Nakkun plays?
+Dialogue: 0,0:33:10.18,0:33:14.63,Default,TERADA,0,0,0,,Defense! Get him! Harder!
+Dialogue: 0,0:33:15.09,0:33:18.53,Default,TERADA,0,0,0,,Offense! Go get the ball!
+Dialogue: 0,0:33:18.87,0:33:20.82,Default,NOZOMI,0,0,0,,I'll scout out our opponents
+Dialogue: 0,0:33:20.82,0:33:25.29,Default,NOZOMI,0,0,0,,and offer to exchange the info\Nfor a kit for the newbie game.
+Dialogue: 0,0:33:25.29,0:33:27.55,Default,SAWA,0,0,0,,You have such impure motives.
+Dialogue: 0,0:33:28.17,0:33:29.54,Default,TERADA,0,0,0,,Harder!
+Dialogue: 0,0:33:29.54,0:33:31.31,Default,TERADA,0,0,0,,That's it! Next!
+Dialogue: 0,0:33:32.26,0:33:34.72,Default,SAWA,0,0,0,,Nakkun's a great defender.
+Dialogue: 0,0:33:36.43,0:33:37.34,Default,SAEKI,0,0,0,,Over here!
+Dialogue: 0,0:33:37.34,0:33:38.55,Default,SAEKI,0,0,0,,Again, from the wing!
+Dialogue: 0,0:33:38.55,0:33:40.50,Default,WATANABE,0,0,0,,Send the ball back and regroup!
+Dialogue: 0,0:33:40.99,0:33:42.14,Default,SUZUKI,0,0,0,,Downfield!
+Dialogue: 0,0:33:42.14,0:33:43.67,Default,TERADA,0,0,0,,Don't let them beat you there!
+Dialogue: 0,0:33:43.67,0:33:45.16,Default,NAMEK,0,0,0,,Don't forget to communicate!
+Dialogue: 0,0:33:45.57,0:33:47.06,Default,NAMEK,0,0,0,,Kato, you gotta switch faster.
+Dialogue: 0,0:33:47.44,0:33:48.73,Default,NAMEK,0,0,0,,Morita, look both ways.
+Dialogue: 0,0:33:48.73,0:33:50.81,Default,NAMEK,0,0,0,,Think before you move.
+Dialogue: 0,0:33:52.77,0:33:54.70,Default,TERADA,0,0,0,,Don't stop! Keep running!
+Dialogue: 0,0:33:56.06,0:33:58.99,Default,TERADA,0,0,0,,Come on! I can't hear you!
+Dialogue: 0,0:34:21.55,0:34:24.56,Default,TERADA,0,0,0,,Tani, get on him faster!
+Dialogue: 0,0:34:24.56,0:34:25.29,Default,NAMEK,0,0,0,,Yes, sir.
+Dialogue: 0,0:34:25.29,0:34:28.71,Default,NOZOMI,0,0,0,,Sacchan, let's go.
+Dialogue: 0,0:34:28.71,0:34:29.38,Default,SAWA,0,0,0,,Huh?
+Dialogue: 0,0:34:34.07,0:34:35.23,Default,SAWA,0,0,0,,What's gotten into you, Non-chan?
+Dialogue: 0,0:34:43.49,0:34:48.00,Default,NOZOMI,0,0,0,,Sacchan... I want to play in a game.
+Dialogue: 0,0:34:48.29,0:34:51.75,Default,NOZOMI,0,0,0,,To do that, I have to practice more.
+Dialogue: 0,0:34:54.41,0:34:57.76,Default,SAWA,0,0,0,,Okay! I'll provide you \Nwith even more support!
+Dialogue: 0,0:35:01.76,0:35:02.26,Default,NOZOMI,0,0,0,,Huh?
+Dialogue: 0,0:35:02.26,0:35:02.76,Default,SAWA,0,0,0,,Let's go.
+Dialogue: 0,0:35:04.18,0:35:06.41,Default,NOZOMI,0,0,0,,Huh? Wait, Sacchan...
+Dialogue: 0,0:35:43.61,0:35:44.78,Default,,0,0,0,,{\fs15\b0\shad0\pos(402,120)\c&H222424&\3c&HFAFAFA&\frz336.4}Special Strength-Boosting \NDrink Recipe for Non-chan{\fnArial}♪
+Dialogue: 0,0:36:25.80,0:36:28.81,Default,SIGN,0,0,0,,{\blur0.26\bord1\1a&HFF&\shad0\fscx60\fscy60\p1\3c&H3F3832&\c&H52524D&\pos(242.667,148)}m 0 0 b 0 0 0 0 0 0 b 2 3 3 5 5 8 b 5 8 6 9 6 9 b 6 8 7 8 7 7 b 8 7 8 7 9 7 b 9 8 9 10 9 11 b 10 12 10 12 11 13 b 12 13 12 14 13 14 b 14 14 16 13 17 13 b 19 12 22 12 24 11 b 22 13 19 15 17 17 b 17 19 16 21 16 23 b 17 23 17 24 18 24 b 19 24 20 24 21 24 b 20 26 19 28 18 30 b 17 31 17 33 16 35 b 16 36 17 36 17 37 b 17 37 18 38 19 38 b 19 39 18 41 18 42 b 18 43 19 45 20 46 b 19 46 18 45 17 45 b 16 44 16 44 15 43 b 13 43 10 44 8 44 b 6 45 3 47 1 48 b 0 47 -1 45 -1 44 b -2 43 -4 43 -5 42 b -6 43 -7 43 -8 44 b -9 45 -10 45 -10 46 b -10 45 -11 45 -11 44 b -10 42 -9 39 -8 37 b -8 36 -8 35 -8 34 b -8 33 -8 31 -8 30 b -9 29 -10 27 -11 26 b -11 26 -10 25 -9 25 b -9 25 -8 24 -8 24 b -8 23 -7 21 -7 20 b -8 19 -9 17 -9 16 b -10 14 -11 13 -11 11 b -10 11 -9 12 -8 12 b -7 13 -6 13 -5 14 b -4 13 -2 13 -1 12 b -1 11 0 10 0 9 b 0 7 0 4 0 2
+Dialogue: 0,0:36:25.80,0:36:28.81,Default,SIGN,0,0,0,,{\blur0.26\bord0\shad0\fscx80\fs24\c&H302642&\frz6.189\pos(323.333,138.667)}7\h\h{\c&H3E302E&\fs15}More Days {\c&H342826&}Until the {\c&H302120&}Newbie Game
+Dialogue: 0,0:36:32.93,0:36:34.06,Default,PLAYER A,0,0,0,,Nice shot!
+Dialogue: 0,0:36:36.70,0:36:38.48,Top,PLAYER B,0,0,0,,Watch your trajectory!
+Dialogue: 0,0:36:37.15,0:36:39.23,Default,TAKEI,0,0,0,,Onda's fired up.
+Dialogue: 0,0:36:38.48,0:36:39.23,Top,PLAYER C,0,0,0,,Nice shot!
+Dialogue: 0,0:36:39.23,0:36:40.54,Top,TAMOTSU,0,0,0,,Again!
+Dialogue: 0,0:36:42.35,0:36:44.36,Default,SAMEJIMA,0,0,0,,That's enough shooting practice.
+Dialogue: 0,0:36:44.36,0:36:45.86,Default,SAMEJIMA,0,0,0,,Let's play a practice game.
+Dialogue: 0,0:36:48.50,0:36:50.51,Default,SAMEJIMA,0,0,0,,Regulars are: Yamada.
+Dialogue: 0,0:36:50.51,0:36:51.07,Default,YAMADA,0,0,0,,Yes, sir.
+Dialogue: 0,0:36:53.20,0:36:54.05,Default,SAMEJIMA,0,0,0,,Takei.
+Dialogue: 0,0:36:54.05,0:36:54.87,Default,TAKEI,0,0,0,,Yes, sir.
+Dialogue: 0,0:36:56.17,0:36:56.72,Default,SAMEJIMA,0,0,0,,Tadano.
+Dialogue: 0,0:36:56.72,0:36:57.36,Default,TADANO,0,0,0,,Yes, sir.
+Dialogue: 0,0:36:59.45,0:37:02.83,Default,SAMEJIMA,0,0,0,,As usual, you're the sub \Nteam's attacking midfielder.
+Dialogue: 0,0:37:03.24,0:37:04.03,Default,SAMEJIMA,0,0,0,,Tadano.
+Dialogue: 0,0:37:04.03,0:37:05.18,Default,TADANO,0,0,0,,Uh, yes, sir.
+Dialogue: 0,0:37:07.23,0:37:07.84,Default,SAWA,0,0,0,,Here.
+Dialogue: 0,0:37:07.84,0:37:08.88,Default,NOZOMI,0,0,0,,Thanks.
+Dialogue: 0,0:37:10.10,0:37:12.67,Default,SAWA,0,0,0,,Let's beat the regulars \Nand take one of their spots.
+Dialogue: 0,0:37:14.48,0:37:16.91,Default,NOZOMI,0,0,0,,I'll be back, Sacchan.
+Dialogue: 0,0:37:18.10,0:37:19.90,Default,SAWA,0,0,0,,Non-chan, good luck.
+Dialogue: 0,0:37:21.28,0:37:21.90,Default,NOZOMI,0,0,0,,You listening?
+Dialogue: 0,0:37:22.36,0:37:25.28,Default,NOZOMI,0,0,0,,They'll pass the ball around \Nlike they do in practice.
+Dialogue: 0,0:37:25.63,0:37:29.03,Default,NOZOMI,0,0,0,,Instead of diving in carelessly, \Nwe'll stop them going forward or back.
+Dialogue: 0,0:37:29.30,0:37:31.29,Default,NOZOMI,0,0,0,,We'll intercept their sideways passes.
+Dialogue: 0,0:37:31.53,0:37:35.41,Default,NOZOMI,0,0,0,,If we can get the tide to turn \Nin our favor, this game is ours.
+Dialogue: 0,0:37:35.77,0:37:36.71,Default,YABE,0,0,0,,What about offense?
+Dialogue: 0,0:37:37.76,0:37:39.17,Default,NOZOMI,0,0,0,,We'll counterattack.
+Dialogue: 0,0:37:39.17,0:37:42.58,Default,NOZOMI,0,0,0,,In any case, if we intercept \Nthe ball, pass it to me.
+Dialogue: 0,0:37:42.58,0:37:46.56,Default,NOZOMI,0,0,0,,Get pumped up. We'll beat the regulars here...
+Dialogue: 0,0:37:47.18,0:37:48.80,Default,NOZOMI,0,0,0,,and force a regime change.
+Dialogue: 0,0:37:49.73,0:37:51.19,Default,NOZOMI,0,0,0,,This is a revolution!
+Dialogue: 0,0:37:51.19,0:37:53.06,Default,ALL,0,0,0,,Yeah!
+Dialogue: 0,0:37:54.21,0:37:56.72,Default,SAMEJIMA,0,0,0,,She's quite the agitator.
+Dialogue: 0,0:37:56.72,0:37:57.81,Default,SAWA,0,0,0,,You can do it.
+Dialogue: 0,0:37:58.99,0:37:59.84,Default,NOZOMI,0,0,0,,Tamotsu.
+Dialogue: 0,0:37:59.84,0:38:00.56,Default,TOMATSU,0,0,0,,Yes?
+Dialogue: 0,0:38:00.56,0:38:03.82,Default,NOZOMI,0,0,0,,Don't take your eyes off of me.
+Dialogue: 0,0:38:07.09,0:38:07.87,Default,IWASA,0,0,0,,Get them!
+Dialogue: 0,0:38:07.87,0:38:08.60,Default,TOJO,0,0,0,,Follow up quickly!
+Dialogue: 0,0:38:08.60,0:38:10.03,Default,ENDO,0,0,0,,Don't let them get in front of the goal!
+Dialogue: 0,0:38:10.86,0:38:12.76,Default,DOBASHI,0,0,0,,Surround them! Don't let them move up!
+Dialogue: 0,0:38:13.73,0:38:15.04,Default,SAMEJIMA,0,0,0,,He killed his speed.
+Dialogue: 0,0:38:15.98,0:38:16.79,Default,JUNPEI,0,0,0,,Take-chan!
+Dialogue: 0,0:38:17.83,0:38:19.07,Default,NOZOMI,0,0,0,,Nice interception.
+Dialogue: 0,0:38:19.07,0:38:23.41,Default,SAMEJIMA,0,0,0,,Onda must've used that huddle to get \Nthe defense all on the same page.
+Dialogue: 0,0:38:23.41,0:38:24.21,Default,SAWA,0,0,0,,Yes, sir.
+Dialogue: 0,0:38:24.21,0:38:26.09,Default,YAMADA,0,0,0,,Don't let Onda look down the field!
+Dialogue: 0,0:38:26.37,0:38:27.63,Default,TADANO,0,0,0,,Stop her!
+Dialogue: 0,0:38:29.35,0:38:31.89,Default,TAKEI,0,0,0,,She might pass it! Watch your marks!
+Dialogue: 0,0:38:32.14,0:38:33.10,Default,SAWATARI,0,0,0,,You're going nowhere!
+Dialogue: 0,0:38:34.73,0:38:36.25,Default,JUNPEI,0,0,0,,Our defense is weak!
+Dialogue: 0,0:38:36.25,0:38:36.89,Default,YABE,0,0,0,,Onda!
+Dialogue: 0,0:38:36.89,0:38:38.28,Top,HAYASHI,0,0,0,,Someone get up there!
+Dialogue: 0,0:38:37.75,0:38:38.52,Default,YABE,0,0,0,,Pass the ball!
+Dialogue: 0,0:38:38.52,0:38:39.94,Top,HAYASHI,0,0,0,,She's dribbling toward the goal!
+Dialogue: 0,0:38:38.85,0:38:40.54,Italics,NOZOMI,0,0,0,,There are defenders on the right.
+Dialogue: 0,0:38:40.54,0:38:41.39,Default,TAMOTSU,0,0,0,,I'm open!
+Dialogue: 0,0:38:41.39,0:38:42.40,Default,TAMOTSU,0,0,0,,Over here!
+Dialogue: 0,0:38:42.88,0:38:43.97,Default,IWASA,0,0,0,,Follow Onda!
+Dialogue: 0,0:38:43.97,0:38:45.40,Default,DOBASHI,0,0,0,,Tamotsu is open!
+Dialogue: 0,0:38:45.40,0:38:45.90,Italics,NOZOMI,0,0,0,,Yes!
+Dialogue: 0,0:38:46.33,0:38:47.19,Default,SAMEJIMA,0,0,0,,She's doing it herself?
+Dialogue: 0,0:38:49.55,0:38:51.70,Default,MIURA,0,0,0,,Don't force it, Onda!
+Dialogue: 0,0:38:52.24,0:38:53.81,Default,SAWA,0,0,0,,Go, Non-chan!
+Dialogue: 0,0:38:53.81,0:38:55.08,Default,TAMOTSU,0,0,0,,Hurry up and pass! I'm open!
+Dialogue: 0,0:39:11.39,0:39:13.23,Default,SAWA,0,0,0,,Non-chan, kick it!
+Dialogue: 0,0:39:23.54,0:39:24.48,Default,SAWA,0,0,0,,Yes!
+Dialogue: 0,0:39:24.71,0:39:26.11,Default,KITAZAWA,0,0,0,,All right!
+Dialogue: 0,0:39:25.15,0:39:26.11,Default,IWASA,0,0,0,,She forced it!
+Dialogue: 0,0:39:26.40,0:39:28.51,Default,ICHIKAWA,0,0,0,,Tamotsu, you were excellent bait.
+Dialogue: 0,0:39:28.51,0:39:30.93,Default,TAKEI,0,0,0,,Onda's got great game sense.
+Dialogue: 0,0:39:30.93,0:39:31.62,Default,MOTOMURA,0,0,0,,Nice shot.
+Dialogue: 0,0:39:31.62,0:39:33.38,Default,KUMADA,0,0,0,,One she gets the ball, she can't be stopped.
+Dialogue: 0,0:39:32.58,0:39:33.99,Default,DOBASHI,0,0,0,,Nice, Onda.
+Dialogue: 0,0:39:34.29,0:39:36.08,Default,SAWA,0,0,0,,That was amazing, Non-chan!
+Dialogue: 0,0:39:38.46,0:39:39.51,Default,NOTO,0,0,0,,It's so hot.
+Dialogue: 0,0:39:39.51,0:39:41.12,Default,SAMEJIMA,0,0,0,,Make sure you stay hydrated.
+Dialogue: 0,0:39:47.31,0:39:48.21,Default,SAMEJIMA,0,0,0,,Yamada.
+Dialogue: 0,0:39:48.21,0:39:49.05,Default,YAMADA,0,0,0,,Yes, sir.
+Dialogue: 0,0:39:49.73,0:39:51.91,Default,SAMEJIMA,0,0,0,,You were holding back, weren't you?
+Dialogue: 0,0:39:51.91,0:39:52.56,Default,YAMADA,0,0,0,,Huh?
+Dialogue: 0,0:39:54.00,0:39:55.64,Default,YAMADA,0,0,0,,Of course not.
+Dialogue: 0,0:39:56.27,0:39:59.39,Default,SAMEJIMA,0,0,0,,If this had been an official game,\Nyou would've gotten half a step closer.
+Dialogue: 0,0:40:05.98,0:40:07.95,Default,NOZOMI,0,0,0,,It's working.
+Dialogue: 0,0:40:07.95,0:40:11.05,Default,SAWA,0,0,0,,That goal you scored against \Nthe regulars was impressive.
+Dialogue: 0,0:40:11.05,0:40:14.20,Default,NOZOMI,0,0,0,,Coach will have to put me on the roster now.
+Dialogue: 0,0:40:14.20,0:40:15.39,Default,SAWA,0,0,0,,I hope he does.
+Dialogue: 0,0:40:20.00,0:40:22.40,Default,NOZOMI,0,0,0,,You don't need to do that.
+Dialogue: 0,0:40:28.68,0:40:31.42,Default,SAWA,0,0,0,,I hope Non-chan gets to \Nplay in the newbie game.
+Dialogue: 0,0:40:34.14,0:40:36.72,Default,NOZOMI,0,0,0,,Come on. Let's go.
+Dialogue: 0,0:40:53.07,0:40:55.34,Default,,0,0,0,,{\an8\bord0\shad0\fs14\blur0.25\pos(458,79.333)\c&H512A34&\t(1029,1029,\c&H593B1C&)}Pedestrians
+Dialogue: 0,0:40:53.07,0:40:55.34,Default,,0,0,0,,{\an8\bord0\shad0\fs14\blur0.25\c&H512A34&\t(1029,1029,\c&H633D0D&)\pos(458,185.334)}and Bicycles
+Dialogue: 0,0:40:53.07,0:40:55.34,Default,,0,0,0,,{\an8\bord0\shad0\fs14\blur0.25\c&H512A34&\t(1029,1029,\c&H633D0D&)\pos(458,260)}Only
+Dialogue: 0,0:41:20.09,0:41:22.24,Default,NAMEK,0,0,0,,I-I'm sorry...
+Dialogue: 0,0:41:24.26,0:41:25.85,Default,NAMEK,0,0,0,,about the other day.
+Dialogue: 0,0:41:25.85,0:41:26.69,Default,NOZOMI,0,0,0,,What?
+Dialogue: 0,0:41:28.05,0:41:30.44,Default,NAMEK,0,0,0,,I guess I... uh...
+Dialogue: 0,0:41:31.08,0:41:34.31,Default,NOZOMI,0,0,0,,I'll definitely beat you in the newbie game.
+Dialogue: 0,0:41:38.16,0:41:41.26,Default,NAMEK,0,0,0,,Y-You can play in official games?
+Dialogue: 0,0:41:41.26,0:41:43.07,Default,NOZOMI,0,0,0,,I'll be playing.
+Dialogue: 0,0:41:43.62,0:41:47.12,Default,NAMEK,0,0,0,,But you'll just get injured. \NBesides, your coach won't allow it, right?
+Dialogue: 0,0:41:47.43,0:41:51.00,Default,NOZOMI,0,0,0,,Shut up. I said I'm gonna play and beat you.
+Dialogue: 0,0:41:51.00,0:41:52.63,Default,NOZOMI,0,0,0,,{\an8\bord0\shad0\fs14\blur0.25\pos(458,79.333)\c&H512A34&\t(1029,1029,\c&H593B1C&)}Pedestrians
+Dialogue: 0,0:41:51.00,0:41:52.63,Default,NOZOMI,0,0,0,,{\an8\bord0\shad0\fs14\blur0.25\c&H512A34&\t(1029,1029,\c&H633D0D&)\pos(458,185.334)}and Bicycles
+Dialogue: 0,0:41:51.00,0:41:52.63,Default,NOZOMI,0,0,0,,{\an8\bord0\shad0\fs14\blur0.25\c&H512A34&\t(1029,1029,\c&H633D0D&)\pos(458,260)}Only
+Dialogue: 0,0:41:53.07,0:41:55.10,Default,NOZOMI,0,0,0,,That's all. Bye.
+Dialogue: 0,0:41:55.10,0:41:56.34,Default,NAMEK,0,0,0,,Wait!
+Dialogue: 0,0:42:04.26,0:42:06.52,Default,NAMEK,0,0,0,,Uh... That's not what I...
+Dialogue: 0,0:42:13.18,0:42:14.46,Default,NOZOMI,0,0,0,,You won't beat me.
+Dialogue: 0,0:42:46.56,0:42:49.49,Default,KAEDE,0,0,0,,Wait, Nozomi. Where are \Nyou going at this hour?
+Dialogue: 0,0:43:21.21,0:43:26.97,Top,TEACHER,0,0,0,,In this simultaneous equation, \Nsince x and y have different coefficients,
+Dialogue: 0,0:43:26.97,0:43:30.48,Top,TEACHER,0,0,0,,it's necessary to multiply \Nthe values and add them.
+Dialogue: 0,0:43:46.04,0:43:50.70,Default,TAKEI,0,0,0,,Echizen, what did you think after \Nactually seeing Egami West practice?
+Dialogue: 0,0:43:52.21,0:43:56.09,Default,SAWA,0,0,0,,Their strong defense centered \Naround Nakkun was really impressive.
+Dialogue: 0,0:43:56.56,0:43:58.80,Default,YAMADA,0,0,0,,They're always one of the \Ntop teams in the prefecture,
+Dialogue: 0,0:43:58.80,0:44:01.34,Default,YAMADA,0,0,0,,traditionally strong in \Ndefense and quick in attack.
+Dialogue: 0,0:44:01.74,0:44:05.32,Default,TAKEI,0,0,0,,They're a bad match-up for a team\N like ours that controls games
+Dialogue: 0,0:44:05.32,0:44:07.28,Default,TAKEI,0,0,0,,through midfield possession.
+Dialogue: 0,0:44:07.96,0:44:13.43,Default,YAMADA,0,0,0,,They bypass the midfield with long balls.\NIt's gonna be an unsightly aerial battle.
+Dialogue: 0,0:44:14.72,0:44:18.61,Default,TAKEI,0,0,0,,That's why we need strong \Nplayers in our front line.
+Dialogue: 0,0:44:20.49,0:44:22.45,Default,TAKEI,0,0,0,,We need someone to be our bomber.
+Dialogue: 0,0:44:25.12,0:44:28.72,Default,YAMADA,0,0,0,,It's a boys' soccer game.\NShe'll get pushed around.
+Dialogue: 0,0:44:28.72,0:44:32.63,Default,TAKEI,0,0,0,,We'll make up for it elsewhere. She can play \Na position that gets less physical contact.
+Dialogue: 0,0:44:33.05,0:44:35.79,Default,TAKEI,0,0,0,,Don't you want Onda to play, too?
+Dialogue: 0,0:44:37.90,0:44:40.38,Default,SAWA,0,0,0,,I wish she could play.
+Dialogue: 0,0:44:41.25,0:44:43.21,Default,SAWA,0,0,0,,I've watched her closer than anyone.
+Dialogue: 0,0:44:43.95,0:44:45.47,Default,SAWA,0,0,0,,I know how hard she works.
+Dialogue: 0,0:44:46.62,0:44:52.72,Default,SAWA,0,0,0,,Besides, Non-chan's only played in one \Nofficial game since middle school started.
+Dialogue: 0,0:44:53.39,0:44:54.69,Default,SAWA,0,0,0,,Just because she's a girl,
+Dialogue: 0,0:44:54.69,0:44:58.82,Default,SAWA,0,0,0,,she's been forced to watch while the \Nteammates she practices with get game time.
+Dialogue: 0,0:45:00.11,0:45:03.27,Default,SAWA,0,0,0,,She must be frustrated and lonely.
+Dialogue: 0,0:45:04.24,0:45:08.64,Default,SAWA,0,0,0,,A soccer player belongs on the field.
+Dialogue: 0,0:45:25.19,0:45:25.98,Default,SAWA,0,0,0,,Please.
+Dialogue: 0,0:45:29.34,0:45:31.49,Default,YAMADA,0,0,0,,She should stop practicing\N until she collapses.
+Dialogue: 0,0:45:31.49,0:45:34.36,Default,TAKEI,0,0,0,,Once she's asleep, nothing will wake her.
+Dialogue: 0,0:45:43.31,0:45:45.28,Default,TAKEI,0,0,0,,Guess I'll send Junpei a message.
+Dialogue: 0,0:45:45.28,0:45:46.22,Default,YAMADA,0,0,0,,Yeah.
+Dialogue: 0,0:45:48.64,0:45:50.78,Default,YAMADA,0,0,0,,She's about to drool on me!
+Dialogue: 0,0:45:50.78,0:45:52.35,Default,SAWA,0,0,0,,Wait. I've got tissues.
+Dialogue: 0,0:45:52.35,0:45:54.33,Default,YAMADA,0,0,0,,My uniform!
+Dialogue: 0,0:46:02.47,0:46:04.29,Default,SAWA,0,0,0,,Well, I'm going this way.
+Dialogue: 0,0:46:04.77,0:46:06.53,Default,SAWA,0,0,0,,Get Non-chan home safe, okay?
+Dialogue: 0,0:46:06.53,0:46:07.41,Default,YAMADA,0,0,0,,Sure.
+Dialogue: 0,0:46:07.41,0:46:08.34,Default,TAKEI,0,0,0,,Bye.
+Dialogue: 0,0:46:24.73,0:46:26.97,Default,TAKEI,0,0,0,,You don't like it, do you?
+Dialogue: 0,0:46:27.39,0:46:31.60,Default,TAKEI,0,0,0,,Regardless of the reason, the girl on \Nyour back is obsessed with another guy.
+Dialogue: 0,0:46:32.15,0:46:34.23,Default,TAKEI,0,0,0,,That's why you can't support her.
+Dialogue: 0,0:46:35.17,0:46:36.83,Default,YAMADA,0,0,0,,The same goes for you.
+Dialogue: 0,0:46:38.21,0:46:40.72,Default,TAKEI,0,0,0,,Yeah, I don't like it.
+Dialogue: 0,0:46:41.69,0:46:45.15,Default,TAKEI,0,0,0,,I'd prefer if she was just obsessed\Nwith soccer. That's her normal thing.
+Dialogue: 0,0:46:46.07,0:46:47.38,Default,TAKEI,0,0,0,,But now...
+Dialogue: 0,0:46:49.27,0:46:55.01,Default,YAMADA,0,0,0,,I just don't want to see Onda get beaten up.
+Dialogue: 0,0:47:00.08,0:47:01.78,Default,TAKEI,0,0,0,,That won't happen to her.
+Dialogue: 0,0:47:02.27,0:47:03.78,Default,TAKEI,0,0,0,,She'd do just fine in a game.
+Dialogue: 0,0:47:11.22,0:47:17.74,Default,YAMADA,0,0,0,,Well, we'll see how it all turns out \Nonce the newbie game starts.
+Dialogue: 0,0:47:18.66,0:47:19.41,Default,YAMADA,0,0,0,,Hey.
+Dialogue: 0,0:47:40.56,0:47:41.06,Default,TAMOTSU,0,0,0,,Hey!
+Dialogue: 0,0:47:50.54,0:47:51.82,Default,ALL,0,0,0,,All right!
+Dialogue: 0,0:47:52.17,0:47:53.24,Default,ALL,0,0,0,,Nice!
+Dialogue: 0,0:47:53.88,0:47:54.79,Default,NOZOMI,0,0,0,,Yeah!
+Dialogue: 0,0:47:55.71,0:47:57.82,Default,SAWA,0,0,0,,You did it, Non-chan!
+Dialogue: 0,0:48:01.28,0:48:04.32,Default,SAWA,0,0,0,,He's finally announcing \Nthe roster tomorrow.
+Dialogue: 0,0:48:04.32,0:48:06.55,Default,NOZOMI,0,0,0,,I'm sure I've earned a kit.
+Dialogue: 0,0:48:06.55,0:48:07.27,Default,SAWA,0,0,0,,Totally.
+Dialogue: 0,0:48:07.27,0:48:08.95,Default,YAMADA,0,0,0,,You still intend to play?
+Dialogue: 0,0:48:08.95,0:48:12.50,Default,NOZOMI,0,0,0,,A great forerunner of the game once said:
+Dialogue: 0,0:48:12.50,0:48:15.47,Default,NOZOMI,0,0,0,,"The ball is round. There's \Nno telling what will happen."
+Dialogue: 0,0:48:16.15,0:48:19.97,Default,NOZOMI,0,0,0,,I'm going to settle things with \NNamek during the newbie game.
+Dialogue: 0,0:48:21.95,0:48:26.11,Default,SAWA,0,0,0,,I understand your desire to challenge \Nhim, but you should try to make up.
+Dialogue: 0,0:48:26.11,0:48:27.73,Default,SAWA,0,0,0,,You guys used to be so close.
+Dialogue: 0,0:48:28.33,0:48:29.98,Default,SAWA,0,0,0,,Friends are precious.
+Dialogue: 0,0:48:48.27,0:48:58.12,Default,NOZOMI,0,0,0,,If... If Namek hadn't moved and \Nhad gone to the same school as us,
+Dialogue: 0,0:48:58.12,0:49:00.38,Default,NOZOMI,0,0,0,,I wonder if we'd still be friends.
+Dialogue: 0,0:49:01.95,0:49:06.21,Default,NOZOMI,0,0,0,,Would we be playing soccer \Ntogether like we used to?
+Dialogue: 0,0:49:11.18,0:49:12.02,Default,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,0:49:12.02,0:49:12.78,Default,BOTH,0,0,0,,Onda!
+Dialogue: 0,0:49:13.00,0:49:14.71,Default,ALL,0,0,0,,We're sorry!
+Dialogue: 0,0:49:17.13,0:49:18.32,Default,NOZOMI,0,0,0,,You brats!
+Dialogue: 0,0:49:19.13,0:49:20.72,Default,ALL,0,0,0,,A gorilla!
+Dialogue: 0,0:49:22.37,0:49:23.91,Default,SAWA,0,0,0,,L-Let me get you a towel.
+Dialogue: 0,0:49:24.83,0:49:27.14,Default,TAKEI,0,0,0,,You're kidding! You must be an idiot!
+Dialogue: 0,0:49:27.14,0:49:29.23,Default,YAMADA,0,0,0,,Stop laughing so hard, Take.
+Dialogue: 0,0:49:29.23,0:49:30.34,Default,,0,0,0,,Where is it?
+Dialogue: 0,0:49:29.84,0:49:32.18,Default,TAKEI,0,0,0,,Who wouldn't laugh? It's so funny.
+Dialogue: 0,0:49:35.12,0:49:35.84,Default,NOZOMI,0,0,0,,Sacchan.
+Dialogue: 0,0:49:36.27,0:49:37.80,Default,NOZOMI,0,0,0,,Sacchan, join me.
+Dialogue: 0,0:49:37.80,0:49:40.22,Default,SAWA,0,0,0,,What? Me, too?
+Dialogue: 0,0:49:40.22,0:49:42.28,Default,NOZOMI,0,0,0,,The water's nice and cold.
+Dialogue: 0,0:49:47.20,0:49:48.71,Default,NOZOMI,0,0,0,,Why don't you guys join us, too?
+Dialogue: 0,0:49:48.71,0:49:50.23,Default,NOZOMI,0,0,0,,I'll teach you to play soccer.
+Dialogue: 0,0:49:50.96,0:49:52.13,Default,SAWA,0,0,0,,It's so cold!
+Dialogue: 0,0:49:59.01,0:50:00.17,Default,SAWA,0,0,0,,So cold!
+Dialogue: 0,0:50:09.72,0:50:11.30,Default,SAWA,0,0,0,,Pretty, isn't it?
+Dialogue: 0,0:50:11.30,0:50:13.58,Default,NOZOMI,0,0,0,,I'm so excited now.
+Dialogue: 0,0:50:15.86,0:50:17.73,Default,NOZOMI,0,0,0,,Okay, here we go. There.
+Dialogue: 0,0:50:19.73,0:50:20.91,Default,YAMADA,0,0,0,,What are you looking at?
+Dialogue: 0,0:50:21.97,0:50:23.60,Default,TAKEI,0,0,0,,I'm not looking at anything.
+Dialogue: 0,0:50:24.48,0:50:25.79,Default,TAKEI,0,0,0,,I'm captivated by her.
+Dialogue: 0,0:50:40.85,0:50:45.87,Default,TAKEI,0,0,0,,Fine, I guess I'll beat Egami West for Onda.
+Dialogue: 0,0:50:48.23,0:50:50.46,Default,TAKEI,0,0,0,,{\i1}We'll{\i0} beat them, I mean.
+Dialogue: 0,0:50:54.80,0:50:59.53,Default,NOZOMI,0,0,0,,Come on. Lift your feet more. Almost.
+Dialogue: 0,0:51:04.14,0:51:06.64,Default,SIGN,0,0,0,,{\fs6\fscx80\bord0\shad0\blur0.25\c&H25547B&\frx8\fry0\frz354\pos(254,197.334)}You can do it!
+Dialogue: 0,0:51:04.14,0:51:08.89,Default,SIGN,0,0,0,,{\fs9\fscx80\bord0\shad0\blur0.25\fay0.01\c&H021526&\frx8\fry0\pos(371.794,260.713)}I wish for Non-chan to be given a kit!!
+Dialogue: 0,0:51:06.64,0:51:08.89,Default,SIGN,0,0,0,,{\fs6\fscx80\bord0\shad0\blur0.25\c&H19334A&\frx8\fry0\frz354\pos(254,197.334)}You can do it!
+Dialogue: 0,0:51:08.89,0:51:09.31,Default,SIGN,0,0,0,,{\fs9\fscx80\bord0\shad0\blur0.25\fay0.01\c&H021526&\frx8\t(\frx12)\fry0\move(371.794,260.713,371.794,258)}I wish for Non-chan to be given a kit!!
+Dialogue: 0,0:51:08.89,0:51:09.31,Default,SIGN,0,0,0,,{\fs6\fscx80\bord0\shad0\blur0.25\c&H19334A&\frx8\t(\frx12)\fry0\frz354\move(254,197.334,253,194)}You can do it!
+Dialogue: 0,0:51:09.31,0:51:09.89,Default,SIGN,0,0,0,,{\fs9\fscx80\bord0\shad0\blur0.25\fay0.01\c&H021526&\frx12\fry0\pos(371.794,258)}I wish for Non-chan to be given a kit!!
+Dialogue: 0,0:51:09.31,0:51:09.89,Default,SIGN,0,0,0,,{\fs6\fscx80\bord0\shad0\blur0.25\c&H19334A&\frx12\fry0\frz354\pos(253,194)}You can do it!
+Dialogue: 0,0:51:26.72,0:51:28.41,Default,NOZOMI,0,0,0,,Seriously?
+Dialogue: 0,0:51:31.20,0:51:34.70,Default,NOZOMI,0,0,0,,With this, I could buy an extra \Nlarge loaf, a man-sized pudding,
+Dialogue: 0,0:51:34.70,0:51:38.42,Default,NOZOMI,0,0,0,,and an ultra-super-large vanilla ice \Ncream and still have change leftover.
+Dialogue: 0,0:52:00.19,0:52:03.20,Default,SIGN,0,0,0,,{\blur0.26\bord1\1a&HFF&\shad0\fscx60\fscy60\p1\3c&H22211D&\c&H52524D&\pos(236.667,136)}m 0 0 b 0 0 0 0 0 0 b 2 3 3 5 5 8 b 5 8 6 9 6 9 b 6 8 7 8 7 7 b 8 7 8 7 9 7 b 9 8 9 10 9 11 b 10 12 10 12 11 13 b 12 13 12 14 13 14 b 14 14 16 13 17 13 b 19 12 22 12 24 11 b 22 13 19 15 17 17 b 17 19 16 21 16 23 b 17 23 17 24 18 24 b 19 24 20 24 21 24 b 20 26 19 28 18 30 b 17 31 17 33 16 35 b 16 36 17 36 17 37 b 17 37 18 38 19 38 b 19 39 18 41 18 42 b 18 43 19 45 20 46 b 19 46 18 45 17 45 b 16 44 16 44 15 43 b 13 43 10 44 8 44 b 6 45 3 47 1 48 b 0 47 -1 45 -1 44 b -2 43 -4 43 -5 42 b -6 43 -7 43 -8 44 b -9 45 -10 45 -10 46 b -10 45 -11 45 -11 44 b -10 42 -9 39 -8 37 b -8 36 -8 35 -8 34 b -8 33 -8 31 -8 30 b -9 29 -10 27 -11 26 b -11 26 -10 25 -9 25 b -9 25 -8 24 -8 24 b -8 23 -7 21 -7 20 b -8 19 -9 17 -9 16 b -10 14 -11 13 -11 11 b -10 11 -9 12 -8 12 b -7 13 -6 13 -5 14 b -4 13 -2 13 -1 12 b -1 11 0 10 0 9 b 0 7 0 4 0 2
+Dialogue: 0,0:52:00.19,0:52:03.20,Default,SIGN,0,0,0,,{\blur0.26\bord0\shad0\fscx80\fs24\c&H302642&\frz6.189\pos(316.667,126.667)}3\h\h{\c&H2F3433&\fs15}More Days {\c&H252822&}Until the {\c&H23221E&}Newbie Game
+Dialogue: 0,0:52:15.11,0:52:19.71,Default,SAMEJIMA,0,0,0,,The following 18 players will make\Nup the roster for the newbie game.
+Dialogue: 0,0:52:20.33,0:52:23.34,Default,SAMEJIMA,0,0,0,,I'll hand out the kits, so come \Nhere when I call your name.
+Dialogue: 0,0:52:26.34,0:52:29.22,Default,SAMEJIMA,0,0,0,,Number 1: Goalkeeper, Kaneda.
+Dialogue: 0,0:52:29.49,0:52:30.18,Default,KANEDA,0,0,0,,Yes, sir.
+Dialogue: 0,0:52:34.00,0:52:35.20,Default,KANEDA,0,0,0,,Thank you.
+Dialogue: 0,0:52:35.94,0:52:38.05,Default,SAMEJIMA,0,0,0,,Number 2: Defender, Sawatari.
+Dialogue: 0,0:52:38.05,0:52:38.77,Default,SAWATARI,0,0,0,,Yes, sir.
+Dialogue: 0,0:52:39.90,0:52:41.24,Default,SAWATARI,0,0,0,,Thank you.
+Dialogue: 0,0:52:41.53,0:52:43.78,Default,SAMEJIMA,0,0,0,,Number 3: Defender, Noto.
+Dialogue: 0,0:52:43.78,0:52:44.48,Default,NOTO,0,0,0,,Yes, sir.
+Dialogue: 0,0:52:45.24,0:52:47.87,Default,NOTO,0,0,0,,{\bord1.8\shad0\fnTimes New Roman\blur0.26\fs14\fax0.4\c&H1F2118&\3c&HEEEAF1&\pos(342.666,138)\frz54.33}Fujiichi
+Dialogue: 0,0:52:45.95,0:52:48.67,Default,SAMEJIMA,0,0,0,,Number 6: Midfielder, Yamada.
+Dialogue: 0,0:52:48.67,0:52:49.29,Default,YAMADA,0,0,0,,Yes, sir.
+Dialogue: 0,0:52:52.16,0:52:54.71,Default,SAMEJIMA,0,0,0,,Number 7: Midfielder, Junpei.
+Dialogue: 0,0:52:54.71,0:52:55.68,Default,JUNPEI,0,0,0,,Yes, sir.
+Dialogue: 0,0:52:57.99,0:53:00.77,Default,SAMEJIMA,0,0,0,,Number 8: Midfielder, Okamune.
+Dialogue: 0,0:53:00.77,0:53:01.09,Default,OKAMUNE,0,0,0,,Yes, sir.
+Dialogue: 0,0:53:07.31,0:53:09.60,Default,SAMEJIMA,0,0,0,,Number 9: Forward, Takei.
+Dialogue: 0,0:53:09.95,0:53:10.78,Default,TAKEI,0,0,0,,Yes, sir.
+Dialogue: 0,0:53:13.40,0:53:15.70,Default,SAMEJIMA,0,0,0,,Number 10: Midfielder, Kishi.
+Dialogue: 0,0:53:15.70,0:53:16.60,Default,KISHI,0,0,0,,Yes, sir.
+Dialogue: 0,0:53:18.76,0:53:21.80,Default,SAMEJIMA,0,0,0,,Number 15: Midfielder, Ichikawa.
+Dialogue: 0,0:53:21.80,0:53:22.51,Default,ICHIKAWA,0,0,0,,Yes, sir.
+Dialogue: 0,0:53:25.44,0:53:28.22,Default,SAMEJIMA,0,0,0,,Number 16: Midfielder, Miura.
+Dialogue: 0,0:53:28.64,0:53:29.37,Default,MIURA,0,0,0,,Yes, sir.
+Dialogue: 0,0:53:32.02,0:53:35.21,Default,SAMEJIMA,0,0,0,,Number 17: Defender, Kitazawa.
+Dialogue: 0,0:53:35.21,0:53:36.03,Default,KITAZAWA,0,0,0,,Yes, sir.
+Dialogue: 0,0:53:44.22,0:53:46.09,Default,SAMEJIMA,0,0,0,,And finally, number 18...
+Dialogue: 0,0:53:51.05,0:53:51.88,Default,SAMEJIMA,0,0,0,,Forward...
+Dialogue: 0,0:53:54.10,0:53:55.01,Default,SAMEJIMA,0,0,0,,Tamotsu.
+Dialogue: 0,0:53:55.01,0:53:55.79,Default,TAMOTSU,0,0,0,,What?
+Dialogue: 0,0:53:56.58,0:53:58.55,Default,TAMOTSU,0,0,0,,Who, me?
+Dialogue: 0,0:53:58.55,0:53:59.36,Default,SAMEJIMA,0,0,0,,That's right.
+Dialogue: 0,0:54:00.21,0:54:01.65,Default,TAMOTSU,0,0,0,,Thank you!
+Dialogue: 0,0:54:03.67,0:54:04.90,Default,SAMEJIMA,0,0,0,,That's all.
+Dialogue: 0,0:54:05.90,0:54:07.99,Default,SAMEJIMA,0,0,0,,Keep yourselves in \Ngood physical condition.
+Dialogue: 0,0:54:07.99,0:54:08.91,Default,ALL,0,0,0,,Yes, sir!
+Dialogue: 0,0:54:32.29,0:54:35.55,Default,SAMEJIMA,0,0,0,,We've got a game coming up soon.\NLet's switch to practicing indoors.
+Dialogue: 0,0:54:35.55,0:54:36.45,Default,ALL,0,0,0,,Yes, sir.
+Dialogue: 0,0:54:36.91,0:54:38.81,Default,CLUB,0,0,0,,First-years, put the equipment away first.
+Dialogue: 0,0:54:51.52,0:54:52.74,Default,NOZOMI,0,0,0,,Wait.
+Dialogue: 0,0:54:56.12,0:54:57.25,Default,NOZOMI,0,0,0,,Why?
+Dialogue: 0,0:54:59.01,0:55:01.26,Default,SAMEJIMA,0,0,0,,I recognize your strength.
+Dialogue: 0,0:55:02.08,0:55:04.18,Default,SAMEJIMA,0,0,0,,You're more skilled than the boys, too.
+Dialogue: 0,0:55:04.18,0:55:05.63,Default,NOZOMI,0,0,0,,Then why?
+Dialogue: 0,0:55:07.84,0:55:09.86,Default,SAMEJIMA,0,0,0,,I've told you countless times.
+Dialogue: 0,0:55:09.86,0:55:13.01,Default,SAMEJIMA,0,0,0,,If you play with the underdeveloped \Nbody of a girl, you'll get injured.
+Dialogue: 0,0:55:13.47,0:55:15.75,Default,SAMEJIMA,0,0,0,,Have you forgotten last year's newbie game?
+Dialogue: 0,0:55:15.75,0:55:20.56,Default,NOZOMI,0,0,0,,I'll be fine. I've been training since then\N so I won't get knocked down.
+Dialogue: 0,0:55:20.56,0:55:22.15,Default,NOZOMI,0,0,0,,Things are different now.
+Dialogue: 0,0:55:23.79,0:55:29.39,Default,SAMEJIMA,0,0,0,,As your coach, I can't allow you to do\N anything that'd hurt your future.
+Dialogue: 0,0:55:29.85,0:55:33.03,Default,SAMEJIMA,0,0,0,,I'm telling you this because \NI recognize your skill.
+Dialogue: 0,0:55:33.03,0:55:35.32,Default,NOZOMI,0,0,0,,I don't care if I get injured.
+Dialogue: 0,0:55:35.32,0:55:38.54,Default,NOZOMI,0,0,0,,I have to play now. It has to be now!
+Dialogue: 0,0:55:39.04,0:55:44.34,Default,NOZOMI,0,0,0,,And besides, to take down a defensive team \Nlike Egami West, you need someone like me—
+Dialogue: 0,0:55:43.60,0:55:44.59,Top,SAMEJIMA,0,0,0,,Onda.
+Dialogue: 0,0:55:46.38,0:55:52.57,Default,SAMEJIMA,0,0,0,,You're incredible. But I can't \Nlet you play in an official game.
+Dialogue: 0,0:55:59.46,0:56:01.98,Default,SAMEJIMA,0,0,0,,You'll catch a cold. Go inside.
+Dialogue: 0,0:56:15.88,0:56:17.10,Default,SAWA,0,0,0,,Where's Non-chan?
+Dialogue: 0,0:56:44.09,0:56:44.99,Default,SAWA,0,0,0,,Non-chan.
+Dialogue: 0,0:56:49.95,0:56:52.61,Default,SAWA,0,0,0,,Non-chan, you'll catch a cold.
+Dialogue: 0,0:56:59.47,0:57:01.37,Default,NOZOMI,0,0,0,,That was a crushing defeat.
+Dialogue: 0,0:57:02.62,0:57:04.74,Default,NOZOMI,0,0,0,,But it's not over.
+Dialogue: 0,0:57:04.74,0:57:07.38,Default,NOZOMI,0,0,0,,I need to work hard to prepare \Nfor the next tournament.
+Dialogue: 0,0:57:20.05,0:57:25.21,Default,NOZOMI,0,0,0,,It must be difficult preparing for the \Nnewbie game as the only manager.
+Dialogue: 0,0:57:25.89,0:57:27.46,Default,NOZOMI,0,0,0,,I'll help you.
+Dialogue: 0,0:57:32.55,0:57:34.05,Default,SAWA,0,0,0,,It's okay, Non-chan.
+Dialogue: 0,0:57:37.35,0:57:39.91,Default,SAWA,0,0,0,,You don't need to do that.
+Dialogue: 0,0:58:21.66,0:58:29.27,Default,SIGN,0,0,0,,{\fs9\fscx52\bord0\shad0\blur0.8\fay0.27\fax0.28\c&H021526&\frx8\fry0\pos(334.666,240.667)}I wish for Non-chan to be given a kit!!
+Dialogue: 0,0:58:31.67,0:58:35.61,Default,SIGN,0,0,0,,{\fad(1,954)\blur0.26\bord1\1a&HFF&\shad0\fscx60\fscy60\p1\3c&H22211D&\c&H52524D&\pos(238.667,150.667)}m 0 0 b 0 0 0 0 0 0 b 2 3 3 5 5 8 b 5 8 6 9 6 9 b 6 8 7 8 7 7 b 8 7 8 7 9 7 b 9 8 9 10 9 11 b 10 12 10 12 11 13 b 12 13 12 14 13 14 b 14 14 16 13 17 13 b 19 12 22 12 24 11 b 22 13 19 15 17 17 b 17 19 16 21 16 23 b 17 23 17 24 18 24 b 19 24 20 24 21 24 b 20 26 19 28 18 30 b 17 31 17 33 16 35 b 16 36 17 36 17 37 b 17 37 18 38 19 38 b 19 39 18 41 18 42 b 18 43 19 45 20 46 b 19 46 18 45 17 45 b 16 44 16 44 15 43 b 13 43 10 44 8 44 b 6 45 3 47 1 48 b 0 47 -1 45 -1 44 b -2 43 -4 43 -5 42 b -6 43 -7 43 -8 44 b -9 45 -10 45 -10 46 b -10 45 -11 45 -11 44 b -10 42 -9 39 -8 37 b -8 36 -8 35 -8 34 b -8 33 -8 31 -8 30 b -9 29 -10 27 -11 26 b -11 26 -10 25 -9 25 b -9 25 -8 24 -8 24 b -8 23 -7 21 -7 20 b -8 19 -9 17 -9 16 b -10 14 -11 13 -11 11 b -10 11 -9 12 -8 12 b -7 13 -6 13 -5 14 b -4 13 -2 13 -1 12 b -1 11 0 10 0 9 b 0 7 0 4 0 2
+Dialogue: 0,0:58:31.67,0:58:35.61,Default,SIGN,0,0,0,,{\fad(1,954)\blur0.26\bord0\shad0\fscx80\fs24\c&H302642&\frz6.189\pos(325.334,138.001)}\h\h{\c&H29292C&\fs15}More Days {\c&H252822&}Until the {\c&H23221E&}Newbie Game
+Dialogue: 0,0:58:40.68,0:58:43.68,Name Sign,TEXT,0,0,0,,{\bord1.5\blur2\1a&HFF&\fscx90\fs16\3a&50&\pos(304.667,295.333)}2nd Year of Middle School\h\h\h\hNewbie Game
+Dialogue: 0,0:58:40.68,0:58:43.68,Name Sign,TEXT,0,0,0,,{\bord0.5\blur0.5\fscx90\fs16\pos(304.667,295.333)}2nd Year of Middle School\h\h\h\hNewbie Game
+Dialogue: 0,0:58:49.96,0:58:51.59,Default,SUB B,0,0,0,,You can do it!
+Dialogue: 0,0:58:50.64,0:58:52.11,Default,SUB C,0,0,0,,Good thing it's only drizzling.
+Dialogue: 0,0:58:51.89,0:58:53.58,Default,SUB A,0,0,0,,The field should be okay.
+Dialogue: 0,0:58:54.05,0:58:58.72,Default,EGAMI,0,0,0,,Egami West! Egami West!
+Dialogue: 0,0:58:56.57,0:58:59.82,Default,SIGN,0,0,0,,{\fs32\bord4\shad0\an7\fsp2.5\blur0.4\3c&H342E26&\pos(10.667,250.667)\frz4.844}Consumed By Fire
+Dialogue: 0,0:58:59.82,0:59:04.08,Top,EGAMI,0,0,0,,Egami West! Egami West!
+Dialogue: 0,0:59:04.35,0:59:12.22,Top,ALL,0,0,0,,One, two, three, four, five...
+Dialogue: 0,0:59:13.76,0:59:14.71,Default,SAWA,0,0,0,,Huh?
+Dialogue: 0,0:59:16.40,0:59:17.52,Default,NOZOMI,0,0,0,,I'll help you.
+Dialogue: 0,0:59:23.49,0:59:24.74,Default,SAWA,0,0,0,,Non-chan.
+Dialogue: 0,0:59:32.24,0:59:33.44,Default,TAKEI,0,0,0,,She came.
+Dialogue: 0,0:59:33.44,0:59:36.86,Default,YAMADA,0,0,0,,You know she loves soccer \Nmore than anyone else.
+Dialogue: 0,0:59:37.95,0:59:43.57,Top Italics,ANNOUNCE,0,0,0,,Teams are taking the field for game two\Nof the first round of the newbie tournament
+Dialogue: 0,0:59:40.88,0:59:46.87,Default,SIGN,0,0,0,,{\fad(1031,1)\bord2\shad0\blur0.25\fscx85\fay-0.028\an7\fs15\pos(175.334,98)\3c&H46453B&}Saitama Prefecture Middle School Newbie Sports Tournament
+Dialogue: 0,0:59:40.88,0:59:46.87,Default,SIGN,0,0,0,,{\fad(1031,1)\bord0\shad0\blur0.25\fscx85\fay-0.02\an7\fs18\c&H979A93&\3c&H615646&\pos(267.334,135.334)}Round 1 Game 2
+Dialogue: 0,0:59:40.88,0:59:46.87,Default,SIGN,0,0,0,,{\fad(1031,1)\bord0.5\shad0\blur0.35\fscx85\fay-0.02\an7\fs18\c&HCCEDE2&\3c&HA5968C&\pos(266.667,134)}Round 1 Game 2
+Dialogue: 0,0:59:40.88,0:59:46.87,Default,SIGN,0,0,0,,{\fad(1031,1)\bord0\shad0\fnArial\fscx80\fs26\fay-0.012\fax-0.01\frx0\fry10\c&HC8AA8A&\pos(216.666,259.333)}Fuji Daiichi
+Dialogue: 0,0:59:40.88,0:59:46.87,Default,SIGN,0,0,0,,{\fad(1031,1)\bord0\shad0\fnArial\fscx80\fs26\fay-0.012\fax-0.01\frx0\fry10\c&HF8F3F0&\pos(215.333,258)}Fuji Daiichi
+Dialogue: 0,0:59:40.88,0:59:46.87,Default,SIGN,0,0,0,,{\fad(1031,1)\bord0\shad0\fnArial\fscx80\fs26\fay-0.012\fax-0.01\frx0\fry10\c&HC8AA8A&\pos(429.333,230.667)}Egami West
+Dialogue: 0,0:59:40.88,0:59:46.87,Default,SIGN,0,0,0,,{\fad(1031,1)\bord0\shad0\fnArial\fscx80\fs26\fay-0.012\fax-0.01\frx0\fry10\c&HF8F3F0&\pos(428,229.334)}Egami West
+Dialogue: 0,0:59:43.57,0:59:49.50,Top Italics,ANNOUNCE,0,0,0,,between Fuji Daiichi Middle School \Nand Egami West Middle School.
+Dialogue: 0,0:59:51.44,0:59:52.56,Top,,0,0,0,,Go for it!
+Dialogue: 0,0:59:53.05,0:59:55.00,Default,,0,0,0,,Let's take this first one!
+Dialogue: 0,0:59:55.00,0:59:56.38,Top,MAN 3,0,0,0,,Get fired up!
+Dialogue: 0,0:59:57.07,0:59:58.38,Top,GIRL 1,0,0,0,,You can do it!
+Dialogue: 0,0:59:58.38,0:59:59.90,Top,MAN 4,0,0,0,,Give it all you've got!
+Dialogue: 0,0:59:59.90,1:00:02.19,Top,MAN 1,0,0,0,,Do your best!
+Dialogue: 0,1:00:02.19,1:00:03.38,Top,GIRL 2,0,0,0,,Don't let them beat you!
+Dialogue: 0,1:00:03.89,1:00:05.50,Top,MAN 2,0,0,0,,You'd better win!
+Dialogue: 0,1:00:04.85,1:00:05.88,Default,SAWA,0,0,0,,Non-chan?
+Dialogue: 0,1:00:05.88,1:00:07.74,Top,GIRL 3,0,0,0,,Egami West, you can do it!
+Dialogue: 0,1:00:08.35,1:00:09.84,Top,GIRL 4,0,0,0,,Fujiichi, good luck!
+Dialogue: 0,1:00:20.40,1:00:22.94,Default,SAWA,0,0,0,,Non-chan, are you okay?
+Dialogue: 0,1:00:27.07,1:00:30.41,Default,REF,0,0,0,,Game two of the first round \Nof the newbie tournament
+Dialogue: 0,1:00:30.64,1:00:35.68,Default,REF,0,0,0,,between Fuji Daiichi Middle School and \NEgami West Middle School will now begin.
+Dialogue: 0,1:00:37.49,1:00:38.49,Top,GIRL 3,0,0,0,,You can do it!
+Dialogue: 0,1:00:38.49,1:00:40.10,Top,MAN 4,0,0,0,,Show some backbone!
+Dialogue: 0,1:00:40.10,1:00:41.25,Top,GIRL 2,0,0,0,,Good luck!
+Dialogue: 0,1:00:41.25,1:00:44.05,Top,MAN 4,0,0,0,,Egami West, keep it together!
+Dialogue: 0,1:00:46.47,1:00:48.06,Default,JUNPEI,0,0,0,,They're all so big.
+Dialogue: 0,1:00:48.39,1:00:49.48,Default,TAKEI,0,0,0,,Hey, Tetsu.
+Dialogue: 0,1:00:49.48,1:00:50.18,Default,YAMADA,0,0,0,,Yeah.
+Dialogue: 0,1:00:51.36,1:00:54.96,Italics,YAMADA,0,0,0,,You can't be serious. This is Namek?
+Dialogue: 0,1:00:56.81,1:00:58.32,Default,NAMEK,0,0,0,,Good to see you again, Tecchan.
+Dialogue: 0,1:00:59.62,1:01:00.96,Default,YAMADA,0,0,0,,Uh, yeah.
+Dialogue: 0,1:01:02.13,1:01:03.33,Default,NAMEK,0,0,0,,You, too, Take-chan.
+Dialogue: 0,1:01:03.33,1:01:04.32,Default,TAKEI,0,0,0,,Y-Yeah.
+Dialogue: 0,1:01:04.92,1:01:08.58,Default,NAMEK,0,0,0,,You guys haven't changed. I'm glad.
+Dialogue: 0,1:01:08.58,1:01:10.95,Default,NOZOMI,0,0,0,,Stop fraternizing with the enemy!
+Dialogue: 0,1:01:11.21,1:01:13.95,Default,NOZOMI,0,0,0,,Don't make light of the game!\N I'll knock you over!
+Dialogue: 0,1:01:16.42,1:01:20.46,Default,SAMEJIMA,0,0,0,,I have nothing left to say to you \Nat this point, except for one thing.
+Dialogue: 0,1:01:21.14,1:01:26.50,Default,SAMEJIMA,0,0,0,,There's something Johan Cruyff \Ntells his players before games,
+Dialogue: 0,1:01:26.50,1:01:29.22,Default,SAMEJIMA,0,0,0,,and I thought I'd take a page from his book.
+Dialogue: 0,1:01:31.04,1:01:33.10,Default,SAMEJIMA,0,0,0,,Go out there and enjoy yourselves.
+Dialogue: 0,1:01:35.60,1:01:36.53,Default,TAKEI,0,0,0,,What the heck was that?
+Dialogue: 0,1:01:36.53,1:01:40.61,Default,SAMEJIMA,0,0,0,,Idiots. This is how Cruyff \Nbuilt his dream team.
+Dialogue: 0,1:01:41.27,1:01:44.96,Default,SAMEJIMA,0,0,0,,Strong teams don't \Nnecessarily play good soccer.
+Dialogue: 0,1:01:44.96,1:01:48.54,Default,SAMEJIMA,0,0,0,,But teams that play good \Nsoccer are always strong.
+Dialogue: 0,1:01:48.54,1:01:51.50,Default,SAMEJIMA,0,0,0,,That's the kind of team that draws people in.
+Dialogue: 0,1:01:53.33,1:01:53.87,Default,SAMEJIMA,0,0,0,,Go on.
+Dialogue: 0,1:01:54.32,1:01:56.37,Default,SAMEJIMA,0,0,0,,Enjoy some soccer.
+Dialogue: 0,1:01:56.37,1:01:58.83,Default,SAMEJIMA,0,0,0,,Your 60-minute journey is about to begin.
+Dialogue: 0,1:01:59.95,1:02:01.44,Default,SAMEJIMA,0,0,0,,Okay, get out there!
+Dialogue: 0,1:02:01.44,1:02:02.27,Default,ALL,0,0,0,,Yes, sir!
+Dialogue: 0,1:02:24.53,1:02:26.91,Default,YAMADA,0,0,0,,Let's have fun playing soccer and win this!
+Dialogue: 0,1:02:26.91,1:02:27.98,Default,ALL,0,0,0,,Yeah!
+Dialogue: 0,1:02:27.98,1:02:30.34,Default,NAMEK,0,0,0,,Let's thrash them and move on!
+Dialogue: 0,1:02:30.34,1:02:31.49,Default,,0,0,0,,Yeah!
+Dialogue: 0,1:02:40.46,1:02:43.49,Default,ALL,0,0,0,,Go, Egami West
+Dialogue: 0,1:02:43.49,1:02:46.01,Default,ALL,0,0,0,,With our voices at your backs
+Dialogue: 0,1:02:46.01,1:02:49.30,Default,ALL,0,0,0,,Unleash your black and white souls
+Dialogue: 0,1:02:49.30,1:02:52.25,Default,ALL,0,0,0,,Let our voices be your strength
+Dialogue: 0,1:02:52.25,1:02:55.06,Default,ALL,0,0,0,,From Saitama to Kanto
+Dialogue: 0,1:02:57.03,1:02:58.23,Default,SATO,0,0,0,,Block from the front!
+Dialogue: 0,1:02:58.23,1:02:59.52,Default,NAMEK,0,0,0,,Talk to each other!
+Dialogue: 0,1:03:00.00,1:03:01.12,Default,KANEDA,0,0,0,,Stay calm!
+Dialogue: 0,1:03:01.76,1:03:03.61,Default,HAYASHI,0,0,0,,Pass the ball around!
+Dialogue: 0,1:03:03.61,1:03:05.01,Default,YAMADA,0,0,0,,All you!
+Dialogue: 0,1:03:05.01,1:03:06.08,Default,KATO,0,0,0,,Block him!
+Dialogue: 0,1:03:06.08,1:03:08.05,Default,SATO,0,0,0,,Don't let him pass! Get him!
+Dialogue: 0,1:03:08.05,1:03:08.85,Default,WATANABE,0,0,0,,On the wing!
+Dialogue: 0,1:03:09.81,1:03:11.55,Default,NOZOMI,0,0,0,,Go, Junpei!
+Dialogue: 0,1:03:10.94,1:03:12.40,Top,SHIMOMURA,0,0,0,,Crush them on the wing!
+Dialogue: 0,1:03:12.40,1:03:13.95,Top,SATO,0,0,0,,Don't let him come inside!
+Dialogue: 0,1:03:14.16,1:03:14.74,Default,NOZOMI,0,0,0,,Yeah!
+Dialogue: 0,1:03:14.74,1:03:15.49,Default,MOB 1,0,0,0,,That was great.
+Dialogue: 0,1:03:15.72,1:03:16.86,Default,MOB 2,0,0,0,,They swapped places.
+Dialogue: 0,1:03:17.30,1:03:17.91,Default,TAKEI,0,0,0,,Junpei!
+Dialogue: 0,1:03:17.91,1:03:18.91,Default,TADANO,0,0,0,,Pass the ball!
+Dialogue: 0,1:03:18.38,1:03:18.91,Top,TAKEI,0,0,0,,Hey!
+Dialogue: 0,1:03:18.91,1:03:20.17,Top,YOSHIMURA,0,0,0,,Defend the inside!
+Dialogue: 0,1:03:20.17,1:03:21.22,Top,WATANABE,0,0,0,,Someone stop him!
+Dialogue: 0,1:03:21.22,1:03:22.50,Top,SATO,0,0,0,,Don't let him move up!
+Dialogue: 0,1:03:22.50,1:03:23.42,Default,JUNPEI,0,0,0,,Taniccho?
+Dialogue: 0,1:03:23.81,1:03:24.80,Default,NAMEK,0,0,0,,Heicho!
+Dialogue: 0,1:03:24.80,1:03:26.30,Default,SATO,0,0,0,,Second ball!
+Dialogue: 0,1:03:25.99,1:03:26.77,Top,SATO,0,0,0,,Get it!
+Dialogue: 0,1:03:26.30,1:03:27.21,Default,YAMADA,0,0,0,,That's mine.
+Dialogue: 0,1:03:27.47,1:03:29.72,Default,YAMADA,0,0,0,,Keep up the press! Let's take the initiative!
+Dialogue: 0,1:03:30.01,1:03:30.47,Default,NAMEK,0,0,0,,Tecchan.
+Dialogue: 0,1:03:30.47,1:03:32.39,Default,WATANABE,0,0,0,,Stop that Number 6!
+Dialogue: 0,1:03:32.39,1:03:34.58,Default,NAMEK,0,0,0,,Kato, cover Number 6!
+Dialogue: 0,1:03:34.58,1:03:35.06,Default,KATO,0,0,0,,Got it!
+Dialogue: 0,1:03:36.34,1:03:38.38,Default,SATO,0,0,0,,If you're covering, at least slide in!
+Dialogue: 0,1:03:38.84,1:03:40.54,Default,MORITA,0,0,0,,They're out on the wing!
+Dialogue: 0,1:03:40.54,1:03:41.44,Default,TAKEI,0,0,0,,Tetsu!
+Dialogue: 0,1:03:41.44,1:03:42.19,Default,TAKEI,0,0,0,,To me!
+Dialogue: 0,1:03:42.44,1:03:44.64,Default,YAMADA,0,0,0,,All yours, ace!
+Dialogue: 0,1:03:45.65,1:03:46.59,Default,TAKEI,0,0,0,,Got it!
+Dialogue: 0,1:03:49.71,1:03:50.90,Default,TAKEI,0,0,0,,Namek?
+Dialogue: 0,1:03:53.84,1:03:55.33,Top,SATO,0,0,0,,Second ball!
+Dialogue: 0,1:03:54.29,1:03:55.33,Default,YAMADA,0,0,0,,Take?
+Dialogue: 0,1:03:55.33,1:03:57.85,Default,NAMEK,0,0,0,,Don't panic! Go win the second ball!
+Dialogue: 0,1:03:57.85,1:03:58.83,Top,YOSHIMURA,0,0,0,,Get up there!
+Dialogue: 0,1:03:59.61,1:04:02.19,Default,TAKEI,0,0,0,,This isn't Namek!
+Dialogue: 0,1:04:03.33,1:04:06.46,Default,SAMEJIMA,0,0,0,,Go again! Use that formation!
+Dialogue: 0,1:04:06.46,1:04:08.41,Default,SAMEJIMA,0,0,0,,Pick up the second ball and shoot!
+Dialogue: 0,1:04:08.41,1:04:10.64,Default,SAMEJIMA,0,0,0,,You can score on Egami West!
+Dialogue: 0,1:04:11.77,1:04:13.09,Default,SAMEJIMA,0,0,0,,Get the second ball!
+Dialogue: 0,1:04:14.03,1:04:15.90,Default,SAMEJIMA,0,0,0,,Get the ball and move up!
+Dialogue: 0,1:04:17.23,1:04:18.89,Default,YAMADA,0,0,0,,Junpei, get the ball!
+Dialogue: 0,1:04:18.89,1:04:20.23,Default,YAMADA,0,0,0,,It's not dead yet!
+Dialogue: 0,1:04:20.23,1:04:20.64,Default,JUNPEI,0,0,0,,Huh?
+Dialogue: 0,1:04:21.90,1:04:22.76,Default,JUNPEI,0,0,0,,Crap!
+Dialogue: 0,1:04:22.76,1:04:23.58,Default,NAMEK,0,0,0,,Counterattack!
+Dialogue: 0,1:04:23.58,1:04:24.34,Top,SATO,0,0,0,,Move up!
+Dialogue: 0,1:04:24.83,1:04:26.70,Top,KUMADA,0,0,0,,Kishi, slow down their Number 4!
+Dialogue: 0,1:04:25.48,1:04:26.70,Default,NAMEK,0,0,0,,Let's go!
+Dialogue: 0,1:04:26.70,1:04:27.43,Top,KISHI,0,0,0,,Yeah!
+Dialogue: 0,1:04:29.47,1:04:31.15,Default,YAMADA,0,0,0,,All right, surround him!
+Dialogue: 0,1:04:38.67,1:04:41.32,Default,NOZOMI,0,0,0,,A through ball? Wow.
+Dialogue: 0,1:04:41.32,1:04:43.71,Default,KANEDA,0,0,0,,The area in front of our goal's \Nwide open! Noto, stop them!
+Dialogue: 0,1:04:42.03,1:04:43.09,Top,NAMEK,0,0,0,,Assist him!
+Dialogue: 0,1:04:43.09,1:04:44.28,Top,YAMADA,0,0,0,,Don't let them pass!
+Dialogue: 0,1:04:43.71,1:04:45.00,Default,KISHI,0,0,0,,Block the shot!
+Dialogue: 0,1:04:44.28,1:04:45.00,Top,TAKEI,0,0,0,,Move in!
+Dialogue: 0,1:04:47.88,1:04:49.88,Default,TEACHER,0,0,0,,That was close.
+Dialogue: 0,1:04:48.79,1:04:49.88,Default,PRINCIPAL,0,0,0,,Nice save!
+Dialogue: 0,1:04:49.88,1:04:52.88,Default,SIGN,0,0,0,,{\fs32\bord4\shad0\an7\fsp2.5\blur0.4\3c&H342E26&\pos(10.667,250.667)\frz4.844}Consumed By Fire
+Dialogue: 0,1:04:50.30,1:04:57.14,Top,EGAMI,0,0,0,,Hirose! Hirose! Hirose!
+Dialogue: 0,1:04:53.19,1:04:56.21,Default,YAMADA,0,0,0,,He's tall, strong, and skillful.
+Dialogue: 0,1:04:56.21,1:05:00.29,Default,TAKEI,0,0,0,,Namek has turned into \Nan incredible center-back.
+Dialogue: 0,1:04:58.03,1:05:04.66,Top,EGAMI,0,0,0,,Yasuaki Tani! Yasuaki Tani! Yasuaki Tani!
+Dialogue: 0,1:05:04.14,1:05:06.65,Default,SIGN LEFT,0,0,0,,{\fnArial\bord0\shad0\fs12\fscx85\fay-0.03\pos(194,72)}Fuji Daiichi Middle School
+Dialogue: 0,1:05:04.14,1:05:06.65,Default,SIGN RIGHT,0,0,0,,{\fnArial\bord0\shad0\fs12\fscx85\fay-0.03\pos(460,62)}Egami West Middle School
+Dialogue: 0,1:05:04.66,1:05:05.51,Default,SUZUKI,0,0,0,,Mark up!
+Dialogue: 0,1:05:05.51,1:05:06.65,Default,YAMADA,0,0,0,,We can score here!
+Dialogue: 0,1:05:06.87,1:05:08.32,Default,NAMEK,0,0,0,,Don't panic.
+Dialogue: 0,1:05:07.98,1:05:09.34,Default,TAKAHASHI,0,0,0,,Stay calm on defense!
+Dialogue: 0,1:05:09.02,1:05:10.53,Default,NAMEK,0,0,0,,Do what we always do.
+Dialogue: 0,1:05:11.05,1:05:13.07,Default,HIROSE,0,0,0,,Watch Number 4! Someone get on him!
+Dialogue: 0,1:05:13.81,1:05:15.28,Default,TAKEI,0,0,0,,Just like we practiced!
+Dialogue: 0,1:05:15.73,1:05:16.53,Default,SHIMOMURA,0,0,0,,Nice defending!
+Dialogue: 0,1:05:16.99,1:05:17.82,Default,SATO,0,0,0,,It's still in play!
+Dialogue: 0,1:05:17.82,1:05:19.03,Default,KISHI,0,0,0,,Second ball!
+Dialogue: 0,1:05:19.03,1:05:20.16,Default,JUNPEI,0,0,0,,Over here!
+Dialogue: 0,1:05:20.99,1:05:22.28,Default,YAMADA,0,0,0,,Don't let them move up!
+Dialogue: 0,1:05:22.07,1:05:22.86,Default,SATO,0,0,0,,They're coming!
+Dialogue: 0,1:05:22.51,1:05:23.41,Default,WATANABE,0,0,0,,Push them back!
+Dialogue: 0,1:05:23.41,1:05:23.83,Default,KISHI,0,0,0,,Go!
+Dialogue: 0,1:05:23.83,1:05:24.87,Default,SHIMOMURA,0,0,0,,Nice, captain!
+Dialogue: 0,1:05:24.21,1:05:25.50,Default,YOSHIMURA,0,0,0,,They're at our back line!
+Dialogue: 0,1:05:24.99,1:05:26.08,Default,SATO,0,0,0,,Get ready for the corner!
+Dialogue: 0,1:05:25.50,1:05:26.55,Default,SHIMOMURA,0,0,0,,Play safe!
+Dialogue: 0,1:05:26.08,1:05:27.42,Default,KISHI,0,0,0,,Don't worry about it, Take!
+Dialogue: 0,1:05:27.42,1:05:28.33,Default,JUNPEI,0,0,0,,Next play!
+Dialogue: 0,1:05:28.93,1:05:29.92,Default,YAMADA,0,0,0,,Keep up this momentum!
+Dialogue: 0,1:05:29.92,1:05:30.92,Default,NAMEK,0,0,0,,Stay calm.
+Dialogue: 0,1:05:31.22,1:05:32.46,Default,SATO,0,0,0,,Watch your marks!
+Dialogue: 0,1:07:36.34,1:07:39.09,Default,SIGN,0,0,0,,{\bord0\shad0\fs18\an7\fay0.13\fax-0.03\c&H5A6056&\pos(164.666,68)}Players' Locker Room (A)
+Dialogue: 0,1:07:36.34,1:07:39.09,Default,SAMEJIMA,0,0,0,,What the hell was that first half?!
+Dialogue: 0,1:07:39.63,1:07:42.84,Default,SAMEJIMA,0,0,0,,Move the front line up!\NKeep the formation compact!
+Dialogue: 0,1:07:43.23,1:07:45.93,Default,SAMEJIMA,0,0,0,,They're intercepting it\Nbecause your passes are too long.
+Dialogue: 0,1:07:45.93,1:07:48.15,Default,SAMEJIMA,0,0,0,,It's honestly a mystery how it's still 0-0.
+Dialogue: 0,1:07:48.15,1:07:51.17,Default,SAMEJIMA,0,0,0,,They like it in the air.\NKeep the ball low and fast.
+Dialogue: 0,1:07:51.17,1:07:52.21,Default,ALL,0,0,0,,Yes, sir!
+Dialogue: 0,1:07:52.21,1:07:55.16,Default,SAMEJIMA,0,0,0,,That's all. Try actually playing \Nsoccer in the second half.
+Dialogue: 0,1:07:59.07,1:08:00.48,Default,NOZOMI,0,0,0,,He was talking to you.
+Dialogue: 0,1:08:00.48,1:08:02.91,Default,JUNPEI,0,0,0,,I know, sis.
+Dialogue: 0,1:08:02.91,1:08:06.46,Default,JUNPEI,0,0,0,,But Taniccho has gotten really good.
+Dialogue: 0,1:08:06.46,1:08:08.87,Default,JUNPEI,0,0,0,,No, it's more than that...
+Dialogue: 0,1:08:10.22,1:08:11.36,Default,JUNPEI,0,0,0,,He's stronger.
+Dialogue: 0,1:08:12.80,1:08:15.71,Default,JUNPEI,0,0,0,,He must've worked really hard.
+Dialogue: 0,1:08:18.13,1:08:19.18,Default,JUNPEI,0,0,0,,I'm going to the bathroom.
+Dialogue: 0,1:08:29.83,1:08:31.62,Default,MAN 1,0,0,0,,Keep talking during the second half!
+Dialogue: 0,1:08:32.34,1:08:34.19,Default,MAN 2,0,0,0,,Keep it up!
+Dialogue: 0,1:08:35.75,1:08:37.64,Default,NAMEK,0,0,0,,Let's focus on the ball in the second half.
+Dialogue: 0,1:08:37.64,1:08:38.15,Default,ALL,0,0,0,,Yes, sir!
+Dialogue: 0,1:08:45.37,1:08:46.91,Default,OKAMUNE,0,0,0,,Go!
+Dialogue: 0,1:08:46.15,1:08:46.91,Top,SATO,0,0,0,,From in front!
+Dialogue: 0,1:08:46.91,1:08:47.70,Default,YAMADA,0,0,0,,Get them!
+Dialogue: 0,1:08:46.91,1:08:47.70,Top,KISHI,0,0,0,,They're pulling back!
+Dialogue: 0,1:08:47.70,1:08:48.93,Top,SUZUKI,0,0,0,,Help him! Receive the ball!
+Dialogue: 0,1:08:48.93,1:08:49.39,Top,KUMADA,0,0,0,,Go, go!
+Dialogue: 0,1:08:49.39,1:08:50.91,Top,SATO,0,0,0,,Move, midfielders! Get into space!
+Dialogue: 0,1:08:54.08,1:08:56.71,Top,SAWATARI,0,0,0,,Tadano, don't let them pass! Close in!
+Dialogue: 0,1:08:55.00,1:08:57.85,Default,YAMADA,0,0,0,,Gang up on him! Stop him from passing!
+Dialogue: 0,1:08:59.01,1:08:59.68,Default,KATO,0,0,0,,Damn it.
+Dialogue: 0,1:08:59.68,1:09:00.49,Default,YOSHIMURA,0,0,0,,Kato!
+Dialogue: 0,1:09:01.16,1:09:02.34,Default,YOSHIMURA,0,0,0,,Over here!
+Dialogue: 0,1:09:02.72,1:09:03.47,Default,KATO,0,0,0,,All right.
+Dialogue: 0,1:09:03.71,1:09:04.69,Default,KATO,0,0,0,,Yoshimura-san!
+Dialogue: 0,1:09:04.69,1:09:05.51,Top,HAYASHI,0,0,0,,It's going to the wing!
+Dialogue: 0,1:09:06.11,1:09:06.93,Top,HAYASHI,0,0,0,,Quick, get on him!
+Dialogue: 0,1:09:07.68,1:09:09.60,Top,SAEKI,0,0,0,,Help Yoshimura!
+Dialogue: 0,1:09:08.51,1:09:09.60,Default,YOSHIMURA,0,0,0,,All right.
+Dialogue: 0,1:09:12.85,1:09:13.83,Default,ALL,0,0,0,,Yes!
+Dialogue: 0,1:09:13.83,1:09:14.81,Default,SAWA,0,0,0,,Junpei-chan!
+Dialogue: 0,1:09:14.81,1:09:15.56,Default,YOSHIMURA,0,0,0,,Jerk!
+Dialogue: 0,1:09:18.86,1:09:19.61,Default,TERADA,0,0,0,,He's good.
+Dialogue: 0,1:09:19.83,1:09:20.36,Default,SAMEJIMA,0,0,0,,What?
+Dialogue: 0,1:09:20.61,1:09:22.16,Default,YAMADA,0,0,0,,Let's push up!
+Dialogue: 0,1:09:21.30,1:09:22.54,Top,MORITA,0,0,0,,Surround him!
+Dialogue: 0,1:09:23.33,1:09:24.36,Default,NAMEK,0,0,0,,You're going nowhere.
+Dialogue: 0,1:09:24.08,1:09:24.86,Default,YAMADA,0,0,0,,Over here!
+Dialogue: 0,1:09:25.15,1:09:28.08,Italics,NAMEK,0,0,0,,A pass? Is he going to center it?
+Dialogue: 0,1:09:30.87,1:09:31.95,Italics,NAMEK,0,0,0,,A step over?
+Dialogue: 0,1:09:32.48,1:09:33.79,Default,SUZUKI,0,0,0,,Get behind them!
+Dialogue: 0,1:09:32.48,1:09:33.79,Top,SUZUKI,0,0,0,,He's dribbling upfield! Get him!
+Dialogue: 0,1:09:33.79,1:09:34.54,Top,HAYASHI,0,0,0,,Move into space!
+Dialogue: 0,1:09:34.37,1:09:35.07,Italics,NAMEK,0,0,0,,Crap!
+Dialogue: 0,1:09:34.54,1:09:36.01,Top,SATO,0,0,0,,Don't let him come inside!
+Dialogue: 0,1:09:36.01,1:09:37.39,Top,SATO,0,0,0,,Push him out to the wing!
+Dialogue: 0,1:09:41.67,1:09:44.05,Default,NAMEK,0,0,0,,You won't get farther than this, Heicho.
+Dialogue: 0,1:09:46.87,1:09:49.05,Default,NOZOMI,0,0,0,,You should be grateful.
+Dialogue: 0,1:09:49.34,1:09:52.13,Default,NOZOMI,0,0,0,,I came to play you.
+Dialogue: 0,1:09:54.24,1:09:55.56,Default,SAMEJIMA,0,0,0,,Could it be...
+Dialogue: 0,1:09:59.05,1:10:00.32,Default,NAMEK,0,0,0,,Could it be...
+Dialogue: 0,1:10:00.83,1:10:03.69,Default,NOZOMI,0,0,0,,Who's better, you or me?
+Dialogue: 0,1:10:05.89,1:10:07.87,Default,NOZOMI,0,0,0,,It's time to settle this.
+Dialogue: 0,1:10:08.76,1:10:10.20,Default,NAMEK,0,0,0,,O-Onda!
+Dialogue: 0,1:10:10.20,1:10:12.45,Default,NAMEK,0,0,0,,Wh-What are you doing here?
+Dialogue: 0,1:10:12.78,1:10:13.86,Default,NAMEK,0,0,0,,Where's Heicho?
+Dialogue: 0,1:10:15.21,1:10:17.21,Default,SIGN,0,0,0,,{\bord0\shad0\fs18\an7\fay-0.35\fscx90\fax-0.05\c&H4E5047&\pos(371.333,104.666)\frx4\fry340}Boys' Restroom
+Dialogue: 0,1:10:23.45,1:10:29.22,Default,NOZOMI,0,0,0,,I'll show you what a girl like me \Ncan do against a boy like you.
+Dialogue: 0,1:10:30.49,1:10:33.47,Default,NAMEK,0,0,0,,Don't blame me if you get injured.
+Dialogue: 0,1:10:34.11,1:10:35.48,Default,NOZOMI,0,0,0,,Good.
+Dialogue: 0,1:10:35.48,1:10:38.48,Default,SIGN,0,0,0,,{\fs32\bord4\shad0\an7\fsp2.5\blur0.4\3c&H342E26&\pos(10.667,250.667)\frz4.844}Consumed By Fire
+Dialogue: 0,1:10:35.48,1:10:40.14,Top,EGAMI,0,0,0,,Egami West! Egami West!
+Dialogue: 0,1:10:38.92,1:10:40.14,Default,MORITA,0,0,0,,Watch the wings!
+Dialogue: 0,1:10:40.48,1:10:41.30,Default,KISHI,0,0,0,,Hey!
+Dialogue: 0,1:10:40.48,1:10:41.55,Top,SATO,0,0,0,,Someone else help!
+Dialogue: 0,1:10:41.89,1:10:42.73,Default,NOZOMI,0,0,0,,Pass it back.
+Dialogue: 0,1:10:42.73,1:10:43.55,Default,KISHI,0,0,0,,Junpei.
+Dialogue: 0,1:10:43.55,1:10:44.99,Top,YOSHIMURA,0,0,0,,Stop them on the wing!
+Dialogue: 0,1:10:44.99,1:10:47.07,Top,TAKAHASHI,0,0,0,,It's at your feet! Slow them down!
+Dialogue: 0,1:10:47.70,1:10:49.47,Default,FUJI,0,0,0,,Nice, Junpei!
+Dialogue: 0,1:10:49.47,1:10:50.87,Default,KISHI,0,0,0,,Pass! Pass the ball!
+Dialogue: 0,1:10:50.22,1:10:51.70,Top,YOSHIMURA,0,0,0,,They're coming! Watch your marks, inside!
+Dialogue: 0,1:10:51.70,1:10:53.20,Default,NOZOMI,0,0,0,,Namek.
+Dialogue: 0,1:10:53.54,1:10:54.33,Default,NOZOMI,0,0,0,,Let's do this.
+Dialogue: 0,1:10:59.17,1:11:00.29,Default,ALL,0,0,0,,An elástico?
+Dialogue: 0,1:11:00.71,1:11:03.30,Italics,NAMEK,0,0,0,,With her non-dominant left foot?
+Dialogue: 0,1:11:03.51,1:11:04.88,Default,TERADA,0,0,0,,Tani!
+Dialogue: 0,1:11:13.68,1:11:15.60,Italics,NOZOMI,0,0,0,,Junpei was right.
+Dialogue: 0,1:11:16.36,1:11:17.60,Italics,NOZOMI,0,0,0,,He's strong.
+Dialogue: 0,1:11:19.01,1:11:20.85,Default,NAMEK,0,0,0,,You should go before you get hurt.
+Dialogue: 0,1:11:21.69,1:11:24.86,Default,NAMEK,0,0,0,,The physical difference between \Nmen and women is too great.
+Dialogue: 0,1:11:25.33,1:11:26.39,Default,NAMEK,0,0,0,,That's just how it is.
+Dialogue: 0,1:11:26.99,1:11:29.13,Default,NOZOMI,0,0,0,,We just have different builds!
+Dialogue: 0,1:11:29.13,1:11:31.24,Default,NOZOMI,0,0,0,,Stop bragging about your genetics!
+Dialogue: 0,1:11:31.53,1:11:32.33,Default,NAMEK,0,0,0,,What?
+Dialogue: 0,1:11:39.58,1:11:40.62,Default,NOZOMI,0,0,0,,Ow, ow, ow.
+Dialogue: 0,1:11:41.00,1:11:43.63,Default,YAMADA,0,0,0,,What are you doing here? Where's Junpei?
+Dialogue: 0,1:11:43.63,1:11:46.67,Default,NOZOMI,0,0,0,,Ow. He said his stomach hurt, \Nso he went to the bathroom.
+Dialogue: 0,1:11:46.67,1:11:47.63,Default,NOZOMI,0,0,0,,Ouch!
+Dialogue: 0,1:11:48.24,1:11:49.69,Default,YAMADA,0,0,0,,What if someone finds out?
+Dialogue: 0,1:11:49.69,1:11:51.37,Default,NOZOMI,0,0,0,,We'll probably be disqualified.
+Dialogue: 0,1:11:53.20,1:11:54.51,Default,NOZOMI,0,0,0,,Don't worry about it.
+Dialogue: 0,1:11:54.94,1:11:56.90,Default,NOZOMI,0,0,0,,Just pass the ball to me.
+Dialogue: 0,1:11:56.90,1:11:58.52,Default,NOZOMI,0,0,0,,I'll make sure we win.
+Dialogue: 0,1:12:01.55,1:12:02.43,Default,YAMADA,0,0,0,,No way.
+Dialogue: 0,1:12:03.64,1:12:06.20,Default,NOZOMI,0,0,0,,Then I guess that photo of you wetting \Nthe bed at the kids' team camp—
+Dialogue: 0,1:12:06.20,1:12:07.03,Default,YAMADA,0,0,0,,You can count on me.
+Dialogue: 0,1:12:08.54,1:12:10.80,Default,TAKEI,0,0,0,,Tetsu, is that Onda?
+Dialogue: 0,1:12:10.80,1:12:13.52,Default,TAKEI,0,0,0,,I thought it might be her\N when I heard her voice.
+Dialogue: 0,1:12:13.52,1:12:15.70,Default,YAMADA,0,0,0,,Can't you tell just by looking?
+Dialogue: 0,1:12:16.18,1:12:19.28,Default,SAMEJIMA,0,0,0,,What is that idiot doing?!\NShe'll hurt herself!
+Dialogue: 0,1:12:19.28,1:12:20.53,Default,SAMEJIMA,0,0,0,,Tamotsu, warm up.
+Dialogue: 0,1:12:20.53,1:12:21.29,Default,TAMOTSU,0,0,0,,Yes, sir.
+Dialogue: 0,1:12:21.81,1:12:25.97,Default,SAWA,0,0,0,,But Non-chan plays just as well as \Nthe boys in our intra-squad games.
+Dialogue: 0,1:12:25.97,1:12:27.12,Default,SAWA,0,0,0,,She can do it.
+Dialogue: 0,1:12:28.91,1:12:31.97,Default,SAMEJIMA,0,0,0,,Nobody pushes as hard as they \Ncan during intra-squad games.
+Dialogue: 0,1:12:32.45,1:12:34.80,Default,SAMEJIMA,0,0,0,,Especially not against a girl like Onda.
+Dialogue: 0,1:12:35.71,1:12:38.56,Default,SAMEJIMA,0,0,0,,They go easy on her.
+Dialogue: 0,1:12:38.56,1:12:39.56,Default,SAWA,0,0,0,,What?
+Dialogue: 0,1:12:39.56,1:12:40.82,Default,NOZOMI,0,0,0,,Tetsu, over here!
+Dialogue: 0,1:12:42.06,1:12:43.06,Top,TADANO,0,0,0,,Tetsu, over here!
+Dialogue: 0,1:12:42.25,1:12:44.65,Default,YAMADA,0,0,0,,Damn it. Onda!
+Dialogue: 0,1:12:53.50,1:12:54.39,Top,KUMADA,0,0,0,,Second ball!
+Dialogue: 0,1:12:54.39,1:12:55.91,Top,KANEDA,0,0,0,,Don't hold on to it too long, Junpei!
+Dialogue: 0,1:12:55.62,1:12:57.71,Default,SAMEJIMA,0,0,0,,Onda certainly is amazing.
+Dialogue: 0,1:12:57.71,1:13:01.79,Default,SAMEJIMA,0,0,0,,But intra-squad games are \Nnothing like official games.
+Dialogue: 0,1:13:02.83,1:13:04.54,Default,SAMEJIMA,0,0,0,,How quickly people come at you.
+Dialogue: 0,1:13:04.91,1:13:06.29,Default,SAMEJIMA,0,0,0,,How hard they hit you.
+Dialogue: 0,1:13:07.79,1:13:09.55,Default,SAMEJIMA,0,0,0,,The pressure weighing on you.
+Dialogue: 0,1:13:11.52,1:13:13.55,Default,SAMEJIMA,0,0,0,,Everything is different.
+Dialogue: 0,1:13:16.27,1:13:20.56,Default,SAMEJIMA,0,0,0,,She hasn't played an official game in a\N long time. I'm not sure she can handle it.
+Dialogue: 0,1:13:22.73,1:13:23.63,Default,SAWA,0,0,0,,Non-chan...
+Dialogue: 0,1:13:27.33,1:13:28.53,Default,SAWATARI,0,0,0,,Tadano, over here!
+Dialogue: 0,1:13:28.53,1:13:29.84,Default,SATO,0,0,0,,Don't let them face the goal!
+Dialogue: 0,1:13:31.23,1:13:32.44,Default,TADANO,0,0,0,,Ow!
+Dialogue: 0,1:13:32.44,1:13:33.45,Default,TADANO,0,0,0,,That was a foul!
+Dialogue: 0,1:13:33.45,1:13:35.28,Default,TADANO,0,0,0,,Wait, it was my teammate?
+Dialogue: 0,1:13:35.55,1:13:37.27,Default,KANEDA,0,0,0,,Junpei, what are you doing?
+Dialogue: 0,1:13:37.76,1:13:38.62,Default,YAMADA,0,0,0,,Onda?
+Dialogue: 0,1:13:39.28,1:13:40.75,Default,YAMADA,0,0,0,,What's she doing?
+Dialogue: 0,1:13:40.75,1:13:42.14,Default,TAKEI,0,0,0,,Onda, calm down!
+Dialogue: 0,1:13:42.14,1:13:44.04,Default,TAKEI,0,0,0,,Let Tetsu take the ball!
+Dialogue: 0,1:13:48.41,1:13:49.54,Italics,NOZOMI,0,0,0,,I can't let him beat me.
+Dialogue: 0,1:13:50.77,1:13:52.76,Italics,NOZOMI,0,0,0,,I'll never let him say that again.
+Dialogue: 0,1:13:52.76,1:13:55.47,Italics,NOZOMI,0,0,0,,I'll prove to him that he's wrong!
+Dialogue: 0,1:13:57.32,1:13:59.22,Italics,NOZOMI,0,0,0,,Me! A girl!
+Dialogue: 0,1:14:04.61,1:14:05.61,Italics,YAMADA,0,0,0,,All right!
+Dialogue: 0,1:14:05.61,1:14:06.49,Italics,NOZOMI,0,0,0,,I'm past him!
+Dialogue: 0,1:14:16.21,1:14:17.89,Default,PRINCIPAL,0,0,0,,They took the ball again.
+Dialogue: 0,1:14:24.37,1:14:25.00,Default,TAKEI,0,0,0,,Yikes.
+Dialogue: 0,1:14:25.26,1:14:25.83,Default,YAMADA,0,0,0,,Not good.
+Dialogue: 0,1:14:25.83,1:14:26.58,Default,SAMEJIMA,0,0,0,,Get back!
+Dialogue: 0,1:14:26.80,1:14:27.95,Default,TERADA,0,0,0,,Go!
+Dialogue: 0,1:14:28.67,1:14:32.09,Italics,NAMEK,0,0,0,,That's right. I wanted to change.
+Dialogue: 0,1:14:33.34,1:14:34.13,Default,NAMEK,0,0,0,,Attack quick!
+Dialogue: 0,1:14:35.22,1:14:36.86,Default,KANEDA,0,0,0,,Get back!
+Dialogue: 0,1:14:38.08,1:14:39.99,Default,SAWATARI,0,0,0,,Stop them from passing!
+Dialogue: 0,1:14:39.99,1:14:41.66,Default,SUZUKI,0,0,0,,Get in front of the goal!
+Dialogue: 0,1:14:44.24,1:14:45.36,Default,TADANO,0,0,0,,Second ball!
+Dialogue: 0,1:14:47.41,1:14:48.31,Default,TAKEI,0,0,0,,He's dribbling upfield!
+Dialogue: 0,1:14:48.63,1:14:50.35,Default,YAMADA,0,0,0,,Slow him down!
+Dialogue: 0,1:14:50.77,1:14:54.19,Italics,NAMEK,0,0,0,,Boss, I've improved a little, too.
+Dialogue: 0,1:14:54.86,1:14:58.95,Italics,NAMEK,0,0,0,,My skills still have a way to go, but I've become\N a defender who puts his body on the line.
+Dialogue: 0,1:14:59.97,1:15:02.83,Italics,NAMEK,0,0,0,,I've become a captain.
+Dialogue: 0,1:15:08.27,1:15:09.29,Default,NOZOMI,0,0,0,,Wait!
+Dialogue: 0,1:15:09.29,1:15:10.26,Default,BENCH 1,0,0,0,,He got past them again!
+Dialogue: 0,1:15:10.26,1:15:11.17,Default,BENCH 2,0,0,0,,Nice, captain!
+Dialogue: 0,1:15:18.44,1:15:19.88,Default,NAMEK,0,0,0,,Shimomura!
+Dialogue: 0,1:15:20.97,1:15:21.92,Default,SHIMOMURA,0,0,0,,Captain!
+Dialogue: 0,1:15:26.26,1:15:29.53,Italics,NAMEK,0,0,0,,Eyes on the ball to the very end.
+Dialogue: 0,1:15:42.48,1:15:43.24,Italics,NAMEK,0,0,0,,I am...
+Dialogue: 0,1:15:45.52,1:15:49.00,Italics,NAMEK,0,0,0,,the soccer player Onda Nozomi created.
+Dialogue: 0,1:15:50.81,1:15:51.68,Italics,NAMEK,0,0,0,,That's why...
+Dialogue: 0,1:15:53.34,1:15:54.99,Italics,NAMEK,0,0,0,,I won't let anyone beat me.
+Dialogue: 0,1:16:00.65,1:16:02.34,Default,YOSHIMURA,0,0,0,,Captain!
+Dialogue: 0,1:16:02.55,1:16:03.86,Default,TAKAHASHI,0,0,0,,Nice header.
+Dialogue: 0,1:16:03.86,1:16:04.94,Default,HIROSE,0,0,0,,Nice!
+Dialogue: 0,1:16:04.94,1:16:05.99,Default,NAMEK,0,0,0,,Nice pass.
+Dialogue: 0,1:16:05.99,1:16:06.60,Default,SHIMOMURA,0,0,0,,Thanks.
+Dialogue: 0,1:16:06.18,1:16:07.85,Top,MOB,0,0,0,,He's a tank!
+Dialogue: 0,1:16:07.85,1:16:09.07,Top,GIRL 2,0,0,0,,Egami West is so strong!
+Dialogue: 0,1:16:09.07,1:16:09.86,Top,MOB,0,0,0,,So cool!
+Dialogue: 0,1:16:09.86,1:16:11.10,Default,GIRL 1,0,0,0,,Nice goal!
+Dialogue: 0,1:16:09.86,1:16:11.10,Top,KATO,0,0,0,,Let's shut 'em out like we always do!
+Dialogue: 0,1:16:14.17,1:16:15.55,Default,REF,0,0,0,,Hey, are you okay?
+Dialogue: 0,1:16:16.11,1:16:17.48,Default,REF,0,0,0,,Number 7, can you hear me?
+Dialogue: 0,1:16:17.48,1:16:18.31,Default,YAMADA,0,0,0,,Onda!
+Dialogue: 0,1:16:18.31,1:16:18.99,Default,TAKEI,0,0,0,,Are you okay?!
+Dialogue: 0,1:16:18.99,1:16:19.95,Default,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,1:16:19.95,1:16:21.38,Default,SAMEJIMA,0,0,0,,Tamotsu, get warmed up.
+Dialogue: 0,1:16:21.89,1:16:22.49,Default,,0,0,0,,Yes, sir!
+Dialogue: 0,1:16:22.71,1:16:25.26,Default,KUMADA,0,0,0,,Don't move him. He hit his head.
+Dialogue: 0,1:16:25.26,1:16:25.99,Default,REF,0,0,0,,Medical team!
+Dialogue: 0,1:16:25.64,1:16:26.20,Top,YAMADA,0,0,0,,Hey, Onda!
+Dialogue: 0,1:16:26.20,1:16:26.83,Top,TAKEI,0,0,0,,Hey!
+Dialogue: 0,1:16:26.20,1:16:29.25,Default,SAWA,0,0,0,,Non-chan! Non-chan, are you okay?
+Dialogue: 0,1:16:28.99,1:16:30.02,Top,TAKEI,0,0,0,,Onda, can you hear me?
+Dialogue: 0,1:16:30.02,1:16:33.05,Top,SAWA,0,0,0,,Non-chan! Non-chan, wake up!
+Dialogue: 0,1:16:30.02,1:16:34.25,Italics,NOZOMI,0,0,0,,Again... It's just like that time.
+Dialogue: 0,1:16:33.60,1:16:37.41,Top,SAWA,0,0,0,,Non-chan! Non-chan!
+Dialogue: 0,1:16:34.25,1:16:35.42,Top,TAKEI,0,0,0,,Hey, Onda!
+Dialogue: 0,1:16:35.26,1:16:37.58,Italics,NOZOMI,0,0,0,,Why can't I...
+Dialogue: 0,1:16:37.41,1:16:38.80,Top,YAMADA,0,0,0,,Are you okay, Onda?
+Dialogue: 0,1:16:38.44,1:16:40.56,Italics,NOZOMI,0,0,0,,beat the boys?
+Dialogue: 0,1:16:44.01,1:16:45.47,Flashback,BOY 2,0,0,0,,Hey, pass!
+Dialogue: 0,1:16:45.47,1:16:46.64,Flashback,BOY 3,0,0,0,,Over here!
+Dialogue: 0,1:16:46.64,1:16:48.08,Flashback,BOY 1,0,0,0,,No, over here!
+Dialogue: 0,1:16:48.64,1:16:50.03,Flashback,BOY 1,0,0,0,,Not like that.
+Dialogue: 0,1:16:50.03,1:16:50.96,Flashback,BOY 2,0,0,0,,You suck.
+Dialogue: 0,1:16:50.96,1:16:54.80,Flashback,NOZOMI,0,0,0,,Hey, you boys! You used \Nthis park yesterday, too.
+Dialogue: 0,1:16:54.80,1:16:56.65,Flashback,NOZOMI,0,0,0,,It's our turn today!
+Dialogue: 0,1:16:56.65,1:16:58.56,Flashback,BOY 1,0,0,0,,We're playing soccer right now.
+Dialogue: 0,1:16:58.56,1:17:00.52,Flashback,BOY 3,0,0,0,,Stay out of our way, she-gorilla.
+Dialogue: 0,1:17:01.33,1:17:03.18,Flashback,NOZOMI,0,0,0,,Who are you calling a she-gorilla?!
+Dialogue: 0,1:17:03.18,1:17:06.75,Flashback,SAWA,0,0,0,,Let's go, Non-chan. \NWe can jump rope over there.
+Dialogue: 0,1:17:07.65,1:17:10.53,Flashback,NOZOMI,0,0,0,,Okay, if I beat you guys at soccer, \Nyou'll get out of the way.
+Dialogue: 0,1:17:10.53,1:17:11.30,Flashback,SAWA,0,0,0,,Huh?
+Dialogue: 0,1:17:11.30,1:17:14.88,Flashback,BOY 1,0,0,0,,What? Have you ever played soccer?
+Dialogue: 0,1:17:15.97,1:17:19.62,Flashback,NOZOMI,0,0,0,,No, but I doubt I'd lose to people like you.
+Dialogue: 0,1:17:19.62,1:17:21.78,Flashback,SAWA,0,0,0,,Don't do this.
+Dialogue: 0,1:17:20.34,1:17:21.78,Flashback,BOYS,0,0,0,,What?!
+Dialogue: 0,1:17:21.78,1:17:25.68,Flashback,NOZOMI,0,0,0,,Sacchan, I promise I'll take back the park.
+Dialogue: 0,1:17:32.41,1:17:33.45,Flashback,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,1:17:35.28,1:17:36.26,Flashback,BOY 2,0,0,0,,Too easy.
+Dialogue: 0,1:17:36.26,1:17:37.62,Flashback,BOY 4,0,0,0,,She's just a girl after all.
+Dialogue: 0,1:17:38.45,1:17:40.32,Flashback,BOY 1,0,0,0,,Why, you...
+Dialogue: 0,1:17:40.59,1:17:41.98,Flashback,BOY 1,0,0,0,,You little...
+Dialogue: 0,1:17:42.69,1:17:44.68,Flashback,SAWA,0,0,0,,Non-chan, are you okay?
+Dialogue: 0,1:17:45.49,1:17:46.70,Flashback,BOY 1,0,0,0,,Do you get it now?
+Dialogue: 0,1:17:46.95,1:17:50.14,Flashback,BOY 1,0,0,0,,That's what you get for \Ntrying to play a boys' sport.
+Dialogue: 0,1:17:50.45,1:17:54.46,Flashback,NOZOMI,0,0,0,,You keep pushing me over!\NHow is this a boys' sport?
+Dialogue: 0,1:17:54.46,1:17:56.46,Flashback,BOY 1,0,0,0,,This is how the pros play.
+Dialogue: 0,1:17:56.46,1:17:58.96,Flashback,BOY 3,0,0,0,,Not that a girl would understand.
+Dialogue: 0,1:17:58.96,1:18:01.19,Flashback,BOY 2,0,0,0,,Don't even think about\N challenging a boy again.
+Dialogue: 0,1:18:01.19,1:18:03.26,Flashback,BOY 4,0,0,0,,Go home and play house.
+Dialogue: 0,1:18:04.48,1:18:08.55,Flashback,NOZOMI,0,0,0,,There's nothing fun about your rough soccer!
+Dialogue: 0,1:18:13.77,1:18:14.91,Default,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,1:18:14.91,1:18:15.77,Default,YAMADA,0,0,0,,Take!
+Dialogue: 0,1:18:16.39,1:18:18.67,Default,REF,0,0,0,,He seems to be all right.
+Dialogue: 0,1:18:22.11,1:18:24.32,Default,NAMEK,0,0,0,,Let's go over our defending\N before we restart.
+Dialogue: 0,1:18:24.32,1:18:25.23,Default,ALL,0,0,0,,Yes, sir.
+Dialogue: 0,1:18:25.23,1:18:27.16,Default,SAWA,0,0,0,,Are you okay, Non-chan?
+Dialogue: 0,1:18:33.56,1:18:34.54,Default,SAWA,0,0,0,,Uh, Non-chan?
+Dialogue: 0,1:18:36.34,1:18:40.48,Flashback,NOZOMI,0,0,0,,There's nothing fun about your rough soccer!
+Dialogue: 0,1:18:46.45,1:18:47.80,Default,NOZOMI,0,0,0,,Sacchan.
+Dialogue: 0,1:18:48.86,1:18:51.99,Default,NOZOMI,0,0,0,,My past self got mad at me.
+Dialogue: 0,1:18:55.43,1:18:56.69,Default,SAWA,0,0,0,,Uh... Non-chan!
+Dialogue: 0,1:19:09.32,1:19:12.20,Default,NAMEK,0,0,0,,What... What are you plotting?
+Dialogue: 0,1:19:15.24,1:19:16.95,Default,NOZOMI,0,0,0,,Magnificent soccer.
+Dialogue: 0,1:19:20.19,1:19:22.52,Default,NOZOMI,0,0,0,,I just remembered something important.
+Dialogue: 0,1:19:22.52,1:19:23.62,Default,NAMEK,0,0,0,,What?
+Dialogue: 0,1:19:23.62,1:19:25.71,Default,NOZOMI,0,0,0,,The reason I started playing soccer.
+Dialogue: 0,1:19:29.72,1:19:32.47,Default,SIGN LEFT,0,0,0,,{\fnArial\bord0\shad0\fs12\fscx85\fay-0.03\pos(192.667,74.667)}Fuji Daiichi Middle School
+Dialogue: 0,1:19:29.72,1:19:32.47,Default,SIGN RIGHT,0,0,0,,{\fnArial\bord0\shad0\fs12\fscx85\fay-0.03\pos(458.667,64.667)}Egami West Middle School
+Dialogue: 0,1:19:35.27,1:19:39.77,Italics,NOZOMI,0,0,0,,I finally realized that \NI don't need to become you.
+Dialogue: 0,1:19:36.35,1:19:38.99,Top,NAMEK,0,0,0,,Let's sit on this goal. Don't force it.
+Dialogue: 0,1:19:38.99,1:19:40.79,Top,NAMEK,0,0,0,,Let them attack from their own half.
+Dialogue: 0,1:19:41.79,1:19:42.36,Default,NOZOMI,0,0,0,,Okay.
+Dialogue: 0,1:19:43.53,1:19:45.23,Default,NOZOMI,0,0,0,,It's time to enjoy soccer.
+Dialogue: 0,1:19:47.25,1:19:48.23,Italics,NAMEK,0,0,0,,She ran inside.
+Dialogue: 0,1:19:48.23,1:19:48.85,Default,NOZOMI,0,0,0,,Tetsu!
+Dialogue: 0,1:19:49.69,1:19:50.75,Default,NAMEK,0,0,0,,Stop Number 7.
+Dialogue: 0,1:19:50.75,1:19:51.38,Default,KATO,0,0,0,,Yes, sir.
+Dialogue: 0,1:19:52.99,1:19:53.49,Default,KATO,0,0,0,,What?
+Dialogue: 0,1:19:54.24,1:19:55.43,Italics,NAMEK,0,0,0,,A d-dummy?
+Dialogue: 0,1:19:55.43,1:19:56.67,Default,NOZOMI,0,0,0,,Take, back to me!
+Dialogue: 0,1:19:56.67,1:19:57.73,Default,TAKAHASHI,0,0,0,,They're shooting!
+Dialogue: 0,1:20:00.33,1:20:01.71,Default,SAMEJIMA,0,0,0,,A curling shot?
+Dialogue: 0,1:20:05.37,1:20:07.05,Top,SAWA,0,0,0,,No!
+Dialogue: 0,1:20:05.37,1:20:07.05,Default,ALL,0,0,0,,The crossbar?
+Dialogue: 0,1:20:09.09,1:20:09.73,Default,SAMEJIMA,0,0,0,,Tamotsu.
+Dialogue: 0,1:20:09.73,1:20:10.46,Default,TAMOTSU,0,0,0,,Yes?
+Dialogue: 0,1:20:11.11,1:20:12.66,Default,SAMEJIMA,0,0,0,,Don't sub in just yet.
+Dialogue: 0,1:20:12.66,1:20:13.57,Default,TAMOTSU,0,0,0,,Okay.
+Dialogue: 0,1:20:14.05,1:20:15.37,Default,NOZOMI,0,0,0,,Pass to me.
+Dialogue: 0,1:20:14.48,1:20:15.37,Top,YOSHIMURA,0,0,0,,Get on Number 7!
+Dialogue: 0,1:20:15.37,1:20:17.37,Top,TAKAHASHI,0,0,0,,Watch Number 9! They're passing!
+Dialogue: 0,1:20:18.88,1:20:20.62,Default,KISHI,0,0,0,,Help him! Get in front of the goal!
+Dialogue: 0,1:20:20.62,1:20:21.14,Default,SAWATARI,0,0,0,,Move in!
+Dialogue: 0,1:20:21.35,1:20:21.98,Default,SAMEJIMA,0,0,0,,All right!
+Dialogue: 0,1:20:21.98,1:20:24.27,Default,TERADA,0,0,0,,Stop them from shooting!
+Dialogue: 0,1:20:22.87,1:20:24.27,Top,WATABE,0,0,0,,Block their shot!
+Dialogue: 0,1:20:24.27,1:20:25.02,Default,TAKEI,0,0,0,,I got this!
+Dialogue: 0,1:20:26.42,1:20:27.15,Default,TAKEI,0,0,0,,The crossbar?
+Dialogue: 0,1:20:27.36,1:20:28.36,Default,SHIMOMURA,0,0,0,,Second ball!
+Dialogue: 0,1:20:28.36,1:20:29.36,Default,KUMADA,0,0,0,,The ball's free!
+Dialogue: 0,1:20:29.88,1:20:31.45,Italics,YAMADA,0,0,0,,Wait for the ball to fall...
+Dialogue: 0,1:20:32.12,1:20:33.99,Italics,YAMADA,0,0,0,,Then, at just the right moment...
+Dialogue: 0,1:20:33.99,1:20:35.13,Default,YAMADA,0,0,0,,Blast it!
+Dialogue: 0,1:20:36.58,1:20:38.08,Default,PRINCIPAL,0,0,0,,So close.
+Dialogue: 0,1:20:38.40,1:20:40.02,Top,HAYASHI,0,0,0,,Nice shot, Tetsu!
+Dialogue: 0,1:20:39.16,1:20:40.02,Default,YAMADA,0,0,0,,Damn.
+Dialogue: 0,1:20:40.85,1:20:42.58,Default,OKAMUNE,0,0,0,,So close!
+Dialogue: 0,1:20:40.85,1:20:42.58,Top,KANEDA,0,0,0,,Keep raining in shots!
+Dialogue: 0,1:20:45.66,1:20:47.84,Default,TERADA,0,0,0,,Number 7's vibe has changed.
+Dialogue: 0,1:20:47.84,1:20:51.43,Top,NOZOMI,0,0,0,,Hey, Take. Put one away already, damn it!
+Dialogue: 0,1:20:48.46,1:20:50.24,Italics,NAMEK,0,0,0,,She makes a better passer.
+Dialogue: 0,1:20:51.43,1:20:53.45,Top,NOZOMI,0,0,0,,Do you know how many \Nchances I've created for—
+Dialogue: 0,1:20:52.03,1:20:53.84,Default,YAMADA,0,0,0,,Don't get ahead of yourself.
+Dialogue: 0,1:20:53.45,1:20:53.84,Top,NOZOMI,0,0,0,,Ow.
+Dialogue: 0,1:20:54.52,1:20:56.60,Default,YAMADA,0,0,0,,You're not yourself today.
+Dialogue: 0,1:20:57.10,1:20:58.47,Default,NOZOMI,0,0,0,,Tetsu...
+Dialogue: 0,1:20:58.47,1:21:01.33,Default,YAMADA,0,0,0,,But that wasn't bad.
+Dialogue: 0,1:21:05.93,1:21:08.11,Default,NOZOMI,0,0,0,,I'd forgotten.
+Dialogue: 0,1:21:08.68,1:21:13.53,Flashback,SAWA,0,0,0,,After all, nothing beats playing \Nsoccer with your friends.
+Dialogue: 0,1:21:16.39,1:21:19.39,Default,NOZOMI,0,0,0,,This isn't just my game.
+Dialogue: 0,1:21:20.13,1:21:22.18,Default,NOZOMI,0,0,0,,It's our game.
+Dialogue: 0,1:21:23.29,1:21:26.07,Default,TAKEI,0,0,0,,I never thought I'd hear Onda \Nsay something so commendable.
+Dialogue: 0,1:21:26.60,1:21:29.31,Default,NOZOMI,0,0,0,,If you miss the next one, \NI'll knock you on your ass!
+Dialogue: 0,1:21:32.76,1:21:36.73,Default,TAKEI,0,0,0,,Wow. She'd be cute if she kept her mouth shut.
+Dialogue: 0,1:21:37.20,1:21:39.06,Default,YAMADA,0,0,0,,That's how Onda should be.
+Dialogue: 0,1:21:41.09,1:21:42.95,Default,NAMEK,0,0,0,,So you're not subbing out, huh?
+Dialogue: 0,1:21:45.20,1:21:47.50,Default,NOZOMI,0,0,0,,Stop me if you can.
+Dialogue: 0,1:21:48.75,1:21:50.07,Default,NAMEK,0,0,0,,I will.
+Dialogue: 0,1:21:52.43,1:21:55.07,Default,NOZOMI,0,0,0,,Don't take your eyes off of me.
+Dialogue: 0,1:21:58.07,1:21:59.29,Default,SAWATARI,0,0,0,,Pass the ball around!
+Dialogue: 0,1:21:59.29,1:22:00.08,Default,NAMEK,0,0,0,,Track back!
+Dialogue: 0,1:22:00.39,1:22:01.09,Default,KATO,0,0,0,,Get them!
+Dialogue: 0,1:22:01.09,1:22:02.33,Default,KANEDA,0,0,0,,Make yourselves open!
+Dialogue: 0,1:22:02.33,1:22:03.81,Top,KUMADA,0,0,0,,They're in behind!
+Dialogue: 0,1:22:02.96,1:22:05.25,Default,SAWA,0,0,0,,Things are starting to look up.
+Dialogue: 0,1:22:05.25,1:22:06.83,Default,SAMEJIMA,0,0,0,,It's the Onda effect.
+Dialogue: 0,1:22:06.83,1:22:08.00,Top,YAMADA,0,0,0,,Face forward!
+Dialogue: 0,1:22:08.00,1:22:13.03,Default,SAMEJIMA,0,0,0,,By sending pinpoint passes into the open\N spaces, she draws in her teammates.
+Dialogue: 0,1:22:13.92,1:22:22.87,Default,SAMEJIMA,0,0,0,,It produces fluid position changes, \Ndirect play, and beautiful passing work.
+Dialogue: 0,1:22:28.16,1:22:29.52,Default,NOZOMI,0,0,0,,Missed again!
+Dialogue: 0,1:22:30.09,1:22:33.03,Italics,SAMEJIMA,0,0,0,,She has the developing body\N of a middle schooler.
+Dialogue: 0,1:22:33.32,1:22:37.33,Italics,SAMEJIMA,0,0,0,,On top of that, I was hesitant to put her in\N because I was worried what would happen
+Dialogue: 0,1:22:37.33,1:22:40.50,Italics,SAMEJIMA,0,0,0,,if she crashed into a boy with \Nthe undeveloped body of a girl.
+Dialogue: 0,1:22:41.29,1:22:44.31,Italics,SAMEJIMA,0,0,0,,It's been known to end some girls' careers.
+Dialogue: 0,1:22:45.05,1:22:46.87,Italics,SAMEJIMA,0,0,0,,But so what?
+Dialogue: 0,1:22:47.21,1:22:51.13,Italics,SAMEJIMA,0,0,0,,That wild bronco is having fun.
+Dialogue: 0,1:23:02.79,1:23:07.04,Default,SAMEJIMA,0,0,0,,They're playing real soccer.
+Dialogue: 0,1:23:11.15,1:23:12.19,Default,WATABE,0,0,0,,Help out, wingers!
+Dialogue: 0,1:23:12.88,1:23:14.24,Default,MOB,0,0,0,,Number 7's on the ball.
+Dialogue: 0,1:23:14.24,1:23:15.40,Default,PRINCIPAL,0,0,0,,Go!
+Dialogue: 0,1:23:15.40,1:23:16.87,Default,MORITA,0,0,0,,Number 7's coming!
+Dialogue: 0,1:23:16.87,1:23:18.22,Default,SAWATARI,0,0,0,,Junpei, dribble upfield!
+Dialogue: 0,1:23:19.15,1:23:21.77,Top,SAEKI,0,0,0,,They're running it in! \NDon't let them come inside!
+Dialogue: 0,1:23:20.82,1:23:21.95,Default,SHIMOMURA,0,0,0,,They might still pass it!
+Dialogue: 0,1:23:21.78,1:23:22.66,Top,SHIMOMURA,0,0,0,,Get on Number 9!
+Dialogue: 0,1:23:22.45,1:23:23.30,Default,NOZOMI,0,0,0,,Here we go.
+Dialogue: 0,1:23:23.30,1:23:24.41,Top,YOSHIMURA,0,0,0,,Number 6 is coming!
+Dialogue: 0,1:23:23.30,1:23:24.41,Default,OKAMUNE,0,0,0,,Get them!
+Dialogue: 0,1:23:24.73,1:23:25.41,Italics,NAMEK,0,0,0,,Which way?
+Dialogue: 0,1:23:25.69,1:23:27.15,Italics,NAMEK,0,0,0,,Side to side, or back then forward?
+Dialogue: 0,1:23:28.79,1:23:29.79,Default,NAMEK,0,0,0,,Passing to Tecchan?
+Dialogue: 0,1:23:33.54,1:23:34.55,Default,NAMEK,0,0,0,,A dummy run?
+Dialogue: 0,1:23:34.55,1:23:36.05,Default,YAMADA,0,0,0,,Go, Onda!
+Dialogue: 0,1:23:36.39,1:23:37.20,Default,NOZOMI,0,0,0,,Tetsu...
+Dialogue: 0,1:23:37.89,1:23:38.80,Default,NOZOMI,0,0,0,,Thanks.
+Dialogue: 0,1:23:38.60,1:23:39.84,Top,TAKAHASHI,0,0,0,,Block the shot!
+Dialogue: 0,1:23:39.84,1:23:40.59,Default,WATASE,0,0,0,,Crush them!
+Dialogue: 0,1:23:40.59,1:23:41.34,Default,KATO,0,0,0,,You're going nowhere!
+Dialogue: 0,1:23:42.11,1:23:44.35,Italics,NOZOMI,0,0,0,,If I don't stand a chance \Nagainst their physical strength...
+Dialogue: 0,1:23:45.92,1:23:49.10,Italics,NOZOMI,0,0,0,,then I'll crush them in \Nevery other way I can.
+Dialogue: 0,1:23:49.84,1:23:51.13,Default,KATO,0,0,0,,It's going to Number 9!
+Dialogue: 0,1:23:51.92,1:23:52.70,Default,KATO,0,0,0,,Stop them!
+Dialogue: 0,1:23:53.52,1:23:54.27,Default,TERADA,0,0,0,,He passed it...
+Dialogue: 0,1:23:54.50,1:23:55.02,Default,SAMEJIMA,0,0,0,,...backwards!
+Dialogue: 0,1:23:55.02,1:23:56.53,Top,SUZUKI,0,0,0,,Number 7 is coming!
+Dialogue: 0,1:23:56.53,1:23:57.53,Default,TAKEI,0,0,0,,The goal's gaping!
+Dialogue: 0,1:23:57.79,1:23:58.15,Default,YAMADA,0,0,0,,Go!
+Dialogue: 0,1:23:58.15,1:23:59.68,Default,SAWA,0,0,0,,Go for it!
+Dialogue: 0,1:24:13.17,1:24:14.00,Default,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,1:24:14.00,1:24:14.54,Default,SAMEJIMA,0,0,0,,Onda!
+Dialogue: 0,1:24:18.04,1:24:19.30,Default,HIROSE,0,0,0,,It's a yellow card.
+Dialogue: 0,1:24:19.63,1:24:20.78,Default,KATO,0,0,0,,That was close.
+Dialogue: 0,1:24:20.78,1:24:21.42,Default,YAMADA,0,0,0,,Onda.
+Dialogue: 0,1:24:21.42,1:24:22.61,Default,TAKEI,0,0,0,,A yellow card?
+Dialogue: 0,1:24:22.61,1:24:23.82,Italics,NAMEK,0,0,0,,I screwed up.
+Dialogue: 0,1:24:27.14,1:24:27.85,Italics,NAMEK,0,0,0,,Boss...
+Dialogue: 0,1:24:27.85,1:24:30.11,Default,TAKEI,0,0,0,,That was a red card! That was \Na clear goal-scoring opportunity!
+Dialogue: 0,1:24:30.11,1:24:30.85,Default,YAMADA,0,0,0,,You idiot, Take.
+Dialogue: 0,1:24:31.09,1:24:32.60,Default,YAMADA,0,0,0,,Don't argue with the ref.
+Dialogue: 0,1:24:32.60,1:24:33.44,Default,TAKEI,0,0,0,,Yeah, but—
+Dialogue: 0,1:24:33.44,1:24:34.36,Default,YAMADA,0,0,0,,No buts.
+Dialogue: 0,1:24:34.86,1:24:36.67,Default,NOZOMI,0,0,0,,Namek!
+Dialogue: 0,1:24:36.67,1:24:38.50,Default,KATO,0,0,0,,Captain, we should form a wall.
+Dialogue: 0,1:24:39.55,1:24:40.95,Default,NAMEK,0,0,0,,Uh, right.
+Dialogue: 0,1:24:46.76,1:24:48.33,Default,TAKEI,0,0,0,,Are you okay, Onda?
+Dialogue: 0,1:24:48.65,1:24:51.96,Default,NOZOMI,0,0,0,,Damn it. He stole my thunder.
+Dialogue: 0,1:24:55.87,1:24:57.75,Italics,NOZOMI,0,0,0,,It... It hurts.
+Dialogue: 0,1:25:00.05,1:25:04.72,Italics,NOZOMI,0,0,0,,But if anyone notices, I'll be subbed out.
+Dialogue: 0,1:25:05.73,1:25:10.23,Italics,NOZOMI,0,0,0,,Why now? I'm so close.
+Dialogue: 0,1:25:12.08,1:25:12.84,Default,YAMADA,0,0,0,,Onda.
+Dialogue: 0,1:25:18.18,1:25:20.12,Default,NOZOMI,0,0,0,,Wh-What was that for?!
+Dialogue: 0,1:25:20.12,1:25:23.88,Default,YAMADA,0,0,0,,I knew it. Your foot's injured, isn't it?
+Dialogue: 0,1:25:28.81,1:25:29.81,Default,SAMEJIMA,0,0,0,,What's wrong?
+Dialogue: 0,1:25:34.47,1:25:42.38,Default,NOZOMI,0,0,0,,Despite dislocating his shoulder in the 1970 \NWorld Cup, Beckenbauer kept on fighting.
+Dialogue: 0,1:25:43.93,1:25:48.89,Default,NOZOMI,0,0,0,,There's nothing he can do that I can't.
+Dialogue: 0,1:25:52.45,1:25:55.39,Default,SAMEJIMA,0,0,0,,Tetsu, Take. Did something happen?
+Dialogue: 0,1:25:57.17,1:25:59.15,Default,YAMADA,0,0,0,,Oh, it's nothing.
+Dialogue: 0,1:26:04.05,1:26:06.16,Default,YAMADA,0,0,0,,You and I are going down \Ntogether in this game.
+Dialogue: 0,1:26:08.95,1:26:11.70,Default,YAMADA,0,0,0,,We don't need a Nedvěd, a Vieri, or a Totti.
+Dialogue: 0,1:26:12.34,1:26:13.91,Default,YAMADA,0,0,0,,Or a Baggio, either.
+Dialogue: 0,1:26:15.28,1:26:18.04,Default,YAMADA,0,0,0,,We just need you.
+Dialogue: 0,1:26:25.28,1:26:27.24,Default,TAKEI,0,0,0,,It's your first game in a while, right?
+Dialogue: 0,1:26:27.24,1:26:28.59,Default,TAKEI,0,0,0,,Do what you want.
+Dialogue: 0,1:26:29.39,1:26:30.88,Default,YAMADA,0,0,0,,We'll watch your back.
+Dialogue: 0,1:26:36.69,1:26:38.64,Default,YAMADA,0,0,0,,Okay, let's score this one!
+Dialogue: 0,1:26:38.64,1:26:39.56,Default,ALL,0,0,0,,Yeah!
+Dialogue: 0,1:26:42.57,1:26:43.65,Default,SIGN LEFT,0,0,0,,{\fnArial\bord0\shad0\blur0.26\fs12\fscx85\t(\fscx65\fscy80)\fay-0.03\move(192.667,67.333,208,97)}Fuji Daiichi Middle School
+Dialogue: 0,1:26:42.57,1:26:43.65,Default,SIGN RIGHT,0,0,0,,{\fnArial\bord0\shad0\fs12\fscx85\t(\fscx65\fscy80)\fay-0.03\move(494,56.667,422,88)}Egami West Middle School
+Dialogue: 0,1:26:43.65,1:26:44.19,Default,SIGN LEFT,0,0,0,,{\fnArial\bord0\shad0\fs12\blur0.26\fscx65\fscy80\t(\fscx57\fscy72)\fay-0.03\move(208,97.333,210,101)}Fuji Daiichi Middle School
+Dialogue: 0,1:26:43.65,1:26:44.19,Default,SIGN RIGHT,0,0,0,,{\fnArial\bord0\shad0\fs12\fscx65\fscy80\t(\fscx57\fscy72)\fay-0.03\move(422,88,410,93)}Egami West Middle School
+Dialogue: 0,1:26:44.19,1:26:45.32,Default,SIGN LEFT,0,0,0,,{\fnArial\bord0\shad0\fs12\blur0.26\t(0,195,\blur1)\fscx57\fscy72\fay-0.03\pos(210,101)}Fuji Daiichi Middle School
+Dialogue: 0,1:26:44.19,1:26:45.32,Default,SIGN RIGHT,0,0,0,,{\fnArial\bord0\shad0\fs12\fscx57\fscy72\blur0.26\t(0,195,\blur1)\fay-0.03\pos(410,93)}Egami West Middle School
+Dialogue: 0,1:26:46.08,1:26:47.82,Default,SAWA,0,0,0,,We're running out of time.
+Dialogue: 0,1:26:48.43,1:26:50.10,Default,SAWA,0,0,0,,At this rate, we'll lose.
+Dialogue: 0,1:26:50.97,1:26:52.08,Default,SAWA,0,0,0,,Good luck.
+Dialogue: 0,1:27:01.97,1:27:05.09,Italics,SAMEJIMA,0,0,0,,That idiot. She's a mess.
+Dialogue: 0,1:27:05.64,1:27:08.47,Italics,SAMEJIMA,0,0,0,,Was she that desperate to play?
+Dialogue: 0,1:27:07.51,1:27:09.34,Top,SAWATARI,0,0,0,,Junpei, over here! Pass!
+Dialogue: 0,1:27:09.34,1:27:11.43,Top,SAEKI,0,0,0,,Number 9's coming!
+Dialogue: 0,1:27:10.68,1:27:11.18,Default,TAKEI,0,0,0,,Onda!
+Dialogue: 0,1:27:12.43,1:27:13.45,Default,NOZOMI,0,0,0,,Take!
+Dialogue: 0,1:27:13.45,1:27:14.39,Default,TAKAHASHI,0,0,0,,Intercept it!
+Dialogue: 0,1:27:16.10,1:27:17.39,Default,TERADA,0,0,0,,A through ball?
+Dialogue: 0,1:27:17.39,1:27:18.66,Default,KITASAWA,0,0,0,,Go!
+Dialogue: 0,1:27:18.66,1:27:19.60,Default,MIURA,0,0,0,,Score!
+Dialogue: 0,1:27:18.66,1:27:20.15,Top,ICHIMURA,0,0,0,,Just leave two guys at the back!
+Dialogue: 0,1:27:21.33,1:27:25.08,Italics,SAMEJIMA,0,0,0,,I was wrong. It's better that Onda's a girl.
+Dialogue: 0,1:27:25.80,1:27:31.60,Italics,SAMEJIMA,0,0,0,,She might just be the one who can raise \Nthe level of Japanese women's soccer.
+Dialogue: 0,1:27:32.48,1:27:34.12,Default,KISHI,0,0,0,,Take, over here!
+Dialogue: 0,1:27:34.72,1:27:36.88,Default,SATO,0,0,0,,Number 9's coming! Stop them!
+Dialogue: 0,1:27:36.19,1:27:37.64,Default,KATO,0,0,0,,On the right! Slide in!
+Dialogue: 0,1:27:37.64,1:27:39.18,Default,SATO,0,0,0,,Don't let them pass! Someone go!
+Dialogue: 0,1:27:39.18,1:27:40.99,Default,YAMADA,0,0,0,,Sawatari, open on your right!
+Dialogue: 0,1:27:47.64,1:27:48.47,Default,NOZOMI,0,0,0,,Three guys?
+Dialogue: 0,1:27:48.47,1:27:49.30,Default,TERADA,0,0,0,,Got him!
+Dialogue: 0,1:27:49.69,1:27:53.55,Default,YAMADA,0,0,0,,They're gunning for her. They plan to steal \Nit from Onda since it keeps going to her.
+Dialogue: 0,1:27:53.93,1:27:55.06,Default,TAKEI,0,0,0,,If they take it now...
+Dialogue: 0,1:27:56.09,1:27:57.45,Default,TAKEI,0,0,0,,They can counterattack!
+Dialogue: 0,1:28:12.57,1:28:14.91,Default,SAWA,0,0,0,,Non-chan!
+Dialogue: 0,1:28:15.62,1:28:17.33,Flashback,SAWA,0,0,0,,Non-chan's soccer is...
+Dialogue: 0,1:28:27.19,1:28:28.26,Default,SAWA,0,0,0,,I knew it.
+Dialogue: 0,1:28:37.78,1:28:42.31,Default,SAWA,0,0,0,,Non-chan's soccer is inspiring.
+Dialogue: 0,1:28:46.00,1:28:48.54,Default,SAWA,0,0,0,,That's why it captivates people.
+Dialogue: 0,1:28:51.82,1:28:54.24,Italics,NAMEK,0,0,0,,W-Wow...
+Dialogue: 0,1:28:56.17,1:28:57.99,Default,MOB,0,0,0,,He got past three markers!
+Dialogue: 0,1:28:57.99,1:28:59.39,Default,KATO,0,0,0,,You're not going anywhere!
+Dialogue: 0,1:28:59.39,1:29:01.14,Default,IWASA,0,0,0,,Onda, go!
+Dialogue: 0,1:29:02.57,1:29:03.65,Default,MOB,0,0,0,,He got past a fourth!
+Dialogue: 0,1:29:03.65,1:29:05.96,Default,MOB,0,0,0,,Looking good, Number 7!
+Dialogue: 0,1:29:05.96,1:29:07.34,Default,PRINCIPAL,0,0,0,,Go!
+Dialogue: 0,1:29:06.38,1:29:07.84,Default,TEACHER,0,0,0,,Get past a fifth one!
+Dialogue: 0,1:29:07.84,1:29:10.31,Default,TERADA,0,0,0,,Tani, stop him!
+Dialogue: 0,1:29:10.31,1:29:11.43,Default,HIROSE,0,0,0,,Captain, please!
+Dialogue: 0,1:29:11.43,1:29:12.55,Default,SAWA,0,0,0,,It's a one-on-one.
+Dialogue: 0,1:29:12.55,1:29:13.59,Default,SAMEJIMA,0,0,0,,Keep going!
+Dialogue: 0,1:29:15.70,1:29:17.83,Italics,SAMEJIMA,0,0,0,,Show them how you feel.
+Dialogue: 0,1:29:18.40,1:29:20.54,Italics,SAMEJIMA,0,0,0,,Make them eat their words.
+Dialogue: 0,1:29:21.10,1:29:23.60,Italics,SAMEJIMA,0,0,0,,Shine. Shine!
+Dialogue: 0,1:29:24.59,1:29:26.11,Italics,NOZOMI,0,0,0,,Let's go, let's go.
+Dialogue: 0,1:29:26.49,1:29:28.61,Italics,NAMEK,0,0,0,,Don't be a baby. Don't let her overwhelm you.
+Dialogue: 0,1:29:29.21,1:29:33.36,Italics,NAMEK,0,0,0,,You worked hard because you wanted her \Nrecognition, and for her to be happy for you.
+Dialogue: 0,1:29:34.24,1:29:35.61,Italics,NOZOMI,0,0,0,,That's odd.
+Dialogue: 0,1:29:36.35,1:29:41.87,Italics,NOZOMI,0,0,0,,My foot hurts and my body's \Nworn out, but my heart is pounding.
+Dialogue: 0,1:29:42.99,1:29:44.77,Italics,NOZOMI,0,0,0,,I want to stay here forever.
+Dialogue: 0,1:29:46.38,1:29:48.88,Italics,NOZOMI,0,0,0,,This is how soccer should be played.
+Dialogue: 0,1:29:49.20,1:29:51.63,Italics,NAMEK,0,0,0,,Will she pass or go it alone?
+Dialogue: 0,1:29:52.26,1:29:53.75,Italics,NOZMI,0,0,0,,Let's go, let's go.
+Dialogue: 0,1:29:54.32,1:29:55.26,Italics,NOZMI,0,0,0,,Let's go!
+Dialogue: 0,1:29:57.12,1:29:57.51,Default,YAMADA,0,0,0,,Go!
+Dialogue: 0,1:29:57.78,1:29:58.64,Default,TAKEI,0,0,0,,Go!
+Dialogue: 0,1:29:59.12,1:29:59.76,Default,SAMEJIMA,0,0,0,,Go.
+Dialogue: 0,1:30:07.92,1:30:09.66,Default,BOTH,0,0,0,,Yes!
+Dialogue: 0,1:30:10.59,1:30:11.48,Default,NAMEK,0,0,0,,Wait!
+Dialogue: 0,1:30:11.91,1:30:14.95,Italics,NAMEK,0,0,0,,Wait, wait, wait!
+Dialogue: 0,1:30:14.95,1:30:16.37,Italics,NAMEK,0,0,0,,Wait, wait!
+Dialogue: 0,1:30:17.00,1:30:18.53,Flashback,NAMEK,0,0,0,,Wait!
+Dialogue: 0,1:30:18.53,1:30:21.73,Flashback,NAMEK,0,0,0,,I could never be like you, boss.
+Dialogue: 0,1:30:22.94,1:30:25.00,Flashback,NOZOMI,0,0,0,,You don't have to become me.
+Dialogue: 0,1:30:26.05,1:30:27.89,Flashback,NOZOMI,0,0,0,,You can just be you.
+Dialogue: 0,1:30:28.87,1:30:32.75,Flashback,NOZOMI,0,0,0,,Become your own player\N who no one else can imitate.
+Dialogue: 0,1:30:34.27,1:30:35.26,Default,NAMEK,0,0,0,,Wait!
+Dialogue: 0,1:30:37.65,1:30:40.10,Top,OKAMUNE,0,0,0,,This is it! Get in front of the goal!
+Dialogue: 0,1:30:42.16,1:30:43.49,Default,NAMEK,0,0,0,,All right! I blocked it!
+Dialogue: 0,1:30:43.49,1:30:44.35,Default,NOZOMI,0,0,0,,It's not over yet!
+Dialogue: 0,1:30:44.17,1:30:46.81,Top,TADANO,0,0,0,,Second ball! It's still in play!
+Dialogue: 0,1:30:49.17,1:30:51.44,Italics,NAMEK,0,0,0,,I caught up. I'm faster.
+Dialogue: 0,1:30:52.69,1:30:53.82,Italics,NAMEK,0,0,0,,I can take it from her.
+Dialogue: 0,1:31:06.41,1:31:07.92,Default,ALL,0,0,0,,A roulette!
+Dialogue: 0,1:31:10.15,1:31:11.33,Default,NAMEK,0,0,0,,It's not over!
+Dialogue: 0,1:31:11.33,1:31:13.42,Default,KUMADA,0,0,0,,Onda, you've got Take!
+Dialogue: 0,1:31:14.32,1:31:15.94,Default,SHIMOMURA,0,0,0,,Number 9's coming!
+Dialogue: 0,1:31:28.20,1:31:28.94,Default,NAMEK,0,0,0,,Please!
+Dialogue: 0,1:31:29.18,1:31:29.69,Default,YAMADA,0,0,0,,Put it away!
+Dialogue: 0,1:31:29.69,1:31:30.44,Top,SAMEJIMA,0,0,0,,Go!
+Dialogue: 0,1:31:29.69,1:31:30.71,Default,SAWA,0,0,0,,Please!
+Dialogue: 0,1:31:30.71,1:31:31.44,Default,NOZOMI,0,0,0,,Take!
+Dialogue: 0,1:31:40.94,1:31:42.32,Default,NOZOMI,0,0,0,,Yes!
+Dialogue: 0,1:31:43.45,1:31:44.70,Default,SAMEJIMA,0,0,0,,Yes!
+Dialogue: 0,1:31:43.45,1:31:45.70,Top,SAWA,0,0,0,,Yes, Take-chan!
+Dialogue: 0,1:31:44.70,1:31:46.20,Default,TERADA,0,0,0,,Damn it!
+Dialogue: 0,1:31:48.42,1:31:49.71,Default,OKAMUNE,0,0,0,,Take!
+Dialogue: 0,1:31:49.71,1:31:50.56,Default,TADANO,0,0,0,,Nice!
+Dialogue: 0,1:31:50.56,1:31:51.60,Default,YAMADA,0,0,0,,Yeah!
+Dialogue: 0,1:31:57.59,1:31:59.36,Default,PRINCIPAL,0,0,0,,Marvelous!
+Dialogue: 0,1:31:58.24,1:32:00.02,Default,TEACHER,0,0,0,,They did it!
+Dialogue: 0,1:32:05.91,1:32:07.60,Default,REF,0,0,0,,Foul by Number 9.
+Dialogue: 0,1:32:09.62,1:32:11.13,Default,NOZOMI,0,0,0,,A foul?
+Dialogue: 0,1:32:11.85,1:32:12.72,Default,KATO,0,0,0,,Yes!
+Dialogue: 0,1:32:12.72,1:32:13.61,Default,SHIMOMURA,0,0,0,,We're saved!
+Dialogue: 0,1:32:13.61,1:32:16.23,Default,SAMEJIMA,0,0,0,,Takei lost that one when \Nthey were fighting for it.
+Dialogue: 0,1:32:16.23,1:32:17.76,Default,EGAMI,0,0,0,,Yes!
+Dialogue: 0,1:32:17.76,1:32:20.61,Default,TERADA,0,0,0,,Don't relax yet! Switch gears quick!
+Dialogue: 0,1:32:31.92,1:32:34.43,Default,YAMADA,0,0,0,,We still have time! Let's switch gears!
+Dialogue: 0,1:32:34.43,1:32:35.43,Default,YAMADA,0,0,0,,We'll catch up!
+Dialogue: 0,1:32:41.26,1:32:42.61,Default,REF,0,0,0,,Hey, are you okay?
+Dialogue: 0,1:32:48.23,1:32:51.26,Default,NOZOMI,0,0,0,,I'd like to be subbed out, please.
+Dialogue: 0,1:32:56.40,1:32:57.40,Default,KISHI,0,0,0,,Let's score here!
+Dialogue: 0,1:32:57.40,1:32:58.41,Default,SATO,0,0,0,,We've still got time!
+Dialogue: 0,1:32:58.41,1:32:59.67,Default,KANEDA,0,0,0,,Keep shooting!
+Dialogue: 0,1:32:59.67,1:33:01.40,Default,SAWATARI,0,0,0,,Back to square one!
+Dialogue: 0,1:33:01.40,1:33:04.19,Italics,NOZOMI,0,0,0,,I couldn't do anything.
+Dialogue: 0,1:33:04.79,1:33:06.95,Italics,NOZOMI,0,0,0,,I screwed up the game.
+Dialogue: 0,1:33:07.41,1:33:09.94,Italics,NOZOMI,0,0,0,,All I did was hold everyone back.
+Dialogue: 0,1:33:12.59,1:33:14.35,Italics,NOZOMI,0,0,0,,I couldn't do anything.
+Dialogue: 0,1:33:16.69,1:33:19.59,Default,BOY,0,0,0,,You were great! You were amazing!
+Dialogue: 0,1:33:21.59,1:33:22.80,Default,MAN,0,0,0,,Nice effort!
+Dialogue: 0,1:33:21.97,1:33:23.19,Default,WOMAN,0,0,0,,You were so cool!
+Dialogue: 0,1:33:23.19,1:33:25.09,Default,WOMAN,0,0,0,,You were amazing!
+Dialogue: 0,1:33:25.09,1:33:26.24,Default,BOY,0,0,0,,You were so cool!
+Dialogue: 0,1:33:26.24,1:33:27.50,Default,MAN,0,0,0,,Try again next time!
+Dialogue: 0,1:33:27.50,1:33:28.60,Default,MOB,0,0,0,,You were awesome!
+Dialogue: 0,1:33:28.60,1:33:30.10,Default,MOB,0,0,0,,I wish we could've seen more!
+Dialogue: 0,1:33:29.26,1:33:31.61,Default,WOMAN,0,0,0,,Let us watch you play again!
+Dialogue: 0,1:33:30.10,1:33:31.61,Default,TEACHER,0,0,0,,Wonderful.
+Dialogue: 0,1:33:31.61,1:33:34.13,Default,PRINCIPAL,0,0,0,,You're the pride of our school!
+Dialogue: 0,1:33:34.13,1:33:36.99,Default,MOB,0,0,0,,You were amazing, Number 7!
+Dialogue: 0,1:33:38.80,1:33:40.21,Default,BOY,0,0,0,,You moved me!
+Dialogue: 0,1:33:40.21,1:33:41.49,Default,GIRL,0,0,0,,You were amazing!
+Dialogue: 0,1:33:41.89,1:33:43.49,Default,GIRL,0,0,0,,Wow.
+Dialogue: 0,1:33:43.87,1:33:44.92,Default,BOTH,0,0,0,,Incredible.
+Dialogue: 0,1:33:44.92,1:33:45.99,Default,BOTH,0,0,0,,Incredible.
+Dialogue: 0,1:33:51.25,1:33:54.51,Default,BOY,0,0,0,,You play at a pro level!
+Dialogue: 0,1:33:55.04,1:33:57.17,Default,MOB,0,0,0,,I think I like soccer now.
+Dialogue: 0,1:33:57.17,1:33:58.57,Default,MOB,0,0,0,,Look this way!
+Dialogue: 0,1:33:58.57,1:33:59.99,Default,MOB,0,0,0,,You're the best!
+Dialogue: 0,1:34:23.09,1:34:23.99,Default,SAWA,0,0,0,,Non-chan.
+Dialogue: 0,1:34:25.68,1:34:26.99,Default,SAMEJIMA,0,0,0,,Onda!
+Dialogue: 0,1:34:27.54,1:34:30.62,Default,SAMEJIMA,0,0,0,,How could you let yourself get injured?!\NWhat if someone had found out?!
+Dialogue: 0,1:34:30.62,1:34:32.39,Default,NOZOMI,0,0,0,,S-Sorry.
+Dialogue: 0,1:34:32.39,1:34:35.55,Default,SAWA,0,0,0,,Coach, please calm down. \NShe's injured, after all.
+Dialogue: 0,1:34:42.62,1:34:43.47,Default,SAMEJIMA,0,0,0,,Onda.
+Dialogue: 0,1:34:48.55,1:34:50.26,Default,SAMEJIMA,0,0,0,,Did you enjoy yourself?
+Dialogue: 0,1:34:52.75,1:34:54.35,Default,NOZOMI,0,0,0,,It was awesome!
+Dialogue: 0,1:35:01.23,1:35:03.02,Default,SAEKI,0,0,0,,We held on to our lead!
+Dialogue: 0,1:35:03.02,1:35:04.41,Default,KATO,0,0,0,,We won!
+Dialogue: 0,1:35:04.41,1:35:05.74,Default,SHIMOMURA,0,0,0,,Yes!
+Dialogue: 0,1:35:05.74,1:35:06.85,Default,TAKEI,0,0,0,,Damn it!
+Dialogue: 0,1:35:10.61,1:35:11.99,Default,MAN,0,0,0,,Both of you played hard!
+Dialogue: 0,1:35:11.99,1:35:14.07,Default,WOMAN,0,0,0,,You held on to your lead! Nice grit!
+Dialogue: 0,1:35:14.07,1:35:16.04,Default,WOMAN,0,0,0,,That was a great game!
+Dialogue: 0,1:35:55.48,1:35:59.83,Default,NOZOMI,0,0,0,,I was surprised. You've gotten really good.
+Dialogue: 0,1:36:04.68,1:36:06.31,Default,NOZOMI,0,0,0,,I had a lot of fun.
+Dialogue: 0,1:36:13.33,1:36:17.60,Default,NOZOMI,0,0,0,,Let's play soccer again \Nsometime, Yasuaki-kun.
+Dialogue: 0,1:36:26.75,1:36:28.11,Default,NAMEK,0,0,0,,Boss...
+Dialogue: 0,1:36:30.13,1:36:31.74,Default,NAMEK,0,0,0,,I love you!
+Dialogue: 0,1:36:32.82,1:36:33.75,Default,NOZOMI,0,0,0,,What?
+Dialogue: 0,1:36:33.75,1:36:36.24,Default,NAMEK,0,0,0,,I love you, boss!
+Dialogue: 0,1:36:36.24,1:36:37.99,Default,TAKEI,0,0,0,,What do you think you're doing?!
+Dialogue: 0,1:36:39.16,1:36:41.04,Default,SAWA,0,0,0,,Don't butt in now!
+Dialogue: 0,1:36:41.04,1:36:42.59,Default,NAMEK,0,0,0,,I love you!
+Dialogue: 0,1:36:41.39,1:36:45.00,Default,NOZOMI,0,0,0,,Stop that! Let go! I'll kill you!
+Dialogue: 0,1:36:43.35,1:36:45.00,Default,NAMEK,0,0,0,,I love you, boss!
+Dialogue: 0,1:36:43.35,1:36:45.65,Top,TAKEI,0,0,0,,Let go of her, you jerk!
+Dialogue: 0,1:36:47.00,1:36:49.64,Default,NOZOMI,0,0,0,,Let go, Namek!
+Dialogue: 0,1:36:49.64,1:36:52.05,Default,NAMEK,0,0,0,,I love you!
+Dialogue: 0,1:36:50.42,1:36:52.05,Default,SAWA,0,0,0,,Non-chan, you can do it!
+Dialogue: 0,1:36:52.05,1:36:54.38,Default,TAKEI,0,0,0,,This is too sudden!
+Dialogue: 0,1:37:03.85,1:37:13.82,Default,TAKEI,0,0,0,,{\fad(1441,1)\an2\c&HFFFBFF&\fscy120\fnGeorgia\bord0\shad0\t(\fscx105\fscy125)\move(328,132.667,328,127.898)}Farewell, My Dear Cramer
+Dialogue: 0,1:42:52.53,1:42:53.44,Default,KATO,0,0,0,,Later, Senpai.
+Dialogue: 0,1:42:53.44,1:42:55.39,Default,SHIMOMURA,0,0,0,,We're heading out.
+Dialogue: 0,1:42:55.39,1:42:57.40,Default,NAMEK,0,0,0,,Okay, I'll be right there.
+Dialogue: 0,1:43:12.90,1:43:14.79,Default,NAMEK,0,0,0,,Boss...
+Dialogue: 0,1:43:16.31,1:43:16.98,Default,SIGN,0,0,0,,{\bord2\shad0\blur0.3\fs10\an7\fay-0.11\c&H968B78&\3c&HFBF6E5&\move(360.667,57.8,360.667,-10)}Girls' Restroom
+Dialogue: 0,1:43:23.07,1:43:25.27,Default,MIDORI,0,0,0,,What the hell is this?! It's terrifying!
+Dialogue: 0,1:43:27.79,1:43:28.83,Default,SUMIRE,0,0,0,,It's a pervert.
+Dialogue: 0,1:43:29.99,1:43:31.70,Default,SUMIRE,0,0,0,,I'll take a picture, just in case.
+Dialogue: 0,1:43:35.22,1:43:36.45,Default,MIDORI,0,0,0,,Pervert.
+Dialogue: 0,1:43:36.74,1:43:39.01,Default,MIDORI,0,0,0,,Damn pervert. I hope you die.
+Dialogue: 0,1:43:39.01,1:43:40.39,Default,YABE,0,0,0,,What are you guys doing?
+Dialogue: 0,1:43:40.39,1:43:42.50,Default,MIDORI,0,0,0,,Sir, we found a pervert.
+Dialogue: 0,1:43:45.87,1:43:47.29,Default,YABE,0,0,0,,I smell criminal activity.
+Dialogue: 0,1:43:47.82,1:43:50.75,Default,YABE,0,0,0,,But now that I'm here, everything's fine.
+Dialogue: 0,1:43:50.75,1:43:52.25,Default,MIDORI,0,0,0,,Thanks for handling it.
+Dialogue: 0,1:43:54.43,1:43:57.15,Default,YABE,0,0,0,,You're just leaving?
+Dialogue: 0,1:44:01.37,1:44:03.54,Default,YABE,0,0,0,,So... what happened to you?
+Dialogue: 0,1:44:08.46,1:44:10.11,Default,JUNPEI,0,0,0,,The game! How's the game going?!
+Dialogue: 0,1:44:12.86,1:44:14.24,Default,YABE,0,0,0,,It's already over.
+Dialogue: 0,1:44:14.85,1:44:15.60,Default,JUNPEI,0,0,0,,What?
+

@@ -1,0 +1,985 @@
+[Script Info]
+Title: Underdog
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 720
+PlayResY: 480
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Linux Biolinum O,35,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,20,1
+Style: Top,Linux Biolinum O,35,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,10,10,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:57.61,0:00:58.78,Default,,0,0,0,,Stop crying!
+Dialogue: 0,0:00:58.81,0:01:02.11,Default,,0,0,0,,{\i1}Do we have to?{\i0}
+Dialogue: 0,0:01:02.64,0:01:04.69,Default,,0,0,0,,Please stop it!
+Dialogue: 0,0:01:04.71,0:01:08.65,Default,,0,0,0,,This would be better for him.\NHe can run anytime.
+Dialogue: 0,0:01:37.48,0:01:40.04,Default,,0,0,0,,Sit. Sit.
+Dialogue: 0,0:01:42.42,0:01:46.05,Default,,0,0,0,,You're free to bark.
+Dialogue: 0,0:01:46.56,0:01:47.95,Default,,0,0,0,,You're totally free.
+Dialogue: 0,0:01:48.12,0:01:49.18,Default,,0,0,0,,Get it?
+Dialogue: 0,0:01:53.50,0:01:54.43,Default,,0,0,0,,No!
+Dialogue: 0,0:01:55.96,0:01:57.13,Default,,0,0,0,,Okay.
+Dialogue: 0,0:01:57.47,0:01:58.46,Default,,0,0,0,,Wait there.
+Dialogue: 0,0:03:16.53,0:03:27.41,Top,,0,0,0,,{\fad(1200,0)}Underdog
+Dialogue: 0,0:04:19.88,0:04:21.47,Default,,0,0,0,,What's that?
+Dialogue: 0,0:04:21.81,0:04:22.78,Default,,0,0,0,,Another dog!
+Dialogue: 0,0:04:24.25,0:04:25.51,Default,,0,0,0,,Ding dong.
+Dialogue: 0,0:04:25.85,0:04:27.56,Default,,0,0,0,,One more dog today.
+Dialogue: 0,0:04:27.58,0:04:30.07,Default,,0,0,0,,Here's a good place\Nto abandon dogs.
+Dialogue: 0,0:04:30.69,0:04:34.09,Default,,0,0,0,,I think he's been abandoned\Non purpose to be bullied by us.
+Dialogue: 0,0:04:40.60,0:04:42.50,Default,,0,0,0,,I can smell an apartment.
+Dialogue: 0,0:04:44.47,0:04:47.90,Default,,0,0,0,,He's been here\Njust for one day.
+Dialogue: 0,0:04:48.77,0:04:50.74,Default,,0,0,0,,Tip this over.
+Dialogue: 0,0:04:54.28,0:04:55.21,Default,,0,0,0,,What's the matter?
+Dialogue: 0,0:04:57.41,0:05:02.58,Default,,0,0,0,,I'll teach you\Nan important rule here.
+Dialogue: 0,0:05:03.49,0:05:06.32,Default,,0,0,0,,If you get anything to eat,\Nwe eat it together.
+Dialogue: 0,0:05:06.49,0:05:07.82,Default,,0,0,0,,Get it?
+Dialogue: 0,0:05:08.52,0:05:12.02,Default,,0,0,0,,Don't you understand it?
+Dialogue: 0,0:05:13.03,0:05:14.93,Default,,0,0,0,,What's this?
+Dialogue: 0,0:05:18.93,0:05:21.60,Default,,0,0,0,,This made you a dumb.
+Dialogue: 0,0:05:21.74,0:05:24.14,Default,,0,0,0,,But you're still hearing,\Nso you know what I mean.
+Dialogue: 0,0:05:24.31,0:05:25.54,Default,,0,0,0,,Tip this over.
+Dialogue: 0,0:05:26.68,0:05:28.44,Default,,0,0,0,,Food!
+Dialogue: 0,0:05:28.61,0:05:30.01,Default,,0,0,0,,It's been ages.
+Dialogue: 0,0:05:43.49,0:05:45.02,Default,,0,0,0,,I'm full now.
+Dialogue: 0,0:05:45.43,0:05:46.69,Default,,0,0,0,,So what's your name?
+Dialogue: 0,0:05:46.73,0:05:47.91,Default,,0,0,0,,Moo... Moong-chi
+Dialogue: 0,0:05:47.93,0:05:49.04,Default,,0,0,0,,What? Mom-chi?
+Dialogue: 0,0:05:49.06,0:05:50.34,Default,,0,0,0,,No. Moong-chi.
+Dialogue: 0,0:05:50.37,0:05:51.70,Default,,0,0,0,,Moong-chi?
+Dialogue: 0,0:05:51.80,0:05:53.60,Default,,0,0,0,,What a common name!
+Dialogue: 0,0:05:54.00,0:05:55.37,Default,,0,0,0,,No meaning at all.
+Dialogue: 0,0:05:56.17,0:05:59.11,Default,,0,0,0,,It's cute.\NWhat's wrong with his name?
+Dialogue: 0,0:05:59.31,0:06:01.30,Default,,0,0,0,,Your food is almost finished.
+Dialogue: 0,0:06:01.44,0:06:02.47,Default,,0,0,0,,Wanna tag along?
+Dialogue: 0,0:06:02.51,0:06:05.64,Default,,0,0,0,,Let' go together.\NOur place is quite good.
+Dialogue: 0,0:06:08.68,0:06:09.65,Default,,0,0,0,,I...
+Dialogue: 0,0:06:10.39,0:06:12.79,Default,,0,0,0,,- I was ordered to wait here...\N- Speak up!
+Dialogue: 0,0:06:13.49,0:06:14.70,Default,,0,0,0,,I was ordered to wait!
+Dialogue: 0,0:06:14.72,0:06:15.67,Default,,0,0,0,,Don't be silly.
+Dialogue: 0,0:06:15.69,0:06:18.68,Default,,0,0,0,,Your owner didn't mean\Nto bring you home.
+Dialogue: 0,0:06:18.96,0:06:21.79,Default,,0,0,0,,He meant you live here\Non your own.
+Dialogue: 0,0:06:22.70,0:06:25.10,Default,,0,0,0,,But my owner said...
+Dialogue: 0,0:06:25.20,0:06:29.33,Default,,0,0,0,,What kind of nonsense\Nare you talking about?
+Dialogue: 0,0:06:29.60,0:06:30.55,Default,,0,0,0,,Your owner?
+Dialogue: 0,0:06:30.57,0:06:33.10,Default,,0,0,0,,Do you still think he's your owner?
+Dialogue: 0,0:06:34.11,0:06:36.20,Default,,0,0,0,,Your owner is you.\NJust you!
+Dialogue: 0,0:06:37.45,0:06:38.84,Default,,0,0,0,,Let's leave here.
+Dialogue: 0,0:06:39.51,0:06:40.57,Default,,0,0,0,,He's cute.
+Dialogue: 0,0:07:05.81,0:07:06.77,Default,,0,0,0,,One more?
+Dialogue: 0,0:07:06.84,0:07:07.90,Default,,0,0,0,,See?
+Dialogue: 0,0:07:08.11,0:07:09.87,Default,,0,0,0,,Now you understand?
+Dialogue: 0,0:07:10.18,0:07:12.77,Default,,0,0,0,,Let's go. Hurry up.
+Dialogue: 0,0:07:23.63,0:07:26.75,Default,,0,0,0,,It's okay. It's okay.
+Dialogue: 0,0:07:27.26,0:07:29.59,Default,,0,0,0,,We're not gonna harm you.
+Dialogue: 0,0:08:08.57,0:08:11.23,Default,,0,0,0,,Babe. We're walking\Nbased on our ranks.
+Dialogue: 0,0:08:11.34,0:08:13.27,Default,,0,0,0,,He doesn't know anything.
+Dialogue: 0,0:08:15.58,0:08:16.41,Default,,0,0,0,,Hide!
+Dialogue: 0,0:08:23.08,0:08:24.92,Default,,0,0,0,,Don't go there!
+Dialogue: 0,0:08:38.17,0:08:39.10,Default,,0,0,0,,Run!
+Dialogue: 0,0:09:43.30,0:09:47.39,Default,,0,0,0,,You guys, so fast!
+Dialogue: 0,0:09:48.70,0:09:49.97,Default,,0,0,0,,See you around.
+Dialogue: 0,0:09:58.95,0:10:01.21,Default,,0,0,0,,What's that?
+Dialogue: 0,0:10:01.72,0:10:03.55,Default,,0,0,0,,Were you there to take a walk?
+Dialogue: 0,0:10:06.15,0:10:07.45,Default,,0,0,0,,What?
+Dialogue: 0,0:10:08.12,0:10:09.82,Default,,0,0,0,,Who was the guy just now?
+Dialogue: 0,0:10:10.29,0:10:11.82,Default,,0,0,0,,A dog hunter.
+Dialogue: 0,0:10:11.96,0:10:13.93,Default,,0,0,0,,What? Hunting dogs?
+Dialogue: 0,0:10:16.53,0:10:17.76,Default,,0,0,0,,Follow me.
+Dialogue: 0,0:10:50.60,0:10:51.79,Default,,0,0,0,,Be careful.
+Dialogue: 0,0:11:00.81,0:11:02.28,Default,,0,0,0,,Warning alert lifted!
+Dialogue: 0,0:11:09.78,0:11:10.88,Default,,0,0,0,,Surprise!
+Dialogue: 0,0:11:12.25,0:11:13.65,Default,,0,0,0,,Are you surprised?
+Dialogue: 0,0:11:14.76,0:11:18.62,Default,,0,0,0,,You return home safely, Bong-ji!
+Dialogue: 0,0:11:18.76,0:11:20.13,Default,,0,0,0,,This is our place.
+Dialogue: 0,0:11:20.63,0:11:23.72,Default,,0,0,0,,Don't be alone, newbie!
+Dialogue: 0,0:11:24.00,0:11:25.26,Default,,0,0,0,,Be careful.
+Dialogue: 0,0:11:27.14,0:11:28.40,Default,,0,0,0,,What should we do?
+Dialogue: 0,0:11:28.47,0:11:30.30,Default,,0,0,0,,Are we gonna settle down\Nhere forever?
+Dialogue: 0,0:11:30.47,0:11:33.07,Default,,0,0,0,,Almost every stray dog\Nhas been caught away.
+Dialogue: 0,0:11:33.17,0:11:36.94,Default,,0,0,0,,Why are you guys\Nmaking a fuss?
+Dialogue: 0,0:11:37.05,0:11:38.38,Default,,0,0,0,,I mean...
+Dialogue: 0,0:11:38.45,0:11:40.74,Default,,0,0,0,,Let's go and live there.
+Dialogue: 0,0:11:40.92,0:11:42.82,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:11:42.95,0:11:44.93,Default,,0,0,0,,There's no place\Nlike what you said.
+Dialogue: 0,0:11:44.95,0:11:49.90,Default,,0,0,0,,The place exactly looks like this.
+Dialogue: 0,0:11:49.92,0:11:52.94,Default,,0,0,0,,We just follow the trace\Nof the scary smell.
+Dialogue: 0,0:11:52.96,0:11:56.66,Default,,0,0,0,,Come on, you old man.\NIt sounds too silly.
+Dialogue: 0,0:11:56.80,0:11:59.93,Default,,0,0,0,,You mean we leave here\Nand follow it?
+Dialogue: 0,0:12:00.34,0:12:04.10,Default,,0,0,0,,I don't know\Nhow to explain better.
+Dialogue: 0,0:12:04.44,0:12:08.10,Default,,0,0,0,,Why don't we give it a shot\Nrather than be caught and die?
+Dialogue: 0,0:12:08.48,0:12:09.81,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:12:10.35,0:12:11.61,Default,,0,0,0,,Mind your mouth.
+Dialogue: 0,0:12:15.85,0:12:19.72,Default,,0,0,0,,Stop talking about that.\NLet's have a feast now.
+Dialogue: 0,0:12:23.02,0:12:25.86,Default,,0,0,0,,Eating is the best way\Nto relieve stress.
+Dialogue: 0,0:12:28.03,0:12:30.19,Default,,0,0,0,,Don't take a too big one.
+Dialogue: 0,0:12:32.53,0:12:35.87,Default,,0,0,0,,Why don't you put down your ball?
+Dialogue: 0,0:12:44.45,0:12:45.91,Default,,0,0,0,,Let's go and eat.
+Dialogue: 0,0:12:46.55,0:12:48.88,Default,,0,0,0,,Today's one is very soft.\NMust be premium one.
+Dialogue: 0,0:12:53.09,0:12:55.49,Default,,0,0,0,,How's it? Awesome?
+Dialogue: 0,0:12:55.96,0:12:58.19,Default,,0,0,0,,Dogs are suckers\Nfor this kind of stuff.
+Dialogue: 0,0:13:01.56,0:13:02.87,Default,,0,0,0,,She can't eat.
+Dialogue: 0,0:13:02.90,0:13:06.42,Default,,0,0,0,,We aren't supposed to bring\Nsick ones home.
+Dialogue: 0,0:13:06.63,0:13:09.97,Default,,0,0,0,,You already forgot\Nhow you came here?
+Dialogue: 0,0:13:10.07,0:13:11.33,Default,,0,0,0,,It was a year ago.
+Dialogue: 0,0:13:11.44,0:13:13.67,Default,,0,0,0,,It was heavily raining.
+Dialogue: 0,0:13:13.88,0:13:21.21,Default,,0,0,0,,You were shaking in a plastic bag\Nand begging for help.
+Dialogue: 0,0:13:21.45,0:13:23.38,Default,,0,0,0,,You forgot it?
+Dialogue: 0,0:13:24.29,0:13:27.45,Default,,0,0,0,,It was too freezing cold.
+Dialogue: 0,0:13:28.46,0:13:30.75,Default,,0,0,0,,He runs quite fast.
+Dialogue: 0,0:13:31.79,0:13:34.35,Default,,0,0,0,,He looks too naïve.
+Dialogue: 0,0:13:34.46,0:13:35.73,Default,,0,0,0,,But we can use him anyway.
+Dialogue: 0,0:13:36.50,0:13:40.59,Default,,0,0,0,,He... He has good looks.
+Dialogue: 0,0:13:40.80,0:13:42.10,Default,,0,0,0,,Does he?
+Dialogue: 0,0:13:42.24,0:13:44.20,Default,,0,0,0,,What the hell are you doing?
+Dialogue: 0,0:13:44.74,0:13:46.26,Default,,0,0,0,,I mean...
+Dialogue: 0,0:13:46.44,0:13:47.41,Default,,0,0,0,,Where can I pee?
+Dialogue: 0,0:13:47.51,0:13:49.70,Default,,0,0,0,,Go over there!
+Dialogue: 0,0:13:50.81,0:13:53.71,Default,,0,0,0,,I was so shocked\Nto see unpotty-trained ones.
+Dialogue: 0,0:13:54.25,0:13:57.78,Default,,0,0,0,,It's clogged.
+Dialogue: 0,0:13:58.05,0:13:59.65,Default,,0,0,0,,It's been ages with no water.
+Dialogue: 0,0:13:59.85,0:14:01.32,Default,,0,0,0,,Just leave it there.
+Dialogue: 0,0:14:03.29,0:14:05.69,Default,,0,0,0,,Look at you.
+Dialogue: 0,0:14:09.56,0:14:12.40,Default,,0,0,0,,I'll get some food.
+Dialogue: 0,0:14:14.34,0:14:15.67,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:14:25.95,0:14:28.78,Default,,0,0,0,,Captain! What do you think\Nof that restaurant?
+Dialogue: 0,0:14:28.88,0:14:31.65,Default,,0,0,0,,No, it's too popular.
+Dialogue: 0,0:14:31.89,0:14:34.03,Top,,0,0,0,,{\alpha&H80&}Monosodium glutamate
+Dialogue: 0,0:14:31.89,0:14:34.03,Default,,0,0,0,,The food there is full of MSG.
+Dialogue: 0,0:14:34.06,0:14:36.99,Default,,0,0,0,,Let's go to our usual.
+Dialogue: 0,0:14:37.23,0:14:38.45,Default,,0,0,0,,Okay.
+Dialogue: 0,0:14:42.60,0:14:44.07,Default,,0,0,0,,Get lost!
+Dialogue: 0,0:14:52.91,0:14:55.14,Default,,0,0,0,,Never start ahead of the others.
+Dialogue: 0,0:14:55.21,0:14:56.47,Default,,0,0,0,,Yes, sir.
+Dialogue: 0,0:15:04.29,0:15:05.55,Default,,0,0,0,,Let's be nice.
+Dialogue: 0,0:15:16.80,0:15:18.29,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:15:18.37,0:15:19.70,Default,,0,0,0,,A new member?
+Dialogue: 0,0:15:19.93,0:15:22.30,Default,,0,0,0,,Dude, don't be shy.
+Dialogue: 0,0:15:22.50,0:15:24.40,Default,,0,0,0,,Help yourself.
+Dialogue: 0,0:15:26.14,0:15:28.27,Default,,0,0,0,,Stop spinning your tail.\NIt's cold.
+Dialogue: 0,0:15:29.94,0:15:36.32,Default,,0,0,0,,You should've let him stroke you\Nand wagged your tail happily.
+Dialogue: 0,0:15:37.19,0:15:38.74,Default,,0,0,0,,- It's okay.\N- Anyhow enjoy the food.
+Dialogue: 0,0:15:39.12,0:15:40.28,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:15:45.63,0:15:47.65,Default,,0,0,0,,Be careful.
+Dialogue: 0,0:15:52.33,0:15:53.30,Default,,0,0,0,,Moong-chi!
+Dialogue: 0,0:16:03.64,0:16:05.04,Default,,0,0,0,,What's that dog?
+Dialogue: 0,0:16:06.75,0:16:08.91,Default,,0,0,0,,Who brings the dog here?
+Dialogue: 0,0:16:10.85,0:16:12.29,Default,,0,0,0,,Oh my god!
+Dialogue: 0,0:16:12.59,0:16:15.82,Default,,0,0,0,,What happened here?
+Dialogue: 0,0:16:17.02,0:16:18.25,Default,,0,0,0,,I'm so sorry.
+Dialogue: 0,0:16:20.53,0:16:21.59,Default,,0,0,0,,What is that dog?
+Dialogue: 0,0:16:24.03,0:16:25.12,Default,,0,0,0,,Stop there!
+Dialogue: 0,0:16:31.81,0:16:34.47,Default,,0,0,0,,What is this dog?\NGo away.
+Dialogue: 0,0:16:35.71,0:16:37.04,Default,,0,0,0,,Don't distract customers.
+Dialogue: 0,0:16:40.82,0:16:43.18,Default,,0,0,0,,Shamalan! Shamalan!
+Dialogue: 0,0:16:43.28,0:16:46.25,Default,,0,0,0,,Do you know how difficult to find\Na place to eat?
+Dialogue: 0,0:16:46.92,0:16:49.12,Default,,0,0,0,,How dare you make a scene there.
+Dialogue: 0,0:16:49.29,0:16:51.26,Default,,0,0,0,,It was his first time.
+Dialogue: 0,0:17:19.05,0:17:21.28,Default,,0,0,0,,It's you!
+Dialogue: 0,0:17:22.56,0:17:23.85,Default,,0,0,0,,Are you feeling better?
+Dialogue: 0,0:17:23.99,0:17:26.98,Default,,0,0,0,,Please bring me back.
+Dialogue: 0,0:17:28.00,0:17:31.09,Default,,0,0,0,,My mom will come\Nand take me home.
+Dialogue: 0,0:17:34.90,0:17:36.46,Default,,0,0,0,,Okay.
+Dialogue: 0,0:17:51.55,0:17:54.54,Default,,0,0,0,,Your mom won't come back.
+Dialogue: 0,0:18:00.83,0:18:02.32,Default,,0,0,0,,Bang-wool.
+Dialogue: 0,0:18:08.07,0:18:09.73,Default,,0,0,0,,Bang-wool.
+Dialogue: 0,0:18:09.84,0:18:11.46,Default,,0,0,0,,Oh no.
+Dialogue: 0,0:18:19.01,0:18:20.61,Default,,0,0,0,,I really hate this.
+Dialogue: 0,0:18:20.92,0:18:23.78,Default,,0,0,0,,Do humans abandon their kids\Nwhen they're sick too?
+Dialogue: 0,0:18:24.42,0:18:27.58,Default,,0,0,0,,This is too much.
+Dialogue: 0,0:21:45.35,0:21:46.22,Default,,0,0,0,,Stop it.
+Dialogue: 0,0:21:46.35,0:21:48.95,Default,,0,0,0,,There are monsters.
+Dialogue: 0,0:21:50.42,0:21:52.69,Default,,0,0,0,,You can't fool me like this.
+Dialogue: 0,0:21:53.19,0:21:56.86,Default,,0,0,0,,I'll spank you\Nif you don't stop.
+Dialogue: 0,0:21:56.93,0:21:58.09,Default,,0,0,0,,To-ri!
+Dialogue: 0,0:21:58.97,0:22:00.09,Default,,0,0,0,,Mom!
+Dialogue: 0,0:22:00.33,0:22:01.27,Default,,0,0,0,,To-ri!
+Dialogue: 0,0:22:01.84,0:22:04.77,Default,,0,0,0,,- Dad!\N- Did you enjoy yourself?
+Dialogue: 0,0:22:04.97,0:22:06.50,Default,,0,0,0,,-Mom.\N- No.
+Dialogue: 0,0:22:06.61,0:22:11.10,Default,,0,0,0,,- Mom.\N- No. I don't have any food...
+Dialogue: 0,0:22:11.31,0:22:13.87,Default,,0,0,0,,Sorry. Please be a good boy.
+Dialogue: 0,0:22:14.32,0:22:17.34,Default,,0,0,0,,You should've taken me with you.
+Dialogue: 0,0:22:17.69,0:22:19.71,Default,,0,0,0,,I could've gotten something.
+Dialogue: 0,0:22:23.42,0:22:25.76,Default,,0,0,0,,Are you okay, Ba-mi?
+Dialogue: 0,0:22:26.63,0:22:28.03,Default,,0,0,0,,I'm okay.
+Dialogue: 0,0:22:28.36,0:22:30.09,Default,,0,0,0,,It's been ages\Nsince I last saw a wild boar.
+Dialogue: 0,0:22:30.83,0:22:32.70,Default,,0,0,0,,Who was he?
+Dialogue: 0,0:22:33.13,0:22:35.10,Default,,0,0,0,,They're stray dogs\Nliving down the mountain.
+Dialogue: 0,0:22:35.20,0:22:38.14,Default,,0,0,0,,Idiots! They don't know\Nhow to hunt.
+Dialogue: 0,0:22:38.27,0:22:39.60,Default,,0,0,0,,Things are getting worse.
+Dialogue: 0,0:22:39.81,0:22:42.67,Default,,0,0,0,,There are more humans\Nand other dogs.
+Dialogue: 0,0:22:43.51,0:22:46.14,Default,,0,0,0,,We're running out of places\Nto hunt in.
+Dialogue: 0,0:22:46.25,0:22:48.31,Default,,0,0,0,,So we should take the easy way.
+Dialogue: 0,0:22:48.55,0:22:50.68,Default,,0,0,0,,If we go further down...
+Dialogue: 0,0:22:50.92,0:22:52.82,Default,,0,0,0,,No domestic animals!
+Dialogue: 0,0:22:53.15,0:22:57.39,Default,,0,0,0,,You know dogs living there\Nwere caught and taken away.
+Dialogue: 0,0:22:57.73,0:22:59.82,Default,,0,0,0,,Why do we have to be chased after?
+Dialogue: 0,0:22:59.93,0:23:01.83,Default,,0,0,0,,We're here because of them.
+Dialogue: 0,0:23:02.00,0:23:03.43,Default,,0,0,0,,Stop it.
+Dialogue: 0,0:23:03.83,0:23:05.89,Default,,0,0,0,,We have to protect our home.
+Dialogue: 0,0:23:08.50,0:23:09.59,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:23:09.67,0:23:12.30,Default,,0,0,0,,I found a rat's passing path.
+Dialogue: 0,0:23:15.34,0:23:16.74,Default,,0,0,0,,Please take care of To-ri!
+Dialogue: 0,0:23:19.85,0:23:23.01,Default,,0,0,0,,Stop! Let go of me!
+Dialogue: 0,0:23:25.02,0:23:25.82,Default,,0,0,0,,Stop.
+Dialogue: 0,0:23:26.45,0:23:28.72,Default,,0,0,0,,Why do you always leave me behind?
+Dialogue: 0,0:23:28.79,0:23:32.16,Default,,0,0,0,,I can hunt rats too.
+Dialogue: 0,0:23:33.73,0:23:37.72,Default,,0,0,0,,By the way, who lives\Nunder the mountain?
+Dialogue: 0,0:23:38.00,0:23:39.83,Default,,0,0,0,,Monsters!
+Dialogue: 0,0:23:40.10,0:23:44.54,Default,,0,0,0,,You said dogs like us live there?
+Dialogue: 0,0:23:45.01,0:23:46.47,Default,,0,0,0,,You don't need to know.
+Dialogue: 0,0:23:54.82,0:23:56.58,Default,,0,0,0,,Where is he?
+Dialogue: 0,0:23:56.65,0:23:57.96,Default,,0,0,0,,His ball is gone too.
+Dialogue: 0,0:23:57.99,0:23:58.78,Default,,0,0,0,,Hide!
+Dialogue: 0,0:24:03.16,0:24:05.89,Default,,0,0,0,,Where on earth have you been?
+Dialogue: 0,0:24:06.66,0:24:08.03,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:24:10.20,0:24:12.63,Default,,0,0,0,,What is this smell?
+Dialogue: 0,0:24:12.70,0:24:14.00,Default,,0,0,0,,You smell funny!
+Dialogue: 0,0:24:14.17,0:24:18.33,Default,,0,0,0,,Our hearts are broken\Nover the death of the sick one.
+Dialogue: 0,0:24:18.57,0:24:22.57,Default,,0,0,0,,But if you act on your own,\Nyou'll break our hearts again.
+Dialogue: 0,0:24:22.64,0:24:24.58,Default,,0,0,0,,I'm leaving first.
+Dialogue: 0,0:24:24.71,0:24:26.08,Default,,0,0,0,,Don't interrupt me.
+Dialogue: 0,0:24:26.28,0:24:28.01,Default,,0,0,0,,Bong-ji!
+Dialogue: 0,0:24:28.05,0:24:29.81,Default,,0,0,0,,- See you.\N- Don't be too late.
+Dialogue: 0,0:24:29.88,0:24:30.98,Default,,0,0,0,,I won't.
+Dialogue: 0,0:24:31.79,0:24:33.01,Default,,0,0,0,,Be careful.
+Dialogue: 0,0:24:33.92,0:24:35.62,Default,,0,0,0,,Be ready.
+Dialogue: 0,0:24:37.73,0:24:39.16,Default,,0,0,0,,I love you.
+Dialogue: 0,0:24:47.94,0:24:50.70,Default,,0,0,0,,Shamalan's fired, you bums.
+Dialogue: 0,0:24:51.77,0:24:53.64,Default,,0,0,0,,I'm hungry.
+Dialogue: 0,0:24:54.11,0:24:56.34,Default,,0,0,0,,She was too aggressive.
+Dialogue: 0,0:24:56.68,0:25:01.01,Default,,0,0,0,,I hope Shamalan got paid\Nbefore he got fired.
+Dialogue: 0,0:25:01.18,0:25:02.34,Default,,0,0,0,,I hope so, too.
+Dialogue: 0,0:25:17.53,0:25:18.83,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:25:19.20,0:25:20.46,Default,,0,0,0,,Why are you so shocked?
+Dialogue: 0,0:25:20.57,0:25:22.00,Default,,0,0,0,,Nothing. Never mind.
+Dialogue: 0,0:25:22.47,0:25:24.37,Default,,0,0,0,,What does it smell?
+Dialogue: 0,0:25:24.47,0:25:26.60,Default,,0,0,0,,I smell something fishy.
+Dialogue: 0,0:25:26.71,0:25:29.18,Default,,0,0,0,,Don't be silly!
+Dialogue: 0,0:25:29.24,0:25:30.51,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:25:31.38,0:25:33.44,Default,,0,0,0,,I can smell something fishy.
+Dialogue: 0,0:25:36.92,0:25:39.15,Default,,0,0,0,,- Let's go!\N- Okay.
+Dialogue: 0,0:25:44.79,0:25:50.09,Default,,0,0,0,,Mr. Rib, please put on\Nmore meat with you.
+Dialogue: 0,0:25:51.77,0:25:54.39,Default,,0,0,0,,My bone, my bone.
+Dialogue: 0,0:26:24.00,0:26:26.40,Default,,0,0,0,,Do you live down there?
+Dialogue: 0,0:26:29.07,0:26:31.40,Default,,0,0,0,,You smell funny!
+Dialogue: 0,0:26:31.47,0:26:33.77,Default,,0,0,0,,Do you live up there?
+Dialogue: 0,0:26:33.97,0:26:36.91,Default,,0,0,0,,Is this from the monsters?
+Dialogue: 0,0:26:37.14,0:26:39.31,Default,,0,0,0,,The monsters?\NYou mean humans?
+Dialogue: 0,0:26:39.38,0:26:42.97,Default,,0,0,0,,Humans? What are they like?
+Dialogue: 0,0:26:43.28,0:26:45.41,Default,,0,0,0,,Scary? Nice?
+Dialogue: 0,0:26:46.82,0:26:47.98,Default,,0,0,0,,I'm not sure.
+Dialogue: 0,0:26:48.26,0:26:49.81,Default,,0,0,0,,I don't live with them anymore.
+Dialogue: 0,0:26:50.19,0:26:52.99,Default,,0,0,0,,I'm disappointed.
+Dialogue: 0,0:26:53.33,0:26:57.36,Default,,0,0,0,,Do you happen to know\Na very dark dog?
+Dialogue: 0,0:26:57.83,0:26:59.39,Default,,0,0,0,,You mean Ba-mi?
+Dialogue: 0,0:26:59.63,0:27:02.19,Default,,0,0,0,,Ba-mi? Is that her name?
+Dialogue: 0,0:27:02.94,0:27:08.24,Default,,0,0,0,,How do you know her?
+Dialogue: 0,0:27:08.68,0:27:11.94,Default,,0,0,0,,I... just...
+Dialogue: 0,0:27:12.05,0:27:13.21,Default,,0,0,0,,To-ri!
+Dialogue: 0,0:27:13.58,0:27:15.38,Default,,0,0,0,,Mom?
+Dialogue: 0,0:27:15.98,0:27:17.08,Default,,0,0,0,,To-ri!
+Dialogue: 0,0:27:17.38,0:27:20.68,Default,,0,0,0,,Always To-ri, To-ri.\NI hate my name!
+Dialogue: 0,0:27:21.32,0:27:23.52,Default,,0,0,0,,- See you around.\N- To-ri!
+Dialogue: 0,0:27:23.62,0:27:26.65,Default,,0,0,0,,- Mom always keeps babying me.\N- Mom?
+Dialogue: 0,0:27:59.89,0:28:01.29,Default,,0,0,0,,Hey, Moong-chi!
+Dialogue: 0,0:28:01.63,0:28:02.53,Default,,0,0,0,,Moong-chi?
+Dialogue: 0,0:28:12.34,0:28:14.90,Default,,0,0,0,,Don't be clumsy.
+Dialogue: 0,0:28:15.04,0:28:16.37,Default,,0,0,0,,Do you know him?
+Dialogue: 0,0:28:20.08,0:28:22.67,Default,,0,0,0,,You aren't supposed\Nto go down over there.
+Dialogue: 0,0:28:23.35,0:28:28.38,Default,,0,0,0,,I didn't get out\Nof the wire fence.
+Dialogue: 0,0:28:28.96,0:28:30.29,Default,,0,0,0,,What are you?
+Dialogue: 0,0:28:36.90,0:28:38.56,Default,,0,0,0,,I asked what you are?
+Dialogue: 0,0:28:38.63,0:28:41.50,Default,,0,0,0,,I'm Moong-chi from the village.
+Dialogue: 0,0:28:41.70,0:28:43.30,Default,,0,0,0,,What brings you here?
+Dialogue: 0,0:28:43.80,0:28:47.43,Default,,0,0,0,,I just wanna run\Nto my heart's content and...
+Dialogue: 0,0:28:47.51,0:28:50.14,Default,,0,0,0,,Idiot. Don't bother yourself\Nrunning for nothing.
+Dialogue: 0,0:28:50.21,0:28:54.15,Default,,0,0,0,,Running is not for fun.\NWe run to survive.
+Dialogue: 0,0:28:54.55,0:28:56.92,Default,,0,0,0,,You stray ones shouldn't come here.
+Dialogue: 0,0:28:57.08,0:29:00.25,Default,,0,0,0,,What? Why can't we?
+Dialogue: 0,0:29:00.39,0:29:02.05,Default,,0,0,0,,If you come up here,
+Dialogue: 0,0:29:02.09,0:29:05.06,Default,,0,0,0,,you'll end up being\Nan enemy to humans.
+Dialogue: 0,0:29:05.29,0:29:07.49,Default,,0,0,0,,You'll be chased after forever.
+Dialogue: 0,0:29:07.73,0:29:09.56,Default,,0,0,0,,We're being chased after\Nin the village.
+Dialogue: 0,0:29:09.66,0:29:11.72,Default,,0,0,0,,Already become their enemies.
+Dialogue: 0,0:29:11.90,0:29:14.80,Default,,0,0,0,,Can you hunt something alive?
+Dialogue: 0,0:29:14.90,0:29:16.49,Default,,0,0,0,,What? We might...
+Dialogue: 0,0:29:16.60,0:29:19.13,Default,,0,0,0,,You can't get a rat\Nlet alone wild beasts.
+Dialogue: 0,0:29:19.37,0:29:22.93,Default,,0,0,0,,Enough. We belong where\Nwe're supposed to be.
+Dialogue: 0,0:29:23.64,0:29:25.37,Default,,0,0,0,,Do you understand?
+Dialogue: 0,0:29:26.55,0:29:29.21,Default,,0,0,0,,Never come here again.\NYou stray one.
+Dialogue: 0,0:29:29.98,0:29:31.71,Default,,0,0,0,,That's not my name!
+Dialogue: 0,0:29:35.16,0:29:37.25,Default,,0,0,0,,If I catch a rat...
+Dialogue: 0,0:29:40.29,0:29:41.99,Default,,0,0,0,,That's never enough.
+Dialogue: 0,0:29:42.30,0:29:43.96,Default,,0,0,0,,You should catch at least\Na wild boar.
+Dialogue: 0,0:30:18.13,0:30:19.66,Default,,0,0,0,,It's moving.
+Dialogue: 0,0:30:32.25,0:30:34.24,Default,,0,0,0,,We finally met each other.
+Dialogue: 0,0:30:43.19,0:30:47.86,Default,,0,0,0,,Why do they keep bullying us?
+Dialogue: 0,0:30:48.03,0:30:49.36,Default,,0,0,0,,What happened?
+Dialogue: 0,0:30:49.66,0:30:51.29,Default,,0,0,0,,Bong-ji was taken away today.
+Dialogue: 0,0:30:51.37,0:30:52.92,Default,,0,0,0,,- Bong-ji...\N- What?
+Dialogue: 0,0:30:53.37,0:30:56.06,Default,,0,0,0,,Such a poor thing.
+Dialogue: 0,0:30:56.37,0:30:57.86,Default,,0,0,0,,Are you gonna keep goofing around?
+Dialogue: 0,0:30:58.47,0:30:59.80,Default,,0,0,0,,You want to be taken away, too?
+Dialogue: 0,0:30:59.94,0:31:01.37,Default,,0,0,0,,Taken to where?
+Dialogue: 0,0:31:01.51,0:31:03.98,Default,,0,0,0,,Where? A dog shelter.
+Dialogue: 0,0:31:04.08,0:31:05.70,Default,,0,0,0,,Shelter?
+Dialogue: 0,0:31:05.88,0:31:08.81,Default,,0,0,0,,We just die there.
+Dialogue: 0,0:31:08.95,0:31:10.21,Default,,0,0,0,,Die?
+Dialogue: 0,0:31:10.32,0:31:13.31,Default,,0,0,0,,Let's go to the place\Nwhich I've suggested.
+Dialogue: 0,0:31:13.55,0:31:17.82,Default,,0,0,0,,Humans don't exist there.\NIt's the paradise for animals.
+Dialogue: 0,0:31:17.99,0:31:19.72,Default,,0,0,0,,Are you a wild wolf?
+Dialogue: 0,0:31:19.89,0:31:21.52,Default,,0,0,0,,How can we survive there?
+Dialogue: 0,0:31:21.76,0:31:24.09,Default,,0,0,0,,You don't even remember\Nwhere you've been doing so far.
+Dialogue: 0,0:31:24.40,0:31:26.46,Default,,0,0,0,,This is the place.
+Dialogue: 0,0:31:26.67,0:31:28.66,Default,,0,0,0,,It exactly looks like that picture.
+Dialogue: 0,0:31:29.04,0:31:33.94,Default,,0,0,0,,One day, I smelled something scary\Nand heard an explosion.
+Dialogue: 0,0:31:34.71,0:31:37.51,Default,,0,0,0,,Then I lost my memory.
+Dialogue: 0,0:31:37.58,0:31:38.81,Default,,0,0,0,,Then how can we find?
+Dialogue: 0,0:31:38.95,0:31:40.88,Default,,0,0,0,,But my nose is still fine.
+Dialogue: 0,0:31:41.25,0:31:43.84,Default,,0,0,0,,My nose remembers everything.
+Dialogue: 0,0:31:43.92,0:31:46.55,Default,,0,0,0,,Why don't we live up\Nin the mountain?
+Dialogue: 0,0:31:48.59,0:31:50.56,Default,,0,0,0,,It was great.
+Dialogue: 0,0:31:50.86,0:31:54.26,Default,,0,0,0,,You must've been there.
+Dialogue: 0,0:31:54.43,0:31:55.29,Default,,0,0,0,,Any problems?
+Dialogue: 0,0:31:55.66,0:31:58.03,Default,,0,0,0,,There are dogs like us\Nliving there.
+Dialogue: 0,0:31:58.10,0:32:00.26,Default,,0,0,0,,Do you know who they're?
+Dialogue: 0,0:32:00.33,0:32:02.39,Default,,0,0,0,,They're mountain outlaws.
+Dialogue: 0,0:32:02.47,0:32:05.93,Default,,0,0,0,,Stop talking and just stay here.
+Dialogue: 0,0:32:06.67,0:32:08.64,Default,,0,0,0,,This place suffocates me.
+Dialogue: 0,0:32:08.74,0:32:10.90,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:32:11.01,0:32:11.95,Default,,0,0,0,,Suffocate?
+Dialogue: 0,0:32:11.98,0:32:15.38,Default,,0,0,0,,Don't you know what happened\Nwhile you were goofing around?
+Dialogue: 0,0:32:15.45,0:32:16.61,Default,,0,0,0,,Goofing around?
+Dialogue: 0,0:32:16.75,0:32:18.15,Default,,0,0,0,,Please stop!
+Dialogue: 0,0:32:23.32,0:32:24.88,Default,,0,0,0,,Such a punk.
+Dialogue: 0,0:32:30.96,0:32:35.33,Default,,0,0,0,,Why do we eat humans’ trash?\NThey abandon us.
+Dialogue: 0,0:32:35.47,0:32:36.60,Default,,0,0,0,,Trash?
+Dialogue: 0,0:32:37.07,0:32:40.22,Default,,0,0,0,,Why do we have to hide\Nand eat their trash?
+Dialogue: 0,0:32:40.24,0:32:42.30,Default,,0,0,0,,You talk very logically.
+Dialogue: 0,0:32:42.41,0:32:45.21,Default,,0,0,0,,You're lucky to live here.
+Dialogue: 0,0:32:45.65,0:32:48.55,Default,,0,0,0,,Living in the mountain is better.
+Dialogue: 0,0:32:48.82,0:32:49.94,Default,,0,0,0,,Okay! Okay!
+Dialogue: 0,0:32:50.05,0:32:51.88,Default,,0,0,0,,You do whatever you want to do.
+Dialogue: 0,0:32:51.95,0:32:54.44,Default,,0,0,0,,Go away if you really want!
+Dialogue: 0,0:32:54.52,0:32:55.51,Default,,0,0,0,,Go and live there!
+Dialogue: 0,0:32:55.56,0:32:57.85,Default,,0,0,0,,Okay.\NI will.
+Dialogue: 0,0:32:58.33,0:33:00.76,Default,,0,0,0,,Please don't.
+Dialogue: 0,0:33:00.99,0:33:01.83,Default,,0,0,0,,Come on.
+Dialogue: 0,0:33:01.93,0:33:02.99,Default,,0,0,0,,Why?
+Dialogue: 0,0:33:03.10,0:33:05.09,Default,,0,0,0,,Do you think I'm wrong?
+Dialogue: 0,0:33:06.53,0:33:08.56,Default,,0,0,0,,He doesn't know anything.
+Dialogue: 0,0:33:08.60,0:33:10.80,Default,,0,0,0,,This is our life.
+Dialogue: 0,0:33:12.34,0:33:17.00,Default,,0,0,0,,This is how\Nwe're supposed to survive.
+Dialogue: 0,0:33:17.41,0:33:21.07,Default,,0,0,0,,I became too mild.
+Dialogue: 0,0:33:55.58,0:33:57.61,Default,,0,0,0,,What's that sound?
+Dialogue: 0,0:34:09.10,0:34:11.43,Default,,0,0,0,,Where are you all going?
+Dialogue: 0,0:34:12.93,0:34:13.83,Default,,0,0,0,,Come back!
+Dialogue: 0,0:34:14.40,0:34:19.17,Default,,0,0,0,,That wild dog made this mess?
+Dialogue: 0,0:34:19.94,0:34:22.38,Default,,0,0,0,,Come back all!
+Dialogue: 0,0:34:49.14,0:34:51.43,Default,,0,0,0,,You brought them all.\NAll the way up here?
+Dialogue: 0,0:34:53.07,0:34:54.87,Default,,0,0,0,,Do you know what you did?
+Dialogue: 0,0:34:55.48,0:34:56.27,Default,,0,0,0,,What?
+Dialogue: 0,0:34:56.48,0:34:57.97,Default,,0,0,0,,I can't bite them yet.
+Dialogue: 0,0:34:58.01,0:35:00.17,Default,,0,0,0,,What's wrong with you?
+Dialogue: 0,0:35:00.61,0:35:03.64,Default,,0,0,0,,You didn't bring us food.\NYou brought us a disaster.
+Dialogue: 0,0:35:03.72,0:35:04.41,Default,,0,0,0,,What?
+Dialogue: 0,0:35:04.48,0:35:07.15,Default,,0,0,0,,Go! Humans will come here.
+Dialogue: 0,0:35:07.25,0:35:08.98,Default,,0,0,0,,Bring them down there!
+Dialogue: 0,0:35:09.02,0:35:10.01,Default,,0,0,0,,What?
+Dialogue: 0,0:35:13.43,0:35:14.86,Default,,0,0,0,,Okay.
+Dialogue: 0,0:35:22.17,0:35:23.64,Default,,0,0,0,,We have to leave here now.
+Dialogue: 0,0:35:25.61,0:35:26.70,Default,,0,0,0,,Where's To-ri?
+Dialogue: 0,0:35:27.01,0:35:29.24,Default,,0,0,0,,He must've followed the goats.
+Dialogue: 0,0:35:29.48,0:35:30.71,Default,,0,0,0,,I'll find and bring him.
+Dialogue: 0,0:35:32.55,0:35:35.54,Default,,0,0,0,,Hello?\NIs it the industrial complex?
+Dialogue: 0,0:35:37.25,0:35:39.22,Default,,0,0,0,,Things happened!
+Dialogue: 0,0:35:39.35,0:35:43.69,Default,,0,0,0,,I want to kill all the wild dogs.
+Dialogue: 0,0:35:43.99,0:35:48.29,Default,,0,0,0,,Please come here\Nand do something right now!
+Dialogue: 0,0:35:50.20,0:35:54.29,Default,,0,0,0,,I hate the Sun.\NI hate the Sun.
+Dialogue: 0,0:35:55.47,0:35:57.06,Default,,0,0,0,,Let's catch dogs.
+Dialogue: 0,0:36:05.18,0:36:06.98,Default,,0,0,0,,Wild dogs have made\Na lot of problems.
+Dialogue: 0,0:36:07.15,0:36:09.55,Default,,0,0,0,,All goats are missing.
+Dialogue: 0,0:36:10.98,0:36:12.61,Default,,0,0,0,,Please take good care of\Nthis matter.
+Dialogue: 0,0:36:17.56,0:36:20.05,Default,,0,0,0,,This must be a big one.
+Dialogue: 0,0:36:22.50,0:36:26.40,Default,,0,0,0,,What are you doing?\NYou can't use a real gun.
+Dialogue: 0,0:36:26.80,0:36:28.56,Default,,0,0,0,,Please use a tranquilizer gun.
+Dialogue: 0,0:36:28.90,0:36:31.60,Default,,0,0,0,,Have you ever seen\Nwild stray dogs?
+Dialogue: 0,0:36:31.81,0:36:33.33,Default,,0,0,0,,Not really.
+Dialogue: 0,0:36:33.47,0:36:37.81,Default,,0,0,0,,That one can't get them at all.
+Dialogue: 0,0:36:37.88,0:36:42.18,Default,,0,0,0,,Even so, you can't kill them.\NIt's illegal.
+Dialogue: 0,0:36:42.28,0:36:44.01,Default,,0,0,0,,So use a tranquilizer gun...
+Dialogue: 0,0:36:44.12,0:36:47.55,Default,,0,0,0,,Okay. Whatever.
+Dialogue: 0,0:36:58.16,0:36:59.86,Default,,0,0,0,,You shouldn't have been here.
+Dialogue: 0,0:37:00.17,0:37:05.31,Default,,0,0,0,,I'm old enough to hunt.\NBut mom babies me too much.
+Dialogue: 0,0:37:05.34,0:37:06.40,Default,,0,0,0,,Look!
+Dialogue: 0,0:37:12.41,0:37:13.40,Default,,0,0,0,,To-ri?
+Dialogue: 0,0:37:14.85,0:37:16.48,Default,,0,0,0,,What on earth\Nare you doing here?
+Dialogue: 0,0:37:17.32,0:37:18.49,Default,,0,0,0,,Ba-mi!
+Dialogue: 0,0:37:18.52,0:37:21.25,Default,,0,0,0,,Let's go.\NWe have to leave here.
+Dialogue: 0,0:37:24.09,0:37:25.42,Default,,0,0,0,,Leave here?
+Dialogue: 0,0:37:28.26,0:37:31.70,Default,,0,0,0,,We have to leave our home\Nbecause of you.
+Dialogue: 0,0:37:33.33,0:37:36.15,Default,,0,0,0,,I just wanted to be with you guys.
+Dialogue: 0,0:37:36.17,0:37:40.66,Default,,0,0,0,,You stray one, that's not hunting.\NYou just stole their animals.
+Dialogue: 0,0:37:41.34,0:37:43.44,Default,,0,0,0,,Don't show up before us anymore.
+Dialogue: 0,0:37:48.01,0:37:49.07,Default,,0,0,0,,Keep going.
+Dialogue: 0,0:37:56.72,0:37:59.16,Default,,0,0,0,,That must be my Blacky?
+Dialogue: 0,0:38:19.68,0:38:20.84,Default,,0,0,0,,Get out.
+Dialogue: 0,0:38:31.96,0:38:32.82,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:38:41.73,0:38:43.67,Default,,0,0,0,,Get that dog!
+Dialogue: 0,0:39:09.83,0:39:12.36,Default,,0,0,0,,What are you putting?
+Dialogue: 0,0:39:15.74,0:39:18.36,Default,,0,0,0,,A GPS device.
+Dialogue: 0,0:39:18.64,0:39:20.44,Default,,0,0,0,,It can track\Nwherever he goes.
+Dialogue: 0,0:39:20.57,0:39:21.51,Default,,0,0,0,,So?
+Dialogue: 0,0:39:21.64,0:39:24.75,Default,,0,0,0,,We can get them all at once.
+Dialogue: 0,0:39:24.78,0:39:27.71,Default,,0,0,0,,We're releasing him\Nnext morning.
+Dialogue: 0,0:39:27.85,0:39:31.84,Default,,0,0,0,,I like your idea.
+Dialogue: 0,0:39:34.82,0:39:35.95,Default,,0,0,0,,Get them all.
+Dialogue: 0,0:39:50.67,0:39:52.00,Default,,0,0,0,,Let's go with this one.
+Dialogue: 0,0:39:52.31,0:39:55.17,Default,,0,0,0,,Isn't he a breed\Nthat will grow too big?
+Dialogue: 0,0:39:55.31,0:39:57.07,Default,,0,0,0,,So what?\NHe's so cute.
+Dialogue: 0,0:39:57.68,0:39:59.70,Top,,0,0,0,,{\alpha&H80&}Moong-chi
+Dialogue: 0,0:40:36.22,0:40:37.18,Default,,0,0,0,,To-ri!
+Dialogue: 0,0:40:37.42,0:40:38.18,Default,,0,0,0,,To-ri!
+Dialogue: 0,0:40:38.42,0:40:42.79,Default,,0,0,0,,I'm so scared.\NWhere am I?
+Dialogue: 0,0:40:45.49,0:40:47.07,Default,,0,0,0,,That must be To-ri!
+Dialogue: 0,0:40:47.09,0:40:48.65,Default,,0,0,0,,This way.
+Dialogue: 0,0:40:51.97,0:40:53.99,Default,,0,0,0,,So where's the place?
+Dialogue: 0,0:40:54.53,0:40:57.83,Default,,0,0,0,,All right. You careful.
+Dialogue: 0,0:40:58.81,0:41:01.27,Default,,0,0,0,,We are experts\Nat dog fighting stuff.
+Dialogue: 0,0:41:02.48,0:41:04.94,Default,,0,0,0,,I saw Blacky.
+Dialogue: 0,0:41:05.71,0:41:06.91,Default,,0,0,0,,She grew up well.
+Dialogue: 0,0:41:06.98,0:41:10.64,Default,,0,0,0,,I tried to get some puppies from her\Nbut she escaped.
+Dialogue: 0,0:41:11.55,0:41:14.82,Default,,0,0,0,,Black Russian is such a breed.
+Dialogue: 0,0:41:16.62,0:41:19.52,Default,,0,0,0,,$5,000? Come on.
+Dialogue: 0,0:41:19.63,0:41:22.15,Default,,0,0,0,,It can be at least $10,000.
+Dialogue: 0,0:41:30.67,0:41:32.70,Default,,0,0,0,,- Is this the place?\N- Yes.
+Dialogue: 0,0:41:34.04,0:41:35.17,Default,,0,0,0,,Let's go quick!
+Dialogue: 0,0:41:58.00,0:41:58.96,Default,,0,0,0,,Go first!
+Dialogue: 0,0:41:59.20,0:42:02.86,Default,,0,0,0,,What? The police?
+Dialogue: 0,0:42:03.17,0:42:04.19,Default,,0,0,0,,Damn it!
+Dialogue: 0,0:42:05.77,0:42:07.30,Default,,0,0,0,,Mom!
+Dialogue: 0,0:42:08.57,0:42:10.30,Default,,0,0,0,,- Mom!\N- To-ri!
+Dialogue: 0,0:42:12.98,0:42:14.85,Default,,0,0,0,,Are you alright?
+Dialogue: 0,0:42:15.48,0:42:17.38,Default,,0,0,0,,Moong-chi!
+Dialogue: 0,0:42:22.02,0:42:23.58,Default,,0,0,0,,Let's go together.
+Dialogue: 0,0:42:33.10,0:42:34.46,Default,,0,0,0,,Release them all!
+Dialogue: 0,0:42:41.27,0:42:42.97,Default,,0,0,0,,Get out!
+Dialogue: 0,0:42:47.01,0:42:48.24,Default,,0,0,0,,Come on!
+Dialogue: 0,0:43:03.96,0:43:05.11,Default,,0,0,0,,What the...
+Dialogue: 0,0:43:05.13,0:43:07.43,Default,,0,0,0,,Come back!
+Dialogue: 0,0:43:10.34,0:43:14.77,Default,,0,0,0,,My Blacky came here\Nto meet me again.
+Dialogue: 0,0:43:15.34,0:43:16.47,Default,,0,0,0,,You little bitch.
+Dialogue: 0,0:43:18.08,0:43:19.34,Default,,0,0,0,,Sit.
+Dialogue: 0,0:43:32.02,0:43:32.99,Default,,0,0,0,,My leg...
+Dialogue: 0,0:43:44.14,0:43:47.37,Default,,0,0,0,,No!
+Dialogue: 0,0:43:59.02,0:44:01.15,Default,,0,0,0,,What's your name again?
+Dialogue: 0,0:44:01.35,0:44:03.08,Default,,0,0,0,,Moong-chi.
+Dialogue: 0,0:44:03.19,0:44:04.99,Default,,0,0,0,,What? Mom-chi?
+Dialogue: 0,0:44:05.19,0:44:08.06,Default,,0,0,0,,No. Moong-chi.
+Dialogue: 0,0:44:08.90,0:44:14.20,Default,,0,0,0,,If you want freedom,\Nyou have to know how to survive.
+Dialogue: 0,0:44:15.37,0:44:16.20,Default,,0,0,0,,I see.
+Dialogue: 0,0:44:16.87,0:44:23.17,Default,,0,0,0,,Our teeth can't cut metals\Nbut give us power to survive.
+Dialogue: 0,0:44:25.44,0:44:26.91,Default,,0,0,0,,Drink some.
+Dialogue: 0,0:44:27.18,0:44:28.84,Default,,0,0,0,,Okay.
+Dialogue: 0,0:44:33.82,0:44:36.58,Default,,0,0,0,,Can we find a place\Nwhere there are no humans?
+Dialogue: 0,0:44:37.19,0:44:40.68,Default,,0,0,0,,Humans are everywhere.
+Dialogue: 0,0:44:43.36,0:44:44.52,Default,,0,0,0,,There is one.
+Dialogue: 0,0:44:44.73,0:44:49.10,Default,,0,0,0,,I mean my friend Gae-ko knows...
+Dialogue: 0,0:44:49.47,0:44:50.59,Default,,0,0,0,,Gae-ko?
+Dialogue: 0,0:44:57.88,0:44:59.17,Default,,0,0,0,,Let's get out of here!
+Dialogue: 0,0:45:00.31,0:45:01.75,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:45:03.92,0:45:05.28,Default,,0,0,0,,Go over there!
+Dialogue: 0,0:45:06.35,0:45:07.58,Default,,0,0,0,,Hurry up!
+Dialogue: 0,0:45:12.69,0:45:13.89,Default,,0,0,0,,My doll!
+Dialogue: 0,0:45:15.03,0:45:16.69,Default,,0,0,0,,My doll, Dal-soo!
+Dialogue: 0,0:45:21.17,0:45:22.83,Default,,0,0,0,,Dal-soo!
+Dialogue: 0,0:45:29.91,0:45:34.78,Default,,0,0,0,,Why have you been so crazy\Nabout that otter doll?
+Dialogue: 0,0:45:37.15,0:45:40.61,Default,,0,0,0,,My owner gave it to me.
+Dialogue: 0,0:45:41.19,0:45:43.82,Default,,0,0,0,,Didn't you see the movie\N"Leafie, A Hen into the Wild'?
+Dialogue: 0,0:45:46.76,0:45:50.13,Default,,0,0,0,,Guys! Guys!
+Dialogue: 0,0:45:50.70,0:45:52.99,Default,,0,0,0,,He's back.
+Dialogue: 0,0:45:53.93,0:45:56.87,Default,,0,0,0,,You just left without hesitation\Nand came back in 3 days?
+Dialogue: 0,0:45:58.27,0:45:59.74,Default,,0,0,0,,It was very tough?
+Dialogue: 0,0:45:59.87,0:46:02.53,Default,,0,0,0,,What happened?
+Dialogue: 0,0:46:03.14,0:46:06.11,Default,,0,0,0,,Where should we live?
+Dialogue: 0,0:46:13.39,0:46:15.45,Default,,0,0,0,,Come on. Stop it.
+Dialogue: 0,0:46:15.62,0:46:17.18,Default,,0,0,0,,Who on earth are they?
+Dialogue: 0,0:46:17.49,0:46:19.79,Default,,0,0,0,,They don't have a place\Nto live like us.
+Dialogue: 0,0:46:19.99,0:46:21.19,Default,,0,0,0,,Stop it.
+Dialogue: 0,0:46:24.30,0:46:26.53,Default,,0,0,0,,Are you the leader\Nof this group?
+Dialogue: 0,0:46:26.67,0:46:28.66,Default,,0,0,0,,Not me. Here!
+Dialogue: 0,0:46:29.24,0:46:30.07,Default,,0,0,0,,Me?
+Dialogue: 0,0:46:30.47,0:46:31.56,Default,,0,0,0,,Yes, I am.
+Dialogue: 0,0:46:35.34,0:46:37.07,Default,,0,0,0,,Believe me.
+Dialogue: 0,0:46:37.38,0:46:39.90,Default,,0,0,0,,There's a metal gate there\Nand it protects us.
+Dialogue: 0,0:46:39.95,0:46:43.75,Default,,0,0,0,,Fireflies are everywhere\Nevery night.
+Dialogue: 0,0:46:43.98,0:46:45.59,Default,,0,0,0,,It's because\Nno humans live there.
+Dialogue: 0,0:46:45.62,0:46:48.61,Default,,0,0,0,,But small dogs...
+Dialogue: 0,0:46:48.75,0:46:51.16,Default,,0,0,0,,Okay. I got it.
+Dialogue: 0,0:46:52.29,0:46:57.39,Default,,0,0,0,,We're helping each other\Nbut respect privacy.
+Dialogue: 0,0:46:57.43,0:47:02.56,Default,,0,0,0,,We're doing so\Nuntil we find the place.
+Dialogue: 0,0:47:02.70,0:47:04.57,Default,,0,0,0,,Understand?
+Dialogue: 0,0:47:05.40,0:47:06.42,Default,,0,0,0,,Okay.
+Dialogue: 0,0:47:06.44,0:47:08.70,Default,,0,0,0,,Let's go there together.
+Dialogue: 0,0:47:14.98,0:47:16.24,Default,,0,0,0,,A puppy!
+Dialogue: 0,0:47:17.15,0:47:19.55,Default,,0,0,0,,You guys look so cute.
+Dialogue: 0,0:47:22.82,0:47:23.83,Default,,0,0,0,,How old are you?
+Dialogue: 0,0:47:23.86,0:47:25.32,Default,,0,0,0,,I have no idea.
+Dialogue: 0,0:47:25.86,0:47:27.33,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:47:33.90,0:47:36.49,Default,,0,0,0,,- Yes!\N- Are you guys twins?
+Dialogue: 0,0:47:37.10,0:47:39.20,Default,,0,0,0,,No. Stay away!
+Dialogue: 0,0:47:42.07,0:47:44.51,Default,,0,0,0,,Do you know anything\Nabout the place?
+Dialogue: 0,0:47:45.34,0:47:48.58,Default,,0,0,0,,We'll suffer a lot.
+Dialogue: 0,0:47:48.75,0:47:51.41,Default,,0,0,0,,I'm happy to learn\Nabout the place.
+Dialogue: 0,0:47:51.82,0:47:54.79,Default,,0,0,0,,To-ri will be safe there.
+Dialogue: 0,0:48:04.90,0:48:06.06,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:48:10.14,0:48:11.76,Default,,0,0,0,,It's the rainy season.
+Dialogue: 0,0:48:12.97,0:48:14.60,Default,,0,0,0,,Come here.
+Dialogue: 0,0:48:14.74,0:48:17.97,Default,,0,0,0,,I'll be with these twin brothers.
+Dialogue: 0,0:48:18.04,0:48:20.81,Default,,0,0,0,,We're a married couple,\Nnot twins!
+Dialogue: 0,0:48:21.21,0:48:23.38,Default,,0,0,0,,Are twins a couple?
+Dialogue: 0,0:48:23.48,0:48:24.85,Default,,0,0,0,,We somewhat look alike.
+Dialogue: 0,0:48:27.05,0:48:29.71,Default,,0,0,0,,Those who love don't feel\Nshame at all.
+Dialogue: 0,0:48:30.02,0:48:32.25,Default,,0,0,0,,I hate lovey-dovey dog couples.
+Dialogue: 0,0:48:32.89,0:48:34.59,Default,,0,0,0,,It's hard enough to just survive.
+Dialogue: 0,0:48:38.66,0:48:40.60,Default,,0,0,0,,I like a rainy day.
+Dialogue: 0,0:48:52.28,0:48:54.34,Default,,0,0,0,,I want to love someone.
+Dialogue: 0,0:48:55.78,0:48:58.72,Default,,0,0,0,,Come here, Dal-soo.
+Dialogue: 0,0:49:04.52,0:49:05.79,Default,,0,0,0,,Dal-soo...
+Dialogue: 0,0:49:21.67,0:49:25.41,Default,,0,0,0,,Right over there.
+Dialogue: 0,0:49:26.88,0:49:30.11,Default,,0,0,0,,I can't go anymore.\NI won't go.
+Dialogue: 0,0:49:30.28,0:49:31.91,Default,,0,0,0,,I'm dying.
+Dialogue: 0,0:49:32.42,0:49:34.98,Default,,0,0,0,,That looks tasty.
+Dialogue: 0,0:49:35.72,0:49:39.09,Default,,0,0,0,,Those are everywhere\Nif we go there.
+Dialogue: 0,0:49:45.16,0:49:48.43,Default,,0,0,0,,Seriously? Looks dangerous.
+Dialogue: 0,0:49:48.77,0:49:51.20,Default,,0,0,0,,We aren't crossing this road, right?
+Dialogue: 0,0:49:51.60,0:49:54.97,Default,,0,0,0,,It's weird. I don't think I saw\Nthis road before.
+Dialogue: 0,0:49:55.11,0:49:58.87,Default,,0,0,0,,Everything's over.\NLet's go back.
+Dialogue: 0,0:49:59.18,0:50:01.98,Default,,0,0,0,,We have nowhere\Nto go back, right?
+Dialogue: 0,0:50:26.57,0:50:28.47,Default,,0,0,0,,What happened?
+Dialogue: 0,0:50:40.59,0:50:42.05,Default,,0,0,0,,Hey, you crazy dog!
+Dialogue: 0,0:50:43.46,0:50:45.15,Default,,0,0,0,,Are you crazy?
+Dialogue: 0,0:50:52.70,0:50:54.36,Default,,0,0,0,,Hurry up. What are you doing?
+Dialogue: 0,0:50:54.47,0:50:55.80,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:50:58.87,0:51:00.50,Default,,0,0,0,,We made it!
+Dialogue: 0,0:51:01.31,0:51:02.57,Default,,0,0,0,,Good job.
+Dialogue: 0,0:51:07.68,0:51:08.58,Default,,0,0,0,,To-ri!
+Dialogue: 0,0:51:18.32,0:51:22.09,Default,,0,0,0,,Oh, no!
+Dialogue: 0,0:51:23.83,0:51:25.39,Default,,0,0,0,,To... To-ri!
+Dialogue: 0,0:51:27.57,0:51:29.53,Default,,0,0,0,,Mom!
+Dialogue: 0,0:51:29.80,0:51:31.63,Default,,0,0,0,,I'm okay.
+Dialogue: 0,0:51:36.18,0:51:37.17,Default,,0,0,0,,Come on.
+Dialogue: 0,0:51:37.21,0:51:38.84,Default,,0,0,0,,We have to go now.
+Dialogue: 0,0:51:40.08,0:51:41.60,Default,,0,0,0,,Go ahead of us.
+Dialogue: 0,0:51:42.15,0:51:43.84,Default,,0,0,0,,Let's go together.
+Dialogue: 0,0:51:43.92,0:51:44.82,Default,,0,0,0,,Mom!
+Dialogue: 0,0:51:45.05,0:51:46.68,Default,,0,0,0,,Go ahead with To-ri.
+Dialogue: 0,0:51:50.32,0:51:55.82,Default,,0,0,0,,- Let's go together.\N- I'll join you soon.
+Dialogue: 0,0:51:56.20,0:51:58.96,Default,,0,0,0,,- Are you okay?\N- Yes. Let's go.
+Dialogue: 0,0:51:59.10,0:52:01.83,Default,,0,0,0,,What a mess here!
+Dialogue: 0,0:52:03.54,0:52:07.27,Default,,0,0,0,,I was on the way to Paju city...
+Dialogue: 0,0:52:10.14,0:52:11.97,Default,,0,0,0,,This is crazy.\NWhat a day!
+Dialogue: 0,0:52:12.11,0:52:14.05,Default,,0,0,0,,Bring all of our tow trucks here.
+Dialogue: 0,0:52:27.93,0:52:29.76,Default,,0,0,0,,Dad!
+Dialogue: 0,0:52:33.17,0:52:34.72,Default,,0,0,0,,Mom!
+Dialogue: 0,0:52:38.20,0:52:41.64,Default,,0,0,0,,Come on! Wake up!
+Dialogue: 0,0:53:32.32,0:53:36.09,Default,,0,0,0,,Mom and dad, am I doing great?
+Dialogue: 0,0:54:05.86,0:54:10.73,Default,,0,0,0,,Idiot! I told you\Nthere are monsters.
+Dialogue: 0,0:54:11.06,0:54:13.79,Default,,0,0,0,,You stupid, idiot, fool!
+Dialogue: 0,0:54:14.57,0:54:18.30,Default,,0,0,0,,Don't talk like that.
+Dialogue: 0,0:54:18.67,0:54:21.64,Default,,0,0,0,,Mom and dad would be sad.
+Dialogue: 0,0:54:24.81,0:54:26.07,Default,,0,0,0,,Ba-mi!
+Dialogue: 0,0:54:28.75,0:54:31.84,Default,,0,0,0,,I wanna smell mom.
+Dialogue: 0,0:54:32.68,0:54:35.15,Default,,0,0,0,,Mom! Dad!
+Dialogue: 0,0:54:52.81,0:54:54.57,Default,,0,0,0,,A corn dog!
+Dialogue: 0,0:55:01.91,0:55:03.68,Default,,0,0,0,,It's a corn dog grass!
+Dialogue: 0,0:55:05.18,0:55:08.06,Default,,0,0,0,,We can't help living off humans.
+Dialogue: 0,0:55:08.09,0:55:10.71,Default,,0,0,0,,We'll die of hunger soon.
+Dialogue: 0,0:55:15.36,0:55:18.46,Default,,0,0,0,,What's that?\NDog food!
+Dialogue: 0,0:55:19.30,0:55:24.74,Default,,0,0,0,,Hey guys. Look!\NHey...
+Dialogue: 0,0:55:26.04,0:55:28.37,Default,,0,0,0,,I definitely called them.
+Dialogue: 0,0:55:28.64,0:55:31.80,Default,,0,0,0,,Stop moving.
+Dialogue: 0,0:55:39.38,0:55:42.51,Default,,0,0,0,,This one smell quite strong.
+Dialogue: 0,0:55:50.60,0:55:55.26,Default,,0,0,0,,They would run to this open field.
+Dialogue: 0,0:55:55.43,0:55:56.90,Default,,0,0,0,,Then we have to block this way.
+Dialogue: 0,0:55:57.07,0:55:59.38,Default,,0,0,0,,We'll block this way.
+Dialogue: 0,0:55:59.40,0:56:00.57,Default,,0,0,0,,Okay.
+Dialogue: 0,0:56:02.24,0:56:04.01,Default,,0,0,0,,Who's gonna take it here?
+Dialogue: 0,0:56:04.38,0:56:06.21,Default,,0,0,0,,It's a very important job...
+Dialogue: 0,0:56:06.35,0:56:08.01,Default,,0,0,0,,We need a small dog.
+Dialogue: 0,0:56:08.11,0:56:09.71,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:56:13.55,0:56:15.25,Default,,0,0,0,,I will.
+Dialogue: 0,0:56:15.45,0:56:16.58,Default,,0,0,0,,Okay.
+Dialogue: 0,0:56:16.89,0:56:17.79,Default,,0,0,0,,Good.
+Dialogue: 0,0:56:18.59,0:56:20.75,Default,,0,0,0,,What's going on without me?
+Dialogue: 0,0:56:22.56,0:56:24.53,Default,,0,0,0,,What's that?
+Dialogue: 0,0:56:26.20,0:56:29.03,Default,,0,0,0,,What's this smell?
+Dialogue: 0,0:56:29.74,0:56:33.17,Default,,0,0,0,,What's that?\NIt looks like dog food.
+Dialogue: 0,0:56:34.11,0:56:35.10,Default,,0,0,0,,Isn't it?
+Dialogue: 0,0:56:35.81,0:56:37.14,Default,,0,0,0,,It's poop.
+Dialogue: 0,0:56:37.58,0:56:38.41,Default,,0,0,0,,A water deer's poop.
+Dialogue: 0,0:56:38.44,0:56:42.38,Default,,0,0,0,,You want to be\Na poop-eating dog?
+Dialogue: 0,0:56:46.92,0:56:49.35,Default,,0,0,0,,It is okay.\NNothing wrong with your diet.
+Dialogue: 0,0:56:50.52,0:56:52.83,Default,,0,0,0,,Forget it!\NHow was the poop?
+Dialogue: 0,0:56:52.86,0:56:54.66,Default,,0,0,0,,It was very good.
+Dialogue: 0,0:56:55.59,0:56:58.66,Default,,0,0,0,,We're gonna drive water deer\Ninto the central area.
+Dialogue: 0,0:57:12.54,0:57:13.64,Default,,0,0,0,,Pull it! Pull it!
+Dialogue: 0,0:57:19.85,0:57:23.34,Default,,0,0,0,,Moong-chi, you're driving them\Ninto the woods as fast as possible.
+Dialogue: 0,0:57:23.89,0:57:25.69,Default,,0,0,0,,Moong-chi! Go!
+Dialogue: 0,0:57:53.09,0:57:54.48,Default,,0,0,0,,We made it!
+Dialogue: 0,0:57:58.39,0:58:00.36,Default,,0,0,0,,Come over here.
+Dialogue: 0,0:58:00.53,0:58:02.43,Default,,0,0,0,,It's really tasty.
+Dialogue: 0,0:58:03.70,0:58:05.53,Default,,0,0,0,,It's disgusting.
+Dialogue: 0,0:58:11.87,0:58:13.50,Default,,0,0,0,,I'm hungry.
+Dialogue: 0,0:58:33.43,0:58:34.59,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:58:35.79,0:58:37.85,Default,,0,0,0,,Seriously? Again?
+Dialogue: 0,0:58:48.87,0:58:51.61,Default,,0,0,0,,Okay. I'm joining too.
+Dialogue: 0,0:58:51.84,0:58:53.37,Default,,0,0,0,,I'm going!
+Dialogue: 0,0:58:55.05,0:58:57.48,Default,,0,0,0,,I don't like raw meat.
+Dialogue: 0,0:58:57.62,0:58:59.28,Default,,0,0,0,,Do we have some sauce?
+Dialogue: 0,0:59:01.35,0:59:03.75,Default,,0,0,0,,The sunset is great.
+Dialogue: 0,0:59:04.46,0:59:08.22,Default,,0,0,0,,It was softer than I thought.
+Dialogue: 0,0:59:08.66,0:59:11.89,Default,,0,0,0,,You guys are already married?\NYou're too small.
+Dialogue: 0,0:59:12.30,0:59:14.56,Default,,0,0,0,,We're all grown ups.
+Dialogue: 0,0:59:14.77,0:59:16.78,Default,,0,0,0,,I can't buy it.
+Dialogue: 0,0:59:16.80,0:59:18.07,Default,,0,0,0,,Don't push me!
+Dialogue: 0,0:59:24.78,0:59:26.71,Default,,0,0,0,,Do you know what it's called?
+Dialogue: 0,0:59:27.88,0:59:29.40,Default,,0,0,0,,It's foxtail.
+Dialogue: 0,0:59:32.12,0:59:33.68,Default,,0,0,0,,Do you remember your childhood?
+Dialogue: 0,0:59:36.56,0:59:37.82,Default,,0,0,0,,A little bit.
+Dialogue: 0,0:59:38.32,0:59:43.28,Default,,0,0,0,,My brothers and I lived together\Nfor a very short time.
+Dialogue: 0,0:59:44.13,0:59:45.79,Default,,0,0,0,,Even with my mom...
+Dialogue: 0,0:59:46.83,0:59:48.56,Default,,0,0,0,,Do you remember where it is?
+Dialogue: 0,0:59:49.90,0:59:51.23,Default,,0,0,0,,A dog factory.
+Dialogue: 0,0:59:52.87,0:59:57.60,Default,,0,0,0,,It produces baby dogs constantly\Nuntil mama dogs die.
+Dialogue: 0,1:00:03.52,1:00:07.65,Default,,0,0,0,,I was born and raised there.
+Dialogue: 0,1:00:09.45,1:00:15.36,Default,,0,0,0,,Mom managed to leave there\Nafter she delivered many dogs and died.
+Dialogue: 0,1:00:18.60,1:00:20.96,Default,,0,0,0,,Get out.
+Dialogue: 0,1:00:22.47,1:00:24.03,Default,,0,0,0,,It's time to work.
+Dialogue: 0,1:00:24.20,1:00:29.11,Default,,0,0,0,,When I meta male dog for the first time,\NI managed to get out of the cage.
+Dialogue: 0,1:00:29.67,1:00:32.77,Default,,0,0,0,,It was my first time to see\Nthe Sun and feel wind.
+Dialogue: 0,1:00:33.58,1:00:36.21,Default,,0,0,0,,It was surreal.
+Dialogue: 0,1:00:37.88,1:00:40.11,Default,,0,0,0,,I desperately wanted to escape.
+Dialogue: 0,1:00:40.65,1:00:45.78,Default,,0,0,0,,I ran far away until I couldn't smell\Nthe factory anymore.
+Dialogue: 0,1:00:47.29,1:00:51.56,Default,,0,0,0,,When I was almost about to die,\Ndad saved me.
+Dialogue: 0,1:00:53.57,1:00:57.13,Default,,0,0,0,,Why do humans bully us?
+Dialogue: 0,1:01:05.44,1:01:06.64,Default,,0,0,0,,Forget everything.
+Dialogue: 0,1:01:06.71,1:01:08.37,Default,,0,0,0,,This is our home.
+Dialogue: 0,1:01:08.65,1:01:11.21,Default,,0,0,0,,We live here happily.
+Dialogue: 0,1:01:13.99,1:01:15.04,Default,,0,0,0,,We?
+Dialogue: 0,1:01:15.92,1:01:16.85,Default,,0,0,0,,Yes.
+Dialogue: 0,1:01:50.16,1:01:53.61,Default,,0,0,0,,What is the scary smell\Nthat you still remember?
+Dialogue: 0,1:01:54.56,1:01:57.82,Default,,0,0,0,,That's what my nose remembers...
+Dialogue: 0,1:02:04.97,1:02:06.53,Default,,0,0,0,,Isn't it? This smell?
+Dialogue: 0,1:02:08.54,1:02:12.41,Default,,0,0,0,,It's close but not strong enough.
+Dialogue: 0,1:02:13.25,1:02:14.77,Default,,0,0,0,,This place is quite different.
+Dialogue: 0,1:02:15.05,1:02:17.21,Default,,0,0,0,,I can smell humans.
+Dialogue: 0,1:02:18.55,1:02:20.71,Default,,0,0,0,,Look at you!
+Dialogue: 0,1:02:22.25,1:02:25.19,Default,,0,0,0,,My Blacky became famous.
+Dialogue: 0,1:02:44.31,1:02:45.74,Default,,0,0,0,,It's a human!
+Dialogue: 0,1:02:49.91,1:02:51.18,Default,,0,0,0,,What happened?
+Dialogue: 0,1:02:51.32,1:02:53.38,Default,,0,0,0,,You said there would be no humans.
+Dialogue: 0,1:02:54.25,1:02:55.72,Default,,0,0,0,,It can't be...
+Dialogue: 0,1:03:04.00,1:03:06.56,Default,,0,0,0,,I met them\Nwhen I got caught.
+Dialogue: 0,1:03:06.87,1:03:08.30,Default,,0,0,0,,How did they get here?
+Dialogue: 0,1:03:15.41,1:03:17.88,Default,,0,0,0,,What's wrong with you?\NStop moving.
+Dialogue: 0,1:03:30.22,1:03:32.21,Default,,0,0,0,,We better leave now!
+Dialogue: 0,1:03:33.83,1:03:35.45,Default,,0,0,0,,Where should we go?
+Dialogue: 0,1:03:35.63,1:03:39.12,Default,,0,0,0,,Over there. There's a way\Nto the mountain.
+Dialogue: 0,1:03:39.46,1:03:42.26,Default,,0,0,0,,Those hounds can easily catch us.
+Dialogue: 0,1:03:42.40,1:03:44.23,Default,,0,0,0,,Then we should fight them.
+Dialogue: 0,1:03:44.30,1:03:46.27,Default,,0,0,0,,How can we fight them?
+Dialogue: 0,1:03:46.44,1:03:48.74,Default,,0,0,0,,They don't know much\Nabout this area.
+Dialogue: 0,1:03:48.91,1:03:52.43,Default,,0,0,0,,They don't know\Nwhy they're chasing us.
+Dialogue: 0,1:03:52.58,1:03:54.77,Default,,0,0,0,,They just do\Nwhat they're told.
+Dialogue: 0,1:03:55.08,1:03:56.71,Default,,0,0,0,,But we're different.
+Dialogue: 0,1:03:57.12,1:03:59.55,Default,,0,0,0,,We can beat them up\Nif we fight together.
+Dialogue: 0,1:04:00.82,1:04:03.48,Default,,0,0,0,,You sound mature and logical.
+Dialogue: 0,1:04:05.72,1:04:07.75,Default,,0,0,0,,Let's fight together!
+Dialogue: 0,1:04:40.89,1:04:41.92,Default,,0,0,0,,Over here!
+Dialogue: 0,1:04:54.81,1:04:56.07,Default,,0,0,0,,Come catch me!
+Dialogue: 0,1:05:08.32,1:05:09.91,Default,,0,0,0,,I'm still too young to die!
+Dialogue: 0,1:05:20.83,1:05:21.77,Default,,0,0,0,,My head...
+Dialogue: 0,1:05:22.60,1:05:23.53,Default,,0,0,0,,Pull!
+Dialogue: 0,1:05:44.46,1:05:47.55,Default,,0,0,0,,You little bastard!
+Dialogue: 0,1:06:34.41,1:06:36.13,Default,,0,0,0,,Go! You're the best!
+Dialogue: 0,1:06:46.05,1:06:48.02,Default,,0,0,0,,Wait, wait...
+Dialogue: 0,1:06:49.49,1:06:51.65,Default,,0,0,0,,Wait.
+Dialogue: 0,1:07:02.63,1:07:05.43,Default,,0,0,0,,You're useless.
+Dialogue: 0,1:07:15.68,1:07:16.70,Default,,0,0,0,,Where are they?
+Dialogue: 0,1:07:19.22,1:07:21.58,Default,,0,0,0,,Don't shoot like that.
+Dialogue: 0,1:07:21.65,1:07:26.85,Default,,0,0,0,,I have to shoot them all down.
+Dialogue: 0,1:07:28.93,1:07:30.92,Default,,0,0,0,,Fire! Fire!
+Dialogue: 0,1:07:37.87,1:07:39.03,Default,,0,0,0,,Let's move!
+Dialogue: 0,1:07:58.56,1:08:00.99,Default,,0,0,0,,This is hell?
+Dialogue: 0,1:08:09.77,1:08:11.46,Default,,0,0,0,,Let's go, Moong-chi!
+Dialogue: 0,1:08:16.31,1:08:18.04,Default,,0,0,0,,Wait, I'll be right back.
+Dialogue: 0,1:08:19.58,1:08:21.05,Default,,0,0,0,,What?
+Dialogue: 0,1:08:22.08,1:08:23.07,Default,,0,0,0,,Don't go!
+Dialogue: 0,1:08:26.52,1:08:30.11,Default,,0,0,0,,Are they all burned to death?
+Dialogue: 0,1:08:44.50,1:08:47.10,Default,,0,0,0,,Come in here.\NWe'll roll this.
+Dialogue: 0,1:08:47.21,1:08:48.97,Default,,0,0,0,,You're not going to roast us, right?
+Dialogue: 0,1:08:49.37,1:08:50.31,Default,,0,0,0,,Run!
+Dialogue: 0,1:08:51.34,1:08:53.54,Default,,0,0,0,,Left, left, right!
+Dialogue: 0,1:09:03.72,1:09:04.75,Default,,0,0,0,,Right!
+Dialogue: 0,1:09:08.56,1:09:09.75,Default,,0,0,0,,Left again!
+Dialogue: 0,1:09:40.39,1:09:43.29,Default,,0,0,0,,Where are we going?
+Dialogue: 0,1:09:59.34,1:10:00.87,Default,,0,0,0,,Are you all alright?
+Dialogue: 0,1:10:01.45,1:10:03.51,Default,,0,0,0,,Do you think we are alright?
+Dialogue: 0,1:10:07.55,1:10:11.11,Default,,0,0,0,,We were almost burned to death.
+Dialogue: 0,1:10:15.39,1:10:18.80,Default,,0,0,0,,Hurry up! We'll be safe\Nif we go along the stream.
+Dialogue: 0,1:10:19.13,1:10:20.83,Default,,0,0,0,,Are you okay?
+Dialogue: 0,1:10:21.17,1:10:23.13,Default,,0,0,0,,I didn't mean to...
+Dialogue: 0,1:10:23.33,1:10:25.75,Default,,0,0,0,,Guys, slow down.
+Dialogue: 0,1:10:25.77,1:10:27.64,Default,,0,0,0,,I got a blister on my feet.
+Dialogue: 0,1:10:28.01,1:10:28.73,Default,,0,0,0,,Ouch!
+Dialogue: 0,1:10:29.74,1:10:32.34,Default,,0,0,0,,You said your nose\Nremembers everything.
+Dialogue: 0,1:10:32.54,1:10:35.64,Default,,0,0,0,,It's nice to be\Non Moong-chi's back.
+Dialogue: 0,1:10:36.15,1:10:38.38,Default,,0,0,0,,It's nice to be\Non Ba-mi's back, too.
+Dialogue: 0,1:10:38.52,1:10:40.61,Default,,0,0,0,,Are you okay, To-ri?
+Dialogue: 0,1:10:41.85,1:10:46.42,Default,,0,0,0,,I'm very fine.\NMy feet are very strong...
+Dialogue: 0,1:10:52.10,1:10:54.57,Default,,0,0,0,,You guys are still alive!
+Dialogue: 0,1:10:58.57,1:11:04.34,Default,,0,0,0,,What a really crazy day!
+Dialogue: 0,1:11:05.71,1:11:07.47,Default,,0,0,0,,Are your feet okay?
+Dialogue: 0,1:11:11.58,1:11:14.07,Default,,0,0,0,,It's too hot.
+Dialogue: 0,1:11:18.22,1:11:20.66,Default,,0,0,0,,This scenery\Nis very familiar to me.
+Dialogue: 0,1:11:20.79,1:11:23.49,Default,,0,0,0,,Come on!
+Dialogue: 0,1:11:35.77,1:11:37.10,Default,,0,0,0,,Oh my, I'm so frightened.
+Dialogue: 0,1:11:38.74,1:11:42.84,Default,,0,0,0,,By the way,\Ncan we be happy there?
+Dialogue: 0,1:11:43.18,1:11:46.34,Default,,0,0,0,,Of course.
+Dialogue: 0,1:11:46.88,1:11:51.05,Default,,0,0,0,,What do you like to do\Nfirst there?
+Dialogue: 0,1:11:51.46,1:11:53.51,Default,,0,0,0,,I want to get a wild boar.
+Dialogue: 0,1:11:53.62,1:11:55.18,Default,,0,0,0,,A very big one...
+Dialogue: 0,1:11:55.36,1:11:57.79,Default,,0,0,0,,I just want to drink water there.
+Dialogue: 0,1:11:57.96,1:12:00.23,Default,,0,0,0,,Water there is so nice.
+Dialogue: 0,1:12:00.73,1:12:03.22,Default,,0,0,0,,I want to have a baby.
+Dialogue: 0,1:12:03.63,1:12:05.23,Default,,0,0,0,,Honey...
+Dialogue: 0,1:12:05.44,1:12:08.30,Default,,0,0,0,,Then I'll find love there.
+Dialogue: 0,1:12:10.68,1:12:14.70,Default,,0,0,0,,Fantastic!
+Dialogue: 0,1:12:17.95,1:12:19.31,Default,,0,0,0,,The air here is so fresh!
+Dialogue: 0,1:12:19.52,1:12:21.32,Default,,0,0,0,,Indeed.
+Dialogue: 0,1:12:34.33,1:12:36.32,Default,,0,0,0,,I can hear other dogs.
+Dialogue: 0,1:12:41.57,1:12:45.13,Default,,0,0,0,,Hello.\NWhere are you going?
+Dialogue: 0,1:12:48.28,1:12:52.88,Default,,0,0,0,,Hello, everyone!\NWhat do you think of this?
+Dialogue: 0,1:12:54.02,1:12:56.32,Default,,0,0,0,,My brother made this for me.
+Dialogue: 0,1:12:56.59,1:12:57.65,Default,,0,0,0,,Stop hovering over.
+Dialogue: 0,1:12:57.86,1:12:59.62,Default,,0,0,0,,What kind of dog is he?
+Dialogue: 0,1:12:59.76,1:13:02.45,Default,,0,0,0,,Let's go quickly.\NThat's a human's house.
+Dialogue: 0,1:13:03.66,1:13:06.10,Default,,0,0,0,,Okay, let's go.\NWe're almost there.
+Dialogue: 0,1:13:09.07,1:13:11.43,Default,,0,0,0,,Jjang-a and To-ri are too tired.
+Dialogue: 0,1:13:11.87,1:13:13.74,Default,,0,0,0,,You're also tired.
+Dialogue: 0,1:13:23.48,1:13:26.08,Default,,0,0,0,,You have wonderful legs.
+Dialogue: 0,1:13:29.09,1:13:32.49,Default,,0,0,0,,Earth! Moon! Cloud!\NCome here.
+Dialogue: 0,1:13:36.93,1:13:39.66,Default,,0,0,0,,My babies, did you have\Na good time?
+Dialogue: 0,1:13:41.77,1:13:43.00,Default,,0,0,0,,Who are they?
+Dialogue: 0,1:13:43.07,1:13:44.56,Default,,0,0,0,,So many.
+Dialogue: 0,1:13:44.90,1:13:46.70,Default,,0,0,0,,Such a strange group.
+Dialogue: 0,1:13:47.51,1:13:50.94,Default,,0,0,0,,I'll take care of his leg.
+Dialogue: 0,1:13:51.01,1:13:53.27,Default,,0,0,0,,Be careful with the snare.
+Dialogue: 0,1:14:02.52,1:14:06.72,Default,,0,0,0,,It seems you're the leader.
+Dialogue: 0,1:14:06.72,1:14:09.09,Default,,0,0,0,,Right? It's okay.
+Dialogue: 0,1:14:14.97,1:14:18.40,Default,,0,0,0,,You're quite hot-tempered.
+Dialogue: 0,1:14:27.78,1:14:29.37,Default,,0,0,0,,You burned yourself.
+Dialogue: 0,1:14:33.12,1:14:35.38,Default,,0,0,0,,I'll heal your scars.
+Dialogue: 0,1:14:39.46,1:14:40.79,Default,,0,0,0,,You guys burned yourself, too?
+Dialogue: 0,1:14:43.93,1:14:46.30,Default,,0,0,0,,Okay. Let's go together!
+Dialogue: 0,1:14:46.70,1:14:50.96,Default,,0,0,0,,Why don't you all\Nget some rest there?
+Dialogue: 0,1:15:04.62,1:15:05.84,Default,,0,0,0,,What are you doing?
+Dialogue: 0,1:15:10.25,1:15:11.65,Default,,0,0,0,,Look at my shoes!
+Dialogue: 0,1:15:11.96,1:15:13.82,Default,,0,0,0,,I feel uncomfortable.
+Dialogue: 0,1:15:20.53,1:15:22.00,Default,,0,0,0,,I feel shy.
+Dialogue: 0,1:15:31.61,1:15:34.41,Default,,0,0,0,,You and I are the same breed\Nof dogs, right?
+Dialogue: 0,1:15:36.01,1:15:38.45,Default,,0,0,0,,I think so too.
+Dialogue: 0,1:15:39.05,1:15:41.18,Default,,0,0,0,,Come on, stop moving.
+Dialogue: 0,1:15:41.59,1:15:42.68,Default,,0,0,0,,What did you say?
+Dialogue: 0,1:15:42.79,1:15:44.95,Default,,0,0,0,,No, I wasn't talking to you.
+Dialogue: 0,1:15:46.09,1:15:49.29,Default,,0,0,0,,I'm Jjang-a\Nand you're Earth?
+Dialogue: 0,1:15:49.39,1:15:52.89,Default,,0,0,0,,No, I'm Moon.
+Dialogue: 0,1:15:54.27,1:15:56.83,Default,,0,0,0,,I wonder where they\Nare heading to.
+Dialogue: 0,1:15:56.83,1:15:57.93,Default,,0,0,0,,Well...
+Dialogue: 0,1:16:00.47,1:16:04.53,Default,,0,0,0,,Let's leave them alone\Nso they can enjoy their food.
+Dialogue: 0,1:16:04.64,1:16:06.91,Default,,0,0,0,,I want some meat.
+Dialogue: 0,1:16:07.04,1:16:09.48,Default,,0,0,0,,Fresh water deer meat.
+Dialogue: 0,1:16:09.58,1:16:13.35,Default,,0,0,0,,What? You became\Nsuch a wild dog.
+Dialogue: 0,1:16:13.48,1:16:14.45,Default,,0,0,0,,You think so?
+Dialogue: 0,1:16:17.39,1:16:18.38,Default,,0,0,0,,What's wrong?
+Dialogue: 0,1:16:18.46,1:16:20.36,Default,,0,0,0,,Nothing.
+Dialogue: 0,1:16:45.62,1:16:51.25,Default,,0,0,0,,My dog Earth is the most playful friend\Non the Earth
+Dialogue: 0,1:16:51.46,1:16:56.72,Default,,0,0,0,,My dog Moon gets sick often,\Nbreaking my heart
+Dialogue: 0,1:16:57.26,1:17:05.26,Default,,0,0,0,,You fill my heart with joy everyday
+Dialogue: 0,1:17:07.84,1:17:11.93,Default,,0,0,0,,My dogs Earth, Moon and I
+Dialogue: 0,1:17:13.31,1:17:17.11,Default,,0,0,0,,My dogs Earth, Moon and I
+Dialogue: 0,1:17:19.18,1:17:27.18,Default,,0,0,0,,We become a family and friends\Nwhen I hold you
+Dialogue: 0,1:17:42.14,1:17:45.80,Default,,0,0,0,,My dogs Earth, Moon and I
+Dialogue: 0,1:17:47.98,1:17:51.88,Default,,0,0,0,,My dogs Earth, Moon and I
+Dialogue: 0,1:17:53.58,1:17:59.05,Default,,0,0,0,,You always wait for me to come
+Dialogue: 0,1:17:59.32,1:18:04.59,Default,,0,0,0,,I can't help but love you
+Dialogue: 0,1:18:04.90,1:18:08.66,Default,,0,0,0,,My dogs Earth, Moon and I
+Dialogue: 0,1:18:17.07,1:18:18.41,Default,,0,0,0,,Why are you here?
+Dialogue: 0,1:18:19.64,1:18:21.08,Default,,0,0,0,,What's wrong?
+Dialogue: 0,1:18:23.95,1:18:25.61,Default,,0,0,0,,Because of the hunter?
+Dialogue: 0,1:18:26.58,1:18:28.55,Default,,0,0,0,,There's something around my neck.
+Dialogue: 0,1:18:30.09,1:18:33.58,Default,,0,0,0,,Everyone would be in danger.
+Dialogue: 0,1:18:36.06,1:18:37.72,Default,,0,0,0,,That human needs me only.
+Dialogue: 0,1:18:37.96,1:18:39.76,Default,,0,0,0,,That's why he keeps chasing\Nafter me.
+Dialogue: 0,1:18:41.73,1:18:44.86,Default,,0,0,0,,I shouldn't be with you.
+Dialogue: 0,1:18:46.07,1:18:47.90,Default,,0,0,0,,Do you really mean it?
+Dialogue: 0,1:18:50.31,1:18:51.90,Default,,0,0,0,,Let's go together.
+Dialogue: 0,1:18:53.61,1:18:56.01,Default,,0,0,0,,I want to be with you\Ntill everything's done.
+Dialogue: 0,1:18:57.72,1:18:58.98,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:19:00.38,1:19:03.75,Default,,0,0,0,,No.\NI can never leave you alone.
+Dialogue: 0,1:19:03.89,1:19:05.05,Default,,0,0,0,,Never!
+Dialogue: 0,1:19:55.94,1:19:57.13,Default,,0,0,0,,Moong-chi!
+Dialogue: 0,1:20:14.09,1:20:15.42,Default,,0,0,0,,I have to go far away.
+Dialogue: 0,1:20:15.59,1:20:17.22,Default,,0,0,0,,Really far away.
+Dialogue: 0,1:21:04.04,1:21:04.97,Default,,0,0,0,,You!
+Dialogue: 0,1:21:05.24,1:21:07.34,Default,,0,0,0,,Where's my Blacky?
+Dialogue: 0,1:21:36.94,1:21:39.00,Default,,0,0,0,,Look at you?
+Dialogue: 0,1:21:40.38,1:21:44.21,Default,,0,0,0,,Now I'll wait\Nfor Blacky to come.
+Dialogue: 0,1:21:44.78,1:21:46.94,Default,,0,0,0,,Killing two birds\Nwith one stone.
+Dialogue: 0,1:21:51.49,1:21:54.75,Default,,0,0,0,,I've raised many kinds of dogs\Nfor 20 years.
+Dialogue: 0,1:21:55.03,1:21:56.29,Default,,0,0,0,,Dogs...
+Dialogue: 0,1:21:56.59,1:21:59.15,Default,,0,0,0,,Dogs are great animals.
+Dialogue: 0,1:21:59.43,1:22:02.30,Default,,0,0,0,,They're very loyal to us.
+Dialogue: 0,1:22:03.30,1:22:08.03,Default,,0,0,0,,But some are very rebellious.
+Dialogue: 0,1:22:08.24,1:22:13.04,Default,,0,0,0,,I'll kill them all.
+Dialogue: 0,1:22:13.31,1:22:15.40,Default,,0,0,0,,Do you understand?
+Dialogue: 0,1:22:22.12,1:22:22.95,Default,,0,0,0,,No!
+Dialogue: 0,1:22:24.59,1:22:28.12,Default,,0,0,0,,Finally you're here!
+Dialogue: 0,1:22:44.17,1:22:46.91,Default,,0,0,0,,Go away, go!
+Dialogue: 0,1:22:48.88,1:22:51.01,Default,,0,0,0,,You both are crazy.
+Dialogue: 0,1:22:51.68,1:22:53.88,Default,,0,0,0,,Go away!\NGo away!
+Dialogue: 0,1:23:01.49,1:23:02.39,Default,,0,0,0,,Go away!
+Dialogue: 0,1:23:10.43,1:23:12.10,Default,,0,0,0,,I'm so sorry.
+Dialogue: 0,1:23:13.44,1:23:16.03,Default,,0,0,0,,Stop bullying us.
+Dialogue: 0,1:23:17.34,1:23:19.44,Default,,0,0,0,,I'm very sorry.
+Dialogue: 0,1:23:19.54,1:23:23.91,Default,,0,0,0,,I'm to blame for everything.
+Dialogue: 0,1:23:24.92,1:23:26.41,Default,,0,0,0,,I'm sorry...
+Dialogue: 0,1:23:31.09,1:23:35.15,Default,,0,0,0,,You crazy dogs!\NHow dare you!
+Dialogue: 0,1:23:55.21,1:23:57.51,Default,,0,0,0,,Landmine
+Dialogue: 0,1:23:57.71,1:24:00.01,Default,,0,0,0,,Is anybody there?
+Dialogue: 0,1:24:01.18,1:24:05.12,Default,,0,0,0,,Help me!
+Dialogue: 0,1:24:16.40,1:24:18.13,Default,,0,0,0,,It'll be more painful.
+Dialogue: 0,1:24:19.70,1:24:21.73,Default,,0,0,0,,How about getting some help\Nfrom the people?
+Dialogue: 0,1:24:40.92,1:24:43.89,Default,,0,0,0,,It could've been quite dangerous.
+Dialogue: 0,1:24:44.86,1:24:46.71,Default,,0,0,0,,Honey, look at them!
+Dialogue: 0,1:24:46.73,1:24:48.39,Default,,0,0,0,,Don't they look like\Nwearing couple rings?
+Dialogue: 0,1:24:48.47,1:24:49.80,Default,,0,0,0,,Yes, indeed.
+Dialogue: 0,1:24:51.70,1:24:53.03,Default,,0,0,0,,You look great.
+Dialogue: 0,1:24:59.21,1:25:01.11,Default,,0,0,0,,What a lovely scene!
+Dialogue: 0,1:25:06.88,1:25:07.91,Default,,0,0,0,,Are you okay?
+Dialogue: 0,1:25:08.62,1:25:09.45,Default,,0,0,0,,Yes.
+Dialogue: 0,1:25:09.79,1:25:10.62,Default,,0,0,0,,And you?
+Dialogue: 0,1:25:11.79,1:25:12.88,Default,,0,0,0,,Good.
+Dialogue: 0,1:25:21.26,1:25:23.29,Default,,0,0,0,,Hey, let's go.
+Dialogue: 0,1:25:23.73,1:25:25.70,Default,,0,0,0,,Let's go for some water deer meat.
+Dialogue: 0,1:25:26.74,1:25:28.47,Default,,0,0,0,,Where's Captain Jjang-a?
+Dialogue: 0,1:25:31.34,1:25:33.87,Default,,0,0,0,,Stop moving.\NStop it!
+Dialogue: 0,1:25:35.08,1:25:36.74,Default,,0,0,0,,Please stop.
+Dialogue: 0,1:25:37.55,1:25:41.04,Default,,0,0,0,,You really like this place\Nthat much?
+Dialogue: 0,1:25:41.79,1:25:46.62,Default,,0,0,0,,All right.\NPlease don't embarrass me.
+Dialogue: 0,1:25:49.53,1:25:50.65,Default,,0,0,0,,What are you doing?
+Dialogue: 0,1:25:51.80,1:25:55.46,Default,,0,0,0,,Stop. Please stop it!
+Dialogue: 0,1:26:01.67,1:26:03.77,Default,,0,0,0,,What have you been doing there?
+Dialogue: 0,1:26:03.84,1:26:05.00,Default,,0,0,0,,Let's go.
+Dialogue: 0,1:26:05.18,1:26:09.08,Default,,0,0,0,,Frankly speaking,\Nit's been so tough for me.
+Dialogue: 0,1:26:10.51,1:26:12.92,Default,,0,0,0,,I like humans.
+Dialogue: 0,1:26:13.98,1:26:14.95,Default,,0,0,0,,I love humans.
+Dialogue: 0,1:26:15.12,1:26:16.81,Default,,0,0,0,,Oh my god!
+Dialogue: 0,1:26:16.85,1:26:18.00,Default,,0,0,0,,Unbelievable.
+Dialogue: 0,1:26:18.02,1:26:20.07,Default,,0,0,0,,What? Why?
+Dialogue: 0,1:26:20.09,1:26:23.15,Default,,0,0,0,,Can't I like humans?\NIt's me.
+Dialogue: 0,1:26:23.79,1:26:27.53,Default,,0,0,0,,I chose them this time.
+Dialogue: 0,1:26:30.80,1:26:34.29,Default,,0,0,0,,We'll respect your decision...
+Dialogue: 0,1:26:35.51,1:26:42.14,Default,,0,0,0,,Then, you can stay here\Nif you want.
+Dialogue: 0,1:26:42.91,1:26:44.61,Default,,0,0,0,,But I'm leaving.
+Dialogue: 0,1:26:45.42,1:26:48.78,Default,,0,0,0,,I want to have my own life.
+Dialogue: 0,1:26:49.62,1:26:53.58,Default,,0,0,0,,Are you really going\Nto keep going?
+Dialogue: 0,1:26:54.09,1:26:55.08,Default,,0,0,0,,Yes.
+Dialogue: 0,1:26:56.43,1:27:00.76,Default,,0,0,0,,I'm sorry for not going\Nwith you, Moong-chi.
+Dialogue: 0,1:27:01.43,1:27:05.89,Default,,0,0,0,,I think I've found a place\Nwhere I belong.
+Dialogue: 0,1:27:06.17,1:27:07.83,Default,,0,0,0,,Thank you.
+Dialogue: 0,1:27:09.44,1:27:11.84,Default,,0,0,0,,I appreciate everything.
+Dialogue: 0,1:27:12.48,1:27:17.00,Default,,0,0,0,,I would've been a lost stray\Nwithout you.
+Dialogue: 0,1:27:18.85,1:27:21.18,Default,,0,0,0,,Don't say like that.
+Dialogue: 0,1:27:22.42,1:27:24.44,Default,,0,0,0,,My eyes are getting watery.
+Dialogue: 0,1:27:24.55,1:27:29.08,Default,,0,0,0,,Take good care of yourself.
+Dialogue: 0,1:27:29.26,1:27:31.49,Default,,0,0,0,,You have to.
+Dialogue: 0,1:27:33.96,1:27:38.33,Default,,0,0,0,,Don't eat water\Ndeer's poop anymore.
+Dialogue: 0,1:27:40.57,1:27:41.63,Default,,0,0,0,,Do you eat poop?
+Dialogue: 0,1:27:42.01,1:27:43.12,Default,,0,0,0,,Never.
+Dialogue: 0,1:27:43.14,1:27:45.44,Default,,0,0,0,,That's our farewell line.
+Dialogue: 0,1:27:46.04,1:27:47.41,Default,,0,0,0,,I do no such thing.
+Dialogue: 0,1:27:50.15,1:27:53.48,Default,,0,0,0,,Take care and be careful.
+Dialogue: 0,1:27:54.95,1:27:57.15,Default,,0,0,0,,- Take care.\N- Goodbye.
+Dialogue: 0,1:28:12.94,1:28:14.34,Default,,0,0,0,,Salute!
+Dialogue: 0,1:28:18.07,1:28:20.13,Default,,0,0,0,,That's it.
+Dialogue: 0,1:28:20.64,1:28:21.98,Default,,0,0,0,,We're almost there.
+Dialogue: 0,1:28:22.18,1:28:24.05,Default,,0,0,0,,Let's go.
+Dialogue: 0,1:28:24.18,1:28:25.77,Default,,0,0,0,,- Let's go.\N- Let's go.
+Dialogue: 0,1:29:09.09,1:29:11.08,Default,,0,0,0,,I can't believe I'm here again.
+Dialogue: 0,1:29:12.40,1:29:13.79,Default,,0,0,0,,Thank you, Moong-chi.
+Dialogue: 0,1:29:14.10,1:29:16.59,Default,,0,0,0,,It's peaceful here\Nand I feel great.
+Dialogue: 0,1:29:16.83,1:29:20.48,Default,,0,0,0,,Thank you for leading us here.
+Dialogue: 0,1:29:20.50,1:29:22.60,Default,,0,0,0,,It's very quiet here.
+Dialogue: 0,1:29:23.01,1:29:26.67,Default,,0,0,0,,It seems like\Nthat time has stopped.
+Dialogue: 0,1:29:27.14,1:29:28.37,Default,,0,0,0,,Yes, it is.
+Dialogue: 0,1:29:28.48,1:29:30.28,Default,,0,0,0,,It's because\Nhumans don't exist here.
+Dialogue: 0,1:29:32.48,1:29:34.47,Default,,0,0,0,,There are some over there.
+Dialogue: 0,1:29:39.29,1:29:41.05,Default,,0,0,0,,There wouldn't be any humans.
+Dialogue: 0,1:29:41.49,1:29:43.76,Default,,0,0,0,,They'll protect us.
+Dialogue: 0,1:29:43.93,1:29:46.40,Default,,0,0,0,,They won't let other humans\Nin there.
+Dialogue: 0,1:29:49.13,1:29:52.12,Default,,0,0,0,,How do you know\Nthis place so well?
+Dialogue: 0,1:29:52.47,1:29:55.13,Default,,0,0,0,,This is where I used to serve.
+Dialogue: 0,1:29:57.34,1:29:59.04,Default,,0,0,0,,Secret code. Beagle.
+Dialogue: 0,1:29:59.11,1:30:00.63,Default,,0,0,0,,That gate.
+Dialogue: 0,1:30:00.81,1:30:04.80,Default,,0,0,0,,Once it opens,\Nwe all have to pass through it.
+Dialogue: 0,1:30:05.55,1:30:06.52,Default,,0,0,0,,What?
+Dialogue: 0,1:30:08.08,1:30:12.58,Default,,0,0,0,,We can make it if we do that\Nwhen they least expect it.
+Dialogue: 0,1:30:12.79,1:30:14.85,Default,,0,0,0,,What did you say?
+Dialogue: 0,1:30:15.03,1:30:16.93,Default,,0,0,0,,No, nothing.
+Dialogue: 0,1:30:17.13,1:30:20.26,Default,,0,0,0,,They look quite different\Nfrom other humans.
+Dialogue: 0,1:30:20.83,1:30:22.76,Default,,0,0,0,,They are just wearing make-up.
+Dialogue: 0,1:30:23.73,1:30:25.17,Default,,0,0,0,,Close the chamber.
+Dialogue: 0,1:30:25.80,1:30:26.70,Default,,0,0,0,,Fire!
+Dialogue: 0,1:30:27.30,1:30:28.40,Default,,0,0,0,,All clear.
+Dialogue: 0,1:30:28.51,1:30:29.63,Default,,0,0,0,,All clear.
+Dialogue: 0,1:30:31.68,1:30:34.65,Default,,0,0,0,,Private Park,\Nwhat's wrong with you?
+Dialogue: 0,1:30:35.51,1:30:36.95,Default,,0,0,0,,I'm sorry, sir.
+Dialogue: 0,1:30:37.21,1:30:38.31,Default,,0,0,0,,Open the gate.
+Dialogue: 0,1:30:39.75,1:30:43.52,Default,,0,0,0,,When I say let's go,\Nwe move together, okay?
+Dialogue: 0,1:30:43.62,1:30:44.45,Default,,0,0,0,,OK.
+Dialogue: 0,1:30:52.80,1:30:54.29,Default,,0,0,0,,Let's go!
+Dialogue: 0,1:30:56.17,1:30:57.60,Default,,0,0,0,,Who on earth are they?
+Dialogue: 0,1:30:57.63,1:30:59.40,Default,,0,0,0,,Close the gates!
+Dialogue: 0,1:31:04.94,1:31:06.17,Default,,0,0,0,,Catch them!
+Dialogue: 0,1:31:15.39,1:31:15.87,Default,,0,0,0,,Moong-chi!
+Dialogue: 0,1:31:15.95,1:31:17.22,Default,,0,0,0,,Be careful!
+Dialogue: 0,1:31:18.82,1:31:20.45,Default,,0,0,0,,Where did the dogs come from?
+Dialogue: 0,1:31:20.56,1:31:22.05,Default,,0,0,0,,Get them all inside.
+Dialogue: 0,1:31:34.67,1:31:38.90,Default,,0,0,0,,Good boy.\NThat's very dangerous.
+Dialogue: 0,1:31:39.34,1:31:41.31,Default,,0,0,0,,Give that to me.
+Dialogue: 0,1:31:47.88,1:31:48.94,Default,,0,0,0,,Moong-chi.
+Dialogue: 0,1:31:54.39,1:31:55.42,Default,,0,0,0,,Catch that dog!
+Dialogue: 0,1:31:58.63,1:31:59.46,Default,,0,0,0,,Stop there!
+Dialogue: 0,1:32:06.04,1:32:08.00,Default,,0,0,0,,Hey, there!\NCatch that dog!
+Dialogue: 0,1:32:08.54,1:32:09.90,Default,,0,0,0,,What the...
+Dialogue: 0,1:32:28.53,1:32:30.49,Default,,0,0,0,,- Go, Moong-chi!\N- Run!
+Dialogue: 0,1:32:55.99,1:32:57.68,Default,,0,0,0,,Get that dog.
+Dialogue: 0,1:32:57.79,1:33:01.72,Default,,0,0,0,,No. Get the grenade first.
+Dialogue: 0,1:33:19.51,1:33:21.17,Default,,0,0,0,,Up, up!
+Dialogue: 0,1:33:40.60,1:33:41.56,Default,,0,0,0,,Moong-chi.
+Dialogue: 0,1:33:49.64,1:33:51.11,Default,,0,0,0,,Let's go forward!
+Dialogue: 0,1:35:14.52,1:35:16.65,Default,,0,0,0,,Good job!
+Dialogue: 0,1:35:17.46,1:35:18.86,Default,,0,0,0,,Good job.
+Dialogue: 0,1:37:26.92,1:37:36.81,Top,,0,0,0,,{\fad(800,0)}Underdog
+Comment: 0,0:00:34.60,0:00:38.23,Default,Credits,0,0,0,,{\i1}NEXT ENTERTAINMENT WORLD\Npresents{\i0}
+Comment: 0,0:00:38.33,0:00:43.00,Default,Credits,0,0,0,,{\i1}an ODOLTOGI production{\i0}
+Comment: 0,0:01:13.37,0:01:16.63,Top,Credits,0,0,0,,PRODUCER\NOH Sung-yoon
+
