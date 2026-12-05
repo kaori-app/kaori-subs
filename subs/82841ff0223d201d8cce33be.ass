@@ -1,0 +1,476 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 134
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100.0,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Opening2,Lucida Sans,38,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,90,0,0,1,0.5,2,2,10,10,5,1
+Style: Pavilion,Lucida Sans,100,&H00286084,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.81,0:00:16.81,Opening2,,0,0,0,,{\fad(1000,1000)}The rules keep changing.
+Dialogue: 0,0:00:20.65,0:00:25.65,Opening2,,0,0,0,,{\fad(1000,1000)}I've been rehearsing every possible outcome.
+Dialogue: 0,0:00:29.81,0:00:36.09,Opening2,,0,0,0,,{\fad(1000,1000)}Once this thought arises, there is no more room for right or wrong.
+Dialogue: 0,0:00:39.25,0:00:44.73,Opening2,,0,0,0,,{\fad(1000,1000)}I am resolved to sever this flood
+Dialogue: 0,0:00:46.85,0:00:51.09,Opening2,,0,0,0,,{\fad(1000,1000)}so that my soul can break free from mediocrity,
+Dialogue: 0,0:00:51.33,0:00:55.45,Opening2,,0,0,0,,{\fad(1000,1000)}from loneliness and distinction.
+Dialogue: 0,0:00:55.93,0:01:00.41,Opening2,,0,0,0,,{\fad(1000,800)}One more step and you'll fall into madness.
+Dialogue: 0,0:01:00.61,0:01:05.41,Opening2,,0,0,0,,{\fad(1000,1000)}Don't fall down.
+Dialogue: 0,0:01:07.05,0:01:08.61,Opening2,,0,0,0,,{\fad(1000,150)}I look towards the top.
+Dialogue: 0,0:01:08.69,0:01:11.25,Opening2,,0,0,0,,{\fad(300,500)}Chase !
+Dialogue: 0,0:01:11.45,0:01:14.45,Opening2,,0,0,0,,{\fad(600,600)}Refined to perfection.
+Dialogue: 0,0:01:16.01,0:01:20.37,Opening2,,0,0,0,,{\fad(600,600)}Never retreat, no matter the danger.
+Dialogue: 0,0:01:20.49,0:01:23.41,Opening2,,0,0,0,,{\fad(300,300)}I dare to defy the heavens !
+Dialogue: 0,0:01:23.89,0:01:27.25,Opening2,,0,0,0,,{\fad(600,600)}Always overcome the obstacles,
+Dialogue: 0,0:01:27.44,0:01:29.61,Opening2,,0,0,0,,{\fad(300,300)}ignite the seas with blood,
+Dialogue: 0,0:01:29.77,0:01:34.05,Opening2,,0,0,0,,{\fad(600,600)}bloom through trials and tribulations.
+Dialogue: 0,0:01:34.21,0:01:38.69,Opening2,,0,0,0,,{\fad(600,600)}Even the sharpest thorns
+Dialogue: 0,0:01:38.81,0:01:43.25,Opening2,,0,0,0,,{\fad(600,1000)}will be reduced into ashes.
+Dialogue: 0,0:01:43.29,0:01:47.57,Opening2,,0,0,0,,{\fad(800,800)}What is there to fear ?
+Dialogue: 0,0:01:52.57,0:01:56.73,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:07.01,0:02:08.84,Sub,,0,0,0,,Insolent brat,
+Dialogue: 0,0:02:09.21,0:02:12.52,Sub,,0,0,0,,you will regret your recklessness !
+Dialogue: 0,0:02:14.13,0:02:15.44,Sub,,0,0,0,,Arrogant Junior,
+Dialogue: 0,0:02:16.69,0:02:18.64,Sub,,0,0,0,,how dare you harm an Elder of the Sun Family
+Dialogue: 0,0:02:18.65,0:02:20.44,Sub,,0,0,0,,and destroy our defensive formation !?
+Dialogue: 0,0:02:18.77,0:02:20.61,Card,,0,0,0,,{\fad(300,000)\pos(1559,570)}Sun Leng\NSun Family Elder\NPeak Late stage\NSoul Transformation
+Dialogue: 0,0:02:18.77,0:02:20.61,Card,,0,0,0,,{\pos(705,570)\fad(300,000)}Sun Huan\NSun Family Elder\NPeak Late stage\NSoul Transformation
+Dialogue: 0,0:02:18.77,0:02:20.61,Card,,0,0,0,,{\pos(194,570)\fad(300,000)}Sun Xu\NSun Family Elder\NPeak Late stage\NSoul Transformation
+Dialogue: 0,0:02:20.85,0:02:23.36,Sub,,0,0,0,,If you break your own arms and kneel in apology,
+Dialogue: 0,0:02:23.61,0:02:25.40,Sub,,0,0,0,,I will spare your life for now !
+Dialogue: 0,0:02:28.77,0:02:31.48,Sub,,0,0,0,,I met this Elder Sun through a transaction.
+Dialogue: 0,0:02:31.69,0:02:34.60,Sub,,0,0,0,,He obtained a flying sword and a bronze mirror
+Dialogue: 0,0:02:34.73,0:02:36.28,Sub,,0,0,0,,through a trade with me.
+Dialogue: 0,0:02:36.65,0:02:38.60,Sub,,0,0,0,,If you open his bag of holding,
+Dialogue: 0,0:02:38.81,0:02:40.80,Sub,,0,0,0,,you can verify what I said.
+Dialogue: 0,0:02:41.49,0:02:43.20,Sub,,0,0,0,,He coveted one of my artifacts
+Dialogue: 0,0:02:43.53,0:02:45.24,Sub,,0,0,0,,and tried to kill me for it.
+Dialogue: 0,0:02:45.57,0:02:46.88,Sub,,0,0,0,,After I drove him back,
+Dialogue: 0,0:02:47.09,0:02:48.96,Sub,,0,0,0,,he fled all the way here.
+Dialogue: 0,0:02:49.65,0:02:51.96,Sub,,0,0,0,,He's likely telling the truth...
+Dialogue: 0,0:02:52.17,0:02:55.48,Sub,,0,0,0,,But the Sun Family cannot tolerate a Junior running rampant !
+Dialogue: 0,0:02:55.89,0:02:57.60,Sub,,0,0,0,,No matter which family he is from,
+Dialogue: 0,0:02:57.81,0:02:59.80,Sub,,0,0,0,,we will capture him with the Demon Sealing Formation
+Dialogue: 0,0:02:59.89,0:03:01.36,Sub,,0,0,0,,and wait for his Elders
+Dialogue: 0,0:03:01.37,0:03:02.76,Sub,,0,0,0,,to decide whether he lives or dies !
+Dialogue: 0,0:03:27.29,0:03:28.56,Sub,,0,0,0,,Since you're doing this,
+Dialogue: 0,0:03:29.21,0:03:33.24,Sub,,0,0,0,,it seems the entire Sun Family is an accomplice.
+Dialogue: 0,0:03:40.77,0:03:43.48,Sub,,0,0,0,,What cultivation level does this child have !?
+Dialogue: 0,0:03:43.61,0:03:45.80,Sub,,0,0,0,,This pressure far exceeds Soul Transformation !
+Dialogue: 0,0:03:46.17,0:03:47.04,Sub,,0,0,0,,Could he be...
+Dialogue: 0,0:03:47.13,0:03:47.80,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:03:48.17,0:03:49.52,Sub,,0,0,0,,please calm your anger.
+Dialogue: 0,0:03:49.01,0:03:50.93,Card,,0,0,0,,{\fad(300,000)\pos(1547,531)}Sun Qiming\NSun Family Grand Elder\NPeak Late stage Soul Transformation
+Dialogue: 0,0:03:51.21,0:03:52.08,Sub,,0,0,0,,Grand Elder !
+Dialogue: 0,0:03:54.29,0:03:55.80,Sub,,0,0,0,,Ascendant Divine Sense ?
+Dialogue: 0,0:03:55.89,0:03:58.76,Sub,,0,0,0,,The Sun Family has offended you, fellow cultivator.
+Dialogue: 0,0:03:59.17,0:04:00.56,Sub,,0,0,0,,We are willing to compensate for it.
+Dialogue: 0,0:04:01.05,0:04:02.93,Sub,,0,0,0,,Please tell us what you want, fellow cultivator.
+Dialogue: 0,0:04:03.01,0:04:05.04,Sub,,0,0,0,,Don't trouble my Juniors.
+Dialogue: 0,0:04:06.85,0:04:08.16,Sub,,0,0,0,,200 000 celestial jades
+Dialogue: 0,0:04:08.41,0:04:09.76,Sub,,0,0,0,,and this matter is settled.
+Dialogue: 0,0:04:10.01,0:04:10.81,Sub,,0,0,0,,Agreed.
+Dialogue: 0,0:04:14.37,0:04:16.56,Sub,,0,0,0,,But the amount you requested is too much.
+Dialogue: 0,0:04:16.85,0:04:18.60,Sub,,0,0,0,,We are only a branch of the Sun Family.
+Dialogue: 0,0:04:19.09,0:04:20.60,Sub,,0,0,0,,Fellow cultivator, please wait 3 days
+Dialogue: 0,0:04:20.85,0:04:23.40,Sub,,0,0,0,,to allow us to gather the celestial jades.
+Dialogue: 0,0:04:24.81,0:04:26.40,Sub,,0,0,0,,He agreed rather quickly...
+Dialogue: 0,0:04:27.17,0:04:29.48,Sub,,0,0,0,,If the Sun Family Ancestor is not magnanimous,
+Dialogue: 0,0:04:30.21,0:04:31.80,Sub,,0,0,0,,then he must have ulterior motives.
+Dialogue: 0,0:04:32.57,0:04:33.28,Sub,,0,0,0,,Agreed.
+Dialogue: 0,0:04:34.77,0:04:36.80,Sub,,0,0,0,,Giving 200 000 celestial jades at once
+Dialogue: 0,0:04:36.81,0:04:37.96,Sub,,0,0,0,,is a terrible loss
+Dialogue: 0,0:04:37.97,0:04:39.60,Sub,,0,0,0,,even for the main family !
+Dialogue: 0,0:04:40.77,0:04:42.36,Sub,,0,0,0,,The Ancestor personally ordered
+Dialogue: 0,0:04:42.73,0:04:44.56,Sub,,0,0,0,,to grant all his requests.
+Dialogue: 0,0:04:45.17,0:04:46.05,Sub,,0,0,0,,This is an order,
+Dialogue: 0,0:04:46.49,0:04:48.64,Sub,,0,0,0,,don't allow what happened today to leak.
+Dialogue: 0,0:04:49.09,0:04:50.68,Sub,,0,0,0,,And never disturb this person.
+Dialogue: 0,0:04:51.41,0:04:53.00,Sub,,0,0,0,,Anyone who causes trouble
+Dialogue: 0,0:04:53.17,0:04:54.56,Sub,,0,0,0,,will be immediately banished
+Dialogue: 0,0:04:54.81,0:04:55.92,Sub,,0,0,0,,until a decision is made.
+Dialogue: 0,0:04:59.17,0:05:01.36,Sub,,0,0,0,,Now that I have tens of thousands of celestial jades on me,
+Dialogue: 0,0:05:01.69,0:05:03.48,Sub,,0,0,0,,I need to absorb them all as soon as possible
+Dialogue: 0,0:05:04.05,0:05:06.08,Sub,,0,0,0,,to reach Middle stage Ascendant.
+Dialogue: 0,0:05:07.57,0:05:08.16,Sub,,0,0,0,,You...
+Dialogue: 0,0:05:08.45,0:05:09.12,Sub,,0,0,0,,Stop here.
+Dialogue: 0,0:05:09.97,0:05:11.52,Sub,,0,0,0,,Junior of the Sun Family...
+Dialogue: 0,0:05:12.09,0:05:14.00,Sub,,0,0,0,,If you dare to stir up trouble,
+Dialogue: 0,0:05:14.65,0:05:16.04,Sub,,0,0,0,,I will be merciless.
+Dialogue: 0,0:05:17.29,0:05:18.44,Sub,,0,0,0,,Do you know
+Dialogue: 0,0:05:18.45,0:05:20.44,Sub,,0,0,0,,what is most important for cultivation ?
+Dialogue: 0,0:05:21.09,0:05:22.16,Sub,,0,0,0,,Please enlighten me.
+Dialogue: 0,0:05:23.13,0:05:23.96,Sub,,0,0,0,,Let me tell you.
+Dialogue: 0,0:05:24.17,0:05:25.48,Sub,,0,0,0,,The most important is diligence !
+Dialogue: 0,0:05:26.37,0:05:27.52,Sub,,0,0,0,,Although you lack talent,
+Dialogue: 0,0:05:27.73,0:05:29.32,Sub,,0,0,0,,if you are diligent in your cultivation
+Dialogue: 0,0:05:29.33,0:05:30.92,Sub,,0,0,0,,you may still make progress one day.
+Dialogue: 0,0:05:31.73,0:05:33.20,Sub,,0,0,0,,I guard this Spirit Vein
+Dialogue: 0,0:05:33.45,0:05:36.20,Sub,,0,0,0,,and have seen many Core Formation, Nascent Soul and even Soul Formation cultivators.
+Dialogue: 0,0:05:36.49,0:05:38.20,Sub,,0,0,0,,But I have never seen anyone like you
+Dialogue: 0,0:05:38.41,0:05:41.28,Sub,,0,0,0,,that stops meditating to wander around the city in the morning.
+Dialogue: 0,0:05:42.25,0:05:44.52,Sub,,0,0,0,,The fiend usually kills without blinking an eye
+Dialogue: 0,0:05:44.65,0:05:47.00,Sub,,0,0,0,,but he's letting a Junior lecture him ?
+Dialogue: 0,0:05:47.13,0:05:49.72,Sub,,0,0,0,,This scene is probably a once-in-a-millennium event !
+Dialogue: 0,0:05:49.85,0:05:51.60,Sub,,0,0,0,,I must make sure to remember it !
+Dialogue: 0,0:05:52.69,0:05:53.48,Sub,,0,0,0,,Senior is right.
+Dialogue: 0,0:05:53.49,0:05:55.33,Sub,,0,0,0,,It’s not that I look down on you
+Dialogue: 0,0:05:55.37,0:05:56.96,Sub,,0,0,0,,but in this cultivation world
+Dialogue: 0,0:05:57.29,0:05:59.76,Sub,,0,0,0,,only the self-reliant can go far.
+Dialogue: 0,0:06:00.17,0:06:02.84,Sub,,0,0,0,,If you have any questions about cultivation in the future,
+Dialogue: 0,0:06:02.97,0:06:04.20,Sub,,0,0,0,,you may ask me about them.
+Dialogue: 0,0:06:04.37,0:06:06.37,Sub,,0,0,0,,Remember to be diligent in your cultivation.
+Dialogue: 0,0:06:06.41,0:06:08.25,Sub,,0,0,0,,Don't let you mind and body be lazy.
+Dialogue: 0,0:06:08.53,0:06:09.81,Sub,,0,0,0,,You may go in now.
+Dialogue: 0,0:06:12.81,0:06:14.36,Sub,,0,0,0,,Although this person’s cultivation is weak,
+Dialogue: 0,0:06:15.01,0:06:17.44,Sub,,0,0,0,,compared to the deceit and treachery of the Alliance Star System,
+Dialogue: 0,0:06:18.17,0:06:19.56,Sub,,0,0,0,,this isn't unpleasant.
+Dialogue: 0,0:06:33.73,0:06:36.33,Sub,,0,0,0,,{\fad(800,000)\pos(198,508)}3 days later
+Dialogue: 0,0:06:39.37,0:06:40.60,Sub,,0,0,0,,After reaching Ascendant,
+Dialogue: 0,0:06:41.05,0:06:42.08,Sub,,0,0,0,,cultivating with celestial jades
+Dialogue: 0,0:06:42.09,0:06:43.12,Sub,,0,0,0,,consumes too much...
+Dialogue: 0,0:06:44.29,0:06:46.56,Sub,,0,0,0,,Even with the Sun Family’s 200 000 celestial jades,
+Dialogue: 0,0:06:47.37,0:06:49.56,Sub,,0,0,0,,I won't reach Middle stage Ascendant.
+Dialogue: 0,0:06:52.33,0:06:53.80,Sub,,0,0,0,,To make a push for the second step,
+Dialogue: 0,0:06:54.21,0:06:56.04,Sub,,0,0,0,,the amount of celestial jades needed is unimaginable.
+Dialogue: 0,0:06:57.21,0:06:58.76,Sub,,0,0,0,,The Celestial Realm is no more.
+Dialogue: 0,0:06:59.25,0:07:02.40,Sub,,0,0,0,,Maybe what the second step requires is not celestial jades,
+Dialogue: 0,0:07:03.21,0:07:04.96,Sub,,0,0,0,,but something else.
+Dialogue: 0,0:07:05.37,0:07:05.96,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:07:06.61,0:07:08.68,Sub,,0,0,0,,Sun Qiming of the Sun Family requests an audience.
+Dialogue: 0,0:07:11.45,0:07:13.80,Sub,,0,0,0,,The 200 000 celestial jades have been sent from the main family.
+Dialogue: 0,0:07:14.17,0:07:15.64,Sub,,0,0,0,,Please Senior, check them.
+Dialogue: 0,0:07:16.49,0:07:17.05,Sub,,0,0,0,,No need.
+Dialogue: 0,0:07:17.45,0:07:18.28,Sub,,0,0,0,,You may leave.
+Dialogue: 0,0:07:20.73,0:07:22.36,Sub,,0,0,0,,Our last meeting was too short.
+Dialogue: 0,0:07:22.53,0:07:24.48,Sub,,0,0,0,,Junior still does not know your honorable name.
+Dialogue: 0,0:07:25.21,0:07:26.12,Sub,,0,0,0,,Xu Mu
+Dialogue: 0,0:07:26.77,0:07:27.40,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:07:27.65,0:07:29.60,Sub,,0,0,0,,In 7 days, an auction will be held
+Dialogue: 0,0:07:29.81,0:07:31.28,Sub,,0,0,0,,at the Whole Treasure Pavilion.
+Dialogue: 0,0:07:31.73,0:07:32.53,Sub,,0,0,0,,Among the items,
+Dialogue: 0,0:07:32.53,0:07:34.84,Sub,,0,0,0,,there will be a grade 8 pseudo-divine pill.
+Dialogue: 0,0:07:36.37,0:07:36.96,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:07:37.49,0:07:39.64,Sub,,0,0,0,,this is the invitation to the auction.
+Dialogue: 0,0:07:48.97,0:07:51.96,Sub,,0,0,0,,Reveal the information about the grade 8 pill to this person
+Dialogue: 0,0:07:52.41,0:07:53.64,Sub,,0,0,0,,to test him.
+Dialogue: 0,0:07:54.53,0:07:56.80,Sub,,0,0,0,,This pill is extremely effective for Ascendant cultivators.
+Dialogue: 0,0:07:57.37,0:07:58.48,Sub,,0,0,0,,If he is interested,
+Dialogue: 0,0:07:58.77,0:08:00.64,Sub,,0,0,0,,then he is just Ascendant
+Dialogue: 0,0:08:01.37,0:08:02.96,Sub,,0,0,0,,and he will surely take it.
+Dialogue: 0,0:08:03.85,0:08:05.36,Sub,,0,0,0,,And if he is not interested ?
+Dialogue: 0,0:08:06.05,0:08:08.08,Sub,,0,0,0,,Then his cultivation is above Ascendant
+Dialogue: 0,0:08:08.45,0:08:09.28,Sub,,0,0,0,,and you
+Dialogue: 0,0:08:09.53,0:08:11.97,Sub,,0,0,0,,must withdraw the Sun Family’s forces from the city
+Dialogue: 0,0:08:12.13,0:08:13.96,Sub,,0,0,0,,to avoid any further involvement.
+Dialogue: 0,0:08:24.25,0:08:25.00,Sub,,0,0,0,,Give it to me.
+Dialogue: 0,0:08:28.61,0:08:29.76,Sub,,0,0,0,,This kind of test
+Dialogue: 0,0:08:30.57,0:08:32.08,Sub,,0,0,0,,will not happen a second time.
+Dialogue: 0,0:08:32.97,0:08:33.84,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:08:45.61,0:08:46.68,Sub,,0,0,0,,You've come...
+Dialogue: 0,0:08:47.97,0:08:48.76,Sub,,0,0,0,,Sit down.
+Dialogue: 0,0:08:52.05,0:08:53.96,Sub,,0,0,0,,The Sun Family invited me to the auction.
+Dialogue: 0,0:08:54.77,0:08:56.76,Sub,,0,0,0,,This kind of test feels strange.
+Dialogue: 0,0:08:57.37,0:08:58.80,Sub,,0,0,0,,Is there something wrong ?
+Dialogue: 0,0:08:59.45,0:09:00.56,Sub,,0,0,0,,I can feel that
+Dialogue: 0,0:09:01.05,0:09:02.44,Sub,,0,0,0,,they are afraid of something.
+Dialogue: 0,0:09:03.53,0:09:04.32,Sub,,0,0,0,,Afraid ?
+Dialogue: 0,0:09:06.41,0:09:09.24,Sub,,0,0,0,,They are indeed living in fear and dread.
+Dialogue: 0,0:09:09.81,0:09:10.64,Sub,,0,0,0,,They
+Dialogue: 0,0:09:10.93,0:09:13.96,Sub,,0,0,0,,have brought a huge disaster upon themselves.
+Dialogue: 0,0:09:14.89,0:09:16.24,Sub,,0,0,0,,4 years ago,
+Dialogue: 0,0:09:16.61,0:09:19.28,Sub,,0,0,0,,in the space near Planet Ran Yun,
+Dialogue: 0,0:09:20.05,0:09:22.12,Sub,,0,0,0,,the Sun Family Ancestor, Sun Xi,
+Dialogue: 0,0:09:22.77,0:09:25.44,Sub,,0,0,0,,Carefree Xanren, Zhao Chuanwen,
+Dialogue: 0,0:09:25.97,0:09:28.64,Sub,,0,0,0,,and the Ran Family Ancestor, Ran Xuefeng,
+Dialogue: 0,0:09:29.25,0:09:30.48,Sub,,0,0,0,,joined forces
+Dialogue: 0,0:09:31.25,0:09:35.12,Sub,,0,0,0,,to ambush and kill a severely wounded cultivator who had fled here.
+Dialogue: 0,0:09:38.85,0:09:40.96,Sub,,0,0,0,,They obtained 5 pills.
+Dialogue: 0,0:09:41.57,0:09:45.16,Sub,,0,0,0,,5 grade 8 pseudo-divine pills.
+Dialogue: 0,0:09:46.29,0:09:47.88,Sub,,0,0,0,,But after the excitement,
+Dialogue: 0,0:09:48.33,0:09:50.64,Sub,,0,0,0,,inside that person's bag of holding
+Dialogue: 0,0:09:51.29,0:09:52.52,Sub,,0,0,0,,they found
+Dialogue: 0,0:09:52.97,0:09:54.72,Sub,,0,0,0,,a token from...
+Dialogue: 0,0:09:55.25,0:09:56.76,Sub,,0,0,0,,Planet Thousand Illusions.
+Dialogue: 0,0:09:57.21,0:09:59.04,Sub,,0,0,0,,A token of the Huan Family.
+Dialogue: 0,0:09:59.25,0:10:00.17,Sub,,0,0,0,,The Huan Family ?
+Dialogue: 0,0:10:00.17,0:10:00.80,Sub,,0,0,0,,Yes !
+Dialogue: 0,0:10:01.37,0:10:05.84,Sub,,0,0,0,,The very Huan Family of Planet Thousand Illusions, the leader of the Northern Domain.
+Dialogue: 0,0:10:06.97,0:10:07.96,Sub,,0,0,0,,Ceng Niu,
+Dialogue: 0,0:10:08.25,0:10:10.40,Sub,,0,0,0,,do you know how the Huan Family acts
+Dialogue: 0,0:10:10.65,0:10:12.36,Sub,,0,0,0,,and how overbearing they are ?
+Dialogue: 0,0:10:12.65,0:10:13.96,Sub,,0,0,0,,If a family member is killed,
+Dialogue: 0,0:10:14.25,0:10:15.72,Sub,,0,0,0,,all parties involved
+Dialogue: 0,0:10:16.01,0:10:17.24,Sub,,0,0,0,,no matter their identity,
+Dialogue: 0,0:10:17.73,0:10:19.61,Sub,,0,0,0,,will have their entire family exterminated.
+Dialogue: 0,0:10:19.73,0:10:23.00,Sub,,0,0,0,,Even if the items from the dead person’s bag end up in someone else’s hands,
+Dialogue: 0,0:10:23.21,0:10:24.24,Sub,,0,0,0,,merely possessing them
+Dialogue: 0,0:10:24.53,0:10:26.20,Sub,,0,0,0,,is likely to be seen as provocation
+Dialogue: 0,0:10:26.41,0:10:28.04,Sub,,0,0,0,,and trigger their wrath.
+Dialogue: 0,0:10:29.73,0:10:30.92,Sub,,0,0,0,,That token
+Dialogue: 0,0:10:31.05,0:10:32.08,Sub,,0,0,0,,and those pills
+Dialogue: 0,0:10:32.61,0:10:34.68,Sub,,0,0,0,,are all death sentences.
+Dialogue: 0,0:10:34.89,0:10:37.32,Sub,,0,0,0,,Once you’re stained by them, you can’t shake them off.
+Dialogue: 0,0:10:37.57,0:10:38.80,Sub,,0,0,0,,These past 4 years,
+Dialogue: 0,0:10:38.97,0:10:41.04,Sub,,0,0,0,,they have been walking on thin ice
+Dialogue: 0,0:10:41.21,0:10:43.40,Sub,,0,0,0,,and living in fear that one day
+Dialogue: 0,0:10:43.61,0:10:46.36,Sub,,0,0,0,,the Huan Family’s thunderous wrath
+Dialogue: 0,0:10:46.85,0:10:48.52,Sub,,0,0,0,,will come for them.
+Dialogue: 0,0:10:49.41,0:10:50.88,Sub,,0,0,0,,So this auction
+Dialogue: 0,0:10:51.37,0:10:52.32,Sub,,0,0,0,,is a bait
+Dialogue: 0,0:10:52.57,0:10:53.88,Sub,,0,0,0,,to hook me
+Dialogue: 0,0:10:54.01,0:10:55.80,Sub,,0,0,0,,in this karma with the Huan Family.
+Dialogue: 0,0:10:56.21,0:10:58.68,Sub,,0,0,0,,They're trying to put me in the same boat as them.
+Dialogue: 0,0:11:01.65,0:11:03.96,Sub,,0,0,0,,They want to atone for their crime
+Dialogue: 0,0:11:03.97,0:11:05.84,Sub,,0,0,0,,to avoid the extermination of their families
+Dialogue: 0,0:11:05.85,0:11:07.64,Sub,,0,0,0,,by framing you.
+Dialogue: 0,0:11:07.97,0:11:09.88,Sub,,0,0,0,,If the Huan Family investigates,
+Dialogue: 0,0:11:10.09,0:11:12.08,Sub,,0,0,0,,they will put all the blame on you.
+Dialogue: 0,0:11:12.49,0:11:13.45,Sub,,0,0,0,,Or at least,
+Dialogue: 0,0:11:13.65,0:11:15.28,Sub,,0,0,0,,they'll use you as an excuse.
+Dialogue: 0,0:11:16.01,0:11:17.56,Sub,,0,0,0,,What a clever scheme,
+Dialogue: 0,0:11:18.37,0:11:20.64,Sub,,0,0,0,,shifting the blame on others to have them do the dirty work.
+Dialogue: 0,0:11:21.45,0:11:22.68,Sub,,0,0,0,,Ran Xuefeng...
+Dialogue: 0,0:11:23.33,0:11:24.56,Sub,,0,0,0,,Sun Xi...
+Dialogue: 0,0:11:25.05,0:11:26.68,Sub,,0,0,0,,Zhao Chuanwen...
+Dialogue: 0,0:11:27.29,0:11:29.08,Sub,,0,0,0,,This matter will have too many consequences,
+Dialogue: 0,0:11:29.09,0:11:30.56,Sub,,0,0,0,,don't get involved.
+Dialogue: 0,0:11:31.17,0:11:31.96,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:11:33.17,0:11:34.60,Sub,,0,0,0,,A grade 8 pseudo-divine pill
+Dialogue: 0,0:11:35.21,0:11:37.76,Sub,,0,0,0,,would at least allow me to directly reach Middle stage Ascendant.
+Dialogue: 0,0:11:38.77,0:11:40.36,Sub,,0,0,0,,To reach Planet Dong Lin as soon as possible,
+Dialogue: 0,0:11:40.69,0:11:42.16,Sub,,0,0,0,,I must obtain this pill.
+Dialogue: 0,0:11:43.17,0:11:44.64,Sub,,0,0,0,,This trap might be sinister
+Dialogue: 0,0:11:45.25,0:11:46.60,Sub,,0,0,0,,but I must walk into it.
+Dialogue: 0,0:11:51.77,0:11:54.37,Card,,0,0,0,,{\fad(300,300)\pos(1516,491)}Huan Family Ancestral Home\NPlanet Thousand Illusions
+Dialogue: 0,0:11:53.77,0:11:56.57,Sub,,0,0,0,,That family member went missing 4 years ago.
+Dialogue: 0,0:11:56.85,0:11:59.69,Card,,0,0,0,,{\pos(308,503)\fad(300,300)}Huan Wuqing\NHuan Family Ancestor
+Dialogue: 0,0:11:57.05,0:11:59.88,Sub,,0,0,0,,Why are we only dealing with it now ?
+Dialogue: 0,0:12:00.37,0:12:01.36,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:12:01.61,0:12:03.36,Sub,,0,0,0,,that person was merely a branch family member.
+Dialogue: 0,0:12:03.77,0:12:05.20,Sub,,0,0,0,,The Huan Family has many members
+Dialogue: 0,0:12:05.21,0:12:06.65,Sub,,0,0,0,,so they're hard to track.
+Dialogue: 0,0:12:05.53,0:12:08.41,Card,,0,0,0,,{\fad(300,300)\pos(1564,503)}Huan Fengshen\NHuan Family Head
+Dialogue: 0,0:12:06.81,0:12:08.64,Sub,,0,0,0,,We have only learned of this matter recently.
+Dialogue: 0,0:12:09.17,0:12:10.16,Sub,,0,0,0,,Ancestor, how do you think
+Dialogue: 0,0:12:10.57,0:12:12.20,Sub,,0,0,0,,we should handle this matter ?
+Dialogue: 0,0:12:12.61,0:12:14.44,Sub,,0,0,0,,Now that we know,
+Dialogue: 0,0:12:14.81,0:12:16.84,Sub,,0,0,0,,we can't ignore it anymore.
+Dialogue: 0,0:12:17.05,0:12:18.96,Sub,,0,0,0,,All those involved
+Dialogue: 0,0:12:19.21,0:12:20.72,Sub,,0,0,0,,must be eradicated !
+Dialogue: 0,0:12:21.69,0:12:24.00,Sub,,0,0,0,,Leave this matter to Huan Mei.
+Dialogue: 0,0:12:24.13,0:12:26.36,Sub,,0,0,0,,Let her assign her own people to handle it.
+Dialogue: 0,0:12:26.97,0:12:28.29,Sub,,0,0,0,,It's a perfect opportunity
+Dialogue: 0,0:12:28.33,0:12:30.20,Sub,,0,0,0,,to have her establish authority.
+Dialogue: 0,0:12:31.29,0:12:32.92,Sub,,0,0,0,,As the Ancestor orders.
+Dialogue: 0,0:12:33.29,0:12:34.48,Sub,,0,0,0,,I shall take my leave.
+Dialogue: 0,0:12:36.97,0:12:40.16,Sub,,0,0,0,,Ever since the Ancestor went to the Alliance and brought back Huan Mei,
+Dialogue: 0,0:12:38.45,0:12:41.49,Sub,,0,0,0,,{\fad(300,000)\pos(1766,543)}3 months ago
+Dialogue: 0,0:12:40.69,0:12:43.44,Sub,,0,0,0,,he stopped dealing with affairs of the family.
+Dialogue: 0,0:12:43.69,0:12:44.96,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:12:45.33,0:12:48.56,Sub,,0,0,0,,Huan Mei will be this old man’s core disciple.
+Dialogue: 0,0:12:48.97,0:12:51.40,Sub,,0,0,0,,Now, the Ancestor went out of his way
+Dialogue: 0,0:12:51.85,0:12:55.00,Sub,,0,0,0,,to sacrifice his cultivation and use the blood exchange ritual on an outsider.
+Dialogue: 0,0:12:56.05,0:12:59.12,Sub,,0,0,0,,Now he's helping her establish her authority in the family...
+Dialogue: 0,0:12:59.45,0:13:02.52,Sub,,0,0,0,,Does he really intend to give the Huan Family
+Dialogue: 0,0:13:03.33,0:13:05.44,Sub,,0,0,0,,to this woman ?
+Dialogue: 0,0:13:07.17,0:13:09.97,Card,,0,0,0,,{\fad(300,300)\pos(304,498)}Attic\NHuan Family Ancestral Home
+Dialogue: 0,0:13:17.01,0:13:18.76,Sub,,0,0,0,,Planet Ran Yun ?
+Dialogue: 0,0:13:19.97,0:13:20.80,Sub,,0,0,0,,Huan Dong,
+Dialogue: 0,0:13:21.37,0:13:23.89,Card,,0,0,0,,{\fad(300,000)\pos(385,533)}Huan Dong\NHuan Family\NPeak Middle stage Ascendant
+Dialogue: 0,0:13:22.33,0:13:23.08,Sub,,0,0,0,,I'm here.
+Dialogue: 0,0:13:23.93,0:13:26.28,Sub,,0,0,0,,Your cultivation has reached Peak Middle stage Ascendant.
+Dialogue: 0,0:13:26.69,0:13:28.84,Sub,,0,0,0,,This trip should be easy.
+Dialogue: 0,0:13:29.85,0:13:31.17,Sub,,0,0,0,,Although this is a minor matter,
+Dialogue: 0,0:13:31.17,0:13:33.44,Sub,,0,0,0,,it's my first task for the Huan Family.
+Dialogue: 0,0:13:33.89,0:13:35.41,Sub,,0,0,0,,It must be dealt with quickly.
+Dialogue: 0,0:13:35.97,0:13:36.60,Sub,,0,0,0,,Huan Dong,
+Dialogue: 0,0:13:37.17,0:13:38.16,Sub,,0,0,0,,do you understand ?
+Dialogue: 0,0:13:39.37,0:13:40.68,Sub,,0,0,0,,The strongest cultivator on Planet Ran Yun
+Dialogue: 0,0:13:40.81,0:13:42.04,Sub,,0,0,0,,is only at Middle stage Ascendant.
+Dialogue: 0,0:13:42.45,0:13:43.32,Sub,,0,0,0,,On this mission,
+Dialogue: 0,0:13:43.57,0:13:45.36,Sub,,0,0,0,,I will make sure to exterminate all those involved.
+Dialogue: 0,0:13:45.69,0:13:47.16,Sub,,0,0,0,,I will not tarnish your reputation !
+Dialogue: 0,0:13:54.25,0:13:55.16,Sub,,0,0,0,,You can go.
+Dialogue: 0,0:13:55.73,0:13:56.29,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:13:56.33,0:13:57.64,Sub,,0,0,0,,Your subordinate takes his leave.
+Dialogue: 0,0:13:58.37,0:13:59.81,Sub,,0,0,0,,This matter must be handled splendidly
+Dialogue: 0,0:13:59.81,0:14:01.16,Sub,,0,0,0,,to win my lady’s favor.
+Dialogue: 0,0:14:10.73,0:14:13.85,Card,,0,0,0,,{\fad(300,300)\pos(304,500)}East Sea\NPlanet Ran Yun
+Dialogue: 0,0:14:15.57,0:14:17.96,Sub,,0,0,0,,According to recent rumors among the Juniors,
+Dialogue: 0,0:14:18.77,0:14:21.48,Sub,,0,0,0,,this Xu Mu is a Thunder Celestial Messenger
+Dialogue: 0,0:14:22.17,0:14:24.48,Sub,,0,0,0,,and has some connection to Planet Dong Lin.
+Dialogue: 0,0:14:25.37,0:14:28.36,Sub,,0,0,0,,This person is truly unfathomable.
+Dialogue: 0,0:14:29.13,0:14:31.64,Sub,,0,0,0,,He has likely seen through our scheme
+Dialogue: 0,0:14:32.05,0:14:33.52,Sub,,0,0,0,,and will not show up.
+Dialogue: 0,0:14:34.65,0:14:35.96,Sub,,0,0,0,,How precious is
+Dialogue: 0,0:14:36.37,0:14:38.48,Sub,,0,0,0,,a grade 8 pseudo-divine pill ?
+Dialogue: 0,0:14:39.81,0:14:40.92,Sub,,0,0,0,,As an Ascendant,
+Dialogue: 0,0:14:41.13,0:14:42.80,Sub,,0,0,0,,who wouldn't go crazy for it ?
+Dialogue: 0,0:14:43.33,0:14:45.36,Sub,,0,0,0,,Since he took the invitation,
+Dialogue: 0,0:14:45.77,0:14:46.88,Sub,,0,0,0,,all we need to do
+Dialogue: 0,0:14:47.21,0:14:49.00,Sub,,0,0,0,,is to do everything we can
+Dialogue: 0,0:14:49.37,0:14:50.96,Sub,,0,0,0,,to make him win the pill.
+Dialogue: 0,0:14:51.45,0:14:53.56,Sub,,0,0,0,,The Thunder Celestial Temple and Planet Dong Lin
+Dialogue: 0,0:14:53.69,0:14:55.64,Sub,,0,0,0,,are just talk among Juniors.
+Dialogue: 0,0:14:55.93,0:14:57.44,Sub,,0,0,0,,They may be wrong.
+Dialogue: 0,0:14:57.85,0:14:59.56,Sub,,0,0,0,,We went through all this trouble
+Dialogue: 0,0:14:59.57,0:15:01.16,Sub,,0,0,0,,but if this person isn't strong enough,
+Dialogue: 0,0:15:01.61,0:15:04.76,Sub,,0,0,0,,and he ends up being useless when the Huan Family shows up,
+Dialogue: 0,0:15:05.29,0:15:06.36,Sub,,0,0,0,,Planet Ran Yun
+Dialogue: 0,0:15:06.93,0:15:08.88,Sub,,0,0,0,,will be doomed.
+Dialogue: 0,0:15:11.09,0:15:12.66,Sub,,0,0,0,,We can know what he's made of
+Dialogue: 0,0:15:12.77,0:15:14.20,Sub,,0,0,0,,with a simple test.
+Dialogue: 0,0:15:18.85,0:15:19.68,Sub,,0,0,0,,They've come.
+Dialogue: 0,0:15:20.57,0:15:21.60,Sub,,0,0,0,,With such pressure...
+Dialogue: 0,0:15:21.77,0:15:23.92,Sub,,0,0,0,,could it be one of the Ancestors ?
+Dialogue: 0,0:15:44.29,0:15:45.88,Sub,,0,0,0,,This person is here to cause trouble !
+Dialogue: 0,0:15:46.33,0:15:48.00,Sub,,0,0,0,,This residence is under my responsibility
+Dialogue: 0,0:15:48.45,0:15:49.77,Sub,,0,0,0,,and as long as you are in this courtyard,
+Dialogue: 0,0:15:49.77,0:15:51.16,Sub,,0,0,0,,I will ensure your safety !
+Dialogue: 0,0:15:52.01,0:15:52.92,Sub,,0,0,0,,Go back in.
+Dialogue: 0,0:15:54.21,0:15:55.60,Sub,,0,0,0,,You're no match for him.
+Dialogue: 0,0:15:55.97,0:15:57.04,Sub,,0,0,0,,Don’t worry about it !
+Dialogue: 0,0:15:57.89,0:15:58.40,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:15:58.81,0:16:00.44,Sub,,0,0,0,,this place is a property of the Sun Family.
+Dialogue: 0,0:16:00.69,0:16:02.37,Sub,,0,0,0,,May I ask what business Senior has here ?
+Dialogue: 0,0:16:02.65,0:16:04.12,Sub,,0,0,0,,What's your name ?
+Dialogue: 0,0:16:04.37,0:16:06.04,Sub,,0,0,0,,Junior's name is Sun Ling.
+Dialogue: 0,0:16:06.57,0:16:07.80,Sub,,0,0,0,,You are very diligent.
+Dialogue: 0,0:16:08.17,0:16:09.57,Sub,,0,0,0,,You may back down now.
+Dialogue: 0,0:16:09.89,0:16:10.52,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:16:11.01,0:16:12.48,Sub,,0,0,0,,as long as he is inside,
+Dialogue: 0,0:16:12.69,0:16:14.24,Sub,,0,0,0,,it's Junior's duty to protect him !
+Dialogue: 0,0:16:14.81,0:16:15.48,Sub,,0,0,0,,Besides,
+Dialogue: 0,0:16:15.65,0:16:17.40,Sub,,0,0,0,,he's only a Core Formation cultivator.
+Dialogue: 0,0:16:17.73,0:16:19.49,Sub,,0,0,0,,Why must Senior deal with him ?
+Dialogue: 0,0:16:23.37,0:16:24.08,Sub,,0,0,0,,This is...
+Dialogue: 0,0:16:24.53,0:16:25.36,Sub,,0,0,0,,Enough.
+Dialogue: 0,0:16:35.57,0:16:36.76,Sub,,0,0,0,,He was captured by that Senior...
+Dialogue: 0,0:16:37.17,0:16:39.04,Sub,,0,0,0,,He likely won’t survive.
+Dialogue: 0,0:16:40.97,0:16:42.64,Sub,,0,0,0,,I have done all I can...
+Dialogue: 0,0:17:17.89,0:17:18.44,Sub,,0,0,0,,Go !
+Dialogue: 0,0:17:22.21,0:17:23.44,Sub,,0,0,0,,This person’s cultivation
+Dialogue: 0,0:17:23.65,0:17:24.56,Sub,,0,0,0,,is very strong.
+Dialogue: 0,0:17:25.21,0:17:26.37,Sub,,0,0,0,,If he falls in the trap,
+Dialogue: 0,0:17:26.53,0:17:29.24,Sub,,0,0,0,,Planet Ran Yun will survive this calamity.
+Dialogue: 0,0:17:30.13,0:17:30.96,Sub,,0,0,0,,Fellow cultivator Xu,
+Dialogue: 0,0:17:31.29,0:17:32.28,Sub,,0,0,0,,I am Sun Xi.
+Dialogue: 0,0:17:32.69,0:17:33.96,Sub,,0,0,0,,I mean no harm to you,
+Dialogue: 0,0:17:34.13,0:17:35.29,Sub,,0,0,0,,please don't be offended.
+Dialogue: 0,0:17:35.73,0:17:38.48,Sub,,0,0,0,,The other day, you saved a junior of the Sun Family.
+Dialogue: 0,0:17:38.85,0:17:40.48,Sub,,0,0,0,,I have prepared a small gift for you.
+Dialogue: 0,0:17:44.01,0:17:45.60,Sub,,0,0,0,,It was not a big deal.
+Dialogue: 0,0:17:47.57,0:17:48.93,Sub,,0,0,0,,To be honest, fellow cultivator Xu,
+Dialogue: 0,0:17:48.97,0:17:50.40,Sub,,0,0,0,,the reason I have come
+Dialogue: 0,0:17:50.57,0:17:52.96,Sub,,0,0,0,,is to accompany you to the Whole Treasure Pavilion
+Dialogue: 0,0:17:53.17,0:17:54.60,Sub,,0,0,0,,to participate in the auction.
+Dialogue: 0,0:17:55.17,0:17:57.76,Sub,,0,0,0,,I wish you success and hope you will gain from it.
+Dialogue: 0,0:18:07.97,0:18:10.00,Sub,,0,0,0,,Sun Qiming greets the Ancestor.
+Dialogue: 0,0:18:10.01,0:18:11.36,Sub,,0,0,0,,Greetings, Senior Xu.
+Dialogue: 0,0:18:13.01,0:18:13.44,Sub,,0,0,0,,Please.
+Dialogue: 0,0:18:13.65,0:18:15.84,Sub,,0,0,0,,Since he already knows it's a trap,
+Dialogue: 0,0:18:16.37,0:18:18.84,Sub,,0,0,0,,why did he still risk coming ?
+Dialogue: 0,0:18:28.37,0:18:30.45,Sub,,0,0,0,,What background does this person have
+Dialogue: 0,0:18:30.57,0:18:32.52,Sub,,0,0,0,,to be standing beside the Ancestor ?
+Dialogue: 0,0:18:36.57,0:18:37.36,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:18:38.25,0:18:41.20,Sub,,0,0,0,,the final item of this auction is a grade 8 pill.
+Dialogue: 0,0:18:41.97,0:18:42.92,Sub,,0,0,0,,Its origin
+Dialogue: 0,0:18:43.01,0:18:44.20,Sub,,0,0,0,,is somewhat special.
+Dialogue: 0,0:18:45.01,0:18:47.24,Sub,,0,0,0,,This pill does not come from our Planet Ran Yun.
+Dialogue: 0,0:18:47.25,0:18:48.16,Sub,,0,0,0,,Fellow cultivator Sun,
+Dialogue: 0,0:18:48.81,0:18:50.60,Sub,,0,0,0,,I don’t like listening to stories.
+Dialogue: 0,0:18:51.65,0:18:52.28,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:18:52.73,0:18:54.60,Sub,,0,0,0,,if I don’t tell you this story,
+Dialogue: 0,0:18:54.77,0:18:56.36,Sub,,0,0,0,,I know that with Brother Xu's intelligence,
+Dialogue: 0,0:18:56.41,0:18:59.36,Sub,,0,0,0,,you will have some doubts about it.
+Dialogue: 0,0:19:01.17,0:19:02.24,Sub,,0,0,0,,Fellow cultivators,
+Dialogue: 0,0:19:02.73,0:19:06.68,Sub,,0,0,0,,the next item for auction is the final treasure of this event:
+Dialogue: 0,0:19:07.29,0:19:09.28,Sub,,0,0,0,,A grade 8 pseudo-divine pill !
+Dialogue: 0,0:19:09.85,0:19:11.76,Sub,,0,0,0,,This pill contains immense celestial spiritual energy
+Dialogue: 0,0:19:11.97,0:19:13.96,Sub,,0,0,0,,and can only be endured by Ascendant cultivators.
+Dialogue: 0,0:19:15.21,0:19:17.56,Sub,,0,0,0,,If anyone below Ascendant forcefully consumes it,
+Dialogue: 0,0:19:17.89,0:19:19.48,Sub,,0,0,0,,their body will explode.
+Dialogue: 0,0:19:20.13,0:19:21.20,Sub,,0,0,0,,Starting bid,
+Dialogue: 0,0:19:21.73,0:19:23.04,Sub,,0,0,0,,10 000 celestial jades !
+Dialogue: 0,0:19:23.89,0:19:25.08,Sub,,0,0,0,,The Sun Family has ordered
+Dialogue: 0,0:19:25.41,0:19:26.76,Sub,,0,0,0,,that the auction of this item
+Dialogue: 0,0:19:26.77,0:19:28.16,Sub,,0,0,0,,must not be interfered with.
+Dialogue: 0,0:19:28.85,0:19:31.00,Sub,,0,0,0,,The 3 family Ancestors are not using it themselves
+Dialogue: 0,0:19:31.01,0:19:32.64,Sub,,0,0,0,,but putting it for auction.
+Dialogue: 0,0:19:33.29,0:19:35.60,Sub,,0,0,0,,This matter is inherently suspicious...
+Dialogue: 0,0:19:35.69,0:19:37.00,Sub,,0,0,0,,Is there any bidder ?
+Dialogue: 0,0:19:48.77,0:19:50.61,Sub,,0,0,0,,If no fellow cultivator bids,
+Dialogue: 0,0:19:50.65,0:19:52.68,Sub,,0,0,0,,the auction for this pill will end
+Dialogue: 0,0:19:52.97,0:19:54.88,Sub,,0,0,0,,and the pill will be temporarily available for sell.
+Dialogue: 0,0:19:58.65,0:19:59.76,Sub,,0,0,0,,I will bid !
+Dialogue: 0,0:20:02.17,0:20:03.56,Sub,,0,0,0,,One celestial jade.
+Dialogue: 100,0:20:07.61,0:22:41.54,Note,,0,0,0,,{\fad(1000,000)}Reminder: Liu Mei's domain was the Thousand Illusions Ruthless domain that got transformed into the Thousand Illusions Lust Domain.\NHuan means illusion.\N\N"The glass-looking planet is planet Thousand Illusions. This is one of the five main planets of the Northern Domain of the Allheaven Star System. Mei'er, my Allheaven Star system cares a lot about bloodlines. Without the family bloodline, you won’t be able to practice higher level cultivation methods and won’t receive protection from the family.\N\N"From now on, aside from being my disciple, you are also my adopted daughter. Once I return to planet Thousand Illusions, I’ll cast the blood exchange ritual to change your bloodline. From then on you will no longer be called Liu Mei but Huan Mei! Do you agree?\N\N"Everything will go according to Master’s will."\N\N"This trip to Allheaven Star System is a new life for me… Wang Lin and everything that happened on planet Suzaku are now in the past. With his talent, he probably hasn’t even reached the Ascendant stage yet. Also, it isn’t even certain whether he can pass the life and death trial when breaking into the Ascendant stage."\N\N"He is probably still on planet Suzaku. Compared to me… he is no longer on the same level."
+Dialogue: 0,0:20:28.57,0:20:34.05,Music,,0,0,0,,{\fad(600,600)}Ask
+Dialogue: 0,0:20:30.17,0:20:31.97,Stamp,,0,0,0,,{\pos(1514,677)}Qi Condensation
+Dialogue: 0,0:20:31.09,0:20:34.13,Music,,0,0,0,,{\fad(600,600)}the perilous path filled with countless blades.
+Dialogue: 0,0:20:33.61,0:20:35.25,Stamp,,0,0,0,,{\pos(1299,685)}Foundation Establishment
+Dialogue: 0,0:20:34.77,0:20:40.93,Music,,0,0,0,,{\fad(600,600)}Can the mundane world be shattered
+Dialogue: 0,0:20:36.13,0:20:38.57,Stamp,,0,0,0,,{\pos(1557,705)\fad(800,000)}Core Formation
+Dialogue: 0,0:20:39.33,0:20:42.01,Stamp,,0,0,0,,{\fad(800,000)\pos(1557,705)}Nascent Soul
+Dialogue: 0,0:20:37.57,0:20:40.93,Music,,0,0,0,,{\fad(600,600)}by a child's steadfast heart ?
+Dialogue: 0,0:20:41.05,0:20:47.17,Music,,0,0,0,,{\fad(600,600)}If the laws of this world
+Dialogue: 0,0:20:42.89,0:20:45.45,Stamp,,0,0,0,,{\pos(368,638)\fad(800,300)}Soul Formation
+Dialogue: 0,0:20:45.77,0:20:48.65,Stamp,,0,0,0,,{\pos(1445,688)\fad(800,000)}Soul Transformation
+Dialogue: 0,0:20:43.85,0:20:47.17,Music,,0,0,0,,{\fad(600,600)}stand in the way,
+Dialogue: 0,0:20:48.13,0:20:53.97,Music,,0,0,0,,{\fad(600,600)}I'll defy the universe to tread the heavens
+Dialogue: 0,0:20:51.97,0:20:54.93,Stamp,,0,0,0,,{\pos(1574,688)\fad(800,000)}Ascendant
+Dialogue: 0,0:20:50.33,0:20:53.97,Music,,0,0,0,,{\fad(600,600)}and ask this question to the sky.
+Dialogue: 0,0:20:54.41,0:20:59.85,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:20:56.79,0:20:59.85,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:21:01.01,0:21:06.93,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:21:03.57,0:21:06.93,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:21:07.33,0:21:12.69,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:21:09.85,0:21:12.69,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:21:12.69,0:21:20.21,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:21:15.01,0:21:20.21,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:21:21.17,0:21:24.61,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:21:22.61,0:21:24.61,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:21:24.73,0:21:28.45,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:21:26.05,0:21:28.45,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:21:28.53,0:21:34.17,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:21:30.13,0:21:34.17,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:21:34.49,0:21:38.01,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:21:35.85,0:21:38.01,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:21:38.01,0:21:41.57,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:21:39.05,0:21:41.57,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:21:41.65,0:21:46.97,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:21:43.41,0:21:46.97,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:21:48.33,0:21:53.21,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:21:49.65,0:21:53.21,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:22:07.77,0:22:11.45,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:22:09.41,0:22:11.45,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:22:11.53,0:22:15.29,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:22:12.81,0:22:15.29,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:22:15.29,0:22:20.97,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:22:16.97,0:22:20.97,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:22:21.25,0:22:24.81,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:22:22.61,0:22:24.81,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:22:24.80,0:22:28.41,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:22:25.77,0:22:28.41,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:22:28.41,0:22:34.01,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:22:30.37,0:22:34.01,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:22:34.73,0:22:40.09,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:22:35.57,0:22:40.09,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+

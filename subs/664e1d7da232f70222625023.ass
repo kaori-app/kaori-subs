@@ -1,0 +1,450 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 141
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100.0,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Calligraphy,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Opening2,Lucida Sans,38,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,90,0,0,1,0.5,2,2,10,10,5,1
+Style: Grave,Lucida Sans,80,&H00ABABAB,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+Style: city,Lucida Sans,150,&H006ADCFB,&H000000FF,&H001D4969,&H001D4969,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Map,Lucida Sans,80,&H00000000,&HFF000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,95,0,0,1,2,1,2,10,10,3,1
+Style: Wang Blur,Lucida Sans,80,&H007DC9F0,&H000000FF,&H001D4969,&H001D4969,-1,0,0,0,100,100,0,0,1,0,3,2,10,10,5,1
+Style: Wang,Lucida Sans,80,&H007DC9F0,&H000000FF,&H001D4969,&H001D4969,-1,0,0,0,100,100,0,0,1,3,2,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.81,0:00:16.81,Opening2,,0,0,0,,{\fad(1000,1000)}The rules keep changing.
+Dialogue: 0,0:00:20.65,0:00:25.65,Opening2,,0,0,0,,{\fad(1000,1000)}I've been rehearsing every possible outcome.
+Dialogue: 0,0:00:29.81,0:00:36.09,Opening2,,0,0,0,,{\fad(1000,1000)}Once this thought arises, there is no more room for right or wrong.
+Dialogue: 0,0:00:39.25,0:00:44.73,Opening2,,0,0,0,,{\fad(1000,1000)}I am resolved to sever this flood
+Dialogue: 0,0:00:46.85,0:00:51.09,Opening2,,0,0,0,,{\fad(1000,1000)}so that my soul can break free from mediocrity,
+Dialogue: 0,0:00:51.33,0:00:55.45,Opening2,,0,0,0,,{\fad(1000,1000)}from loneliness and distinction.
+Dialogue: 0,0:00:55.93,0:01:00.41,Opening2,,0,0,0,,{\fad(1000,800)}One more step and you'll fall into madness.
+Dialogue: 0,0:01:00.61,0:01:05.41,Opening2,,0,0,0,,{\fad(1000,1000)}Don't fall down.
+Dialogue: 0,0:01:07.05,0:01:08.61,Opening2,,0,0,0,,{\fad(1000,150)}I look towards the top.
+Dialogue: 0,0:01:08.69,0:01:11.25,Opening2,,0,0,0,,{\fad(300,500)}Chase !
+Dialogue: 0,0:01:11.45,0:01:14.45,Opening2,,0,0,0,,{\fad(600,600)}Refined to perfection.
+Dialogue: 0,0:01:16.01,0:01:20.37,Opening2,,0,0,0,,{\fad(600,600)}Never retreat, no matter the danger.
+Dialogue: 0,0:01:20.49,0:01:23.41,Opening2,,0,0,0,,{\fad(300,300)}I dare to defy the heavens !
+Dialogue: 0,0:01:23.89,0:01:27.25,Opening2,,0,0,0,,{\fad(600,600)}Always overcome the obstacles,
+Dialogue: 0,0:01:27.44,0:01:29.61,Opening2,,0,0,0,,{\fad(300,300)}ignite the seas with blood,
+Dialogue: 0,0:01:29.77,0:01:34.05,Opening2,,0,0,0,,{\fad(600,600)}bloom through trials and tribulations.
+Dialogue: 0,0:01:34.21,0:01:38.69,Opening2,,0,0,0,,{\fad(600,600)}Even the sharpest thorns
+Dialogue: 0,0:01:38.81,0:01:43.25,Opening2,,0,0,0,,{\fad(600,1000)}will be reduced into ashes.
+Dialogue: 0,0:01:43.29,0:01:47.57,Opening2,,0,0,0,,{\fad(800,800)}What is there to fear ?
+Dialogue: 0,0:01:52.57,0:01:56.73,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:02.81,0:02:05.09,Sub,,0,0,0,,{\fad(600,200)\pos(960,500)}20 years later
+Dialogue: 0,0:02:06.81,0:02:08.52,Sub,,0,0,0,,Esteemed listeners, thank you for your support.
+Dialogue: 0,0:02:08.81,0:02:11.24,Sub,,0,0,0,,Let us pick up where we left off
+Dialogue: 0,0:02:11.81,0:02:15.48,Sub,,0,0,0,,and speak of the legendary emperor of the Heaven's Path Empire,
+Dialogue: 0,0:02:16.41,0:02:18.28,Sub,,0,0,0,,His Majesty Wang Ping.
+Dialogue: 0,0:02:19.49,0:02:20.44,Sub,,0,0,0,,It is said that
+Dialogue: 0,0:02:21.09,0:02:22.60,Sub,,0,0,0,,for the past several hundred years
+Dialogue: 0,0:02:23.13,0:02:27.68,Sub,,0,0,0,,the empires of Di Shan, Da Zhou, and Chenyun
+Dialogue: 0,0:02:28.21,0:02:30.64,Sub,,0,0,0,,held balanced power over the lands.
+Dialogue: 0,0:02:28.97,0:02:31.89,Map,,0,0,0,,{\move(1461,259,1489,228,0,2400)}Heaven's Path Empire
+Dialogue: 0,0:02:28.97,0:02:31.89,Map,,0,0,0,,{\move(928,622,908,659,0,2400)}Chenyun Empire
+Dialogue: 0,0:02:28.97,0:02:31.89,Map,,0,0,0,,{\move(523,196,454,143,0,2400)}Da Zhou Empire
+Dialogue: 0,0:02:31.57,0:02:33.76,Sub,,0,0,0,,That was until about 20 years ago.
+Dialogue: 0,0:02:34.41,0:02:36.04,Sub,,0,0,0,,The ruler of the Di Shan Empire
+Dialogue: 0,0:02:36.45,0:02:38.52,Sub,,0,0,0,,raised the taxes and exploited the people,
+Dialogue: 0,0:02:39.13,0:02:41.56,Sub,,0,0,0,,driving the population into misery.
+Dialogue: 0,0:02:39.65,0:02:42.37,Card,,0,0,0,,{\fad(300,300)\pos(1668,433)}Di Shan Empire
+Dialogue: 0,0:02:42.93,0:02:43.88,Sub,,0,0,0,,As the saying goes,
+Dialogue: 0,0:02:44.17,0:02:46.20,Sub,,0,0,0,,heroes rise in turbulent times
+Dialogue: 0,0:02:46.21,0:02:48.24,Sub,,0,0,0,,and the will of the people is the will of the heavens.
+Dialogue: 0,0:02:49.13,0:02:50.52,Sub,,0,0,0,,We don't know where this Wang Ping
+Dialogue: 0,0:02:50.53,0:02:52.00,Sub,,0,0,0,,was born,
+Dialogue: 0,0:02:52.01,0:02:53.34,Sub,,0,0,0,,nor where he came from.
+Dialogue: 0,0:02:53.89,0:02:56.80,Sub,,0,0,0,,We just know that during the great famine,
+Dialogue: 0,0:02:56.81,0:02:59.80,Sub,,0,0,0,,when droughts and floods alternated and people exchanged their children for food,
+Dialogue: 0,0:03:00.05,0:03:03.64,Sub,,0,0,0,,he arrived in the Di Shan Empire with his wife.
+Dialogue: 0,0:03:04.81,0:03:05.44,Sub,,0,0,0,,This man
+Dialogue: 0,0:03:05.81,0:03:07.00,Sub,,0,0,0,,spoke no empty words.
+Dialogue: 0,0:03:07.37,0:03:08.84,Sub,,0,0,0,,He got things done.
+Dialogue: 0,0:03:10.13,0:03:11.64,Sub,,0,0,0,,For more than 10 years,
+Dialogue: 0,0:03:12.01,0:03:13.72,Sub,,0,0,0,,he led by example and saved the people
+Dialogue: 0,0:03:14.21,0:03:15.53,Sub,,0,0,0,,from their distress.
+Dialogue: 0,0:03:15.81,0:03:19.96,Sub,,0,0,0,,News of his righteous acts spread from ten to a hundred people,
+Dialogue: 0,0:03:20.41,0:03:22.28,Sub,,0,0,0,,and his followers grew daily.
+Dialogue: 0,0:03:23.41,0:03:27.40,Sub,,0,0,0,,He gradually gathered a force not to be underestimated.
+Dialogue: 0,0:03:28.21,0:03:29.48,Sub,,0,0,0,,They built waterways
+Dialogue: 0,0:03:29.69,0:03:30.80,Sub,,0,0,0,,and reclaimed the wasteland.
+Dialogue: 0,0:03:32.05,0:03:33.60,Sub,,0,0,0,,But his most remarkable feat
+Dialogue: 0,0:03:33.81,0:03:35.72,Sub,,0,0,0,,was leading the people
+Dialogue: 0,0:03:35.89,0:03:38.40,Sub,,0,0,0,,to repair the dam which caused this whole situation
+Dialogue: 0,0:03:38.41,0:03:40.60,Sub,,0,0,0,,when it was breached many years ago.
+Dialogue: 0,0:03:42.81,0:03:45.20,Sub,,0,0,0,,However, a tall tree catches the wind.
+Dialogue: 0,0:03:45.53,0:03:47.00,Sub,,0,0,0,,His extraordinary acts of kindness
+Dialogue: 0,0:03:47.33,0:03:51.20,Sub,,0,0,0,,became thorns in the tyrant's side.
+Dialogue: 0,0:03:51.69,0:03:53.08,Sub,,0,0,0,,This tyrant
+Dialogue: 0,0:03:53.61,0:03:55.40,Sub,,0,0,0,,was nowhere to be seen to fix the disaster
+Dialogue: 0,0:03:55.61,0:03:58.08,Sub,,0,0,0,,but traveled at full speed to arrest Wang Ping.
+Dialogue: 0,0:03:58.89,0:04:01.08,Sub,,0,0,0,,When the news of his arrest spread,
+Dialogue: 0,0:04:01.41,0:04:03.17,Sub,,0,0,0,,the whole country was in an uproar.
+Dialogue: 0,0:04:03.21,0:04:04.85,Sub,,0,0,0,,The people's resentment boiled over !
+Dialogue: 0,0:04:04.33,0:04:05.44,Second,,0,0,0,,This tyrant was ungrateful !
+Dialogue: 0,0:04:05.77,0:04:07.04,Sub,,0,0,0,,How unjust it was for Mister Wang...
+Dialogue: 0,0:04:07.53,0:04:08.08,Sub,,0,0,0,,Indeed !
+Dialogue: 0,0:04:08.53,0:04:09.40,Sub,,0,0,0,,Esteemed listeners,
+Dialogue: 0,0:04:10.05,0:04:12.52,Sub,,0,0,0,,did you think Wang Ping was truly unprepared ?
+Dialogue: 0,0:04:14.13,0:04:15.24,Sub,,0,0,0,,He was not.
+Dialogue: 0,0:04:15.69,0:04:19.08,Sub,,0,0,0,,He had long anticipated that the tyrant would make such a move.
+Dialogue: 0,0:04:19.85,0:04:22.32,Sub,,0,0,0,,His act of surrender
+Dialogue: 0,0:04:22.53,0:04:26.44,Sub,,0,0,0,,was in fact a carefully planned move.
+Dialogue: 0,0:04:26.73,0:04:27.88,Sub,,0,0,0,,Where is justice ?
+Dialogue: 0,0:04:27.89,0:04:29.28,Sub,,0,0,0,,Release Mister Wang !
+Dialogue: 0,0:04:29.45,0:04:30.64,Sub,,0,0,0,,Yes, release him !
+Dialogue: 0,0:04:31.73,0:04:32.96,Sub,,0,0,0,,The tyrant thought
+Dialogue: 0,0:04:33.01,0:04:36.00,Sub,,0,0,0,,that killing Wang Ping would intimidate the world
+Dialogue: 0,0:04:36.01,0:04:37.40,Sub,,0,0,0,,and secure his rule.
+Dialogue: 0,0:04:38.01,0:04:39.40,Sub,,0,0,0,,But he didn't know that
+Dialogue: 0,0:04:40.29,0:04:41.52,Sub,,0,0,0,,his tyranny and injustice
+Dialogue: 0,0:04:41.93,0:04:43.60,Sub,,0,0,0,,lost him the will of the heavens.
+Dialogue: 0,0:04:44.21,0:04:45.60,Sub,,0,0,0,,He was even less aware
+Dialogue: 0,0:04:46.45,0:04:47.85,Sub,,0,0,0,,that Wang Ping's followers
+Dialogue: 0,0:04:47.89,0:04:50.60,Sub,,0,0,0,,had already surrounded him.
+Dialogue: 0,0:04:54.01,0:04:56.80,Sub,,0,0,0,,Thus fell the Di Shan Empire, which had stood for a thousand years.
+Dialogue: 0,0:04:57.41,0:04:59.00,Sub,,0,0,0,,The old king died
+Dialogue: 0,0:04:59.01,0:05:01.32,Sub,,0,0,0,,by the will of the people.
+Dialogue: 0,0:05:02.05,0:05:03.61,Sub,,0,0,0,,We beg Mister Wang Ping
+Dialogue: 0,0:05:03.61,0:05:05.04,Sub,,0,0,0,,to follow the will of the heavens
+Dialogue: 0,0:05:05.49,0:05:07.28,Sub,,0,0,0,,and take the throne to save the people.
+Dialogue: 0,0:05:09.89,0:05:12.64,Sub,,0,0,0,,We beg Mister Wang Ping to take the throne
+Dialogue: 0,0:05:12.65,0:05:14.44,Sub,,0,0,0,,and save the people.
+Dialogue: 0,0:05:14.81,0:05:15.76,Sub,,0,0,0,,Thus,
+Dialogue: 0,0:05:16.09,0:05:19.13,Sub,,0,0,0,,amidst the cheers of the people,
+Dialogue: 0,0:05:19.21,0:05:20.88,Sub,,0,0,0,,Wang Ping was crowned
+Dialogue: 0,0:05:20.89,0:05:22.65,Sub,,0,0,0,,and established his rule over the land.
+Dialogue: 0,0:05:22.81,0:05:23.80,Sub,,0,0,0,,He named the country
+Dialogue: 0,0:05:23.81,0:05:25.52,Sub,,0,0,0,,Heaven's Path.
+Dialogue: 0,0:05:26.69,0:05:29.29,Sub,,0,0,0,,He went from spreading benevolence to win the people's hearts
+Dialogue: 0,0:05:29.41,0:05:32.12,Sub,,0,0,0,,to anticipating the enemy's moves and placing his own hidden pawns.
+Dialogue: 0,0:05:32.41,0:05:34.40,Sub,,0,0,0,,And then on the execution ground,
+Dialogue: 0,0:05:34.41,0:05:37.52,Sub,,0,0,0,,the people's hearts and his hidden pawns were all triggered together.
+Dialogue: 0,0:05:37.61,0:05:39.28,Sub,,0,0,0,,In this game of chess,
+Dialogue: 0,0:05:39.29,0:05:41.40,Sub,,0,0,0,,every move was interconnected.
+Dialogue: 0,0:05:41.73,0:05:42.68,Sub,,0,0,0,,He's truly worthy
+Dialogue: 0,0:05:42.85,0:05:45.00,Sub,,0,0,0,,of being called a peerless strategist.
+Dialogue: 0,0:05:46.25,0:05:48.40,Sub,,0,0,0,,In the 5 years since Heaven's Path was established,
+Dialogue: 0,0:05:48.49,0:05:51.12,Sub,,0,0,0,,Wang Ping governed with diligence
+Dialogue: 0,0:05:51.33,0:05:54.40,Sub,,0,0,0,,and formed alliances with the Da Zhou and the Chenyun Empire
+Dialogue: 0,0:05:54.41,0:05:55.80,Sub,,0,0,0,,of mutual non-aggression.
+Dialogue: 0,0:05:56.25,0:05:58.36,Sub,,0,0,0,,The kingdom was happy and the people at peace.
+Dialogue: 0,0:05:58.37,0:06:03.28,Sub,,0,0,0,,The scenes of widespread suffering never happened again.
+Dialogue: 0,0:06:03.61,0:06:05.28,Sub,,0,0,0,,Excellent !
+Dialogue: 0,0:06:05.29,0:06:06.53,Sub,,0,0,0,,Well said !
+Dialogue: 0,0:06:06.53,0:06:07.52,Sub,,0,0,0,,Good narration !
+Dialogue: 0,0:06:08.53,0:06:10.28,Sub,,0,0,0,,In just over 20 years,
+Dialogue: 0,0:06:11.65,0:06:15.20,Sub,,0,0,0,,Ping'er has indeed become the supreme ruler among mortals.
+Dialogue: 0,0:06:17.45,0:06:19.40,Sub,,0,0,0,,Heaven's Path has the support of the people
+Dialogue: 0,0:06:19.61,0:06:20.80,Sub,,0,0,0,,and is growing in strength daily.
+Dialogue: 0,0:06:21.69,0:06:25.60,Sub,,0,0,0,,The Da Zhou and the Chenyun Empire must be shivering in fear.
+Dialogue: 0,0:06:27.61,0:06:30.12,Sub,,0,0,0,,This alliance cannot last.
+Dialogue: 0,0:06:31.01,0:06:33.24,Sub,,0,0,0,,But Heaven's Path has strong soldiers and sturdy horses,
+Dialogue: 0,0:06:33.93,0:06:37.40,Sub,,0,0,0,,they dare not lightly start a war either.
+Dialogue: 0,0:06:37.81,0:06:40.93,Card,,0,0,0,,{\pos(1683,467)\fad(300,300)}Royal Palace\NHeaven's Path Empire
+Dialogue: 0,0:06:38.41,0:06:40.32,Sub,,0,0,0,,If they don't fight on the battlefield,
+Dialogue: 0,0:06:41.13,0:06:43.52,Sub,,0,0,0,,they will naturally find other means.
+Dialogue: 0,0:06:44.41,0:06:45.33,Sub,,0,0,0,,The elder has strictly ordered
+Dialogue: 0,0:06:45.33,0:06:46.37,Sub,,0,0,0,,to leave no traces
+Dialogue: 0,0:06:46.37,0:06:47.24,Sub,,0,0,0,,and no evidence behind.
+Dialogue: 0,0:06:47.73,0:06:48.76,Sub,,0,0,0,,Da Zhou and Chenyun
+Dialogue: 0,0:06:48.93,0:06:51.33,Sub,,0,0,0,,have offered the use of the 3 main Spirit Veins for 100 years as payment.
+Dialogue: 0,0:06:51.33,0:06:52.20,Sub,,0,0,0,,This deal is
+Dialogue: 0,0:06:52.61,0:06:53.16,Sub,,0,0,0,,pretty good.
+Dialogue: 0,0:06:56.81,0:06:58.00,Sub,,0,0,0,,Spiritual energy fluctuations ?
+Dialogue: 0,0:07:11.09,0:07:11.60,Sub,,0,0,0,,Dead...
+Dialogue: 0,0:07:11.93,0:07:13.28,Sub,,0,0,0,,They're all dead !
+Dialogue: 0,0:07:13.61,0:07:15.00,Sub,,0,0,0,,Not a single one came back !
+Dialogue: 0,0:07:15.53,0:07:17.12,Sub,,0,0,0,,How is that possible ?
+Dialogue: 0,0:07:15.49,0:07:18.33,Card,,0,0,0,,{\pos(1574,431)\fad(300,300)}Da Zhou Emperor
+Dialogue: 0,0:07:17.81,0:07:21.44,Sub,,0,0,0,,We've never heard of Wang Ping having ties with a cultivation family.
+Dialogue: 0,0:07:22.01,0:07:24.17,Card,,0,0,0,,{\fad(300,000)\pos(1594,433)}Chenyun Emperor
+Dialogue: 0,0:07:22.01,0:07:23.48,Sub,,0,0,0,,He rose from obscurity.
+Dialogue: 0,0:07:23.65,0:07:24.28,Sub,,0,0,0,,How could he...
+Dialogue: 0,0:07:24.29,0:07:24.96,Sub,,0,0,0,,Investigate !
+Dialogue: 0,0:07:25.41,0:07:26.72,Sub,,0,0,0,,I want a thorough investigation !
+Dialogue: 0,0:07:27.13,0:07:30.20,Sub,,0,0,0,,Which family is backing Wang Ping !?
+Dialogue: 0,0:07:30.93,0:07:33.20,Sub,,0,0,0,,They dared to kill a member of the Qu Family,
+Dialogue: 0,0:07:33.61,0:07:36.52,Sub,,0,0,0,,this old man will make sure to uncover the one behind him
+Dialogue: 0,0:07:36.53,0:07:38.28,Sub,,0,0,0,,and exterminate their entire family !
+Dialogue: 0,0:07:38.49,0:07:39.48,Sub,,0,0,0,,The Ran Family declares that
+Dialogue: 0,0:07:39.97,0:07:40.84,Sub,,0,0,0,,all cultivators
+Dialogue: 0,0:07:41.25,0:07:43.44,Sub,,0,0,0,,shall not interfere in the affairs of mortal dynasties.
+Dialogue: 0,0:07:44.13,0:07:45.00,Sub,,0,0,0,,Those who do
+Dialogue: 0,0:07:45.17,0:07:46.08,Sub,,0,0,0,,will be exterminated !
+Dialogue: 0,0:07:46.97,0:07:47.57,Sub,,0,0,0,,Ran...
+Dialogue: 0,0:07:47.61,0:07:48.24,Sub,,0,0,0,,Ran Family ?
+Dialogue: 0,0:07:48.77,0:07:49.88,Sub,,0,0,0,,The Zhao Family
+Dialogue: 0,0:07:50.29,0:07:51.60,Sub,,0,0,0,,proclaims the same prohibition.
+Dialogue: 0,0:07:51.93,0:07:53.80,Sub,,0,0,0,,Don't let this be an empty warning !
+Dialogue: 0,0:07:55.53,0:07:56.92,Sub,,0,0,0,,The Sun Family declares
+Dialogue: 0,0:07:57.29,0:07:58.60,Sub,,0,0,0,,that mortal affairs
+Dialogue: 0,0:07:58.61,0:08:00.00,Sub,,0,0,0,,belong to the mortal world !
+Dialogue: 0,0:08:00.17,0:08:01.60,Sub,,0,0,0,,If cultivators cross the line,
+Dialogue: 0,0:08:01.81,0:08:04.16,Sub,,0,0,0,,the three great families will jointly exterminate them !
+Dialogue: 0,0:08:07.01,0:08:08.24,Sub,,0,0,0,,Planet Ran Yun's
+Dialogue: 0,0:08:08.85,0:08:11.40,Sub,,0,0,0,,three great families
+Dialogue: 0,0:08:11.85,0:08:13.72,Sub,,0,0,0,,were all startled.
+Dialogue: 0,0:08:14.49,0:08:16.28,Sub,,0,0,0,,Who the hell is behind
+Dialogue: 0,0:08:16.97,0:08:18.60,Sub,,0,0,0,,this Heaven's Path Empire ?
+Dialogue: 0,0:08:19.89,0:08:22.13,Sub,,0,0,0,,{\fad(600,600)\pos(960,500)}3 months later
+Dialogue: 0,0:08:20.41,0:08:21.16,Sub,,0,0,0,,Reporting !
+Dialogue: 0,0:08:21.13,0:08:24.25,Card,,0,0,0,,{\fad(300,300)\pos(1684,462)}Military Camp\NHeaven's Path Empire
+Dialogue: 0,0:08:21.17,0:08:22.92,Sub,,0,0,0,,We received news of victory from the frontline.
+Dialogue: 0,0:08:22.21,0:08:22.93,Third,,0,0,0,,Your Majesty !
+Dialogue: 0,0:08:22.93,0:08:24.80,Sub,,0,0,0,,The left army has breached Wangbei Pass.
+Dialogue: 0,0:08:25.05,0:08:25.52,Sub,,0,0,0,,Your Majesty,
+Dialogue: 0,0:08:25.77,0:08:28.20,Sub,,0,0,0,,the central army is only 300 li from the capital of Chenyun.
+Dialogue: 0,0:08:34.09,0:08:35.80,Sub,,0,0,0,,Are those the Qilian Mountains ?
+Dialogue: 0,0:08:37.01,0:08:38.12,Sub,,0,0,0,,Since we are close,
+Dialogue: 0,0:08:38.69,0:08:40.60,Sub,,0,0,0,,shall we go there to take a look ?
+Dialogue: 0,0:08:42.05,0:08:43.24,Sub,,0,0,0,,Alright...
+Dialogue: 0,0:08:53.57,0:08:55.61,Sub,,0,0,0,,I'll go to Qilian Peak to breathe the immortal mist !
+Dialogue: 0,0:09:08.01,0:09:08.36,Sub,,0,0,0,,Come,
+Dialogue: 0,0:09:08.69,0:09:09.44,Sub,,0,0,0,,drink your medicine.
+Dialogue: 0,0:09:19.17,0:09:20.40,Sub,,0,0,0,,Let's go to the back mountain.
+Dialogue: 0,0:09:21.21,0:09:22.00,Sub,,0,0,0,,That's where
+Dialogue: 0,0:09:23.01,0:09:24.64,Sub,,0,0,0,,Grandpa Sun is buried.
+Dialogue: 0,0:09:24.33,0:09:27.13,Grave,,0,0,0,,{\pos(958,451)\fs50}Sun\NTai's\Ngrave
+Dialogue: 0,0:09:29.77,0:09:30.60,Sub,,0,0,0,,Qing Yi,
+Dialogue: 0,0:09:31.85,0:09:33.33,Sub,,0,0,0,,it's been 20 years
+Dialogue: 0,0:09:34.01,0:09:35.20,Sub,,0,0,0,,since I last saw him.
+Dialogue: 0,0:09:35.89,0:09:37.20,Sub,,0,0,0,,We can go see him
+Dialogue: 0,0:09:37.81,0:09:39.24,Sub,,0,0,0,,whenever you wish.
+Dialogue: 0,0:09:48.41,0:09:50.01,city,,0,0,0,,{\fr6\t(\fr8)\pos(1023,420)}Vast Water City
+Dialogue: 0,0:09:52.53,0:09:53.40,Sub,,0,0,0,,Master,
+Dialogue: 0,0:09:53.69,0:09:55.12,Sub,,0,0,0,,the Heaven's Path army has entered the city
+Dialogue: 0,0:09:55.69,0:09:57.64,Sub,,0,0,0,,but the streets are peaceful.
+Dialogue: 0,0:09:58.41,0:09:59.08,Sub,,0,0,0,,Apparently,
+Dialogue: 0,0:09:59.29,0:10:01.72,Sub,,0,0,0,,they didn't harm anyone along the way
+Dialogue: 0,0:10:01.93,0:10:03.20,Sub,,0,0,0,,nor disturbed them.
+Dialogue: 0,0:10:09.17,0:10:11.29,Wang Blur,,0,0,0,,{\blur10\t(600,1000,\blur0)\fad(300,000)\fr3\pos(948,357)\fs60}Wang\N\NMansion
+Dialogue: 0,0:10:13.21,0:10:14.20,Sub,,0,0,0,,Father,
+Dialogue: 0,0:10:15.09,0:10:17.68,Sub,,0,0,0,,I have not yet fulfilled the wish from back then.
+Dialogue: 0,0:10:18.33,0:10:20.09,Sub,,0,0,0,,Once your son has accomplished it,
+Dialogue: 0,0:10:20.17,0:10:21.32,Sub,,0,0,0,,I will come to see you.
+Dialogue: 0,0:10:22.69,0:10:24.00,Sub,,0,0,0,,At that time,
+Dialogue: 0,0:10:25.01,0:10:26.68,Sub,,0,0,0,,there are some things
+Dialogue: 0,0:10:27.61,0:10:29.40,Sub,,0,0,0,,I will need to ask you clearly.
+Dialogue: 0,0:10:30.45,0:10:33.17,Map,,0,0,0,,{\fad(000,500)\move(988,0,659,373)}Da Zhou Empire
+Dialogue: 0,0:10:33.21,0:10:35.68,Sub,,0,0,0,,Heaven's Path has unified the land !
+Dialogue: 0,0:10:33.57,0:10:37.17,Sub,,0,0,0,,{\fad(000,600)\pos(1704,507)}5 years later
+Dialogue: 0,0:10:35.69,0:10:38.00,Sub,,0,0,0,,Long Live the unification of the four seas !
+Dialogue: 0,0:10:38.29,0:10:39.45,Sub,,0,0,0,,Long live !
+Dialogue: 0,0:10:39.65,0:10:40.81,Sub,,0,0,0,,Long live !
+Dialogue: 0,0:10:40.81,0:10:43.32,Sub,,0,0,0,,Long, long live !
+Dialogue: 0,0:10:44.73,0:10:47.00,Sub,,0,0,0,,Finally, this moment has arrived.
+Dialogue: 0,0:10:47.57,0:10:48.60,Sub,,0,0,0,,Da Zhou
+Dialogue: 0,0:10:49.05,0:10:50.04,Sub,,0,0,0,,and Chenyun
+Dialogue: 0,0:10:50.41,0:10:52.04,Sub,,0,0,0,,have submitted to me.
+Dialogue: 0,0:10:53.49,0:10:54.40,Sub,,0,0,0,,Father,
+Dialogue: 0,0:10:55.21,0:10:57.36,Sub,,0,0,0,,this era of continuous wars and calamity
+Dialogue: 0,0:10:57.85,0:11:00.00,Sub,,0,0,0,,has finally come to an end.
+Dialogue: 0,0:11:03.01,0:11:04.52,Sub,,0,0,0,,You are getting old,
+Dialogue: 0,0:11:04.53,0:11:07.40,Sub,,0,0,0,,you should drink less wine.
+Dialogue: 0,0:11:07.81,0:11:09.88,Sub,,0,0,0,,Just one jar for today.
+Dialogue: 0,0:11:14.61,0:11:17.08,Sub,,0,0,0,,Old Master Wang really has a lonely life.
+Dialogue: 0,0:11:17.81,0:11:20.00,Sub,,0,0,0,,How time flies...
+Dialogue: 0,0:11:21.09,0:11:24.44,Sub,,0,0,0,,Ping'er is already 50 years old.
+Dialogue: 0,0:11:26.41,0:11:27.92,Sub,,0,0,0,,Perhaps he has already
+Dialogue: 0,0:11:29.05,0:11:31.60,Sub,,0,0,0,,noticed some clues by himself.
+Dialogue: 0,0:11:36.53,0:11:38.28,Sub,,0,0,0,,Memorials to the throne are endless.
+Dialogue: 0,0:11:39.53,0:11:41.88,Sub,,0,0,0,,If we could have a son or a daughter,
+Dialogue: 0,0:11:42.21,0:11:44.00,Sub,,0,0,0,,it would bring some liveliness.
+Dialogue: 0,0:11:45.01,0:11:48.48,Sub,,0,0,0,,And you wouldn't have to be trapped among these documents all day.
+Dialogue: 0,0:11:49.05,0:11:50.80,Sub,,0,0,0,,Having you by my side is enough.
+Dialogue: 0,0:11:51.45,0:11:52.40,Sub,,0,0,0,,As for other things,
+Dialogue: 0,0:11:53.01,0:11:54.20,Sub,,0,0,0,,I don't force them.
+Dialogue: 0,0:11:58.61,0:11:59.72,Sub,,0,0,0,,Father,
+Dialogue: 0,0:12:00.93,0:12:03.04,Sub,,0,0,0,,I have fulfilled your wish.
+Dialogue: 0,0:12:03.73,0:12:05.84,Sub,,0,0,0,,But why do I feel that
+Dialogue: 0,0:12:06.61,0:12:08.96,Sub,,0,0,0,,this emptiness in my heart is increasing ?
+Dialogue: 0,0:12:10.33,0:12:13.45,Sub,,0,0,0,,{\fad(500,500)\pos(182,520)}10 years later
+Dialogue: 0,0:12:11.61,0:12:12.60,Sub,,0,0,0,,Your Highness,
+Dialogue: 0,0:12:12.85,0:12:14.84,Sub,,0,0,0,,you mustn't do this !
+Dialogue: 0,0:12:15.21,0:12:17.48,Sub,,0,0,0,,An empire can't stand for a single day without a ruler !
+Dialogue: 0,0:12:17.49,0:12:18.92,Sub,,0,0,0,,You can't change my mind.
+Dialogue: 0,0:12:19.73,0:12:21.44,Sub,,0,0,0,,This vast land of mountains and rivers
+Dialogue: 0,0:12:21.45,0:12:24.44,Sub,,0,0,0,,was won together by the generals, soldiers, and the people.
+Dialogue: 0,0:12:24.73,0:12:26.00,Sub,,0,0,0,,I feel at ease
+Dialogue: 0,0:12:26.41,0:12:27.80,Sub,,0,0,0,,leaving it in your hands.
+Dialogue: 0,0:12:29.69,0:12:30.88,Sub,,0,0,0,,Qing Yi and I
+Dialogue: 0,0:12:33.09,0:12:34.52,Sub,,0,0,0,,are tired.
+Dialogue: 0,0:12:37.81,0:12:39.08,Sub,,0,0,0,,Father,
+Dialogue: 0,0:12:40.81,0:12:42.20,Sub,,0,0,0,,I'm back.
+Dialogue: 0,0:12:42.13,0:12:44.17,Wang,,0,0,0,,{\move(980,400,980,440)}Wang\N\NMansion
+Dialogue: 0,0:12:58.29,0:12:58.80,Sub,,0,0,0,,Young...
+Dialogue: 0,0:12:59.01,0:12:59.80,Sub,,0,0,0,,Young Master !
+Dialogue: 0,0:13:00.61,0:13:01.28,Sub,,0,0,0,,What Young Master ?
+Dialogue: 0,0:13:01.85,0:13:02.52,Sub,,0,0,0,,Don't worry !
+Dialogue: 0,0:13:27.85,0:13:28.21,Sub,,0,0,0,,Come,
+Dialogue: 0,0:13:28.21,0:13:29.32,Sub,,0,0,0,,let's go to the back courtyard.
+Dialogue: 0,0:13:31.41,0:13:32.88,Sub,,0,0,0,,Come, sit down.
+Dialogue: 0,0:13:34.21,0:13:35.52,Sub,,0,0,0,,The food is still warm.
+Dialogue: 0,0:14:04.49,0:14:05.36,Sub,,0,0,0,,Dad !
+Dialogue: 0,0:14:06.41,0:14:07.40,Sub,,0,0,0,,Dad...
+Dialogue: 0,0:14:14.37,0:14:14.96,Sub,,0,0,0,,Dad...
+Dialogue: 0,0:14:18.21,0:14:19.32,Sub,,0,0,0,,Let's eat.
+Dialogue: 0,0:14:31.49,0:14:32.28,Sub,,0,0,0,,Ping'er,
+Dialogue: 0,0:14:33.33,0:14:34.64,Sub,,0,0,0,,what do you want to ask me ?
+Dialogue: 0,0:14:36.21,0:14:37.00,Sub,,0,0,0,,Dad,
+Dialogue: 0,0:14:38.21,0:14:39.72,Sub,,0,0,0,,I want to know
+Dialogue: 0,0:14:41.13,0:14:42.92,Sub,,0,0,0,,where I come from.
+Dialogue: 0,0:14:47.25,0:14:48.12,Sub,,0,0,0,,Alright.
+Dialogue: 0,0:14:50.01,0:14:52.08,Sub,,0,0,0,,Let me tell you a story.
+Dialogue: 0,0:14:54.09,0:14:56.68,Sub,,0,0,0,,In a place far, far away,
+Dialogue: 0,0:14:57.21,0:14:59.20,Sub,,0,0,0,,there is a cultivation planet
+Dialogue: 0,0:15:00.01,0:15:01.92,Sub,,0,0,0,,called Planet Suzaku.
+Dialogue: 0,0:15:01.99,0:15:06.73,city,,0,0,0,,{\pos(1093,229)\fs30\fad(1000,000)}Heng\NYue
+Dialogue: 0,0:15:03.69,0:15:04.60,Sub,,0,0,0,,There,
+Dialogue: 0,0:15:05.37,0:15:07.08,Sub,,0,0,0,,there was a young man.
+Dialogue: 0,0:15:08.69,0:15:10.80,Sub,,0,0,0,,From the moment he joined an Immortal sect,
+Dialogue: 0,0:15:10.89,0:15:12.52,Sub,,0,0,0,,he went through many hardships.
+Dialogue: 0,0:15:13.05,0:15:15.68,Sub,,0,0,0,,He saw all the treachery of the human heart.
+Dialogue: 0,0:16:13.29,0:16:14.20,Sub,,0,0,0,,The story
+Dialogue: 0,0:16:15.41,0:16:16.60,Sub,,0,0,0,,was very moving...
+Dialogue: 0,0:16:18.29,0:16:19.20,Sub,,0,0,0,,Father,
+Dialogue: 0,0:16:20.21,0:16:21.24,Sub,,0,0,0,,I'm tired.
+Dialogue: 0,0:16:27.01,0:16:28.60,Sub,,0,0,0,,So...
+Dialogue: 0,0:16:29.97,0:16:33.72,Sub,,0,0,0,,this is the answer I have waited over 60 years for...
+Dialogue: 0,0:16:35.69,0:16:37.72,Sub,,0,0,0,,Thousand Illusions Ruthless
+Dialogue: 0,0:16:37.73,0:16:39.84,Sub,,0,0,0,,Life and Death Domain...
+Dialogue: 0,0:16:40.69,0:16:41.60,Sub,,0,0,0,,So
+Dialogue: 0,0:16:43.73,0:16:46.88,Sub,,0,0,0,,I was born of resentment...
+Dialogue: 0,0:16:50.29,0:16:51.36,Sub,,0,0,0,,Qing Yi,
+Dialogue: 0,0:16:52.69,0:16:54.20,Sub,,0,0,0,,I'm so tired...
+Dialogue: 0,0:16:56.69,0:16:59.16,Sub,,0,0,0,,let's find a peaceful mountain village
+Dialogue: 0,0:17:00.57,0:17:02.00,Sub,,0,0,0,,to settle down in.
+Dialogue: 0,0:17:02.21,0:17:03.20,Sub,,0,0,0,,Alright.
+Dialogue: 0,0:17:05.05,0:17:07.49,Wang,,0,0,0,,{\move(960,311,958,399,0,1600)\fs30\fad(300,000)}Wang\NMansion
+Dialogue: 0,0:17:08.45,0:17:09.64,Sub,,0,0,0,,Perhaps
+Dialogue: 0,0:17:09.77,0:17:12.89,Card,,0,0,0,,{\fad(300,300)\pos(357,465)}Mountain village\NPlanet Ran Yun
+Dialogue: 0,0:17:11.09,0:17:13.88,Sub,,0,0,0,,you will understand one day.
+Dialogue: 0,0:17:51.53,0:17:52.60,Sub,,0,0,0,,You need to rest,
+Dialogue: 0,0:17:52.61,0:17:53.72,Sub,,0,0,0,,eat something first.
+Dialogue: 0,0:18:03.21,0:18:05.20,Sub,,0,0,0,,Father was right.
+Dialogue: 0,0:18:06.09,0:18:07.20,Sub,,0,0,0,,In life,
+Dialogue: 0,0:18:07.65,0:18:10.28,Sub,,0,0,0,,simplicity is best.
+Dialogue: 0,0:18:11.41,0:18:13.28,Sub,,0,0,0,,If I could choose,
+Dialogue: 0,0:18:13.93,0:18:15.68,Sub,,0,0,0,,and if there is a next life,
+Dialogue: 0,0:18:16.01,0:18:17.48,Sub,,0,0,0,,I wish to be with Father
+Dialogue: 0,0:18:17.49,0:18:21.04,Sub,,0,0,0,,in a small mountain village secluded from the world.
+Dialogue: 0,0:18:22.57,0:18:27.28,Sub,,0,0,0,,We would live an ordinary, peaceful life.
+Dialogue: 0,0:18:32.45,0:18:34.04,Sub,,0,0,0,,10 years have passed...
+Dialogue: 0,0:18:35.09,0:18:36.80,Sub,,0,0,0,,Since you have already understood,
+Dialogue: 0,0:18:37.41,0:18:38.16,Sub,,0,0,0,,why
+Dialogue: 0,0:18:38.73,0:18:40.48,Sub,,0,0,0,,don't you go to see him ?
+Dialogue: 0,0:18:43.49,0:18:44.92,Sub,,0,0,0,,Deep in my heart,
+Dialogue: 0,0:18:46.81,0:18:49.04,Sub,,0,0,0,,I still had a doubt
+Dialogue: 0,0:18:49.85,0:18:51.65,Sub,,0,0,0,,that I didn't dare to ask about.
+Dialogue: 0,0:18:52.01,0:18:53.84,Sub,,0,0,0,,I have a feeling
+Dialogue: 0,0:18:54.33,0:18:56.20,Sub,,0,0,0,,that perhaps this is
+Dialogue: 0,0:18:56.21,0:18:59.28,Sub,,0,0,0,,the real reason Father didn't let me cultivate.
+Dialogue: 0,0:18:59.97,0:19:02.00,Sub,,0,0,0,,The real reason...
+Dialogue: 0,0:19:05.81,0:19:07.32,Sub,,0,0,0,,After I die,
+Dialogue: 0,0:19:08.21,0:19:10.64,Sub,,0,0,0,,send me to Father's side.
+Dialogue: 0,0:19:11.29,0:19:13.20,Sub,,0,0,0,,As for you, you will be free.
+Dialogue: 0,0:19:14.85,0:19:16.24,Sub,,0,0,0,,But you cannot
+Dialogue: 0,0:19:18.93,0:19:22.80,Sub,,0,0,0,,forget that during this whole lifetime
+Dialogue: 0,0:19:24.33,0:19:24.80,Sub,,0,0,0,,No !
+Dialogue: 0,0:19:25.41,0:19:27.36,Sub,,0,0,0,,you belonged to me.
+Dialogue: 0,0:19:27.37,0:19:28.56,Sub,,0,0,0,,The underworld...
+Dialogue: 0,0:19:29.33,0:19:30.92,Sub,,0,0,0,,I will accompany you there !
+Dialogue: 0,0:19:32.13,0:19:34.00,Sub,,0,0,0,,I don't wish to be a heartless Immortal.
+Dialogue: 0,0:19:35.21,0:19:36.68,Sub,,0,0,0,,I only wish to be
+Dialogue: 0,0:19:37.17,0:19:38.48,Sub,,0,0,0,,a sentimental person.
+Dialogue: 0,0:19:40.45,0:19:41.60,Sub,,0,0,0,,Now this is...
+Dialogue: 0,0:19:42.81,0:19:45.04,Sub,,0,0,0,,Why are you like this ?
+Dialogue: 0,0:19:47.33,0:19:49.56,Sub,,0,0,0,,Father once said
+Dialogue: 0,0:19:50.01,0:19:51.60,Sub,,0,0,0,,that woodcarving
+Dialogue: 0,0:19:52.17,0:19:53.28,Sub,,0,0,0,,requires you
+Dialogue: 0,0:19:53.77,0:19:56.00,Sub,,0,0,0,,to use your heart.
+Dialogue: 0,0:19:57.01,0:19:58.60,Sub,,0,0,0,,Only then
+Dialogue: 0,0:19:59.21,0:20:01.68,Sub,,0,0,0,,can all the memories
+Dialogue: 0,0:20:02.29,0:20:04.52,Sub,,0,0,0,,fall upon the carving knife
+Dialogue: 0,0:20:04.93,0:20:06.88,Sub,,0,0,0,,and melt into the wood carving.
+Dialogue: 0,0:20:09.13,0:20:11.84,Sub,,0,0,0,,But even after this last one,
+Dialogue: 0,0:20:12.21,0:20:14.60,Sub,,0,0,0,,I still can't grasp the essence of it.
+Dialogue: 0,0:20:15.37,0:20:16.92,Sub,,0,0,0,,After I die,
+Dialogue: 0,0:20:17.33,0:20:18.76,Sub,,0,0,0,,burn these wood carvings
+Dialogue: 0,0:20:19.73,0:20:22.20,Sub,,0,0,0,,alongside my body.
+Dialogue: 0,0:20:23.65,0:20:25.04,Sub,,0,0,0,,Father,
+Dialogue: 0,0:20:26.21,0:20:27.77,Sub,,0,0,0,,I have long since
+Dialogue: 0,0:20:28.37,0:20:30.28,Sub,,0,0,0,,forgiven you.
+Dialogue: 0,0:20:44.49,0:20:46.69,Card,,0,0,0,,{\fad(300,000)\pos(1601,501)}Thunder Daoist\NThunder Celestial Hall Messenger\NIllusory Yin
+Dialogue: 0,0:20:47.17,0:20:48.40,Sub,,0,0,0,,I am Sun Xi of the Sun Family.
+Dialogue: 0,0:20:49.13,0:20:50.25,Sub,,0,0,0,,May Junior know what
+Dialogue: 0,0:20:50.65,0:20:51.64,Sub,,0,0,0,,brings Senior here ?
+Dialogue: 0,0:20:51.89,0:20:53.12,Sub,,0,0,0,,I have heard that
+Dialogue: 0,0:20:53.37,0:20:56.40,Sub,,0,0,0,,someone has been impersonating a Thunder Celestial Temple Messenger.
+Dialogue: 0,0:20:56.73,0:20:58.24,Sub,,0,0,0,,Have you heard of it ?
+Dialogue: 0,0:21:01.53,0:21:02.44,Sub,,0,0,0,,As expected,
+Dialogue: 0,0:21:02.73,0:21:04.09,Sub,,0,0,0,,asking Juniors
+Dialogue: 0,0:21:04.45,0:21:06.04,Sub,,0,0,0,,was a waste of time.
+Dialogue: 0,0:21:06.57,0:21:09.20,Sub,,0,0,0,,The Northern Domain of Allheaven has no other messengers.
+Dialogue: 0,0:21:09.93,0:21:12.52,Sub,,0,0,0,,Just because you know a few thunder spells,
+Dialogue: 0,0:21:12.93,0:21:15.40,Sub,,0,0,0,,you dared to impersonate someone from the Thunder Celestial Temple ?
+Dialogue: 0,0:21:15.97,0:21:17.57,Sub,,0,0,0,,A single thread of his Divine Sense
+Dialogue: 0,0:21:17.81,0:21:20.04,Sub,,0,0,0,,can strike down mortals across the entire planet
+Dialogue: 0,0:21:20.05,0:21:21.20,Sub,,0,0,0,,while suppressing cultivators !
+Dialogue: 0,0:21:22.01,0:21:23.40,Sub,,0,0,0,,If I kill him,
+Dialogue: 0,0:21:23.81,0:21:25.80,Sub,,0,0,0,,I will surely get rewarded.
+Dialogue: 0,0:21:24.33,0:21:24.81,Wang,,0,0,0,,{\fr-5\fs10\t(\fs100\fr-30)\move(1080,442,938,481)}Wang\NMansion
+Dialogue: 0,0:21:28.21,0:21:30.88,Sub,,0,0,0,,Could it be that Xu Mu has already left this place ?
+Dialogue: 0,0:21:32.57,0:21:34.60,Sub,,0,0,0,,That person sure is lucky.
+Dialogue: 0,0:21:37.49,0:21:38.40,Sub,,0,0,0,,Just now...
+Dialogue: 0,0:21:39.21,0:21:41.84,Sub,,0,0,0,,an extremely powerful Divine Sense swept through.
+Dialogue: 0,0:21:52.85,0:21:53.88,Sub,,0,0,0,,Interesting !
+Dialogue: 0,0:21:54.25,0:21:55.64,Sub,,0,0,0,,A mere mortal
+Dialogue: 0,0:21:56.25,0:21:59.48,Sub,,0,0,0,,was able to remain conscious under my Divine Sense ?
+Dialogue: 0,0:22:06.21,0:22:10.56,Note,,0,0,0,,{\fad(1000,1000)}Note after the ending.
+Dialogue: 0,0:24:30.57,0:24:34.73,Note,,0,0,0,,{\fad(500,500)}Wang Ping's story to the throne was heavily expanded upon in the donghua. Some notable changes from the novel include the fact Wang Ping didn't rise from rebuilding a village but he instead created a mortal sect called the School of Heaven. His sect grew in power until it rivaled the other countries and conquered them.\N\NWhen Wang Ping goes back to his hometown, he meets Zhou Ruotong, his childhood love, with her daughter. When they start walking with Qing Yi towards Sun Tai's grave, the little girl says her name. \N\NWang Ping asked, “Is this your daughter?”\NThe woman nodded. She turned toward the girl and said, “Call him ‘uncle’. He was your mother’s childhood friend.”\NThe girl seemed a bit shy. She stood behind her mother and whispered, “Uncle…”\NJust after Wang Ping walked several steps, the little girl hiding behind her mother exposed her head and shouted, “Uncle, my name is Xu Nianping!”\NXu being her family name, and Nianping meaning "remember Ping".\N\NLater, when Wang Ping goes back to his father, he doesn't ask about his origins but about his mother specifically.\N“Dad, I want to know about my mother…”\NIt had been more than 60 years since Wang Ping first asked this. He remembered that he had only asked this once, and he saw how crestfallen his father was that time. This was the second time he asked.\N\NAfter that, when they lived in that small mountain village, we learn that Qing Yi has reached Soul Formation on her own after Wang Lin raised her to Nascent Soul. Her domain is regretless passion. Qing Yi aged herself artificially like Wang Lin.
+Dialogue: 0,0:22:31.01,0:22:38.05,Music,,0,0,0,,{\fad(1000,1000)}Go ahead and take a look
+Dialogue: 0,0:22:33.97,0:22:38.05,Music,,0,0,0,,{\fad(600,1000)}on the other side of the mountain.
+Dialogue: 0,0:22:38.09,0:22:44.77,Music,,0,0,0,,{\fad(1000,1000)}See if the wind is blowing
+Dialogue: 0,0:22:40.29,0:22:44.77,Music,,0,0,0,,{\fad(600,1000)}across the sea.
+Dialogue: 0,0:22:44.77,0:22:51.41,Music,,0,0,0,,{\fad(1000,600)}A lush tree always grows
+Dialogue: 0,0:22:47.81,0:22:51.41,Music,,0,0,0,,{\fad(1000,600)}from a tender shoot.
+Dialogue: 0,0:22:51.41,0:22:57.93,Music,,0,0,0,,{\fad(1000,600)}That tree shields you
+Dialogue: 0,0:22:52.37,0:22:57.93,Music,,0,0,0,,{\fad(600,600)}from half of the cold.
+Dialogue: 0,0:22:58.33,0:23:04.57,Music,,0,0,0,,{\fad(1000,800)}The scent of the herbs and the smoke
+Dialogue: 0,0:23:00.29,0:23:04.57,Music,,0,0,0,,{\fad(600,800)}have drifted away from the stove
+Dialogue: 0,0:23:04.69,0:23:12.09,Music,,0,0,0,,{\fad(1000,600)}whose fire has warmed up
+Dialogue: 0,0:23:07.85,0:23:12.09,Music,,0,0,0,,{\fad(600,600)}half of your lifetime.
+Dialogue: 0,0:23:12.09,0:23:18.49,Music,,0,0,0,,{\fad(600,600)}I watch you smile
+Dialogue: 0,0:23:14.41,0:23:18.49,Music,,0,0,0,,{\fad(600,600)}as you run back to me.
+Dialogue: 0,0:23:18.81,0:23:25.13,Music,,0,0,0,,{\fad(1000,600)}That cry, however,
+Dialogue: 0,0:23:20.89,0:23:25.13,Music,,0,0,0,,{\fad(600,600)}came out slowly.
+Dialogue: 0,0:23:25.73,0:23:33.01,Music,,0,0,0,,{\fad(1000,200)}I'll take you on a journey through the mortal world,
+Dialogue: 0,0:23:30.45,0:23:33.01,Music,,0,0,0,,{\fad(600,200)}as autumn fades and spring returns.
+Dialogue: 0,0:23:33.01,0:23:39.85,Music,,0,0,0,,{\fad(500,800)}A few snowflakes have fallen from the eaves,
+Dialogue: 0,0:23:35.45,0:23:39.85,Music,,0,0,0,,{\fad(500,800)}I hope this letter finds you well.
+Dialogue: 0,0:23:39.89,0:23:46.49,Music,,0,0,0,,{\fad(1000,200)}I’ll wait for you under the locust tree,
+Dialogue: 0,0:23:43.21,0:23:46.49,Music,,0,0,0,,{\fad(1000,200)}having weathered the storms of our journey so far.
+Dialogue: 0,0:23:46.49,0:23:53.21,Music,,0,0,0,,{\fad(300,600)}Looking back, the smell of the food
+Dialogue: 0,0:23:49.37,0:23:53.21,Music,,0,0,0,,{\fad(500,600)}hasn't changed.
+Dialogue: 0,0:23:50.54,0:23:53.53,Wang,,0,0,0,,{\move(872,485,872,517)\fs120\fad(300,000)}Wang\N\NMansion
+Dialogue: 0,0:23:53.33,0:23:56.65,Music,,0,0,0,,{\fad(1000,500)}Take your time.
+Dialogue: 0,0:23:56.97,0:24:03.61,Music,,0,0,0,,{\fad(1000,600)}I’ll wait for you under the locust tree,
+Dialogue: 0,0:24:00.41,0:24:03.61,Music,,0,0,0,,{\fad(500,600)}having weathered the storms of our journey so far.
+Dialogue: 0,0:24:03.65,0:24:11.01,Music,,0,0,0,,{\fad(500,800)}Looking back, the smell of the food
+Dialogue: 0,0:24:07.25,0:24:11.01,Music,,0,0,0,,{\fad(1000,800)}hasn't changed.
+Dialogue: 0,0:24:14.29,0:24:17.61,Music,,0,0,0,,{\fad(1000,600)}Take your time.
+

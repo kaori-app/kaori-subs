@@ -1,0 +1,329 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 153
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100.0,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Opening2,Lucida Sans,38,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,90,0,0,1,0.5,2,2,10,10,5,1
+Style: Grave,Lucida Sans,80,&H00ABABAB,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+Style: Bag,Lucida Sans,150,&H006ADCFB,&H000000FF,&H001D4969,&H001D4969,-1,-1,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Map,Lucida Sans,80,&H003C6F9B,&HFF000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,95,0,0,1,2,1,2,10,10,3,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.81,0:00:16.81,Opening2,,0,0,0,,{\fad(1000,1000)}The rules keep changing.
+Dialogue: 0,0:00:20.65,0:00:25.65,Opening2,,0,0,0,,{\fad(1000,1000)}I've been rehearsing every possible outcome.
+Dialogue: 0,0:00:29.81,0:00:36.09,Opening2,,0,0,0,,{\fad(1000,1000)}Once this thought arises, there is no more room for right or wrong.
+Dialogue: 0,0:00:39.25,0:00:44.73,Opening2,,0,0,0,,{\fad(1000,1000)}I am resolved to sever this flood
+Dialogue: 0,0:00:46.85,0:00:51.09,Opening2,,0,0,0,,{\fad(1000,1000)}so that my soul can break free from mediocrity,
+Dialogue: 0,0:00:51.33,0:00:55.45,Opening2,,0,0,0,,{\fad(1000,1000)}from loneliness and distinction.
+Dialogue: 0,0:00:55.93,0:01:00.41,Opening2,,0,0,0,,{\fad(1000,800)}One more step and you'll fall into madness.
+Dialogue: 0,0:01:00.61,0:01:05.41,Opening2,,0,0,0,,{\fad(1000,1000)}Don't fall down.
+Dialogue: 0,0:01:07.05,0:01:08.61,Opening2,,0,0,0,,{\fad(1000,150)}I look towards the top.
+Dialogue: 0,0:01:08.69,0:01:11.25,Opening2,,0,0,0,,{\fad(300,500)}Chase !
+Dialogue: 0,0:01:11.45,0:01:14.45,Opening2,,0,0,0,,{\fad(600,600)}Refined to perfection.
+Dialogue: 0,0:01:16.01,0:01:20.37,Opening2,,0,0,0,,{\fad(600,600)}Never retreat, no matter the danger.
+Dialogue: 0,0:01:20.49,0:01:23.41,Opening2,,0,0,0,,{\fad(300,300)}I dare to defy the heavens !
+Dialogue: 0,0:01:23.89,0:01:27.25,Opening2,,0,0,0,,{\fad(600,600)}Always overcome the obstacles,
+Dialogue: 0,0:01:27.44,0:01:29.61,Opening2,,0,0,0,,{\fad(300,300)}ignite the seas with blood,
+Dialogue: 0,0:01:29.77,0:01:34.05,Opening2,,0,0,0,,{\fad(600,600)}bloom through trials and tribulations.
+Dialogue: 0,0:01:34.21,0:01:38.69,Opening2,,0,0,0,,{\fad(600,600)}Even the sharpest thorns
+Dialogue: 0,0:01:38.81,0:01:43.25,Opening2,,0,0,0,,{\fad(600,1000)}will be reduced into ashes.
+Dialogue: 0,0:01:43.29,0:01:47.57,Opening2,,0,0,0,,{\fad(800,800)}What is there to fear ?
+Dialogue: 0,0:01:52.57,0:01:56.73,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:04.21,0:02:05.76,Sub,,0,0,0,,Xu Mu ?
+Dialogue: 0,0:02:07.05,0:02:08.60,Sub,,0,0,0,,I'll remember this name.
+Dialogue: 0,0:02:12.45,0:02:13.48,Sub,,0,0,0,,Named Xu ?
+Dialogue: 0,0:02:14.21,0:02:15.40,Sub,,0,0,0,,You also thought of it...
+Dialogue: 0,0:02:17.13,0:02:19.12,Sub,,0,0,0,,For such a powerful Corporeal Yang cultivator to appear,
+Dialogue: 0,0:02:19.29,0:02:21.60,Sub,,0,0,0,,it has to be the Xu Family of Planet Dong Lin.
+Dialogue: 0,0:02:22.77,0:02:23.76,Sub,,0,0,0,,Could this person be...
+Dialogue: 0,0:02:25.61,0:02:27.48,Sub,,0,0,0,,He is very strong.
+Dialogue: 0,0:02:27.89,0:02:30.20,Sub,,0,0,0,,Even if he isn't a descendant of Planet Dong Lin,
+Dialogue: 0,0:02:30.57,0:02:32.56,Sub,,0,0,0,,our Tang Family should avoid provoking him.
+Dialogue: 0,0:02:33.65,0:02:34.96,Sub,,0,0,0,,But Uncle Ping and the others...
+Dialogue: 0,0:02:35.57,0:02:37.36,Sub,,0,0,0,,They acted recklessly.
+Dialogue: 0,0:02:38.53,0:02:40.17,Sub,,0,0,0,,Since they're dead, they're dead.
+Dialogue: 0,0:02:41.33,0:02:42.04,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:02:47.41,0:02:50.53,Card,,0,0,0,,{\fad(300,300)\pos(1620,429)}Inside the Celestial Cave
+Dialogue: 0,0:02:47.73,0:02:48.68,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:02:48.89,0:02:51.72,Sub,,0,0,0,,this cave seems somewhat peculiar.
+Dialogue: 0,0:02:53.29,0:02:54.00,Sub,,0,0,0,,Look,
+Dialogue: 0,0:02:54.53,0:02:55.76,Sub,,0,0,0,,on the walls around us,
+Dialogue: 0,0:02:56.09,0:02:58.25,Sub,,0,0,0,,there are traces of celestial spiritual energy fluctuations.
+Dialogue: 0,0:02:58.73,0:03:01.04,Sub,,0,0,0,,It must have been isolated from the outside for very long.
+Dialogue: 0,0:03:03.01,0:03:04.80,Sub,,0,0,0,,Since this place was left by Celestials,
+Dialogue: 0,0:03:05.81,0:03:07.44,Sub,,0,0,0,,it's strange that no one visited it
+Dialogue: 0,0:03:07.89,0:03:09.00,Sub,,0,0,0,,before us.
+Dialogue: 0,0:03:17.21,0:03:19.04,Sub,,0,0,0,,We have been moving at full speed
+Dialogue: 0,0:03:19.45,0:03:20.92,Sub,,0,0,0,,for half an hour now.
+Dialogue: 0,0:03:21.49,0:03:22.84,Sub,,0,0,0,,Why haven't we reached the end yet ?
+Dialogue: 0,0:03:24.21,0:03:25.96,Sub,,0,0,0,,Just how deep is this tunnel ?
+Dialogue: 0,0:03:27.77,0:03:28.96,Sub,,0,0,0,,Something's wrong.
+Dialogue: 0,0:03:33.69,0:03:34.16,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:03:34.29,0:03:34.88,Sub,,0,0,0,,what is it ?
+Dialogue: 0,0:03:35.73,0:03:37.24,Sub,,0,0,0,,Do you sense anything unusual ?
+Dialogue: 0,0:03:37.93,0:03:39.20,Sub,,0,0,0,,What do you mean, Brother Xu ?
+Dialogue: 0,0:03:40.13,0:03:41.32,Sub,,0,0,0,,Since we entered,
+Dialogue: 0,0:03:41.85,0:03:43.72,Sub,,0,0,0,,I have been using my Divine Sense to probe the path ahead
+Dialogue: 0,0:03:44.21,0:03:45.16,Sub,,0,0,0,,and mark our way back.
+Dialogue: 0,0:03:46.53,0:03:47.32,Sub,,0,0,0,,But I discovered
+Dialogue: 0,0:03:48.53,0:03:49.84,Sub,,0,0,0,,that the tunnel we are in
+Dialogue: 0,0:03:50.89,0:03:52.20,Sub,,0,0,0,,is a rune.
+Dialogue: 0,0:03:55.41,0:03:56.08,Sub,,0,0,0,,Brother Li,
+Dialogue: 0,0:03:56.09,0:03:57.52,Sub,,0,0,0,,do you recognize this rune ?
+Dialogue: 0,0:03:58.33,0:04:01.00,Sub,,0,0,0,,This rune is a type of celestial restriction.
+Dialogue: 0,0:04:01.33,0:04:02.12,Sub,,0,0,0,,It's extremely rare
+Dialogue: 0,0:04:02.49,0:04:03.76,Sub,,0,0,0,,and can't be used by itself.
+Dialogue: 0,0:04:04.25,0:04:06.60,Sub,,0,0,0,,It needs to be combined with other runes
+Dialogue: 0,0:04:06.81,0:04:08.56,Sub,,0,0,0,,to form a restriction formation.
+Dialogue: 0,0:04:10.21,0:04:11.64,Sub,,0,0,0,,So complex...
+Dialogue: 0,0:04:12.13,0:04:14.40,Sub,,0,0,0,,Can you tell what kind of formation it is ?
+Dialogue: 0,0:04:19.09,0:04:20.12,Sub,,0,0,0,,Not yet.
+Dialogue: 0,0:04:20.69,0:04:22.00,Sub,,0,0,0,,We have too little information
+Dialogue: 0,0:04:22.41,0:04:23.32,Sub,,0,0,0,,to make a guess.
+Dialogue: 0,0:04:24.09,0:04:25.52,Sub,,0,0,0,,Before we reach the end,
+Dialogue: 0,0:04:26.13,0:04:27.56,Sub,,0,0,0,,it will be impossible to determine
+Dialogue: 0,0:04:28.41,0:04:29.52,Sub,,0,0,0,,what formation it is.
+Dialogue: 0,0:04:30.33,0:04:32.36,Sub,,0,0,0,,The Celestial Realm has been shattered for so long
+Dialogue: 0,0:04:32.65,0:04:34.76,Sub,,0,0,0,,but this place still has an active formation ?
+Dialogue: 0,0:04:35.73,0:04:37.00,Sub,,0,0,0,,Whatever is at the end
+Dialogue: 0,0:04:37.69,0:04:38.71,Sub,,0,0,0,,is either a great treasure
+Dialogue: 0,0:04:39.37,0:04:40.52,Sub,,0,0,0,,or a great calamity.
+Dialogue: 0,0:04:41.25,0:04:43.20,Sub,,0,0,0,,But this is too rare of an opportunity...
+Dialogue: 0,0:04:44.01,0:04:45.40,Sub,,0,0,0,,Giving up now
+Dialogue: 0,0:04:46.25,0:04:47.24,Sub,,0,0,0,,would be a waste.
+Dialogue: 0,0:04:49.37,0:04:50.00,Sub,,0,0,0,,Brother Li,
+Dialogue: 0,0:04:50.89,0:04:51.68,Sub,,0,0,0,,in that case,
+Dialogue: 0,0:04:52.13,0:04:53.32,Sub,,0,0,0,,let's go down and see.
+Dialogue: 0,0:04:53.89,0:04:55.32,Sub,,0,0,0,,But remember, we must act cautiously
+Dialogue: 0,0:04:55.81,0:04:56.88,Sub,,0,0,0,,and understand the formation
+Dialogue: 0,0:04:57.37,0:04:58.20,Sub,,0,0,0,,before deciding.
+Dialogue: 0,0:05:01.53,0:05:04.37,Sub,,0,0,0,,{\pos(1733,488)\fad(600,000)}30 minutes later
+Dialogue: 0,0:05:02.09,0:05:03.28,Sub,,0,0,0,,The end is just ahead !
+Dialogue: 0,0:05:22.25,0:05:22.88,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:05:23.33,0:05:24.12,Sub,,0,0,0,,I figured it out.
+Dialogue: 0,0:05:24.77,0:05:26.00,Sub,,0,0,0,,This formation of runes
+Dialogue: 0,0:05:26.01,0:05:27.04,Sub,,0,0,0,,has only a single function.
+Dialogue: 0,0:05:27.25,0:05:28.24,Sub,,0,0,0,,It's for healing.
+Dialogue: 0,0:05:29.25,0:05:30.28,Sub,,0,0,0,,If I'm not mistaken,
+Dialogue: 0,0:05:30.73,0:05:33.20,Sub,,0,0,0,,there are 9 such runic tunnels in total.
+Dialogue: 0,0:05:33.97,0:05:35.45,Sub,,0,0,0,,The 9 runes work together
+Dialogue: 0,0:05:35.45,0:05:37.36,Sub,,0,0,0,,to create a massive healing formation.
+Dialogue: 0,0:05:38.21,0:05:39.44,Sub,,0,0,0,,All this time,
+Dialogue: 0,0:05:39.81,0:05:40.96,Sub,,0,0,0,,it never stopped operating.
+Dialogue: 0,0:05:42.33,0:05:43.52,Sub,,0,0,0,,Brother Li, do you mean that
+Dialogue: 0,0:05:44.13,0:05:45.08,Sub,,0,0,0,,all this time,
+Dialogue: 0,0:05:45.53,0:05:47.80,Sub,,0,0,0,,someone has been healing within
+Dialogue: 0,0:05:48.17,0:05:49.08,Sub,,0,0,0,,this formation ?
+Dialogue: 0,0:05:49.69,0:05:50.92,Sub,,0,0,0,,In the Thunder Celestial Realm,
+Dialogue: 0,0:05:51.25,0:05:52.92,Sub,,0,0,0,,someone who could use so many resources
+Dialogue: 0,0:05:53.33,0:05:54.36,Sub,,0,0,0,,just for healing
+Dialogue: 0,0:05:55.29,0:05:56.56,Sub,,0,0,0,,must be...
+Dialogue: 0,0:05:57.17,0:05:58.16,Sub,,0,0,0,,a Celestial !
+Dialogue: 0,0:05:59.49,0:06:02.41,Sub,,0,0,0,,The Celestial healing in this formation has already awakened.
+Dialogue: 0,0:06:02.57,0:06:04.92,Sub,,0,0,0,,He most likely sensed our presence long ago
+Dialogue: 0,0:06:05.29,0:06:07.48,Sub,,0,0,0,,and allowed us to venture this deep.
+Dialogue: 0,0:06:10.17,0:06:11.56,Sub,,0,0,0,,It's just a mere restriction.
+Dialogue: 0,0:06:11.93,0:06:13.45,Sub,,0,0,0,,I'm confident I can open it for you, Brother Xu.
+Dialogue: 0,0:06:18.73,0:06:19.50,Sub,,0,0,0,,Li Yuan !
+Dialogue: 0,0:06:20.01,0:06:20.72,Sub,,0,0,0,,What's wrong ?
+Dialogue: 0,0:06:21.07,0:06:21.72,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:06:22.13,0:06:23.44,Sub,,0,0,0,,don't you want to learn celestial spells ?
+Dialogue: 0,0:06:23.89,0:06:25.84,Sub,,0,0,0,,If we can find this Celestial,
+Dialogue: 0,0:06:26.29,0:06:27.36,Sub,,0,0,0,,we will obtain
+Dialogue: 0,0:06:27.57,0:06:28.68,Sub,,0,0,0,,countless celestial spells !
+Dialogue: 0,0:06:29.09,0:06:30.52,Sub,,0,0,0,,Brother Xu, let go of me !
+Dialogue: 0,0:06:30.81,0:06:32.44,Sub,,0,0,0,,I will open the restriction
+Dialogue: 0,0:06:30.81,0:06:32.85,Third,,0,0,0,,Li Yuan isn't this reckless usually.
+Dialogue: 0,0:06:32.45,0:06:33.84,Sub,,0,0,0,,to get the celestial spells !
+Dialogue: 0,0:06:34.13,0:06:35.12,Sub,,0,0,0,,Let go of me !
+Dialogue: 0,0:06:35.21,0:06:35.68,Sub,,0,0,0,,Could it be...?
+Dialogue: 0,0:06:43.73,0:06:45.64,Sub,,0,0,0,,Li Yuan must have been bewitched
+Dialogue: 0,0:06:45.65,0:06:46.52,Sub,,0,0,0,,by someone.
+Dialogue: 0,0:06:47.09,0:06:48.96,Sub,,0,0,0,,What exactly is in there ?
+Dialogue: 0,0:06:52.41,0:06:53.20,Sub,,0,0,0,,You...
+Dialogue: 0,0:06:53.65,0:06:55.48,Sub,,0,0,0,,What celestial spell do you wish to learn ?
+Dialogue: 0,0:06:57.33,0:06:58.88,Sub,,0,0,0,,Have your friend
+Dialogue: 0,0:06:59.41,0:07:01.16,Sub,,0,0,0,,cast those celestial restrictions
+Dialogue: 0,0:07:01.85,0:07:04.24,Sub,,0,0,0,,and I will grant all your desires.
+Dialogue: 0,0:07:04.45,0:07:05.32,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:07:07.81,0:07:08.96,Sub,,0,0,0,,Do you want to learn
+Dialogue: 0,0:07:09.17,0:07:10.76,Sub,,0,0,0,,or not ?
+Dialogue: 0,0:07:12.17,0:07:14.24,Sub,,0,0,0,,Countless cultivators chase after celestial spells
+Dialogue: 0,0:07:15.05,0:07:16.56,Sub,,0,0,0,,and this person offers them so easily ?
+Dialogue: 0,0:07:17.09,0:07:18.45,Sub,,0,0,0,,There must be something wrong.
+Dialogue: 0,0:07:19.17,0:07:20.92,Sub,,0,0,0,,No matter how precious the celestial spell,
+Dialogue: 0,0:07:21.21,0:07:23.00,Sub,,0,0,0,,I will only cultivate the ones
+Dialogue: 0,0:07:23.25,0:07:24.12,Sub,,0,0,0,,I obtain by myself.
+Dialogue: 0,0:07:25.49,0:07:26.96,Sub,,0,0,0,,I must never repeat the mistake
+Dialogue: 0,0:07:27.69,0:07:29.00,Sub,,0,0,0,,of the Celestial Slaughter Art.
+Dialogue: 0,0:07:30.61,0:07:34.16,Sub,,0,0,0,,I hate cautious people !
+Dialogue: 0,0:07:44.81,0:07:45.64,Sub,,0,0,0,,This is...
+Dialogue: 0,0:07:47.85,0:07:49.52,Sub,,0,0,0,,I acted impulsively just now.
+Dialogue: 0,0:07:50.29,0:07:50.96,Sub,,0,0,0,,I held you back...
+Dialogue: 0,0:07:50.97,0:07:52.12,Sub,,0,0,0,,It's not your fault.
+Dialogue: 0,0:07:52.61,0:07:54.16,Sub,,0,0,0,,That power was too strange.
+Dialogue: 0,0:07:54.61,0:07:56.29,Sub,,0,0,0,,We need to quickly leave this place.
+Dialogue: 0,0:08:00.61,0:08:01.36,Sub,,0,0,0,,What's this !?
+Dialogue: 0,0:08:02.89,0:08:03.72,Sub,,0,0,0,,Ji Realm !?
+Dialogue: 0,0:08:06.85,0:08:07.40,Sub,,0,0,0,,Brother Li,
+Dialogue: 0,0:08:07.53,0:08:08.12,Sub,,0,0,0,,hurry up !
+Dialogue: 0,0:08:18.65,0:08:19.16,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:08:19.29,0:08:19.68,Sub,,0,0,0,,quick !
+Dialogue: 0,0:08:31.73,0:08:34.89,Card,,0,0,0,,{\fad(300,300)\pos(1610,474)}Wasteland\NThunder Celestial Realm
+Dialogue: 0,0:08:36.29,0:08:37.04,Sub,,0,0,0,,Brother Xu !
+Dialogue: 0,0:08:47.13,0:08:47.68,Sub,,0,0,0,,Brother Li,
+Dialogue: 0,0:08:47.85,0:08:48.64,Sub,,0,0,0,,protect me !
+Dialogue: 0,0:08:52.73,0:08:54.56,Sub,,0,0,0,,I've never seen Brother Xu look so serious.
+Dialogue: 0,0:08:55.29,0:08:57.09,Sub,,0,0,0,,What exactly was that crimson light ?
+Dialogue: 0,0:08:57.09,0:09:00.05,Card,,0,0,0,,{\fad(300,300)\pos(1611,444)}Wang Lin's Sea of Consciousness
+Dialogue: 0,0:09:17.73,0:09:19.64,Sub,,0,0,0,,The power of this Ji Realm is truly astonishing.
+Dialogue: 0,0:09:20.61,0:09:22.77,Sub,,0,0,0,,If I hadn't once possessed the Ji Realm myself,
+Dialogue: 0,0:09:22.85,0:09:24.77,Sub,,0,0,0,,and known how to counter it with origin energy,
+Dialogue: 0,0:09:25.25,0:09:26.92,Sub,,0,0,0,,then even with my Corporeal Yang's cultivation,
+Dialogue: 0,0:09:27.57,0:09:29.72,Sub,,0,0,0,,my Origin Soul would have been destroyed by it !
+Dialogue: 0,0:09:37.89,0:09:38.88,Sub,,0,0,0,,Celestial spells...
+Dialogue: 0,0:09:39.41,0:09:40.32,Sub,,0,0,0,,Celestial spells !
+Dialogue: 0,0:09:52.13,0:09:53.25,Sub,,0,0,0,,Not enough !
+Dialogue: 0,0:09:53.25,0:09:54.36,Sub,,0,0,0,,It's still not enough !
+Dialogue: 0,0:09:54.69,0:09:57.08,Sub,,0,0,0,,I need more Qi Refiners !
+Dialogue: 0,0:09:57.81,0:10:00.04,Sub,,0,0,0,,Only 4 seals remain !
+Dialogue: 0,0:10:01.05,0:10:02.08,Sub,,0,0,0,,Qing Shui...
+Dialogue: 0,0:10:02.37,0:10:03.96,Sub,,0,0,0,,The day you will die
+Dialogue: 0,0:10:04.61,0:10:05.89,Sub,,0,0,0,,is approaching !
+Dialogue: 0,0:10:16.65,0:10:17.88,Sub,,0,0,0,,I finally sealed it...
+Dialogue: 0,0:10:18.97,0:10:20.56,Sub,,0,0,0,,Who exactly is sealed
+Dialogue: 0,0:10:21.09,0:10:22.12,Sub,,0,0,0,,behind that vortex ?
+Dialogue: 0,0:10:23.09,0:10:24.96,Sub,,0,0,0,,To be able to control such a Ji Realm...
+Dialogue: 0,0:10:27.09,0:10:28.40,Sub,,0,0,0,,Ji Realm cultivators
+Dialogue: 0,0:10:28.41,0:10:29.84,Sub,,0,0,0,,can't breakthrough above Nascent Soul.
+Dialogue: 0,0:10:31.09,0:10:32.52,Sub,,0,0,0,,The only exception
+Dialogue: 0,0:10:32.61,0:10:34.04,Sub,,0,0,0,,was when I met Na Duo.
+Dialogue: 0,0:10:34.85,0:10:37.24,Sub,,0,0,0,,But that was because his Ji Realm was gifted by a friend,
+Dialogue: 0,0:10:37.73,0:10:39.16,Sub,,0,0,0,,not cultivated from scratch.
+Dialogue: 0,0:10:40.13,0:10:40.80,Sub,,0,0,0,,Could it be...
+Dialogue: 0,0:10:41.45,0:10:42.68,Sub,,0,0,0,,that there is a way
+Dialogue: 0,0:10:43.21,0:10:45.29,Sub,,0,0,0,,to continue cultivating with the Ji Realm ?
+Dialogue: 0,0:10:50.17,0:10:50.77,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:10:51.01,0:10:51.96,Sub,,0,0,0,,how are your injuries ?
+Dialogue: 0,0:10:52.45,0:10:53.08,Sub,,0,0,0,,I'm fine.
+Dialogue: 0,0:10:53.93,0:10:55.40,Sub,,0,0,0,,It would be a pity
+Dialogue: 0,0:10:55.61,0:10:56.84,Sub,,0,0,0,,to just destroy it...
+Dialogue: 0,0:10:57.37,0:10:58.92,Sub,,0,0,0,,I'd rather sacrifice some origin energy
+Dialogue: 0,0:10:59.41,0:11:00.48,Sub,,0,0,0,,to keep it.
+Dialogue: 0,0:11:00.73,0:11:01.88,Sub,,0,0,0,,It may become useful.
+Dialogue: 0,0:11:03.41,0:11:04.16,Sub,,0,0,0,,Let's go.
+Dialogue: 0,0:11:04.57,0:11:06.00,Sub,,0,0,0,,We need to find the Collection Pavilion.
+Dialogue: 0,0:11:12.05,0:11:14.73,Sub,,0,0,0,,{\fad(1000,1000)\pos(960,491)}a month and a half later
+Dialogue: 0,0:11:13.89,0:11:17.05,Card,,0,0,0,,{\fad(300,300)\pos(1597,465)}Void\NThunder Celestial Realm
+Dialogue: 0,0:11:16.25,0:11:18.00,Sub,,0,0,0,,There are too many cultivators suddenly gathering...
+Dialogue: 0,0:11:18.61,0:11:19.60,Sub,,0,0,0,,Something is wrong.
+Dialogue: 0,0:11:20.33,0:11:21.60,Sub,,0,0,0,,Their destinations vary...
+Dialogue: 0,0:11:22.17,0:11:24.12,Sub,,0,0,0,,They're going in all 4 directions.
+Dialogue: 0,0:11:25.17,0:11:26.84,Sub,,0,0,0,,What happened exactly ?
+Dialogue: 0,0:11:38.49,0:11:39.40,Sub,,0,0,0,,It's Zhan Konglie !
+Dialogue: 0,0:11:40.05,0:11:40.72,Sub,,0,0,0,,Apparently,
+Dialogue: 0,0:11:41.25,0:11:43.08,Sub,,0,0,0,,he has become a Thunder Celestial Messenger.
+Dialogue: 0,0:11:45.01,0:11:46.04,Sub,,0,0,0,,Zhan Konglie !
+Dialogue: 0,0:11:47.25,0:11:50.68,Sub,,0,0,0,,with Shengong Hu and Tang Yanfeng, they are the 3 Heroes of the Southern Domain.
+Dialogue: 0,0:11:51.21,0:11:52.80,Sub,,0,0,0,,All 3 are prodigies of their generation.
+Dialogue: 0,0:11:53.53,0:11:55.96,Sub,,0,0,0,,They all reached Corporeal Yang at a young age.
+Dialogue: 0,0:11:56.45,0:11:57.88,Sub,,0,0,0,,They have a lot of potential.
+Dialogue: 0,0:12:07.29,0:12:08.08,Sub,,0,0,0,,Stop there !
+Dialogue: 0,0:12:37.69,0:12:38.64,Sub,,0,0,0,,Junior Zhan Konglie,
+Dialogue: 0,0:12:38.93,0:12:39.68,Sub,,0,0,0,,pays respect to Senior.
+Dialogue: 0,0:12:40.49,0:12:41.36,Sub,,0,0,0,,Senior !?
+Dialogue: 0,0:12:41.93,0:12:44.16,Sub,,0,0,0,,But this guy's cultivation is the same as Zhan Konglie's...
+Dialogue: 0,0:12:44.85,0:12:45.84,Sub,,0,0,0,,Corporeal Yang ?
+Dialogue: 0,0:12:46.29,0:12:47.48,Sub,,0,0,0,,So he really is a Senior.
+Dialogue: 0,0:12:47.89,0:12:50.12,Sub,,0,0,0,,I couldn't see him hiding his cultivation before,
+Dialogue: 0,0:12:50.37,0:12:51.80,Sub,,0,0,0,,and it's the same now.
+Dialogue: 0,0:12:52.97,0:12:54.04,Sub,,0,0,0,,Where are you going
+Dialogue: 0,0:12:54.57,0:12:55.48,Sub,,0,0,0,,in such haste ?
+Dialogue: 0,0:12:55.85,0:12:56.60,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:12:57.25,0:12:58.92,Sub,,0,0,0,,4 fragments of the Thunder Celestial Realm suddenly gave off
+Dialogue: 0,0:12:59.13,0:13:00.85,Sub,,0,0,0,,powerful celestial spiritual energy fluctuations.
+Dialogue: 0,0:13:01.45,0:13:02.64,Sub,,0,0,0,,It's all sealed by restrictions
+Dialogue: 0,0:13:02.65,0:13:04.45,Sub,,0,0,0,,but we suspect great treasures will appear.
+Dialogue: 0,0:13:04.89,0:13:06.44,Sub,,0,0,0,,Junior has already agreed with Brother Shengong
+Dialogue: 0,0:13:06.57,0:13:07.52,Sub,,0,0,0,,to join forces.
+Dialogue: 0,0:13:08.17,0:13:08.76,Sub,,0,0,0,,Does Senior
+Dialogue: 0,0:13:08.85,0:13:10.16,Sub,,0,0,0,,have the time
+Dialogue: 0,0:13:10.73,0:13:12.12,Sub,,0,0,0,,to accompany me ?
+Dialogue: 0,0:13:13.05,0:13:14.20,Sub,,0,0,0,,I have other matters.
+Dialogue: 0,0:13:14.85,0:13:16.08,Sub,,0,0,0,,This journey sounds dangerous,
+Dialogue: 0,0:13:16.49,0:13:17.44,Sub,,0,0,0,,be careful.
+Dialogue: 0,0:13:20.73,0:13:21.28,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:13:21.53,0:13:22.36,Sub,,0,0,0,,Junior will remember !
+Dialogue: 0,0:13:23.45,0:13:26.61,Card,,0,0,0,,{\fad(300,300)\pos(1608,465)}Central fragment\NThunder Celestial Realm
+Dialogue: 0,0:13:33.05,0:13:35.00,Sub,,0,0,0,,The Collection Pavilion should be right here.
+Dialogue: 0,0:13:36.13,0:13:37.72,Sub,,0,0,0,,There are indeed restriction fluctuations here
+Dialogue: 0,0:13:37.89,0:13:39.32,Sub,,0,0,0,,that are similar to celestial restrictions.
+Dialogue: 0,0:13:40.33,0:13:41.56,Sub,,0,0,0,,Although they are faint,
+Dialogue: 0,0:13:42.85,0:13:44.24,Sub,,0,0,0,,I can detect something
+Dialogue: 0,0:13:44.81,0:13:45.88,Sub,,0,0,0,,with my Restriction Heart.
+Dialogue: 0,0:14:10.41,0:14:11.04,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:14:11.57,0:14:12.68,Sub,,0,0,0,,I will need some time.
+Dialogue: 0,0:14:29.09,0:14:29.80,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:14:30.33,0:14:32.32,Sub,,0,0,0,,breaking this restriction completely
+Dialogue: 0,0:14:32.85,0:14:34.08,Sub,,0,0,0,,will likely take months.
+Dialogue: 0,0:14:34.77,0:14:35.80,Sub,,0,0,0,,With your restrictions
+Dialogue: 0,0:14:36.49,0:14:37.52,Sub,,0,0,0,,and my speed,
+Dialogue: 0,0:14:38.05,0:14:39.20,Sub,,0,0,0,,sending me inside
+Dialogue: 0,0:14:39.57,0:14:40.48,Sub,,0,0,0,,should be feasible.
+Dialogue: 0,0:14:41.17,0:14:42.16,Sub,,0,0,0,,Good idea !
+Dialogue: 0,0:14:42.69,0:14:43.61,Sub,,0,0,0,,It's worth a try.
+Dialogue: 0,0:14:46.25,0:14:46.88,Sub,,0,0,0,,Brother Li,
+Dialogue: 0,0:14:47.49,0:14:48.24,Sub,,0,0,0,,once I'm inside,
+Dialogue: 0,0:14:48.41,0:14:49.44,Sub,,0,0,0,,find a place to hide.
+Dialogue: 0,0:14:49.97,0:14:51.33,Sub,,0,0,0,,After I obtain the celestial spells,
+Dialogue: 0,0:14:51.49,0:14:52.48,Sub,,0,0,0,,we will leave together.
+Dialogue: 0,0:15:00.69,0:15:02.36,Sub,,0,0,0,,Restriction Heart, burst !
+Dialogue: 0,0:15:12.05,0:15:15.25,Card,,0,0,0,,{\fad(300,300)\pos(1653,462)}Collection Pavilion\NThunder Celestial Realm
+Dialogue: 0,0:15:19.41,0:15:21.89,Card,,0,0,0,,{\fad(300,000)\pos(1579,517)}Forbidden ground guardian\NYao Family cultivator\NCorporeal Yang
+Dialogue: 0,0:15:22.89,0:15:24.88,Sub,,0,0,0,,Those not of the four great families
+Dialogue: 0,0:15:25.13,0:15:26.68,Sub,,0,0,0,,who trespass into this forbidden ground
+Dialogue: 0,0:15:26.69,0:15:27.44,Sub,,0,0,0,,must die !
+Dialogue: 0,0:15:32.33,0:15:33.92,Sub,,0,0,0,,This is the Thunder Celestial Realm,
+Dialogue: 0,0:15:34.41,0:15:36.32,Sub,,0,0,0,,the Collection Pavilion is a relic of the past.
+Dialogue: 0,0:15:37.37,0:15:39.48,Sub,,0,0,0,,Why can the four great families use it freely
+Dialogue: 0,0:15:39.97,0:15:40.92,Sub,,0,0,0,,but not me ?
+Dialogue: 0,0:15:41.21,0:15:42.40,Sub,,0,0,0,,Because
+Dialogue: 0,0:15:42.85,0:15:44.24,Sub,,0,0,0,,you're not qualified.
+Dialogue: 0,0:16:24.01,0:16:25.69,Sub,,0,0,0,,An Origin Soul that devours thunder !?
+Dialogue: 0,0:16:54.33,0:16:55.72,Sub,,0,0,0,,Do you intend to keep watching !?
+Dialogue: 0,0:16:55.73,0:16:57.13,Card,,0,0,0,,{\pos(318,504)\fad(300,000)}Forbidden ground guardian\NChen Family cultivator\NCorporeal Yang
+Dialogue: 0,0:16:55.73,0:16:57.13,Card,,0,0,0,,{\pos(617,367)\fad(300,000)}Forbidden ground guardian\NLu Family cultivator\NCorporeal Yang
+Dialogue: 0,0:16:55.73,0:16:57.13,Card,,0,0,0,,{\pos(1597,445)\fad(300,000)}Forbidden ground guardian\NSong Family cultivator\NCorporeal Yang
+Dialogue: 0,0:16:57.37,0:16:58.32,Sub,,0,0,0,,Let me pass,
+Dialogue: 0,0:16:58.97,0:17:00.00,Sub,,0,0,0,,and we can avoid this fight.
+Dialogue: 0,0:17:01.09,0:17:02.52,Sub,,0,0,0,,Otherwise, even if I lose,
+Dialogue: 0,0:17:02.89,0:17:05.04,Sub,,0,0,0,,half of you will die.
+Dialogue: 0,0:17:06.77,0:17:07.60,Sub,,0,0,0,,Outsider,
+Dialogue: 0,0:17:07.97,0:17:09.32,Sub,,0,0,0,,you're not qualified to enter !
+Dialogue: 0,0:17:28.17,0:17:30.88,Sub,,0,0,0,,Then don't blame me, Xu Mu, for being rude.
+Dialogue: 0,0:17:54.17,0:17:55.36,Sub,,0,0,0,,Spatial Bending !?
+Dialogue: 0,0:17:56.53,0:17:57.16,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:18:35.69,0:18:36.88,Sub,,0,0,0,,What is this !?
+Dialogue: 0,0:19:06.29,0:19:07.04,Sub,,0,0,0,,I...
+Dialogue: 0,0:19:07.21,0:19:09.16,Sub,,0,0,0,,want to enter the Collection Pavilion.
+Dialogue: 0,0:19:51.25,0:19:53.20,Sub,,0,0,0,,I want to enter the Collection Pavilion.
+Dialogue: 0,0:19:55.89,0:19:56.96,Sub,,0,0,0,,Am I
+Dialogue: 0,0:19:57.77,0:19:59.76,Sub,,0,0,0,,qualified enough now ?
+

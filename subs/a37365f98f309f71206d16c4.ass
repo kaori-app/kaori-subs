@@ -1,0 +1,463 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 150
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100.0,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Opening2,Lucida Sans,38,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,90,0,0,1,0.5,2,2,10,10,5,1
+Style: Grave,Lucida Sans,80,&H00ABABAB,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+Style: city,Lucida Sans,150,&H006ADCFB,&H000000FF,&H001D4969,&H001D4969,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Map,Lucida Sans,80,&H003C6F9B,&HFF000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,95,0,0,1,2,1,2,10,10,3,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.81,0:00:16.81,Opening2,,0,0,0,,{\fad(1000,1000)}The rules keep changing.
+Dialogue: 0,0:00:20.65,0:00:25.65,Opening2,,0,0,0,,{\fad(1000,1000)}I've been rehearsing every possible outcome.
+Dialogue: 0,0:00:29.81,0:00:36.09,Opening2,,0,0,0,,{\fad(1000,1000)}Once this thought arises, there is no more room for right or wrong.
+Dialogue: 0,0:00:39.25,0:00:44.73,Opening2,,0,0,0,,{\fad(1000,1000)}I am resolved to sever this flood
+Dialogue: 0,0:00:46.85,0:00:51.09,Opening2,,0,0,0,,{\fad(1000,1000)}so that my soul can break free from mediocrity,
+Dialogue: 0,0:00:51.33,0:00:55.45,Opening2,,0,0,0,,{\fad(1000,1000)}from loneliness and distinction.
+Dialogue: 0,0:00:55.93,0:01:00.41,Opening2,,0,0,0,,{\fad(1000,800)}One more step and you'll fall into madness.
+Dialogue: 0,0:01:00.61,0:01:05.41,Opening2,,0,0,0,,{\fad(1000,1000)}Don't fall down.
+Dialogue: 0,0:01:07.05,0:01:08.61,Opening2,,0,0,0,,{\fad(1000,150)}I look towards the top.
+Dialogue: 0,0:01:08.69,0:01:11.25,Opening2,,0,0,0,,{\fad(300,500)}Chase !
+Dialogue: 0,0:01:11.45,0:01:14.45,Opening2,,0,0,0,,{\fad(600,600)}Refined to perfection.
+Dialogue: 0,0:01:16.01,0:01:20.37,Opening2,,0,0,0,,{\fad(600,600)}Never retreat, no matter the danger.
+Dialogue: 0,0:01:20.49,0:01:23.41,Opening2,,0,0,0,,{\fad(300,300)}I dare to defy the heavens !
+Dialogue: 0,0:01:23.89,0:01:27.25,Opening2,,0,0,0,,{\fad(600,600)}Always overcome the obstacles,
+Dialogue: 0,0:01:27.44,0:01:29.61,Opening2,,0,0,0,,{\fad(300,300)}ignite the seas with blood,
+Dialogue: 0,0:01:29.77,0:01:34.05,Opening2,,0,0,0,,{\fad(600,600)}bloom through trials and tribulations.
+Dialogue: 0,0:01:34.21,0:01:38.69,Opening2,,0,0,0,,{\fad(600,600)}Even the sharpest thorns
+Dialogue: 0,0:01:38.81,0:01:43.25,Opening2,,0,0,0,,{\fad(600,1000)}will be reduced into ashes.
+Dialogue: 0,0:01:43.29,0:01:47.57,Opening2,,0,0,0,,{\fad(800,800)}What is there to fear ?
+Dialogue: 0,0:01:52.57,0:01:56.73,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:05.17,0:02:06.73,Sub,,0,0,0,,All this guy has done is scheme
+Dialogue: 0,0:02:06.81,0:02:07.72,Sub,,0,0,0,,to lure me into this trap.
+Dialogue: 0,0:02:08.57,0:02:09.52,Sub,,0,0,0,,He's way too vicious.
+Dialogue: 0,0:02:10.93,0:02:12.84,Sub,,0,0,0,,I'm just here for the 18 Plum Blossoms Restriction
+Dialogue: 0,0:02:13.73,0:02:15.32,Sub,,0,0,0,,but this mountain's restrictions are strange.
+Dialogue: 0,0:02:16.17,0:02:17.13,Sub,,0,0,0,,If he makes a move,
+Dialogue: 0,0:02:17.17,0:02:18.00,Sub,,0,0,0,,the outcome isn't certain.
+Dialogue: 0,0:02:19.53,0:02:20.24,Sub,,0,0,0,,I can't wait any longer.
+Dialogue: 0,0:02:30.37,0:02:31.28,Sub,,0,0,0,,From the very beginning,
+Dialogue: 0,0:02:32.05,0:02:33.48,Sub,,0,0,0,,you've been scheming against me.
+Dialogue: 0,0:02:33.49,0:02:33.96,Sub,,0,0,0,,Brother Xu...
+Dialogue: 0,0:02:35.29,0:02:36.60,Sub,,0,0,0,,Am I right or not ?
+Dialogue: 0,0:02:39.61,0:02:40.93,Sub,,0,0,0,,I wish to borrow that spell of yours
+Dialogue: 0,0:02:40.93,0:02:42.60,Sub,,0,0,0,,that can freeze everything !
+Dialogue: 0,0:02:44.37,0:02:45.24,Sub,,0,0,0,,The Stop Spell ?
+Dialogue: 0,0:02:48.61,0:02:49.04,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:02:56.33,0:02:57.36,Sub,,0,0,0,,For my whole life,
+Dialogue: 0,0:02:58.21,0:03:00.21,Sub,,0,0,0,,I've always disliked those that scheme against me.
+Dialogue: 0,0:03:06.57,0:03:07.20,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:03:08.17,0:03:10.29,Sub,,0,0,0,,as long as you are willing to help me with the Stop Spell,
+Dialogue: 0,0:03:10.45,0:03:12.61,Sub,,0,0,0,,the slave imprint that bound my Li Family for tens of thousands of years
+Dialogue: 0,0:03:12.97,0:03:13.88,Sub,,0,0,0,,can be undone.
+Dialogue: 0,0:03:14.49,0:03:15.60,Sub,,0,0,0,,The affairs of your Li Family
+Dialogue: 0,0:03:15.97,0:03:17.08,Sub,,0,0,0,,have nothing to do with me !
+Dialogue: 0,0:03:19.49,0:03:20.60,Sub,,0,0,0,,Annihilation Restriction,
+Dialogue: 0,0:03:21.29,0:03:22.04,Sub,,0,0,0,,activate !
+Dialogue: 0,0:03:32.41,0:03:33.76,Sub,,0,0,0,,So this is the Annihilation Restriction ?
+Dialogue: 0,0:03:34.85,0:03:36.57,Sub,,0,0,0,,It really resonates with this mountain...
+Dialogue: 0,0:03:44.77,0:03:45.60,Sub,,0,0,0,,No !
+Dialogue: 0,0:03:48.85,0:03:49.64,Sub,,0,0,0,,Don't forget that
+Dialogue: 0,0:03:50.13,0:03:51.12,Sub,,0,0,0,,you still have some family.
+Dialogue: 0,0:03:51.37,0:03:52.72,Sub,,0,0,0,,This restriction is connected to the entire mountain.
+Dialogue: 0,0:03:51.93,0:03:52.72,Third,,0,0,0,,If you dare to touch me,
+Dialogue: 0,0:03:52.81,0:03:55.05,Third,,0,0,0,,they won't survive either !
+Dialogue: 0,0:03:53.53,0:03:55.04,Sub,,0,0,0,,It has the aura of the second step.
+Dialogue: 0,0:03:57.61,0:03:59.33,Sub,,0,0,0,,If it was only for the 18 Plum Blossoms Restriction,
+Dialogue: 0,0:03:59.45,0:04:00.45,Sub,,0,0,0,,it wouldn't be worth the risk.
+Dialogue: 0,0:04:00.45,0:04:01.72,Sub,,0,0,0,,You talk too much...
+Dialogue: 0,0:04:03.57,0:04:04.77,Sub,,0,0,0,,Once we reach the summit,
+Dialogue: 0,0:04:04.81,0:04:06.65,Sub,,0,0,0,,I will kill you and offer your blood as sacrifice.
+Dialogue: 0,0:04:10.17,0:04:10.73,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:04:11.37,0:04:12.40,Sub,,0,0,0,,I shouldn't have let you see
+Dialogue: 0,0:04:12.93,0:04:14.00,Sub,,0,0,0,,this dirty business.
+Dialogue: 0,0:04:17.97,0:04:19.12,Sub,,0,0,0,,I have never meant you any harm.
+Dialogue: 0,0:04:20.05,0:04:22.05,Sub,,0,0,0,,I just hoped you would use your spell to help me.
+Dialogue: 0,0:04:23.89,0:04:24.40,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:04:25.01,0:04:26.40,Sub,,0,0,0,,I have already withdrawn the restriction
+Dialogue: 0,0:04:26.57,0:04:27.72,Sub,,0,0,0,,so please hear me out.
+Dialogue: 0,0:04:29.13,0:04:29.88,Sub,,0,0,0,,My Li Family
+Dialogue: 0,0:04:30.73,0:04:32.36,Sub,,0,0,0,,was renowned in ancient times for its restrictions.
+Dialogue: 0,0:04:35.65,0:04:36.48,Sub,,0,0,0,,30 000 years ago,
+Dialogue: 0,0:04:37.37,0:04:39.56,Sub,,0,0,0,,our Ancestor was branded with a Celestial slave imprint here
+Dialogue: 0,0:04:40.61,0:04:42.57,Sub,,0,0,0,,and since then our family has withered.
+Dialogue: 0,0:04:43.33,0:04:44.64,Sub,,0,0,0,,Generation after generation,
+Dialogue: 0,0:04:44.81,0:04:46.16,Sub,,0,0,0,,no matter how brilliant our talent,
+Dialogue: 0,0:04:46.57,0:04:47.76,Sub,,0,0,0,,cultivating up to Ascendant
+Dialogue: 0,0:04:48.13,0:04:48.96,Sub,,0,0,0,,was the maximum.
+Dialogue: 0,0:04:50.85,0:04:53.05,Sub,,0,0,0,,Our lifespan is barely 30% of those at the same level.
+Dialogue: 0,0:04:53.49,0:04:54.36,Sub,,0,0,0,,The bloodline
+Dialogue: 0,0:04:54.65,0:04:55.92,Sub,,0,0,0,,is slowly fading away.
+Dialogue: 0,0:04:58.17,0:04:59.00,Sub,,0,0,0,,To sever the imprint
+Dialogue: 0,0:05:00.37,0:05:02.76,Sub,,0,0,0,,countless members of my Li Family willingly offered themselves as sacrifices
+Dialogue: 0,0:05:04.57,0:05:06.04,Sub,,0,0,0,,Their flesh, blood, and souls
+Dialogue: 0,0:05:07.29,0:05:09.85,Sub,,0,0,0,,were used to forge this sword that can break the imprint.
+Dialogue: 0,0:05:11.01,0:05:12.12,Sub,,0,0,0,,As you already know,
+Dialogue: 0,0:05:12.81,0:05:13.96,Sub,,0,0,0,,because of the Ge Family,
+Dialogue: 0,0:05:14.61,0:05:16.08,Sub,,0,0,0,,the whole plan fell apart !
+Dialogue: 0,0:05:17.65,0:05:18.68,Sub,,0,0,0,,Now the Li Family
+Dialogue: 0,0:05:20.21,0:05:21.16,Sub,,0,0,0,,has only me,
+Dialogue: 0,0:05:21.57,0:05:23.56,Sub,,0,0,0,,my younger sister, and my elderly mother.
+Dialogue: 0,0:05:24.85,0:05:27.52,Sub,,0,0,0,,I don't have enough lifespan to wait for the next opening of the Celestial Realm.
+Dialogue: 0,0:05:28.61,0:05:29.72,Sub,,0,0,0,,If I fail this time,
+Dialogue: 0,0:05:30.77,0:05:32.04,Sub,,0,0,0,,the Li bloodline
+Dialogue: 0,0:05:32.93,0:05:33.64,Sub,,0,0,0,,will truly
+Dialogue: 0,0:05:35.05,0:05:35.76,Sub,,0,0,0,,be gone.
+Dialogue: 0,0:05:36.77,0:05:38.48,Sub,,0,0,0,,Risking everything to protect his family
+Dialogue: 0,0:05:39.77,0:05:40.96,Sub,,0,0,0,,doesn't seem like a lie.
+Dialogue: 0,0:05:42.45,0:05:43.52,Sub,,0,0,0,,You deceived me first,
+Dialogue: 0,0:05:44.61,0:05:46.08,Sub,,0,0,0,,how can I trust you now ?
+Dialogue: 0,0:05:49.13,0:05:50.16,Sub,,0,0,0,,"To be a gentleman,
+Dialogue: 0,0:05:50.37,0:05:51.32,Sub,,0,0,0,,honesty is key
+Dialogue: 0,0:05:51.97,0:05:53.12,Sub,,0,0,0,,while deception is a disgrace."
+Dialogue: 0,0:05:54.41,0:05:55.76,Sub,,0,0,0,,This is the motto of the Li Family.
+Dialogue: 0,0:05:57.21,0:05:57.88,Sub,,0,0,0,,But I...
+Dialogue: 0,0:05:59.57,0:06:00.84,Sub,,0,0,0,,I really can't take that gamble...
+Dialogue: 0,0:06:02.57,0:06:04.40,Sub,,0,0,0,,If Brother Xu can use his Stop Spell to help me,
+Dialogue: 0,0:06:04.57,0:06:05.68,Sub,,0,0,0,,I'm 90% sure
+Dialogue: 0,0:06:06.21,0:06:07.44,Sub,,0,0,0,,I can break the imprint.
+Dialogue: 0,0:06:09.37,0:06:10.40,Sub,,0,0,0,,In this jade slip,
+Dialogue: 0,0:06:11.25,0:06:13.58,Sub,,0,0,0,,you will find the first 13 restrictions of the 18 Plum Blossoms Restriction.
+Dialogue: 0,0:06:13.81,0:06:14.60,Sub,,0,0,0,,I offer them to you
+Dialogue: 0,0:06:14.61,0:06:15.48,Sub,,0,0,0,,as an apology
+Dialogue: 0,0:06:16.45,0:06:17.65,Sub,,0,0,0,,and as a sign of sincerity.
+Dialogue: 0,0:06:29.21,0:06:31.25,Sub,,0,0,0,,It really is the 18 Plum Blossoms Restriction...
+Dialogue: 0,0:06:32.33,0:06:33.48,Sub,,0,0,0,,I came for this restriction
+Dialogue: 0,0:06:34.25,0:06:36.44,Sub,,0,0,0,,never expecting to obtain it like this.
+Dialogue: 0,0:06:38.17,0:06:39.32,Sub,,0,0,0,,Although he's a schemer,
+Dialogue: 0,0:06:40.17,0:06:41.52,Sub,,0,0,0,,his heart is genuine.
+Dialogue: 0,0:06:43.97,0:06:45.04,Sub,,0,0,0,,All you need is the Stop Spell ?
+Dialogue: 0,0:06:46.25,0:06:46.80,Sub,,0,0,0,,Exactly !
+Dialogue: 0,0:06:47.41,0:06:48.36,Sub,,0,0,0,,The source of the imprint
+Dialogue: 0,0:06:48.77,0:06:50.85,Sub,,0,0,0,,is inside the Celestial statue at the summit.
+Dialogue: 0,0:06:51.41,0:06:53.04,Sub,,0,0,0,,Only by shattering the statue with this sword
+Dialogue: 0,0:06:53.37,0:06:54.24,Sub,,0,0,0,,can the imprint be broken.
+Dialogue: 0,0:06:55.65,0:06:56.32,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:06:56.77,0:06:57.93,Sub,,0,0,0,,are you willing to help me ?
+Dialogue: 0,0:06:58.13,0:06:58.68,Sub,,0,0,0,,Lead the way.
+Dialogue: 0,0:07:00.01,0:07:00.48,Sub,,0,0,0,,Thank you !
+Dialogue: 0,0:07:01.73,0:07:04.20,Sub,,0,0,0,,The last 5 of the 18 Plum Blossoms Restriction must never be passed on.
+Dialogue: 0,0:07:04.85,0:07:05.92,Sub,,0,0,0,,But once this matter is settled,
+Dialogue: 0,0:07:06.17,0:07:07.24,Sub,,0,0,0,,I am willing to break ancestral rule
+Dialogue: 0,0:07:07.53,0:07:09.20,Sub,,0,0,0,,and give you the remaining 5 as well.
+Dialogue: 0,0:07:10.29,0:07:10.84,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:07:11.49,0:07:12.20,Sub,,0,0,0,,come with me.
+Dialogue: 0,0:07:42.45,0:07:43.20,Sub,,0,0,0,,Earlier,
+Dialogue: 0,0:07:44.05,0:07:46.92,Sub,,0,0,0,,you used your Peak Ascendant cultivation to stir the entire mountain's energy
+Dialogue: 0,0:07:47.69,0:07:49.49,Sub,,0,0,0,,while having the aura of the second step.
+Dialogue: 0,0:07:50.01,0:07:51.04,Sub,,0,0,0,,I didn't understand at first
+Dialogue: 0,0:07:51.65,0:07:52.48,Sub,,0,0,0,,but now I see
+Dialogue: 0,0:07:53.77,0:07:55.93,Sub,,0,0,0,,that your restrictions share the same origin as this mountain.
+Dialogue: 0,0:07:56.49,0:07:57.20,Sub,,0,0,0,,That being the case,
+Dialogue: 0,0:07:58.21,0:08:00.13,Sub,,0,0,0,,it makes sense for you to control it like this.
+Dialogue: 0,0:08:02.65,0:08:03.70,Sub,,0,0,0,,Brother Xu is very perceptive.
+Dialogue: 0,0:08:04.29,0:08:05.00,Sub,,0,0,0,,This mountain
+Dialogue: 0,0:08:05.01,0:08:06.60,Sub,,0,0,0,,was created by the Annihilation Restriction,
+Dialogue: 0,0:08:07.09,0:08:08.64,Sub,,0,0,0,,one of the four great ancient restrictions
+Dialogue: 0,0:08:09.25,0:08:11.17,Sub,,0,0,0,,that embodies the essence of illusory and corporeal...
+Dialogue: 0,0:08:11.57,0:08:12.89,Sub,,0,0,0,,Unfortunately, it's been long lost.
+Dialogue: 0,0:08:13.45,0:08:15.00,Sub,,0,0,0,,Only my Li Family has some of its inheritance.
+Dialogue: 0,0:08:20.25,0:08:20.96,Sub,,0,0,0,,This restriction
+Dialogue: 0,0:08:22.69,0:08:25.19,Sub,,0,0,0,,has transcended the grades of Heaven, Earth, Mysterious, and Underworld.
+Dialogue: 0,0:08:26.21,0:08:26.72,Sub,,0,0,0,,Precisely,
+Dialogue: 0,0:08:27.81,0:08:29.49,Sub,,0,0,0,,people think there are only 4 grades of restrictions
+Dialogue: 0,0:08:29.77,0:08:30.97,Sub,,0,0,0,,but they don't know
+Dialogue: 0,0:08:31.37,0:08:32.28,Sub,,0,0,0,,that there is a level above
+Dialogue: 0,0:08:32.85,0:08:33.96,Sub,,0,0,0,,called the Void grade.
+Dialogue: 0,0:08:35.17,0:08:36.54,Sub,,0,0,0,,The Void grade is divided into 4,
+Dialogue: 0,0:08:36.85,0:08:39.69,Sub,,0,0,0,,they are the 4 great ancient restrictions that stand above all else.
+Dialogue: 0,0:08:43.17,0:08:44.49,Sub,,0,0,0,,After grasping their true essence,
+Dialogue: 0,0:08:44.57,0:08:46.52,Sub,,0,0,0,,all restrictions become like an extension of your will.
+Dialogue: 0,0:08:47.29,0:08:48.73,Sub,,0,0,0,,No matter where, no matter the size,
+Dialogue: 0,0:08:48.77,0:08:50.05,Sub,,0,0,0,,they all follow my heart.
+Dialogue: 0,0:08:57.25,0:08:57.96,Sub,,0,0,0,,Finally...
+Dialogue: 0,0:08:59.81,0:09:00.88,Sub,,0,0,0,,Is it really the end ?
+Dialogue: 0,0:09:06.77,0:09:07.64,Sub,,0,0,0,,Li Yuan...
+Dialogue: 0,0:09:08.85,0:09:09.40,Sub,,0,0,0,,Brother Li !
+Dialogue: 0,0:09:09.77,0:09:10.92,Sub,,0,0,0,,Your mission
+Dialogue: 0,0:09:11.73,0:09:13.36,Sub,,0,0,0,,ends here.
+Dialogue: 0,0:09:18.97,0:09:19.44,Sub,,0,0,0,,It's my...
+Dialogue: 0,0:09:19.65,0:09:22.77,Card,,0,0,0,,{\fad(300,300)\pos(251,482)}Li Yuan's\NSea of Consciousness
+Dialogue: 0,0:09:20.77,0:09:21.72,Sub,,0,0,0,,Sea of Consciousness ?
+Dialogue: 0,0:09:26.37,0:09:27.18,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:09:32.57,0:09:34.24,Sub,,0,0,0,,Don't you know who I am ?
+Dialogue: 0,0:09:36.01,0:09:37.40,Sub,,0,0,0,,The imprint on your Li Family
+Dialogue: 0,0:09:38.37,0:09:40.48,Sub,,0,0,0,,was my doing.
+Dialogue: 0,0:09:51.89,0:09:53.77,Sub,,0,0,0,,How did you enter my Sea of Consciousness ?
+Dialogue: 0,0:09:57.53,0:09:59.40,Sub,,0,0,0,,I have always been here.
+Dialogue: 0,0:10:00.81,0:10:02.96,Sub,,0,0,0,,From the moment the imprint was planted,
+Dialogue: 0,0:10:03.81,0:10:06.44,Sub,,0,0,0,,I have been within your bloodline.
+Dialogue: 0,0:10:08.77,0:10:10.72,Sub,,0,0,0,,Whenever someone breaks through to Ascendant,
+Dialogue: 0,0:10:11.21,0:10:14.09,Card,,0,0,0,,{\fad(300,000)\pos(287,451)}Celestial Slave Soul
+Dialogue: 0,0:10:11.85,0:10:13.69,Sub,,0,0,0,,I can awaken.
+Dialogue: 0,0:10:16.05,0:10:17.04,Sub,,0,0,0,,Ascendant ?
+Dialogue: 0,0:10:18.97,0:10:20.16,Sub,,0,0,0,,Since the imprint was placed,
+Dialogue: 0,0:10:20.65,0:10:22.26,Sub,,0,0,0,,among my family's generations, the only Ascendants
+Dialogue: 0,0:10:22.29,0:10:24.12,Sub,,0,0,0,,are Ancestor Li Jinglan and I...
+Dialogue: 0,0:10:25.01,0:10:25.68,Sub,,0,0,0,,Could it be...
+Dialogue: 0,0:10:26.37,0:10:27.40,Sub,,0,0,0,,You're smart.
+Dialogue: 0,0:10:29.41,0:10:32.60,Sub,,0,0,0,,Li Jinglan died without ever knowing I had possessed him.
+Dialogue: 0,0:10:34.13,0:10:34.73,Sub,,0,0,0,,You
+Dialogue: 0,0:10:35.45,0:10:37.04,Sub,,0,0,0,,are somewhat stronger.
+Dialogue: 0,0:10:38.61,0:10:39.52,Sub,,0,0,0,,Back then...
+Dialogue: 0,0:10:40.01,0:10:40.84,Sub,,0,0,0,,it was you !
+Dialogue: 0,0:10:43.17,0:10:45.57,Sub,,0,0,0,,{\fad(300,000)\pos(1695,409)}10 000 years ago
+Dialogue: 0,0:10:45.85,0:10:48.73,Card,,0,0,0,,{\pos(284,528)\fad(300,300)}Li Jinglan\NLi Family Ancestor\NEarly stage Ascendant
+Dialogue: 0,0:10:46.17,0:10:47.00,Sub,,0,0,0,,Today,
+Dialogue: 0,0:10:47.57,0:10:48.68,Sub,,0,0,0,,with this sword,
+Dialogue: 0,0:10:49.49,0:10:51.64,Sub,,0,0,0,,I will sever the curse that has plagued my family for generations !
+Dialogue: 0,0:11:14.05,0:11:16.85,Card,,0,0,0,,{\fad(300,000)\pos(1660,507)}Ge Yunfeng\NGe Family Ancestor\NEarly stage Ascendant
+Dialogue: 0,0:11:13.89,0:11:15.60,Sub,,0,0,0,,Ge Yunfeng pays respects to Senior.
+Dialogue: 0,0:11:17.41,0:11:18.21,Sub,,0,0,0,,Is the sacrifice
+Dialogue: 0,0:11:18.61,0:11:19.40,Sub,,0,0,0,,ready ?
+Dialogue: 0,0:11:23.45,0:11:25.00,Sub,,0,0,0,,The pure-blooded direct descendant is ready.
+Dialogue: 0,0:11:25.49,0:11:27.69,Sub,,0,0,0,,We of the Ge Family are descendants of the Celestial Lord.
+Dialogue: 0,0:11:28.29,0:11:29.56,Sub,,0,0,0,,The Celestial Lord's revival
+Dialogue: 0,0:11:29.93,0:11:30.80,Sub,,0,0,0,,is our duty.
+Dialogue: 0,0:11:34.41,0:11:35.44,Sub,,0,0,0,,Everything
+Dialogue: 0,0:11:36.17,0:11:37.08,Sub,,0,0,0,,is ready !
+Dialogue: 0,0:11:40.45,0:11:41.72,Sub,,0,0,0,,My Li Family's sword
+Dialogue: 0,0:11:42.17,0:11:43.88,Sub,,0,0,0,,was forged to sever the imprint !
+Dialogue: 0,0:11:45.49,0:11:46.52,Sub,,0,0,0,,Sever the imprint ?
+Dialogue: 0,0:11:48.13,0:11:51.24,Sub,,0,0,0,,From the moment your Li Ancestor brought back that imprint,
+Dialogue: 0,0:11:51.89,0:11:54.44,Sub,,0,0,0,,he was already my puppet.
+Dialogue: 0,0:11:55.57,0:11:56.36,Sub,,0,0,0,,That sword
+Dialogue: 0,0:11:57.05,0:11:58.94,Sub,,0,0,0,,was refined from the very beginning
+Dialogue: 0,0:11:59.25,0:12:02.24,Sub,,0,0,0,,to nourish a Celestial Soul.
+Dialogue: 0,0:12:03.37,0:12:04.16,Sub,,0,0,0,,You,
+Dialogue: 0,0:12:04.49,0:12:05.44,Sub,,0,0,0,,Li Jinglan,
+Dialogue: 0,0:12:05.85,0:12:07.44,Sub,,0,0,0,,and all of the Li Family
+Dialogue: 0,0:12:08.21,0:12:10.00,Sub,,0,0,0,,are my pawns.
+Dialogue: 0,0:12:11.29,0:12:12.76,Sub,,0,0,0,,Every step you took
+Dialogue: 0,0:12:13.41,0:12:15.44,Sub,,0,0,0,,was a path I paved for you.
+Dialogue: 0,0:12:16.49,0:12:19.52,Sub,,0,0,0,,It was all to bring me back to this place
+Dialogue: 0,0:12:20.05,0:12:22.12,Sub,,0,0,0,,and fulfill my wish.
+Dialogue: 0,0:12:23.97,0:12:24.92,Sub,,0,0,0,,Unfortunately,
+Dialogue: 0,0:12:25.77,0:12:27.68,Sub,,0,0,0,,I was only one step short back then.
+Dialogue: 0,0:12:29.33,0:12:30.56,Sub,,0,0,0,,But this time,
+Dialogue: 0,0:12:31.29,0:12:32.68,Sub,,0,0,0,,with that Xu Mu here,
+Dialogue: 0,0:12:33.49,0:12:35.04,Sub,,0,0,0,,I will not fail again !
+Dialogue: 0,0:12:37.57,0:12:39.00,Sub,,0,0,0,,So from the very beginning,
+Dialogue: 0,0:12:39.81,0:12:41.28,Sub,,0,0,0,,it was all a lie ?
+Dialogue: 0,0:12:46.17,0:12:47.48,Sub,,0,0,0,, I have cultivated all my life...
+Dialogue: 0,0:12:48.21,0:12:50.13,Sub,,0,0,0,,I didn't dare to slack off for a single day...
+Dialogue: 0,0:12:50.93,0:12:52.28,Sub,,0,0,0,,What was even the point
+Dialogue: 0,0:12:53.17,0:12:53.84,Sub,,0,0,0,,of everything
+Dialogue: 0,0:12:55.41,0:12:56.73,Sub,,0,0,0,,I ever did ?
+Dialogue: 0,0:12:58.09,0:12:58.68,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:12:59.21,0:12:59.68,Sub,,0,0,0,,forgive me.
+Dialogue: 0,0:12:59.89,0:13:00.48,Sub,,0,0,0,,Brother Li !
+Dialogue: 0,0:13:01.41,0:13:02.69,Sub,,0,0,0,,I've dragged you into this...
+Dialogue: 0,0:13:03.29,0:13:04.68,Sub,,0,0,0,,I fear that I, Li Yuan,
+Dialogue: 0,0:13:06.17,0:13:08.12,Sub,,0,0,0,,will never get a chance to repay you.
+Dialogue: 0,0:13:13.09,0:13:13.52,Sub,,0,0,0,,Brother Li...
+Dialogue: 0,0:13:23.21,0:13:23.84,Sub,,0,0,0,,It's nothing,
+Dialogue: 0,0:13:24.81,0:13:26.00,Sub,,0,0,0,,just the imprint's backlash.
+Dialogue: 0,0:13:27.09,0:13:27.76,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:13:28.49,0:13:29.28,Sub,,0,0,0,,let's go to the summit.
+Dialogue: 0,0:13:39.29,0:13:40.36,Sub,,0,0,0,,Just now,
+Dialogue: 0,0:13:41.61,0:13:43.61,Sub,,0,0,0,,it seemed like he had two auras.
+Dialogue: 0,0:13:48.01,0:13:49.12,Sub,,0,0,0,,But nothing is unusual...
+Dialogue: 0,0:13:51.09,0:13:52.08,Sub,,0,0,0,,Was it an illusion ?
+Dialogue: 0,0:13:53.17,0:13:53.64,Sub,,0,0,0,,Master,
+Dialogue: 0,0:13:54.61,0:13:55.56,Sub,,0,0,0,,something is not right.
+Dialogue: 0,0:13:56.65,0:13:57.21,Sub,,0,0,0,,Speak.
+Dialogue: 0,0:13:58.49,0:14:00.20,Sub,,0,0,0,,Earlier I felt on Li Yuan
+Dialogue: 0,0:14:00.89,0:14:03.96,Sub,,0,0,0,,a familiar feeling that made my scalp tingle.
+Dialogue: 0,0:14:21.93,0:14:22.40,Sub,,0,0,0,,This is...
+Dialogue: 0,0:14:23.69,0:14:25.48,Sub,,0,0,0,,the fall of the Thunder Celestial Realm !?
+Dialogue: 0,0:14:32.73,0:14:33.36,Sub,,0,0,0,,My sword,
+Dialogue: 0,0:14:33.97,0:14:34.59,Sub,,0,0,0,,appear !
+Dialogue: 0,0:14:34.41,0:14:36.53,Card,,0,0,0,,{\pos(255,465)\fad(300,300)}Gu Ziyuan\NCelestial General
+Dialogue: 0,0:14:37.73,0:14:38.36,Sub,,0,0,0,,It's him !
+Dialogue: 0,0:14:45.17,0:14:46.36,Sub,,0,0,0,,Can the might of a sword
+Dialogue: 0,0:14:47.45,0:14:48.52,Sub,,0,0,0,,be this strong ?
+Dialogue: 0,0:15:34.77,0:15:35.56,Sub,,0,0,0,,I lost
+Dialogue: 0,0:15:37.01,0:15:37.64,Sub,,0,0,0,,but my soul
+Dialogue: 0,0:15:39.25,0:15:39.96,Sub,,0,0,0,,won't die.
+Dialogue: 0,0:15:41.17,0:15:42.36,Sub,,0,0,0,,No !!!
+Dialogue: 0,0:15:46.33,0:15:46.92,Sub,,0,0,0,,Who
+Dialogue: 0,0:15:48.69,0:15:49.92,Sub,,0,0,0,,was calling him ?
+Dialogue: 0,0:15:58.49,0:15:59.36,Sub,,0,0,0,,Finally,
+Dialogue: 0,0:16:00.17,0:16:01.40,Sub,,0,0,0,,this day has arrived.
+Dialogue: 0,0:16:12.73,0:16:13.36,Sub,,0,0,0,,Now,
+Dialogue: 0,0:16:14.37,0:16:15.52,Sub,,0,0,0,,with your blood,
+Dialogue: 0,0:16:16.37,0:16:17.72,Sub,,0,0,0,,I will settle my family's grievance !
+Dialogue: 0,0:16:18.17,0:16:18.99,Sub,,0,0,0,,You can't...
+Dialogue: 0,0:16:19.09,0:16:19.68,Sub,,0,0,0,,You can't !
+Dialogue: 0,0:16:47.61,0:16:49.69,Sub,,0,0,0,,This statue is filled with overwhelming sadness
+Dialogue: 0,0:16:50.05,0:16:51.89,Sub,,0,0,0,,far beyond what an obsession would create.
+Dialogue: 0,0:17:01.53,0:17:02.64,Sub,,0,0,0,,So that's how it is...
+Dialogue: 0,0:17:03.93,0:17:04.56,Sub,,0,0,0,,Xu Liguo !
+Dialogue: 0,0:17:05.93,0:17:06.60,Sub,,0,0,0,,I'm right here.
+Dialogue: 0,0:17:21.41,0:17:22.12,Sub,,0,0,0,,Brother Xu,
+Dialogue: 0,0:17:22.49,0:17:23.36,Sub,,0,0,0,,help me quickly !
+Dialogue: 0,0:17:23.53,0:17:23.96,Sub,,0,0,0,,Brother Li,
+Dialogue: 0,0:17:24.81,0:17:26.08,Sub,,0,0,0,,I happened to see an illusion
+Dialogue: 0,0:17:26.73,0:17:28.08,Sub,,0,0,0,,from the ancient Celestial Realm
+Dialogue: 0,0:17:28.45,0:17:30.76,Sub,,0,0,0,,where this Celestial held a sword and slew enemies.
+Dialogue: 0,0:17:31.57,0:17:32.80,Sub,,0,0,0,,That sword's power was astonishing.
+Dialogue: 0,0:17:33.57,0:17:35.32,Sub,,0,0,0,,Tell me, why is the hand of this statue
+Dialogue: 0,0:17:36.93,0:17:38.36,Sub,,0,0,0,,empty ?
+Dialogue: 0,0:17:40.05,0:17:41.61,Sub,,0,0,0,,A sword is born to protect its master,
+Dialogue: 0,0:17:41.65,0:17:42.72,Sub,,0,0,0,,it shouldn't outlive him.
+Dialogue: 0,0:17:43.21,0:17:44.09,Sub,,0,0,0,,Since its master is no more,
+Dialogue: 0,0:17:44.53,0:17:44.96,Sub,,0,0,0,,the sword
+Dialogue: 0,0:17:45.69,0:17:46.88,Sub,,0,0,0,,has long since been broken.
+Dialogue: 0,0:17:47.97,0:17:48.73,Sub,,0,0,0,,Is that so ?
+Dialogue: 0,0:17:49.61,0:17:51.12,Sub,,0,0,0,,If Brother Xu finds the reward insufficient,
+Dialogue: 0,0:17:51.13,0:17:52.04,Sub,,0,0,0,,I can give you more !
+Dialogue: 0,0:17:52.29,0:17:53.80,Sub,,0,0,0,,The last 5 of the 18 Plum Blossoms Restriction
+Dialogue: 0,0:17:53.81,0:17:55.45,Sub,,0,0,0,,along with the true inheritance of the Annihilation Restriction.
+Dialogue: 0,0:17:55.49,0:17:56.37,Sub,,0,0,0,,After this,
+Dialogue: 0,0:17:56.41,0:17:57.33,Sub,,0,0,0,,they will both be yours !
+Dialogue: 0,0:17:58.17,0:17:58.56,Sub,,0,0,0,,Master,
+Dialogue: 0,0:17:58.93,0:18:00.12,Sub,,0,0,0,,I have sensed it
+Dialogue: 0,0:18:00.57,0:18:01.48,Sub,,0,0,0,,inside of the statue.
+Dialogue: 0,0:18:16.77,0:18:18.28,Sub,,0,0,0,,Oh my...
+Dialogue: 0,0:18:18.97,0:18:20.60,Sub,,0,0,0,,This sword is on the brink of shattering
+Dialogue: 0,0:18:20.93,0:18:21.44,Sub,,0,0,0,,but somehow
+Dialogue: 0,0:18:21.57,0:18:23.80,Sub,,0,0,0,,it's still holding on.
+Dialogue: 0,0:18:26.41,0:18:27.24,Sub,,0,0,0,,Xu Mu !
+Dialogue: 0,0:18:28.33,0:18:29.76,Sub,,0,0,0,,You already agreed to help me,
+Dialogue: 0,0:18:29.93,0:18:31.57,Sub,,0,0,0,,why are you going back on your word ?
+Dialogue: 0,0:18:31.73,0:18:33.92,Sub,,0,0,0,,I agreed to help Li Yuan,
+Dialogue: 0,0:18:35.05,0:18:35.76,Sub,,0,0,0,,not you,
+Dialogue: 0,0:18:36.21,0:18:37.56,Sub,,0,0,0,,Celestial Sword Spirit.
+Dialogue: 0,0:18:38.49,0:18:39.32,Sub,,0,0,0,,This place
+Dialogue: 0,0:18:40.01,0:18:41.76,Sub,,0,0,0,,is my territory.
+Dialogue: 0,0:18:42.17,0:18:43.52,Sub,,0,0,0,,You can't escape.
+Dialogue: 0,0:19:13.77,0:19:15.64,Sub,,0,0,0,,A low-grade Celestial Guard
+Dialogue: 0,0:19:16.05,0:19:18.24,Sub,,0,0,0,,dares to act recklessly before me ?
+Dialogue: 0,0:19:19.33,0:19:21.56,Sub,,0,0,0,,If you help me revive the Celestial Lord,
+Dialogue: 0,0:19:22.29,0:19:23.16,Sub,,0,0,0,,you may live.
+Dialogue: 0,0:19:24.05,0:19:24.68,Sub,,0,0,0,,Otherwise,
+Dialogue: 0,0:19:25.53,0:19:26.52,Sub,,0,0,0,,you'll die.
+Dialogue: 0,0:19:37.33,0:19:38.28,Sub,,0,0,0,,An illusion restriction ?
+Dialogue: 0,0:19:39.89,0:19:41.40,Sub,,0,0,0,,Li Yuan's invitation earlier
+Dialogue: 0,0:19:42.25,0:19:43.76,Sub,,0,0,0,,was probably also part of his plan.
+Dialogue: 0,0:19:44.77,0:19:46.37,Sub,,0,0,0,,If his goal is to revive the Celestial Lord,
+Dialogue: 0,0:19:47.21,0:19:48.16,Sub,,0,0,0,,then what am I here for ?
+Dialogue: 0,0:19:51.09,0:19:52.88,Sub,,0,0,0,,I have underestimated you.
+Dialogue: 0,0:19:53.57,0:19:55.64,Sub,,0,0,0,,Since you stubbornly refuse to yield,
+Dialogue: 0,0:19:56.29,0:19:57.60,Sub,,0,0,0,,then let me show you
+Dialogue: 0,0:19:57.81,0:19:59.28,Sub,,0,0,0,,what the true
+Dialogue: 0,0:19:59.29,0:20:01.32,Sub,,0,0,0,,18 Plum Blossoms Restriction really is.
+Dialogue: 0,0:20:05.09,0:20:05.89,Sub,,0,0,0,,First restriction,
+Dialogue: 0,0:20:06.89,0:20:08.48,Sub,,0,0,0,,Plum blossoms' first bloom.
+Dialogue: 0,0:20:08.53,0:20:11.65,Card,,0,0,0,,{\pos(275,472)\fad(300,300)}First restriction\N18 Plum Blossoms Restriction
+Dialogue: 0,0:20:22.29,0:20:23.48,Sub,,0,0,0,,I found you.
+Dialogue: 0,0:20:24.37,0:20:25.36,Sub,,0,0,0,,Fourth restriction,
+Dialogue: 0,0:20:24.93,0:20:28.09,Card,,0,0,0,,{\fad(300,300)\pos(275,484)}Fourth restriction\N18 Plum Blossoms Restriction
+Dialogue: 0,0:20:25.97,0:20:27.56,Sub,,0,0,0,,Broken branches cast shadows.
+Dialogue: 0,0:20:30.41,0:20:33.17,Sub,,0,0,0,,These shadows, born from the restriction, regenerate endlessly.
+Dialogue: 0,0:20:33.65,0:20:35.57,Sub,,0,0,0,,Also, all the restrictions in this place are under his control.
+Dialogue: 0,0:20:35.61,0:20:36.66,Sub,,0,0,0,,I can't fight him head-on !
+Dialogue: 0,0:20:45.61,0:20:47.45,Sub,,0,0,0,,The restriction is becoming unstable ?
+Dialogue: 0,0:20:51.57,0:20:52.28,Sub,,0,0,0,,It's Li Yuan !
+Dialogue: 0,0:21:05.89,0:21:06.80,Sub,,0,0,0,,Both inside and outside,
+Dialogue: 0,0:21:07.21,0:21:08.52,Sub,,0,0,0,,the restriction is tied to Li Yuan.
+Dialogue: 0,0:21:09.53,0:21:10.60,Sub,,0,0,0,,Only by awakening Li Yuan
+Dialogue: 0,0:21:10.61,0:21:11.75,Sub,,0,0,0,,and attacking from both sides
+Dialogue: 0,0:21:12.17,0:21:13.44,Sub,,0,0,0,,do we have a way out of this.
+Dialogue: 0,0:21:27.17,0:21:28.76,Sub,,0,0,0,,To revive my master,
+Dialogue: 0,0:21:29.29,0:21:30.68,Sub,,0,0,0,,I have schemed for tens of thousands of years.
+Dialogue: 0,0:21:31.17,0:21:32.40,Sub,,0,0,0,,My Dao Heart is unwavering !
+Dialogue: 0,0:21:33.57,0:21:34.24,Sub,,0,0,0,,You
+Dialogue: 0,0:21:35.13,0:21:36.08,Sub,,0,0,0,,can't break it.
+Dialogue: 0,0:21:38.33,0:21:39.29,Sub,,0,0,0,,Dao Heart ?
+Dialogue: 0,0:21:42.89,0:21:43.44,Sub,,0,0,0,,Maybe...
+Dialogue: 0,0:21:48.89,0:21:49.40,Sub,,0,0,0,,Sword Spirit !
+Dialogue: 0,0:21:50.41,0:21:52.00,Sub,,0,0,0,,You say your Dao Heart is unwavering
+Dialogue: 0,0:21:52.73,0:21:55.36,Sub,,0,0,0,,then why did you fail when you last came here
+Dialogue: 0,0:21:56.29,0:21:57.32,Sub,,0,0,0,,10 000 years ago ?
+Dialogue: 0,0:22:05.93,0:22:06.64,Sub,,0,0,0,,Indeed !
+Dialogue: 0,0:22:07.77,0:22:08.72,Sub,,0,0,0,,I've been wondering
+Dialogue: 0,0:22:09.53,0:22:11.01,Sub,,0,0,0,,why Li Yuan only asked me
+Dialogue: 0,0:22:11.13,0:22:13.20,Sub,,0,0,0,,to use the Stop Spell to immobilize the statue
+Dialogue: 0,0:22:13.57,0:22:14.68,Sub,,0,0,0,,in order to break the imprint.
+Dialogue: 0,0:22:15.69,0:22:17.05,Sub,,0,0,0,,You wish to revive the Celestial Lord
+Dialogue: 0,0:22:17.09,0:22:18.32,Sub,,0,0,0,,but you still lured me here.
+Dialogue: 0,0:22:18.93,0:22:20.48,Sub,,0,0,0,,What do you really seek ?
+Dialogue: 0,0:22:22.45,0:22:24.88,Sub,,0,0,0,,What you wanted to borrow was never the Stop Spell
+Dialogue: 0,0:22:26.17,0:22:28.00,Sub,,0,0,0,,but this Karma Whip !
+Dialogue: 0,0:22:28.81,0:22:29.24,Sub,,0,0,0,,Am I right !?
+Dialogue: 0,0:22:35.05,0:22:36.00,Sub,,0,0,0,,Give it to me...
+Dialogue: 0,0:22:36.45,0:22:37.52,Sub,,0,0,0,,You want to use it
+Dialogue: 0,0:22:38.13,0:22:40.56,Sub,,0,0,0,,to forcibly reverse the outcome of your master's death.
+Dialogue: 0,0:22:42.61,0:22:44.64,Sub,,0,0,0,,The sole reason you failed 10 000 years ago
+Dialogue: 0,0:22:45.41,0:22:46.96,Sub,,0,0,0,,was not because you were stopped
+Dialogue: 0,0:22:48.45,0:22:49.76,Sub,,0,0,0,,but because your master,
+Dialogue: 0,0:22:50.13,0:22:51.36,Sub,,0,0,0,,the great Celestial General,
+Dialogue: 0,0:22:53.69,0:22:55.72,Sub,,0,0,0,,is unwilling to be awakened.
+Dialogue: 100,0:23:01.56,0:25:35.30,Note,,0,0,0,,{\fad(1000,0000)}The 4 ranks of restrictions (Heaven, Earth, Mysterious, Underworld) were never mentioned before so it doesn't make sense for Wang Lin to know about them. The text explaining them and the Void grade was initially a monologue by Li Yuan.\N\NThe sadness of the celestial statue is because the blood of its descendants is being sacrificed before it.\N\NIn the donghua, they attributed the celestial slave imprint to the Sword Spirit, and not just a random celestial servant's soul. That way, Xu Liguo is able to help Wang Lin to uncover the scheme. In the novel, Wang Lin figures it all out by himself.\N\N“Not only are you not Li Yuan, even the Li ancestor from tens of thousands of years ago that collected the three treasures was not himself. It was you who merged together with the slave imprint and reincarnated into the Li family!”\N“[...]you are driven by a sense of self-righteousness, believing that you must revive your master even at the expense of the entire Ge family!”\N“You can cheat others, but you can’t cheat me. As long as it is related to the reincarnation cycle, there is nothing I can’t see through!”\N“Even the flesh you’re in rejects you! Because your soul is not of the Li family!”\N“What you’re interested in isn’t my Stop spell, but… this!” In Wang Lin’s right hand, the Karma Whip flickered in and out of existence.
+Dialogue: 0,0:23:22.34,0:23:27.82,Music,,0,0,0,,{\fad(600,600)}Ask
+Dialogue: 0,0:23:23.94,0:23:25.74,Stamp,,0,0,0,,{\pos(1514,677)}Qi Condensation
+Dialogue: 0,0:23:24.86,0:23:27.90,Music,,0,0,0,,{\fad(600,600)}the perilous path filled with countless blades.
+Dialogue: 0,0:23:27.38,0:23:29.02,Stamp,,0,0,0,,{\pos(1299,685)}Foundation Establishment
+Dialogue: 0,0:23:28.54,0:23:34.70,Music,,0,0,0,,{\fad(600,600)}Can the mundane world be shattered
+Dialogue: 0,0:23:29.90,0:23:32.34,Stamp,,0,0,0,,{\pos(1557,705)\fad(800,000)}Core Formation
+Dialogue: 0,0:23:33.10,0:23:35.78,Stamp,,0,0,0,,{\fad(800,000)\pos(1557,705)}Nascent Soul
+Dialogue: 0,0:23:31.34,0:23:34.70,Music,,0,0,0,,{\fad(600,600)}by a child's steadfast heart ?
+Dialogue: 0,0:23:34.82,0:23:40.94,Music,,0,0,0,,{\fad(600,600)}If the laws of this world
+Dialogue: 0,0:23:36.66,0:23:39.22,Stamp,,0,0,0,,{\pos(368,638)\fad(800,300)}Soul Formation
+Dialogue: 0,0:23:39.54,0:23:42.42,Stamp,,0,0,0,,{\pos(1445,688)\fad(800,000)}Soul Transformation
+Dialogue: 0,0:23:37.62,0:23:40.94,Music,,0,0,0,,{\fad(600,600)}stand in the way,
+Dialogue: 0,0:23:41.90,0:23:47.74,Music,,0,0,0,,{\fad(600,600)}I'll defy the universe to tread the heavens
+Dialogue: 0,0:23:45.74,0:23:48.70,Stamp,,0,0,0,,{\pos(1574,688)\fad(800,000)}Ascendant
+Dialogue: 0,0:23:44.10,0:23:47.74,Music,,0,0,0,,{\fad(600,600)}and ask this question to the sky.
+Dialogue: 0,0:23:48.18,0:23:53.62,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:23:50.56,0:23:53.62,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:23:54.78,0:24:00.70,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:23:57.34,0:24:00.70,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:24:01.10,0:24:06.46,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:24:03.62,0:24:06.46,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:24:06.46,0:24:13.98,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:24:08.78,0:24:13.98,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:24:14.94,0:24:18.38,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:24:16.38,0:24:18.38,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:24:18.50,0:24:22.22,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:24:19.82,0:24:22.22,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:24:22.30,0:24:27.94,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:24:23.90,0:24:27.94,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:24:28.26,0:24:31.78,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:24:29.62,0:24:31.78,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:24:31.78,0:24:35.34,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:24:32.82,0:24:35.34,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:24:35.42,0:24:40.74,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:24:37.18,0:24:40.74,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:24:42.10,0:24:46.98,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:24:43.42,0:24:46.98,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:25:01.54,0:25:05.22,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:25:03.18,0:25:05.22,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:25:05.30,0:25:09.06,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:25:06.58,0:25:09.06,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:25:09.06,0:25:14.74,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:25:10.74,0:25:14.74,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:25:15.02,0:25:18.58,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:25:16.38,0:25:18.58,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:25:18.57,0:25:22.18,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:25:19.54,0:25:22.18,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:25:22.18,0:25:27.78,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:25:24.14,0:25:27.78,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:25:28.50,0:25:33.86,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:25:29.34,0:25:33.86,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+

@@ -1,0 +1,343 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 144
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100.0,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Opening2,Lucida Sans,38,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,90,0,0,1,0.5,2,2,10,10,5,1
+Style: Grave,Lucida Sans,80,&H00ABABAB,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+Style: city,Lucida Sans,150,&H006ADCFB,&H000000FF,&H001D4969,&H001D4969,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Map,Lucida Sans,80,&H003C6F9B,&HFF000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,95,0,0,1,2,1,2,10,10,3,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.81,0:00:16.81,Opening2,,0,0,0,,{\fad(1000,1000)}The rules keep changing.
+Dialogue: 0,0:00:20.65,0:00:25.65,Opening2,,0,0,0,,{\fad(1000,1000)}I've been rehearsing every possible outcome.
+Dialogue: 0,0:00:29.81,0:00:36.09,Opening2,,0,0,0,,{\fad(1000,1000)}Once this thought arises, there is no more room for right or wrong.
+Dialogue: 0,0:00:39.25,0:00:44.73,Opening2,,0,0,0,,{\fad(1000,1000)}I am resolved to sever this flood
+Dialogue: 0,0:00:46.85,0:00:51.09,Opening2,,0,0,0,,{\fad(1000,1000)}so that my soul can break free from mediocrity,
+Dialogue: 0,0:00:51.33,0:00:55.45,Opening2,,0,0,0,,{\fad(1000,1000)}from loneliness and distinction.
+Dialogue: 0,0:00:55.93,0:01:00.41,Opening2,,0,0,0,,{\fad(1000,800)}One more step and you'll fall into madness.
+Dialogue: 0,0:01:00.61,0:01:05.41,Opening2,,0,0,0,,{\fad(1000,1000)}Don't fall down.
+Dialogue: 0,0:01:07.05,0:01:08.61,Opening2,,0,0,0,,{\fad(1000,150)}I look towards the top.
+Dialogue: 0,0:01:08.69,0:01:11.25,Opening2,,0,0,0,,{\fad(300,500)}Chase !
+Dialogue: 0,0:01:11.45,0:01:14.45,Opening2,,0,0,0,,{\fad(600,600)}Refined to perfection.
+Dialogue: 0,0:01:16.01,0:01:20.37,Opening2,,0,0,0,,{\fad(600,600)}Never retreat, no matter the danger.
+Dialogue: 0,0:01:20.49,0:01:23.41,Opening2,,0,0,0,,{\fad(300,300)}I dare to defy the heavens !
+Dialogue: 0,0:01:23.89,0:01:27.25,Opening2,,0,0,0,,{\fad(600,600)}Always overcome the obstacles,
+Dialogue: 0,0:01:27.44,0:01:29.61,Opening2,,0,0,0,,{\fad(300,300)}ignite the seas with blood,
+Dialogue: 0,0:01:29.77,0:01:34.05,Opening2,,0,0,0,,{\fad(600,600)}bloom through trials and tribulations.
+Dialogue: 0,0:01:34.21,0:01:38.69,Opening2,,0,0,0,,{\fad(600,600)}Even the sharpest thorns
+Dialogue: 0,0:01:38.81,0:01:43.25,Opening2,,0,0,0,,{\fad(600,1000)}will be reduced into ashes.
+Dialogue: 0,0:01:43.29,0:01:47.57,Opening2,,0,0,0,,{\fad(800,800)}What is there to fear ?
+Dialogue: 0,0:01:52.57,0:01:56.73,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:09.21,0:02:09.88,Sub,,0,0,0,,This fog
+Dialogue: 0,0:02:11.01,0:02:13.24,Sub,,0,0,0,,seems thicker than last time.
+Dialogue: 0,0:02:24.77,0:02:25.69,Sub,,0,0,0,,Something's wrong...
+Dialogue: 0,0:02:26.61,0:02:27.97,Sub,,0,0,0,,This place is dangerous.
+Dialogue: 0,0:02:28.21,0:02:30.40,Sub,,0,0,0,,If you refuse to return to the God Slaying Chariot in my bag of holding,
+Dialogue: 0,0:02:31.41,0:02:33.13,Sub,,0,0,0,,I'll be more dangerous for the both of us.
+Dialogue: 0,0:02:37.37,0:02:38.77,Sub,,0,0,0,,I saw in the Ancient God's memories,
+Dialogue: 0,0:02:38.89,0:02:40.08,Sub,,0,0,0,,that the Moongazer Serpent has 3 forms.
+Dialogue: 0,0:02:40.57,0:02:41.96,Sub,,0,0,0,,The first is the dormant form
+Dialogue: 0,0:02:42.53,0:02:43.40,Sub,,0,0,0,,with no offensive power.
+Dialogue: 0,0:02:44.45,0:02:45.84,Sub,,0,0,0,,The second is when the tentacles are withdrawn
+Dialogue: 0,0:02:46.85,0:02:49.36,Sub,,0,0,0,,and the Moongazer Serpent will change into various shapes.
+Dialogue: 0,0:02:50.77,0:02:51.36,Sub,,0,0,0,,The third
+Dialogue: 0,0:02:52.17,0:02:53.88,Sub,,0,0,0,,is the most dangerous assault form.
+Dialogue: 0,0:02:54.57,0:02:56.20,Sub,,0,0,0,,All the tentacles will be extended
+Dialogue: 0,0:02:56.69,0:02:58.76,Sub,,0,0,0,,and attack all living beings within its sight.
+Dialogue: 0,0:02:59.73,0:03:00.68,Sub,,0,0,0,,That tentacle just now
+Dialogue: 0,0:03:00.97,0:03:02.28,Sub,,0,0,0,,is quite similar
+Dialogue: 0,0:03:02.29,0:03:03.36,Sub,,0,0,0,,to this third form.
+Dialogue: 0,0:03:05.81,0:03:07.00,Sub,,0,0,0,,1000 zhang long...
+Dialogue: 0,0:03:05.81,0:03:07.00,Second,,0,0,0,,Note: 1 zhang = 3m
+Dialogue: 0,0:03:08.13,0:03:09.76,Sub,,0,0,0,,This Moongazer Serpent hasn't fully awakened yet,
+Dialogue: 0,0:03:10.69,0:03:12.36,Sub,,0,0,0,,it's still transitioning to the third form.
+Dialogue: 0,0:03:14.21,0:03:15.48,Sub,,0,0,0,,Could it be that within these 100 years,
+Dialogue: 0,0:03:15.93,0:03:17.08,Sub,,0,0,0,,someone has come here ?
+Dialogue: 0,0:03:25.41,0:03:26.80,Sub,,0,0,0,,I saw in the memory inheritance
+Dialogue: 0,0:03:27.33,0:03:29.75,Sub,,0,0,0,,what the sensitive spot of a Moongazer Serpent is.
+Dialogue: 0,0:03:30.17,0:03:31.72,Sub,,0,0,0,,To anesthetize this enormous Moongazer Serpent,
+Dialogue: 0,0:03:32.81,0:03:35.41,Sub,,0,0,0,,I must use the Celestial Ascension Fruits at the base of the tentacles.
+Dialogue: 0,0:03:37.69,0:03:40.13,Sub,,0,0,0,,The effect of the Celestial Ascension Fruits probably won't last long.
+Dialogue: 0,0:03:40.57,0:03:41.72,Sub,,0,0,0,,I must be fast.
+Dialogue: 0,0:03:44.21,0:03:44.85,Sub,,0,0,0,,Refine !
+Dialogue: 0,0:03:51.01,0:03:52.60,Sub,,0,0,0,,The first Celestial Ascension Fruits are set.
+Dialogue: 0,0:03:53.29,0:03:53.96,Sub,,0,0,0,,I just need
+Dialogue: 0,0:03:54.41,0:03:55.68,Sub,,0,0,0,,to do the same everywhere.
+Dialogue: 0,0:04:00.85,0:04:05.85,Sub,,0,0,0,,{\fad(800,800)\pos(131,540)}3 hours later
+Dialogue: 0,0:04:11.45,0:04:12.70,Sub,,0,0,0,,I placed Celestial Ascension Fruits
+Dialogue: 0,0:04:13.01,0:04:15.12,Sub,,0,0,0,,on about 80% of the Moongazer Serpent's tentacles.
+Dialogue: 0,0:04:15.65,0:04:16.60,Sub,,0,0,0,,When I extract the bone,
+Dialogue: 0,0:04:16.81,0:04:18.16,Sub,,0,0,0,,I'll trigger all of the restrictions at once
+Dialogue: 0,0:04:18.85,0:04:20.08,Sub,,0,0,0,,to anesthetize it.
+Dialogue: 0,0:04:21.49,0:04:22.56,Sub,,0,0,0,,Before extracting the bone,
+Dialogue: 0,0:04:23.09,0:04:24.88,Sub,,0,0,0,,I need to confirm one last thing.
+Dialogue: 0,0:04:30.89,0:04:31.80,Sub,,0,0,0,,Celestial spiritual energy ?
+Dialogue: 0,0:04:32.21,0:04:34.20,Sub,,0,0,0,,Looks like someone really did come here.
+Dialogue: 0,0:04:35.81,0:04:37.16,Sub,,0,0,0,,No wonder the Moongazer Serpent awakened.
+Dialogue: 0,0:04:38.53,0:04:39.80,Sub,,0,0,0,,The pain caused by this injury
+Dialogue: 0,0:04:39.81,0:04:41.21,Sub,,0,0,0,,is enough to enrage it.
+Dialogue: 0,0:04:42.17,0:04:43.37,Sub,,0,0,0,,The person who broke this bone
+Dialogue: 0,0:04:43.37,0:04:45.29,Sub,,0,0,0,,obviously didn't recognize the Moongazer Serpent.
+Dialogue: 0,0:04:45.89,0:04:48.08,Sub,,0,0,0,,Otherwise, they would never have dared to do this.
+Dialogue: 0,0:04:55.57,0:04:56.25,Sub,,0,0,0,,Greed !?
+Dialogue: 0,0:04:57.65,0:04:59.25,Sub,,0,0,0,,They really did come after me !
+Dialogue: 0,0:04:59.93,0:05:01.84,Sub,,0,0,0,,I just don't know if those old monsters came together
+Dialogue: 0,0:05:02.77,0:05:04.56,Sub,,0,0,0,,or if Greed is all alone.
+Dialogue: 0,0:05:10.17,0:05:11.72,Sub,,0,0,0,,I've already lost the Seven Stars Sword Formation
+Dialogue: 0,0:05:12.65,0:05:14.40,Sub,,0,0,0,,so I can't leave this mountain here.
+Dialogue: 0,0:05:19.77,0:05:20.16,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:05:28.29,0:05:30.36,Sub,,0,0,0,,This Moongazer Serpent is already in its third form...
+Dialogue: 0,0:05:31.13,0:05:32.72,Sub,,0,0,0,,If he just stabbed his mountain artifact,
+Dialogue: 0,0:05:33.57,0:05:34.72,Sub,,0,0,0,,it wouldn't be like this.
+Dialogue: 0,0:05:36.37,0:05:37.17,Sub,,0,0,0,,Could it be...
+Dialogue: 0,0:05:37.49,0:05:38.88,Sub,,0,0,0,,Inside the Moongazer Serpent,
+Dialogue: 0,0:05:38.89,0:05:40.48,Sub,,0,0,0,,there is an extremely poisonous item
+Dialogue: 0,0:05:40.89,0:05:42.36,Sub,,0,0,0,,called the Moonflower.
+Dialogue: 0,0:05:42.93,0:05:45.48,Sub,,0,0,0,,Only the blood of an Ancient God can neutralize it.
+Dialogue: 0,0:05:46.33,0:05:48.56,Sub,,0,0,0,,If anything endangers the Moonflower,
+Dialogue: 0,0:05:48.85,0:05:51.52,Sub,,0,0,0,,it will enrage the Moongazer Serpent.
+Dialogue: 0,0:05:52.45,0:05:54.16,Sub,,0,0,0,,After the Moongazer Serpent dies,
+Dialogue: 0,0:05:54.57,0:05:57.88,Sub,,0,0,0,,the Moonflower will cause its corpse to self-destruct,
+Dialogue: 0,0:05:58.37,0:06:00.12,Sub,,0,0,0,,wiping out all living beings
+Dialogue: 0,0:06:00.17,0:06:03.88,Sub,,0,0,0,,except Ancient Gods in the surrounding star system.
+Dialogue: 0,0:06:04.77,0:06:06.44,Sub,,0,0,0,,Could it be that he mistook the Moonflower
+Dialogue: 0,0:06:07.13,0:06:08.56,Sub,,0,0,0,,for some kind of treasure ?
+Dialogue: 0,0:06:09.45,0:06:11.14,Sub,,0,0,0,,If Greed laid his hands on the Moonflower
+Dialogue: 0,0:06:11.37,0:06:13.23,Sub,,0,0,0,,and he wasn't killed by the Moongazer Serpent,
+Dialogue: 0,0:06:13.53,0:06:14.80,Sub,,0,0,0,,then he was swallowed by it.
+Dialogue: 0,0:06:16.05,0:06:17.28,Sub,,0,0,0,,Whatever the Moongazer Serpent swallows
+Dialogue: 0,0:06:17.97,0:06:19.72,Sub,,0,0,0,,all ends up in the same place.
+Dialogue: 0,0:06:22.45,0:06:25.73,Sub,,0,0,0,,{\fad(800,800)\pos(176,393)}a few days later
+Dialogue: 0,0:06:23.97,0:06:25.72,Sub,,0,0,0,,The Moongazer Serpent has its own circulation system.
+Dialogue: 0,0:06:26.57,0:06:28.12,Sub,,0,0,0,,Excretions don't get expelled
+Dialogue: 0,0:06:28.85,0:06:30.56,Sub,,0,0,0,,they are instead absorbed again
+Dialogue: 0,0:06:31.17,0:06:32.04,Sub,,0,0,0,,to make more nutrients
+Dialogue: 0,0:06:32.41,0:06:33.44,Sub,,0,0,0,,for the body.
+Dialogue: 0,0:06:36.77,0:06:38.48,Sub,,0,0,0,,Isn't this just a cesspool ?
+Dialogue: 0,0:06:39.97,0:06:40.65,Sub,,0,0,0,,Is...
+Dialogue: 0,0:06:44.05,0:06:46.44,Sub,,0,0,0,,Is there a fellow cultivator outside ?
+Dialogue: 0,0:06:48.33,0:06:49.32,Sub,,0,0,0,,It really is him...
+Dialogue: 0,0:06:51.09,0:06:51.92,Sub,,0,0,0,,Fellow cultivator !
+Dialogue: 0,0:06:52.57,0:06:55.32,Sub,,0,0,0,,If you can help this old man to leave this place,
+Dialogue: 0,0:06:56.13,0:06:56.88,Sub,,0,0,0,,I will
+Dialogue: 0,0:06:57.53,0:07:00.20,Sub,,0,0,0,,offer you all the artifacts
+Dialogue: 0,0:07:00.73,0:07:02.64,Sub,,0,0,0,,that I have collected in my life !
+Dialogue: 0,0:07:03.49,0:07:04.84,Sub,,0,0,0,,Greed has been imprisoned here
+Dialogue: 0,0:07:05.29,0:07:06.44,Sub,,0,0,0,,but no one has come to save him.
+Dialogue: 0,0:07:07.89,0:07:09.32,Sub,,0,0,0,,It seems like he came all alone
+Dialogue: 0,0:07:09.57,0:07:10.96,Sub,,0,0,0,,to the Allheaven Star System.
+Dialogue: 0,0:07:12.37,0:07:14.00,Sub,,0,0,0,,That's perfect.
+Dialogue: 0,0:07:16.89,0:07:18.28,Sub,,0,0,0,,With no lingering concerns,
+Dialogue: 0,0:07:19.17,0:07:21.16,Sub,,0,0,0,,I can safely start extracting the bone.
+Dialogue: 0,0:07:24.05,0:07:25.80,Sub,,0,0,0,,This gash left by Greed
+Dialogue: 0,0:07:26.37,0:07:28.04,Sub,,0,0,0,,will actually come in handy.
+Dialogue: 0,0:07:29.21,0:07:30.73,Sub,,0,0,0,,Extracting the Moongazer Serpent's bone
+Dialogue: 0,0:07:30.73,0:07:32.44,Sub,,0,0,0,,ranks in the top 3 most dangerous things
+Dialogue: 0,0:07:32.97,0:07:34.04,Sub,,0,0,0,,I have ever done in my life.
+Dialogue: 0,0:07:35.13,0:07:36.65,Sub,,0,0,0,,The cultivation path is a journey against fate.
+Dialogue: 0,0:07:36.81,0:07:37.88,Sub,,0,0,0,,Opportunities come and go in an instant.
+Dialogue: 0,0:07:39.09,0:07:41.00,Sub,,0,0,0,,Once the Moongazer Serpent fully awakens,
+Dialogue: 0,0:07:42.13,0:07:44.28,Sub,,0,0,0,,there will not be another chance to extract the bone.
+Dialogue: 0,0:07:55.41,0:07:56.56,Sub,,0,0,0,,Now or never !
+Dialogue: 0,0:07:57.21,0:07:58.00,Sub,,0,0,0,,Dao of
+Dialogue: 0,0:07:58.21,0:07:58.96,Sub,,0,0,0,,the Underworld !
+Dialogue: 0,0:08:00.77,0:08:02.16,Sub,,0,0,0,,Power of the Underworld !
+Dialogue: 0,0:08:04.77,0:08:06.12,Sub,,0,0,0,,At the bottom of the Tide Abyss,
+Dialogue: 0,0:08:06.49,0:08:08.12,Sub,,0,0,0,,I sensed the rift between the two star systems
+Dialogue: 0,0:08:09.33,0:08:11.04,Sub,,0,0,0,,and understood this spell by chance.
+Dialogue: 0,0:08:12.29,0:08:13.84,Sub,,0,0,0,,Now, while the Moongazer Serpent is drugged,
+Dialogue: 0,0:08:14.81,0:08:16.36,Sub,,0,0,0,,I will use that suction force
+Dialogue: 0,0:08:16.65,0:08:18.60,Sub,,0,0,0,,to extract the Moongazer Serpent's bone.
+Dialogue: 0,0:08:21.01,0:08:21.92,Sub,,0,0,0,,Extract the bone !
+Dialogue: 0,0:08:30.57,0:08:32.12,Sub,,0,0,0,,This bone is too big,
+Dialogue: 0,0:08:32.85,0:08:34.60,Sub,,0,0,0,,It won't fit into a bag of holding.
+Dialogue: 0,0:08:35.69,0:08:38.00,Sub,,0,0,0,,I must quickly leave before the Moongazer Serpent
+Dialogue: 0,0:08:38.45,0:08:39.04,Sub,,0,0,0,,wakes up.
+Dialogue: 0,0:08:51.57,0:08:53.04,Sub,,0,0,0,,Rise !
+Dialogue: 0,0:09:01.21,0:09:02.65,Sub,,0,0,0,,The Moongazer Serpent is about to wake up.
+Dialogue: 0,0:09:30.97,0:09:31.73,Sub,,0,0,0,,Celestial Guard !
+Dialogue: 0,0:09:37.13,0:09:40.01,Card,,0,0,0,,{\pos(1697,459)}Restriction Flag
+Dialogue: 0,0:09:38.73,0:09:40.73,Sub,,0,0,0,,You have followed me for most of my 900 years,
+Dialogue: 0,0:09:41.09,0:09:41.80,Sub,,0,0,0,,but today...
+Dialogue: 0,0:09:42.85,0:09:44.40,Sub,,0,0,0,,I must use you to escape danger.
+Dialogue: 0,0:09:52.25,0:09:53.00,Sub,,0,0,0,,Fall !
+Dialogue: 0,0:10:41.37,0:10:41.80,Sub,,0,0,0,,Master,
+Dialogue: 0,0:10:41.93,0:10:42.43,Sub,,0,0,0,,we...
+Dialogue: 0,0:10:42.45,0:10:43.84,Sub,,0,0,0,,we're falling !
+Dialogue: 0,0:10:44.21,0:10:46.08,Sub,,0,0,0,,It's the entire continent that's rising...
+Dialogue: 0,0:10:46.61,0:10:47.80,Sub,,0,0,0,,The Moongazer Serpent is raising its head.
+Dialogue: 0,0:10:48.41,0:10:48.92,Sub,,0,0,0,,Quick, go !
+Dialogue: 0,0:11:05.53,0:11:06.60,Sub,,0,0,0,,Just a little more.
+Dialogue: 0,0:11:07.37,0:11:08.72,Sub,,0,0,0,,If I can delay it for just a moment,
+Dialogue: 0,0:11:09.73,0:11:11.16,Sub,,0,0,0,,I can escape through these clouds.
+Dialogue: 0,0:11:13.29,0:11:13.84,Sub,,0,0,0,,These are...
+Dialogue: 0,0:11:15.09,0:11:16.24,Sub,,0,0,0,,The Seven Stars Sword Formation !
+Dialogue: 0,0:11:19.17,0:11:20.40,Sub,,0,0,0,,Seven swords, back in formation,
+Dialogue: 0,0:11:21.17,0:11:22.20,Sub,,0,0,0,,heed my command !
+Dialogue: 0,0:11:26.21,0:11:26.80,Sub,,0,0,0,,Explode !
+Dialogue: 0,0:11:51.77,0:11:53.12,Sub,,0,0,0,,You... (Ancient God's language)
+Dialogue: 0,0:11:54.33,0:11:55.88,Sub,,0,0,0,,dare ! (Ancient God's language)
+Dialogue: 0,0:11:55.89,0:11:57.49,Sub,,0,0,0,,The Ancient God's language !?
+Dialogue: 0,0:11:57.57,0:11:58.68,Sub,,0,0,0,,Just a single word
+Dialogue: 0,0:11:59.17,0:12:00.36,Sub,,0,0,0,,can shatter space.
+Dialogue: 0,0:12:01.69,0:12:04.44,Sub,,0,0,0,,This is the shattering spell that only 8-stars Ancient Gods can use !
+Dialogue: 0,0:12:04.93,0:12:06.64,Sub,,0,0,0,,Tu Si's memories didn't show me
+Dialogue: 0,0:12:07.77,0:12:10.84,Sub,,0,0,0,,that Moongazer Serpents could speak the Ancient God's language !
+Dialogue: 0,0:12:11.77,0:12:12.77,Sub,,0,0,0,,Withdraw ! (Ancient God's language)
+Dialogue: 0,0:12:32.97,0:12:33.52,Sub,,0,0,0,,It...
+Dialogue: 0,0:12:35.17,0:12:35.96,Sub,,0,0,0,,has awakened.
+Dialogue: 0,0:12:47.81,0:12:49.53,Sub,,0,0,0,,The heavens have not forsaken me,
+Dialogue: 0,0:12:49.57,0:12:51.56,Sub,,0,0,0,,I'm finally free !
+Dialogue: 0,0:12:53.57,0:12:54.29,Sub,,0,0,0,,Wang Lin !?
+Dialogue: 0,0:12:54.89,0:12:56.32,Sub,,0,0,0,,It's you !
+Dialogue: 0,0:12:56.93,0:12:58.12,Sub,,0,0,0,,I will now
+Dialogue: 0,0:12:58.65,0:13:01.12,Sub,,0,0,0,,grind your bones to dust !
+Dialogue: 0,0:13:03.93,0:13:05.12,Sub,,0,0,0,,Since it has come to this,
+Dialogue: 0,0:13:11.61,0:13:12.61,Sub,,0,0,0,,I'll give you half
+Dialogue: 0,0:13:13.25,0:13:14.60,Sub,,0,0,0,,of the Moongazer Serpent's bone !
+Dialogue: 0,0:13:18.49,0:13:19.02,Sub,,0,0,0,,He...
+Dialogue: 0,0:13:19.85,0:13:21.16,Sub,,0,0,0,,He threw down a mountain ?
+Dialogue: 0,0:13:32.05,0:13:33.40,Sub,,0,0,0,,Wang Lin, you little thief !
+Dialogue: 0,0:13:42.73,0:13:43.16,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:13:45.21,0:13:46.32,Sub,,0,0,0,,Since you've come out,
+Dialogue: 0,0:13:47.09,0:13:49.48,Sub,,0,0,0,,you can be the decoy to attract the Moongazer Serpent.
+Dialogue: 0,0:13:57.53,0:13:58.01,Sub,,0,0,0,,No !
+Dialogue: 0,0:13:58.53,0:13:59.01,Sub,,0,0,0,,No !
+Dialogue: 0,0:13:59.85,0:14:01.92,Sub,,0,0,0,,Even if I have to burn my lifespan,
+Dialogue: 0,0:14:02.33,0:14:04.52,Sub,,0,0,0,,I will never go back to that godforsaken place !
+Dialogue: 0,0:14:08.53,0:14:09.32,Sub,,0,0,0,,Damn it !
+Dialogue: 0,0:14:09.89,0:14:10.48,Sub,,0,0,0,,I don't want
+Dialogue: 0,0:14:10.73,0:14:12.08,Sub,,0,0,0,,this cauldron anymore !
+Dialogue: 0,0:14:19.93,0:14:21.28,Sub,,0,0,0,,You're trying to kill me ?
+Dialogue: 0,0:14:21.81,0:14:23.32,Sub,,0,0,0,,Not a chance !
+Dialogue: 0,0:14:28.53,0:14:30.08,Sub,,0,0,0,,The Mountains and Rivers Painting...
+Dialogue: 0,0:14:30.97,0:14:32.08,Sub,,0,0,0,,Although it's a fake,
+Dialogue: 0,0:14:32.97,0:14:34.60,Sub,,0,0,0,,its power is truly astonishing.
+Dialogue: 0,0:14:42.45,0:14:44.40,Sub,,0,0,0,,Moongazer's Wrath
+Dialogue: 0,0:14:48.41,0:14:49.40,Sub,,0,0,0,,In Tu Si's memories,
+Dialogue: 0,0:14:50.29,0:14:51.48,Sub,,0,0,0,,If the law of the heavens has a spirit,
+Dialogue: 0,0:14:51.57,0:14:53.05,Sub,,0,0,0,,then the Ancient Gods have Moongazers.
+Dialogue: 0,0:14:53.37,0:14:54.61,Sub,,0,0,0,,The Moongazer's Wrath
+Dialogue: 0,0:14:55.01,0:14:56.44,Sub,,0,0,0,,is like the finger of an Ancient God.
+Dialogue: 0,0:14:57.65,0:14:58.84,Sub,,0,0,0,,With my current strength,
+Dialogue: 0,0:14:59.33,0:15:00.32,Sub,,0,0,0,,I have no way to withstand this.
+Dialogue: 0,0:15:02.29,0:15:03.16,Sub,,0,0,0,,How could there be
+Dialogue: 0,0:15:03.73,0:15:05.12,Sub,,0,0,0,,a trace of Dao on this fingerprint ?
+Dialogue: 0,0:15:06.13,0:15:07.52,Sub,,0,0,0,,What kind of spell is this !?
+Dialogue: 0,0:15:18.41,0:15:20.12,Sub,,0,0,0,,This beast is too strong.
+Dialogue: 0,0:15:23.17,0:15:23.56,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:15:28.97,0:15:30.72,Sub,,0,0,0,,Wang Lin !!!
+Dialogue: 0,0:15:32.25,0:15:35.17,Card,,0,0,0,,{\pos(1687,448)\fad(300,300)}Celestial Emperor Crown
+Dialogue: 0,0:15:33.17,0:15:35.24,Sub,,0,0,0,,To activate this Celestial Emperor Crown,
+Dialogue: 0,0:15:35.85,0:15:38.08,Sub,,0,0,0,,I killed 9999 mortal emperors
+Dialogue: 0,0:15:38.09,0:15:39.60,Sub,,0,0,0,,and fused their souls inside it !
+Dialogue: 0,0:15:40.77,0:15:43.68,Sub,,0,0,0,,I refuse to believe it won't stop this beast's finger !
+Dialogue: 0,0:16:12.25,0:16:13.44,Sub,,0,0,0,,Life Seals,
+Dialogue: 0,0:16:14.21,0:16:14.64,Sub,,0,0,0,,go !
+Dialogue: 0,0:16:22.13,0:16:22.96,Sub,,0,0,0,,Second Celestial Guard,
+Dialogue: 0,0:16:23.53,0:16:24.17,Sub,,0,0,0,,go !
+Dialogue: 0,0:16:45.45,0:16:46.84,Sub,,0,0,0,,Ling Tianhou's sword energy !
+Dialogue: 0,0:16:49.80,0:16:50.57,Sub,,0,0,0,,Go !
+Dialogue: 0,0:17:10.93,0:17:11.72,Sub,,0,0,0,,This is bad, this is bad...
+Dialogue: 0,0:17:11.89,0:17:12.93,Sub,,0,0,0,,We can't win this fight
+Dialogue: 0,0:17:12.93,0:17:14.28,Sub,,0,0,0,,nor can we run away !
+Dialogue: 0,0:17:28.29,0:17:29.76,Sub,,0,0,0,,I only have one last way
+Dialogue: 0,0:17:31.17,0:17:32.52,Sub,,0,0,0,,to get out of this situation !
+Dialogue: 0,0:18:53.37,0:18:54.96,Sub,,0,0,0,,If I abandon the burden of my physical body,
+Dialogue: 0,0:18:56.37,0:18:57.72,Sub,,0,0,0,,I can increase my speed
+Dialogue: 0,0:18:59.01,0:19:00.28,Sub,,0,0,0,,in my Origin Soul form !
+Dialogue: 0,0:19:15.45,0:19:20.41,Sub,,0,0,0,,{\fad(800,800)\pos(139,465)}1 month later
+Dialogue: 0,0:19:17.93,0:19:18.96,Sub,,0,0,0,,What the hell is this thing ?
+Dialogue: 0,0:19:20.13,0:19:20.64,Sub,,0,0,0,,Right now,
+Dialogue: 0,0:19:21.73,0:19:23.52,Sub,,0,0,0,,I have also exhausted my origin energy.
+Dialogue: 0,0:19:24.93,0:19:27.12,Sub,,0,0,0,,But the Moongazer Serpent's stamina is endless...
+Dialogue: 0,0:19:28.45,0:19:29.24,Sub,,0,0,0,,In front of me
+Dialogue: 0,0:19:30.09,0:19:31.52,Sub,,0,0,0,,is the Southern Domain of Allheaven.
+Dialogue: 0,0:19:44.13,0:19:45.21,Sub,,0,0,0,,The Moongazer Serpent
+Dialogue: 0,0:19:46.29,0:19:47.04,Sub,,0,0,0,,has stopped !
+Dialogue: 0,0:19:49.01,0:19:50.72,Sub,,0,0,0,,Could it be that it's hesitating to leave
+Dialogue: 0,0:19:51.13,0:19:52.04,Sub,,0,0,0,,the Northern Domain ?
+Dialogue: 0,0:19:52.81,0:19:54.48,Sub,,0,0,0,,This Moongazer Serpent is astonishingly powerful
+Dialogue: 0,0:19:55.25,0:19:56.84,Sub,,0,0,0,,yet it's afraid to enter into this place.
+Dialogue: 0,0:19:58.33,0:20:00.28,Sub,,0,0,0,,Could there be something even more terrifying than it
+Dialogue: 0,0:20:00.49,0:20:02.56,Sub,,0,0,0,,in the Southern Domain of Allheaven ?
+Dialogue: 0,0:20:03.33,0:20:03.90,Sub,,0,0,0,,Forget it...
+Dialogue: 0,0:20:04.41,0:20:05.76,Sub,,0,0,0,,I won't overthink it for now.
+Dialogue: 0,0:20:06.77,0:20:07.92,Sub,,0,0,0,,After all my preparations,
+Dialogue: 0,0:20:08.93,0:20:11.08,Sub,,0,0,0,,I never expected this trip to be such a close call.
+Dialogue: 0,0:20:12.21,0:20:14.40,Sub,,0,0,0,,Right now, I need to find a safe place to go into seclusion
+Dialogue: 0,0:20:15.37,0:20:16.96,Sub,,0,0,0,,and form a new physical body.
+Dialogue: 0,0:20:18.13,0:20:19.96,Sub,,0,0,0,,Then, I'll refine this Moongazer Serpent's bone.
+Dialogue: 0,0:20:21.57,0:20:23.25,Sub,,0,0,0,,The completion of the Heaven Defying Bead
+Dialogue: 0,0:20:24.53,0:20:25.84,Sub,,0,0,0,,is right before me.
+Dialogue: 100,0:20:30.03,0:23:03.91,Note,,0,0,0,,{\fad(1000,000)}In the memories of Ancient God Tu Si, there was one line he used to describe the Moongazer Serpents.\N“If the law of the heavens has a spirit, then the Ancient Gods have Moongazers!”\NThe spirit can be considered a soul. In short, the first half of the sentence states that the heavens are alive. They have their own existence or a sense of spirit that normal creatures can’t detect.\NThe second half is referring to the Moongazer Serpent. Even Ancient God Tu Si didn’t know how the Moongazer Serpents came to be. They seemed to have already existed for a very long time. It was like the heavens and their spirit, both were elusive things that no one could explain.\N\NYou might wonder how Wang Lin was able to use his Life Seals after he had extracted them previously. He had stored his Life Seals inside his Celestial Guard for it to use them. They just can't regenerate anymore.\N\NWang Lin almost lost his wits. This finger was too fast, and it was quickly closing in. In the midst of this crisis, Wang Lin’s eyes became cold and he placed his hand on the celestial guard. He extracted the slaughter energy from the celestial guard. In an instant, almost one million strands of slaughter energy appeared. They transformed into life seals to block the ancient god finger!\NThe life seals all collapsed as if they were fragile pieces of paper. It didn’t matter how much slaughter energy was used, all of it was powerless before the ancient god finger.
+Dialogue: 0,0:20:50.95,0:20:56.43,Music,,0,0,0,,{\fad(600,600)}Ask
+Dialogue: 0,0:20:52.55,0:20:54.35,Stamp,,0,0,0,,{\pos(1514,677)}Qi Condensation
+Dialogue: 0,0:20:53.47,0:20:56.51,Music,,0,0,0,,{\fad(600,600)}the perilous path filled with countless blades.
+Dialogue: 0,0:20:55.99,0:20:57.63,Stamp,,0,0,0,,{\pos(1299,685)}Foundation Establishment
+Dialogue: 0,0:20:57.15,0:21:03.31,Music,,0,0,0,,{\fad(600,600)}Can the mundane world be shattered
+Dialogue: 0,0:20:58.51,0:21:00.95,Stamp,,0,0,0,,{\pos(1557,705)\fad(800,000)}Core Formation
+Dialogue: 0,0:21:01.71,0:21:04.39,Stamp,,0,0,0,,{\fad(800,000)\pos(1557,705)}Nascent Soul
+Dialogue: 0,0:20:59.95,0:21:03.31,Music,,0,0,0,,{\fad(600,600)}by a child's steadfast heart ?
+Dialogue: 0,0:21:03.43,0:21:09.55,Music,,0,0,0,,{\fad(600,600)}If the laws of this world
+Dialogue: 0,0:21:05.27,0:21:07.83,Stamp,,0,0,0,,{\pos(368,638)\fad(800,300)}Soul Formation
+Dialogue: 0,0:21:08.15,0:21:11.03,Stamp,,0,0,0,,{\pos(1445,688)\fad(800,000)}Soul Transformation
+Dialogue: 0,0:21:06.23,0:21:09.55,Music,,0,0,0,,{\fad(600,600)}stand in the way,
+Dialogue: 0,0:21:10.51,0:21:16.35,Music,,0,0,0,,{\fad(600,600)}I'll defy the universe to tread the heavens
+Dialogue: 0,0:21:14.35,0:21:17.31,Stamp,,0,0,0,,{\pos(1574,688)\fad(800,000)}Ascendant
+Dialogue: 0,0:21:12.71,0:21:16.35,Music,,0,0,0,,{\fad(600,600)}and ask this question to the sky.
+Dialogue: 0,0:21:16.79,0:21:22.23,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:21:19.17,0:21:22.23,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:21:23.39,0:21:29.31,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:21:25.95,0:21:29.31,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:21:29.71,0:21:35.07,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:21:32.23,0:21:35.07,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:21:35.07,0:21:42.59,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:21:37.39,0:21:42.59,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:21:43.55,0:21:46.99,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:21:44.99,0:21:46.99,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:21:47.11,0:21:50.83,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:21:48.43,0:21:50.83,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:21:50.91,0:21:56.55,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:21:52.51,0:21:56.55,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:21:56.87,0:22:00.39,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:21:58.23,0:22:00.39,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:22:00.39,0:22:03.95,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:22:01.43,0:22:03.95,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:22:04.03,0:22:09.35,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:22:05.79,0:22:09.35,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:22:10.71,0:22:15.59,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:22:12.03,0:22:15.59,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:22:30.15,0:22:33.83,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:22:31.79,0:22:33.83,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:22:33.91,0:22:37.67,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:22:35.19,0:22:37.67,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:22:37.67,0:22:43.35,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:22:39.35,0:22:43.35,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:22:43.63,0:22:47.19,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:22:44.99,0:22:47.19,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:22:47.18,0:22:50.79,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:22:48.15,0:22:50.79,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:22:50.79,0:22:56.39,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:22:52.75,0:22:56.39,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:22:57.11,0:23:02.47,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:22:57.95,0:23:02.47,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+

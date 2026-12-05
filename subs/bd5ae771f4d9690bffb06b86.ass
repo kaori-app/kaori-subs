@@ -1,0 +1,383 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 145
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&HFF000000,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100.0,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Opening2,Lucida Sans,38,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,90,0,0,1,0.5,2,2,10,10,5,1
+Style: Grave,Lucida Sans,80,&H00ABABAB,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+Style: city,Lucida Sans,150,&H006ADCFB,&H000000FF,&H001D4969,&H001D4969,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Map,Lucida Sans,80,&H003C6F9B,&HFF000000,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,95,0,0,1,2,1,2,10,10,3,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.81,0:00:16.81,Opening2,,0,0,0,,{\fad(1000,1000)}The rules keep changing.
+Dialogue: 0,0:00:20.65,0:00:25.65,Opening2,,0,0,0,,{\fad(1000,1000)}I've been rehearsing every possible outcome.
+Dialogue: 0,0:00:29.81,0:00:36.09,Opening2,,0,0,0,,{\fad(1000,1000)}Once this thought arises, there is no more room for right or wrong.
+Dialogue: 0,0:00:39.25,0:00:44.73,Opening2,,0,0,0,,{\fad(1000,1000)}I am resolved to sever this flood
+Dialogue: 0,0:00:46.85,0:00:51.09,Opening2,,0,0,0,,{\fad(1000,1000)}so that my soul can break free from mediocrity,
+Dialogue: 0,0:00:51.33,0:00:55.45,Opening2,,0,0,0,,{\fad(1000,1000)}from loneliness and distinction.
+Dialogue: 0,0:00:55.93,0:01:00.41,Opening2,,0,0,0,,{\fad(1000,800)}One more step and you'll fall into madness.
+Dialogue: 0,0:01:00.61,0:01:05.41,Opening2,,0,0,0,,{\fad(1000,1000)}Don't fall down.
+Dialogue: 0,0:01:07.05,0:01:08.61,Opening2,,0,0,0,,{\fad(1000,150)}I look towards the top.
+Dialogue: 0,0:01:08.69,0:01:11.25,Opening2,,0,0,0,,{\fad(300,500)}Chase !
+Dialogue: 0,0:01:11.45,0:01:14.45,Opening2,,0,0,0,,{\fad(600,600)}Refined to perfection.
+Dialogue: 0,0:01:16.01,0:01:20.37,Opening2,,0,0,0,,{\fad(600,600)}Never retreat, no matter the danger.
+Dialogue: 0,0:01:20.49,0:01:23.41,Opening2,,0,0,0,,{\fad(300,300)}I dare to defy the heavens !
+Dialogue: 0,0:01:23.89,0:01:27.25,Opening2,,0,0,0,,{\fad(600,600)}Always overcome the obstacles,
+Dialogue: 0,0:01:27.44,0:01:29.61,Opening2,,0,0,0,,{\fad(300,300)}ignite the seas with blood,
+Dialogue: 0,0:01:29.77,0:01:34.05,Opening2,,0,0,0,,{\fad(600,600)}bloom through trials and tribulations.
+Dialogue: 0,0:01:34.21,0:01:38.69,Opening2,,0,0,0,,{\fad(600,600)}Even the sharpest thorns
+Dialogue: 0,0:01:38.81,0:01:43.25,Opening2,,0,0,0,,{\fad(600,1000)}will be reduced into ashes.
+Dialogue: 0,0:01:43.29,0:01:47.57,Opening2,,0,0,0,,{\fad(800,800)}What is there to fear ?
+Dialogue: 0,0:01:52.57,0:01:56.73,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:04.21,0:02:07.17,Card,,0,0,0,,{\pos(315,456)\fad(300,300)}Southern Domain\NAllheaven Star System
+Dialogue: 0,0:02:13.13,0:02:15.45,Sub,,0,0,0,,So that's why my Origin Soul guided me here...
+Dialogue: 0,0:02:17.29,0:02:19.72,Sub,,0,0,0,,There's a thunder planet hidden here !
+Dialogue: 0,0:02:22.53,0:02:24.04,Sub,,0,0,0,,Since my physical body has collapsed
+Dialogue: 0,0:02:24.81,0:02:26.25,Sub,,0,0,0,,and my Origin Soul was damaged,
+Dialogue: 0,0:02:26.89,0:02:29.73,Sub,,0,0,0,,I need a place with abundant thunder energy in order to heal.
+Dialogue: 0,0:02:30.97,0:02:31.61,Sub,,0,0,0,,This place
+Dialogue: 0,0:02:32.33,0:02:32.97,Sub,,0,0,0,,is perfect.
+Dialogue: 0,0:02:39.41,0:02:41.04,Sub,,0,0,0,,Why did the Celestial Guard stop here ?
+Dialogue: 0,0:02:42.73,0:02:43.32,Sub,,0,0,0,,This place
+Dialogue: 0,0:02:44.05,0:02:45.40,Sub,,0,0,0,,must hide something else.
+Dialogue: 0,0:02:47.25,0:02:48.68,Sub,,0,0,0,,I'll leave the Celestial Guard here
+Dialogue: 0,0:02:49.53,0:02:50.92,Sub,,0,0,0,,and investigate on my own.
+Dialogue: 0,0:02:58.53,0:03:00.05,Sub,,0,0,0,,The thunder here is pure.
+Dialogue: 0,0:03:00.89,0:03:03.29,Sub,,0,0,0,,It's very similar to my Thunder Origin Soul.
+Dialogue: 0,0:03:04.13,0:03:05.53,Sub,,0,0,0,,The might of this thunder
+Dialogue: 0,0:03:05.97,0:03:06.85,Sub,,0,0,0,,is in fact
+Dialogue: 0,0:03:07.01,0:03:07.88,Sub,,0,0,0,,an opportunity for me.
+Dialogue: 0,0:03:09.01,0:03:10.16,Sub,,0,0,0,,I will use this thunder
+Dialogue: 0,0:03:10.77,0:03:12.04,Sub,,0,0,0,,to heal my Origin Soul.
+Dialogue: 0,0:03:48.25,0:03:50.13,Sub,,0,0,0,,He's devouring heavenly thunder ?
+Dialogue: 0,0:03:51.09,0:03:53.68,Sub,,0,0,0,,The fiend is getting more and more terrifying !
+Dialogue: 0,0:03:55.29,0:03:56.16,Sub,,0,0,0,,At this rate
+Dialogue: 0,0:03:57.05,0:04:00.56,Sub,,0,0,0,,when will I ever be free !?
+Dialogue: 0,0:04:00.69,0:04:03.49,Sub,,0,0,0,,{\fad(800,800)\pos(1502,714)}10 years later
+Dialogue: 0,0:04:03.25,0:04:04.40,Sub,,0,0,0,,In just 10 years,
+Dialogue: 0,0:04:05.77,0:04:07.76,Sub,,0,0,0,,my Origin Soul has completely recovered.
+Dialogue: 0,0:04:09.73,0:04:11.12,Sub,,0,0,0,,While healing my Origin Soul,
+Dialogue: 0,0:04:11.37,0:04:13.41,Sub,,0,0,0,,I absorbed a massive amount of thunder energy.
+Dialogue: 0,0:04:13.93,0:04:16.80,Sub,,0,0,0,,The density of the thunder energy still hasn't diminished.
+Dialogue: 0,0:04:18.93,0:04:20.08,Sub,,0,0,0,,I might as well continue
+Dialogue: 0,0:04:20.93,0:04:22.23,Sub,,0,0,0,,and use the thunder again
+Dialogue: 0,0:04:22.65,0:04:24.13,Sub,,0,0,0,,to reforge my physical body !
+Dialogue: 0,0:04:37.57,0:04:39.84,Sub,,0,0,0,,Although the avatar can't practice Ancient God techniques,
+Dialogue: 0,0:04:40.53,0:04:41.92,Sub,,0,0,0,,it can still use the Ancient God Tactic
+Dialogue: 0,0:04:42.17,0:04:44.36,Sub,,0,0,0,,to absorb the energy of the heavens and the earth
+Dialogue: 0,0:04:45.73,0:04:47.08,Sub,,0,0,0,,and reforge my body.
+Dialogue: 0,0:04:49.25,0:04:49.80,Sub,,0,0,0,,Thunder...
+Dialogue: 0,0:04:51.21,0:04:52.00,Sub,,0,0,0,,gather !
+Dialogue: 0,0:05:11.29,0:05:13.27,Sub,,0,0,0,,The last time I had to reforge a physical body
+Dialogue: 0,0:05:13.37,0:05:15.12,Sub,,0,0,0,,was back in the Land of the Ancient God
+Dialogue: 0,0:05:16.01,0:05:18.68,Sub,,0,0,0,,when I barely escaped Tuo Sen alive.
+Dialogue: 0,0:05:21.01,0:05:22.40,Sub,,0,0,0,,It's already been hundreds of years...
+Dialogue: 0,0:05:23.45,0:05:25.08,Sub,,0,0,0,,I traveled from Suzaku to Allheaven
+Dialogue: 0,0:05:25.37,0:05:26.61,Sub,,0,0,0,,and was careful at every step.
+Dialogue: 0,0:05:28.37,0:05:31.24,Sub,,0,0,0,,But I still ended up losing my physical body...
+Dialogue: 0,0:05:57.73,0:05:58.84,Sub,,0,0,0,,And this time,
+Dialogue: 0,0:06:00.21,0:06:02.84,Sub,,0,0,0,,I slept for a full 60 years.
+Dialogue: 0,0:06:09.69,0:06:12.49,Sub,,0,0,0,,{\fad(800,000)\pos(1684,610)}60 years later
+Dialogue: 0,0:06:21.05,0:06:22.52,Sub,,0,0,0,,After 60 years,
+Dialogue: 0,0:06:23.53,0:06:25.72,Sub,,0,0,0,,I drained all the thunder energy of this planet
+Dialogue: 0,0:06:27.05,0:06:28.53,Sub,,0,0,0,,with the Ancient God Tactic
+Dialogue: 0,0:06:28.85,0:06:30.36,Sub,,0,0,0,,to reforge my physical body.
+Dialogue: 0,0:06:35.09,0:06:35.96,Sub,,0,0,0,,This body
+Dialogue: 0,0:06:36.65,0:06:38.08,Sub,,0,0,0,,is imbued with thunder energy.
+Dialogue: 0,0:06:39.53,0:06:40.71,Sub,,0,0,0,,One could say that...
+Dialogue: 0,0:06:41.37,0:06:43.16,Sub,,0,0,0,,the Dao can't get rid of me anymore.
+Dialogue: 0,0:06:51.41,0:06:52.40,Sub,,0,0,0,,My new body is complete.
+Dialogue: 0,0:06:53.33,0:06:56.32,Sub,,0,0,0,,Now it's time for the Heaven Defying Bead to absorb the Moongazer Serpent's bone
+Dialogue: 0,0:06:57.57,0:06:59.16,Sub,,0,0,0,,and finally be complete.
+Dialogue: 0,0:07:26.37,0:07:27.56,Sub,,0,0,0,,The Moongazer Serpent's bone is enormous
+Dialogue: 0,0:07:28.69,0:07:31.28,Sub,,0,0,0,,so the Heaven Defying Bead is absorbing it slowly.
+Dialogue: 0,0:07:33.61,0:07:35.00,Sub,,0,0,0,,Might as well use this opportunity
+Dialogue: 0,0:07:35.49,0:07:37.00,Sub,,0,0,0,,to review what I gained on this trip.
+Dialogue: 0,0:07:38.61,0:07:40.20,Sub,,0,0,0,,To steal the Moongazer Serpent's bone,
+Dialogue: 0,0:07:40.45,0:07:41.92,Sub,,0,0,0,,I used a large number of my artifacts.
+Dialogue: 0,0:07:43.17,0:07:44.48,Sub,,0,0,0,,These artifacts I got from Greed
+Dialogue: 0,0:07:45.69,0:07:47.08,Sub,,0,0,0,,are an unexpected gain.
+Dialogue: 0,0:07:49.81,0:07:51.96,Sub,,0,0,0,,The soul of a Celestial Mountain is sealed inside this mountain.
+Dialogue: 0,0:07:52.53,0:07:53.40,Sub,,0,0,0,,Extracting souls of mountains,
+Dialogue: 0,0:07:53.73,0:07:54.29,Sub,,0,0,0,,rivers,
+Dialogue: 0,0:07:54.65,0:07:56.12,Sub,,0,0,0,,and even planets,
+Dialogue: 0,0:07:57.01,0:07:58.96,Sub,,0,0,0,,and then wielding those souls to attack
+Dialogue: 0,0:07:59.93,0:08:02.80,Sub,,0,0,0,,is something only second step cultivators can do.
+Dialogue: 0,0:08:04.57,0:08:06.12,Sub,,0,0,0,,In Greed's hands, this mountain
+Dialogue: 0,0:08:06.77,0:08:08.72,Sub,,0,0,0,,was enough to cut through the Moongazer Serpent.
+Dialogue: 0,0:08:10.53,0:08:12.76,Sub,,0,0,0,,Now that Greed's Divine Sense has been removed,
+Dialogue: 0,0:08:13.45,0:08:14.68,Sub,,0,0,0,,I'm sure I'll find some uses for it
+Dialogue: 0,0:08:15.21,0:08:16.20,Sub,,0,0,0,,when facing enemies.
+Dialogue: 0,0:08:25.53,0:08:26.20,Sub,,0,0,0,,What a pity...
+Dialogue: 0,0:08:27.13,0:08:29.16,Sub,,0,0,0,,With my current strength, I can barely control it.
+Dialogue: 0,0:08:30.01,0:08:31.60,Sub,,0,0,0,,But as long as I have this artifact,
+Dialogue: 0,0:08:32.37,0:08:35.24,Sub,,0,0,0,,it will allow me to comprehend this spell unique to the second step
+Dialogue: 0,0:08:35.57,0:08:36.88,Sub,,0,0,0,,ahead of time.
+Dialogue: 0,0:08:38.45,0:08:40.36,Sub,,0,0,0,,This object is not the true Mountains and Rivers Painting.
+Dialogue: 0,0:08:41.09,0:08:42.33,Sub,,0,0,0,,Rather, it relies on a spell
+Dialogue: 0,0:08:42.49,0:08:45.56,Sub,,0,0,0,,to imprint the Mountains and Rivers Dao onto the painting.
+Dialogue: 0,0:08:49.89,0:08:50.76,Sub,,0,0,0,,Although it's a fake,
+Dialogue: 0,0:08:51.65,0:08:53.89,Sub,,0,0,0,,it was enough to withstand the Moongazer Serpent's attacks.
+Dialogue: 0,0:08:54.53,0:08:56.04,Sub,,0,0,0,,It's an excellent defensive artifact.
+Dialogue: 0,0:08:59.41,0:09:00.44,Sub,,0,0,0,,Unfortunately, this object
+Dialogue: 0,0:09:00.77,0:09:03.04,Sub,,0,0,0,,was damaged by the Ancient God's finger.
+Dialogue: 0,0:09:04.41,0:09:05.28,Sub,,0,0,0,,If I get the chance,
+Dialogue: 0,0:09:06.45,0:09:07.92,Sub,,0,0,0,,I'll definitely try to repair it.
+Dialogue: 0,0:09:11.25,0:09:13.36,Sub,,0,0,0,,This looks just like an ordinary mortal emperor's crown,
+Dialogue: 0,0:09:14.17,0:09:15.68,Sub,,0,0,0,,nothing about it is particularly remarkable.
+Dialogue: 0,0:09:19.17,0:09:21.64,Sub,,0,0,0,,But it faced the Ancient God's finger head on
+Dialogue: 0,0:09:23.13,0:09:24.96,Sub,,0,0,0,,without even being damaged.
+Dialogue: 0,0:09:26.57,0:09:27.88,Sub,,0,0,0,,This is no ordinary item.
+Dialogue: 0,0:09:30.53,0:09:31.52,Sub,,0,0,0,,These 5 gems
+Dialogue: 0,0:09:32.33,0:09:33.80,Sub,,0,0,0,,contain the 5 elements.
+Dialogue: 0,0:09:39.01,0:09:40.60,Sub,,0,0,0,,This energy isn't very strong.
+Dialogue: 0,0:09:41.33,0:09:43.60,Sub,,0,0,0,,It felt like it was looking for something on me.
+Dialogue: 0,0:09:45.85,0:09:46.56,Sub,,0,0,0,,Maybe...
+Dialogue: 0,0:09:54.81,0:09:56.52,Sub,,0,0,0,,Red Butterfly of planet Suzaku
+Dialogue: 0,0:09:57.09,0:09:58.40,Sub,,0,0,0,,had a Five Elements body.
+Dialogue: 0,0:10:00.37,0:10:02.52,Sub,,0,0,0,,Could this object be related to her ?
+Dialogue: 0,0:10:04.21,0:10:05.32,Sub,,0,0,0,,Greed also said that
+Dialogue: 0,0:10:05.97,0:10:08.92,Sub,,0,0,0,,he used the souls of 9999 mortal emperors
+Dialogue: 0,0:10:09.37,0:10:11.04,Sub,,0,0,0,,in order to control this artifact.
+Dialogue: 0,0:10:11.97,0:10:14.32,Sub,,0,0,0,,Perhaps only an emperor with a Five Elements body
+Dialogue: 0,0:10:15.57,0:10:16.92,Sub,,0,0,0,,can unleash its true strength.
+Dialogue: 0,0:10:19.61,0:10:20.60,Sub,,0,0,0,,Its materials
+Dialogue: 0,0:10:21.29,0:10:22.96,Sub,,0,0,0,,likely come from ancient times.
+Dialogue: 0,0:10:24.13,0:10:26.68,Sub,,0,0,0,,Even the Ancient God's memory doesn't recognize it.
+Dialogue: 0,0:10:28.17,0:10:29.68,Sub,,0,0,0,,I'll decide what to do with it another day.
+Dialogue: 0,0:10:33.89,0:10:34.84,Sub,,0,0,0,,Heaven Defying Bead...
+Dialogue: 0,0:10:42.49,0:10:46.09,Sub,,0,0,0,,{\fad(600,600)\pos(1660,612)}3 months later
+Dialogue: 0,0:10:52.33,0:10:53.80,Sub,,0,0,0,,Only one last step
+Dialogue: 0,0:10:55.93,0:10:56.96,Sub,,0,0,0,,to become its master.
+Dialogue: 0,0:10:59.41,0:11:00.73,Sub,,0,0,0,,I, Wang Lin, began cultivating
+Dialogue: 0,0:11:01.65,0:11:03.04,Sub,,0,0,0,,thanks to this bead.
+Dialogue: 0,0:11:04.45,0:11:05.93,Sub,,0,0,0,,Back then, I left the Heng Yue Sect,
+Dialogue: 0,0:11:06.57,0:11:07.64,Sub,,0,0,0,,to risk seeking the Dao
+Dialogue: 0,0:11:08.05,0:11:09.12,Sub,,0,0,0,,and I almost died a hundred times.
+Dialogue: 0,0:11:11.33,0:11:12.88,Sub,,0,0,0,,I have waited 1000 years
+Dialogue: 0,0:11:14.61,0:11:16.72,Sub,,0,0,0,,to complete the Heaven Defying Bead.
+Dialogue: 0,0:11:18.13,0:11:20.24,Sub,,0,0,0,,This bead has accompanied me for far too long.
+Dialogue: 0,0:11:21.73,0:11:22.56,Sub,,0,0,0,,But I still
+Dialogue: 0,0:11:23.05,0:11:24.76,Sub,,0,0,0,,know very little about it.
+Dialogue: 0,0:11:28.33,0:11:29.96,Sub,,0,0,0,,After all those efforts,
+Dialogue: 0,0:11:31.65,0:11:32.80,Sub,,0,0,0,,Heaven Defying Bead,
+Dialogue: 0,0:11:34.37,0:11:35.76,Sub,,0,0,0,,let me see
+Dialogue: 0,0:11:37.09,0:11:39.32,Sub,,0,0,0,,what secrets you hide.
+Dialogue: 0,0:12:16.57,0:12:17.32,Sub,,0,0,0,,This big door...
+Dialogue: 0,0:12:18.09,0:12:18.96,Sub,,0,0,0,,What is it ?
+Dialogue: 0,0:12:25.53,0:12:26.72,Sub,,0,0,0,,Such a strong pressure !
+Dialogue: 0,0:12:27.73,0:12:29.48,Sub,,0,0,0,,This power doesn't come from a higher realm,
+Dialogue: 0,0:12:30.33,0:12:32.36,Sub,,0,0,0,,it's a shudder from the depths of my soul.
+Dialogue: 0,0:12:33.25,0:12:35.08,Sub,,0,0,0,,As if before this great door, we cultivators
+Dialogue: 0,0:12:36.01,0:12:37.48,Sub,,0,0,0,,can only shatter our Dao
+Dialogue: 0,0:12:37.89,0:12:38.88,Sub,,0,0,0,,and kneel in submission,
+Dialogue: 0,0:12:39.73,0:12:41.20,Sub,,0,0,0,,unable to resist.
+Dialogue: 0,0:12:43.73,0:12:45.50,Sub,,0,0,0,,The divide between mortal and immortal...
+Dialogue: 0,0:12:45.81,0:12:47.45,Sub,,0,0,0,,The divide between the heavens and the earth...
+Dialogue: 0,0:12:47.61,0:12:48.80,Sub,,0,0,0,,This kind of feeling
+Dialogue: 0,0:12:49.85,0:12:52.64,Sub,,0,0,0,,is something I haven't felt in a thousand years !
+Dialogue: 0,0:12:53.41,0:12:54.68,Sub,,0,0,0,,But my Dao
+Dialogue: 0,0:12:55.57,0:12:57.40,Sub,,0,0,0,,can't be shaken even by Gods and Demons.
+Dialogue: 0,0:12:58.53,0:13:00.12,Sub,,0,0,0,,That was 1000 years ago...
+Dialogue: 0,0:13:00.77,0:13:01.56,Sub,,0,0,0,,And today,
+Dialogue: 0,0:13:02.05,0:13:03.04,Sub,,0,0,0,,even more so !
+Dialogue: 0,0:13:03.61,0:13:05.64,Sub,,0,0,0,,Using a door to break my Dao...
+Dialogue: 0,0:13:06.77,0:13:07.60,Sub,,0,0,0,,You can dream on !
+Dialogue: 0,0:13:08.65,0:13:09.56,Sub,,0,0,0,,Heaven Defying Bead,
+Dialogue: 0,0:13:10.09,0:13:11.28,Sub,,0,0,0,,no matter what you are,
+Dialogue: 0,0:13:12.33,0:13:13.92,Sub,,0,0,0,,I'm the one who completed you !
+Dialogue: 0,0:13:14.97,0:13:16.24,Sub,,0,0,0,,If the heavens kill someone I care for,
+Dialogue: 0,0:13:17.29,0:13:18.52,Sub,,0,0,0,,I'll slaughter the heavens.
+Dialogue: 0,0:13:19.93,0:13:21.28,Sub,,0,0,0,,If you defy me,
+Dialogue: 0,0:13:22.33,0:13:24.36,Sub,,0,0,0,,then I will destroy your defiance !
+Dialogue: 0,0:13:36.33,0:13:37.36,Sub,,0,0,0,,The pressure has dissipated
+Dialogue: 0,0:13:38.69,0:13:40.56,Sub,,0,0,0,,and this giant arm has appeared once again.
+Dialogue: 0,0:13:41.69,0:13:43.32,Sub,,0,0,0,,But this arm isn't an Ancient God's.
+Dialogue: 0,0:13:44.65,0:13:46.64,Sub,,0,0,0,,Could it be a special restriction guarding the door ?
+Dialogue: 0,0:13:49.17,0:13:51.12,Sub,,0,0,0,,The Heaven Defying Bead was already full of mysteries
+Dialogue: 0,0:13:51.53,0:13:53.64,Sub,,0,0,0,,and now, it's even more mysterious.
+Dialogue: 0,0:13:55.25,0:13:56.64,Sub,,0,0,0,,I need to test it a bit more.
+Dialogue: 0,0:14:06.73,0:14:07.16,Sub,,0,0,0,,Go !
+Dialogue: 0,0:14:11.61,0:14:12.12,Sub,,0,0,0,,This is...
+Dialogue: 0,0:14:14.33,0:14:15.12,Sub,,0,0,0,,the power of laws !
+Dialogue: 0,0:14:17.01,0:14:18.32,Sub,,0,0,0,,If I try to advance by force,
+Dialogue: 0,0:14:19.33,0:14:20.88,Sub,,0,0,0,,I will be annihilated for sure.
+Dialogue: 0,0:14:28.21,0:14:30.32,Sub,,0,0,0,,Where does that giant door lead to ?
+Dialogue: 0,0:14:32.25,0:14:33.80,Sub,,0,0,0,,And what was that arm ?
+Dialogue: 0,0:14:35.93,0:14:37.16,Sub,,0,0,0,,The Heaven Defying Bead is complete,
+Dialogue: 0,0:14:37.77,0:14:39.40,Sub,,0,0,0,,an enormous opportunity is right before my eyes.
+Dialogue: 0,0:14:40.57,0:14:42.52,Sub,,0,0,0,,What did I do wrong ?
+Dialogue: 0,0:14:54.33,0:14:54.88,Sub,,0,0,0,,This is...
+Dialogue: 0,0:14:56.25,0:14:59.17,Card,,0,0,0,,{\pos(294,495)\fad(300,300)}Thunder Pool\NSouthern Domain\NAllheaven Star System
+Dialogue: 0,0:15:29.53,0:15:30.88,Sub,,0,0,0,,The thunder energy in this pool
+Dialogue: 0,0:15:31.57,0:15:33.78,Sub,,0,0,0,,is far greater than that of the previous planet.
+Dialogue: 0,0:15:34.77,0:15:37.09,Sub,,0,0,0,,Even the Thunder Beast doesn't dare to go too deep.
+Dialogue: 0,0:15:37.97,0:15:38.76,Sub,,0,0,0,,Guard me from here.
+Dialogue: 0,0:15:49.93,0:15:50.49,Sub,,0,0,0,,Master,
+Dialogue: 0,0:15:51.09,0:15:52.33,Sub,,0,0,0,,such massive thunder energy...
+Dialogue: 0,0:15:53.21,0:15:54.73,Sub,,0,0,0,,I have no objections if you want to go in
+Dialogue: 0,0:15:55.37,0:15:57.20,Sub,,0,0,0,,but could you leave me outside ?
+Dialogue: 0,0:16:02.89,0:16:04.36,Sub,,0,0,0,,With my current physical body,
+Dialogue: 0,0:16:05.33,0:16:06.40,Sub,,0,0,0,,coming this far
+Dialogue: 0,0:16:06.85,0:16:07.88,Sub,,0,0,0,,is already the limit.
+Dialogue: 0,0:16:09.41,0:16:10.93,Sub,,0,0,0,,The thunder here is very strong.
+Dialogue: 0,0:16:11.53,0:16:13.48,Sub,,0,0,0,,It's an excellent place to practice the Thunder Origin Spell.
+Dialogue: 0,0:16:14.73,0:16:17.12,Sub,,0,0,0,,It will definitely allow me to refine origin energy.
+Dialogue: 0,0:16:19.17,0:16:20.00,Sub,,0,0,0,,Or maybe...
+Dialogue: 0,0:16:21.53,0:16:22.96,Sub,,0,0,0,,the Heaven Defying Bead guided me here
+Dialogue: 0,0:16:23.85,0:16:25.60,Sub,,0,0,0,,to use me to refine origin energy ?
+Dialogue: 0,0:16:55.53,0:16:56.32,Sub,,0,0,0,,Indeed !
+Dialogue: 0,0:16:57.77,0:16:59.72,Sub,,0,0,0,,Origin energy can help reopen the Heaven Defying Door.
+Dialogue: 0,0:17:01.73,0:17:02.72,Sub,,0,0,0,,The door reappeared
+Dialogue: 0,0:17:03.57,0:17:05.48,Sub,,0,0,0,,but I'm still no match for this giant arm.
+Dialogue: 0,0:17:06.45,0:17:08.48,Sub,,0,0,0,,Since Heaven Defying Bead has summoned the door again,
+Dialogue: 0,0:17:09.45,0:17:10.62,Sub,,0,0,0,,could it be that there is something
+Dialogue: 0,0:17:10.93,0:17:13.08,Sub,,0,0,0,,that can counter the giant arm in this place ?
+Dialogue: 0,0:17:22.25,0:17:23.08,Sub,,0,0,0,,Now or never !
+Dialogue: 0,0:17:29.85,0:17:31.44,Sub,,0,0,0,,Let me see what lies
+Dialogue: 0,0:17:32.53,0:17:33.84,Sub,,0,0,0,,behind this door !
+Dialogue: 0,0:17:37.61,0:17:40.53,Card,,0,0,0,,{\fad(300,300)\pos(331,458)}Heaven Defying Space
+Dialogue: 0,0:17:58.21,0:17:59.16,Sub,,0,0,0,,Do you know
+Dialogue: 0,0:17:59.17,0:17:59.68,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:18:00.01,0:18:01.12,Sub,,0,0,0,,what is the Dao ?
+Dialogue: 0,0:18:02.29,0:18:02.85,Sub,,0,0,0,,Do you know
+Dialogue: 0,0:18:03.69,0:18:04.72,Sub,,0,0,0,,or do you not ?
+Dialogue: 0,0:18:07.01,0:18:07.84,Sub,,0,0,0,,You don't know.
+Dialogue: 0,0:18:11.01,0:18:12.80,Sub,,0,0,0,,Then you are willing to seek the Dao.
+Dialogue: 0,0:18:30.53,0:18:31.92,Sub,,0,0,0,,The birth and destruction of planets,
+Dialogue: 0,0:18:32.57,0:18:34.00,Sub,,0,0,0,,the reincarnation cycle of all beings,
+Dialogue: 0,0:18:34.73,0:18:36.64,Sub,,0,0,0,,are all manifestations of the Dao.
+Dialogue: 0,0:18:37.29,0:18:38.17,Sub,,0,0,0,,It's enough
+Dialogue: 0,0:18:39.21,0:18:40.89,Sub,,0,0,0,,for one seeking the Dao in the morning
+Dialogue: 0,0:18:41.69,0:18:42.52,Sub,,0,0,0,,to die by the sunset.
+Dialogue: 0,0:18:44.25,0:18:45.32,Sub,,0,0,0,,Those seeking the Dao
+Dialogue: 0,0:18:46.09,0:18:47.28,Sub,,0,0,0,,only understand during death.
+Dialogue: 0,0:18:48.69,0:18:49.56,Sub,,0,0,0,,What a pity...
+Dialogue: 0,0:18:50.57,0:18:52.77,Sub,,0,0,0,,The power of the Life and Death reincarnation cycle is the Dao.
+Dialogue: 0,0:18:53.17,0:18:55.04,Sub,,0,0,0,,The cycle of karma is also the Dao.
+Dialogue: 0,0:18:55.61,0:18:56.80,Sub,,0,0,0,,That's all there is to it.
+Dialogue: 0,0:18:59.33,0:19:00.60,Sub,,0,0,0,,Mountains rise and fall,
+Dialogue: 0,0:19:01.13,0:19:02.24,Sub,,0,0,0,,stones know this.
+Dialogue: 0,0:19:03.17,0:19:04.52,Sub,,0,0,0,,Rivers flow to the sea,
+Dialogue: 0,0:19:04.85,0:19:06.12,Sub,,0,0,0,,water knows this.
+Dialogue: 0,0:19:07.09,0:19:08.44,Sub,,0,0,0,,The sun breaks through the clouds,
+Dialogue: 0,0:19:08.93,0:19:10.32,Sub,,0,0,0,,birds know this.
+Dialogue: 0,0:19:11.57,0:19:13.76,Sub,,0,0,0,,All of these things contain the Dao.
+Dialogue: 0,0:19:15.13,0:19:17.05,Sub,,0,0,0,,But unless you become that thing yourself,
+Dialogue: 0,0:19:17.53,0:19:19.76,Sub,,0,0,0,,you can't perceive its Dao.
+Dialogue: 0,0:19:22.09,0:19:23.80,Sub,,0,0,0,,The condensation and dissipation of planets
+Dialogue: 0,0:19:24.65,0:19:26.92,Sub,,0,0,0,,and the Life and Death reincarnation cycle are the Dao.
+Dialogue: 0,0:19:28.05,0:19:31.72,Sub,,0,0,0,,The peace of all beings and the cycle of karma are also the Dao.
+Dialogue: 0,0:19:33.61,0:19:35.44,Sub,,0,0,0,,But what causes them to rise ?
+Dialogue: 0,0:19:35.81,0:19:37.32,Sub,,0,0,0,,And what causes them to cease ?
+Dialogue: 0,0:19:38.49,0:19:40.20,Sub,,0,0,0,,Have you ever thought of that ?
+Dialogue: 0,0:19:44.17,0:19:45.44,Sub,,0,0,0,,All phenomena in the universe
+Dialogue: 0,0:19:46.45,0:19:47.80,Sub,,0,0,0,,originate from within oneself.
+Dialogue: 0,0:19:49.97,0:19:50.76,Sub,,0,0,0,,So this
+Dialogue: 0,0:19:52.41,0:19:53.64,Sub,,0,0,0,,is the Dao.
+Dialogue: 0,0:19:55.17,0:19:56.48,Sub,,0,0,0,,The goal of seeking the Dao
+Dialogue: 0,0:19:57.77,0:19:59.08,Sub,,0,0,0,,is to find yourself.
+Dialogue: 0,0:20:14.37,0:20:15.08,Sub,,0,0,0,,This silhouette...
+Dialogue: 0,0:20:17.37,0:20:18.32,Sub,,0,0,0,,Who is it ?
+Dialogue: 0,0:04:39.89,0:04:43.77,Music,,0,0,0,,{\fad(300,300}I've had my share of wounds,
+Dialogue: 0,0:04:41.93,0:04:43.77,Music,,0,0,0,,{\fad(300,300}now I want to fight back.
+Dialogue: 0,0:04:43.85,0:04:47.61,Music,,0,0,0,,{\fad(300,300}Is my destiny a wall of restrictions
+Dialogue: 0,0:04:47.77,0:04:52.73,Music,,0,0,0,,{\fad(300,300}that's blocking all my hopes
+Dialogue: 0,0:04:50.29,0:04:52.73,Music,,0,0,0,,{\fad(300,300}for life ?
+Dialogue: 0,0:04:55.13,0:04:59.25,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:04:56.77,0:04:59.25,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:04:59.33,0:05:02.77,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:05:02.99,0:05:08.37,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:05:05.49,0:05:08.37,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:05:09.77,0:05:13.89,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:05:10.81,0:05:13.89,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:05:14.17,0:05:17.73,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:05:14.93,0:05:17.73,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:05:17.93,0:05:21.77,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:05:19.88,0:05:21.77,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:05:22.01,0:05:25.33,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:05:25.89,0:05:31.41,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:05:28.61,0:05:31.41,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:05:31.45,0:05:38.73,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:05:33.29,0:05:38.73,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:05:39.01,0:05:48.49,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:05:45.05,0:05:48.49,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:05:48.61,0:05:54.65,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:05:51.57,0:05:54.65,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+Dialogue: 0,0:06:12.17,0:06:17.77,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:06:14.89,0:06:17.77,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:06:17.77,0:06:25.69,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:06:20.05,0:06:25.69,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:06:26.33,0:06:35.29,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:06:31.69,0:06:35.29,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:06:35.33,0:06:42.17,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:06:37.85,0:06:42.17,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+Dialogue: 0,0:20:51.82,0:20:57.30,Music,,0,0,0,,{\fad(600,600)}Ask
+Dialogue: 0,0:20:53.42,0:20:55.22,Stamp,,0,0,0,,{\pos(1514,677)}Qi Condensation
+Dialogue: 0,0:20:54.34,0:20:57.38,Music,,0,0,0,,{\fad(600,600)}the perilous path filled with countless blades.
+Dialogue: 0,0:20:56.86,0:20:58.50,Stamp,,0,0,0,,{\pos(1299,685)}Foundation Establishment
+Dialogue: 0,0:20:58.02,0:21:04.18,Music,,0,0,0,,{\fad(600,600)}Can the mundane world be shattered
+Dialogue: 0,0:20:59.38,0:21:01.82,Stamp,,0,0,0,,{\pos(1557,705)\fad(800,000)}Core Formation
+Dialogue: 0,0:21:02.58,0:21:05.26,Stamp,,0,0,0,,{\fad(800,000)\pos(1557,705)}Nascent Soul
+Dialogue: 0,0:21:00.82,0:21:04.18,Music,,0,0,0,,{\fad(600,600)}by a child's steadfast heart ?
+Dialogue: 0,0:21:04.30,0:21:10.42,Music,,0,0,0,,{\fad(600,600)}If the laws of this world
+Dialogue: 0,0:21:06.14,0:21:08.70,Stamp,,0,0,0,,{\pos(368,638)\fad(800,300)}Soul Formation
+Dialogue: 0,0:21:09.02,0:21:11.90,Stamp,,0,0,0,,{\pos(1445,688)\fad(800,000)}Soul Transformation
+Dialogue: 0,0:21:07.10,0:21:10.42,Music,,0,0,0,,{\fad(600,600)}stand in the way,
+Dialogue: 0,0:21:11.38,0:21:17.22,Music,,0,0,0,,{\fad(600,600)}I'll defy the universe to tread the heavens
+Dialogue: 0,0:21:15.22,0:21:18.18,Stamp,,0,0,0,,{\pos(1574,688)\fad(800,000)}Ascendant
+Dialogue: 0,0:21:13.58,0:21:17.22,Music,,0,0,0,,{\fad(600,600)}and ask this question to the sky.
+Dialogue: 0,0:21:17.66,0:21:23.10,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:21:20.04,0:21:23.10,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:21:24.26,0:21:30.18,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:21:26.82,0:21:30.18,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:21:30.58,0:21:35.94,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:21:33.10,0:21:35.94,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:21:35.94,0:21:43.46,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:21:38.26,0:21:43.46,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:21:44.42,0:21:47.86,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:21:45.86,0:21:47.86,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:21:47.98,0:21:51.70,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:21:49.30,0:21:51.70,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:21:51.78,0:21:57.42,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:21:53.38,0:21:57.42,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:21:57.74,0:22:01.26,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:21:59.10,0:22:01.26,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:22:01.26,0:22:04.82,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:22:02.30,0:22:04.82,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:22:04.90,0:22:10.22,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:22:06.66,0:22:10.22,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:22:11.58,0:22:16.46,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:22:12.90,0:22:16.46,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:22:31.02,0:22:34.70,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:22:32.66,0:22:34.70,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:22:34.78,0:22:38.54,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:22:36.06,0:22:38.54,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:22:38.54,0:22:44.22,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:22:40.22,0:22:44.22,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:22:44.50,0:22:48.06,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:22:45.86,0:22:48.06,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:22:48.05,0:22:51.66,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:22:49.02,0:22:51.66,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:22:51.66,0:22:57.26,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:22:53.62,0:22:57.26,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:22:57.98,0:23:03.34,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:22:58.82,0:23:03.34,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+
