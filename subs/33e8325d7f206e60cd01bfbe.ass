@@ -1,0 +1,398 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,20,20,18,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,8,10,10,18,1
+Style: high,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,50,1
+Style: highitalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,50,1
+Style: screen_text,Verdana,20,&H00F0E8E4,&H000000FF,&H006F635C,&H00000000,-1,0,0,0,100,100,0,0,1,1,0,8,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:10.94,0:00:14.13,Default,Phoenix,0,0,0,,Someone... Anyone!
+Dialogue: 0,0:00:14.99,0:00:16.97,Default,Phoenix,0,0,0,,Protect Irene-sama!
+Dialogue: 0,0:00:22.04,0:00:26.73,Default,Malaxus,0,0,0,,You're going to do a very \Nimportant job for us.
+Dialogue: 0,0:00:30.92,0:00:33.61,italics,Irene,0,0,0,,The High Priest of Yatan, Malaxus...
+Dialogue: 0,0:00:34.53,0:00:38.39,italics,Irene,0,0,0,,With the power of thousands, no, tens \Nof thousands of sacrifices and curses,
+Dialogue: 0,0:00:38.74,0:00:41.41,italics,Irene,0,0,0,,he drove the king of Vangust mad
+Dialogue: 0,0:00:41.74,0:00:45.15,italics,Irene,0,0,0,,and caused a plague in \Nthe lands of Count Raven.
+Dialogue: 0,0:00:45.64,0:00:46.80,italics,Irene,0,0,0,,He's a monster.
+Dialogue: 0,0:00:52.61,0:00:55.82,italics,Irene,0,0,0,,Doran, please give me strength!
+Dialogue: 0,0:01:18.30,0:01:19.83,sign_generic,Sign,0,0,0,,{\fad(51,0)\bord3\blur2\an1\fs17\b1\fnGeorgia\c&H095DF8&\3c&HBFBEC1&\t(0,1469,\fs16)\move(365.999,253.999,359.333,248.667,0,1450)}O{\c&H0A27EB&}v{\c&H1828CE&}e{\c&H1026F3&\}r{\c&H1705C3&}g{\c&H1306A0&}e{\c&H0F028F&}a{\c&H090544&}r{\c&H211D2F&}e{\c&H000000&}d
+Dialogue: 0,0:01:19.83,0:01:22.93,sign_generic,Sign,0,0,0,,{\fad(0,1080)\bord3\blur2\an1\fs16\b1\fnGeorgia\c&H095DF8&\3c&HBFBEC1&\t(0,273,\3c&HFEFEFE&)\t(0,273,\c&H252525&)\pos(359.333,248.667)}O{\c&H0A27EB&\t(0,273,\c&H666767&)}v{\c&H1828CE&\t(0,273,\c&H363636&)}e{\c&H1026F3&\t(0,273,\c&H7E7E7E&)}r{\c&H1705C3&\t(0,273,\c&H5E5E5E&)}g{\c&H1306A0&\t(0,273,\c&H252525&)}e{\c&H0F028F&\t(0,273,\c&H666767&)}a{\c&H090544&\t(0,273,\c&H363636&)}r{\c&H211D2F&\t(0,273,\c&H7E7E7E&)}e{\c&H000000&\t(0,273,\c&H5E5E5E&)}d
+Dialogue: 0,0:02:27.85,0:02:30.21,Default,Grid,0,0,0,,I've finally got it!
+Dialogue: 0,0:02:30.21,0:02:32.12,Default,Grid,0,0,0,,Dainsleif!
+Dialogue: 0,0:02:32.08,0:02:33.23,screen_text,Sign,0,0,0,,{\fs10\fad(133,0)\c&H6756A9&\3c&H4A4663&\pos(320.667,230)}Dainsleif (Replica)
+Dialogue: 0,0:02:33.93,0:02:36.53,italics,Grid,0,0,0,,If I enhance it, everyone \Nwill think I'm so cool!
+Dialogue: 0,0:02:36.75,0:02:41.36,Default,Khan,0,0,0,,I can't believe you found the picture of \NPagma's Sword Dance my ancestors left!
+Dialogue: 0,0:02:41.81,0:02:45.34,Default,Khan,0,0,0,,You're the man I respect the most!
+Dialogue: 0,0:02:45.65,0:02:50.25,Default,Grid,0,0,0,,You know, I'd like to get \Nthat armor, Valhalla, too.
+Dialogue: 0,0:02:53.90,0:02:56.74,Default,Khan,0,0,0,,You're still tired from your journey.
+Dialogue: 0,0:02:56.74,0:02:58.97,Default,Khan,0,0,0,,Get some rest first.
+Dialogue: 0,0:03:00.45,0:03:01.92,Default,Grid,0,0,0,,He changed the subject.
+Dialogue: 0,0:03:05.60,0:03:07.51,Default,Man,0,0,0,,Is Grid-sama here?
+Dialogue: 0,0:03:07.96,0:03:09.68,Default,Grid,0,0,0,,That's me.
+Dialogue: 0,0:03:09.95,0:03:13.35,Default,Man,0,0,0,,Administrator Valdi wishes to \Nspeak to you at the castle.
+Dialogue: 0,0:03:13.35,0:03:15.53,Default,Man,0,0,0,,He says it's urgent.
+Dialogue: 0,0:03:24.03,0:03:26.53,Default,Grid,0,0,0,,Wow! Check it out!
+Dialogue: 0,0:03:26.89,0:03:29.70,Default,Grid,0,0,0,,There's a forge in the castle, too, huh?
+Dialogue: 0,0:03:29.70,0:03:31.81,Default,Valdi,0,0,0,,I won't waste your time.
+Dialogue: 0,0:03:31.81,0:03:35.17,Default,Valdi,0,0,0,,I want you to make something for me, fast.
+Dialogue: 0,0:03:35.52,0:03:43.18,Default,Valdi,0,0,0,,As you know, the Blood Witch, Yura, \Nhas become the Eighth Servant of Yatan,
+Dialogue: 0,0:03:43.18,0:03:46.26,Default,Valdi,0,0,0,,and with that, the church \Nhas become far stronger.
+Dialogue: 0,0:03:47.45,0:03:53.89,Default,Valdi,0,0,0,,Kinbai Fortress, one of the strongest \Nin our territory, has fallen.
+Dialogue: 0,0:03:54.44,0:03:55.67,italics,Grid,0,0,0,,Yura, huh?
+Dialogue: 0,0:03:56.03,0:03:58.15,italics,Grid,0,0,0,,I don't like the sound of this.
+Dialogue: 0,0:03:58.15,0:04:01.27,Default,Valdi,0,0,0,,I'd like you to make this shield for us,
+Dialogue: 0,0:04:01.27,0:04:04.84,Default,Valdi,0,0,0,,to help stop their invasion.
+Dialogue: 0,0:04:11.25,0:04:14.31,italics,System,0,0,0,,You have learned the recipe \Nfor the Divine Shield.
+Dialogue: 0,0:04:14.77,0:04:17.33,screen_text,Sign,0,0,0,,{\fad(129,0)\fs10\b0\pos(320,121.333)}Quest
+Dialogue: 0,0:04:14.77,0:04:17.33,screen_text,Sign,0,0,0,,{\fs10\fad(129,0)\pos(320,159.333)\3c&H7A7471&}A Deal with the Administrator 2 (AA)
+Dialogue: 1,0:04:14.77,0:04:17.33,screen_text,Sign,0,0,0,,{\fs14\bord0.75\fad(129,0)\b0\c&HD3D0CC&\pos(320,170)}Construct and turn in the "Divine Shield"\Nto stop the Yatan Church's invasion.\N\NClear Condition: Create and turn in a "Divine Shield"\Nof epic class or greater within two days.\NClear Reward: Depends on quality.\N\NFailure: Deal is canceled.\NConnected quests will be lost.
+Dialogue: 0,0:04:14.77,0:04:17.33,screen_text,Sign,0,0,0,,{\fad(129,0)\an8\bord0\p1\fscy220\alpha&H5&\c&H8B7261&\pos(320,170.667)}m 0 0 l 320 0 320 58 0 58
+Dialogue: 0,0:04:15.15,0:04:17.33,italics,System,0,0,0,,A new quest has been generated.
+Dialogue: 0,0:04:18.09,0:04:19.40,italicstop,System,0,0,0,,A Divine Shield contains
+Dialogue: 0,0:04:19.40,0:04:22.29,italicstop,System,0,0,0,,the protective blessing of \NRebecca, the goddess of light.
+Dialogue: 0,0:04:21.89,0:04:23.49,italics,Grid,0,0,0,,A Divine Shield, huh?
+Dialogue: 0,0:04:22.29,0:04:25.29,italicstop,System,0,0,0,,It is powerful against \Ndarkness-type monsters, demons,
+Dialogue: 0,0:04:23.49,0:04:26.55,italics,Grid,0,0,0,,This is my chance to make the money \NI couldn't make during my hunt!
+Dialogue: 0,0:04:25.29,0:04:27.79,italicstop,System,0,0,0,,and members of the Yatan Church.
+Dialogue: 0,0:04:29.54,0:04:34.14,Default,Valdi,0,0,0,,I've brought a priest here \Nto help bless the shield.
+Dialogue: 0,0:04:35.21,0:04:39.15,Default,Cassus,0,0,0,,I am a servant of Rebecca-sama, \Nthe goddess of light.
+Dialogue: 0,0:04:39.15,0:04:42.11,Default,Cassus,0,0,0,,My name is Cassus.
+Dialogue: 0,0:04:42.35,0:04:44.52,Default,Grid,0,0,0,,Uh... hi...
+Dialogue: 0,0:04:50.67,0:04:52.83,italics,Grid,0,0,0,,Mythril is tough to refine.
+Dialogue: 0,0:04:53.11,0:04:55.37,italics,Grid,0,0,0,,I won't be able to make more than two.
+Dialogue: 0,0:04:55.37,0:04:58.83,italics,Grid,0,0,0,,And if I get a rare, the deal is off.
+Dialogue: 0,0:04:59.26,0:05:02.46,italics,Grid,0,0,0,,I can't mess this up,\Nfor my family's sake, too!
+Dialogue: 0,0:05:07.12,0:05:11.93,Default,Toban,0,0,0,,Master, I've found out who the girl \Nwho took down Faker really was.
+Dialogue: 0,0:05:11.93,0:05:13.60,Default,Jishuka,0,0,0,,Okay. Let's hear it.
+Dialogue: 0,0:05:13.60,0:05:14.43,Default,Toban,0,0,0,,Of course.
+Dialogue: 0,0:05:14.43,0:05:18.40,Default,Toban,0,0,0,,She gave her name as "Erina" during the \NWinstone item crafting competition,
+Dialogue: 0,0:05:18.40,0:05:20.31,Default,Toban,0,0,0,,but her real name is Euphemina.
+Dialogue: 0,0:05:21.62,0:05:22.86,Default,Jishuka,0,0,0,,Euphemina?
+Dialogue: 0,0:05:23.22,0:05:27.07,Default,Toban,0,0,0,,For the moment, it seems she has \Nno affiliation with our enemies,
+Dialogue: 0,0:05:27.07,0:05:29.07,Default,Toban,0,0,0,,the Giant Guild, but...
+Dialogue: 0,0:05:30.62,0:05:33.08,Default,Jishuka,0,0,0,,We'll be in trouble if they \Nstart going after her.
+Dialogue: 0,0:05:33.08,0:05:37.86,Default,Jishuka,0,0,0,,There are only a few blacksmiths in \Nthis game who can make good equipment.
+Dialogue: 0,0:05:38.54,0:05:43.24,Default,Jishuka,0,0,0,,Every guild needs someone who can \Nmake something like those jaffa arrows.
+Dialogue: 0,0:05:43.78,0:05:47.62,Default,Jishuka,0,0,0,,We'll use Euphemina as a clue to find \Nthe blacksmith we're really after,
+Dialogue: 0,0:05:47.62,0:05:48.77,Default,Jishuka,0,0,0,,no matter what it takes!
+Dialogue: 0,0:05:48.77,0:05:49.68,Default,All,0,0,0,,Right!
+Dialogue: 0,0:05:52.89,0:05:56.56,Default,Grid,0,0,0,,I pulled it off in time, just barely...
+Dialogue: 0,0:05:57.53,0:06:01.48,Default,Grid,0,0,0,,So? Were you able to imbue it \Nwith holy power or whatever?
+Dialogue: 0,0:06:01.77,0:06:02.70,Default,Cassus,0,0,0,,Yes.
+Dialogue: 0,0:06:04.71,0:06:08.74,Default,Cassus,0,0,0,,Rebecca-sama answered my prayer.
+Dialogue: 0,0:06:08.74,0:06:10.47,Default,Grid,0,0,0,,Wait, seriously?!
+Dialogue: 0,0:06:11.26,0:06:12.73,Default,Grid,0,0,0,,Let's take a look...
+Dialogue: 0,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\blur2.5\fad(133,0)\c&HD4C56B&\frx346\fry26\pos(222,116.666)\frz21.05\3c&H574A43&}Divine Shield
+Dialogue: 0,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\b0\blur1\bord0.5\fad(133,0)\frx346\fry26\3c&H6E6764&\frz23.03\c&HD7D6CA&\pos(238,177.999)}Class: {\c&HCAA06D&}Rare
+Dialogue: 1,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\b0\fad(133,0)\c&HE5E5E5&\3c&H6C6D64&\frz24.17\frx346\fry20\pos(206.667,214)}Durability
+Dialogue: 1,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\b0\fad(133,0)\c&HE5E5E5&\3c&H6C6D64&\frz24.17\frx346\fry20\pos(219.334,238)}Defense
+Dialogue: 1,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\b0\fad(133,0)\c&HE5E5E5&\3c&H6C6D64&\frz24.17\frx346\fry20\pos(208,274.667)}Magic Resistance
+Dialogue: 0,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\blur3\an8\bord0\p1\fscy220\frx6\fry10\alpha&H0&\c&H737764&\fad(133,0)\frz24.77\pos(201.334,211)}m 0 0 l 90 0 90 12 0 12
+Dialogue: 0,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\blur3\an8\bord0\p1\fscy220\frx6\fry10\alpha&H0&\c&H737764&\fad(133,0)\frz24.77\pos(210.667,239)}m 0 0 l 90 0 90 12 0 12
+Dialogue: 0,0:06:13.26,0:06:14.62,screen_text,Sign,0,0,0,,{\blur3\an8\bord0\p1\fscy220\frx6\fry10\alpha&H0&\c&H666B56&\fad(133,0)\frz24.77\pos(219.334,264)}m 0 0 l 112 0 112 12 0 13
+Dialogue: 0,0:06:17.32,0:06:19.31,Default,Grid,0,0,0,,This thing ain't blessed, \Nyou dickwad.
+Dialogue: 0,0:06:19.31,0:06:20.54,Default,Cassus,0,0,0,,Er, no.
+Dialogue: 0,0:06:21.38,0:06:23.21,Default,Cassus,0,0,0,,The one she blessed was...
+Dialogue: 0,0:06:23.65,0:06:25.42,Default,Cassus,0,0,0,,this one.
+Dialogue: 0,0:06:25.73,0:06:27.09,screen_text,Sign,0,0,0,,{\fs15\bord0.5\fad(133,0)\c&H3994C2&\pos(212,140)\3c&H4D4540&\frx16\fry350\frz1.03}Perfect Divine Shield
+Dialogue: 0,0:06:25.92,0:06:31.17,italicstop,System,0,0,0,,Crafting a legendary item has \Nincreased all your stats by 25.
+Dialogue: 0,0:06:29.70,0:06:33.97,Default,Grid,0,0,0,,I did it! Legendary, hell yeah!
+Dialogue: 0,0:06:31.17,0:06:33.97,italicstop,System,0,0,0,,Your fame throughout the continent \Nhas increased by 1,000.
+Dialogue: 0,0:06:34.76,0:06:36.97,Default,Valdi,0,0,0,,Did you finish the shield?
+Dialogue: 0,0:06:37.81,0:06:39.81,Default,Grid,0,0,0,,Pretty perfect, right?
+Dialogue: 0,0:06:39.81,0:06:42.18,Default,Grid,0,0,0,,Now, cough up the cash.
+Dialogue: 0,0:06:42.18,0:06:43.76,Default,Valdi,0,0,0,,We'll pay later.
+Dialogue: 0,0:06:43.76,0:06:45.52,Default,Valdi,0,0,0,,First, you need to leave.
+Dialogue: 0,0:06:45.52,0:06:47.70,Default,Grid,0,0,0,,What?! That wasn't the deal!
+Dialogue: 0,0:06:47.70,0:06:51.50,Default,Valdi,0,0,0,,Funds are tight since \Nthe start of the war.
+Dialogue: 0,0:06:51.50,0:06:52.94,Default,Grid,0,0,0,,Then give it back!
+Dialogue: 0,0:06:52.94,0:06:55.03,Default,Grid,0,0,0,,I'm not running a charity!
+Dialogue: 0,0:06:56.01,0:06:59.04,Default,Valdi,0,0,0,,How arrogant. Throw him in the dungeon.
+Dialogue: 0,0:06:59.04,0:07:01.54,Default,Grid,0,0,0,,Wha... This is bullshit!
+Dialogue: 0,0:06:59.38,0:07:01.82,Default,Valdi,0,0,0,,Bring it to him.
+Dialogue: 0,0:07:01.82,0:07:03.25,Default,Grid,0,0,0,,Hey! Give me my money!
+Dialogue: 0,0:07:03.25,0:07:04.80,Default,Grid,0,0,0,,Shield thief!
+Dialogue: 0,0:07:03.25,0:07:05.78,Default,Cassus,0,0,0,,Rebecca, goddess of light!
+Dialogue: 0,0:07:07.21,0:07:09.09,Default,Cassus,0,0,0,,Light of Purification!
+Dialogue: 0,0:07:15.31,0:07:17.76,Default,Cassus,0,0,0,,I suspected something was off.
+Dialogue: 0,0:07:18.00,0:07:22.34,Default,Cassus,0,0,0,,Only the clergy of Rebecca \Ncan use the shield.
+Dialogue: 0,0:07:22.34,0:07:26.93,Default,Cassus,0,0,0,,But they never asked for a \Npaladin who could equip it.
+Dialogue: 0,0:07:26.93,0:07:28.75,Default,Grid,0,0,0,,Wh-What's going on?
+Dialogue: 0,0:07:28.75,0:07:32.70,Default,Cassus,0,0,0,,If they made us make something they \Ncouldn't use, it could only be...
+Dialogue: 0,0:07:33.00,0:07:34.78,Default,Cassus,0,0,0,,because they intended to steal it.
+Dialogue: 0,0:07:34.78,0:07:36.69,Default,Cassus,0,0,0,,They're followers of Yatan!
+Dialogue: 0,0:07:44.54,0:07:46.67,Default,Musta,0,0,0,,You saw through my disguise.
+Dialogue: 0,0:07:46.67,0:07:49.30,Default,Grid,0,0,0,,Who the hell are you?! \NHand over my shield!
+Dialogue: 0,0:07:49.30,0:07:54.09,Default,Cassus,0,0,0,,If he can even hold the Divine Shield, \Nhe must be a powerful Yatan follower.
+Dialogue: 0,0:07:55.18,0:07:59.89,Default,Musta,0,0,0,,You are a mere priest of Rebecca. \NYou cannot stop me, for I am Musta—
+Dialogue: 0,0:08:07.58,0:08:10.03,Default,Isabel,0,0,0,,My hunch was correct, I see.
+Dialogue: 0,0:08:13.97,0:08:16.20,screen_text,Sign,0,0,0,,{\bord3\blur3\fad(252,185)\c&H0FF2F1&\3c&H4FC1E2&\move(320,41.333,320,60,0,1920))}Isabel
+Dialogue: 0,0:08:16.20,0:08:19.11,italics,Grid,0,0,0,,Another NPC? What the hell's going on?
+Dialogue: 0,0:08:19.11,0:08:22.57,Default,Cassus,0,0,0,,Isabel-sama, you should really \Nleave the walls intact.
+Dialogue: 0,0:08:22.57,0:08:24.62,Default,Isabel,0,0,0,,This makes for a much cooler entrance!
+Dialogue: 0,0:08:25.00,0:08:27.88,Default,Isabel,0,0,0,,And you, Yatan cultist...
+Dialogue: 0,0:08:34.97,0:08:41.27,Default,Isabel,0,0,0,,First, tell me why you \Nwant the Divine Shield.
+Dialogue: 0,0:08:42.13,0:08:44.73,Default,Musta,0,0,0,,Th-That holy weapon...
+Dialogue: 0,0:08:44.73,0:08:47.84,Default,Musta,0,0,0,,Why is one of Rebecca's Daughters here?
+Dialogue: 0,0:08:47.84,0:08:50.40,Default,Isabel,0,0,0,,Now, start talking.
+Dialogue: 0,0:08:55.61,0:08:56.73,Default,Cassus,0,0,0,,Isabel-sama!
+Dialogue: 0,0:08:57.49,0:09:00.08,Default,Isabel,0,0,0,,He wants to play tag now, does he?
+Dialogue: 0,0:09:02.75,0:09:06.25,italics,Grid,0,0,0,,Is this a quest where \NI get the shield back?
+Dialogue: 0,0:09:06.25,0:09:08.96,italics,Grid,0,0,0,,I should be seeing a window \Nany second now, right?
+Dialogue: 0,0:09:14.80,0:09:17.14,Default,Grid,0,0,0,,It's been thirty minutes \Nand there's still no window.
+Dialogue: 0,0:09:18.39,0:09:21.60,Default,Grid,0,0,0,,Give me back my shield!
+Dialogue: 0,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\fscy120\c&HD8D3D3&\frx6\fry10\frz5.579\pos(271.999,42.001)}Guild
+Dialogue: 1,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\bord0.75\fs12\c&HD8D3D3&\frx6\fry10\frz8.375\pos(335.999,113.334)}Main Quests
+Dialogue: 0,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\an8\bord0\p1\fscy220\frx6\fry10\frz8.375\alpha&H0&\c&HA48C7A&\pos(338.667,112)}m 0 0 l 100 0 100 6 0 6
+Dialogue: 1,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\b0\bord0.75\fs12\c&HD8D3D3&\frx6\fry10\frz8.375\pos(339.332,148.667)}Quest
+Dialogue: 1,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\bord0.75\fs12\c&HD8D3D3&\frx6\fry10\frz8.375\pos(343.332,166.667)}Find the Blacksmith
+Dialogue: 1,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\b0\bord0.75\fs8\c&HD8D3D3&\frx6\fry10\pos(345.332,186.668)\frz8.991}Find and Recruit the Nameless Master
+Dialogue: 1,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\b0\bord0.75\fs12\c&HD8D3D3&\frx6\fry10\frz8.375\pos(351.999,225.334)}Quest
+Dialogue: 1,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\bord0.75\fs12\c&HD8D3D3&\frx6\fry10\frz10.61\pos(355.332,243.334)}Eliminate Euphemina
+Dialogue: 0,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\blur2\an8\bord0\p1\fscy220\frx6\fry10\frz8.375\alpha&H0&\c&HA48C7A&\pos(339.334,149.334)}m 0 0 l 32 0 32 6 0 6
+Dialogue: 0,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\blur2\an8\bord0\p1\fscy220\frx6\fry10\alpha&H0&\c&HA48C7A&\frz10.01\pos(354.667,238.666)}m 0 0 l 120 0 120 10 0 10
+Dialogue: 0,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\blur2\an8\bord0\p1\fscy220\frx6\fry10\frz8.375\alpha&H0&\c&HA48C7A&\pos(343.334,162)}m 0 0 l 120 0 120 18 0 18
+Dialogue: 0,0:09:21.60,0:09:25.81,screen_text,Sign,0,0,0,,{\blur2\an8\bord0\p1\fscy220\frx6\fry10\frz8.375\alpha&H0&\c&HA48C7A&\pos(352.001,224)}m 0 0 l 32 0 32 6 0 6
+Dialogue: 0,0:09:23.50,0:09:27.32,Default,Regas,0,0,0,,I need to hurry and find that blacksmith,
+Dialogue: 0,0:09:27.32,0:09:29.68,Default,Regas,0,0,0,,or I'll incur the master's wrath again.
+Dialogue: 0,0:09:31.92,0:09:34.58,Default,Regas,0,0,0,,Oh, Grid-san, was it?
+Dialogue: 0,0:09:38.45,0:09:42.53,Default,Grid,0,0,0,,You're the annoying macho man \NI met in Bairan Village...
+Dialogue: 0,0:09:42.98,0:09:44.17,Default,Grid,0,0,0,,Regas, was it?
+Dialogue: 0,0:09:44.17,0:09:46.12,Default,Regas,0,0,0,,You remember me!
+Dialogue: 0,0:09:46.12,0:09:47.69,Default,Regas,0,0,0,,What's wrong?
+Dialogue: 0,0:09:47.69,0:09:49.33,Default,Regas,0,0,0,,You look kinda down.
+Dialogue: 0,0:09:49.33,0:09:51.31,italics,Grid,0,0,0,,Oh, right. He's...
+Dialogue: 0,0:09:52.51,0:09:54.88,italics,Grid,0,0,0,,a do-gooder and a moron!
+Dialogue: 0,0:09:56.82,0:10:01.38,Default,Grid,0,0,0,,The item I made was stolen \Nby the Yatan Church!
+Dialogue: 0,0:10:01.38,0:10:02.22,Default,Regas,0,0,0,,What?!
+Dialogue: 0,0:10:02.22,0:10:03.64,Default,Grid,0,0,0,,I want to die!
+Dialogue: 0,0:10:04.49,0:10:06.51,Default,Regas,0,0,0,,Don't say that!
+Dialogue: 0,0:10:07.27,0:10:09.04,Default,Regas,0,0,0,,I'll help you!
+Dialogue: 0,0:10:09.04,0:10:11.09,Default,Regas,0,0,0,,Don't give up on life!
+Dialogue: 0,0:10:09.87,0:10:12.28,Default,Jishuka,0,0,0,,What the hell do you think you're doing?!
+Dialogue: 0,0:10:18.99,0:10:19.91,Default,Regas,0,0,0,,Owie!
+Dialogue: 0,0:10:19.91,0:10:24.08,Default,Jishuka,0,0,0,,You're helping other people instead \Nof doing your own damn work, huh?
+Dialogue: 0,0:10:24.08,0:10:26.75,Default,Grid,0,0,0,,W-Wow, she's hot.
+Dialogue: 0,0:10:26.75,0:10:31.36,Default,Regas,0,0,0,,Oh, this is Jishuka-san, \Nguildmaster of the Tzedakah Guild.
+Dialogue: 0,0:10:31.36,0:10:33.84,Default,Jishuka,0,0,0,,I'm sorry, but Regas is busy.
+Dialogue: 0,0:10:34.07,0:10:36.19,Default,Jishuka,0,0,0,,He doesn't have time to help other people.
+Dialogue: 0,0:10:36.19,0:10:38.00,Default,Grid,0,0,0,,Hey, you don't get to decide that!
+Dialogue: 0,0:10:38.00,0:10:39.93,Default,Grid,0,0,0,,He said he'd help me!
+Dialogue: 0,0:10:40.15,0:10:42.92,Default,Jishuka,0,0,0,,You're the one who just showed up \Nout of nowhere to beg for help!
+Dialogue: 0,0:10:42.92,0:10:46.60,Default,Grid,0,0,0,,Please! Give me the macho man! \NI'm begging you!
+Dialogue: 0,0:10:46.84,0:10:48.58,Default,Crowd,0,0,0,,What's that? A lover's quarrel?
+Dialogue: 0,0:10:47.72,0:10:49.85,Default,Crowd,0,0,0,,In the middle of the street?
+Dialogue: 0,0:10:50.08,0:10:52.17,Default,Jishuka,0,0,0,,Oh, fine...
+Dialogue: 0,0:10:52.17,0:10:53.81,Default,Jishuka,0,0,0,,I'll let Regas decide.
+Dialogue: 0,0:10:53.81,0:10:55.22,Default,Jishuka,0,0,0,,Will that work?
+Dialogue: 0,0:10:56.50,0:10:59.37,Default,Regas,0,0,0,,Helping the weak! Chivalry!
+Dialogue: 0,0:11:00.03,0:11:01.76,Default,Regas,0,0,0,,Let's go, Grid-san!
+Dialogue: 0,0:11:01.76,0:11:02.48,Default,Grid,0,0,0,,Macho!
+Dialogue: 0,0:11:02.48,0:11:03.53,Default,Jishuka,0,0,0,,Tch!
+Dialogue: 0,0:11:03.53,0:11:04.99,Default,Jishuka,0,0,0,,Damn it!
+Dialogue: 0,0:11:05.35,0:11:08.83,Default,Jishuka,0,0,0,,That martial arts otaku \Nis in for a lecture later.
+Dialogue: 0,0:11:08.83,0:11:10.46,Default,Woman A,0,0,0,,That wimpy-looking dude
+Dialogue: 0,0:11:10.72,0:11:13.06,Default,Woman A,0,0,0,,went up against Erina in the \Ncrafting competition, right?
+Dialogue: 0,0:11:13.06,0:11:15.26,Default,Woman B,0,0,0,,Yeah. He was with Khan-san.
+Dialogue: 0,0:11:17.31,0:11:20.59,Default,Malaxus,0,0,0,,We'll have the Divine Shield soon, too.
+Dialogue: 0,0:11:22.32,0:11:26.05,Default,Malaxus,0,0,0,,If we offer a sacrifice to endow \Nthe shield with dark magic,
+Dialogue: 0,0:11:26.51,0:11:31.31,Default,Malaxus,0,0,0,,its holy power will \Nchange into great evil.
+Dialogue: 0,0:11:42.54,0:11:46.81,Default,Malaxus,0,0,0,,And the curse will cover all of Eternal.
+Dialogue: 0,0:11:53.36,0:11:55.69,Default,Cassus,0,0,0,,It's no good! We lost him!
+Dialogue: 0,0:11:55.69,0:11:59.09,Default,Isabel,0,0,0,,He should be close. \NWe must find him, no matter what!
+Dialogue: 0,0:11:59.09,0:11:59.88,Default,Cassus,0,0,0,,Right!
+Dialogue: 0,0:12:04.74,0:12:07.17,Default,Musta,0,0,0,,Damn her sense of smell...
+Dialogue: 0,0:12:09.64,0:12:11.39,Default,Musta,0,0,0,,Malaxus-sama...
+Dialogue: 0,0:12:11.39,0:12:14.73,Default,Musta,0,0,0,,I'm sorry I couldn't bring you the shield.
+Dialogue: 0,0:12:17.31,0:12:19.23,Default,Musta,0,0,0,,Rebecca's Daughters...
+Dialogue: 0,0:12:19.48,0:12:22.81,Default,Musta,0,0,0,,I lay a curse on your clan!
+Dialogue: 0,0:12:30.62,0:12:32.24,Default,Grid,0,0,0,,Regas-san!
+Dialogue: 0,0:12:32.24,0:12:33.07,Default,Regas,0,0,0,,Yes?
+Dialogue: 0,0:12:33.07,0:12:36.39,Default,Grid,0,0,0,,What if this mountain isn't \Nthe right spot, either?
+Dialogue: 0,0:12:37.29,0:12:39.25,Default,Regas,0,0,0,,Then we'll head to the next mountain!
+Dialogue: 0,0:12:39.55,0:12:40.74,Default,Grid,0,0,0,,Seriously?
+Dialogue: 0,0:12:40.74,0:12:44.23,Default,Regas,0,0,0,,That sure is some cool armor, though.
+Dialogue: 0,0:12:45.37,0:12:48.78,Default,Grid,0,0,0,,Anyway, you're sure there's \Na Yatan hideout here?
+Dialogue: 0,0:12:49.25,0:12:50.22,Default,Regas,0,0,0,,Yes.
+Dialogue: 0,0:12:51.24,0:12:53.68,Default,Regas,0,0,0,,One of my training buddies told me
+Dialogue: 0,0:12:51.24,0:12:53.68,screen_text,Sign,0,0,0,,{\fs18\fad(259,0)\pos(117.333,14.5)\c&HD5CBC1&\3c&H766C65&}Map
+Dialogue: 0,0:12:51.24,0:12:53.68,screen_text,Sign,0,0,0,,{\fs10\fad(259,0)\c&HE2CCC1&\3c&H807369&\pos(201.333,22.5)}Luluf Mountain
+Dialogue: 0,0:12:53.95,0:12:56.75,Default,Regas,0,0,0,,that since the battles with the \Nallied army are heating up,
+Dialogue: 0,0:12:56.75,0:12:59.15,Default,Regas,0,0,0,,they've made bases everywhere.
+Dialogue: 0,0:13:09.03,0:13:12.49,Default,Grid,0,0,0,,There aren't any cultists \Non watch. It's so quiet.
+Dialogue: 0,0:13:12.49,0:13:15.16,Default,Regas,0,0,0,,This may not be just an ordinary hideout.
+Dialogue: 0,0:13:22.87,0:13:25.09,Default,Malaxus,0,0,0,,Unwelcome guests, huh?
+Dialogue: 0,0:13:34.87,0:13:37.02,screen_text,Sign,0,0,0,,{\fad(130,0)\move(309.333,85.333,330,85.333,0,2150))\c&HD7D6E4&\3c&H534F68&\frz1.409\frx20\fry20}Sixth Servant of Yatan Malaxus\Nhas appeared.
+Dialogue: 0,0:13:35.19,0:13:37.02,italics,System,0,0,0,,You have entered combat.
+Dialogue: 0,0:13:37.02,0:13:42.01,italics,System,0,0,0,,The powerful Yatan magics of \NMalaxus, Sixth Servant of Yatan,
+Dialogue: 0,0:13:42.01,0:13:47.17,italics,System,0,0,0,,will apply status effects of terror, \Nweakening, and immobility.
+Dialogue: 0,0:13:49.61,0:13:51.58,Default,Grid,0,0,0,,Debuffs at the start of the battle, huh?
+Dialogue: 0,0:13:52.32,0:13:56.54,Default,Malaxus,0,0,0,,I thought you were Musta, \Nbringing me the Divine Shield.
+Dialogue: 0,0:13:56.82,0:13:59.45,Default,Grid,0,0,0,,Damn it! So stealing it was your idea?
+Dialogue: 0,0:13:59.45,0:14:01.00,Default,Grid,0,0,0,,Give it back, now!
+Dialogue: 0,0:14:01.00,0:14:03.35,Default,Malaxus,0,0,0,,You know of the shield?
+Dialogue: 0,0:14:03.35,0:14:04.96,Default,Malaxus,0,0,0,,Then you must die!
+Dialogue: 0,0:14:07.62,0:14:08.72,Default,Grid,0,0,0,,Regas-san!
+Dialogue: 0,0:14:14.67,0:14:18.56,Default,Regas,0,0,0,,He's too strong for a sparring partner.
+Dialogue: 0,0:14:20.86,0:14:22.48,Default,Malaxus,0,0,0,,I'm impressed.
+Dialogue: 0,0:14:22.48,0:14:24.97,Default,Malaxus,0,0,0,,You can survive my magic?
+Dialogue: 0,0:14:24.97,0:14:27.40,Default,Malaxus,0,0,0,,Are you like Yura?
+Dialogue: 0,0:14:27.40,0:14:30.57,Default,Grid,0,0,0,,Yura? I'm nothing like that woman!
+Dialogue: 0,0:14:30.57,0:14:33.13,Default,Malaxus,0,0,0,,You're a foe of Yatan?
+Dialogue: 0,0:14:33.13,0:14:34.78,Default,Malaxus,0,0,0,,Then I will show no mercy!
+Dialogue: 0,0:14:35.99,0:14:37.74,Default,Grid,0,0,0,,Fast Reflexes!
+Dialogue: 0,0:14:38.07,0:14:40.71,italicstop,System,0,0,0,,The Blacksmith's Wrath activated.
+Dialogue: 0,0:14:39.67,0:14:42.29,Default,Grid,0,0,0,,I'm glad I buffed myself \Nbefore we came inside!
+Dialogue: 0,0:14:42.71,0:14:45.30,Default,Grid,0,0,0,,+5 Dainsleif!
+Dialogue: 0,0:14:46.11,0:14:48.17,Default,Grid,0,0,0,,Here I go!
+Dialogue: 0,0:14:48.64,0:14:50.32,Default,Grid,0,0,0,,Pagma's Sword Dance!
+Dialogue: 0,0:15:06.94,0:15:08.78,Default,Malaxus,0,0,0,,An amusing skill.
+Dialogue: 0,0:15:08.78,0:15:10.95,Default,Malaxus,0,0,0,,But if it doesn't hit me,\Nit means nothing!
+Dialogue: 0,0:15:15.65,0:15:17.57,Default,Grid,0,0,0,,What's with that cape?
+Dialogue: 0,0:15:17.57,0:15:20.04,Default,Grid,0,0,0,,I'll have to fire it off \Na bunch of times...
+Dialogue: 0,0:15:20.04,0:15:23.60,italics,Grid,0,0,0,,No, I don't have the mana \Nto use it that often.
+Dialogue: 0,0:15:23.60,0:15:26.00,italics,Grid,0,0,0,,I have to think about when I use it next.
+Dialogue: 0,0:15:26.41,0:15:27.21,italics,Grid,0,0,0,,Shit...
+Dialogue: 0,0:15:27.21,0:15:30.17,Default,Malaxus,0,0,0,,Weak... You're weak!
+Dialogue: 0,0:15:30.17,0:15:32.88,Default,Malaxus,0,0,0,,Fools, the both of you!
+Dialogue: 0,0:15:35.26,0:15:37.03,Default,Malaxus,0,0,0,,Now die!
+Dialogue: 0,0:15:44.94,0:15:48.69,Default,Jishuka,0,0,0,,If you don't want to get shot like \Nthat monster, stay out of my way!
+Dialogue: 0,0:15:48.69,0:15:49.95,Default,Regas,0,0,0,,Master!
+Dialogue: 0,0:15:49.95,0:15:51.65,Default,Jishuka,0,0,0,,I followed you.
+Dialogue: 0,0:15:55.32,0:15:57.91,Default,Jishuka,0,0,0,,Listen. Keep your eyes on him!
+Dialogue: 0,0:15:58.19,0:15:59.45,Default,Grid,0,0,0,,Is that...
+Dialogue: 0,0:16:00.00,0:16:01.54,Default,Grid,0,0,0,,a special jaffa arrow?
+Dialogue: 0,0:16:01.54,0:16:03.07,Default,Grid,0,0,0,,I made that!
+Dialogue: 0,0:16:04.46,0:16:05.98,Default,Jishuka,0,0,0,,So it {\i1}was{\i0} you...
+Dialogue: 0,0:16:06.48,0:16:08.32,Default,Malaxus,0,0,0,,Fools!
+Dialogue: 0,0:16:08.32,0:16:12.22,Default,Malaxus,0,0,0,,I have surpassed humanity! \NWhat can you possibly do to me?
+Dialogue: 0,0:16:13.25,0:16:15.54,Default,Jishuka,0,0,0,,Surpassed? Yeah, right.
+Dialogue: 0,0:16:15.54,0:16:16.91,Default,Jishuka,0,0,0,,You're just prey.
+Dialogue: 0,0:16:16.91,0:16:20.90,Default,Jishuka,0,0,0,,Prey for the Tzedakah Guild!
+Dialogue: 0,0:16:23.69,0:16:26.62,Default,Malaxus,0,0,0,,Me? Prey?
+Dialogue: 0,0:16:26.62,0:16:28.29,Default,Malaxus,0,0,0,,How amusing.
+Dialogue: 0,0:16:28.29,0:16:31.36,Default,Malaxus,0,0,0,,I shall sacrifice you to Yatan!
+Dialogue: 0,0:16:31.36,0:16:32.69,Default,Toban,0,0,0,,Shield of Endurance!
+Dialogue: 0,0:16:32.92,0:16:37.24,Default,Jishuka,0,0,0,,You think those weak attacks will work? \NGive us all you've got!
+Dialogue: 0,0:16:38.95,0:16:41.58,Default,Regas,0,0,0,,First, let me have the \Nhonor of fighting you!
+Dialogue: 0,0:16:43.00,0:16:45.10,Default,Regas,0,0,0,,Penetrating Fist!
+Dialogue: 0,0:16:50.40,0:16:51.64,Default,Pon,0,0,0,,Take this!
+Dialogue: 0,0:16:55.34,0:16:57.05,Default,Pon,0,0,0,,He was able to react to that attack!
+Dialogue: 0,0:16:57.05,0:16:59.61,Default,Vantner,0,0,0,,Pon! You're trying to \Nsteal my glory again?
+Dialogue: 0,0:17:00.16,0:17:03.36,Default,Pon,0,0,0,,A DPS does the damage while \Nthe Guardian Knight tanks!
+Dialogue: 0,0:17:03.36,0:17:05.86,Default,Pon,0,0,0,,Did you lose your brain \Nalong with your hair?
+Dialogue: 0,0:17:05.86,0:17:07.00,Default,Vantner,0,0,0,,What did you say to me?!
+Dialogue: 0,0:17:07.00,0:17:11.52,Default,Vantner,0,0,0,,I'll show you how powerful a \Nfull-strength Guardian Knight is!
+Dialogue: 0,0:17:10.27,0:17:12.25,top,Malaxus,0,0,0,,Pathetic...
+Dialogue: 0,0:17:12.25,0:17:13.32,Default,Malaxus,0,0,0,,Silence!
+Dialogue: 0,0:17:15.95,0:17:20.12,Default,Pon,0,0,0,,Mach Spear!
+Dialogue: 0,0:17:20.12,0:17:22.70,Default,Malaxus,0,0,0,,Don't underestimate my triple shield!
+Dialogue: 0,0:17:22.70,0:17:24.37,Default,Vantner,0,0,0,,Tomahawk!
+Dialogue: 0,0:17:26.55,0:17:28.71,Default,Vantner,0,0,0,,It only took out one?!
+Dialogue: 0,0:17:28.71,0:17:31.02,Default,Pon,0,0,0,,It's 'cause your weapon sucks!
+Dialogue: 0,0:17:31.02,0:17:34.01,Default,Pon,0,0,0,,We really do need a good blacksmith.
+Dialogue: 0,0:17:34.48,0:17:37.33,Default,Pon,0,0,0,,What? He can regenerate, too?
+Dialogue: 0,0:17:37.33,0:17:39.01,Default,Vantner,0,0,0,,All my hard work!
+Dialogue: 0,0:17:39.01,0:17:41.86,Default,Malaxus,0,0,0,,Enough of your insolence.
+Dialogue: 0,0:17:41.86,0:17:44.72,Default,Malaxus,0,0,0,,Maggots who would defy a god...
+Dialogue: 0,0:17:45.82,0:17:48.44,italics,System,0,0,0,,The powerful Yatan magics of \NMalaxus, Sixth Servant of Yatan,
+Dialogue: 0,0:17:48.44,0:17:53.17,italics,System,0,0,0,,will once again apply status effects \Nof terror, weakening, and immobility.
+Dialogue: 0,0:17:53.17,0:17:57.55,italics,System,0,0,0,,Malaxus's additional magic attack, \N"Anger of God," will activate.
+Dialogue: 0,0:17:59.99,0:18:03.70,Default,Toban,0,0,0,,A powerful debuff skill, magic \Nattacks, {\i1}and{\i0} regeneration?!
+Dialogue: 0,0:18:06.36,0:18:08.98,Default,Malaxus,0,0,0,,And now the moment of truth!
+Dialogue: 0,0:18:09.64,0:18:13.87,Default,Malaxus,0,0,0,,Watch carefully! This is how you will die!
+Dialogue: 0,0:18:15.74,0:18:17.05,Default,Vantner,0,0,0,,Regas...
+Dialogue: 0,0:18:17.05,0:18:18.76,Default,Pon,0,0,0,,Damn it all!
+Dialogue: 0,0:18:18.76,0:18:22.06,Default,Pon,0,0,0,,High-ranking players lose \Na ton of EXP when they die!
+Dialogue: 0,0:18:22.06,0:18:24.23,Default,Malaxus,0,0,0,,Offer your screams up to Malaxus!
+Dialogue: 0,0:18:24.23,0:18:25.37,italics,Jishuka,0,0,0,,What do I do?
+Dialogue: 0,0:18:25.37,0:18:28.27,italics,Jishuka,0,0,0,,Try to rescue him and \Nput everyone in danger?
+Dialogue: 0,0:18:28.27,0:18:31.44,italics,Jishuka,0,0,0,,Or give up on Regas and \Nconserve our strength?
+Dialogue: 0,0:18:32.16,0:18:36.28,Default,Grid,0,0,0,,Let go of the macho man, shithead!
+Dialogue: 0,0:18:37.95,0:18:39.86,Default,Grid,0,0,0,,Pagma's Sword Dance!
+Dialogue: 0,0:18:40.57,0:18:41.59,Default,Grid,0,0,0,,Sei!
+Dialogue: 0,0:18:45.08,0:18:48.20,italics,System,0,0,0,,Malaxus has been immobilized \Nfor three seconds.
+Dialogue: 0,0:18:48.71,0:18:49.60,top,Grid,0,0,0,,You okay?
+Dialogue: 0,0:18:48.71,0:18:49.60,italics,Malaxus,0,0,0,,Why?
+Dialogue: 0,0:18:49.94,0:18:54.29,italics,Malaxus,0,0,0,,I thought my body only feared Yatan!
+Dialogue: 0,0:18:51.14,0:18:53.87,top,Regas,0,0,0,,Thank you... Grid...
+Dialogue: 0,0:18:54.92,0:18:58.88,Default,Malaxus,0,0,0,,You cannot overpower me!
+Dialogue: 0,0:19:00.34,0:19:03.18,Default,Malaxus,0,0,0,,Who are you?!
+Dialogue: 0,0:19:05.72,0:19:08.50,Default,Laella,0,0,0,,This way! Quick!
+Dialogue: 0,0:19:09.39,0:19:11.32,Default,Grid,0,0,0,,L-Laella!
+Dialogue: 0,0:19:11.32,0:19:13.94,Default,Grid,0,0,0,,What's a world-class singer \Nin the real world doing here?!
+Dialogue: 0,0:19:13.94,0:19:16.16,Default,Regas,0,0,0,,She's a member of our guild.
+Dialogue: 0,0:19:16.16,0:19:17.64,Default,Grid,0,0,0,,I'm your biggest fan!
+Dialogue: 0,0:19:17.64,0:19:18.55,Default,Jishuka,0,0,0,,Hurry!
+Dialogue: 0,0:19:19.87,0:19:20.74,Default,Malaxus,0,0,0,,You won't get away!
+Dialogue: 0,0:19:25.50,0:19:27.66,Default,Malaxus,0,0,0,,You had a rat here, too?
+Dialogue: 0,0:19:32.39,0:19:34.13,Default,Faker,0,0,0,,My cloaking skill.
+Dialogue: 0,0:19:36.75,0:19:39.23,Default,Grid,0,0,0,,I don't know who you are, but nice timing!
+Dialogue: 0,0:19:44.08,0:19:48.56,Default,Malaxus,0,0,0,,Maggots... I will send you to \Nhell as a glorious sacrifice!
+Dialogue: 0,0:19:49.48,0:19:51.83,Default,Malaxus,0,0,0,,Noble master...
+Dialogue: 0,0:19:52.33,0:19:55.02,Default,Malaxus,0,0,0,,Unleash the hounds,
+Dialogue: 0,0:19:55.02,0:19:58.70,Default,Malaxus,0,0,0,,so that they may\Nfeast upon their flesh!
+Dialogue: 0,0:20:22.43,0:20:25.59,Default,Toban,0,0,0,,M-My unbreakable shield!
+Dialogue: 0,0:20:25.59,0:20:26.89,Default,Jishuka,0,0,0,,Stand fast!
+Dialogue: 0,0:20:26.89,0:20:30.06,Default,Jishuka,0,0,0,,If we can focus on defense and \Nbuy time for a counterattack...
+Dialogue: 0,0:20:32.14,0:20:33.70,Default,Malaxus,0,0,0,,How brave.
+Dialogue: 0,0:20:33.70,0:20:37.96,Default,Malaxus,0,0,0,,But did you think there \Nwas only one hound of hell?
+Dialogue: 0,0:20:46.67,0:20:49.67,Default,Malaxus,0,0,0,,Perish in anguish, fools.
+Dialogue: 0,0:20:56.59,0:21:00.80,Default,Grid,0,0,0,,How come I've gotta use \Nthe screwed-up one?
+Dialogue: 0,0:21:01.34,0:21:03.21,Default,Malaxus,0,0,0,,Wh-Why do you have that shield?
+Dialogue: 0,0:21:03.44,0:21:04.35,Default,Grid,0,0,0,,Shaddup!
+Dialogue: 0,0:21:04.35,0:21:06.88,Default,Grid,0,0,0,,I made it! So of course I've got it!
+Dialogue: 0,0:21:07.44,0:21:09.51,Default,Grid,0,0,0,,You stole the good one!
+Dialogue: 0,0:21:09.84,0:21:11.55,Default,Malaxus,0,0,0,,What's going on?
+Dialogue: 0,0:21:11.55,0:21:14.43,Default,Malaxus,0,0,0,,Where is Musta?!
+Dialogue: 0,0:21:14.80,0:21:18.98,Default,Jishuka,0,0,0,,Y-You made not only the jaffa \Narrows, but that shield, too?
+Dialogue: 0,0:21:20.35,0:21:21.74,Default,Grid,0,0,0,,What if I did?
+Dialogue: 0,0:21:23.33,0:21:26.61,italics,Jishuka,0,0,0,,He's not an ordinary blacksmith...
+Dialogue: 0,0:21:27.05,0:21:29.32,italics,Jishuka,0,0,0,,Does he have a hidden job?
+Dialogue: 0,0:21:29.70,0:21:32.36,Default,Regas,0,0,0,,Grid-san, please.
+Dialogue: 0,0:21:32.36,0:21:35.29,Default,Regas,0,0,0,,Help the Tzedakah Guild!
+Dialogue: 0,0:21:35.54,0:21:36.67,Default,Grid,0,0,0,,Regas-san...
+Dialogue: 0,0:21:37.55,0:21:40.36,italics,Grid,0,0,0,,I can't refuse if he's \Nasking me like that.
+Dialogue: 0,0:21:40.69,0:21:43.30,italics,Grid,0,0,0,,'Cause then I can make them \Npay me a shit ton of cash!
+Dialogue: 0,0:21:44.02,0:21:45.35,Default,Grid,0,0,0,,All right.
+Dialogue: 0,0:21:45.35,0:21:46.62,Default,Regas,0,0,0,,Grid-san!
+Dialogue: 0,0:21:46.62,0:21:49.46,Default,Grid,0,0,0,,But in exchange, we split the loot!
+Dialogue: 0,0:21:49.46,0:21:52.81,Default,Grid,0,0,0,,If you agree to split the gold \Nand item drops, I'll help you!
+Dialogue: 0,0:21:52.81,0:21:55.09,Default,Toban,0,0,0,,He wants half of it for himself?!
+Dialogue: 0,0:21:55.09,0:21:57.51,Default,Vantner,0,0,0,,Even though we rescued him for free?!
+Dialogue: 0,0:21:57.51,0:21:59.69,Default,Grid,0,0,0,,You're all in the same guild, right?
+Dialogue: 0,0:21:59.69,0:22:02.71,Default,Grid,0,0,0,,And it was Regas-san who helped me!
+Dialogue: 0,0:22:02.71,0:22:04.78,Default,Grid,0,0,0,,You don't get to say shit!
+Dialogue: 0,0:22:05.79,0:22:08.91,Default,Faker,0,0,0,,It's fine. Without that shield...
+Dialogue: 0,0:22:08.91,0:22:10.75,Default,Laella,0,0,0,,We would've failed the raid anyway.
+Dialogue: 0,0:22:11.28,0:22:13.49,Default,Pon,0,0,0,,You agree, right, Master?
+Dialogue: 0,0:22:14.11,0:22:14.91,Default,Jishuka,0,0,0,,Yeah.
+Dialogue: 0,0:22:16.95,0:22:17.90,Default,Jishuka,0,0,0,,Grid!
+Dialogue: 0,0:22:18.76,0:22:20.79,Default,Jishuka,0,0,0,,Join our party!
+Dialogue: 0,0:22:22.59,0:22:24.92,Default,Jishuka,0,0,0,,You're part of the Tzedakah Guild now!
+Dialogue: 0,0:22:26.61,0:22:28.74,Default,Grid,0,0,0,,Yeah, leave it to me.
+Dialogue: 0,0:22:30.46,0:22:34.23,italics,Grid,0,0,0,,Actually, I should've asked for \Na 70-30 split on the items.
+
