@@ -1,0 +1,937 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Gandhi Sans,72,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,2,10,10,10,1
+Style: Songs,Rosario,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,1,7,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:18.70,0:00:23.78,Main,,0,0,0,,Using a magical silver pole,\Nmoving around freely.
+Dialogue: 0,0:00:25.07,0:00:27.45,Main,,0,0,0,,Sometimes it's like\Nshe's flying in the sky.
+Dialogue: 0,0:00:29.18,0:00:32.01,Main,,0,0,0,,This is how I encountered pole dancing.
+Dialogue: 0,0:00:35.41,0:00:37.98,Main,,0,0,0,,My biggest worry at that\Ntime was that
+Dialogue: 0,0:00:38.74,0:00:42.91,Main,,0,0,0,,my beloved grandmother's\Nplanetarium was about to close.
+Dialogue: 0,0:00:43.79,0:00:46.76,Main,,0,0,0,,That's when I encountered\NAzumi-sensei's pole dancing,
+Dialogue: 0,0:00:46.78,0:00:49.36,Main,,0,0,0,,and my childhood friend\Nand best friend, Lilia
+Dialogue: 0,0:00:49.39,0:00:53.18,Main,,0,0,0,,We barged into\NAzumi-sensei's studio together.
+Dialogue: 0,0:00:54.06,0:00:58.12,Main,,0,0,0,,She said she was going to close the studio\Nbecause there were no students.
+Dialogue: 0,0:00:58.87,0:01:00.93,Main,,0,0,0,,When we desperately persisted,
+Dialogue: 0,0:01:01.42,0:01:05.63,Main,,0,0,0,,She promised to teach us if we could\Ngather two more students.
+Dialogue: 0,0:01:06.47,0:01:11.43,Main,,0,0,0,,Lilia and I immediately succeeded\Nin recruiting Mio, who loves cosplay.
+Dialogue: 0,0:01:12.06,0:01:15.74,Main,,0,0,0,,After that, Subaru, who came to the studio\Nfor a pizza delivery,
+Dialogue: 0,0:01:16.13,0:01:17.91,Main,,0,0,0,,Azumi-sensei pulled her in.
+Dialogue: 0,0:01:19.49,0:01:22.44,Main,,0,0,0,,Finally, the presentation\Nat the planetarium.
+Dialogue: 0,0:01:23.36,0:01:27.20,Main,,0,0,0,,A lot of people came,\Nand my grandmother was overjoyed.
+Dialogue: 0,0:01:28.20,0:01:32.30,Main,,0,0,0,,And then, I, we, became\Ncaptivated by
+Dialogue: 0,0:01:32.32,0:01:36.42,Main,,0,0,0,,pole dancing after experiencing\Nthat excitement!
+Dialogue: 0,0:01:38.95,0:01:40.84,Main,,0,0,0,,Is everyone here?
+Dialogue: 0,0:01:41.68,0:01:43.71,Main,,0,0,0,,This is our next goal!
+Dialogue: 0,0:01:44.59,0:01:45.65,Main,,0,0,0,,A competition?
+Dialogue: 0,0:01:46.08,0:01:47.93,Main,,0,0,0,,What?!
+Dialogue: 0,0:01:48.45,0:01:50.97,Main,,0,0,0,,Qualifying tournaments\Nare held in five blocks
+Dialogue: 0,0:01:51.35,0:01:53.89,Main,,0,0,0,,nationwide, and the top three\Nteams from each tournament,
+Dialogue: 0,0:01:54.30,0:01:57.63,Main,,0,0,0,,A total of 15 teams will compete\Nfor the top spot in pole dancing.
+Dialogue: 0,0:01:58.26,0:02:00.99,Main,,0,0,0,,That's the Pole Dancing Japan Cup!
+Dialogue: 0,0:02:01.61,0:02:04.53,Main,,0,0,0,,The tournament will determine\Nthe ranking based on the
+Dialogue: 0,0:02:04.55,0:02:07.75,Main,,0,0,0,,total score of three events:\Ntwo singles and one doubles.
+Dialogue: 0,0:02:08.27,0:02:10.15,Main,,0,0,0,,There are exactly four of you.
+Dialogue: 0,0:02:10.33,0:02:11.33,Main,,0,0,0,,Huh.
+Dialogue: 0,0:02:12.37,0:02:14.01,Main,,0,0,0,,How about it?
+Dialogue: 0,0:02:14.03,0:02:16.05,Main,,0,0,0,,Is everyone motivated?
+Dialogue: 0,0:02:20.43,0:02:22.50,Main,,0,0,0,,I'm glad we have a goal.
+Dialogue: 0,0:02:22.52,0:02:26.04,Main,,0,0,0,,Yeah. But it's a competition this time.
+Dialogue: 0,0:02:26.22,0:02:27.52,Main,,0,0,0,,Azumi-sensei.
+Dialogue: 0,0:02:27.54,0:02:30.37,Main,,0,0,0,,First, let's aim to top\Nthe regional qualifiers!
+Dialogue: 0,0:02:30.39,0:02:31.85,Main,,0,0,0,,There's no other option!
+Dialogue: 0,0:02:32.45,0:02:34.37,Main,,0,0,0,,She said that, didn't she?
+Dialogue: 0,0:02:34.40,0:02:37.53,Main,,0,0,0,,I wonder if we can even qualify?
+Dialogue: 0,0:02:37.55,0:02:40.35,Main,,0,0,0,,Well, before you\Nthink about that,
+Dialogue: 0,0:02:40.38,0:02:42.28,Main,,0,0,0,,there's something\Nyou need to do.
+Dialogue: 0,0:02:43.41,0:02:45.39,Main,,0,0,0,,In other words, a team name!
+Dialogue: 0,0:02:45.68,0:02:47.77,Main,,0,0,0,,A team name?
+Dialogue: 0,0:02:48.05,0:02:50.48,Main,,0,0,0,,Can't we just be Team Azumi Studio?
+Dialogue: 0,0:02:50.50,0:02:51.57,Main,,0,0,0,,No way!
+Dialogue: 0,0:02:52.15,0:02:54.50,Main,,0,0,0,,It's so obvious you haven't\Nthought about it at all!
+Dialogue: 0,0:02:54.94,0:02:56.74,Main,,0,0,0,,That's a no huh.
+Dialogue: 0,0:02:56.91,0:03:02.20,Main,,0,0,0,,A team name, huh? Hmm. Team Spirit!
+Dialogue: 0,0:03:02.38,0:03:03.38,Main,,0,0,0,,How about that?
+Dialogue: 0,0:03:03.57,0:03:04.03,Main,,0,0,0,,Huh?
+Dialogue: 0,0:03:04.13,0:03:05.61,Main,,0,0,0,,Team Warning Letter!
+Dialogue: 0,0:03:05.63,0:03:06.63,Main,,0,0,0,,Or something!
+Dialogue: 0,0:03:07.08,0:03:09.05,Main,,0,0,0,,What, are we delinquents?
+Dialogue: 0,0:03:09.08,0:03:10.10,Main,,0,0,0,,That's a bad image.
+Dialogue: 0,0:03:10.13,0:03:11.13,Main,,0,0,0,,What?
+Dialogue: 0,0:03:11.55,0:03:11.86,Main,,0,0,0,,Yes!
+Dialogue: 0,0:03:12.15,0:03:15.26,Main,,0,0,0,,Then, how about Magical Princess?
+Dialogue: 0,0:03:15.49,0:03:18.94,Main,,0,0,0,,The word "princess"\Nhas a nice ring to it, and
+Dialogue: 0,0:03:18.97,0:03:21.54,Main,,0,0,0,,it's cute, so I definitely\Nwant to include it!
+Dialogue: 0,0:03:22.10,0:03:23.61,Main,,0,0,0,,Princess, I like it!
+Dialogue: 0,0:03:25.14,0:03:28.56,Main,,0,0,0,,If possible, I'd also like to\Ninclude a word that symbolizes us.
+Dialogue: 0,0:03:31.04,0:03:32.55,Main,,0,0,0,,Like a move name?
+Dialogue: 0,0:03:32.57,0:03:33.43,Main,,0,0,0,,Bruise?
+Dialogue: 0,0:03:33.45,0:03:36.90,Main,,0,0,0,,No, {\i1}trick{\i0}. \NBruise. {\i1}Trick{\i0}!
+Dialogue: 0,0:03:37.11,0:03:40.05,Main,,0,0,0,,Then, Galaxy.
+Dialogue: 0,0:03:41.67,0:03:43.88,Main,,0,0,0,,Oh, how about Galaxy Princess?
+Dialogue: 0,0:03:44.57,0:03:47.13,Main,,0,0,0,,You know, the bruises\Nwe get during practice.
+Dialogue: 0,0:03:47.58,0:03:50.91,Main,,0,0,0,,Pole dancers call them\NPole Galaxies, right?
+Dialogue: 0,0:03:51.69,0:03:52.91,Main,,0,0,0,,Galaxy Princess.
+Dialogue: 0,0:03:53.71,0:03:54.71,Main,,0,0,0,,I kind of like it.
+Dialogue: 0,0:03:54.81,0:03:55.81,Main,,0,0,0,,Sounds good.
+Dialogue: 0,0:03:56.21,0:03:59.76,Main,,0,0,0,,Bruises, or rather, Galaxies,\Nare proof of our hard work.
+Dialogue: 0,0:04:00.31,0:04:04.31,Main,,0,0,0,,Plus, it also means the\Ngalaxy or starry sky, right?
+Dialogue: 0,0:04:04.67,0:04:07.99,Main,,0,0,0,,It might be perfect for us, since\Nwe debuted at a planetarium.
+Dialogue: 0,0:04:08.32,0:04:09.32,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:04:09.95,0:04:11.66,Main,,0,0,0,,Well, it's cute, so whatever.
+Dialogue: 0,0:04:12.81,0:04:15.18,Main,,0,0,0,,Huh, Galaxy Princess.
+Dialogue: 0,0:04:15.93,0:04:17.68,Main,,0,0,0,,Yeah, not a bad name.
+Dialogue: 0,0:04:18.03,0:04:19.15,Main,,0,0,0,,Alright, let's go with that.
+Dialogue: 0,0:04:20.33,0:04:21.76,Main,,0,0,0,,Entry complete.
+Dialogue: 0,0:04:22.00,0:04:25.59,Main,,0,0,0,,Alright, first, let's aim to\Ntop the qualifiers. Let's go!
+Dialogue: 0,0:04:25.75,0:04:27.00,Main,,0,0,0,,Woohoo!
+Dialogue: 0,0:04:28.51,0:04:32.29,Main,,0,0,0,,We have one month left until the\Nqualifiers, three months until the finals.
+Dialogue: 0,0:04:32.84,0:04:34.87,Main,,0,0,0,,Unlike the exhibition,\Nfor the competition,
+Dialogue: 0,0:04:34.89,0:04:37.51,Main,,0,0,0,,we'll need to incorporate\Nmore difficult tricks.
+Dialogue: 0,0:04:38.00,0:04:43.72,Main,,0,0,0,,So, to master those, we'll start\Nwith thorough physical training.
+Dialogue: 0,0:04:43.94,0:04:44.94,Main,,0,0,0,,Gah!
+Dialogue: 0,0:04:45.09,0:04:48.39,Main,,0,0,0,,What kind of physical\Ntraining will we be doing?
+Dialogue: 0,0:04:48.71,0:04:52.40,Main,,0,0,0,,We'll do muscle training,\Nflexibility training, and core training.
+Dialogue: 0,0:04:52.85,0:04:54.02,Main,,0,0,0,,Huh.
+Dialogue: 0,0:04:55.82,0:04:58.44,Main,,0,0,0,,Alright, alright, let's get started!
+Dialogue: 0,0:04:58.75,0:05:01.95,Main,,0,0,0,,Come on, come on,\Ncome on, let's go, let's go!
+Dialogue: 0,0:05:02.24,0:05:05.65,Main,,0,0,0,,More, more, stretch to your limit!
+Dialogue: 0,0:05:05.92,0:05:06.84,Main,,0,0,0,,Endure, endure!
+Dialogue: 0,0:05:06.84,0:05:08.50,Main,,0,0,0,,Don't go easy on yourself!
+Dialogue: 0,0:05:09.19,0:05:10.81,Main,,0,0,0,,It's like she's a different person.
+Dialogue: 0,0:05:10.83,0:05:13.21,Main,,0,0,0,,She's a demon! A demon is here!
+Dialogue: 0,0:05:16.46,0:05:19.24,Main,,0,0,0,,It's been a while since\Nmy blood's been pumping!
+Dialogue: 0,0:05:19.57,0:05:20.74,Main,,0,0,0,,Demon!
+Dialogue: 0,0:05:24.64,0:05:26.31,Main,,0,0,0,,Alright, that's it for today!
+Dialogue: 0,0:05:26.91,0:05:29.10,Main,,0,0,0,,Thank you!
+Dialogue: 0,0:05:32.57,0:05:34.86,Main,,0,0,0,,Ever since the competition\Nbecame our goal,
+Dialogue: 0,0:05:34.88,0:05:37.86,Main,,0,0,0,,Azumi-sensei's eyes have\Nchanged, haven't they?
+Dialogue: 0,0:05:38.24,0:05:41.65,Main,,0,0,0,,Yeah, I really think so.
+Dialogue: 0,0:05:42.23,0:05:44.56,Main,,0,0,0,,Maybe she's remembering the past.
+Dialogue: 0,0:05:45.15,0:05:45.47,Main,,0,0,0,,Huh?
+Dialogue: 0,0:05:45.62,0:05:46.62,Main,,0,0,0,,The past?
+Dialogue: 0,0:05:46.82,0:05:50.99,Main,,0,0,0,,Oh, Azumi-sensei, I heard she\Nused to be a world-famous dancer.
+Dialogue: 0,0:05:51.34,0:05:52.73,Main,,0,0,0,,What, really?
+Dialogue: 0,0:05:53.41,0:05:56.00,Main,,0,0,0,,She got injured just\Nbefore reaching the top
+Dialogue: 0,0:05:56.04,0:05:58.98,Main,,0,0,0,,and had to give\Nup dancing, apparently.
+Dialogue: 0,0:05:59.97,0:06:01.42,Main,,0,0,0,,I see.
+Dialogue: 0,0:06:02.24,0:06:04.01,Main,,0,0,0,,That must have been frustrating.
+Dialogue: 0,0:06:04.26,0:06:06.06,Main,,0,0,0,,Then why was she so fired up?
+Dialogue: 0,0:06:06.06,0:06:10.03,Main,,0,0,0,,Maybe she was remembering\Nthings from the past.
+Dialogue: 0,0:06:10.38,0:06:11.38,Main,,0,0,0,,I guess so.
+Dialogue: 0,0:06:12.13,0:06:15.26,Main,,0,0,0,,Then we have to work\Nhard for Azumi-sensei too!
+Dialogue: 0,0:06:15.34,0:06:16.34,Main,,0,0,0,,Yeah!
+Dialogue: 0,0:06:16.69,0:06:19.38,Main,,0,0,0,,Now that we're all motivated!
+Dialogue: 0,0:06:20.57,0:06:24.45,Main,,0,0,0,,There's a live stream of\NAile D'ange's show coming up!
+Dialogue: 0,0:06:24.94,0:06:25.42,Main,,0,0,0,,What?!
+Dialogue: 0,0:06:25.42,0:06:28.10,Main,,0,0,0,,I really want to see it!
+Dialogue: 0,0:06:30.24,0:06:32.35,Main,,0,0,0,,This song, this costume!
+Dialogue: 0,0:06:32.69,0:06:35.75,Main,,0,0,0,,I wish I could have gone to\Nthe venue and seen it in person!
+Dialogue: 0,0:06:36.47,0:06:37.63,Main,,0,0,0,,Aoi Noa.
+Dialogue: 0,0:06:38.34,0:06:39.82,Main,,0,0,0,,She's gotten even better.
+Dialogue: 0,0:06:40.16,0:06:42.76,Main,,0,0,0,,As expected of the four-time\Nconsecutive championship team.
+Dialogue: 0,0:06:44.45,0:06:46.74,Main,,0,0,0,,Next, Princess Sana descends!
+Dialogue: 0,0:06:48.82,0:06:50.93,Main,,0,0,0,,Princess Sana so cute like an angel!
+Dialogue: 0,0:06:51.05,0:06:53.04,Main,,0,0,0,,Hey, hey, why are you praising them?
+Dialogue: 0,0:06:53.90,0:06:58.83,Main,,0,0,0,,Sana and Noa are amazing,\N but the best one is
+Dialogue: 0,0:06:58.86,0:07:01.90,Main,,0,0,0,,undoubtedly their\Nleader, Mikoshiro Yukari.
+Dialogue: 0,0:07:09.49,0:07:11.71,Main,,0,0,0,,They're pretty good, Aile D'ange.
+Dialogue: 0,0:07:15.05,0:07:17.85,Main,,0,0,0,,You seem down.\NOh, really?
+Dialogue: 0,0:07:18.23,0:07:20.46,Main,,0,0,0,,Maybe I'm just tired\Nfrom all the excitement.
+Dialogue: 0,0:07:22.15,0:07:23.69,Main,,0,0,0,,Don't try to fool me.
+Dialogue: 0,0:07:23.95,0:07:24.99,Main,,0,0,0,,Huh?
+Dialogue: 0,0:07:25.01,0:07:26.64,Main,,0,0,0,,It's about Mikoshiro Yukari, right?
+Dialogue: 0,0:07:28.56,0:07:29.56,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:07:30.27,0:07:31.50,Main,,0,0,0,,Don't worry about it.
+Dialogue: 0,0:07:31.82,0:07:34.14,Main,,0,0,0,,How many years do you think it's been?
+Dialogue: 0,0:07:36.23,0:07:37.75,Main,,0,0,0,,You're right.
+Dialogue: 0,0:07:39.56,0:07:41.33,Main,,0,0,0,,Huh? Eh?
+Dialogue: 0,0:07:41.95,0:07:44.38,Main,,0,0,0,,I'll make sure to pay her \Nback for what happened then.
+Dialogue: 0,0:07:44.90,0:07:47.51,Main,,0,0,0,,An eye for an eye!
+Dialogue: 0,0:07:50.37,0:07:51.48,Main,,0,0,0,,Thanks, Lilia.
+Dialogue: 0,0:07:52.31,0:07:55.42,Main,,0,0,0,,But, she's the champion, you know.
+Dialogue: 0,0:07:55.68,0:07:58.97,Main,,0,0,0,,What happened to your\Nenthusiasm from just now?
+Dialogue: 0,0:07:59.45,0:08:04.33,Main,,0,0,0,,But no matter what anyone says this time,\Ndon't ever quit pole dancing, okay?
+Dialogue: 0,0:08:05.64,0:08:06.64,Main,,0,0,0,,I won't quit!
+Dialogue: 0,0:08:07.28,0:08:08.63,Main,,0,0,0,,Alright, keep it like this!
+Dialogue: 0,0:08:09.06,0:08:12.19,Main,,0,0,0,,With that momentum,\Nlet's finish Aile D'ange!
+Dialogue: 0,0:08:24.62,0:08:26.62,Main,,0,0,0,,Finally, tomorrow is the last day.
+Dialogue: 0,0:08:27.30,0:08:31.21,Main,,0,0,0,,When Yukari-sama said she was going to do\Nlive performances for two weeks straight,
+Dialogue: 0,0:08:31.66,0:08:34.39,Main,,0,0,0,,I was worried if I could keep up.
+Dialogue: 0,0:08:35.79,0:08:39.17,Main,,0,0,0,,But thanks to the live performances,\Nour followers have increased again.
+Dialogue: 0,0:08:39.72,0:08:42.04,Main,,0,0,0,,I wonder if I can get\Nsome rest after tomorrow.
+Dialogue: 0,0:08:42.30,0:08:44.94,Main,,0,0,0,,Yeah, yeah, what should I do?
+Dialogue: 0,0:08:45.67,0:08:46.67,Main,,0,0,0,,Practice.
+Dialogue: 0,0:08:48.91,0:08:50.69,Main,,0,0,0,,I knew you'd say\Nthat, Yukari-chan.
+Dialogue: 0,0:08:51.15,0:08:52.72,Main,,0,0,0,,T-that's right!
+Dialogue: 0,0:08:52.93,0:08:54.73,Main,,0,0,0,,We should keep\Npracticing without letting up!
+Dialogue: 0,0:08:54.97,0:08:56.97,Main,,0,0,0,,I was thinking the same thing!
+Dialogue: 0,0:08:58.33,0:09:01.77,Main,,0,0,0,,Thanks to you two, the live performances\Nwent well this time,
+Dialogue: 0,0:09:02.31,0:09:05.68,Main,,0,0,0,,So I want to ride this wave of momentum\Nand head into the Japan Cup.
+Dialogue: 0,0:09:06.03,0:09:07.17,Main,,0,0,0,,Yeah, let's ride it!
+Dialogue: 0,0:09:07.29,0:09:08.36,Main,,0,0,0,,On the updraft!
+Dialogue: 0,0:09:09.36,0:09:13.82,Main,,0,0,0,,If we win again this year, we'll get to\Nperform at a world-class pole dancing show.
+Dialogue: 0,0:09:14.17,0:09:15.17,Main,,0,0,0,,It's an important match.
+Dialogue: 0,0:09:16.02,0:09:20.96,Main,,0,0,0,,We have no choice but to walk\Nthe path that leads to victory.
+Dialogue: 0,0:09:22.30,0:09:24.70,Main,,0,0,0,,Yeah, this is a no-breaks declaration.
+Dialogue: 0,0:09:25.42,0:09:27.79,Main,,0,0,0,,Yukari-sama's switch has flipped.
+Dialogue: 0,0:09:28.64,0:09:30.24,Main,,0,0,0,,After tomorrow's live\Nperformance,
+Dialogue: 0,0:09:30.54,0:09:32.89,Main,,0,0,0,,we'll immediately\Nshift our focus to the Japan Cup
+Dialogue: 0,0:09:33.01,0:09:34.93,Main,,0,0,0,,and dedicate\Nourselves to practice.
+Dialogue: 0,0:09:35.27,0:09:36.27,Main,,0,0,0,,Understood.
+Dialogue: 0,0:09:36.59,0:09:40.23,Main,,0,0,0,,Since we're seeded, the finals\Nwill be in two months, I guess.
+Dialogue: 0,0:09:40.48,0:09:43.94,Main,,0,0,0,,Well, well, I wonder what kind\Nof lineup we'll have this year?
+Dialogue: 0,0:09:45.00,0:09:48.27,Main,,0,0,0,,Huh, the team that came in\Nsecond last year isn't listed.
+Dialogue: 0,0:09:48.75,0:09:50.83,Main,,0,0,0,,Oh, that girl who was the captain.
+Dialogue: 0,0:09:51.30,0:09:54.69,Main,,0,0,0,,She lost to Yukari-chan in \Nthe finals by a huge margin...
+Dialogue: 0,0:09:54.97,0:09:57.61,Main,,0,0,0,,I heard a rumour that she\N wouldn't be able to recover from this...
+Dialogue: 0,0:09:57.77,0:10:00.12,Main,,0,0,0,,She was crying a lot, that's for sure.
+Dialogue: 0,0:10:01.23,0:10:04.67,Main,,0,0,0,,It would be a shame if\Nshe quit because of that.
+Dialogue: 0,0:10:07.95,0:10:09.43,Main,,0,0,0,,Even though they're the same tears...
+Dialogue: 0,0:10:09.64,0:10:12.94,Main,,0,0,0,,I wanted her to know the tears\Nyou shed when you savour happiness.
+Dialogue: 0,0:10:13.85,0:10:17.01,Main,,0,0,0,,You're as strict with yourself as\Nyou are with others, as always.
+Dialogue: 0,0:10:17.60,0:10:19.11,Main,,0,0,0,,Huh, these girls.
+Dialogue: 0,0:10:19.36,0:10:19.82,Main,,0,0,0,,What?
+Dialogue: 0,0:10:20.14,0:10:23.22,Main,,0,0,0,,Look, aren't they the girls\Nwho were quite popular on SNS.
+Dialogue: 0,0:10:23.58,0:10:25.92,Main,,0,0,0,,The ones who did a\Npresentation at a planetarium?
+Dialogue: 0,0:10:26.35,0:10:29.73,Main,,0,0,0,,Oh, that was an interesting idea.
+Dialogue: 0,0:10:30.04,0:10:33.10,Main,,0,0,0,,Huh, those girls are entering too.
+Dialogue: 0,0:10:33.51,0:10:34.94,Main,,0,0,0,,Can I see it for a moment?
+Dialogue: 0,0:10:35.07,0:10:36.12,Main,,0,0,0,,Yes, here you go.
+Dialogue: 0,0:10:38.77,0:10:40.02,Main,,0,0,0,,Hoshikita...
+Dialogue: 0,0:10:40.12,0:10:42.26,Main,,0,0,0,,Oh my. Do you know them?
+Dialogue: 0,0:10:42.82,0:10:45.49,Main,,0,0,0,,Thank you. Shall we head back?
+Dialogue: 0,0:10:47.38,0:10:49.81,Main,,0,0,0,,Yeah, we have an early start tomorrow.
+Dialogue: 0,0:10:49.92,0:10:51.71,Main,,0,0,0,,Sana, don't oversleep, okay?
+Dialogue: 0,0:10:51.95,0:10:53.57,Main,,0,0,0,,Oh, I won't, I won't.
+Dialogue: 0,0:10:53.82,0:10:54.33,Main,,0,0,0,,Huh?
+Dialogue: 0,0:10:54.71,0:10:56.45,Main,,0,0,0,,Oh, wait, Yukari-sama!
+Dialogue: 0,0:10:57.01,0:10:57.47,Main,,0,0,0,,Huh?
+Dialogue: 0,0:10:57.85,0:10:59.12,Main,,0,0,0,,Slippers, slippers!
+Dialogue: 0,0:11:01.43,0:11:02.43,Main,,0,0,0,,Oh my.
+Dialogue: 0,0:11:03.47,0:11:06.39,Main,,0,0,0,,Yukari-chan, you're\Nperfect at pole dancing.
+Dialogue: 0,0:11:06.60,0:11:08.76,Main,,0,0,0,,But you're a little clumsy at\Nother things, aren't you?
+Dialogue: 0,0:11:08.83,0:11:11.84,Main,,0,0,0,,That's what makes her cute and lovely.
+Dialogue: 0,0:11:14.65,0:11:15.65,Main,,0,0,0,,Come on, come on!
+Dialogue: 0,0:11:16.18,0:11:20.62,Main,,0,0,0,,You can't perform satisfactorily\Nwith such a half-baked body!
+Dialogue: 0,0:11:20.88,0:11:23.39,Main,,0,0,0,,How long will this basic training last?
+Dialogue: 0,0:11:23.58,0:11:24.79,Main,,0,0,0,,A lot longer!
+Dialogue: 0,0:11:25.14,0:11:27.67,Main,,0,0,0,,It's hard. Fight!
+Dialogue: 0,0:11:28.03,0:11:29.69,Main,,0,0,0,,Flexibility is also important!
+Dialogue: 0,0:11:31.88,0:11:34.87,Main,,0,0,0,,Okay, I'm going to announce \Nthe events you'll be in charge of.
+Dialogue: 0,0:11:35.13,0:11:36.00,Main,,0,0,0,,{\i1}Yes, yes!{\i0}
+Dialogue: 0,0:11:36.14,0:11:37.95,Main,,0,0,0,,Oh, I'm so nervous.
+Dialogue: 0,0:11:38.50,0:11:40.59,Main,,0,0,0,,The first singles player is Hinano.
+Dialogue: 0,0:11:41.62,0:11:42.99,Main,,0,0,0,,Yes, I'll do my best.
+Dialogue: 0,0:11:43.91,0:11:45.76,Main,,0,0,0,,The second is Mio. {\i1}Huh?{\i0}
+Dialogue: 0,0:11:46.94,0:11:50.36,Main,,0,0,0,,Am I okay for singles?
+Dialogue: 0,0:11:50.53,0:11:51.61,Main,,0,0,0,,Let's do our best together.
+Dialogue: 0,0:11:51.92,0:11:52.92,Main,,0,0,0,,Yes!
+Dialogue: 0,0:11:53.33,0:11:55.09,Main,,0,0,0,,The doubles are\NSubaru and Lilia.
+Dialogue: 0,0:11:55.44,0:11:56.88,Main,,0,0,0,,{\i1}Yes. Yes!{\i0}
+Dialogue: 0,0:11:57.38,0:11:58.55,Main,,0,0,0,,Nice to meet you, Subaru.
+Dialogue: 0,0:11:59.03,0:12:00.31,Main,,0,0,0,,Nice to meet you too, Lilia.
+Dialogue: 0,0:12:00.93,0:12:04.13,Main,,0,0,0,,Our bodies are ready and the events\Nwe'll be in charge of have been decided.
+Dialogue: 0,0:12:04.95,0:12:08.86,Main,,0,0,0,,From here on out, let's practice the\Ncompetition program using the pole.
+Dialogue: 0,0:12:09.14,0:12:10.14,Main,,0,0,0,,Yes!
+Dialogue: 0,0:12:13.10,0:12:14.10,Main,,0,0,0,,I'm {\i1}tired{\i0}...
+Dialogue: 0,0:12:14.32,0:12:17.21,Main,,0,0,0,,My muscles are {\i1}screaming{\i0}.
+Dialogue: 0,0:12:17.63,0:12:20.55,Main,,0,0,0,,But after touching the\Npole again today after a long time.
+Dialogue: 0,0:12:20.99,0:12:23.46,Main,,0,0,0,,I realized how important the basics are.
+Dialogue: 0,0:12:23.92,0:12:27.00,Main,,0,0,0,,I feel like I've gotten much\Ncloser to the pole than before.
+Dialogue: 0,0:12:27.74,0:12:28.10,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:12:28.59,0:12:31.49,Main,,0,0,0,,New tricks are easier to do than before.
+Dialogue: 0,0:12:31.73,0:12:32.73,Main,,0,0,0,,Right.
+Dialogue: 0,0:12:33.06,0:12:35.23,Main,,0,0,0,,Muscles don't lie, right?
+Dialogue: 0,0:12:35.50,0:12:36.54,Main,,0,0,0,,What?
+Dialogue: 0,0:12:36.56,0:12:40.75,Main,,0,0,0,,Hmm. You're really savoring it, aren't you?
+Dialogue: 0,0:12:41.52,0:12:43.72,Main,,0,0,0,,This is the last burger\Nyou're eating for a while.
+Dialogue: 0,0:12:43.74,0:12:45.41,Main,,0,0,0,,Huh?! Why?
+Dialogue: 0,0:12:45.81,0:12:47.12,Main,,0,0,0,,Calorie control.
+Dialogue: 0,0:12:48.58,0:12:51.30,Main,,0,0,0,,Which is better, waking up early and\Nrunning 10 kilometers every day,
+Dialogue: 0,0:12:51.67,0:12:54.06,Main,,0,0,0,,Or giving up burgers and fries?
+Dialogue: 0,0:12:55.67,0:12:56.67,Main,,0,0,0,,Which one?
+Dialogue: 0,0:12:56.81,0:12:59.14,Main,,0,0,0,,Ugh, I don't want to do either!
+Dialogue: 0,0:12:59.62,0:13:02.13,Main,,0,0,0,,From next time,\Nlet's skip the burgers
+Dialogue: 0,0:13:02.15,0:13:04.66,Main,,0,0,0,,and have smoothies\Nor something healthy.
+Dialogue: 0,0:13:05.12,0:13:06.12,Main,,0,0,0,,That's a good idea.
+Dialogue: 0,0:13:06.30,0:13:07.30,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:13:07.91,0:13:08.91,Main,,0,0,0,,Delicious.
+Dialogue: 0,0:13:09.16,0:13:11.73,Main,,0,0,0,,But I guess this is goodbye for a while.
+Dialogue: 0,0:13:11.79,0:13:12.79,Main,,0,0,0,,{\i1}Sob.{\i0}
+Dialogue: 0,0:13:50.31,0:13:52.02,Main,,0,0,0,,We're finally here.
+Dialogue: 0,0:13:55.09,0:13:56.09,Main,,0,0,0,,Alright!
+Dialogue: 0,0:13:56.29,0:13:57.52,Main,,0,0,0,,Let's go, everyone!
+Dialogue: 0,0:13:57.95,0:13:59.21,Main,,0,0,0,,Yeah!
+Dialogue: 0,0:14:05.57,0:14:06.66,Main,,0,0,0,,We made it through the qualifiers!
+Dialogue: 0,0:14:06.68,0:14:08.49,Main,,0,0,0,,Congratulations!
+Dialogue: 0,0:14:08.87,0:14:12.32,Main,,0,0,0,,Wow, I honestly didn't\Nthink we'd make it.
+Dialogue: 0,0:14:12.67,0:14:13.66,Main,,0,0,0,,Good job!
+Dialogue: 0,0:14:13.68,0:14:13.94,Main,,0,0,0,,Huh?
+Dialogue: 0,0:14:13.94,0:14:19.38,Main,,0,0,0,,No, no, you were acting like anything\Nother than first place was a loss.
+Dialogue: 0,0:14:19.69,0:14:22.09,Main,,0,0,0,,It was a lot of pressure.
+Dialogue: 0,0:14:22.40,0:14:23.40,Main,,0,0,0,,That's true.
+Dialogue: 0,0:14:24.09,0:14:26.44,Main,,0,0,0,,You see, when you climb Mount Fuji,
+Dialogue: 0,0:14:26.69,0:14:28.96,Main,,0,0,0,,You don't say "Let's climb up\Nto the second station,"
+Dialogue: 0,0:14:29.08,0:14:31.02,Main,,0,0,0,,You say "Let's climb Mount Fuji," right?
+Dialogue: 0,0:14:31.50,0:14:32.74,Main,,0,0,0,,That's what I mean.
+Dialogue: 0,0:14:33.14,0:14:34.14,Main,,0,0,0,,{\i1}Huuuh?{\i0}
+Dialogue: 0,0:14:34.27,0:14:35.71,Main,,0,0,0,,That's a hard-to-understand analogy.
+Dialogue: 0,0:14:35.97,0:14:38.51,Main,,0,0,0,,Well, well, let's eat anyway.
+Dialogue: 0,0:14:38.81,0:14:40.30,Main,,0,0,0,,Beef after a long time!
+Dialogue: 0,0:14:40.32,0:14:43.90,Main,,0,0,0,,Just the smell of it makes me\Nwant to eat a large bowl of rice.
+Dialogue: 0,0:14:44.08,0:14:46.11,Main,,0,0,0,,You're young, so eat as much as you want!
+Dialogue: 0,0:14:46.39,0:14:47.71,Main,,0,0,0,,Thank you for the food!
+Dialogue: 0,0:14:48.51,0:14:49.51,Main,,0,0,0,,Teacher.
+Dialogue: 0,0:14:49.65,0:14:50.03,Main,,0,0,0,,Huh?
+Dialogue: 0,0:14:50.18,0:14:50.87,Main,,0,0,0,,What?
+Dialogue: 0,0:14:51.09,0:14:56.12,Main,,0,0,0,,In today's qualifiers, I don't think\NLilia and I made any big mistakes, but...
+Dialogue: 0,0:14:56.53,0:14:58.20,Main,,0,0,0,,We didn't make it into the top three.
+Dialogue: 0,0:14:58.62,0:15:00.12,Main,,0,0,0,,Yeah, that's true.
+Dialogue: 0,0:15:01.02,0:15:04.32,Main,,0,0,0,,It felt like we only\Npassed the qualifiers
+Dialogue: 0,0:15:04.54,0:15:06.64,Main,,0,0,0,,because Hinano and\NMio came in first and third.
+Dialogue: 0,0:15:07.03,0:15:10.22,Main,,0,0,0,,But Subaru-chan and\NLilia-chan came in fourth!
+Dialogue: 0,0:15:11.01,0:15:12.82,Main,,0,0,0,,I don't want to hold anyone back.
+Dialogue: 0,0:15:13.56,0:15:16.94,Main,,0,0,0,,Teacher, our points were low even\Nthough we didn't make any mistakes.
+Dialogue: 0,0:15:17.06,0:15:19.84,Main,,0,0,0,,What should we do in the next finals?
+Dialogue: 0,0:15:23.55,0:15:25.27,Main,,0,0,0,,The meat's going to burn.
+Dialogue: 0,0:15:27.71,0:15:29.49,Main,,0,0,0,,There's no need to rush.
+Dialogue: 0,0:15:29.63,0:15:30.63,Main,,0,0,0,,But.
+Dialogue: 0,0:15:30.96,0:15:33.09,Main,,0,0,0,,Let's improve the accuracy\Nof our current techniques.
+Dialogue: 0,0:15:33.27,0:15:34.38,Main,,0,0,0,,Let's start from there.
+Dialogue: 0,0:15:35.17,0:15:36.59,Main,,0,0,0,,I mean, Subaru!
+Dialogue: 0,0:15:36.86,0:15:38.45,Main,,0,0,0,,You have to eat your meat deliciously!
+Dialogue: 0,0:15:38.85,0:15:41.00,Main,,0,0,0,,I'm emptying my wallet for this!
+Dialogue: 0,0:15:42.99,0:15:44.71,Main,,0,0,0,,You're right. I'm sorry.
+Dialogue: 0,0:15:44.94,0:15:46.26,Main,,0,0,0,,Let's eat, Subaru!
+Dialogue: 0,0:15:46.45,0:15:48.26,Main,,0,0,0,,Oh, can I order some rice?
+Dialogue: 0,0:15:48.53,0:15:49.53,Main,,0,0,0,,Of course!
+Dialogue: 0,0:15:49.55,0:15:51.22,Main,,0,0,0,,Order as much as you want!
+Dialogue: 0,0:15:51.74,0:15:52.81,Main,,0,0,0,,It's okay for today!
+Dialogue: 0,0:15:53.11,0:15:54.97,Main,,0,0,0,,Yeah. Yay!
+Dialogue: 0,0:15:55.11,0:15:56.64,Main,,0,0,0,,You guys are going to eat too, right?
+Dialogue: 0,0:15:56.66,0:15:57.70,Main,,0,0,0,,We will!
+Dialogue: 0,0:15:57.72,0:15:58.72,Main,,0,0,0,,We'll eat, we'll eat!
+Dialogue: 0,0:15:59.06,0:16:00.06,Main,,0,0,0,,Excuse me!
+Dialogue: 0,0:16:00.21,0:16:02.59,Main,,0,0,0,,Five extra-large bowls of rice, please!
+Dialogue: 0,0:16:02.85,0:16:03.85,Main,,0,0,0,,{\i1}Extra-large!?{\i0}
+Dialogue: 0,0:16:04.04,0:16:07.28,Main,,0,0,0,,Five plates of specially\Nselected thick-cut kalbi, please!
+Dialogue: 0,0:16:08.20,0:16:10.09,Main,,0,0,0,,Azumi-sensei, you're so fat muscle!
+Dialogue: 0,0:16:10.41,0:16:11.41,Main,,0,0,0,,Fat muscle?
+Dialogue: 0,0:16:11.79,0:16:13.35,Main,,0,0,0,,I mean, you're so generous!
+Dialogue: 0,0:16:14.13,0:16:15.19,Main,,0,0,0,,What's that?
+Dialogue: 0,0:16:15.69,0:16:18.51,Main,,0,0,0,,Lilia-chan, you can't talk\Nabout sensei like that.
+Dialogue: 0,0:16:24.77,0:16:28.48,Main,,0,0,0,,Today I'd like to decide on\Nthe events for the competition.
+Dialogue: 0,0:16:28.93,0:16:29.93,Main,,0,0,0,,Yes!
+Dialogue: 0,0:16:32.35,0:16:34.70,Main,,0,0,0,,This time, I'll be doing singles
+Dialogue: 0,0:16:35.06,0:16:37.81,Main,,0,0,0,,and doubles with Sana and myself.
+Dialogue: 0,0:16:39.34,0:16:41.08,Main,,0,0,0,,Singles after a long time.
+Dialogue: 0,0:16:41.48,0:16:43.15,Main,,0,0,0,,It feels like a\Nbig responsibility.
+Dialogue: 0,0:16:43.62,0:16:45.95,Main,,0,0,0,,Doubles with Yukari-sama!
+Dialogue: 0,0:16:46.34,0:16:49.37,Main,,0,0,0,,It feels like heaven.
+Dialogue: 0,0:16:49.64,0:16:50.88,Main,,0,0,0,,I'll work my butt off!
+Dialogue: 0,0:16:51.16,0:16:52.16,Main,,0,0,0,,Eh.
+Dialogue: 0,0:16:52.37,0:16:55.50,Main,,0,0,0,,I'm going to approach this as\Nif I'm going back to my roots.
+Dialogue: 0,0:16:55.86,0:17:01.21,Main,,0,0,0,,Just thinking about the music\Nand costumes makes me excited.
+Dialogue: 0,0:17:01.39,0:17:02.51,Main,,0,0,0,,Good for you, Sana.
+Dialogue: 0,0:17:02.95,0:17:06.33,Main,,0,0,0,,And there's a new trick I want you to try.
+Dialogue: 0,0:17:09.35,0:17:10.35,Main,,0,0,0,,This?
+Dialogue: 0,0:17:10.67,0:17:13.01,Main,,0,0,0,,Are we really going to do this?
+Dialogue: 0,0:17:13.31,0:17:14.31,Main,,0,0,0,,Yes.
+Dialogue: 0,0:17:14.47,0:17:20.46,Main,,0,0,0,,I've decided that this is necessary\Nto surpass our best so far.
+Dialogue: 0,0:17:20.97,0:17:22.72,Main,,0,0,0,,That's cool!
+Dialogue: 0,0:17:23.25,0:17:24.25,Main,,0,0,0,,Understood!
+Dialogue: 0,0:17:24.38,0:17:25.58,Main,,0,0,0,,I'll give it my all!
+Dialogue: 0,0:17:26.34,0:17:28.71,Main,,0,0,0,,I wonder what kind of\Ncostume I should wear?
+Dialogue: 0,0:17:36.76,0:17:37.76,Main,,0,0,0,,Yukari-chan?
+Dialogue: 0,0:17:38.79,0:17:41.29,Main,,0,0,0,,Noa, weren't you going home?
+Dialogue: 0,0:17:42.00,0:17:43.40,Main,,0,0,0,,Well, um...
+Dialogue: 0,0:17:44.11,0:17:45.11,Main,,0,0,0,,What?
+Dialogue: 0,0:17:45.92,0:17:47.81,Main,,0,0,0,,Yukari-chan, are you\Npushing yourself too hard?
+Dialogue: 0,0:17:47.83,0:17:48.83,Main,,0,0,0,,Huh?
+Dialogue: 0,0:17:49.40,0:17:52.13,Main,,0,0,0,,You're more fired up\Nthan usual, aren't you?
+Dialogue: 0,0:17:53.47,0:17:54.47,Main,,0,0,0,,I'm fine.
+Dialogue: 0,0:17:55.31,0:17:56.51,Main,,0,0,0,,It's just...
+Dialogue: 0,0:17:56.63,0:17:57.63,Main,,0,0,0,,Just?
+Dialogue: 0,0:18:00.33,0:18:03.38,Main,,0,0,0,,I feel like the bar is being raised\Nhigher and higher every year.
+Dialogue: 0,0:18:04.56,0:18:07.28,Main,,0,0,0,,But that's part of the fun.
+Dialogue: 0,0:18:12.03,0:18:13.73,Main,,0,0,0,,We'll be fine, Yukari.
+Dialogue: 0,0:18:16.25,0:18:19.70,Main,,0,0,0,,When you say that,\NNoa, I start to believe it.
+Dialogue: 0,0:18:20.16,0:18:24.47,Main,,0,0,0,,Oh, Yukari-chan, you've been\Na worrier since you were little.
+Dialogue: 0,0:18:25.30,0:18:28.05,Main,,0,0,0,,Remember the ballet recital?
+Dialogue: 0,0:18:28.88,0:18:31.22,Main,,0,0,0,,When I went to the dressing\Nroom, you were checking
+Dialogue: 0,0:18:31.24,0:18:33.36,Main,,0,0,0,,everything over and over\Nagain before the performance.
+Dialogue: 0,0:18:34.15,0:18:36.34,Main,,0,0,0,,You're right, Noa.
+Dialogue: 0,0:18:37.02,0:18:38.25,Main,,0,0,0,,I have to do my best too.
+Dialogue: 0,0:18:38.67,0:18:41.06,Main,,0,0,0,,So I don't hold you two back.
+Dialogue: 0,0:18:46.17,0:18:47.94,Main,,0,0,0,,I don't want to hold you back!
+Dialogue: 0,0:18:48.25,0:18:49.80,Main,,0,0,0,,Me neither!
+Dialogue: 0,0:18:50.40,0:18:51.57,Main,,0,0,0,,Then let's do it!
+Dialogue: 0,0:18:52.30,0:18:54.57,Main,,0,0,0,,Lilia-chan, what's wrong with her?
+Dialogue: 0,0:18:54.89,0:18:56.57,Main,,0,0,0,,Did something happen?
+Dialogue: 0,0:18:56.96,0:18:59.70,Main,,0,0,0,,Hmm, on the way home yesterday.
+Dialogue: 0,0:19:02.59,0:19:03.59,Main,,0,0,0,,What happened?
+Dialogue: 0,0:19:04.08,0:19:08.22,Main,,0,0,0,,I feel like things aren't\Nclicking with Subaru.
+Dialogue: 0,0:19:08.64,0:19:09.98,Main,,0,0,0,,What do you mean?
+Dialogue: 0,0:19:11.43,0:19:14.18,Main,,0,0,0,,Well, we didn't get many\Npoints in the qualifiers, did we?
+Dialogue: 0,0:19:14.77,0:19:18.74,Main,,0,0,0,,So I want to incorporate\Nmore flashy and difficult tricks.
+Dialogue: 0,0:19:19.82,0:19:22.37,Main,,0,0,0,,But Subaru is so cautious.
+Dialogue: 0,0:19:22.81,0:19:24.59,Main,,0,0,0,,She's way better than me.
+Dialogue: 0,0:19:24.97,0:19:27.17,Main,,0,0,0,,I wonder why she doesn't\Nwant to take on the challenge?
+Dialogue: 0,0:19:29.37,0:19:31.01,Main,,0,0,0,,But Azumi-sensei said it too, didn't she?
+Dialogue: 0,0:19:31.61,0:19:32.75,Main,,0,0,0,,Not to rush.
+Dialogue: 0,0:19:33.64,0:19:36.75,Main,,0,0,0,,But we only have one month\Nleft until the main competition!
+Dialogue: 0,0:19:37.08,0:19:38.17,Main,,0,0,0,,Of course I'm in a hurry!
+Dialogue: 0,0:19:40.12,0:19:41.12,Main,,0,0,0,,Oh, sorry.
+Dialogue: 0,0:19:41.31,0:19:42.31,Main,,0,0,0,,No, it's okay.
+Dialogue: 0,0:19:42.76,0:19:47.67,Main,,0,0,0,,I don't want to hold Hinano and\NMio back like I did in the qualifiers.
+Dialogue: 0,0:19:50.58,0:19:52.36,Main,,0,0,0,,So that's what it was.
+Dialogue: 0,0:19:53.03,0:19:54.76,Main,,0,0,0,,I know that!
+Dialogue: 0,0:19:55.17,0:19:56.24,Main,,0,0,0,,Then let's do it!
+Dialogue: 0,0:19:56.26,0:19:57.28,Main,,0,0,0,,The big trick!
+Dialogue: 0,0:19:57.30,0:20:01.30,Main,,0,0,0,,But if we try that now and\Nfail, it'll be meaningless!
+Dialogue: 0,0:20:01.40,0:20:03.56,Main,,0,0,0,,Why are you assuming we'll fail!?
+Dialogue: 0,0:20:04.38,0:20:06.03,Main,,0,0,0,,Oh, well...
+Dialogue: 0,0:20:06.44,0:20:07.56,Main,,0,0,0,,Let's do it!
+Dialogue: 0,0:20:07.87,0:20:09.22,Main,,0,0,0,,Otherwise, we won't win!
+Dialogue: 0,0:20:11.95,0:20:16.07,Main,,0,0,0,,I... I...
+Dialogue: 0,0:20:21.26,0:20:22.34,Main,,0,0,0,,I don't want to fail!
+Dialogue: 0,0:20:22.36,0:20:23.36,Main,,0,0,0,,Not ever again!
+Dialogue: 0,0:20:24.30,0:20:25.37,Main,,0,0,0,,Ah!
+Dialogue: 0,0:20:26.28,0:20:27.46,Main,,0,0,0,,Subaru!
+Dialogue: 0,0:20:32.52,0:20:33.61,Main,,0,0,0,,Lilia-chan...
+Dialogue: 0,0:20:34.44,0:20:36.46,Main,,0,0,0,,Hey, hey, what's wrong?
+Dialogue: 0,0:20:37.06,0:20:40.78,Main,,0,0,0,,Hinano and Subaru just ran\Nout with a lot of momentum...
+Dialogue: 0,0:20:41.11,0:20:42.17,Main,,0,0,0,,That's...
+Dialogue: 0,0:20:54.16,0:20:55.50,Main,,0,0,0,,I know.
+Dialogue: 0,0:20:57.17,0:20:58.86,Main,,0,0,0,,What Lilia is saying is right.
+Dialogue: 0,0:21:02.44,0:21:03.44,Main,,0,0,0,,But I...
+Dialogue: 0,0:21:05.34,0:21:06.45,Main,,0,0,0,,I see.
+Dialogue: 0,0:21:07.07,0:21:09.81,Main,,0,0,0,,Subaru haven't\Ntalked about it yet.
+Dialogue: 0,0:21:10.02,0:21:11.02,Main,,0,0,0,,About what?
+Dialogue: 0,0:21:11.14,0:21:12.50,Main,,0,0,0,,Tell me.
+Dialogue: 0,0:21:13.54,0:21:14.79,Main,,0,0,0,,Right.
+Dialogue: 0,0:21:15.30,0:21:18.95,Main,,0,0,0,,I think it's better to\Nhear it directly from her...
+Dialogue: 0,0:21:20.22,0:21:23.73,Main,,0,0,0,,You know Subaru used\Nto be a gymnast, right?
+Dialogue: 0,0:21:25.03,0:21:27.86,Main,,0,0,0,,She was a promising athlete\Nsince elementary school,
+Dialogue: 0,0:21:28.03,0:21:30.04,Main,,0,0,0,,and she was even selected\Nfor the national team.
+Dialogue: 0,0:21:30.42,0:21:31.48,Main,,0,0,0,,But...
+Dialogue: 0,0:21:31.83,0:21:33.68,Main,,0,0,0,,At the last competition\Nin high school,
+Dialogue: 0,0:21:33.90,0:21:38.94,Main,,0,0,0,,I really wanted to win as a\Nteam, for the team's sake.
+Dialogue: 0,0:21:40.70,0:21:42.86,Main,,0,0,0,,So, I thought it was reckless...
+Dialogue: 0,0:21:45.68,0:21:48.61,Main,,0,0,0,,I tried a difficult move and failed...
+Dialogue: 0,0:21:50.92,0:21:53.84,Main,,0,0,0,,Instead of winning, I\Ngot seriously injured...
+Dialogue: 0,0:21:55.35,0:21:57.56,Main,,0,0,0,,And I couldn't do gymnastics anymore.
+Dialogue: 0,0:22:00.72,0:22:03.80,Main,,0,0,0,,Since I was little, I've only\Never done gymnastics...
+Dialogue: 0,0:22:04.66,0:22:08.85,Main,,0,0,0,,So when that was gone, I\Nfelt like I had nothing left...
+Dialogue: 0,0:22:10.03,0:22:11.03,Main,,0,0,0,,But at that time...
+Dialogue: 0,0:22:12.96,0:22:15.15,Main,,0,0,0,,I met Ms. Azumi and everyone,
+Dialogue: 0,0:22:15.39,0:22:17.08,Main,,0,0,0,,and they invited me\Nto the classroom...
+Dialogue: 0,0:22:17.67,0:22:19.17,Main,,0,0,0,,I found a new goal.
+Dialogue: 0,0:22:19.77,0:22:21.15,Main,,0,0,0,,Even if this mountain\Ndoesn't work out,
+Dialogue: 0,0:22:21.18,0:22:23.36,Main,,0,0,0,,I can aim for the top\Nof another mountain...
+Dialogue: 0,0:22:24.15,0:22:25.24,Main,,0,0,0,,I felt that way.
+Dialogue: 0,0:22:26.51,0:22:28.07,Main,,0,0,0,,I tried it again and again.
+Dialogue: 0,0:22:28.10,0:22:30.60,Main,,0,0,0,,I thought I'd found it\Nfor a moment, but...
+Dialogue: 0,0:22:31.86,0:22:33.02,Main,,0,0,0,,If I fail again...
+Dialogue: 0,0:22:33.88,0:22:35.46,Main,,0,0,0,,If I get hurt, I think...
+Dialogue: 0,0:22:38.05,0:22:39.30,Main,,0,0,0,,It's not Lilia's fault.
+Dialogue: 0,0:22:40.16,0:22:41.52,Main,,0,0,0,,I'm just dragging it out.
+Dialogue: 0,0:22:42.21,0:22:44.64,Main,,0,0,0,,Lilia and I been together\Nsince kindergarten,
+Dialogue: 0,0:22:44.89,0:22:46.05,Main,,0,0,0,,so I know\Nher well...
+Dialogue: 0,0:22:46.71,0:22:48.59,Main,,0,0,0,,If you talk to her, I'm\Nsure she'll understand.
+Dialogue: 0,0:22:49.21,0:22:52.61,Main,,0,0,0,,Why don't you tell Lilia\Nhow you feel, Subaru?
+Dialogue: 0,0:22:54.84,0:22:55.84,Main,,0,0,0,,I know.
+Dialogue: 0,0:22:56.49,0:22:58.96,Main,,0,0,0,,But I really want to talk to Lilia.
+Dialogue: 0,0:22:59.52,0:23:00.58,Main,,0,0,0,,Talk to her about what?
+Dialogue: 0,0:23:02.07,0:23:03.07,Main,,0,0,0,,Lilia...
+Dialogue: 0,0:23:03.66,0:23:05.32,Main,,0,0,0,,I heard from Ms. Azumi.
+Dialogue: 0,0:23:05.73,0:23:07.46,Main,,0,0,0,,{\i1}Huh?{\i0}\NTell me.
+Dialogue: 0,0:23:07.72,0:23:09.66,Main,,0,0,0,,You should have told me properly.
+Dialogue: 0,0:23:10.59,0:23:11.59,Main,,0,0,0,,Because we're...
+Dialogue: 0,0:23:13.34,0:23:15.41,Main,,0,0,0,,We're doubles partners!
+Dialogue: 0,0:23:17.45,0:23:18.45,Main,,0,0,0,,I'm sorry!
+Dialogue: 0,0:23:18.56,0:23:19.56,Main,,0,0,0,,No!
+Dialogue: 0,0:23:19.86,0:23:21.63,Main,,0,0,0,,I'm the one who should be apologizing.
+Dialogue: 0,0:23:22.51,0:23:25.06,Main,,0,0,0,,I should have listened\Nto you more, Subaru.
+Dialogue: 0,0:23:27.58,0:23:28.90,Main,,0,0,0,,I didn't want to talk about it...
+Dialogue: 0,0:23:29.06,0:23:32.05,Main,,0,0,0,,Or rather, seeing\Nyou working so hard,
+Dialogue: 0,0:23:32.34,0:23:33.84,Main,,0,0,0,,I couldn't bring \Nmyself to say it.
+Dialogue: 0,0:23:34.89,0:23:35.89,Main,,0,0,0,,But.
+Dialogue: 0,0:23:36.75,0:23:38.81,Main,,0,0,0,,But this is a wall I have to overcome.
+Dialogue: 0,0:23:39.90,0:23:43.97,Main,,0,0,0,,And I think I can overcome\Nit if I'm with you, Lilia.
+Dialogue: 0,0:23:44.97,0:23:47.19,Main,,0,0,0,,Does that mean you're\Nincreasing the difficulty?
+Dialogue: 0,0:23:49.19,0:23:50.65,Main,,0,0,0,,Aren't you afraid of failing?
+Dialogue: 0,0:23:51.20,0:23:52.20,Main,,0,0,0,,Of course I am.
+Dialogue: 0,0:23:53.66,0:23:54.75,Main,,0,0,0,,But...
+Dialogue: 0,0:23:57.87,0:23:58.91,Main,,0,0,0,,It's okay.
+Dialogue: 0,0:23:59.65,0:24:00.99,Main,,0,0,0,,I'm with you.
+Dialogue: 0,0:24:03.96,0:24:04.96,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:24:05.11,0:24:06.21,Main,,0,0,0,,Then I'm not afraid.
+Dialogue: 0,0:24:07.22,0:24:08.22,Main,,0,0,0,,Bring it on!
+Dialogue: 0,0:24:13.49,0:24:16.05,Main,,0,0,0,,Geez, is this a \Ndelinquent manga?
+Dialogue: 0,0:24:39.54,0:24:41.02,Main,,0,0,0,,That's all for today.
+Dialogue: 0,0:24:41.40,0:24:43.08,Main,,0,0,0,,Thank you very much.
+Dialogue: 0,0:24:44.73,0:24:46.58,Main,,0,0,0,,I forgot something!
+Dialogue: 0,0:24:48.24,0:24:49.24,Main,,0,0,0,,Huh?
+Dialogue: 0,0:24:49.85,0:24:51.71,Main,,0,0,0,,Mio, you're still here?
+Dialogue: 0,0:24:51.94,0:24:53.34,Main,,0,0,0,,Oh, yes.
+Dialogue: 0,0:24:53.67,0:24:55.81,Main,,0,0,0,,I'm just doing some\Ntouch-ups on the costumes.
+Dialogue: 0,0:24:55.84,0:24:57.02,Main,,0,0,0,,What about you, Hinano?
+Dialogue: 0,0:24:57.67,0:24:59.55,Main,,0,0,0,,I forgot something.
+Dialogue: 0,0:24:59.64,0:25:01.70,Main,,0,0,0,,Oh, is that my costume?
+Dialogue: 0,0:25:01.72,0:25:02.72,Main,,0,0,0,,Yes.
+Dialogue: 0,0:25:03.18,0:25:05.45,Main,,0,0,0,,I thought if I added a\Nbig ribbon to the waist,
+Dialogue: 0,0:25:05.67,0:25:09.74,Main,,0,0,0,,It would be more\Nglamorous when you spin.
+Dialogue: 0,0:25:10.00,0:25:12.26,Main,,0,0,0,,I would have helped you if you had told me.
+Dialogue: 0,0:25:12.61,0:25:14.20,Main,,0,0,0,,No way. Huh?
+Dialogue: 0,0:25:14.92,0:25:17.76,Main,,0,0,0,,I won't let anyone have this much fun.
+Dialogue: 0,0:25:18.16,0:25:19.38,Main,,0,0,0,,Huh?
+Dialogue: 0,0:25:19.50,0:25:21.16,Main,,0,0,0,,It's certainly a lot of work,
+Dialogue: 0,0:25:21.35,0:25:23.68,Main,,0,0,0,,but... I'm really enjoying it.
+Dialogue: 0,0:25:24.71,0:25:27.99,Main,,0,0,0,,I've only ever made my\Nown costumes before,
+Dialogue: 0,0:25:28.34,0:25:31.43,Main,,0,0,0,,and of course, that\Nwas fun too, but...
+Dialogue: 0,0:25:32.09,0:25:36.81,Main,,0,0,0,,I get to try on and make all kinds\Nof costumes, using my own ideas.
+Dialogue: 0,0:25:37.42,0:25:43.50,Main,,0,0,0,,But now, everyone is wearing the\Ncostumes I made and dancing in them.
+Dialogue: 0,0:25:43.76,0:25:46.29,Main,,0,0,0,,I wonder if this would look even cuter.
+Dialogue: 0,0:25:46.58,0:25:49.42,Main,,0,0,0,,I wonder if it would look amazing if\Nit looked like this when they move.
+Dialogue: 0,0:25:49.49,0:25:52.77,Main,,0,0,0,,Thinking about things\Nlike that... It's just really fun.
+Dialogue: 0,0:25:53.42,0:25:54.42,Main,,0,0,0,,Mio.
+Dialogue: 0,0:25:55.14,0:25:59.66,Main,,0,0,0,,That's why I won't let you\Ndo something this fun, Hinano.
+Dialogue: 0,0:26:01.09,0:26:02.09,Main,,0,0,0,,Thanks, Mio.
+Dialogue: 0,0:26:03.90,0:26:05.96,Main,,0,0,0,,Well, then at least let me get you a drink.
+Dialogue: 0,0:26:06.13,0:26:08.52,Main,,0,0,0,,Strawberry milk tea, please.
+Dialogue: 0,0:26:11.58,0:26:14.31,Main,,0,0,0,,Now, the main tournament\Nis finally this weekend.
+Dialogue: 0,0:26:14.99,0:26:17.43,Main,,0,0,0,,We'll be arriving at the venue\Ntwo days before the tournament,
+Dialogue: 0,0:26:17.48,0:26:20.06,Main,,0,0,0,,with the first day being\Npractice combined with rehearsal.
+Dialogue: 0,0:26:20.24,0:26:22.27,Main,,0,0,0,,And the next day is the real deal.
+Dialogue: 0,0:26:23.41,0:26:24.73,Main,,0,0,0,,I'm getting nervous.
+Dialogue: 0,0:26:25.26,0:26:27.53,Main,,0,0,0,,Anyway, if we can show\Nwhat we've practiced so far
+Dialogue: 0,0:26:27.73,0:26:30.73,Main,,0,0,0,,in the actual performance,\Nthe results will follow.
+Dialogue: 0,0:26:31.60,0:26:33.49,Main,,0,0,0,,So let's go in with confidence.
+Dialogue: 0,0:26:33.99,0:26:34.99,Main,,0,0,0,,Yes.
+Dialogue: 0,0:26:35.60,0:26:39.12,Main,,0,0,0,,Alright, we're going to practice\Nin our costumes from today.
+Dialogue: 0,0:26:39.43,0:26:40.98,Main,,0,0,0,,Mio.\NYes.
+Dialogue: 0,0:26:42.15,0:26:43.50,Main,,0,0,0,,Ooh.
+Dialogue: 0,0:26:44.39,0:26:46.10,Main,,0,0,0,,I managed to finish\Nthem just in time,
+Dialogue: 0,0:26:46.12,0:26:48.20,Main,,0,0,0,,after making adjustments\Nright up to the last minute.
+Dialogue: 0,0:26:49.56,0:26:52.34,Main,,0,0,0,,These frills are cute.
+Dialogue: 0,0:26:53.23,0:26:55.17,Main,,0,0,0,,The top is really stylish too.
+Dialogue: 0,0:26:57.59,0:26:59.49,Main,,0,0,0,,The drapes on these sleeves are lovely.
+Dialogue: 0,0:27:00.29,0:27:03.72,Main,,0,0,0,,The concept for my costume is a mermaid.
+Dialogue: 0,0:27:04.27,0:27:05.64,Main,,0,0,0,,Mio, that's amazing.
+Dialogue: 0,0:27:05.93,0:27:08.19,Main,,0,0,0,,I feel like we can win\Njust with these costumes.
+Dialogue: 0,0:27:08.65,0:27:10.53,Main,,0,0,0,,It fits perfectly and is\Nreally easy to move in.
+Dialogue: 0,0:27:10.55,0:27:11.55,Main,,0,0,0,,As expected.
+Dialogue: 0,0:27:11.78,0:27:13.65,Main,,0,0,0,,Thank you so much, Mio.
+Dialogue: 0,0:27:15.28,0:27:17.86,Main,,0,0,0,,Now that we're all fired\Nup in our new costumes...
+Dialogue: 0,0:27:18.00,0:27:19.24,Main,,0,0,0,,Let's start practice!
+Dialogue: 0,0:27:19.47,0:27:20.47,Main,,0,0,0,,Yes.
+Dialogue: 0,0:27:21.52,0:27:23.03,Main,,0,0,0,,Lift your legs higher.
+Dialogue: 0,0:27:24.11,0:27:25.11,Main,,0,0,0,,Yes, hold it there.
+Dialogue: 0,0:27:26.41,0:27:28.45,Main,,0,0,0,,No, it's not your right, it's your left.
+Dialogue: 0,0:27:29.50,0:27:31.26,Main,,0,0,0,,That's right, let go\Nof your hand like that.
+Dialogue: 0,0:27:32.60,0:27:33.96,Main,,0,0,0,,Okay, 15-minute break.
+Dialogue: 0,0:27:34.17,0:27:35.17,Main,,0,0,0,,Okay.
+Dialogue: 0,0:27:36.56,0:27:40.02,Main,,0,0,0,,Oh, the Aile D'ange site has been updated.
+Dialogue: 0,0:27:40.12,0:27:41.51,Main,,0,0,0,,Huh, what is it?
+Dialogue: 0,0:27:41.97,0:27:45.80,Main,,0,0,0,,This time's doubles is\NYukari and Sano Hime. Huh.
+Dialogue: 0,0:27:46.21,0:27:47.21,Main,,0,0,0,,Hee.
+Dialogue: 0,0:27:47.28,0:27:51.30,Main,,0,0,0,,Well, I guess they're\Nnot to be underestimated.
+Dialogue: 0,0:27:53.33,0:27:54.39,Main,,0,0,0,,Hey, Hinano.
+Dialogue: 0,0:27:54.93,0:27:56.62,Main,,0,0,0,,I've been wondering for a while now,
+Dialogue: 0,0:27:57.11,0:28:00.77,Main,,0,0,0,,But do you have some history with\NAile D'ange, or rather, Mikoshiro Yukari?
+Dialogue: 0,0:28:03.52,0:28:06.93,Main,,0,0,0,,Hinano, I think you should tell them.
+Dialogue: 0,0:28:07.33,0:28:08.33,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:28:09.71,0:28:15.51,Main,,0,0,0,,Actually, Mikoshiro and I met once\Nwhen we were in elementary school.
+Dialogue: 0,0:28:15.83,0:28:17.29,Main,,0,0,0,,We met once.
+Dialogue: 0,0:28:18.35,0:28:25.27,Main,,0,0,0,,There was a joint recital with the ballet\Nschool I went to and Mikoshiro's school.
+Dialogue: 0,0:28:26.12,0:28:30.47,Main,,0,0,0,,But I messed up badly\Nin the actual performance.
+Dialogue: 0,0:28:35.02,0:28:38.26,Main,,0,0,0,,You're disqualified as a ballerina.
+Dialogue: 0,0:28:38.65,0:28:39.65,Main,,0,0,0,,Huh.
+Dialogue: 0,0:28:41.02,0:28:43.01,Main,,0,0,0,,That was my first encounter with Mikoshiro.
+Dialogue: 0,0:28:43.90,0:28:45.26,Main,,0,0,0,,So that's what happened...
+Dialogue: 0,0:28:45.75,0:28:47.62,Main,,0,0,0,,That's harsh.
+Dialogue: 0,0:28:48.41,0:28:50.55,Main,,0,0,0,,What Mikoshiro said was right.
+Dialogue: 0,0:28:51.14,0:28:53.63,Main,,0,0,0,,I was really useless back then.
+Dialogue: 0,0:28:54.28,0:28:57.71,Main,,0,0,0,,If someone said something\Nto me, I would just crumble.
+Dialogue: 0,0:28:58.26,0:28:59.42,Main,,0,0,0,,I see.
+Dialogue: 0,0:28:59.85,0:29:04.21,Main,,0,0,0,,So Mikoshiro Yukari is\Na trauma for you, Hinano.
+Dialogue: 0,0:29:04.52,0:29:04.88,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:29:05.41,0:29:09.77,Main,,0,0,0,,But, at the planetarium show\Nand the tournament qualifiers,
+Dialogue: 0,0:29:09.79,0:29:13.15,Main,,0,0,0,,I've gained a little bit of\Nconfidence.
+Dialogue: 0,0:29:13.41,0:29:14.41,Main,,0,0,0,,And.
+Dialogue: 0,0:29:15.15,0:29:16.38,Main,,0,0,0,,This time, I'm not alone.
+Dialogue: 0,0:29:17.16,0:29:18.83,Main,,0,0,0,,Everyone is here with me.
+Dialogue: 0,0:29:19.64,0:29:20.04,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:29:20.20,0:29:21.40,Main,,0,0,0,,That's right.
+Dialogue: 0,0:29:21.49,0:29:24.22,Main,,0,0,0,,Alright, just you wait, finals!
+Dialogue: 0,0:29:24.58,0:29:26.07,Main,,0,0,0,,Tatooeru Aile D'ange!
+Dialogue: 0,0:29:26.45,0:29:27.55,Main,,0,0,0,,Ooh!
+Dialogue: 0,0:29:32.87,0:29:37.61,Main,,0,0,0,,Hinano, it's already 7:00.\NDo you have your ticket?
+Dialogue: 0,0:29:38.21,0:29:39.48,Main,,0,0,0,,Be careful.
+Dialogue: 0,0:29:39.96,0:29:40.63,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:29:40.98,0:29:42.35,Main,,0,0,0,,Oh, right, here.
+Dialogue: 0,0:29:42.96,0:29:43.96,Main,,0,0,0,,A charm.
+Dialogue: 0,0:29:44.08,0:29:46.56,Main,,0,0,0,,Wow, thanks, Grandma.
+Dialogue: 0,0:29:47.31,0:29:50.24,Main,,0,0,0,,Hinano's dance cheers everyone up.
+Dialogue: 0,0:29:50.28,0:29:51.28,Main,,0,0,0,,Huh?
+Dialogue: 0,0:29:51.42,0:29:53.69,Main,,0,0,0,,Go have fun.
+Dialogue: 0,0:29:54.19,0:29:55.89,Main,,0,0,0,,Yeah. I'm off.
+Dialogue: 0,0:30:10.02,0:30:11.10,Main,,0,0,0,,It's finally here.
+Dialogue: 0,0:30:11.42,0:30:12.42,Main,,0,0,0,,The finals.
+Dialogue: 0,0:30:12.71,0:30:14.20,Main,,0,0,0,,And so, the main event arrives.
+Dialogue: 0,0:30:14.60,0:30:15.95,Main,,0,0,0,,What's with that narration?
+Dialogue: 0,0:30:16.21,0:30:18.21,Main,,0,0,0,,Let's go, charge!
+Dialogue: 0,0:30:18.25,0:30:19.25,Main,,0,0,0,,Ooh!
+Dialogue: 0,0:30:19.73,0:30:20.73,Main,,0,0,0,,Huh?
+Dialogue: 0,0:30:20.83,0:30:22.64,Main,,0,0,0,,Hey, you're going to get hurt!
+Dialogue: 0,0:30:22.86,0:30:23.86,Main,,0,0,0,,Be careful!
+Dialogue: 0,0:30:27.53,0:30:29.82,Main,,0,0,0,,If you give it your\Nall without any regrets,
+Dialogue: 0,0:30:30.02,0:30:32.00,Main,,0,0,0,,you'll\Ndefinitely make it.
+Dialogue: 0,0:30:33.23,0:30:35.25,Main,,0,0,0,,Oh, Aile D'ange!
+Dialogue: 0,0:30:35.67,0:30:36.81,Main,,0,0,0,,Sano Hime!?
+Dialogue: 0,0:30:44.36,0:30:46.96,Main,,0,0,0,,Let's go. \NYukari-sama?
+Dialogue: 0,0:30:48.33,0:30:51.92,Main,,0,0,0,,Aren't those girls the ones who were\Ndoing the presentation at the planetarium?
+Dialogue: 0,0:30:52.14,0:30:53.83,Main,,0,0,0,,Do you know them?
+Dialogue: 0,0:30:56.40,0:31:00.87,Main,,0,0,0,,Oh my gosh, I met \NSano Hime in person!
+Dialogue: 0,0:31:01.13,0:31:04.93,Main,,0,0,0,,Her aura of a\Nchampion was amazing.
+Dialogue: 0,0:31:06.33,0:31:07.48,Main,,0,0,0,,Let's go!
+Dialogue: 0,0:31:07.89,0:31:08.89,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:31:20.62,0:31:22.23,Main,,0,0,0,,Now, things are heating up!
+Dialogue: 0,0:31:22.58,0:31:24.15,Main,,0,0,0,,Pole Dance Japan Cup!
+Dialogue: 0,0:31:24.63,0:31:26.37,Main,,0,0,0,,Next up is the\Noverwhelming favorite team,
+Dialogue: 0,0:31:26.65,0:31:28.42,Main,,0,0,0,,The four-time defending\Nchampions of this tournament,
+Dialogue: 0,0:31:28.45,0:31:31.00,Main,,0,0,0,,The invincible Valkyries, Aile D'ange!
+Dialogue: 0,0:31:32.33,0:31:37.17,Main,,0,0,0,,First up in the doubles, we have\NMikoshiro Yukari and Murafuji Sana!
+Dialogue: 0,0:31:38.06,0:31:39.60,Main,,0,0,0,,Let's go, Sana.
+Dialogue: 0,0:31:39.63,0:31:41.17,Main,,0,0,0,,Yes, Yukari-sama!
+Dialogue: 0,0:31:57.32,0:32:01.18,Songs,,0,0,0,,Just your heartbeat is enough
+Dialogue: 0,0:32:01.20,0:32:06.76,Songs,,0,0,0,,What I want to say is reaching you...
+Dialogue: 0,0:32:08.23,0:32:12.37,Songs,,0,0,0,,The courage to break the rules
+Dialogue: 0,0:32:12.39,0:32:18.37,Songs,,0,0,0,,Even though I know, my breath becomes shallow
+Dialogue: 0,0:32:19.49,0:32:24.97,Songs,,0,0,0,,I want to lock away this world, just for the two of us.
+Dialogue: 0,0:32:24.99,0:32:30.47,Songs,,0,0,0,,Don't be afraid, if we can slowly confirm each other
+Dialogue: 0,0:32:30.58,0:32:36.35,Songs,,0,0,0,,Our lips gently overlap, becoming a beautiful reason...
+Dialogue: 0,0:32:38.29,0:32:41.80,Songs,,0,0,0,,I dreamed of tomorrow, just the two of us
+Dialogue: 0,0:32:42.65,0:32:46.64,Songs,,0,0,0,,Don't hesitate anymore
+Dialogue: 0,0:32:46.66,0:32:52.82,Songs,,0,0,0,,The feelings spreading in this chest, now
+Dialogue: 0,0:32:53.63,0:32:59.06,Songs,,0,0,0,,I want to cherish it, even if it's just a moment of light
+Dialogue: 0,0:32:59.08,0:33:01.73,Songs,,0,0,0,,It's for the two of us, it's for the two of us
+Dialogue: 0,0:33:01.85,0:33:05.06,Songs,,0,0,0,,Eternally shining, eternally shining
+Dialogue: 0,0:33:05.08,0:33:09.99,Songs,,0,0,0,,Similar to love, different from love
+Dialogue: 0,0:33:10.62,0:33:16.01,Songs,,0,0,0,,A story I'll never forget
+Dialogue: 0,0:33:19.02,0:33:23.01,Songs,,0,0,0,,No more goodbyes
+Dialogue: 0,0:33:23.14,0:33:31.14,Songs,,0,0,0,,It's just a promise
+Dialogue: 0,0:33:35.74,0:33:38.57,Songs,,0,0,0,,Sadness, sorrow
+Dialogue: 0,0:33:38.59,0:33:41.42,Songs,,0,0,0,,Confusion, intensity
+Dialogue: 0,0:33:41.44,0:33:46.79,Songs,,0,0,0,,With love, someday it overflowed
+Dialogue: 0,0:33:46.92,0:33:50.91,Songs,,0,0,0,,Don't hesitate anymore, come on
+Dialogue: 0,0:33:50.93,0:33:57.43,Songs,,0,0,0,,The feelings spreading in this chest, now
+Dialogue: 0,0:33:57.72,0:34:03.34,Songs,,0,0,0,,I want to cherish it, even if it's just a moment of light
+Dialogue: 0,0:34:03.36,0:34:06.28,Songs,,0,0,0,,It's for the two of us, it's for the two of us
+Dialogue: 0,0:34:06.30,0:34:08.96,Songs,,0,0,0,,Eternally shining, eternally shining
+Dialogue: 0,0:34:08.98,0:34:14.47,Songs,,0,0,0,,Similar to love, different from love
+Dialogue: 0,0:34:14.83,0:34:21.91,Songs,,0,0,0,,A story I'll never forget
+Dialogue: 0,0:34:23.10,0:34:26.96,Songs,,0,0,0,,No more goodbyes
+Dialogue: 0,0:34:27.11,0:34:31.12,Songs,,0,0,0,,It's just a promise
+Dialogue: 0,0:34:31.49,0:34:34.22,Songs,,0,0,0,,Hold me tight {\i1}Baby I belong to you{\i0}
+Dialogue: 0,0:34:34.42,0:34:37.24,Songs,,0,0,0,,Just like this {\i1}Baby I belong to you{\i0}
+Dialogue: 0,0:34:37.26,0:34:44.59,Songs,,0,0,0,,Forever {\i1}Baby I belong to you{\i0}
+Dialogue: 0,0:34:55.84,0:34:59.56,Main,,0,0,0,,Not bad, Aile D'ange doubles.
+Dialogue: 0,0:35:00.08,0:35:03.41,Main,,0,0,0,,Thanks to that, my competitive\Nspirit has been ignited.
+Dialogue: 0,0:35:05.32,0:35:08.74,Main,,0,0,0,,Next up is singles, the first player,\NAoi Noa!
+Dialogue: 0,0:35:09.65,0:35:11.63,Main,,0,0,0,,I'm counting on you, Noa.
+Dialogue: 0,0:35:12.02,0:35:13.63,Main,,0,0,0,,Make it count!
+Dialogue: 0,0:35:33.02,0:35:39.77,Songs,,0,0,0,,{\i1}ken ran gōka{\i0} (Sword Orchid Karma Fire)
+Dialogue: 0,0:35:50.54,0:35:56.03,Songs,,0,0,0,,A pure woman, though dancing with impurity
+Dialogue: 0,0:35:56.15,0:36:01.97,Songs,,0,0,0,,Dawn, suddenly appearing and disappearing, the floating world
+Dialogue: 0,0:36:02.35,0:36:04.72,Songs,,0,0,0,,I'm the oni, hide-and-seek
+Dialogue: 0,0:36:04.85,0:36:07.48,Songs,,0,0,0,,Look, I've reached out to a true dream
+Dialogue: 0,0:36:08.41,0:36:13.53,Songs,,0,0,0,,If it's not me, I can't be me
+Dialogue: 0,0:36:14.37,0:36:20.32,Songs,,0,0,0,,I want to cut down the carnage, interference, and grief
+Dialogue: 0,0:36:20.57,0:36:25.83,Songs,,0,0,0,,I don't want to live in a sea of thorns, licking my wounds
+Dialogue: 0,0:36:25.96,0:36:31.98,Songs,,0,0,0,,Struggle! {\i1}I got kit!{\i0} Scratch as your heart desires
+Dialogue: 0,0:36:32.00,0:36:35.19,Songs,,0,0,0,,Just bare, let your voice pulsate
+Dialogue: 0,0:36:35.21,0:36:38.03,Songs,,0,0,0,,Annoying things, scatter, scatter, flutter away
+Dialogue: 0,0:36:38.05,0:36:43.73,Songs,,0,0,0,,I'll walk a path no one has ever trodden before
+Dialogue: 0,0:36:43.75,0:36:46.96,Songs,,0,0,0,,Excuse me, with a single swing of the blade
+Dialogue: 0,0:36:46.98,0:36:49.19,Songs,,0,0,0,,Burn it down, karma fire
+Dialogue: 0,0:37:08.58,0:37:14.38,Songs,,0,0,0,,Close your eyes, paint it over
+Dialogue: 0,0:37:14.93,0:37:18.67,Songs,,0,0,0,,The mark of the way back
+Dialogue: 0,0:37:21.47,0:37:27.38,Songs,,0,0,0,,I want to cut down the carnage, interference, and grief
+Dialogue: 0,0:37:27.70,0:37:33.11,Songs,,0,0,0,,I don't want to live in a sea of thorns, licking my wounds
+Dialogue: 0,0:37:33.13,0:37:38.81,Songs,,0,0,0,,Struggle! {\i1}I got kit!{\i0} Scratch as your heart desires
+Dialogue: 0,0:37:38.83,0:37:42.32,Songs,,0,0,0,,Just bare, let your voice pulsate
+Dialogue: 0,0:37:42.48,0:37:45.53,Songs,,0,0,0,,Annoying things, scatter, scatter, flutter away
+Dialogue: 0,0:37:45.55,0:37:50.32,Songs,,0,0,0,,I'll walk a path no one has ever trodden before
+Dialogue: 0,0:37:50.58,0:37:53.80,Songs,,0,0,0,,Excuse me, with a single swing of the blade
+Dialogue: 0,0:37:53.82,0:37:56.64,Songs,,0,0,0,,Burn it down, karma fire
+Dialogue: 0,0:38:20.82,0:38:23.49,Main,,0,0,0,,Haah, that was amazing.
+Dialogue: 0,0:38:23.71,0:38:25.82,Main,,0,0,0,,Hey, this isn't the time for compliments!
+Dialogue: 0,0:38:28.51,0:38:31.14,Main,,0,0,0,,For the first time, I felt\Nlike I didn't want to lose.
+Dialogue: 0,0:38:32.19,0:38:34.10,Main,,0,0,0,,Good job, you did great!
+Dialogue: 0,0:38:34.27,0:38:36.47,Main,,0,0,0,,Thank you!\N{\i1}Mitsukoshi's Yukari!{\i0}
+Dialogue: 0,0:38:36.96,0:38:39.04,Main,,0,0,0,,The queen has truly arrived!
+Dialogue: 0,0:38:43.24,0:38:46.38,Main,,0,0,0,,I'll show you my pole dance!
+Dialogue: 0,0:39:00.44,0:39:05.47,Songs,,0,0,0,,Now, let's begin, burn it into your eyes
+Dialogue: 0,0:39:05.49,0:39:10.58,Songs,,0,0,0,,A one-of-a-kind stage that no one can imitate
+Dialogue: 0,0:39:11.16,0:39:16.34,Songs,,0,0,0,,Don't lump me in with sweet words
+Dialogue: 0,0:39:16.36,0:39:21.17,Songs,,0,0,0,,What I want more than anything is a surging noble pride
+Dialogue: 0,0:39:22.31,0:39:27.32,Songs,,0,0,0,,I don't have the luxury of being satisfied
+Dialogue: 0,0:39:27.34,0:39:30.48,Songs,,0,0,0,,I want to rise within the limited time
+Dialogue: 0,0:39:30.50,0:39:35.46,Songs,,0,0,0,,Aiming far, far higher
+Dialogue: 0,0:39:35.48,0:39:41.24,Songs,,0,0,0,,Run up the Spiral, in exchange for that voice
+Dialogue: 0,0:39:41.35,0:39:45.95,Songs,,0,0,0,,Not enough... Never enough... More, a thirst I can't quench
+Dialogue: 0,0:39:45.97,0:39:50.68,Songs,,0,0,0,,Soar up the {\i1}Spiral{\i0}, with all your body and soul
+Dialogue: 0,0:39:50.70,0:39:58.70,Songs,,0,0,0,,Let's deliver a strong impulse that permeates everything
+Dialogue: 0,0:40:18.13,0:40:21.76,Songs,,0,0,0,,{\i1}Mabataki nante{\i0} (Blinking)
+Dialogue: 0,0:40:21.78,0:40:28.40,Songs,,0,0,0,,I won't let you do that even for a moment
+Dialogue: 0,0:40:28.42,0:40:33.57,Songs,,0,0,0,,I want to be special, I don't want to lose
+Dialogue: 0,0:40:33.59,0:40:38.66,Songs,,0,0,0,,I want to keep surpassing myself
+Dialogue: 0,0:40:39.79,0:40:45.75,Songs,,0,0,0,,The ideal I drew is heightened by your voice
+Dialogue: 0,0:40:45.77,0:40:50.25,Songs,,0,0,0,,Not enough... Never enough... More, a thirst I can't quench
+Dialogue: 0,0:40:50.40,0:40:54.71,Songs,,0,0,0,,Dance high in the sky with dignity until the end
+Dialogue: 0,0:40:55.26,0:40:58.84,Songs,,0,0,0,,I want to be the special {\i1}Saintly Pride{\i0}
+Dialogue: 0,0:40:58.95,0:41:04.86,Songs,,0,0,0,,Run up the {\i1}Spiral{\i0}, in exchange for everything
+Dialogue: 0,0:41:04.88,0:41:09.40,Songs,,0,0,0,,Not enough... Not enough... Hotter, melt my inhibitions
+Dialogue: 0,0:41:09.42,0:41:14.26,Songs,,0,0,0,,Soar up the {\i1}Spiral{\i0}, with all your body and soul
+Dialogue: 0,0:41:14.28,0:41:16.96,Songs,,0,0,0,,To the point of being crushed
+Dialogue: 0,0:41:16.98,0:41:23.29,Songs,,0,0,0,,Let's deliver a strong impulse
+Dialogue: 0,0:41:44.51,0:41:45.57,Main,,0,0,0,,Hinano.
+Dialogue: 0,0:41:47.29,0:41:49.65,Main,,0,0,0,,This isn't Hinano's\Nfight alone, you know.
+Dialogue: 0,0:41:50.12,0:41:53.14,Main,,0,0,0,,Galaxy Princesses, we're\Nall going to fight together!
+Dialogue: 0,0:41:55.23,0:41:57.89,Main,,0,0,0,,You just have to do what\Nwe've practiced up until now.
+Dialogue: 0,0:41:58.65,0:41:59.83,Main,,0,0,0,,Practice never betrays you.
+Dialogue: 0,0:42:00.41,0:42:03.89,Main,,0,0,0,,Besides, even if you\Nfail, Hinano-chan is cute.
+Dialogue: 0,0:42:04.12,0:42:06.04,Main,,0,0,0,,Is that supposed to be encouraging?
+Dialogue: 0,0:42:07.29,0:42:08.33,Main,,0,0,0,,Anyway, let's do our best.
+Dialogue: 0,0:42:08.55,0:42:09.55,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:42:09.94,0:42:13.91,Main,,0,0,0,,Next up is the rising star of the\Ndance world, Galaxy Princess.
+Dialogue: 0,0:42:14.47,0:42:17.56,Main,,0,0,0,,As the name suggests, it's a new\Nteam that appeared like a comet.
+Dialogue: 0,0:42:18.43,0:42:21.39,Main,,0,0,0,,Well then, what kind of performance\Nwill they shine with today?
+Dialogue: 0,0:42:22.50,0:42:26.06,Main,,0,0,0,,The doubles are Nanyo\NSubaru and Saijo Lilia.
+Dialogue: 0,0:42:29.07,0:42:30.12,Main,,0,0,0,,It's okay.
+Dialogue: 0,0:42:30.31,0:42:31.31,Main,,0,0,0,,I'm with you.
+Dialogue: 0,0:42:31.86,0:42:32.86,Main,,0,0,0,,No.
+Dialogue: 0,0:42:33.45,0:42:35.20,Main,,0,0,0,,We're together.
+Dialogue: 0,0:42:37.05,0:42:38.05,Main,,0,0,0,,Yeah.
+Dialogue: 0,0:42:40.31,0:42:45.17,Songs,,0,0,0,,Don't be afraid! Let's go straight ahead, no matter how far
+Dialogue: 0,0:42:45.31,0:42:48.05,Songs,,0,0,0,,These hands will never let go
+Dialogue: 0,0:42:48.07,0:42:51.70,Songs,,0,0,0,,Burn fiercely! {\i1}Burning Heart{\i0}
+Dialogue: 0,0:43:01.22,0:43:05.85,Songs,,0,0,0,,At first, I didn't think I'd be so absorbed
+Dialogue: 0,0:43:06.17,0:43:10.23,Songs,,0,0,0,,I didn't think it would be like this
+Dialogue: 0,0:43:11.75,0:43:15.95,Songs,,0,0,0,,Pulling out the pieces I'd put away
+Dialogue: 0,0:43:16.25,0:43:19.31,Songs,,0,0,0,,I wanted a trigger
+Dialogue: 0,0:43:19.33,0:43:21.54,Songs,,0,0,0,,{\i1}Tick-tock{\i0}, the moving hands
+Dialogue: 0,0:43:21.70,0:43:24.04,Songs,,0,0,0,,{\i1}Thump-thump{\i0}, the rushing sound
+Dialogue: 0,0:43:24.28,0:43:28.96,Songs,,0,0,0,,Mix together and become stars, illuminating the path
+Dialogue: 0,0:43:29.09,0:43:34.05,Songs,,0,0,0,,Don't be afraid! Let's go straight ahead, no matter how far
+Dialogue: 0,0:43:34.24,0:43:37.09,Songs,,0,0,0,,If you're here, if I'm with you
+Dialogue: 0,0:43:37.11,0:43:39.89,Songs,,0,0,0,,We can cut through even the deepest darkness
+Dialogue: 0,0:43:40.02,0:43:44.31,Songs,,0,0,0,,Until we reach the best scenery
+Dialogue: 0,0:43:44.33,0:43:47.03,Songs,,0,0,0,,These hands will never let go
+Dialogue: 0,0:43:47.05,0:43:50.48,Songs,,0,0,0,,Burn fiercely! {\i1}Burning Heart{\i0}
+Dialogue: 0,0:44:10.22,0:44:13.39,Songs,,0,0,0,,Frustration piled up, flashing through my mind
+Dialogue: 0,0:44:13.41,0:44:15.51,Songs,,0,0,0,,Each step was heavy
+Dialogue: 0,0:44:15.77,0:44:20.09,Songs,,0,0,0,,It was a night where my confidence was being chipped away
+Dialogue: 0,0:44:20.43,0:44:25.27,Songs,,0,0,0,,But an irreplaceable bond gave me strength
+Dialogue: 0,0:44:25.29,0:44:31.61,Songs,,0,0,0,,Come on, let's rise, it's before dawn
+Dialogue: 0,0:44:27.90,0:44:30.33,Main,,0,0,0,,Right here!
+Dialogue: 0,0:44:30.33,0:44:32.32,Main,,0,0,0,,I'm falling?!
+Dialogue: 0,0:44:33.19,0:44:37.89,Songs,,0,0,0,,When you grasp something precious
+Dialogue: 0,0:44:35.13,0:44:36.13,Main,,0,0,0,,Agian!
+Dialogue: 0,0:44:38.38,0:44:43.49,Songs,,0,0,0,,Power overflows from the depths of my heart
+Dialogue: 0,0:44:43.51,0:44:48.08,Songs,,0,0,0,,Face it! There's nothing to lose
+Dialogue: 0,0:44:48.35,0:44:51.24,Songs,,0,0,0,,These hands will never let go
+Dialogue: 0,0:44:51.26,0:44:56.30,Songs,,0,0,0,,Don't be afraid! Let's go straight ahead, no matter how far
+Dialogue: 0,0:44:56.32,0:44:59.13,Songs,,0,0,0,,If you're here, if I'm with you
+Dialogue: 0,0:44:59.15,0:45:01.95,Songs,,0,0,0,,We can't lose, we can step forward
+Dialogue: 0,0:45:02.13,0:45:06.65,Songs,,0,0,0,,Until we reach the best scenery
+Dialogue: 0,0:45:06.67,0:45:09.19,Songs,,0,0,0,,These hands will never let go
+Dialogue: 0,0:45:09.21,0:45:12.77,Songs,,0,0,0,,Burn fiercely! {\i1}Burning Heart{\i0}
+Dialogue: 0,0:45:14.31,0:45:17.20,Songs,,0,0,0,,The throbbing heartbeat can't be erased
+Dialogue: 0,0:45:17.22,0:45:20.89,Songs,,0,0,0,,Burn fiercely! {\i1}Burning Heart{\i0}
+Dialogue: 0,0:45:58.32,0:46:01.07,Main,,0,0,0,,Lilia!\NThat's great!
+Dialogue: 0,0:46:01.71,0:46:03.39,Main,,0,0,0,,Thank you, Lilia.
+Dialogue: 0,0:46:03.42,0:46:06.20,Main,,0,0,0,,I told you it would be okay!
+Dialogue: 0,0:46:07.32,0:46:11.19,Main,,0,0,0,,Galaxy Princess's first\Nsingles player is Tousaka Mio!
+Dialogue: 0,0:46:14.96,0:46:18.92,Main,,0,0,0,,It's okay, Mio in \Ncostume is invincible!
+Dialogue: 0,0:46:20.09,0:46:21.09,Main,,0,0,0,,Yes!
+Dialogue: 0,0:46:24.39,0:46:28.01,Main,,0,0,0,,Wow, beautiful!\NIt's a mermaid!
+Dialogue: 0,0:46:34.66,0:46:37.16,Main,,0,0,0,,I'm a mermaid!
+Dialogue: 0,0:46:40.45,0:46:44.65,Songs,,0,0,0,,That day, the maid cafe became a different space (light)
+Dialogue: 0,0:46:44.67,0:46:47.83,Songs,,0,0,0,,Before I knew it, {\i1}bam{\i0}, the open sea
+Dialogue: 0,0:46:48.03,0:46:51.37,Songs,,0,0,0,,Sea spray dancing, meeting you
+Dialogue: 0,0:46:51.39,0:46:56.71,Songs,,0,0,0,,The world was connected
+Dialogue: 0,0:47:00.98,0:47:07.18,Songs,,0,0,0,,On a sea of blue jelly, whipped cream decorates the clouds ♪
+Dialogue: 0,0:47:07.83,0:47:14.48,Songs,,0,0,0,,Detachable tail fins, colorful and cute, are a thing!
+Dialogue: 0,0:47:15.13,0:47:21.19,Songs,,0,0,0,,The language spoken, for convenience, is Japanese
+Dialogue: 0,0:47:21.39,0:47:24.61,Songs,,0,0,0,,Those lines that hit you in the chest
+Dialogue: 0,0:47:24.92,0:47:29.35,Songs,,0,0,0,,I can hear them in my favorite voice, {\i1}thump{\i0}
+Dialogue: 0,0:47:29.37,0:47:31.86,Songs,,0,0,0,,Only the things I like are overflowing
+Dialogue: 0,0:47:31.88,0:47:36.65,Songs,,0,0,0,,Cuteness tightly packed, Marvelous Show
+Dialogue: 0,0:47:36.89,0:47:41.25,Songs,,0,0,0,,If I fell in love with you, would you make me happy?
+Dialogue: 0,0:47:41.27,0:47:42.78,Songs,,0,0,0,,Dance,dance,dance!
+Dialogue: 0,0:47:42.80,0:47:50.06,Songs,,0,0,0,,We won't become bubbles, let's become {\i1}OUR{\i0} together
+Dialogue: 0,0:47:50.35,0:47:56.61,Songs,,0,0,0,,In a created world, We should be so lucky×2
+Dialogue: 0,0:47:56.63,0:48:01.96,Songs,,0,0,0,,Heart-throbbing, {\i1}my oh my{\i0}, maid
+Dialogue: 0,0:48:01.98,0:48:06.99,Songs,,0,0,0,,A flying dolphin is winking ♪
+Dialogue: 0,0:48:07.14,0:48:13.50,Songs,,0,0,0,,Spinning around in the water, bathed in light
+Dialogue: 0,0:48:13.52,0:48:20.58,Songs,,0,0,0,,It's overflowing, come on, there are 10 outfit patterns to change into
+Dialogue: 0,0:48:20.72,0:48:27.01,Songs,,0,0,0,,This place is like heaven
+Dialogue: 0,0:48:29.92,0:48:37.33,Songs,,0,0,0,,Only the things I like are overflowing, cuteness tightly packed, {\i1}Marvelous Show{\i0}
+Dialogue: 0,0:48:37.35,0:48:41.78,Songs,,0,0,0,,If I fell in love with you, would you make me {\i1}happy{\i0}?
+Dialogue: 0,0:48:41.80,0:48:43.27,Songs,,0,0,0,,Dance,dance,dance!
+Dialogue: 0,0:48:43.42,0:48:50.24,Songs,,0,0,0,,We won't become bubbles, let's become OUR together
+Dialogue: 0,0:48:50.54,0:48:53.62,Songs,,0,0,0,,In a created world
+Dialogue: 0,0:48:53.93,0:48:56.99,Songs,,0,0,0,,We should be so lucky×2
+Dialogue: 0,0:48:57.01,0:49:04.42,Songs,,0,0,0,,Surprise, peach tree, heart-throbbing, {\i1}my oh my{\i0}, maid
+Dialogue: 0,0:49:11.93,0:49:14.90,Main,,0,0,0,,This girl's outfit\Nis pretty good, isn't it!
+Dialogue: 0,0:49:15.62,0:49:19.63,Main,,0,0,0,,Decorating the finale is the second\Nsingles player, Hoshikita Hinano!
+Dialogue: 0,0:49:22.47,0:49:23.47,Main,,0,0,0,,Yukari-chan?
+Dialogue: 0,0:49:30.01,0:49:31.50,Main,,0,0,0,,Hinano.
+Dialogue: 0,0:49:31.88,0:49:33.37,Main,,0,0,0,,Go smash them!
+Dialogue: 0,0:49:33.91,0:49:34.91,Main,,0,0,0,,Yes!
+Dialogue: 0,0:49:36.17,0:49:37.17,Main,,0,0,0,,Hinano!
+Dialogue: 0,0:49:37.74,0:49:38.42,Main,,0,0,0,,Hinano!
+Dialogue: 0,0:49:38.60,0:49:39.60,Main,,0,0,0,,Hinano-chan!
+Dialogue: 0,0:49:51.28,0:49:54.22,Songs,,0,0,0,,I'm Remember sight...
+Dialogue: 0,0:49:57.52,0:50:00.64,Songs,,0,0,0,,(Let's Making Shine and Hapiness)
+Dialogue: 0,0:50:03.31,0:50:07.43,Songs,,0,0,0,,(Want You Show and Look Princess)
+Dialogue: 0,0:50:09.07,0:50:12.74,Songs,,0,0,0,,A performance that seems ordinary
+Dialogue: 0,0:50:13.07,0:50:20.50,Songs,,0,0,0,,I'm not confident, but it's a present packed with everything I can do
+Dialogue: 0,0:50:20.78,0:50:26.65,Songs,,0,0,0,,My heart is filled with so many feelings, and it's all honest
+Dialogue: 0,0:50:26.67,0:50:31.09,Songs,,0,0,0,,I hope it reaches you, even if just a little
+Dialogue: 0,0:50:32.55,0:50:37.77,Songs,,0,0,0,,I was too anxious to kick it up, but
+Dialogue: 0,0:50:37.79,0:50:43.53,Songs,,0,0,0,,It's okay! (Everyone's here) I can go anywhere...
+Dialogue: 0,0:50:44.17,0:50:45.25,Songs,,0,0,0,,Watch me!
+Dialogue: 0,0:50:45.27,0:50:50.36,Songs,,0,0,0,,{\i1}Making Shine!{\i0} With the light that only I hold
+Dialogue: 0,0:50:50.90,0:50:56.37,Songs,,0,0,0,,I'll color and illuminate this special moment
+Dialogue: 0,0:50:57.00,0:51:02.20,Songs,,0,0,0,,{\i1}Making Shine!{\i0} I can only do a little, but
+Dialogue: 0,0:51:02.34,0:51:08.54,Songs,,0,0,0,,With a song and dance given with all my heart, smiles bloom
+Dialogue: 0,0:51:08.67,0:51:13.42,Songs,,0,0,0,,Happiness makes me even more joyful
+Dialogue: 0,0:51:16.58,0:51:18.16,Main,,0,0,0,,Go for it, Hinano!
+Dialogue: 0,0:51:18.18,0:51:19.20,Main,,0,0,0,,Calm down!
+Dialogue: 0,0:51:19.22,0:51:20.39,Main,,0,0,0,,You can do it!
+Dialogue: 0,0:51:29.27,0:51:32.40,Main,,0,0,0,,What should I do,\Nmy body won't move...
+Dialogue: 0,0:51:33.47,0:51:35.90,Main,,0,0,0,,Go for it, Hinano!
+Dialogue: 0,0:51:40.06,0:51:41.41,Main,,0,0,0,,Go smash them!
+Dialogue: 0,0:51:41.94,0:51:43.14,Main,,0,0,0,,Practice doesn't betray you!
+Dialogue: 0,0:51:43.61,0:51:46.19,Main,,0,0,0,,Even if you fail, Hinano-chan is cute!
+Dialogue: 0,0:51:46.69,0:51:49.53,Main,,0,0,0,,Galaxy Princesses, we're\Nall fighting together!
+Dialogue: 0,0:51:50.68,0:51:55.63,Songs,,0,0,0,,My sparkling yearning dances in the air
+Dialogue: 0,0:51:55.65,0:52:00.60,Songs,,0,0,0,,I've overcome myself once again
+Dialogue: 0,0:51:52.21,0:51:53.21,Main,,0,0,0,,I can't run away!
+Dialogue: 0,0:52:01.97,0:52:04.70,Songs,,0,0,0,,Confidence that seems within reach
+Dialogue: 0,0:52:04.72,0:52:08.22,Songs,,0,0,0,,Surges through my body, {\i1}Go Up!{\i0}
+Dialogue: 0,0:52:08.24,0:52:12.06,Songs,,0,0,0,,(When You Wish upon a Star...)
+Dialogue: 0,0:52:12.08,0:52:13.11,Songs,,0,0,0,,I'm not afraid
+Dialogue: 0,0:52:13.71,0:52:17.55,Main,,0,0,0,,It's like a lie, I was so\Nanxious until just now.
+Dialogue: 0,0:52:13.20,0:52:18.41,Songs,,0,0,0,,{\i1}Making Shine!{\i0} I want to become a light for everyone.
+Dialogue: 0,0:52:18.55,0:52:19.55,Main,,0,0,0,,It's fun!
+Dialogue: 0,0:52:19.85,0:52:23.20,Main,,0,0,0,,I want to stay on this pole\Nmuch longer, like this!
+Dialogue: 0,0:52:23.64,0:52:26.34,Songs,,0,0,0,,With wishes and prayers, higher and higher (I can climb even higher)
+Dialogue: 0,0:52:26.36,0:52:29.41,Songs,,0,0,0,,Kick the clouds and dance in the sky!
+Dialogue: 0,0:52:29.64,0:52:32.11,Songs,,0,0,0,,Thank you, watch me!
+Dialogue: 0,0:52:32.13,0:52:37.23,Songs,,0,0,0,,{\i1}Making Shine!{\i0} With the light that only I hold
+Dialogue: 0,0:52:37.63,0:52:43.58,Songs,,0,0,0,,I'll draw and engrave this special moment
+Dialogue: 0,0:52:43.93,0:52:49.22,Songs,,0,0,0,,Making Shine! Squeezing out all my strength
+Dialogue: 0,0:52:49.24,0:52:54.16,Songs,,0,0,0,,A world filled with smiles, that's all I need
+Dialogue: 0,0:52:54.18,0:53:02.18,Songs,,0,0,0,,I want to sing and dance with love! Delivering {\i1}Making Shine!{\i0}
+Dialogue: 0,0:53:26.98,0:53:30.00,Main,,0,0,0,,Haaah, it's over, huh?
+Dialogue: 0,0:53:30.31,0:53:33.69,Main,,0,0,0,,Everyone, you did well. Great fight!
+Dialogue: 0,0:53:34.04,0:53:36.90,Main,,0,0,0,,Ugh, but, still, it's frustrating.
+Dialogue: 0,0:53:37.05,0:53:39.02,Main,,0,0,0,,Yeah, next time I definitely won't lose.
+Dialogue: 0,0:53:39.79,0:53:40.30,Main,,0,0,0,,Okay!
+Dialogue: 0,0:53:40.32,0:53:43.44,Main,,0,0,0,,Then, as a reward, shall\Nwe go eat meat again!
+Dialogue: 0,0:53:43.46,0:53:44.52,Main,,0,0,0,,Yes!
+Dialogue: 0,0:53:44.54,0:53:45.80,Main,,0,0,0,,Hoshikita Hinano-san.
+Dialogue: 0,0:53:45.82,0:53:46.82,Main,,0,0,0,,Hm?
+Dialogue: 0,0:53:47.46,0:53:48.46,Main,,0,0,0,,Mikoshiro-san.
+Dialogue: 0,0:53:55.01,0:53:56.85,Main,,0,0,0,,Congratulations on winning.
+Dialogue: 0,0:53:57.51,0:53:58.51,Main,,0,0,0,,Thank you.
+Dialogue: 0,0:53:58.84,0:54:01.50,Main,,0,0,0,,But your performance was also wonderful.
+Dialogue: 0,0:54:02.74,0:54:06.68,Main,,0,0,0,,At the joint recital when we were\Nkids, I thought the same thing.
+Dialogue: 0,0:54:06.88,0:54:08.43,Main,,0,0,0,,Huh, you remember?
+Dialogue: 0,0:54:09.06,0:54:14.69,Main,,0,0,0,,That's why I was so disappointed\Nwhen you abandoned the stage midway.
+Dialogue: 0,0:54:15.49,0:54:17.69,Main,,0,0,0,,Your ballet was amazing.
+Dialogue: 0,0:54:18.02,0:54:20.19,Main,,0,0,0,,I thought we could be good rivals.
+Dialogue: 0,0:54:21.00,0:54:22.00,Main,,0,0,0,,That's why.
+Dialogue: 0,0:54:23.22,0:54:27.95,Main,,0,0,0,,I couldn't forgive you for leaving\Nthe stage after just one failure.
+Dialogue: 0,0:54:28.15,0:54:31.20,Main,,0,0,0,,That's why I ended up\Nsaying such harsh things.
+Dialogue: 0,0:54:31.34,0:54:32.34,Main,,0,0,0,,Huh?
+Dialogue: 0,0:54:32.93,0:54:34.27,Main,,0,0,0,,I'm sorry for back then.
+Dialogue: 0,0:54:35.01,0:54:38.75,Main,,0,0,0,,If I ever see you again,\NI wanted to apologize.
+Dialogue: 0,0:54:38.88,0:54:40.55,Main,,0,0,0,,Oh, no.
+Dialogue: 0,0:54:40.57,0:54:44.94,Main,,0,0,0,,If I saw myself back then now,\NI think I'd say the same thing.
+Dialogue: 0,0:54:44.96,0:54:45.96,Main,,0,0,0,,Huh?
+Dialogue: 0,0:54:46.42,0:54:52.52,Main,,0,0,0,,But now, I won't run away from\Npole dancing no matter what.
+Dialogue: 0,0:54:53.64,0:54:55.02,Main,,0,0,0,,I see.
+Dialogue: 0,0:54:55.79,0:54:58.81,Main,,0,0,0,,Then I'll see you again.
+Dialogue: 0,0:54:59.03,0:55:00.03,Main,,0,0,0,,Y-yes!
+Dialogue: 0,0:55:00.31,0:55:01.31,Main,,0,0,0,,Definitely again.
+Dialogue: 0,0:55:08.39,0:55:10.88,Main,,0,0,0,,What, you guys know\N each other after all?
+Dialogue: 0,0:55:11.19,0:55:12.19,Main,,0,0,0,,Seems like it.
+Dialogue: 0,0:55:13.89,0:55:18.89,Main,,0,0,0,,And so, our first competition\Ncame to an end.
+Dialogue: 0,0:55:22.95,0:55:25.95,Main,,0,0,0,,I'm sure there will be\Nmany more things to come.
+Dialogue: 0,0:55:26.97,0:55:29.57,Main,,0,0,0,,There will be times\Nwhen I cry out of frustration
+Dialogue: 0,0:55:29.59,0:55:32.27,Main,,0,0,0,,and times when I\Nlaugh with all my might.
+Dialogue: 0,0:55:34.23,0:55:36.17,Main,,0,0,0,,But one thing I can\Nsay for sure.
+Dialogue: 0,0:55:36.85,0:55:41.27,Main,,0,0,0,,No matter what happens, \NI won't let go of the pole.
+Dialogue: 0,0:55:42.43,0:55:47.86,Main,,0,0,0,,I'm so excited and thrilled to see\Nhow pole dancing will expand our world.
+Dialogue: 0,0:55:48.86,0:55:51.07,Main,,0,0,0,,And what kind of scenery it will show us!
+Dialogue: 0,0:55:51.77,0:55:54.20,Main,,0,0,0,,I'm getting excited and\Nnervous from now on!
+Dialogue: 0,0:56:06.92,0:56:14.92,Songs,,0,0,0,,Shall we make a wish and\Nraise our hands up to shinin' stars
+Dialogue: 0,0:56:25.10,0:56:30.23,Songs,,0,0,0,,I wonder what's beyond the night sky
+Dialogue: 0,0:56:30.25,0:56:35.08,Songs,,0,0,0,,Grip the pole tight! When I pull it closer, I'll float
+Dialogue: 0,0:56:35.54,0:56:40.00,Songs,,0,0,0,,Turning sweat into a sea, I look up at my aspirations
+Dialogue: 0,0:56:40.22,0:56:42.75,Songs,,0,0,0,,Surely (surely) More (more)
+Dialogue: 0,0:56:42.77,0:56:45.26,Songs,,0,0,0,,I'll reach out my hand
+Dialogue: 0,0:56:45.38,0:56:48.28,Songs,,0,0,0,,The future is UP-SIDE-DOWN (UP-SIDE-DOWN)
+Dialogue: 0,0:56:48.30,0:56:53.34,Songs,,0,0,0,,The power to change it is already in these arms
+Dialogue: 0,0:56:53.36,0:56:55.94,Songs,,0,0,0,,A galaxy where feelings overflow
+Dialogue: 0,0:56:56.15,0:56:59.14,Songs,,0,0,0,,(I'll show you dearest smile！)
+Dialogue: 0,0:56:59.44,0:57:04.78,Songs,,0,0,0,,Shinin' star！Shinin' star！Sparkling excitement
+Dialogue: 0,0:57:04.80,0:57:09.74,Songs,,0,0,0,,Release your heart now, Starlight challenge
+Dialogue: 0,0:57:10.00,0:57:12.63,Songs,,0,0,0,,One more time, one more time
+Dialogue: 0,0:57:12.65,0:57:15.68,Songs,,0,0,0,,Kick up without giving up
+Dialogue: 0,0:57:15.88,0:57:18.14,Songs,,0,0,0,,Until we become stars with you
+Dialogue: 0,0:57:18.16,0:57:19.98,Songs,,0,0,0,,Let's go！(Let's go！)　Let's go！
+Dialogue: 0,0:57:20.20,0:57:23.95,Songs,,0,0,0,,Come on, Shinin' start！
+Dialogue: 0,0:57:26.72,0:57:32.88,Songs,,0,0,0,,Forever together (Ah)
+Dialogue: 0,0:57:36.41,0:57:40.40,Songs,,0,0,0,,Remember, in the corner of the night sky
+Dialogue: 0,0:57:40.42,0:57:45.48,Songs,,0,0,0,,I'm here, I'm here, shining (surely)
+Dialogue: 0,0:57:46.00,0:57:51.32,Songs,,0,0,0,,That beautiful star too (even the stars) shine through unseen effort
+Dialogue: 0,0:57:51.98,0:57:58.19,Songs,,0,0,0,,(That's how) Keep going, keep going
+Dialogue: 0,0:58:01.63,0:58:07.07,Songs,,0,0,0,,They're shining... because they are
+Dialogue: 0,0:58:07.09,0:58:12.34,Songs,,0,0,0,,Rise with your dreams to that starry sky
+Dialogue: 0,0:58:12.76,0:58:20.20,Songs,,0,0,0,,From our pole (It's so bright！Let the light extend)
+Dialogue: 0,0:58:20.22,0:58:22.92,Songs,,0,0,0,,Infinite Possibility
+Dialogue: 0,0:58:23.10,0:58:28.52,Songs,,0,0,0,,Shinin' star！Shinin' star！Sparkling excitement
+Dialogue: 0,0:58:28.68,0:58:33.87,Songs,,0,0,0,,Release your heart now, Starlight challenge
+Dialogue: 0,0:58:33.89,0:58:36.61,Songs,,0,0,0,,One more time, one more time
+Dialogue: 0,0:58:36.63,0:58:39.67,Songs,,0,0,0,,Soar up without giving up
+Dialogue: 0,0:58:39.85,0:58:42.17,Songs,,0,0,0,,Until we become stars someday
+Dialogue: 0,0:58:42.19,0:58:44.19,Songs,,0,0,0,,Let's go！(Let's go！)　Let's go！
+Dialogue: 0,0:58:44.21,0:58:45.16,Songs,,0,0,0,,Fly
+Dialogue: 0,0:58:45.18,0:58:50.35,Songs,,0,0,0,,(Come on！Shinin' star！Risin'\Nup with pole galaxy)
+Dialogue: 0,0:58:50.37,0:58:54.80,Songs,,0,0,0,,(Come on！Shinin' star！Risin'\Nup with precious friends)
+Dialogue: 0,0:58:54.82,0:58:57.57,Songs,,0,0,0,,A thousand times, ten thousand times
+Dialogue: 0,0:58:57.59,0:59:00.81,Songs,,0,0,0,,Challenging the other side of the night
+Dialogue: 0,0:59:00.83,0:59:03.19,Songs,,0,0,0,,Hope will be born
+Dialogue: 0,0:59:03.21,0:59:05.41,Songs,,0,0,0,,Let's go！(Let's go！)　Let's go！
+Dialogue: 0,0:59:05.43,0:59:08.71,Songs,,0,0,0,,Come on, Shinin' start！
+Dialogue: 0,0:59:08.73,0:59:13.74,Songs,,0,0,0,,(Alright！We can make it！We'll be happy！Ah！)
+

@@ -1,0 +1,474 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Top Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Default Raised,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Overlap Low,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.08,0:00:07.84,Default,Text,0,0,0,,{\bord0\shad0\fnComic Sans MS\b1\blur0.3\fs40\t(\fscx140\fscy140)\move(320,145,320,135)\c&HD1CDCB&}The Year 20XX
+Dialogue: 0,0:00:05.46,0:00:07.84,Default,DevilA,0,0,0,,In the year 20XX,
+Dialogue: 0,0:00:07.84,0:00:10.46,Default,DevilA,0,0,0,,a mysterious flying object\N from outer space
+Dialogue: 0,0:00:10.46,0:00:13.47,Default,DevilA,0,0,0,,caused Jinbocho to be engulfed \Nin flames of destruction.
+Dialogue: 0,0:00:13.84,0:00:18.35,Default,DevilA,0,0,0,,The earth was scorched, \Nand it appeared all life had perished.
+Dialogue: 0,0:00:18.35,0:00:22.70,Default,DevilA,0,0,0,,However! Humanity was not wiped out!
+Dialogue: 0,0:00:22.70,0:00:25.62,Default,DevilA,0,0,0,,Jinbocho came under\N the control of one woman,
+Dialogue: 0,0:00:25.62,0:00:28.02,Default,DevilA,0,0,0,,and strength became \Nall that mattered in the world.
+Dialogue: 0,0:00:28.02,0:00:31.26,Default,DevilA,0,0,0,,But there was one person \Nwho stood up to face her...
+Dialogue: 0,0:00:31.26,0:00:34.57,Default,DevilA,0,0,0,,Or rather, one snake!
+Dialogue: 0,0:00:34.57,0:00:36.78,Default,Jashin,0,0,0,,What is this place?
+Dialogue: 0,0:00:36.78,0:00:38.85,Default,Jashin,0,0,0,,Something doesn't seem right.
+Dialogue: 0,0:00:38.85,0:00:41.95,Default,Jashin,0,0,0,,Even the art \Nseems different somehow.
+Dialogue: 0,0:00:46.21,0:00:48.71,Default,Text,0,0,0,,{\bord0\an7\shad0\fnArial\b1\fscx95\blur0.3\fs18\c&H050A39&\3c&HFFFFFF&\frz347.2\frx16\move(140,28.667,12,156.667)}Life\NTheater
+Dialogue: 0,0:00:48.71,0:00:50.93,Default,Jashin,0,0,0,,Whoa now. What the heck is going on?
+Dialogue: 0,0:00:50.93,0:00:53.71,Default,Jashin,0,0,0,,What happened to the Jinbocho \NI loved and was so loved by?!
+Dialogue: 0,0:00:53.71,0:00:55.47,Default,Jashin,0,0,0,,I even put out a song about it!
+Dialogue: 0,0:01:00.64,0:01:02.54,Default,Jashin,0,0,0,,Yurine Kingdom?
+Dialogue: 0,0:01:02.54,0:01:11.02,Default,Followers,0,0,0,,Yurine-sama... Yurine-sama...
+Dialogue: 0,0:01:04.60,0:01:04.64,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\pos(118,87)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:04.60,0:01:04.64,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\pos(126,286.667)}Hanazono\NNation
+Dialogue: 0,0:01:04.64,0:01:05.10,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\move(120,82,170,95)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:04.64,0:01:05.10,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\move(128,281.667,178,294.667)}Hanazono\NNation
+Dialogue: 0,0:01:05.10,0:01:05.48,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\move(170,95,210,82)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:05.10,0:01:05.48,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\move(178,294.667,218,281.667)}Hanazono\NNation
+Dialogue: 0,0:01:05.48,0:01:05.85,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\move(210,82,250,96)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:05.48,0:01:05.85,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\move(218,281.667,258,295.667)}Hanazono\NNation
+Dialogue: 0,0:01:05.85,0:01:06.19,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\move(250,96,286,82)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:05.85,0:01:06.19,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\move(258,295.667,294,281.667)}Hanazono\NNation
+Dialogue: 0,0:01:06.19,0:01:06.60,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\move(286,82,331,95)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:06.19,0:01:06.60,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\move(294,281.667,339,294.667)}Hanazono\NNation
+Dialogue: 0,0:01:06.60,0:01:06.98,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\move(331,95,372,82)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:06.60,0:01:06.98,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\move(339,294.667,380,281.667)}Hanazono\NNation
+Dialogue: 0,0:01:06.98,0:01:07.44,Default,Text,0,0,0,,{\bord0\shad0\b1\fay-0.04\fs15\fscx85\c&H03051E&\move(372,82,420,90)\frz16.25\frx16\fry2}Apo{\frz5\fay0.02\fax-0.04}ca{\frz-4\fay0.12\fax0.02}lyp{\frz-11}se
+Dialogue: 0,0:01:06.98,0:01:07.44,Default,Text,0,0,0,,{\bord1.5\shad0\b1\i1\fnImpact\fay-0.04\fs20\fscx85\3c&H0F162B&\c&H868EE6&\frz357.7\move(380,281.667,428,289.667)}Hanazono\NNation
+Dialogue: 0,0:01:11.02,0:01:14.19,Italics,Jashin,0,0,0,,I dunno what happened, \Nbut I can tell Jinbocho's in trouble!
+Dialogue: 0,0:01:14.51,0:01:18.11,Italics,Jashin,0,0,0,,"Yurine Kingdom" sounds \Nmore like Hell than Hell itself!
+Dialogue: 0,0:01:21.66,0:01:25.00,Default,Text,0,0,0,,{\p1\an7\shad0\fscx400\fscy370\alpha&H30&\bord1\c&H636776&\3c&H383842&\pos(27.333,14)}m 0 0 l 3 4 l 4 7 l 12 5 b 17 7 17 11 18 9 l 21 3 l 26 2 l 27 5 l 30 3 l 32 2 l 36 5 l 39 12 l 35 16 l 37 23 l 36 29 l 38 30 l 36 36 b 37 38 38 41 37 43 l 37 48 l 39 54 l 33 51 l 33 53 l 30 55 l 26 55 l 24 53 l 28 52 l 24 52 l 21 51 l 20 54 l 22 54 l 18 55 l 15 52 l 10 52 l 9 55 l 5 53 l 2 49 l 4 47 l 1 44 l 2 41 l 1 32 l 3 31 l 3 27 l 5 23 l 1 23 l 1 26 l -1 23 l 0 18 l -1 14 l -1 11 l 1 9 l -2 7 l -2 3 l 0 2 l 0 1
+Dialogue: 1,0:01:21.66,0:01:25.00,Default,Text,0,0,0,,{\fnArial Black\fscx80\bord0\fs26\shad0\c&H221A52&\pos(102.667,75.333)}Needed
+Dialogue: 1,0:01:21.66,0:01:25.00,Default,Text,0,0,0,,{\fnArial Black\fscx80\bord0\fs26\shad0\c&H221A52&\pos(103.333,94.667)}Immediately!
+Dialogue: 1,0:01:21.66,0:01:25.00,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\fs10\fscx97\an7\pos(51.334,98.666)\c&H13131C&}I suffer from the lack of a \Nsuccessor. Are you interested \Nin becoming a user of the \Nancient Assassin's Fist? \NResults can range from \Nrestorative effects \Nto death!\N\NLocation: Takamori, Kumamoto
+Dialogue: 0,0:01:22.54,0:01:24.20,Default,Jashin,0,0,0,,"Assassin's Fist"?
+Dialogue: 0,0:01:25.57,0:01:27.24,Default,Medusa,0,0,0,,Jashin-chan!
+Dialogue: 0,0:01:27.87,0:01:30.06,Default,Medusa,0,0,0,,I finally found you.
+Dialogue: 0,0:01:30.06,0:01:35.54,Default,Medusa,0,0,0,,I went back to Hell for a bit, and when\N I came back, I found Jinbocho in this state.
+Dialogue: 0,0:01:35.54,0:01:36.96,Default,Medusa,0,0,0,,Do you know what happened?
+Dialogue: 0,0:01:36.96,0:01:39.84,Default,Jashin,0,0,0,,Oh, it's just you, huh? \NDon't scare me like that.
+Dialogue: 0,0:01:39.84,0:01:42.13,Default,Medusa,0,0,0,,You didn't have to be {\i1}that{\i0} surprised.
+Dialogue: 0,0:01:42.13,0:01:44.68,Default,Medusa,0,0,0,,Or were you thinking of \Ndoing something bad again?
+Dialogue: 0,0:01:45.56,0:01:47.26,Default,Jashin,0,0,0,,Let's go, Medusa.
+Dialogue: 0,0:01:47.26,0:01:48.23,Default,Medusa,0,0,0,,Huh?
+Dialogue: 0,0:01:49.75,0:01:51.94,Top,Jashin,0,0,0,,ATM!
+Dialogue: 0,0:01:49.90,0:01:51.94,Default,Text,0,0,0,,{\an1\b1\fs66\fnComic Sans MS\bord3\shad0\pos(36,280)\c&HBFADAB&\3c&H060403&}A{\fs22}ssassin's Fist will
+Dialogue: 0,0:01:50.56,0:01:51.94,Default,Text,0,0,0,,{\an1\b1\fs66\fnComic Sans MS\bord3\shad0\pos(214,280)\c&HBFADAB&\3c&H060403&}T
+Dialogue: 0,0:01:50.56,0:01:51.94,Default,Text,0,0,0,,{\an1\b1\fnComic Sans MS\bord3\shad0\pos(240,271)\c&HBFADAB&\3c&H060403&\fs22}ake Back
+Dialogue: 0,0:01:51.31,0:01:51.94,Default,Text,0,0,0,,{\an1\b1\fs66\fnComic Sans MS\bord3\shad0\pos(440,280)\c&HBFADAB&\3c&H060403&}M{\fs14}\h{\fs22}y Town
+Dialogue: 0,0:01:51.94,0:01:53.46,Default,Medusa,0,0,0,,Jashin-chan?
+Dialogue: 0,0:01:53.46,0:01:56.90,Default,Jashin,0,0,0,,I'm gonna get the Assassin's Fist, \Nwake Yurine up...
+Dialogue: 0,0:01:58.50,0:02:02.03,Default,Jashin,0,0,0,,and get my Jinbocho {\i1}and{\i0}\N my Yurine back to normal!
+Dialogue: 0,0:02:02.03,0:02:06.16,Default,Jashin,0,0,0,,And then, I'll use the \NAssassin's Fist to kill Yurine.
+Dialogue: 0,0:02:08.09,0:02:10.40,Default,Jashin,0,0,0,,Time to take back J!
+Dialogue: 0,0:03:42.43,0:03:44.80,Default,Jashin,0,0,0,,Well, we're here, but...
+Dialogue: 0,0:03:45.37,0:03:47.94,Default,Jashin,0,0,0,,I don't know where we're supposed to go now.
+Dialogue: 0,0:03:49.22,0:03:51.06,Default,Text,0,0,0,,{\p1\bord0\shad0\blur0.3\c&HECF0EA&\fscy62\fscx120\pos(383,233.267)}m 0 -8 l 100 0 100 100 0 97{\p0}
+Dialogue: 1,0:03:49.22,0:03:51.06,Default,Text,0,0,0,,{\p1\bord0\shad0\blur0.3\fscy2\c&HB8B6CE&\pos(378.666,186.001)\frz4.405}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:03:49.22,0:03:51.06,Default,Text,0,0,0,,{\p1\bord0\shad0\blur0.3\fscy2\c&HB8B6CE&\frz4.405\pos(385.333,196)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:03:49.22,0:03:51.06,Default,Text,0,0,0,,{\p1\bord0\shad0\blur0.3\fscy2\fscx90\c&HB8B6CE&\frz4.405\pos(387.334,206)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:03:49.22,0:03:51.06,Default,Text,0,0,0,,{\p1\bord0\shad0\blur0.3\fscy2\fscx90\c&HB8B6CE&\frz4.405\pos(394.667,216)}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:03:49.22,0:03:51.06,Default,Text,0,0,0,,{\an7\bord0\fs10\shad0\fscx90\blur0.3\c&H666C63&\frz3.842\pos(329.334,178.666)}Takamori is moving forward\N\h\hwith city planning initiatives\N\h\h\h\h\hin collaboration with the\N\h\h\h\h\h\h\h\h\hentertainment industry!
+Dialogue: 0,0:03:49.22,0:03:51.06,Default,Medusa,0,0,0,,Let's ask in here.
+Dialogue: 0,0:03:51.06,0:03:55.96,Default,Jashin,0,0,0,,I'll run in and ask! You wait out here!
+Dialogue: 0,0:03:55.96,0:03:56.94,Default,Medusa,0,0,0,,Jashin-chan!
+Dialogue: 0,0:03:56.94,0:04:02.08,Default,Jashin,0,0,0,,I'm saying a collaboration with me will \Nearn you a fortune in hometown tax money!
+Dialogue: 0,0:04:02.08,0:04:04.43,Default,Official,0,0,0,,We will certainly consider it.
+Dialogue: 0,0:04:05.74,0:04:08.99,Default,Official,0,0,0,,{\t(2950,3250,\c&H000000&)}I checked, and I don't think we can \Npromote a show about selling organs...
+Dialogue: 0,0:04:12.25,0:04:13.87,Default,Jashin,0,0,0,,Rats.
+Dialogue: 0,0:04:14.19,0:04:17.93,Default,Jashin,0,0,0,,You just {\i1}had{\i0} to bring up the organs thing.
+Dialogue: 0,0:04:20.04,0:04:21.34,Default,Jashin,0,0,0,,What's this place?
+Dialogue: 0,0:04:25.59,0:04:28.59,Default,Medusa,0,0,0,,It looks like one of those shrines \Nthat could be a power spot.
+Dialogue: 0,0:04:28.59,0:04:30.53,Default,Medusa,0,0,0,,Let's go in and pray since we're here.
+Dialogue: 0,0:04:30.53,0:04:34.49,Default,Jashin,0,0,0,,So many girls have a weakness \Nfor the term "power spot."
+Dialogue: 0,0:04:36.49,0:04:40.77,Default,Jashin,0,0,0,,Looks like the kind of place that'd be \Nused in a popular manga about a ronin.
+Dialogue: 0,0:04:40.77,0:04:41.74,Default,Jashin,0,0,0,,That it does.
+Dialogue: 0,0:04:41.74,0:04:43.39,Default,Medusa,0,0,0,,You're right.
+Dialogue: 0,0:04:52.15,0:04:53.20,Default,Medusa,0,0,0,,What is it?
+Dialogue: 0,0:04:53.20,0:04:56.24,Default,Jashin,0,0,0,,I'm having pachinko withdrawal symptoms.
+Dialogue: 0,0:04:56.24,0:04:59.88,Default,Jashin,0,0,0,,All because the pachinko parlor in \NJinbocho had to end up like that...
+Dialogue: 0,0:04:59.88,0:05:02.50,Default,Kenshiro,0,0,0,,You, who have been led here by the stars...
+Dialogue: 0,0:05:05.30,0:05:07.73,Default,Jashin,0,0,0,,Y-You're...
+Dialogue: 0,0:05:08.14,0:05:11.85,Default,Jashin,0,0,0,,the guy who always helped me out \Nwhen I was playing pachinko!
+Dialogue: 0,0:05:14.47,0:05:16.77,Default,Jashin,0,0,0,,Teach me the secret \Nto winning at pachinko!
+Dialogue: 0,0:05:17.09,0:05:18.54,Default,Jashin,0,0,0,,I mean...
+Dialogue: 0,0:05:18.54,0:05:22.43,Default,Jashin,0,0,0,,Teach me the legendary \NAssassin's Fist I can use to kill Yurine.
+Dialogue: 0,0:05:22.43,0:05:25.98,Default,Medusa,0,0,0,,Don't kill her. You're just going \Nto snap her out of it, right?
+Dialogue: 0,0:05:24.84,0:05:25.98,Top,Jashin,0,0,0,,Oh, sure.
+Dialogue: 0,0:05:29.66,0:05:32.03,Default,Jashin,0,0,0,,I beg of you. Please teach me!
+Dialogue: 0,0:05:32.03,0:05:33.89,Default,Medusa,0,0,0,,She's actually groveling.
+Dialogue: 0,0:05:33.89,0:05:34.77,Default,Kenshiro,0,0,0,,I refuse.
+Dialogue: 0,0:05:34.77,0:05:35.98,Default,Jashin,0,0,0,,Forsaken-shiro!
+Dialogue: 0,0:05:35.98,0:05:38.37,Default,Kenshiro,0,0,0,,I feel you are not worthy.
+Dialogue: 0,0:05:38.37,0:05:40.26,Default,Jashin,0,0,0,,N-No way!
+Dialogue: 0,0:05:40.26,0:05:41.84,Default,Jashin,0,0,0,,But I wanna end the Yurine Kingdom
+Dialogue: 0,0:05:41.84,0:05:45.59,Default,Jashin,0,0,0,,and restore Jinbocho to a town \Nthat thrives on anime and manga!
+Dialogue: 0,0:05:45.59,0:05:47.80,Default,Jashin,0,0,0,,It's moving forward with\N city planning initiatives
+Dialogue: 0,0:05:47.80,0:05:50.43,Default,Jashin,0,0,0,,in collaboration with the \Nentertainment industry, too!
+Dialogue: 0,0:05:50.43,0:05:52.14,Default,Jashin,0,0,0,,So please! You must...
+Dialogue: 0,0:05:52.14,0:05:54.56,Default,Jashin,0,0,0,,You, of all people, must understand!
+Dialogue: 0,0:05:54.56,0:05:55.60,Default,Kenshiro,0,0,0,,Understood.
+Dialogue: 0,0:05:55.60,0:05:56.80,Default,Medusa,0,0,0,,Guess he did.
+Dialogue: 0,0:05:56.80,0:05:58.28,Default,Jashin,0,0,0,,Yay!
+Dialogue: 0,0:05:58.71,0:06:01.71,Default,Kenshiro,0,0,0,,Here. Right here. On the temples.
+Dialogue: 0,0:06:01.71,0:06:03.40,Default,Jashin,0,0,0,,You mean here?
+Dialogue: 0,0:06:03.40,0:06:06.64,Default,Kenshiro,0,0,0,,Yes, that will also work.
+Dialogue: 0,0:06:06.64,0:06:10.03,Default,Kenshiro,0,0,0,,If you want to wake someone up, \Ngo only as far as the first knuckle.
+Dialogue: 0,0:06:10.03,0:06:12.85,Default,Kenshiro,0,0,0,,Press any deeper, and you'll kill them.
+Dialogue: 0,0:06:12.85,0:06:14.33,Default,Jashin,0,0,0,,I got it!
+Dialogue: 0,0:06:14.33,0:06:17.18,Default,Kenshiro,0,0,0,,Right. Well, now you know.
+Dialogue: 0,0:06:17.18,0:06:20.04,Default,Jashin,0,0,0,,Yay! The legendary Assassin's Fist is mine!
+Dialogue: 0,0:06:20.38,0:06:22.33,Default,Jashin,0,0,0,,Now I can finally ki—
+Dialogue: 0,0:06:23.00,0:06:25.96,Default,Jashin,0,0,0,,...uh, {\i1}kick{\i0} Yurine in the butt \Nto bring her to her senses.
+Dialogue: 0,0:06:25.96,0:06:28.59,Default,Jashin,0,0,0,,Right! We're heading back\N to Jinbocho, Medusa!
+Dialogue: 0,0:06:28.59,0:06:30.30,Default,Kenshiro,0,0,0,,Don't.
+Dialogue: 0,0:06:30.30,0:06:33.09,Default,Kenshiro,0,0,0,,This technique can only \Nbe used in this region.
+Dialogue: 0,0:06:33.09,0:06:34.56,Default,Jashin,0,0,0,,Why's that?
+Dialogue: 0,0:06:34.56,0:06:36.56,Default,Kenshiro,0,0,0,,It is the power of Aso.
+Dialogue: 0,0:06:37.02,0:06:38.70,Default,Kenshiro,0,0,0,,And that is how it is.
+Dialogue: 0,0:06:39.26,0:06:40.62,Default,Kenshiro,0,0,0,,Farewell.
+Dialogue: 0,0:06:41.35,0:06:44.09,Default,Jashin,0,0,0,,Uh, doesn't that way lead to a cliff?
+Dialogue: 0,0:06:44.63,0:06:47.54,Default,Jashin,0,0,0,,Aw, man. Guess I have no choice.
+Dialogue: 0,0:06:47.54,0:06:49.32,Default,Jashin,0,0,0,,I'll get Yurine to come here.
+Dialogue: 0,0:06:53.56,0:06:56.02,Default,Carrier Pigeon Baron,0,0,0,,Carrier Pigeon Baron is here.
+Dialogue: 0,0:06:56.02,0:06:56.83,Default,Medusa,0,0,0,,Who's this now?
+Dialogue: 0,0:06:59.91,0:07:02.75,Default,Jashin,0,0,0,,Take this to Yurine. I'm counting on you.
+Dialogue: 0,0:07:02.75,0:07:03.64,Default,Carrior Pigeon Baron,0,0,0,,As you wish.
+Dialogue: 0,0:07:05.46,0:07:06.38,Default,Jashin,0,0,0,,And he's off.
+Dialogue: 0,0:07:06.38,0:07:07.42,Default,Medusa,0,0,0,,He sure is.
+Dialogue: 0,0:07:07.42,0:07:11.66,Default,Jashin,0,0,0,,Now that I think about it, \NI'm not sure the two of us alone are enough.
+Dialogue: 0,0:07:11.66,0:07:17.45,Default,Jashin,0,0,0,,Hey, Medusa, are there any angels or devils \Naround here who'll conveniently help me out?
+Dialogue: 0,0:07:17.45,0:07:21.54,Default,Jashin,0,0,0,,Use your "I See Too Much and It Sucks" power.
+Dialogue: 0,0:07:21.54,0:07:23.94,Default,Medusa,0,0,0,,Huh? Okay, one sec.
+Dialogue: 0,0:07:23.94,0:07:26.15,Default,Text,0,0,0,,{\fad(0,230)\b1\bord3\shad0\fnComic Sans MS\fs30\pos(326,275)\3c&H010201&}* "I See Too Much and It Sucks"
+Dialogue: 0,0:07:23.94,0:07:26.15,Default,Text,0,0,0,,{\fad(0,230)\b1\bord3\shad0\fnComic Sans MS\fs30\3c&H010201&\pos(210.333,336.667)}Activating
+Dialogue: 0,0:07:26.23,0:07:28.29,Default,Medusa,0,0,0,,Well, I can see cats...
+Dialogue: 0,0:07:28.29,0:07:29.53,Default,Jashin,0,0,0,,Cats?
+Dialogue: 0,0:07:30.03,0:07:31.90,Default,Text,0,0,0,,{\fad(230,0)\b1\bord2.2\shad0\fnComic Sans MS\fs40\pos(320,265)\3c&H010201&\c&HF2FBEB&}Mount Neko
+Dialogue: 0,0:07:37.13,0:07:38.41,Default,Kyon,0,0,0,,Oh, hey!
+Dialogue: 0,0:07:38.41,0:07:40.70,Default,Kyon,0,0,0,,It's Jashin-chan!
+Dialogue: 0,0:07:40.70,0:07:42.83,Default,Jashin,0,0,0,,What are you two doing here?
+Dialogue: 0,0:07:42.83,0:07:46.11,Default,Ran,0,0,0,,The king of wildcats \Nlives here on Mount Neko.
+Dialogue: 0,0:07:48.80,0:07:53.52,Default,Kyon,0,0,0,,During the season of ascetic training, \Ncats come here from all over the place.
+Dialogue: 0,0:07:53.52,0:07:55.78,Default,Ran,0,0,0,,And pandas are cats, too.
+Dialogue: 0,0:07:53.68,0:07:55.47,Default,Text,0,0,0,,{\fad(230,230)\b1\bord3\shad0\fnComic Sans MS\fs34\3c&H010201&\pos(442.667,196)}"Dà Xióng Māo"
+Dialogue: 0,0:07:53.68,0:07:55.47,Default,Text,0,0,0,,{\fad(230,230)\b1\bord3\shad0\fnComic Sans MS\fs34\3c&H010201&\pos(442.667,308)}(Big Bear Cat)
+Dialogue: 0,0:07:55.78,0:07:57.18,Default,Jashin,0,0,0,,I see.
+Dialogue: 0,0:07:57.18,0:08:02.67,Default,Kyon,0,0,0,,Jinbocho's a wreck now, and it's the season \Nof ascetic training anyway, so we came here.
+Dialogue: 0,0:08:05.54,0:08:07.89,Italics,Jashin,0,0,0,,Kyon-Kyon's strong when she's pissed.
+Dialogue: 0,0:08:07.89,0:08:10.07,Italics,Jashin,0,0,0,,I guess this beats having no one at all.
+Dialogue: 0,0:08:10.65,0:08:13.55,Default,Jashin,0,0,0,,Hey, you two. Help me out.
+Dialogue: 0,0:08:13.55,0:08:16.38,Default,Jashin,0,0,0,,Let's work together to \Ntake down the Yurine Kingdom.
+Dialogue: 0,0:08:16.87,0:08:18.06,Default,Kyon/Ran,0,0,0,,Why?
+Dialogue: 0,0:08:18.06,0:08:19.49,Default,Jashin,0,0,0,,Because!
+Dialogue: 0,0:08:19.49,0:08:21.63,Default,Kyon,0,0,0,,But I like Yurine-chan.
+Dialogue: 0,0:08:21.63,0:08:23.29,Default,Ran,0,0,0,,And fighting isn't nice.
+Dialogue: 0,0:08:23.29,0:08:26.71,Default,Jashin,0,0,0,,The Yurine Kingdom will try \Nto take over Hell one day, too!
+Dialogue: 0,0:08:26.71,0:08:29.13,Default,Jashin,0,0,0,,You want Hell China to be gone forever?!
+Dialogue: 0,0:08:29.13,0:08:31.09,Default,Kyon,0,0,0,,Gah!
+Dialogue: 0,0:08:31.09,0:08:32.86,Default,Medusa,0,0,0,,I think that was going too far.
+Dialogue: 0,0:08:32.86,0:08:34.78,Default,Ran,0,0,0,,There's no way that'll ever...
+Dialogue: 0,0:08:34.78,0:08:36.68,Default,Kyon,0,0,0,,I-I don't want that!
+Dialogue: 0,0:08:36.68,0:08:39.87,Default,Jashin,0,0,0,,Fight alongside me so we can \Nreturn Yurine to her senses,
+Dialogue: 0,0:08:39.87,0:08:43.98,Default,Jashin,0,0,0,,restore Jinbocho to its former state, \Nand preserve the peace of Hell!
+Dialogue: 0,0:08:46.95,0:08:48.10,Default,Kyon,0,0,0,,Got it!
+Dialogue: 0,0:08:48.10,0:08:49.23,Default,Ran,0,0,0,,Huh?!
+Dialogue: 0,0:08:49.23,0:08:53.61,Default,Jashin,0,0,0,,Good. Well, we need to get ready, \Nso let's meet up later.
+Dialogue: 0,0:08:54.89,0:08:56.57,Default,Kyon,0,0,0,,Zài jiàn!
+Dialogue: 0,0:08:56.57,0:08:58.82,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\bord3\fscx110\3c&H2D3228&\c&HE1E8DB&\frz2.488\pos(349.333,252)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 0,0:08:56.57,0:08:58.82,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\fscx110\3c&H757A70&\c&HE1E8DB&\frz2.488\pos(349.333,252)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 1,0:08:56.57,0:08:58.82,Default,Text,0,0,0,,{\fnTimes New Roman\fs9.5\bord0\shad0\an7\b1\c&H787C70&\pos(298.667,225.333)}Takamori \NDengaku no Sato
+Dialogue: 0,0:08:58.82,0:09:02.08,Default,Medusa,0,0,0,,Wow! What a unique ambiance!
+Dialogue: 0,0:09:08.46,0:09:09.75,Default,Medusa,0,0,0,,What's wrong?
+Dialogue: 0,0:09:09.75,0:09:12.71,Default,Jashin,0,0,0,,I don't know. I just got a chill.
+Dialogue: 0,0:09:12.71,0:09:17.18,Default,Pino,0,0,0,,When one side is cooked, spread some \Nmiso on it, then cook the other side.
+Dialogue: 0,0:09:17.18,0:09:20.33,Default,Pino,0,0,0,,When water stops dripping from \Nthe Japanese salmon's mouth...
+Dialogue: 0,0:09:25.75,0:09:27.45,Default,Pino,0,0,0,,I'll take your life!
+Dialogue: 0,0:09:27.98,0:09:31.54,Default,Jashin,0,0,0,,That's hot! What'd you do {\i1}that{\i0} for?
+Dialogue: 0,0:09:30.22,0:09:31.20,Top,Pino,0,0,0,,I failed.
+Dialogue: 0,0:09:31.54,0:09:32.94,Default,Medusa,0,0,0,,Are you okay?
+Dialogue: 0,0:09:33.38,0:09:37.02,Default,Jashin,0,0,0,,Why is there someone in this\N town who wants to kill me?
+Dialogue: 0,0:09:37.02,0:09:39.34,Default,Jashin,0,0,0,,I repaid all my debts!
+Dialogue: 0,0:09:39.34,0:09:42.33,Default,Jashin,0,0,0,,And I don't think I've done \Nanything evil in this town yet!
+Dialogue: 0,0:09:42.33,0:09:44.12,Default,Mei,0,0,0,,Hold it right there!
+Dialogue: 0,0:09:44.58,0:09:48.64,Default,Mei,0,0,0,,A round body and a spiky head! \NIt's the perfect balance!
+Dialogue: 0,0:09:48.64,0:09:51.00,Default,Mei,0,0,0,,Become a part of my collection!
+Dialogue: 0,0:09:51.00,0:09:52.88,Default,Jashin,0,0,0,,What's {\i1}she{\i0} doing here?
+Dialogue: 0,0:09:54.02,0:09:55.55,Default,Mei,0,0,0,,Orochimaru?
+Dialogue: 0,0:09:55.92,0:09:59.01,Default,Mei,0,0,0,,Fate must have led me to you!
+Dialogue: 0,0:09:59.01,0:10:01.18,Default,Mei,0,0,0,,Yummy, yummy fate.
+Dialogue: 0,0:10:01.18,0:10:03.56,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\bord3\fscx90\fscy80\3c&H2D3228&\c&HE1E8DB&\frz2.488\pos(438,282)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 0,0:10:01.18,0:10:03.56,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\fscx90\fscy80\3c&H757A70&\c&HE1E8DB&\frz2.488\pos(438,282)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 1,0:10:01.18,0:10:03.56,Default,Text,0,0,0,,{\fnTimes New Roman\fs8\bord0\shad0\an7\b1\c&H787C70&\pos(398,259.333)}Takamori \NDengaku no Sato
+Dialogue: 0,0:10:03.56,0:10:03.68,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\bord3\fscx90\fscy80\3c&H2D3228&\c&HE1E8DB&\frz2.488\pos(438,282)\clip(m 388 260 l 395 266 398 266 403 264 404 260 403 254 397 252 391 251 389 250 410 219 529 252 582 316 476 336 380 342 346 332)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 0,0:10:03.56,0:10:03.68,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\fscx90\fscy80\3c&H757A70&\c&HE1E8DB&\frz2.488\pos(438,282)\clip(m 388 260 l 395 266 398 266 403 264 404 260 403 254 397 252 391 251 389 250 410 219 529 252 582 316 476 336 380 342 346 332)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 1,0:10:03.56,0:10:03.68,Default,Text,0,0,0,,{\fnTimes New Roman\fs8\bord0\shad0\an7\b1\c&H787C70&\pos(398,259.333)\clip(m 388 260 l 395 266 398 266 403 264 404 260 403 254 397 252 391 251 389 250 410 219 529 252 582 316 476 336 380 342 346 332)}Takamori \NDengaku no Sato
+Dialogue: 0,0:10:03.68,0:10:03.81,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\bord3\fscx90\fscy80\3c&H2D3228&\c&HE1E8DB&\frz2.488\pos(438,282)\clip(m 383 275 l 388 276 393 269 390 256 557 248 563 338 380 300}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 0,0:10:03.68,0:10:03.81,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\fscx90\fscy80\3c&H757A70&\c&HE1E8DB&\frz2.488\pos(438,282)\clip(m 383 275 l 388 276 393 269 390 256 557 248 563 338 380 300)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 1,0:10:03.68,0:10:03.81,Default,Text,0,0,0,,{\fnTimes New Roman\fs8\bord0\shad0\an7\b1\c&H787C70&\pos(398,259.333)}Takamori \NDengaku no Sato
+Dialogue: 0,0:10:03.81,0:10:05.14,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\bord3\fscx90\fscy80\3c&H2D3228&\c&HE1E8DB&\frz2.488\pos(438,282)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 0,0:10:03.81,0:10:05.14,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\fscx90\fscy80\3c&H757A70&\c&HE1E8DB&\frz2.488\pos(438,282)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 1,0:10:03.81,0:10:05.14,Default,Text,0,0,0,,{\fnTimes New Roman\fs8\bord0\shad0\an7\b1\c&H787C70&\pos(398,259.333)}Takamori \NDengaku no Sato
+Dialogue: 0,0:10:05.14,0:10:05.18,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\bord3\fscx90\fscy80\3c&H2D3228&\c&HE1E8DB&\frz2.488\pos(435.333,292.667)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 0,0:10:05.14,0:10:05.18,Default,Text,0,0,0,,{\p1\shad0\frx0\fry10\shad0\fscx90\fscy80\3c&H757A70&\c&HE1E8DB&\frz2.488\pos(435.333,292.667)}m 0 0 b 0 0 0 0 0 0 b 5 -1 8 0 11 1 b 18 2 25 3 34 3 b 39 4 44 6 50 7 b 53 9 56 11 59 13 b 63 15 67 17 71 19 b 70 20 70 20 69 21 b 67 21 66 20 64 20 b 60 22 57 23 53 25 b 49 26 44 28 40 29 b 36 29 33 29 29 29 b 26 29 22 28 19 28 b 17 29 12 29 9 29 b 7 31 3 30 0 29 b -3 28 -6 23 -7 22 b -9 20 -10 17 -10 15 b -10 12 -9 10 -9 9 b -8 6 -7 4 -6 3 b -5 1 -2 0 0 0
+Dialogue: 1,0:10:05.14,0:10:05.18,Default,Text,0,0,0,,{\fnTimes New Roman\fs8\bord0\shad0\an7\b1\c&H787C70&\pos(395.333,270)}Takamori \NDengaku no Sato
+Dialogue: 1,0:10:07.02,0:10:10.30,Default,Mei,0,0,0,,Orochimaru, where are you?
+Dialogue: 0,0:10:07.73,0:10:09.94,Default,Text,0,0,0,,{\an8\frz20.5\fax-0.2\shad0\bord3\blur0.3\frx352\fry12\c&H353824&\move(120,399,120,115)\3c&H656767&}Takamori Yusui\NTunnel Park
+Dialogue: 0,0:10:09.94,0:10:10.48,Default,Text,0,0,0,,{\an8\frz20.5\fax-0.2\shad0\bord3\3c&H656767&\blur0.3\frx352\fry12\c&H353824&\move(120,115,120,75)}Takamori Yusui\NTunnel Park
+Dialogue: 0,0:10:10.48,0:10:10.85,Default,Text,0,0,0,,{\an8\frz20.5\fax-0.2\shad0\bord3\3c&H656767&\blur0.3\frx352\fry12\c&H353824&\pos(120,75)}Takamori Yusui\NTunnel Park
+Dialogue: 0,0:10:11.14,0:10:13.28,Default,Jashin,0,0,0,,I think we lost her.
+Dialogue: 0,0:10:13.28,0:10:14.61,Default,Jashin,0,0,0,,Anyway...
+Dialogue: 0,0:10:14.61,0:10:16.37,Default,Jashin,0,0,0,,What is this place?
+Dialogue: 0,0:10:16.37,0:10:18.61,Default,Medusa,0,0,0,,It's a tunnel, right?
+Dialogue: 0,0:10:20.62,0:10:22.57,Default,Jashin,0,0,0,,S-Someone's coming!
+Dialogue: 0,0:10:23.70,0:10:26.53,Default,Pekola,0,0,0,,Well, if it isn't Hanazono Yurine's familiar.
+Dialogue: 0,0:10:26.53,0:10:27.50,Default,Jashin,0,0,0,,Pekola!
+Dialogue: 0,0:10:27.50,0:10:29.20,Default,Jashin,0,0,0,,What are you doing here?
+Dialogue: 0,0:10:29.20,0:10:31.96,Default,Jashin,0,0,0,,Doing some live-in job? Hah! Yeah, right!
+Dialogue: 0,0:10:31.96,0:10:33.78,Default,Pekola,0,0,0,,Yes, that's right.
+Dialogue: 0,0:10:33.78,0:10:34.34,Default,Jashin/Medusa,0,0,0,,Huh?
+Dialogue: 0,0:10:34.34,0:10:36.40,Default,Pekola,0,0,0,,After what happened to Jinbocho,
+Dialogue: 0,0:10:36.40,0:10:39.36,Default,Pekola,0,0,0,,I was having trouble \Nfinding a part-time job...
+Dialogue: 0,0:10:39.36,0:10:41.89,Default,Pekola,0,0,0,,Then I found this one.
+Dialogue: 0,0:10:41.89,0:10:44.26,Default,Jashin,0,0,0,,What kind of job do you \Ndo in a place like this?
+Dialogue: 0,0:10:44.26,0:10:46.01,Default,Text,0,0,0,,{\b1\bord0\shad0\fax-0.45\fay-0.04\fs18\frz20.66\frx4\fry348\c&H2E3D38&\3c&H1C293D&\pos(364,71)}There are
+Dialogue: 0,0:10:44.26,0:10:46.01,Default,Text,0,0,0,,{\b1\bord1.5\shad0\fax-0.45\fay-0.02\fs28\frz20.66\frx4\fry348\c&H3F29B4&\3c&H1C293D&\pos(370.666,92.666)}rainbow trout
+Dialogue: 0,0:10:44.26,0:10:46.01,Default,Text,0,0,0,,{\b1\bord0\shad0\fax-0.49\fs19\frz20.66\frx4\fry348\c&H2E3D38&\3c&H1C293D&\pos(367,109)}in here!
+Dialogue: 0,0:10:46.01,0:10:47.85,Default,Text,0,0,0,,{\b1\bord0\shad0\fs4\c&H2E3D38&\3c&H1C293D&\frz11.85\pos(232.667,74.667)}There are\N {\bord1\c&H695ACA&\3c&H4242A1&}rainbow trout
+Dialogue: 0,0:10:46.01,0:10:47.85,Default,Text,0,0,0,,{\b1\bord0\shad0\fs4\c&H2E3D38&\3c&H1C293D&\frz11.85\pos(236,86.667)}in here!
+Dialogue: 0,0:10:46.01,0:10:47.85,Default,Text,0,0,0,,{\b1\bord0\shad0\fs5.5\c&H2E3D38&\3c&H1C293D&\pos(297,63)}Watch your head
+Dialogue: 0,0:10:46.01,0:10:47.85,Default,Text,0,0,0,,{\b1\bord0\shad0\fs5.5\c&H2E3D38&\3c&H1C293D&\frz346.1\pos(368.666,71.333)}Watch for \Ndripping water
+Dialogue: 0,0:10:47.85,0:10:49.55,Default,Pekola,0,0,0,,I feed the rainbow trout.
+Dialogue: 0,0:10:49.55,0:10:50.56,Default,Jashin,0,0,0,,I see.
+Dialogue: 0,0:10:52.31,0:10:55.71,Default,Pekola,0,0,0,,Michael, you're eating \Nwell again today, huh?
+Dialogue: 0,0:10:55.71,0:10:59.68,Default,Pekola,0,0,0,,Hey, Gabriel! No eating Raphael's food!
+Dialogue: 0,0:11:00.29,0:11:03.37,Italics,Jashin,0,0,0,,Forget her. I doubt she'll be of any help.
+Dialogue: 0,0:11:03.76,0:11:05.32,Default,Jashin,0,0,0,,Let's go, Medusa.
+Dialogue: 0,0:11:06.18,0:11:09.20,Default,Pekola,0,0,0,,Poporon and Lierre-sama are inside, too.
+Dialogue: 0,0:11:09.20,0:11:10.37,Default,Jashin,0,0,0,,Say what?
+Dialogue: 0,0:11:15.46,0:11:17.65,Default,Lierre,0,0,0,,It's so pretty!
+Dialogue: 0,0:11:17.65,0:11:21.38,Default,Poporon,0,0,0,,Still, I don't know how you can \Nstand here staring at it for hours.
+Dialogue: 0,0:11:21.38,0:11:23.69,Default,Jashin,0,0,0,,Hey, that really {\i1}is{\i0} cool!
+Dialogue: 0,0:11:26.56,0:11:29.86,Default,Jashin,0,0,0,,Whoa, what is even going on? \NIs it the power of God?
+Dialogue: 0,0:11:29.86,0:11:31.34,Default,Poporon,0,0,0,,Try the power of science.
+Dialogue: 0,0:11:31.34,0:11:32.52,Default,Jashin,0,0,0,,I see.
+Dialogue: 0,0:11:32.52,0:11:35.54,Default,Poporon,0,0,0,,The power of God is the real problem here.
+Dialogue: 0,0:11:35.54,0:11:36.51,Default,Pekola,0,0,0,,Poporon...
+Dialogue: 0,0:11:36.51,0:11:37.76,Default,Lierre,0,0,0,,It's fine.
+Dialogue: 0,0:11:38.44,0:11:41.28,Default,Lierre,0,0,0,,I don't know if it was caused \Nby that mysterious falling object,
+Dialogue: 0,0:11:41.28,0:11:43.70,Default,Lierre,0,0,0,,but my godly powers have weakened.
+Dialogue: 0,0:11:43.70,0:11:44.61,Default,Jashin,0,0,0,,What?
+Dialogue: 0,0:11:44.61,0:11:48.13,Default,Pekola,0,0,0,,We learned that a water god\N is enshrined here...
+Dialogue: 0,0:11:44.61,0:11:51.62,Default,Text,0,0,0,,{\an8\fnTimes New Roman\bord0\fscx80\b1\fs18\shad0\move(182,219,385,219)\frx358\fry338\c&H1F211D&}Water\N{\fay0.05}God
+Dialogue: 0,0:11:48.13,0:11:51.62,Default,Lierre,0,0,0,,So I'm trying to get my godly powers \Nback through this water.
+Dialogue: 0,0:11:53.37,0:11:55.79,Default,Text,0,0,0,,{\an8\fnTimes New Roman\bord0\fscx80\b1\fs18\shad0\frx358\fry338\c&H000000&\t(0,400,\c&H1F211D&)\move(222,220.667,280,220.667)}Water\N{\fay0.05}God
+Dialogue: 0,0:11:55.79,0:11:57.79,Default,Text,0,0,0,,{\an8\fnTimes New Roman\b1\fscx85\shad0\bord0.2\fs34\c&H312E28&\3c&H716E66&\pos(448.667,314)}Water God
+Dialogue: 0,0:12:00.17,0:12:02.11,Default,Jashin,0,0,0,,So that's what happened.
+Dialogue: 0,0:12:02.11,0:12:03.00,Default,Lierre,0,0,0,,Yes.
+Dialogue: 0,0:12:03.63,0:12:05.50,Flashback,Lierre,0,0,0,,Now you've done it!
+Dialogue: 0,0:12:05.50,0:12:07.66,Flashback,Pekola,0,0,0,,So have you, Lierre-sama!
+Dialogue: 0,0:12:07.66,0:12:11.06,Flashback,Poporon,0,0,0,,Oh, spring water is so cold!
+Dialogue: 0,0:12:11.06,0:12:12.67,Flashback,Three,0,0,0,,Take that!
+Dialogue: 0,0:12:13.64,0:12:16.19,Default,Jashin,0,0,0,,Wait, isn't one of you missing?
+Dialogue: 0,0:12:16.19,0:12:17.23,Default,Jashin,0,0,0,,Where's Pino?
+Dialogue: 0,0:12:17.23,0:12:21.25,Default,Poporon,0,0,0,,She came here with us, but at some point,\N we realized she was gone.
+Dialogue: 0,0:12:21.25,0:12:25.53,Default,Lierre,0,0,0,,She may have grown tired of me \Nsince I've lost my godly powers.
+Dialogue: 0,0:12:25.95,0:12:29.23,Default,Japanese,0,0,0,,No, she would take this opportunity to—
+Dialogue: 0,0:12:29.23,0:12:30.57,Default,Medusa,0,0,0,,Jashin-chan.
+Dialogue: 0,0:12:31.03,0:12:33.33,Default,Japanese,0,0,0,,Wait, Heaven must be\N in a real bind right now!
+Dialogue: 0,0:12:34.25,0:12:38.04,Default,Jashin,0,0,0,,The Yurine Kingdom will try to \Ntake over Heaven soon enough.
+Dialogue: 0,0:12:38.04,0:12:41.88,Default,Jashin,0,0,0,,Lierre-san, you should fight Yurine with us.
+Dialogue: 0,0:12:41.88,0:12:44.32,Default,Poporon,0,0,0,,You know she can't do that.
+Dialogue: 0,0:12:44.32,0:12:48.89,Default,Pekola,0,0,0,,But I bet that witch could\N do it if she felt like it.
+Dialogue: 0,0:12:48.89,0:12:53.23,Default,Lierre,0,0,0,,I refuse. I could never collude \Nwith devils to fight a human.
+Dialogue: 0,0:12:53.23,0:12:55.89,Default,Jinbocho,0,0,0,,So you don't {\i1}care{\i0} what happens \Nto the panda in Kin Kin Park?!
+Dialogue: 0,0:13:05.37,0:13:08.14,Default,Lierre,0,0,0,,Very well. I'll help you, just this once.
+Dialogue: 0,0:13:08.14,0:13:09.55,Default,Poporon/Pekola,0,0,0,,Lierre-sama?
+Dialogue: 0,0:13:09.98,0:13:12.84,Default,Lierre,0,0,0,,I want you two to support me.
+Dialogue: 0,0:13:12.84,0:13:14.16,Default,Poporon,0,0,0,,What?
+Dialogue: 0,0:13:14.16,0:13:15.17,Default,Jashin,0,0,0,,All right!
+Dialogue: 0,0:13:15.17,0:13:20.13,Default,Jashin,0,0,0,,Okay, you stay under this water for a while\N and get your godly powers back.
+Dialogue: 0,0:13:20.13,0:13:22.67,Default,Jashin,0,0,0,,Then beating Yurine will be a cinch.
+Dialogue: 0,0:13:22.67,0:13:27.28,Default,Jashin,0,0,0,,And once she's weakened, I'll strike her \Nvital points and use my dropkick to...
+Dialogue: 0,0:13:28.73,0:13:30.39,Default,Pekola,0,0,0,,Wait! That wall...
+Dialogue: 0,0:13:31.51,0:13:34.48,Default,Pekola,0,0,0,,It's from when they tried to \Nconnect this tunnel to Takachiho,
+Dialogue: 0,0:13:34.48,0:13:37.31,Default,Pekola,0,0,0,,but gave up because\N they hit a waterway.
+Dialogue: 0,0:13:38.50,0:13:39.19,Default,Jashin,0,0,0,,Huh?
+Dialogue: 0,0:13:50.16,0:13:55.02,Default,Jashin,0,0,0,,Ugh. Don't put stuff in the anime that didn't \Nhappen in real life. We'll get complaints!
+Dialogue: 0,0:13:56.16,0:14:00.46,Default,Text,0,0,0,,{\bord0\shad0\blur0.3\b1\fs16\c&H2E2A29&\move(195.333,39.333,195.333,364.333)}Beef
+Dialogue: 0,0:13:57.56,0:13:59.15,Default,PersephoneII,0,0,0,,Oh?
+Dialogue: 0,0:13:59.15,0:14:00.46,Default,Minos,0,0,0,,Jashin-chan?
+Dialogue: 0,0:14:01.50,0:14:02.74,Default,Jashin,0,0,0,,Who are you?
+Dialogue: 0,0:14:02.74,0:14:06.42,Default,Medusa,0,0,0,,You should really stop identifying \Npeople by their hair and clothes.
+Dialogue: 0,0:14:06.42,0:14:10.14,Default,Minos,0,0,0,,I'm helping take care of the \NJapanese Brown cattle on this farm.
+Dialogue: 0,0:14:10.14,0:14:15.77,Default,PersephoneII,0,0,0,,After what happened to Jinbocho, \Nher part-time job delivering milk is on hold.
+Dialogue: 0,0:14:15.77,0:14:17.31,Default,Jashin,0,0,0,,This'll be quick, then.
+Dialogue: 0,0:14:17.31,0:14:21.69,Default,Jashin,0,0,0,,Help me fight to defeat the Yurine Kingdom\N and get the old Jinbocho back!
+Dialogue: 0,0:14:21.69,0:14:24.67,Default,Minos,0,0,0,,As if there's any way you could beat Yurine.
+Dialogue: 0,0:14:24.67,0:14:25.98,Default,PersephoneII,0,0,0,,Uh-huh.
+Dialogue: 0,0:14:25.98,0:14:30.08,Default,Jashin,0,0,0,,Maybe I can't on my own, but I've got \Njiangshi and angels on my side this time.
+Dialogue: 0,0:14:30.08,0:14:33.16,Default,Jashin,0,0,0,,Plus, I've learned the \Nlegendary Assassin's Fist!
+Dialogue: 0,0:14:33.16,0:14:36.91,Default,Jashin,0,0,0,,If I strike her vital points with it, \NI can wake Yurine up,
+Dialogue: 0,0:14:36.91,0:14:39.04,Default,Jashin,0,0,0,,and get Jinbocho back to normal.
+Dialogue: 0,0:14:39.36,0:14:44.00,Default,PersephoneII,0,0,0,,I bet you actually just want to take \Nadvantage of the chaos to kill Yurine-chan.
+Dialogue: 0,0:14:44.00,0:14:44.64,Default,Jashin,0,0,0,,Urk!
+Dialogue: 0,0:14:44.64,0:14:45.75,Default,Medusa,0,0,0,,You're sweating bullets.
+Dialogue: 0,0:14:45.75,0:14:47.67,Default,Jashin,0,0,0,,I am not! It's spring water!
+Dialogue: 0,0:14:47.67,0:14:51.09,Default,Minos,0,0,0,,In any case, I'm not fighting Yurine-chan.
+Dialogue: 0,0:14:51.66,0:14:52.84,Default,Jashin,0,0,0,,That park...
+Dialogue: 0,0:14:53.80,0:14:58.43,Default,Jashin,0,0,0,,{\c&H000000&\t(0,488,\c&HFFFFFF&)\t(4075,4620,\c&H000000&)}I bet those little boys and girls would \Nlove to play in that park like before.
+Dialogue: 0,0:14:53.89,0:14:55.97,Default,Text,0,0,0,,{\fad(400,0)\bord3\b1\fay-0.22\fax0.1\fs18\shad0\c&H2F3243&\3c&HA3C491&\move(62,290,112,270)\frx0\fry20\t(\fscx95\fscy95)}Malt
+Dialogue: 0,0:14:55.97,0:14:58.39,Default,Text,0,0,0,,{\fad(0,500)\bord3\b1\fay-0.22\fax0.1\fs18\fscx95\fscy95\shad0\c&H2F3243&\3c&HA3C491&\move(112,270,160,250)\frx0\fry20\t(\fscx90\fscy90)}Malt
+Dialogue: 0,0:14:58.52,0:15:00.62,Default,Minos,0,0,0,,Oh, all right, fine!
+Dialogue: 0,0:15:00.62,0:15:05.15,Default,Minos,0,0,0,,But I'm only fighting Yurine-chan \Nto fix Jinbocho, you hear?
+Dialogue: 0,0:15:05.15,0:15:07.79,Default,Jashin,0,0,0,,That's a hell of a good reason. Thanks!
+Dialogue: 0,0:15:07.79,0:15:09.97,Default,Jashin,0,0,0,,That hair color looks good on you.
+Dialogue: 0,0:15:09.97,0:15:12.08,Default,Jashin,0,0,0,,Okay, we'll all meet up later.
+Dialogue: 0,0:15:17.44,0:15:20.19,Default,Yusa,0,0,0,,Would you like some train car chocolat?
+Dialogue: 0,0:15:21.67,0:15:24.46,Default,Jashin,0,0,0,,Please help me 'cause of \Nthis and that and such and such!
+Dialogue: 0,0:15:24.46,0:15:26.72,Default,Yusa,0,0,0,,You treat me so half-heartedly.
+Dialogue: 0,0:15:26.72,0:15:27.59,Default,Persephone,0,0,0,,Jashin-chan.
+Dialogue: 0,0:15:28.12,0:15:29.34,Default,Jashin/Medusa,0,0,0,,Sensei!
+Dialogue: 0,0:15:29.34,0:15:32.67,Default,Persephone,0,0,0,,I heard you were trying to do \Nsomething decent for once,
+Dialogue: 0,0:15:32.67,0:15:34.64,Default,Persephone,0,0,0,,so I came to see for myself.
+Dialogue: 0,0:15:34.64,0:15:37.22,Default,Jashin,0,0,0,,I see. Uh, I mean, yes, I am.
+Dialogue: 0,0:15:37.22,0:15:38.64,Default,Persephone,0,0,0,,Good luck.
+Dialogue: 0,0:15:40.98,0:15:45.40,Default,Jashin,0,0,0,,Okay! Let's all fight to get J back!
+Dialogue: 0,0:15:59.16,0:16:03.16,Default,Yurine,0,0,0,,You have some nerve \Ncalling me all the way out here.
+Dialogue: 0,0:16:03.16,0:16:04.06,Default,Pekola,0,0,0,,Pino!
+Dialogue: 0,0:16:04.06,0:16:05.79,Default,Poporon,0,0,0,,Why are you on her side?
+Dialogue: 0,0:16:10.01,0:16:12.22,Flashback Italics,Pino,0,0,0,,She pretended to lose her godly powers
+Dialogue: 0,0:16:12.22,0:16:15.12,Flashback Italics,Pino,0,0,0,,and got us to let our guards down \Nby leading us into this weird tunnel
+Dialogue: 0,0:16:15.12,0:16:17.82,Flashback Italics,Pino,0,0,0,,so she could kill us here, didn't she?
+Dialogue: 0,0:16:20.50,0:16:25.18,Default,Pino,0,0,0,,If we spread the Yurine Kingdom around the\N world and take over both Heaven and Hell,
+Dialogue: 0,0:16:25.18,0:16:27.27,Default,Pino,0,0,0,,there'll be no reason to fear Lierre-sama.
+Dialogue: 0,0:16:28.70,0:16:31.44,Default,Minos,0,0,0,,Why are the vampires on her side, too?
+Dialogue: 0,0:16:31.44,0:16:35.47,Default,Ecute,0,0,0,,I'm going to have Hanazono \NYurine join my clan one day,
+Dialogue: 0,0:16:35.47,0:16:38.74,Default,Ecute,0,0,0,,so it's only natural that \Nwe sided with her.
+Dialogue: 0,0:16:38.74,0:16:39.28,Default,Atre,0,0,0,,Yes.
+Dialogue: 0,0:16:39.28,0:16:41.37,Default,Yurine,0,0,0,,And where is Jashin-chan?
+Dialogue: 0,0:16:41.37,0:16:42.33,Default,Jashin Team,0,0,0,,Huh?
+Dialogue: 0,0:16:42.33,0:16:44.08,Default,Medusa,0,0,0,,Huh? Jashin-chan?
+Dialogue: 0,0:16:44.08,0:16:46.37,Default,PersephoneII,0,0,0,,I guess she got scared and ran away.
+Dialogue: 0,0:16:46.37,0:16:48.21,Default,Mei,0,0,0,,Orochimaru, where are you?
+Dialogue: 0,0:16:48.21,0:16:49.71,Default,Kyon,0,0,0,,Aiya...
+Dialogue: 0,0:16:50.70,0:16:51.46,Default,Jashin,0,0,0,,Yah!
+Dialogue: 0,0:16:53.46,0:16:56.02,Italics,Jashin,0,0,0,,She who strikes first wins!
+Dialogue: 0,0:16:56.02,0:16:56.72,Default,Minos,0,0,0,,How unfair.
+Dialogue: 0,0:16:56.72,0:16:58.64,Default,PersephoneII,0,0,0,,She's such a coward.
+Dialogue: 0,0:16:58.96,0:17:00.28,Default,Atre,0,0,0,,Stay back!
+Dialogue: 0,0:17:04.60,0:17:08.40,Default,Ecute,0,0,0,,My father would be angry if anything \Nhappened to Hanazono Yurine.
+Dialogue: 0,0:17:08.94,0:17:12.11,Default,Jashin,0,0,0,,You're a devil! You shouldn't \Nbe taking Yurine's side!
+Dialogue: 0,0:17:13.03,0:17:15.30,Default,Jashin,0,0,0,,I'll watch for an opening to hit Yurine.
+Dialogue: 0,0:17:15.30,0:17:17.15,Default,Jashin,0,0,0,,You take care of the rest of them.
+Dialogue: 0,0:17:17.15,0:17:17.99,Default,Minos,0,0,0,,Okay!
+Dialogue: 0,0:17:17.99,0:17:19.84,Default,Minos,0,0,0,,You get to deal with me!
+Dialogue: 0,0:17:21.70,0:17:24.32,Default,Atre,0,0,0,,I acknowledge the strength \Nof the minotaur race,
+Dialogue: 0,0:17:24.32,0:17:27.83,Default,Atre,0,0,0,,but the nobility of the \Nvampire clan is far stronger.
+Dialogue: 0,0:17:28.14,0:17:29.46,Default,Minos,0,0,0,,Oh, I don't know about that.
+Dialogue: 0,0:17:34.76,0:17:37.04,Default,Pekola,0,0,0,,Please stay back, Lierre-sama.
+Dialogue: 0,0:17:37.04,0:17:41.70,Default,Poporon,0,0,0,,The two of us are more than \Nenough to handle the likes of Pino.
+Dialogue: 0,0:17:41.70,0:17:42.97,Default,Lierre,0,0,0,,You two...
+Dialogue: 0,0:17:45.62,0:17:47.53,Italics,Pino,0,0,0,,I failed back then...
+Dialogue: 0,0:17:49.23,0:17:53.15,Italics,Pino,0,0,0,,but I must be successful this time \Nand show Hanazono-san what I can do!
+Dialogue: 0,0:18:00.70,0:18:04.52,Default,Pino,0,0,0,,Yurine Kingdom forever!
+Dialogue: 0,0:18:05.25,0:18:06.41,Default,Chiba,0,0,0,,Yurine-sama!
+Dialogue: 0,0:18:06.41,0:18:08.59,Default,Three,0,0,0,,Banzai!
+Dialogue: 0,0:18:08.59,0:18:10.33,Default,Chiba,0,0,0,,Plod, plod, plod.
+Dialogue: 0,0:18:10.33,0:18:11.36,Default,Kyon/Ran,0,0,0,,Laia!
+Dialogue: 0,0:18:11.36,0:18:14.22,Default,Yusa,0,0,0,,We sisters have been used \Nless and less in the main anime.
+Dialogue: 0,0:18:14.22,0:18:16.17,Default,Yusa,0,0,0,,It's finally our turn to shine again!
+Dialogue: 0,0:18:30.15,0:18:32.94,Default,Ecute,0,0,0,,I need to contribute somehow, too.
+Dialogue: 0,0:18:33.90,0:18:35.65,Default,Ecute,0,0,0,,I think I can beat that one!
+Dialogue: 0,0:18:36.19,0:18:39.65,Default,Ecute,0,0,0,,Take this! Light and Airy Milk Punch!
+Dialogue: 0,0:18:40.66,0:18:41.48,Default,Ecute,0,0,0,,Huh?
+Dialogue: 0,0:18:43.43,0:18:46.11,Default,Ecute,0,0,0,,Eek! Atre, help me!
+Dialogue: 0,0:18:46.11,0:18:49.62,Default,Jashin,0,0,0,,What was {\i1}that{\i0}? It's the\N battle of the weaklings!
+Dialogue: 0,0:18:49.62,0:18:52.21,Default,PersephoneII,0,0,0,,You're the weakest one here, though.
+Dialogue: 0,0:18:53.25,0:18:54.92,Default,Mei,0,0,0,,I will protect Orochimaru!
+Dialogue: 0,0:18:55.79,0:18:58.05,Default,Ozaki,0,0,0,,How can you shoot at civilians?
+Dialogue: 0,0:18:58.05,0:19:00.88,Default,Hashira,0,0,0,,A-A-And defending a devil \Nover humans? She's a devil herself!
+Dialogue: 0,0:19:01.25,0:19:04.85,Default,PersephoneII,0,0,0,,I bet we'd win in a heartbeat \Nif you joined in, Mother.
+Dialogue: 0,0:19:04.85,0:19:07.35,Default,Persephone,0,0,0,,It's a teacher's job to \Nwatch over her students.
+Dialogue: 0,0:19:07.35,0:19:09.28,Top,Followers,0,0,0,,Yurine-sama...
+Dialogue: 0,0:19:09.28,0:19:15.08,Top,Followers,0,0,0,,Yurine-sama... Yurine-sama...
+Dialogue: 0,0:19:11.85,0:19:13.40,Default,Kyon,0,0,0,,There's no end to them.
+Dialogue: 0,0:19:13.40,0:19:14.56,Default,Ran,0,0,0,,This isn't good.
+Dialogue: 0,0:19:14.56,0:19:15.65,Default,Ran,0,0,0,,Hey, it's...
+Dialogue: 0,0:19:20.36,0:19:21.68,Default,Minos,0,0,0,,You guys!
+Dialogue: 0,0:19:21.68,0:19:22.99,Default,Kyon,0,0,0,,Everyone!
+Dialogue: 0,0:19:22.99,0:19:24.62,Default,Ran,0,0,0,,You came to help!
+Dialogue: 0,0:19:36.91,0:19:38.00,Default,Atre,0,0,0,,What?
+Dialogue: 0,0:19:38.00,0:19:38.76,Default,Minos,0,0,0,,Kyon-Kyon!
+Dialogue: 0,0:19:38.76,0:19:39.46,Default,Kyon,0,0,0,,Aiyo!
+Dialogue: 0,0:19:40.30,0:19:41.71,Default,Atre,0,0,0,,Curses!
+Dialogue: 0,0:19:41.71,0:19:45.22,Default,Minos,0,0,0,,Now, Jashin-chan! You have \Nto wake Yurine-chan up!
+Dialogue: 0,0:19:46.64,0:19:51.44,Default,Jashin,0,0,0,,Wake her up? I'll make it so \Nshe never wakes up again.
+Dialogue: 0,0:19:51.44,0:19:55.36,Default,Jashin,0,0,0,,Die, Yurine!
+Dialogue: 0,0:19:55.48,0:19:56.23,Default,Minos,0,0,0,,Huh?
+Dialogue: 0,0:19:56.23,0:19:57.86,Default,Medusa,0,0,0,,She said she wouldn't kill her!
+Dialogue: 0,0:19:57.86,0:19:59.23,Default,PersephoneII,0,0,0,,I knew it!
+Dialogue: 0,0:19:59.65,0:20:01.53,Default,Yurine,0,0,0,,Don't point at people.
+Dialogue: 0,0:20:02.20,0:20:03.70,Default,Yurine,0,0,0,,No!
+Dialogue: 0,0:20:03.70,0:20:06.32,Default,Yurine,0,0,0,,This is how you use that technique.
+Dialogue: 0,0:20:12.75,0:20:16.92,Default,Jashin,0,0,0,,H-How do you know the Assassin's Fist?
+Dialogue: 0,0:20:19.00,0:20:21.51,Flashback,Yurine,0,0,0,,{\fad(400,0)}Oh, what a lovely station.
+Dialogue: 0,0:20:24.54,0:20:25.76,Flashback,Kenshiro,0,0,0,,Yuria?
+Dialogue: 0,0:20:25.76,0:20:27.10,Flashback,Yurine,0,0,0,,It's Yurine.
+Dialogue: 0,0:20:27.10,0:20:30.90,Flashback,Kenshiro,0,0,0,,You are the one worthy to be \Nthe successor of this technique.
+Dialogue: 0,0:20:30.90,0:20:32.43,Flashback,Kenshiro,0,0,0,,You should inherit it.
+Dialogue: 0,0:20:32.43,0:20:34.64,Default,Yurine,0,0,0,,So he taught it to me.
+Dialogue: 0,0:20:34.64,0:20:37.11,Default,Jashin,0,0,0,,You gotta be kidding me, Kenshiro!
+Dialogue: 0,0:20:38.46,0:20:40.84,Default,Yurine,0,0,0,,You are already dead.
+Dialogue: 0,0:20:41.89,0:20:43.82,Default,Jashin,0,0,0,,Hidebu!
+Dialogue: 0,0:20:47.16,0:20:48.99,Default,Medusa,0,0,0,,Jashin-chan!
+Dialogue: 0,0:20:50.18,0:20:54.41,Default,Yurine,0,0,0,,Ah, that was fun. Think I'll head back and \Nhave some Japanese Brown beef sukiyaki.
+Dialogue: 0,0:20:54.41,0:20:56.48,Default,PersephoneII,0,0,0,,Huh? What about being a dictator?
+Dialogue: 0,0:20:56.48,0:20:59.34,Default,Yurine,0,0,0,,It was only a part-time job. I'm done.
+Dialogue: 0,0:21:01.59,0:21:03.97,Default,Text,0,0,0,,{\an8\fnGeorgia\bord0\shad0\fs16\fscx90\blur0.3\b1\c&H000202&\move(188,62,205,55)\t(\fscx95\fscy105)}We must do something \Nabout Jinbocho! \NSeeking a dictator!
+Dialogue: 0,0:21:04.09,0:21:06.59,Default,Yurine,0,0,0,,I always wanted to try being one.
+Dialogue: 0,0:21:09.72,0:21:12.51,Default,Minos,0,0,0,,So, what happens now?
+Dialogue: 0,0:21:12.51,0:21:14.68,Default,Kyon,0,0,0,,Will Jinbocho go back to normal?
+Dialogue: 0,0:21:14.68,0:21:17.40,Default,PersephoneII,0,0,0,,And will this anime just carry on from here?
+Dialogue: 0,0:21:17.99,0:21:20.67,Default,Yurine,0,0,0,,Well, as for all that...
+Dialogue: 0,0:21:21.56,0:21:23.50,Default,Yurine,0,0,0,,Let's just throw up a smokescreen.
+Dialogue: 0,0:22:59.30,0:23:02.29,Default,Yusa,0,0,0,,Skewered Jashin-chan, anyone?
+Dialogue: 0,0:23:02.83,0:23:06.54,Default,Yusa,0,0,0,,It's super popular as a gift \Nfor paying the hometown tax!
+Dialogue: 0,0:23:02.83,0:23:07.13,Default,Text,0,0,0,,{\p1\bord1\shad0\pos(479,145)\fscx63.5\fscy65\3c&H686D6B&\c&H5C412F&}m 0 0 l 100 0 100 100 0 100{\p0}
+Dialogue: 1,0:23:02.83,0:23:07.13,Default,Text,0,0,0,,{\an8\fnTimes New Roman\fs14\fscx80\bord0\shad0\blur0.3\b1\c&HC7E9E3&\pos(480,84)}Skewered\NJashin-chan\NProduct\NDemo
+Dialogue: 0,0:23:09.13,0:23:12.58,Default,Yurine,0,0,0,,You need to be punished\N for trying to kill me.
+Dialogue: 0,0:23:12.58,0:23:17.89,Default,Yurine,0,0,0,,I'm sure you caused all kinds of trouble, so you \Nshould do something that'll benefit this town.
+Dialogue: 0,0:23:17.89,0:23:18.98,Default,Yurine,0,0,0,,Let's see...
+Dialogue: 0,0:23:22.15,0:23:25.58,Default,Jashin,0,0,0,,I just want to go back to Jinbocho.
+Dialogue: 0,0:23:25.58,0:23:30.11,Default,Medusa,0,0,0,,Once all the moisture dribbles out, \Nit's time to turn her over!
+Dialogue: 0,0:23:32.57,0:23:34.49,Top,Medusa,0,0,0,,Yummy!
+Dialogue: 0,0:23:33.30,0:23:36.87,Default,Minos,0,0,0,,It's the Japanese Brown\N I helped raise! Like it?
+Dialogue: 0,0:23:36.87,0:23:39.50,Default,Minos,0,0,0,,{\t(1300,2630,\c&H000000&)}Yeah, of course it's good!
+

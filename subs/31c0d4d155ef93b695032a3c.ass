@@ -1,0 +1,1027 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScaledBorderAndShadow: yes
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: DefaultTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: DefaultItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackItalics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: FlashbackTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: FlashbackItalicsTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Signs,Arial,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,0030,0030,0010,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.02,0:00:03.04,Signs,Sign,0000,0000,0000,,{\blur0.3\fnTimes New Roman\pos(316,133.5)\c&H050505&}A Film by Shigeyoshi Tsukahara
+Dialogue: 0,0:00:04.91,0:00:07.04,Default,Shiina,0000,0000,0000,,Captain! Is that it?
+Dialogue: 0,0:00:07.37,0:00:08.95,Default,Captain,0000,0000,0000,,Yeah...
+Dialogue: 0,0:00:08.95,0:00:11.54,Default,Captain,0000,0000,0000,,Sure looks like it.
+Dialogue: 0,0:00:12.41,0:00:14.45,Default,Captain,0000,0000,0000,,A Mushikui Cavity.
+Dialogue: 0,0:00:14.45,0:00:16.79,Default,Captain,0000,0000,0000,,Odd place to run into one, though.
+Dialogue: 0,0:00:18.54,0:00:19.95,Default,Shiina,0000,0000,0000,,Really?
+Dialogue: 0,0:00:20.95,0:00:21.91,Default,Shiina,0000,0000,0000,,Right, then.
+Dialogue: 0,0:00:21.91,0:00:23.66,Default,Captain,0000,0000,0000,,Oh, you shouldn't.
+Dialogue: 0,0:00:23.66,0:00:25.41,Default,Captain,0000,0000,0000,,It's going to be a maze in those tunnels.
+Dialogue: 0,0:00:25.41,0:00:28.33,Default,Captain,0000,0000,0000,,You'll want a guide. \NMaybe one of the Mujina...
+Dialogue: 0,0:00:28.33,0:00:31.79,Default,Shiina,0000,0000,0000,,This is about a Case Two-Eight. \NI am not going to involve outlaws.
+Dialogue: 0,0:00:31.79,0:00:35.41,Default,Captain,0000,0000,0000,,Well... there's always mappers.
+Dialogue: 0,0:00:35.41,0:00:36.54,Default,Shiina,0000,0000,0000,,Mappers?
+Dialogue: 0,0:00:36.54,0:00:37.41,Default,Captain,0000,0000,0000,,Right.
+Dialogue: 0,0:00:37.74,0:00:42.45,Default,Captain,0000,0000,0000,,They're a type of info broker who go running \Nall over the place putting together maps.
+Dialogue: 0,0:00:42.45,0:00:45.58,Default,Captain,0000,0000,0000,,Supposedly even into holes like this.
+Dialogue: 0,0:00:45.58,0:00:47.49,Default,Captain,0000,0000,0000,,If you're going to search, then...
+Dialogue: 0,0:00:47.49,0:00:49.95,Default,Shiina,0000,0000,0000,,Oh, that works out nicely.
+Dialogue: 0,0:00:50.20,0:00:53.24,Default,Shiina,0000,0000,0000,,Since I'm heading to the Hinode Coal Mine, \Nwhich is ridden with Mushikui Cavities...
+Dialogue: 0,0:00:53.83,0:00:56.41,Default,Shiina,0000,0000,0000,,They call it the Box Garden.
+Dialogue: 0,0:01:03.74,0:01:07.74,Default,Red Fuku,0000,0000,0000,,The Box Garden, or as it's officially known, \Nthe Taihei Group's Hinode Coal Mine.
+Dialogue: 0,0:01:05.08,0:01:09.33,Signs,Building sign,0000,0000,0000,,{\fs18\bord2\fnTimes New Roman\c&H547ACC&\3c&H617F6C&\move(376,40,334,40,21,4230)}Taihei
+Dialogue: 0,0:01:07.74,0:01:11.29,Default,Red Fuku,0000,0000,0000,,Its soaring walls are mementos \Nfrom when it served as a prison.
+Dialogue: 0,0:01:11.29,0:01:14.37,Default,White Kichi,0000,0000,0000,,"Big trouble! There's been a \Ncave-in on prison grounds!"
+Dialogue: 0,0:01:13.54,0:01:15.95,Signs,Headline sign,0000,0000,0000,,{\fad(1,139)\bord2\fs14\fnTimes New Roman\c&H234946&\3c&H96C3CF&\pos(296,205)}Tragic Sinkhole in City of Hinode
+Dialogue: 0,0:01:14.37,0:01:16.79,Default,Red Fuku,0000,0000,0000,,And so, spurred on by a \Nslight natural disaster...
+Dialogue: 0,0:01:15.95,0:01:16.79,Signs,Magnifying glass sign,0000,0000,0000,,{\bord2\fnArial Black\fad(236,1)\c&HA7D3DB&\3c&H5E8577&\pos(322,75)}Investigation
+Dialogue: 0,0:01:16.95,0:01:19.04,Default,White Kichi,0000,0000,0000,,Folks found out the ground, \Nwhich was full of Mushikui Cavities,
+Dialogue: 0,0:01:17.62,0:01:18.62,Signs,Illustration sign,0000,0000,0000,,{\bord2\fs14\fnTrebuchet MS\c&H907C79&\3c&HACBCBA&\move(362.5,127.5,362.5,60.88,23,981)}"Well, this seems\Nlike trouble!"
+Dialogue: 0,0:01:17.62,0:01:18.62,Signs,Illustration sign,0000,0000,0000,,{\bord3.5\fs14\fnTimes New Roman\c&H98B4B1&\3c&H356AB8&\move(564.5,217.5,564.5,150.88,23,981)}Underground\NMushikui Cavities.
+Dialogue: 1,0:01:17.62,0:01:18.62,Signs,Illustration sign,0000,0000,0000,,{\bord2\fs14\fnTimes New Roman\c&H98B4B1&\3c&H7E7566&\move(564.5,217.5,564.5,150.88,23,981)}Underground\NMushikui Cavities.
+Dialogue: 0,0:01:19.04,0:01:21.33,Default,White Kichi,0000,0000,0000,,also happened to be lined \Nwith thick layers of coal!
+Dialogue: 0,0:01:19.45,0:01:20.45,Signs,Headline sign,0000,0000,0000,,{\bord2\fnArial Black\c&H8FBEC3&\3c&H35757A&}Coal Deposits Found In Hinode After Collapse
+Dialogue: 0,0:01:21.33,0:01:23.41,Default,Red Fuku,0000,0000,0000,,And after a bit of et cetera et cetera,
+Dialogue: 0,0:01:22.79,0:01:23.79,Signs,Article sign,0000,0000,0000,,{\fad(238,1)\fs20\fnTimes New Roman\bord2\c&H397677&\3c&HA8D3D6&}Hinode Subsidence Leads to Coal Mine Development\N{\fnArial Black}Private Industry Taking Charge
+Dialogue: 0,0:01:23.41,0:01:25.70,Default,Red Fuku,0000,0000,0000,,what was once a pigpen \Nended up a piggy bank instead.
+Dialogue: 0,0:01:24.74,0:01:25.70,Signs,Hand signs,0000,0000,0000,,{\fad(238,1)\fs18\bord2\fnGeorgia\c&H47725D&\3c&HA7C4C2&\fax-0.4\pos(90.5,105.5)}Bidding
+Dialogue: 0,0:01:24.74,0:01:25.70,Signs,Hand signs,0000,0000,0000,,{\fad(238,1)\fs18\bord2\fnGeorgia\c&H47725D&\3c&HA7C4C2&\fax-0.4\pos(562,74.5)}Bidding
+Dialogue: 0,0:01:24.74,0:01:25.70,Signs,Hand signs,0000,0000,0000,,{\fad(238,1)\fs18\bord2\fnGeorgia\c&H47725D&\3c&HA7C4C2&\fax-0.4\pos(436,72)}Bidding
+Dialogue: 0,0:01:24.91,0:01:25.70,Signs,Hand signs,0000,0000,0000,,{\fad(401,1)\fs18\bord2\fnGeorgia\c&H47725D&\3c&HA7C4C2&\fax-0.4\pos(348,130)}Bidding
+Dialogue: 0,0:01:24.91,0:01:25.70,Signs,Hand signs,0000,0000,0000,,{\fad(401,1)\fs18\bord2\fnGeorgia\c&H47725D&\3c&HA7C4C2&\fax-0.4\pos(212,104.5)}Bidding
+Dialogue: 0,0:01:24.91,0:01:25.70,Signs,Hand signs,0000,0000,0000,,{\fad(401,1)\fs18\bord2\fnGeorgia\c&H47725D&\3c&HA7C4C2&\fax-0.4\pos(155,72.5)}Bidding
+Dialogue: 0,0:01:25.70,0:01:30.74,Default,White Kichi,0000,0000,0000,,Soon, it was a mining city! With treasure \Nstacked high as skyscrapers for the taking!
+Dialogue: 0,0:01:28.79,0:01:31.49,Signs,Building Sign,0000,0000,0000,,{\fad(480,929)\bord3\fs20\fnTimes New Roman\c&HAFCBBF&\3c&H2D3938&\pos(327.5,41.5)}Taihei
+Dialogue: 0,0:01:30.74,0:01:34.45,Default,Red Fuku,0000,0000,0000,,And that was how this \Nbox garden came to be.
+Dialogue: 0,0:01:34.45,0:01:37.58,Default,White Kichi,0000,0000,0000,,We should count our blessings \Nfor coal, combustion, and cash!
+Dialogue: 0,0:01:37.58,0:01:40.29,Default,Red Fuku,0000,0000,0000,,Indeed. Under Taihei's watchful eye,
+Dialogue: 0,0:01:40.29,0:01:42.49,Default,Red Fuku,0000,0000,0000,,the bitter and the sweet \Nall come down to what you can dig up.
+Dialogue: 0,0:01:42.49,0:01:44.29,Default,White Kichi,0000,0000,0000,,Standing beneath the feet of giants, \Nin hollowed ground!
+Dialogue: 0,0:01:44.29,0:01:46.79,Default,White Kichi,0000,0000,0000,,Filled with people whose tears \Nwere lost to the shadows!
+Dialogue: 0,0:01:46.79,0:01:50.52,Default,Red Fuku,0000,0000,0000,,It's enough to make one wonder if there's \Nreally any bottom to this particular box.
+Dialogue: 0,0:01:50.52,0:01:52.73,Default,{Day Laborer,0000,0000,0000,,You said it! What's going on in this burg?
+Dialogue: 0,0:01:52.70,0:01:55.54,Default,Red Fuku,0000,0000,0000,,Oh, dear. We've got a bit of \Na knucklehead in the crowd.
+Dialogue: 0,0:01:55.54,0:01:58.74,Default,White Kichi,0000,0000,0000,,Buddy, the only way to find out \Nthe bottom line...
+Dialogue: 0,0:01:58.74,0:02:01.41,Default,White Kichi,0000,0000,0000,,is to start digging!
+Dialogue: 0,0:02:11.08,0:02:15.16,Default,Kagari,0000,0000,0000,,More new gangways...?
+Dialogue: 0,0:02:15.74,0:02:17.29,Default,Kagari,0000,0000,0000,,Better mark that down.
+Dialogue: 0,0:02:22.83,0:02:28.74,Signs,Title card sign,0000,0000,0000,,{\fad(315,1)\blur0.2\fs22\fnGeorgia\c&H0C2933&\pos(323,275.5)}Kuramerukagari
+Dialogue: 0,0:02:26.12,0:02:28.74,Default,Hasuki,0000,0000,0000,,Pardon me! Coming through!
+Dialogue: 0,0:02:28.99,0:02:30.54,Default,Hasuki,0000,0000,0000,,Sorry about this.
+Dialogue: 0,0:02:31.29,0:02:34.37,Default,Hasuki,0000,0000,0000,,Oof, that's one messy collapse!
+Dialogue: 0,0:02:34.37,0:02:37.45,Default,Shiba,0000,0000,0000,,Thankfully no one was hurt.
+Dialogue: 0,0:02:38.08,0:02:41.74,Default,Hasuki,0000,0000,0000,,I never heard of a tunnel \Nrunning beneath here...
+Dialogue: 0,0:02:41.74,0:02:43.87,Default,Shiba,0000,0000,0000,,Well, there sure seems to have been one.
+Dialogue: 0,0:02:44.58,0:02:46.74,Default,Hasuki,0000,0000,0000,,And what's with the hole?
+Dialogue: 0,0:02:46.74,0:02:48.29,Default,Shiba,0000,0000,0000,,Probably a Mushikui Cavity.
+Dialogue: 0,0:02:48.29,0:02:50.58,Default,Hasuki,0000,0000,0000,,Well, that's bad news!
+Dialogue: 0,0:02:49.74,0:02:51.62,Default,Townsperson,0000,0000,0000,,What is that?
+Dialogue: 0,0:02:54.29,0:02:55.16,Default,Hasuki,0000,0000,0000,,One of the Mujina?!
+Dialogue: 0,0:02:55.16,0:02:56.16,Default,Shiba,0000,0000,0000,,Watch yourselves!
+Dialogue: 0,0:02:59.70,0:03:01.70,Default,Kagari,0000,0000,0000,,I knew it...
+Dialogue: 0,0:03:02.29,0:03:03.70,Default,Shiba,0000,0000,0000,,If it ain't Kagari.
+Dialogue: 0,0:03:03.70,0:03:05.33,Default,Hasuki,0000,0000,0000,,What the heck are you doing?
+Dialogue: 0,0:03:05.66,0:03:07.33,Default,Kagari,0000,0000,0000,,Hey there.
+Dialogue: 0,0:03:07.33,0:03:10.33,Default,Kagari,0000,0000,0000,,And I'm doing my job. You know that.
+Dialogue: 0,0:03:10.33,0:03:13.95,Default,Shiba,0000,0000,0000,,Are you crazy? It's dangerous to go \Npoking around in a Mushikui Cavity.
+Dialogue: 0,0:03:13.95,0:03:16.16,Default,Kagari,0000,0000,0000,,A Mushikui Cavity? That's not what it is.
+Dialogue: 0,0:03:16.16,0:03:16.70,Default,Kagari,0000,0000,0000,,Look here...
+Dialogue: 0,0:03:16.70,0:03:20.95,Signs,Map signs,0000,0000,0000,,{\fad(651,847)\fs16\fnComic Sans MS\b0\c&H737A85&\frz1.332\pos(176.5,142.5)}Benten\NStatue
+Dialogue: 0,0:03:16.70,0:03:20.95,Signs,Map signs,0000,0000,0000,,{\fad(651,847)\an9\fs16\frx1.332\fnComic Sans MS\b0\c&H737A85&\frz1.521\pos(64,172)}Rotary\NCar Dumper
+Dialogue: 0,0:03:17.20,0:03:20.04,Default,Kagari,0000,0000,0000,,Y'know the old Benten statue \Nover by the rotary car dumper?
+Dialogue: 0,0:03:20.04,0:03:23.62,Default,Kagari,0000,0000,0000,,It had an old tunnel running under it. \NProbably from early on.
+Dialogue: 0,0:03:24.08,0:03:26.58,Default,Kagari,0000,0000,0000,,It all made sense once \NI saw the subsidence...
+Dialogue: 0,0:03:26.58,0:03:27.66,Default,Kagari,0000,0000,0000,,There we go.
+Dialogue: 0,0:03:27.95,0:03:30.83,Signs,Map sign,0000,0000,0000,,{\an9\fs16\frx1.332\fnComic Sans MS\b0\c&H737A85&\pos(115,93)\frz3.712}Currently\NCollapsing
+Dialogue: 0,0:03:27.95,0:03:30.83,Default,Kagari,0000,0000,0000,,It went all the way to this back street.
+Dialogue: 0,0:03:32.54,0:03:36.79,Default,Kagari,0000,0000,0000,,It actually goes a bit further, \Nbut that'll have to wait...
+Dialogue: 0,0:03:38.87,0:03:40.70,Default,Kagari,0000,0000,0000,,Well, I've got work to do!
+Dialogue: 0,0:03:40.37,0:03:41.24,Default,Shiba/Hasuki,0000,0000,0000,,Hey!
+Dialogue: 0,0:03:41.24,0:03:43.08,Default,Shiba,0000,0000,0000,,That don't make it any less dangerous!
+Dialogue: 0,0:03:45.24,0:03:50.29,Default,Shiba,0000,0000,0000,,That girl. I dunno if she gets it \Nfrom her mother, but...
+Dialogue: 0,0:03:59.24,0:04:03.99,Signs,Building sign,0000,0000,0000,,{\bord2\fnArial Black\c&H90B1BB&\3c&H36414D&}Library
+Dialogue: 0,0:04:18.66,0:04:21.24,Default,Kagari,0000,0000,0000,,You're under arrest, private librarian Iseya!
+Dialogue: 0,0:04:21.24,0:04:24.54,Default,Kagari,0000,0000,0000,,I've caught you red-handed in \Npossession of an automaton!
+Dialogue: 0,0:04:24.54,0:04:26.95,Default,Iseya,0000,0000,0000,,Come on, "officer."
+Dialogue: 0,0:04:27.45,0:04:30.33,Default,Iseya,0000,0000,0000,,All this does is help me \Nmanage my inventory.
+Dialogue: 0,0:04:30.33,0:04:32.87,Default,Iseya,0000,0000,0000,,Let's not jump to any conclusions.
+Dialogue: 0,0:04:35.58,0:04:39.95,Default,Kagari,0000,0000,0000,,Wow. This gizmo never fails to impress.
+Dialogue: 0,0:04:39.95,0:04:44.08,Default,Iseya,0000,0000,0000,,Just imagine if it was a real automaton.
+Dialogue: 0,0:04:44.08,0:04:45.91,Default,Iseya,0000,0000,0000,,Now, did you need something?
+Dialogue: 0,0:04:45.91,0:04:49.83,Default,Kagari,0000,0000,0000,,Oh, well, I was hoping you'd buy a map.
+Dialogue: 0,0:04:50.74,0:04:56.24,DefaultTop,White Kichi,0000,0000,0000,,Thanks so much! Thanks so much! \NOh, thanks so much!
+Dialogue: 0,0:04:54.29,0:04:56.24,Default,Candy Shop,0000,0000,0000,,You there.
+Dialogue: 0,0:04:56.24,0:04:59.70,Default,Candy Shop,0000,0000,0000,,If you enjoyed the show, \Nhow about paying up?
+Dialogue: 0,0:05:00.66,0:05:03.74,Default,Shiina,0000,0000,0000,,Honestly... You never get tired \Nof these little routines,
+Dialogue: 0,0:05:03.74,0:05:04.99,Default,Shiina,0000,0000,0000,,do you, Candy Shop?
+Dialogue: 0,0:05:04.99,0:05:06.16,Default,Candy Shop,0000,0000,0000,,Hi there!
+Dialogue: 0,0:05:07.16,0:05:11.08,Default,Candy Shop,0000,0000,0000,,You're saying you need \Na map of the Mushikui Cavity?
+Dialogue: 0,0:05:11.08,0:05:13.66,Default,Shiina,0000,0000,0000,,One that includes the abandoned \Ntunnels that connect them.
+Dialogue: 0,0:05:13.66,0:05:19.95,Default,Candy Shop,0000,0000,0000,,The mappers I know are all pretty crooked, \Nso I'm not sure I can recommend them...
+Dialogue: 0,0:05:19.95,0:05:21.33,Default,Shiina,0000,0000,0000,,I see.
+Dialogue: 0,0:05:21.33,0:05:24.83,Default,Shiina,0000,0000,0000,,Well, I wasn't expecting it \Nto be that easy, anyway.
+Dialogue: 0,0:05:24.83,0:05:28.58,Default,Candy Shop,0000,0000,0000,,It might be faster to just \Ncontact the folks down below.
+Dialogue: 0,0:05:28.58,0:05:31.95,Default,Shiina,0000,0000,0000,,I don't think so. The rumors say \Nthey've been infiltrated by Mujina.
+Dialogue: 0,0:05:31.95,0:05:33.62,Default,Candy Shop,0000,0000,0000,,What're you gonna do, then?
+Dialogue: 0,0:05:33.62,0:05:35.70,Default,Shiina,0000,0000,0000,,Keep looking around, for now.
+Dialogue: 0,0:05:35.70,0:05:37.91,Default,Shiina,0000,0000,0000,,I'll be staying in town \Nfor the time being...
+Dialogue: 0,0:05:37.91,0:05:40.70,Default,Shiina,0000,0000,0000,,Could you recommend a place to stay?
+Dialogue: 0,0:05:41.66,0:05:44.70,Default,Candy Shop,0000,0000,0000,,Depends on how much you're willing to pay.
+Dialogue: 0,0:05:45.79,0:05:47.79,Default,Kagari,0000,0000,0000,,This is all...?
+Dialogue: 0,0:05:47.79,0:05:50.95,Default,Kagari,0000,0000,0000,,Boss, you paid me more last time.
+Dialogue: 0,0:05:50.95,0:05:53.16,Default,Kagari,0000,0000,0000,,Can't I get a little extra?
+Dialogue: 0,0:05:53.16,0:05:55.99,Default,Iseya,0000,0000,0000,,Sorry, but that's the going price now.
+Dialogue: 0,0:05:55.99,0:05:59.12,Default,Iseya,0000,0000,0000,,As things stand, the folks at Taihei \Nare running the whole show,
+Dialogue: 0,0:05:59.12,0:06:01.45,Default,Iseya,0000,0000,0000,,keeping everything nice and orderly.
+Dialogue: 0,0:06:01.45,0:06:05.74,Default,Iseya,0000,0000,0000,,Which is a good thing, of course, \Nbut it means that maps are worth less.
+Dialogue: 0,0:06:06.87,0:06:11.91,Default,Iseya,0000,0000,0000,,Not to mention, the more valuable maps would \Nbe too risky for a kid like you to chart out.
+Dialogue: 0,0:06:07.95,0:06:10.08,Signs,Bottle signs,0000,0000,0000,,{\fs18\bord2\fnTimes New Roman\c&H253046&\3c&H648798&\fay-0.17\pos(454,120.5)}Thunder
+Dialogue: 0,0:06:07.95,0:06:10.08,Signs,Bottle signs,0000,0000,0000,,{\fs18\bord2\fnTimes New Roman\c&H27312F&\3c&H648798&\fay-0.18\pos(556.5,66.5)}Divine Dragon
+Dialogue: 0,0:06:08.91,0:06:10.08,Signs,Bottle signs,0000,0000,0000,,{\fad(235,1)\fs18\bord2\fnTimes New Roman\c&H112E46&\3c&H648798&\fay-0.18\pos(293,135.5)}Mint
+Dialogue: 0,0:06:13.91,0:06:17.37,Default,Iseya,0000,0000,0000,,I recommend focusing on quantity, as usual.
+Dialogue: 0,0:06:18.04,0:06:22.66,Default,Iseya,0000,0000,0000,,But if you're willing to risk your life, \NI'm not going to stop you.
+Dialogue: 0,0:06:29.45,0:06:34.91,Default,Iseya,0000,0000,0000,,As bad as the market might be for you, \Nthis city and its people are always changing.
+Dialogue: 0,0:06:34.91,0:06:39.41,Default,Iseya,0000,0000,0000,,So you should always have some work, \Nas long as the city's around.
+Dialogue: 0,0:06:39.41,0:06:43.49,Default,Kagari,0000,0000,0000,,What if I tried the area \Naround the Taihei building?
+Dialogue: 0,0:06:43.49,0:06:48.49,Default,Iseya,0000,0000,0000,,I don't think you'll find a lot of unmapped \Nground right under that kind of spotlight.
+Dialogue: 0,0:06:48.74,0:06:51.16,Default,Iseya,0000,0000,0000,,It's areas like this, \Nfar from the bright lights,
+Dialogue: 0,0:06:51.16,0:06:55.08,Default,Iseya,0000,0000,0000,,where the roads are as complex as \Nthey are obscure that need charting.
+Dialogue: 0,0:06:55.66,0:06:57.54,Signs,Sign,0000,0000,0000,,{\fnArial Black\c&H3F5DB9&\3c&H4C7457&}Komainu Mineral Baths
+Dialogue: 0,0:06:57.70,0:07:01.48,Default,Iseya,0000,0000,0000,,Plus, a kid like you can hang around \Nwhere you don't belong
+Dialogue: 0,0:07:01.48,0:07:03.08,Default,Iseya,0000,0000,0000,,without getting into too much trouble.
+Dialogue: 0,0:07:03.08,0:07:04.92,Default,Iseya,0000,0000,0000,,The downside being,
+Dialogue: 0,0:07:04.92,0:07:09.62,Default,Iseya,0000,0000,0000,,a more respectable client wouldn't have \Na kid risking their neck like this.
+Dialogue: 0,0:07:10.16,0:07:13.45,Default,Iseya,0000,0000,0000,,As far as society's concerned, neither I
+Dialogue: 0,0:07:13.45,0:07:16.95,Default,Iseya,0000,0000,0000,,nor you who sells to me \Nare anything close to normal.
+Dialogue: 0,0:07:19.20,0:07:22.41,Default,Iseya,0000,0000,0000,,Granted, I'm just buying the info you sell,
+Dialogue: 0,0:07:22.41,0:07:24.70,Default,Iseya,0000,0000,0000,,so it's not like I'm your \Nguardian or your employer.
+Dialogue: 0,0:07:24.70,0:07:29.08,Default,Iseya,0000,0000,0000,,Meaning I neither have the right nor the duty\Nto tell you to be more cautious.
+Dialogue: 0,0:07:29.58,0:07:31.20,Default,Kagari,0000,0000,0000,,I understand.
+Dialogue: 0,0:07:31.58,0:07:34.24,Default,Kagari,0000,0000,0000,,Sorry for making a fuss.
+Dialogue: 0,0:07:34.24,0:07:38.83,Default,Iseya,0000,0000,0000,,Perish the thought! It'd be weirder \Nif you didn't complain a little,
+Dialogue: 0,0:07:39.20,0:07:44.29,Default,Iseya,0000,0000,0000,,considering how this town seems to be filling\Nup with people who don't make any sense.
+Dialogue: 0,0:07:44.66,0:07:47.37,Default,Kagari,0000,0000,0000,,And that's what happened.
+Dialogue: 0,0:07:47.66,0:07:50.29,Default,Kagari,0000,0000,0000,,How's business on your end, Yuya?
+Dialogue: 0,0:07:50.29,0:07:51.87,Default,Yuya,0000,0000,0000,,Basically the same.
+Dialogue: 0,0:07:51.87,0:07:56.37,Default,Yuya,0000,0000,0000,,The best prices you can get lately \Nare around the northern pump.
+Dialogue: 0,0:07:56.37,0:07:59.41,Default,Kagari,0000,0000,0000,,Oh, over where they keep \Nhaving new collapses?
+Dialogue: 0,0:07:59.41,0:07:59.99,Default,Yuya,0000,0000,0000,,Yep.
+Dialogue: 0,0:08:01.12,0:08:04.45,Default,Yuya,0000,0000,0000,,The local power balance between neighborhoods\Nkeeps shifting as a result,
+Dialogue: 0,0:08:04.45,0:08:06.45,Default,Yuya,0000,0000,0000,,turning the whole thing into a powder keg.
+Dialogue: 0,0:08:06.79,0:08:11.12,Default,Yuya,0000,0000,0000,,To be honest, I'm not sure it's worth it, \Neven if the payout is nice.
+Dialogue: 0,0:08:11.99,0:08:14.54,Default,Kagari,0000,0000,0000,,Iseya mentioned something like that.
+Dialogue: 0,0:08:14.99,0:08:17.24,Default,Kagari,0000,0000,0000,,"This is too dangerous for a kid!"
+Dialogue: 0,0:08:18.58,0:08:22.91,Default,Yuya,0000,0000,0000,,Well, there are also rumors \Nthat the Mujina are involved.
+Dialogue: 0,0:08:23.54,0:08:26.95,Default,Yuya,0000,0000,0000,,And if we're not careful, \Nthey'll be after us, too.
+Dialogue: 0,0:08:30.41,0:08:31.91,Default,Yuya,0000,0000,0000,,Don't let it get you down.
+Dialogue: 0,0:08:32.33,0:08:35.99,Default,Yuya,0000,0000,0000,,Once I finish this, I'll be able \Nto make some real money!
+Dialogue: 0,0:08:36.33,0:08:41.16,Signs,Signs; left to right,0000,0000,0000,,{\fad(938,1)\bord2\fs16\fnTimes New Roman\c&H263B46&\3c&H5F8AC1&\pos(29.5,67)}Route 6
+Dialogue: 0,0:08:36.33,0:08:41.16,Signs,Signs; left to right,0000,0000,0000,,{\fad(938,1)\bord2\fs16\fnTimes New Roman\c&H263B46&\3c&H6E91AC&\pos(103.5,19.5)}Route 5
+Dialogue: 0,0:08:36.33,0:08:41.16,Signs,Signs; left to right,0000,0000,0000,,{\fad(938,1)\bord2\fs16\fnTimes New Roman\c&H263B46&\3c&H839CB1&\pos(590,107.5)}Route 4
+Dialogue: 0,0:08:36.62,0:08:39.37,Default,Kagari,0000,0000,0000,,Oh, this is by the big Mushikui Cavity!
+Dialogue: 0,0:08:39.37,0:08:42.08,Default,Kagari,0000,0000,0000,,It's connected to abandoned tunnels too, huh?
+Dialogue: 0,0:08:42.41,0:08:43.83,Default,Kagari,0000,0000,0000,,Wow.
+Dialogue: 0,0:08:43.83,0:08:45.79,Default,Yuya,0000,0000,0000,,Your map is looking good as well, Kagari.
+Dialogue: 0,0:08:45.79,0:08:47.66,Default,Yuya,0000,0000,0000,,Remember that vertical shaft?
+Dialogue: 0,0:08:47.66,0:08:50.29,Default,Yuya,0000,0000,0000,,I'd been curious about it \Never since we checked it out.
+Dialogue: 0,0:08:50.87,0:08:54.87,Default,Kagari,0000,0000,0000,,Oh, I remember I almost fell in that time.
+Dialogue: 0,0:08:55.62,0:08:56.87,Default,Yuya,0000,0000,0000,,You did!
+Dialogue: 0,0:08:57.58,0:09:00.41,Default,Kagari,0000,0000,0000,,Still, if it's getting dangerous,
+Dialogue: 0,0:09:00.41,0:09:03.91,Default,Kagari,0000,0000,0000,,maybe I should put off charting \Naround Mushikui Cavities for the time being.
+Dialogue: 0,0:09:05.16,0:09:06.41,Default,Yuya,0000,0000,0000,,I've gotta say...
+Dialogue: 0,0:09:06.41,0:09:09.91,Default,Yuya,0000,0000,0000,,This park is still really creepy.
+Dialogue: 0,0:09:11.83,0:09:12.79,Default,Kagari,0000,0000,0000,,You think?
+Dialogue: 0,0:09:13.62,0:09:17.20,Default,Kagari,0000,0000,0000,,I think Kuchinawa's \Ngot a cute sense of style.
+Dialogue: 0,0:09:16.41,0:09:19.54,Signs,Sign,0000,0000,0000,,{\fad(1610,1)\fs25\bord2\fnTimes New Roman\c&H0F1527&\3c&H374A6D&\pos(309.5,88.5)}Kuchinawa Workshop\N{\fs16}Miscellaneous Machines - Repairs - Manufacturing
+Dialogue: 0,0:09:20.20,0:09:23.70,Default,Kagari,0000,0000,0000,,See? Speak of the devil...
+Dialogue: 0,0:09:41.33,0:09:46.16,Default,Kuchinawa,0000,0000,0000,,Oh, it's you again. Welcome to my garden.
+Dialogue: 0,0:09:46.16,0:09:48.62,Default,Kuchinawa,0000,0000,0000,,You've some nerve to be having \Na romantic rendezvous out here.
+Dialogue: 0,0:09:48.62,0:09:49.70,Default,Yuya,0000,0000,0000,,Rendezvous...?!
+Dialogue: 0,0:09:49.70,0:09:51.58,Default,Kagari,0000,0000,0000,,That's not it, Kuchinawa.
+Dialogue: 0,0:09:51.58,0:09:52.16,Default,Yuya,0000,0000,0000,,It's not...?
+Dialogue: 0,0:09:52.16,0:09:53.95,Default,Kagari,0000,0000,0000,,We were just discussing business. That's all.
+Dialogue: 0,0:09:53.95,0:09:55.95,Default,Kagari,0000,0000,0000,,As two mappers of the Box Garden.
+Dialogue: 0,0:09:55.95,0:10:00.08,Default,Kuchinawa,0000,0000,0000,,Business? Well, this is \Nhardly the place for it!
+Dialogue: 0,0:10:00.08,0:10:02.33,Default,Kuchinawa,0000,0000,0000,,Not conducive to constructive talk.
+Dialogue: 0,0:10:02.33,0:10:04.45,Default,Kagari,0000,0000,0000,,Don't be like that.
+Dialogue: 0,0:10:04.45,0:10:05.66,Default,Kagari,0000,0000,0000,,Besides, you call it a garden,
+Dialogue: 0,0:10:05.66,0:10:08.58,Default,Kagari,0000,0000,0000,,but it's just a bunch of stuff you \Nmade on your own and left out.
+Dialogue: 0,0:10:08.58,0:10:11.16,Default,Kuchinawa,0000,0000,0000,,Is that right?! And you're wondering why?
+Dialogue: 0,0:10:11.16,0:10:14.54,Default,Kuchinawa,0000,0000,0000,,This place is no less than \Na boon for public welfare!
+Dialogue: 0,0:10:15.08,0:10:18.12,Default,Kuchinawa,0000,0000,0000,,For the sake of the children of this town,
+Dialogue: 0,0:10:18.12,0:10:24.54,Default,Kuchinawa,0000,0000,0000,,I have left my own "children" out here, \Nwith nary a request for recompense!
+Dialogue: 0,0:10:24.54,0:10:25.83,Default,Kuchinawa,0000,0000,0000,,Do you understand?
+Dialogue: 0,0:10:26.29,0:10:29.70,Default,Kuchinawa,0000,0000,0000,,They also serve as advertising \Nfor my workshop!
+Dialogue: 0,0:10:29.70,0:10:34.54,Default,Yuya,0000,0000,0000,,But... it's not much of a walk \Nto bigger places or amusement parks.
+Dialogue: 0,0:10:35.33,0:10:39.37,Default,Kuchinawa,0000,0000,0000,,I'm certain this place can stand \Ntoe-to-toe with any other!
+Dialogue: 0,0:10:39.37,0:10:40.54,Default,Kuchinawa,0000,0000,0000,,That said...
+Dialogue: 0,0:10:40.74,0:10:44.04,Default,Kuchinawa,0000,0000,0000,,I refuse to take anything for granted.
+Dialogue: 0,0:10:44.04,0:10:46.08,Default,Kuchinawa,0000,0000,0000,,Not after what happened.
+Dialogue: 0,0:10:46.79,0:10:48.87,Default,Kuchinawa,0000,0000,0000,,I can never make a mistake like that again.
+Dialogue: 0,0:10:48.87,0:10:50.79,Default,Kuchinawa,0000,0000,0000,,Too much was lost!
+Dialogue: 0,0:10:51.04,0:10:54.41,Default,Kuchinawa,0000,0000,0000,,But I still have a lot to offer.
+Dialogue: 0,0:10:54.74,0:10:59.16,Default,Kuchinawa,0000,0000,0000,,Yes, to make this garden an even \Nbetter place for the children...
+Dialogue: 0,0:10:59.16,0:11:01.79,Default,Kuchinawa,0000,0000,0000,,I must make my mark. \NI must leave them something!
+Dialogue: 0,0:11:02.99,0:11:04.37,Default,Yuya,0000,0000,0000,,What's with him?
+Dialogue: 0,0:11:05.74,0:11:07.70,Default,Kuchinawa,0000,0000,0000,,Oh, Sasara.
+Dialogue: 0,0:11:08.08,0:11:10.54,Default,Kuchinawa,0000,0000,0000,,You're right. It's time to eat.
+Dialogue: 0,0:11:10.91,0:11:16.74,Default,Kuchinawa,0000,0000,0000,,The time has come to test my fully \Nautomated kamechabu dispenser!
+Dialogue: 0,0:11:16.74,0:11:20.91,Default,Kuchinawa,0000,0000,0000,,Hope springs eternal! Time for kamechabu!
+Dialogue: 0,0:11:20.91,0:11:23.95,Default,Kagari,0000,0000,0000,,I think I'm craving kamechabu now, too.
+Dialogue: 0,0:11:23.95,0:11:24.66,Default,Yuya,0000,0000,0000,,I know.
+Dialogue: 0,0:11:24.95,0:11:28.45,Default,Kagari,0000,0000,0000,,Well, we can continue our \Nbusiness talk over some bowls.
+Dialogue: 0,0:11:29.20,0:11:32.33,Default,Shiina,0000,0000,0000,,I've been wondering. What \Nexactly is a mapper?
+Dialogue: 0,0:11:32.91,0:11:35.08,Default,Candy Shop,0000,0000,0000,,We're starting there, huh?!
+Dialogue: 0,0:11:36.54,0:11:38.95,Default,Candy Shop,0000,0000,0000,,"What's at the end of this path?"
+Dialogue: 0,0:11:38.95,0:11:40.66,Default,Candy Shop,0000,0000,0000,,"Oh, it comes out here!"
+Dialogue: 0,0:11:40.66,0:11:44.41,Default,Candy Shop,0000,0000,0000,,And then you chart the path between \Ntwo points. Well, that's what they do.
+Dialogue: 0,0:11:45.33,0:11:46.41,Default,Shiina,0000,0000,0000,,Makes sense.
+Dialogue: 0,0:11:46.66,0:11:50.37,Default,Candy Shop,0000,0000,0000,,The entire Box Garden \Nis owned by Taihei Industries.
+Dialogue: 0,0:11:50.37,0:11:52.34,Default,Candy Shop,0000,0000,0000,,But the truth is, it's the subcontractors
+Dialogue: 0,0:11:52.34,0:11:54.95,Default,Candy Shop,0000,0000,0000,,in charge of the neighborhoods \Nwho really keep the place running.
+Dialogue: 0,0:11:54.95,0:11:57.58,Default,Candy Shop,0000,0000,0000,,Which is why there's no proper maps!
+Dialogue: 0,0:11:57.58,0:11:58.66,Default,Shiina,0000,0000,0000,,They're competing?
+Dialogue: 0,0:11:58.66,0:12:02.33,Default,Candy Shop,0000,0000,0000,,Yep! A bunch of squabbling \Nover their tiny slices of territory,
+Dialogue: 0,0:12:02.33,0:12:04.16,Default,Candy Shop,0000,0000,0000,,with the borders being redrawn every day.
+Dialogue: 0,0:12:04.16,0:12:06.79,Default,Candy Shop,0000,0000,0000,,That's the kinda city you're in.
+Dialogue: 0,0:12:07.79,0:12:10.08,Default,Candy Shop,0000,0000,0000,,And we've arrived at your accommodation!
+Dialogue: 0,0:12:11.04,0:12:15.54,Signs,Sign,0000,0000,0000,,{\bord2\fnArial Black\c&H10111E&\3c&H3F5664&\pos(227.5,33)}Lodging: The Villa on the Edge
+Dialogue: 0,0:12:11.29,0:12:12.37,Default,Shiina,0000,0000,0000,,This place...?
+Dialogue: 0,0:12:12.83,0:12:15.16,Default,Yuya,0000,0000,0000,,Hey, this like a real restaurant.
+Dialogue: 0,0:12:15.54,0:12:18.33,Signs,Sign,0000,0000,0000,,{\fnTimes New Roman\bord2\c&H0F0E22&\3c&H4568A0&\pos(320,202)}Evening Pomegranate\N{\fs16\c&H20266D&}Yakitori{\c&H0F0E22&} - Bowl Dishes - Pub\NWe Deliver
+Dialogue: 0,0:12:15.54,0:12:20.08,Default,Kagari,0000,0000,0000,,Oh, they don't have places that serve food \Nlike this in your neck of the woods?
+Dialogue: 0,0:12:20.08,0:12:22.54,Default,Yuya,0000,0000,0000,,It's a rundown part of town,
+Dialogue: 0,0:12:22.54,0:12:25.54,Default,Yuya,0000,0000,0000,,so the best I can hope for is places \Nthat serve frog and call it chicken.
+Dialogue: 0,0:12:26.24,0:12:30.33,Default,Kagari,0000,0000,0000,,It's still pretty good, though. \NReminds me of catfish.
+Dialogue: 0,0:12:30.33,0:12:31.58,Default,Yuya,0000,0000,0000,,Sure...
+Dialogue: 0,0:12:32.45,0:12:35.41,Default,Yuya,0000,0000,0000,,So, the thing you mentioned. \NWho are you selling to, Kagari?
+Dialogue: 0,0:12:35.41,0:12:38.33,Default,Kagari,0000,0000,0000,,Probably to Iseya, I guess.
+Dialogue: 0,0:12:38.33,0:12:40.79,Default,Kagari,0000,0000,0000,,I don't know anyone else who deals in info.
+Dialogue: 0,0:12:41.08,0:12:44.79,Default,Yuya,0000,0000,0000,,Let's say, hypothetically... If you made some\Nreal money off of it, what would you do?
+Dialogue: 0,0:12:44.79,0:12:46.12,Default,Kagari,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:12:46.12,0:12:49.33,Default,Yuya,0000,0000,0000,,Are you gonna keep working as \Na mapper in this town forever?
+Dialogue: 0,0:12:49.33,0:12:51.49,Default,Kagari,0000,0000,0000,,I sure will.
+Dialogue: 0,0:12:51.49,0:12:52.54,Default,Yuya,0000,0000,0000,,Why...?
+Dialogue: 0,0:12:52.54,0:12:54.04,Default,Kagari,0000,0000,0000,,Why ask why?
+Dialogue: 0,0:12:54.87,0:12:58.83,Default,Yuya,0000,0000,0000,,I've noticed pipes I had no trouble squeezing\Nbetween last year are tight fits now.
+Dialogue: 0,0:12:58.83,0:13:00.58,Default,Yuya,0000,0000,0000,,We're not kids anymore.
+Dialogue: 0,0:13:00.58,0:13:04.29,Default,Yuya,0000,0000,0000,,And do you really want to be an errand girl \Nfor an info broker your whole life?
+Dialogue: 0,0:13:04.29,0:13:08.49,Default,Kagari,0000,0000,0000,,You think it's that bad? \NIsn't that just how this town works?
+Dialogue: 0,0:13:08.79,0:13:12.12,Default,Kagari,0000,0000,0000,,You've got the coal miners, and above them \Nare the neighborhood associations...
+Dialogue: 0,0:13:12.12,0:13:14.87,Default,Kagari,0000,0000,0000,,And way above all those is Taihei.
+Dialogue: 0,0:13:14.87,0:13:16.28,Default,Kagari,0000,0000,0000,,I guess it'd be hard,
+Dialogue: 0,0:13:16.28,0:13:19.62,Default,Kagari,0000,0000,0000,,not being able to squeeze through pipes \Nanymore on account of growing up...
+Dialogue: 0,0:13:19.87,0:13:21.12,Default,Yuya,0000,0000,0000,,That's just it!
+Dialogue: 0,0:13:21.12,0:13:24.49,Default,Yuya,0000,0000,0000,,Everyone in this city is doing \Nsomeone else's dirty work.
+Dialogue: 0,0:13:24.49,0:13:29.29,Default,Yuya,0000,0000,0000,,The only exceptions are people like Iseya \Nand the old man from earlier. The oddballs.
+Dialogue: 0,0:13:30.04,0:13:33.79,Default,Yuya,0000,0000,0000,,I just wanna be someplace... \Na little brighter.
+Dialogue: 0,0:13:35.16,0:13:36.74,Default,Waru,0000,0000,0000,,What the hell are you laughing at?
+Dialogue: 0,0:13:36.74,0:13:38.49,Default,Ete,0000,0000,0000,,Hey, more booze here!
+Dialogue: 0,0:13:38.49,0:13:39.99,Default,Waru,0000,0000,0000,,You laughing at me?!
+Dialogue: 0,0:13:39.99,0:13:41.79,Default,Customer,0000,0000,0000,,N-No, I'd never...!
+Dialogue: 0,0:13:40.41,0:13:42.08,DefaultTop,Kagari,0000,0000,0000,,It'll be fine.
+Dialogue: 0,0:13:41.79,0:13:46.66,Default,Eiwajima,0000,0000,0000,,Uh, sir? This is an establishment \Nfor fine ladies and gentlemen.
+Dialogue: 0,0:13:46.66,0:13:48.99,Default,Eiwajima,0000,0000,0000,,If you can't compose yourself...
+Dialogue: 0,0:13:49.79,0:13:52.20,Default,Ete,0000,0000,0000,,Who're you supposed to be?!
+Dialogue: 0,0:13:52.20,0:13:56.49,Default,Eiwajima,0000,0000,0000,,Sorry for the trouble, but you're \Ndisturbing the other customers.
+Dialogue: 0,0:13:56.74,0:13:58.91,Default,Waru,0000,0000,0000,,Say that again!
+Dialogue: 0,0:14:01.62,0:14:04.41,Default,Eiwajima,0000,0000,0000,,Well, I'm afraid I'm going \Nto have to ask you to leave.
+Dialogue: 0,0:14:07.08,0:14:08.87,Default,Ete,0000,0000,0000,,It's you!
+Dialogue: 0,0:14:09.16,0:14:12.45,Default,Ete,0000,0000,0000,,You work for Komainu! Eiwajima!
+Dialogue: 0,0:14:12.45,0:14:13.32,Default,Kagari,0000,0000,0000,,Yep.
+Dialogue: 0,0:14:13.32,0:14:16.45,Default,Kagari,0000,0000,0000,,He's the security around here, \Nrepresenting the neighborhood association.
+Dialogue: 0,0:14:16.45,0:14:17.66,Default,Kagari,0000,0000,0000,,And he's real strong.
+Dialogue: 0,0:14:17.16,0:14:18.45,DefaultTop,Ete,0000,0000,0000,,Damn it all!
+Dialogue: 0,0:14:18.45,0:14:19.95,Default,Ete,0000,0000,0000,,This ain't over!
+Dialogue: 0,0:14:20.70,0:14:22.20,Default,Yuya,0000,0000,0000,,The Ishizaru family...
+Dialogue: 0,0:14:22.74,0:14:25.66,Default,Eiwajima,0000,0000,0000,,Ladies and gentlemen, \NI apologize for the disturbance.
+Dialogue: 0,0:14:25.66,0:14:27.70,Default,Eiwajima,0000,0000,0000,,We'll clean this up right away and—
+Dialogue: 0,0:14:27.70,0:14:29.08,Default,Customer 2,0000,0000,0000,,Attaboy, Eiwajima!
+Dialogue: 0,0:14:29.08,0:14:30.74,DefaultTop,Customer 2,0000,0000,0000,,Komainu's superstar!
+Dialogue: 0,0:14:29.41,0:14:31.87,Default,Kagari,0000,0000,0000,,Happens all the time.
+Dialogue: 0,0:14:32.79,0:14:34.87,Default,Yuya,0000,0000,0000,,It does, huh...?
+Dialogue: 0,0:14:36.12,0:14:39.12,Default,Kagari,0000,0000,0000,,The Ishizaru family \Nis from your part of town?
+Dialogue: 0,0:14:39.12,0:14:42.24,Default,Yuya,0000,0000,0000,,Yeah, one of the neighborhood associations. \NLotta shady rumors about them.
+Dialogue: 0,0:14:42.24,0:14:43.54,Default,Kagari,0000,0000,0000,,Such as?
+Dialogue: 0,0:14:43.54,0:14:49.24,Default,Yuya,0000,0000,0000,,Well, lately, they've been rumored \Nto have been working with the Mujina...
+Dialogue: 0,0:14:49.79,0:14:51.83,Default,Kagari,0000,0000,0000,,Quit trying to scare me!
+Dialogue: 0,0:14:51.83,0:14:56.04,Default,Yuya,0000,0000,0000,,Well, either way, I'd stay away \Nfrom Mushikui Cavities for the time being.
+Dialogue: 0,0:14:57.04,0:14:58.54,Default,Kagari,0000,0000,0000,,I guess I will.
+Dialogue: 0,0:14:58.54,0:15:03.04,Default,Yuya,0000,0000,0000,,That said... It's not exactly \Nsafe around here, either.
+Dialogue: 0,0:15:00.04,0:15:04.04,Signs,Sign,0000,0000,0000,,{\fs18\bord2\fnTimes New Roman\c&H2A40DB&\3c&H7094E2&\fax0.32\move(320.5,158,323.5,142.5,30,3988)\frz342.1}Taihei
+Dialogue: 0,0:15:04.83,0:15:08.24,Default,Yuya,0000,0000,0000,,The Box Garden. \NIt's like they're mocking us.
+Dialogue: 0,0:15:08.24,0:15:09.91,Default,Kagari,0000,0000,0000,,Say what now?
+Dialogue: 0,0:15:10.54,0:15:15.91,Default,Yuya,0000,0000,0000,,If the alternative is getting buried down \Nhere... I want out as soon as possible.
+Dialogue: 0,0:15:13.91,0:15:18.91,Signs,Sign,0000,0000,0000,,{\bord2\fnArial Black\c&H211CAF&\3c&H9499F6&\pos(165,8)}Koma{\t(983,1275,\3c&H4E518C&)\t(1941,2275,\3c&H9499F6&)}inu {\3c&H9499F6&}Mineral Baths
+Dialogue: 0,0:15:18.91,0:15:20.41,Signs,Sign,0000,0000,0000,,{\fad(1,474)\bord2\fnArial Black\c&H211CAF&\3c&H9499F6&\pos(165,8)}Komainu Mineral Baths
+Dialogue: 0,0:15:40.58,0:15:45.70,Default,Red Fuku,0000,0000,0000,,Yes... They are the group known as Mujina.
+Dialogue: 0,0:15:47.91,0:15:49.58,Default,Red Fuku,0000,0000,0000,,As far back as medieval times,
+Dialogue: 0,0:15:48.99,0:15:49.45,Signs,Painting title sign,0000,0000,0000,,{\b0\bord3\fnTimes New Roman\c&H112B34&\3c&H173899&\pos(327.5,7)}The Mujina
+Dialogue: 0,0:15:49.58,0:15:52.62,Default,Red Fuku,0000,0000,0000,,they've been a band of fearsome \Nbandits that lurk in caves.
+Dialogue: 0,0:15:52.62,0:15:54.66,Default,Red Fuku,0000,0000,0000,,But what are they really?
+Dialogue: 0,0:15:54.66,0:15:57.99,Default,White Kichi,0000,0000,0000,,Boss lady, I gotta tell you! \NAnother sinkhole opened up!
+Dialogue: 0,0:15:57.99,0:16:00.91,Default,Red Fuku,0000,0000,0000,,Well, if the tunnels weren't enough trouble,
+Dialogue: 0,0:16:00.91,0:16:03.87,Default,Red Fuku,0000,0000,0000,,there are plenty of natural hollows \Nin the ground in these parts, too.
+Dialogue: 0,0:16:03.87,0:16:06.20,Default,White Kichi,0000,0000,0000,,Those are the Mushikui \NCavities folks talk about?
+Dialogue: 0,0:16:04.58,0:16:06.83,Signs,Sign,0000,0000,0000,,{\fad(231,1)\fnGeorgia\bord3\c&H89CAE5&\3c&H306B59&\pos(463,45.5)}Mushikui Cavity
+Dialogue: 0,0:16:06.20,0:16:08.12,Default,White Kichi,0000,0000,0000,,But it's not just that...
+Dialogue: 0,0:16:07.58,0:16:09.91,Signs,Sign,0000,0000,0000,,{\bord2\fnGeorgia\fad(231,1)\c&H295440&\3c&H8EB59B&\pos(144.5,35)}Hole
+Dialogue: 0,0:16:08.12,0:16:12.29,Default,Red Kuchi,0000,0000,0000,,What's scariest of all is the roughnecks \Nwho make their homes inside of those holes.
+Dialogue: 0,0:16:12.29,0:16:13.37,Default,White Kichi,0000,0000,0000,,Roughnecks?!
+Dialogue: 0,0:16:13.37,0:16:14.33,Default,Red Kuchi,0000,0000,0000,,Yes, indeed.
+Dialogue: 0,0:16:14.33,0:16:16.91,Default,Red Kuchi,0000,0000,0000,,Even now, they lurk beneath our feet,
+Dialogue: 0,0:16:16.91,0:16:19.58,Default,Red Kuchi,0000,0000,0000,,threatening the livelihood and \Nwellbeing of honest folks.
+Dialogue: 0,0:16:19.58,0:16:21.33,Default,Red Kuchi,0000,0000,0000,,They're the talk of the town...
+Dialogue: 0,0:16:22.41,0:16:23.66,Default,Shiina,0000,0000,0000,,The Mujina...
+Dialogue: 0,0:16:23.66,0:16:25.79,Default,Shiina,0000,0000,0000,,I'm curious about what they're up to.
+Dialogue: 0,0:16:25.79,0:16:29.29,Default,Candy Shop,0000,0000,0000,,Expecting some kind of trouble?
+Dialogue: 0,0:16:29.29,0:16:30.41,Default,Shiina,0000,0000,0000,,It could be that.
+Dialogue: 0,0:16:30.41,0:16:33.12,Default,Shiina,0000,0000,0000,,Now, what was this interesting \Nbusiness you wanted to discuss?
+Dialogue: 0,0:16:33.12,0:16:38.66,Default,Candy Shop,0000,0000,0000,,Well, it's looking like the sinkhole that opened \Nup near the northern pump wasn't an accident.
+Dialogue: 0,0:16:39.45,0:16:42.91,Default,Candy Shop,0000,0000,0000,,Turns out... they found something odd.
+Dialogue: 0,0:16:39.45,0:16:43.87,DefaultTop,Shooting Game Guy,0000,0000,0000,,Bullseye!
+Dialogue: 0,0:16:42.91,0:16:43.87,Default,Shiina,0000,0000,0000,,Such as?
+Dialogue: 0,0:16:44.91,0:16:46.91,Default,Candy Shop,0000,0000,0000,,I take it you're interested, then?
+Dialogue: 0,0:16:46.91,0:16:50.62,Default,Candy Shop,0000,0000,0000,,Because the folks who run that part \Nof town are more than a little rowdy.
+Dialogue: 0,0:16:50.62,0:16:52.91,Default,Candy Shop,0000,0000,0000,,The kind who, if you \Ncheese them off? Blammo!
+Dialogue: 0,0:16:52.91,0:16:56.54,Default,Candy Shop,0000,0000,0000,,And yet, even they seem to be creeped out \Nby what they've found.
+Dialogue: 0,0:16:56.54,0:16:58.49,Default,Shiina,0000,0000,0000,,That's suspicious. \NThe sooner I can check it out...
+Dialogue: 0,0:16:56.87,0:17:01.12,DefaultTop,Shooting Game Guy,0000,0000,0000,,Bullseye!
+Dialogue: 0,0:16:58.49,0:17:02.54,Default,Candy Shop,0000,0000,0000,,Oh, I wouldn't rush it! I've arranged \Nsomething for tomorrow evening.
+Dialogue: 0,0:17:02.54,0:17:05.66,Default,Candy Shop,0000,0000,0000,,For now—and this is just my gut talking...
+Dialogue: 0,0:17:05.66,0:17:07.58,Default,Shiina,0000,0000,0000,,Well? What is it?
+Dialogue: 0,0:17:07.58,0:17:09.29,Default,Candy Shop,0000,0000,0000,,Haste makes waste.
+Dialogue: 0,0:17:07.91,0:17:11.91,DefaultTop,Shooting Game Guy,0000,0000,0000,,Bullseye!
+Dialogue: 0,0:17:09.29,0:17:12.83,Default,Candy Shop,0000,0000,0000,,I think you'll wanna check out \Nthe valley again.
+Dialogue: 0,0:17:12.83,0:17:14.24,Default,Shiina,0000,0000,0000,,The valley?
+Dialogue: 0,0:17:14.24,0:17:14.83,Default,Candy Shop,0000,0000,0000,,Yep.
+Dialogue: 0,0:17:14.83,0:17:17.95,Default,Candy Shop,0000,0000,0000,,If you want news about low places...
+Dialogue: 0,0:17:17.95,0:17:19.91,Default,Candy Shop,0000,0000,0000,,Who better to ask than \Nthe folks who live there?
+Dialogue: 0,0:17:19.91,0:17:21.29,Default,Komainu A,0000,0000,0000,,Hey! What's going on?
+Dialogue: 0,0:17:21.29,0:17:23.33,Default,Komainu B,0000,0000,0000,,It's fine. Just the usual.
+Dialogue: 0,0:17:23.87,0:17:27.58,Default,Hazuki,0000,0000,0000,,Come on, old-timer, isn't it \Nabout time you went home?
+Dialogue: 0,0:17:27.58,0:17:30.87,Default,Kuchinawa,0000,0000,0000,,Go home? You don't understand a thing.
+Dialogue: 0,0:17:30.87,0:17:33.08,DefaultTop,Kuchinawa,0000,0000,0000,,First of all, this subsidence is actually—
+Dialogue: 0,0:17:30.87,0:17:35.20,Default,Hachiko,0000,0000,0000,,Honestly... I think Kuchinawa \Nmight be getting too old.
+Dialogue: 0,0:17:33.08,0:17:37.45,DefaultTop,Shiba,0000,0000,0000,,Okay, okay, you can tell me \Nall about it back at the station.
+Dialogue: 0,0:17:35.79,0:17:39.29,Default,Hachiko,0000,0000,0000,,Every time a sinkhole's opened up lately, \Nhe's been like this.
+Dialogue: 0,0:17:39.29,0:17:42.74,Default,Hachiko,0000,0000,0000,,"I will decipher the cause behind it all!"
+Dialogue: 0,0:17:44.66,0:17:49.08,Default,Hachiko,0000,0000,0000,,I'll admit that there's been so \Nmany lately, it is kinda creepy.
+Dialogue: 0,0:17:49.54,0:17:50.62,Default,Kagari,0000,0000,0000,,Yeah.
+Dialogue: 0,0:17:52.83,0:17:58.24,Default,Hachiko,0000,0000,0000,,So! How's that Yuya boy been lately?
+Dialogue: 0,0:18:00.66,0:18:02.37,Default,Kagari,0000,0000,0000,,Yuya...?
+Dialogue: 0,0:18:01.87,0:18:05.37,Signs,Sign,0000,0000,0000,,{\bord2\fnArial Black\c&H211CAF&\3c&H524664&\pos(320,10)\t(481,523,\3c&H9499F6&)}Komainu Mineral Baths
+Dialogue: 0,0:18:13.08,0:18:16.99,Default,Kagari,0000,0000,0000,,He wants to get out of here fast, huh...
+Dialogue: 0,0:18:17.83,0:18:21.29,Default,Iseya,0000,0000,0000,,Somewhere life is better, eh?
+Dialogue: 0,0:18:21.87,0:18:24.58,Default,Iseya,0000,0000,0000,,No such thing. No matter where you go.
+Dialogue: 0,0:18:24.58,0:18:27.45,Default,Kagari,0000,0000,0000,,That doesn't sound right...
+Dialogue: 0,0:18:27.45,0:18:28.74,Default,Iseya,0000,0000,0000,,Best you can hope for
+Dialogue: 0,0:18:29.01,0:18:34.08,Default,Iseya,0000,0000,0000,,is somewhere where afternoons \Ngive you a warm, sunny, cozy feeling.
+Dialogue: 0,0:18:34.08,0:18:39.37,Default,Iseya,0000,0000,0000,,Granted, there are people willing \Nto die for that tiny distinction...
+Dialogue: 0,0:18:39.37,0:18:43.70,Default,Iseya,0000,0000,0000,,Wow, there's an alternate route \Nto get around the warehouse sinkhole?
+Dialogue: 0,0:18:43.70,0:18:46.20,Default,Kagari,0000,0000,0000,,There'd be real trouble \Nif it ended up stopping traffic.
+Dialogue: 0,0:18:46.20,0:18:48.49,Default,Iseya,0000,0000,0000,,That's what I love about this town.
+Dialogue: 0,0:18:48.83,0:18:53.33,Default,Iseya,0000,0000,0000,,From top to bottom, the bad and the good, \Nit's always interesting.
+Dialogue: 0,0:18:53.79,0:18:59.66,Default,Kagari,0000,0000,0000,,But you're pretty smart, Boss. \NCouldn't you work somewhere nicer?
+Dialogue: 0,0:18:59.66,0:19:03.24,Default,Iseya,0000,0000,0000,,I'm just not suited to a place like that.
+Dialogue: 0,0:19:03.24,0:19:05.74,Default,Iseya,0000,0000,0000,,Compared to wrestling \Nwith everyone else for a loftier spot,
+Dialogue: 0,0:19:05.74,0:19:09.87,Default,Iseya,0000,0000,0000,,I'm a lot more comfortable planting my bottom\Nsomewhere I can relax and run my business.
+Dialogue: 0,0:19:09.87,0:19:13.12,Default,Kagari,0000,0000,0000,,You sure that's not just \Nbecause you're a oddball?
+Dialogue: 0,0:19:13.49,0:19:15.66,Default,Iseya,0000,0000,0000,,That might be it!
+Dialogue: 0,0:19:15.66,0:19:17.02,Default,Iseya,0000,0000,0000,,You'll find a lot of people here
+Dialogue: 0,0:19:17.02,0:19:19.99,Default,Iseya,0000,0000,0000,,who are hung up on getting \Ntheir bright, sunny place.
+Dialogue: 0,0:19:21.58,0:19:23.33,Default,Iseya,0000,0000,0000,,Old man Kuchinawa, for one...
+Dialogue: 0,0:19:25.83,0:19:31.74,Default,Kagari,0000,0000,0000,,Was Kuchinawa... \Nsomeone important before?
+Dialogue: 0,0:19:32.83,0:19:35.08,Default,Iseya,0000,0000,0000,,That's a good question.
+Dialogue: 0,0:19:35.08,0:19:37.66,Default,Iseya,0000,0000,0000,,But the answer will cost you.
+Dialogue: 0,0:19:38.33,0:19:40.58,Default,Kagari,0000,0000,0000,,After you went and got me interested?
+Dialogue: 0,0:19:41.58,0:19:44.33,Default,Iseya,0000,0000,0000,,You do remember what my job is, right?
+Dialogue: 0,0:19:44.33,0:19:45.87,Default,Eiwajima,0000,0000,0000,,Hey, librarian.
+Dialogue: 0,0:19:46.08,0:19:47.41,Default,Eiwajima,0000,0000,0000,,I need info.
+Dialogue: 0,0:19:47.41,0:19:49.37,Default,Iseya,0000,0000,0000,,Well, if isn't the stray rat.
+Dialogue: 0,0:19:49.37,0:19:51.37,Default,Iseya,0000,0000,0000,,What brings you to my establishment?
+Dialogue: 0,0:19:51.37,0:19:54.62,Default,Eiwajima,0000,0000,0000,,You, calling me a rat? That's rich.
+Dialogue: 0,0:19:55.74,0:19:59.20,Default,Eiwajima,0000,0000,0000,,I'm not here for chitchat \Nthis time. I'm a customer.
+Dialogue: 0,0:19:59.54,0:20:02.41,Default,Eiwajima,0000,0000,0000,,Representing the Komainu.
+Dialogue: 0,0:20:03.41,0:20:04.79,Default,Iseya,0000,0000,0000,,Regarding the subsidences?
+Dialogue: 0,0:20:04.79,0:20:05.79,Default,Eiwajima,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:05.79,0:20:07.95,Default,Eiwajima,0000,0000,0000,,The meeting hall and our tool storage...
+Dialogue: 0,0:20:07.95,0:20:09.70,Default,Eiwajima,0000,0000,0000,,along with the western guardhouse.
+Dialogue: 0,0:20:10.12,0:20:13.62,Default,Eiwajima,0000,0000,0000,,A lot of our facilities \Nhave been hit in the last two weeks.
+Dialogue: 0,0:20:13.62,0:20:15.04,Default,Iseya,0000,0000,0000,,I've heard.
+Dialogue: 0,0:20:15.45,0:20:19.49,Default,Iseya,0000,0000,0000,,It's almost funny how obvious it is \Nthat someone's pulling the strings.
+Dialogue: 0,0:20:19.49,0:20:22.08,Default,Iseya,0000,0000,0000,,Granted, things have been looking suspicious
+Dialogue: 0,0:20:22.08,0:20:23.99,Default,Iseya,0000,0000,0000,,ever since the hole over \Nby the northern pump.
+Dialogue: 0,0:20:23.99,0:20:28.70,Signs,Shogi piece sign,0000,0000,0000,,{\fad(1,889)\bord3\fnGeorgia\c&H1C335A&\3c&H4A87AC&}General
+Dialogue: 0,0:20:24.16,0:20:25.99,Default,Eiwajima,0000,0000,0000,,Which brings me to the meeting hall.
+Dialogue: 0,0:20:25.99,0:20:29.70,Default,Eiwajima,0000,0000,0000,,We found a tunnel no one recognized \Nunderneath the sinkhole.
+Dialogue: 0,0:20:30.66,0:20:35.79,Default,Eiwajima,0000,0000,0000,,I'm thinking someone took a Mushikui Cavity\Nand blew it out with some explosives.
+Dialogue: 0,0:20:35.79,0:20:37.37,Default,Iseya,0000,0000,0000,,I see where you're going.
+Dialogue: 0,0:20:37.83,0:20:41.91,Default,Eiwajima,0000,0000,0000,,From the way it was laid out, \NI'm positive it was the Mujina.
+Dialogue: 0,0:20:41.91,0:20:43.95,Default,Eiwajima,0000,0000,0000,,Either that, or someone like them.
+Dialogue: 0,0:20:44.41,0:20:47.45,Default,Eiwajima,0000,0000,0000,,But as things stand, that's too much \Nfor my people to handle.
+Dialogue: 0,0:20:47.95,0:20:51.66,Default,Eiwajima,0000,0000,0000,,I'm looking for maps of the \NMushikui Cavities around town.
+Dialogue: 0,0:20:51.66,0:20:53.45,Default,Eiwajima,0000,0000,0000,,And I'm thinking you've got them.
+Dialogue: 0,0:20:55.79,0:20:59.24,Default,Iseya,0000,0000,0000,,I've got some, sure. But only a fraction.
+Dialogue: 0,0:20:59.45,0:21:03.37,Default,Iseya,0000,0000,0000,,Do you realize how complex the \Nunderground around here is?
+Dialogue: 0,0:21:03.37,0:21:04.66,Default,Eiwajima,0000,0000,0000,,That's the thing.
+Dialogue: 0,0:21:05.08,0:21:09.12,Default,Eiwajima,0000,0000,0000,,If this was planned, it was a \Nlittle too smoothly executed.
+Dialogue: 0,0:21:09.58,0:21:12.95,Default,Eiwajima,0000,0000,0000,,Someone who knows the Mushikui Cavities \Nin detail had to have done it.
+Dialogue: 0,0:21:12.95,0:21:16.79,Default,Iseya,0000,0000,0000,,I think the question is less "Who?" \Nand more "Why?".
+Dialogue: 0,0:21:17.20,0:21:23.33,Default,Iseya,0000,0000,0000,,If they were targeting rich folks, or a \Nstorehouse full of gold, it'd be simple.
+Dialogue: 0,0:21:24.16,0:21:26.37,Default,Kagari,0000,0000,0000,,Mr. Iseya!
+Dialogue: 0,0:21:26.70,0:21:29.70,Default,Kagari,0000,0000,0000,,This seems like a big deal, \Nso I'll come back later.
+Dialogue: 0,0:21:30.04,0:21:31.70,Default,Iseya,0000,0000,0000,,You sure?
+Dialogue: 0,0:21:31.70,0:21:35.62,Default,Iseya,0000,0000,0000,,Well, I'll make the appraisal, so come by \Nto pick up your payment some other day.
+Dialogue: 0,0:21:35.62,0:21:37.29,Default,Kagari,0000,0000,0000,,Okay.
+Dialogue: 0,0:21:37.29,0:21:38.33,Default,Iseya,0000,0000,0000,,One other thing...
+Dialogue: 0,0:21:38.87,0:21:42.91,Default,Iseya,0000,0000,0000,,I'm gonna be closing for the day, so if \Nyou could flip the sign on the outside...
+Dialogue: 0,0:21:41.87,0:21:45.87,Signs,Sign,0000,0000,0000,,{\fad(321,1)\fnTimes New Roman\c&H222724&\3c&H6B9BB9&\bord3}Closed For Today
+Dialogue: 0,0:21:46.95,0:21:48.66,Default,Shiina,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:21:49.24,0:21:52.24,Default,Shiina,0000,0000,0000,,I'm looking for a used book \Nstore called Kanra-do...
+Dialogue: 0,0:21:52.24,0:21:53.70,Default,Shiina,0000,0000,0000,,Do you know where it is?
+Dialogue: 0,0:21:53.70,0:21:56.91,Default,Kagari,0000,0000,0000,,Oh, it's actually a private library \Nnamed Iseya now.
+Dialogue: 0,0:21:56.91,0:21:58.54,Default,Kagari,0000,0000,0000,,They relocated to the top of these stairs...
+Dialogue: 0,0:21:58.54,0:22:00.95,Default,Kagari,0000,0000,0000,,but they're closed for the day.
+Dialogue: 0,0:22:00.95,0:22:02.12,Default,Shiina,0000,0000,0000,,I see.
+Dialogue: 0,0:22:02.58,0:22:03.83,Default,Shiina,0000,0000,0000,,When are they usually open?
+Dialogue: 0,0:22:05.20,0:22:08.04,Default,Kagari,0000,0000,0000,,It tends to be when the boss feels like it...
+Dialogue: 0,0:22:09.12,0:22:10.74,Default,Shiina,0000,0000,0000,,Some things never change.
+Dialogue: 0,0:22:11.24,0:22:13.37,Default,Shiina,0000,0000,0000,,But thank you anyway.
+Dialogue: 0,0:22:13.37,0:22:14.16,Default,Kagari,0000,0000,0000,,Sure.
+Dialogue: 0,0:22:14.54,0:22:19.87,Default,Shiina,0000,0000,0000,,Now, there's a shortcut to the northern pump \Nif I head straight down this way, right?
+Dialogue: 0,0:22:19.87,0:22:21.87,Default,Kagari,0000,0000,0000,,Yes... Wait, no!
+Dialogue: 0,0:22:23.04,0:22:26.66,Default,Kagari,0000,0000,0000,,There's a sinkhole in front of the park \Nblocking the way now,
+Dialogue: 0,0:22:26.66,0:22:30.29,Default,Kagari,0000,0000,0000,,so you'll wanna cross over to \Nthe opposite side, in front of it.
+Dialogue: 0,0:22:26.66,0:22:30.29,Signs,Sign,0000,0000,0000,,{\blur0.2\fnComic Sans MS\c&H255A6A&\fax0.3\fs20\pos(307.5,144)\frz46.18}Park
+Dialogue: 0,0:22:26.66,0:22:30.29,Signs,Sign,0000,0000,0000,,{\blur0.2\fnComic Sans MS\c&H3F798F&\frz42.44\fax0.3\fs20\pos(86,178)}Pump
+Dialogue: 0,0:22:31.29,0:22:32.58,Default,Shiina,0000,0000,0000,,I see.
+Dialogue: 0,0:22:32.95,0:22:34.29,Default,Shiina,0000,0000,0000,,I appreciate the advice.
+Dialogue: 0,0:22:34.29,0:22:35.99,Default,Shiina,0000,0000,0000,,This isn't much, but you can have it.
+Dialogue: 0,0:22:35.54,0:22:41.08,Signs,Sign,0000,0000,0000,,{\fad(605,1)\bord2\fnArial Black\c&H899196&\3c&H174155&\frz3.574\pos(292,68)}Tsurukame Caramel\N{\c&H033246&\3c&H19798D&\fnArial\fs14}Pocket-Sized
+Dialogue: 0,0:22:36.49,0:22:37.70,Default,Kagari,0000,0000,0000,,Thanks...
+Dialogue: 0,0:22:38.66,0:22:40.70,Default,Kagari,0000,0000,0000,,Now's the time to sell?
+Dialogue: 0,0:22:41.41,0:22:42.29,Default,Yuya,0000,0000,0000,,Yeah.
+Dialogue: 0,0:22:42.29,0:22:44.20,Default,Yuya,0000,0000,0000,,Even if they're not complete.
+Dialogue: 0,0:22:44.20,0:22:47.37,Default,Yuya,0000,0000,0000,,With the way things are going, \Nyou'll get a better price.
+Dialogue: 0,0:22:47.37,0:22:50.45,Default,Kagari,0000,0000,0000,,But I wanted to chart all \Nof the Mushikui Cavities.
+Dialogue: 0,0:22:50.45,0:22:53.66,Default,Yuya,0000,0000,0000,,You sure it's not time to wrap this job up?
+Dialogue: 0,0:22:53.66,0:22:55.24,Default,Kagari,0000,0000,0000,,You think?
+Dialogue: 0,0:22:55.24,0:22:57.95,Default,Yuya,0000,0000,0000,,Now's the best chance to make a lot of money,
+Dialogue: 0,0:22:57.95,0:23:00.83,Default,Yuya,0000,0000,0000,,so I can move somewhere better.
+Dialogue: 0,0:23:00.83,0:23:03.45,Default,Kagari,0000,0000,0000,,Somewhere better...?
+Dialogue: 0,0:23:03.45,0:23:06.37,Default,Yuya,0000,0000,0000,,Yeah. Better than being buried down here.
+Dialogue: 0,0:23:06.37,0:23:10.08,Default,Yuya,0000,0000,0000,,Kagari. Do you want to come with me?
+Dialogue: 0,0:23:11.08,0:23:13.12,Default,Kagari,0000,0000,0000,,S-Sure...
+Dialogue: 0,0:23:21.37,0:23:22.74,Signs,Sign,0000,0000,0000,,{\bord2\fnArial Black\c&H211CAF&\3c&H9499F6&\pos(320,10)}Koma{\3c&H36366E&\t(106,273,\3c&H9499F6&)\t(731,815,\3c&H36366E&)}inu {\3c&H9499F6&}Mineral Baths
+Dialogue: 0,0:23:26.54,0:23:29.24,Default,Kagari,0000,0000,0000,,And I realized...
+Dialogue: 0,0:23:29.24,0:23:33.74,Default,Kagari,0000,0000,0000,,I haven't heard from Yuya \Nsince that recent sinkhole.
+Dialogue: 0,0:23:35.74,0:23:36.99,Default,Iseya,0000,0000,0000,,I see.
+Dialogue: 0,0:23:37.99,0:23:41.95,Default,Iseya,0000,0000,0000,,To be blunt, you may need \Nto be prepared for the worst.
+Dialogue: 0,0:23:42.45,0:23:43.54,Default,Kagari,0000,0000,0000,,Oh, no...
+Dialogue: 0,0:23:43.54,0:23:46.37,Default,Iseya,0000,0000,0000,,I knew he had been up to something,
+Dialogue: 0,0:23:46.37,0:23:49.49,Default,Iseya,0000,0000,0000,,but I didn't think that "something" \Nwas running around inside Mushikui Cavities.
+Dialogue: 0,0:23:50.58,0:23:54.08,Default,Iseya,0000,0000,0000,,Then again, maybe it was luck that \Nyou've both been fine all this time...
+Dialogue: 0,0:23:52.95,0:23:56.70,DefaultTop,Kagari,0000,0000,0000,,Y-Yuya? I'm coming in, okay?
+Dialogue: 0,0:23:54.08,0:23:56.70,Default,Iseya,0000,0000,0000,,I would've appreciated a word of warning.
+Dialogue: 0,0:23:57.58,0:23:58.87,Default,Kagari,0000,0000,0000,,Sorry...
+Dialogue: 0,0:23:58.87,0:24:03.66,Default,Iseya,0000,0000,0000,,You may have made the right call taking \Nthings easy with the recent troubles, though.
+Dialogue: 0,0:24:04.20,0:24:06.62,Default,Iseya,0000,0000,0000,,That's an important instinct \Nfor a mapper to have.
+Dialogue: 0,0:24:07.08,0:24:11.20,Default,Kagari,0000,0000,0000,,But, Boss... What should I do now?
+Dialogue: 0,0:24:11.20,0:24:14.87,Default,Iseya,0000,0000,0000,,Well, he might've gone missing \Nat the worst possible time.
+Dialogue: 0,0:24:14.87,0:24:15.99,Default,Kagari,0000,0000,0000,,Really?
+Dialogue: 0,0:24:15.99,0:24:16.95,Default,Iseya,0000,0000,0000,,Yeah.
+Dialogue: 0,0:24:17.49,0:24:24.24,Default,Iseya,0000,0000,0000,,Shadowy forces are starting to poke their \Nheads out from the underground, I think.
+Dialogue: 0,0:24:44.62,0:24:46.08,Default,Kagari,0000,0000,0000,,The way this is set up...
+Dialogue: 0,0:24:46.08,0:24:47.29,Default,Kagari,0000,0000,0000,,Were the Mujina here?
+Dialogue: 0,0:25:30.74,0:25:33.12,Default,Ishizaru Boss,0000,0000,0000,,You numbskull!
+Dialogue: 0,0:25:33.12,0:25:36.20,Default,Ishizaru Boss,0000,0000,0000,,First, we gotta clear them out.
+Dialogue: 0,0:25:36.20,0:25:38.54,Default,Ishizaru Boss,0000,0000,0000,,Everything else comes after!
+Dialogue: 0,0:25:38.54,0:25:43.08,Default,Miner (Futoshi),0000,0000,0000,,But, Chief, that building \Nwe brought down had a sign
+Dialogue: 0,0:25:43.08,0:25:46.08,Default,Miner (Futoshi),0000,0000,0000,,about getting rid of the \Nscrip payment system...
+Dialogue: 0,0:25:46.08,0:25:46.74,Default,Miner (Futoshi),0000,0000,0000,,Right?
+Dialogue: 0,0:25:46.74,0:25:51.58,Default,Miner (Shigeru),0000,0000,0000,,Yeah, and they're supposed to be talking to \Nthe bigwigs at Taihei about raising wages.
+Dialogue: 0,0:25:51.58,0:25:55.58,Default,Miner (Shigeru),0000,0000,0000,,Doesn't that mean the Komainu \Nare on the side of us miners?
+Dialogue: 0,0:25:56.20,0:25:58.20,Default,Hayatora,0000,0000,0000,,Bold as it might be to demand...
+Dialogue: 0,0:25:58.20,0:26:02.62,Default,Hayatora,0000,0000,0000,,I'm going to need the cooperation \Nof {\i1}all{\i0} of you to go through with this deal.
+Dialogue: 0,0:26:02.62,0:26:04.70,Default,Hayatora,0000,0000,0000,,You understand that much, right?
+Dialogue: 0,0:26:04.70,0:26:06.04,Default,Komainu,0000,0000,0000,,R-Right.
+Dialogue: 0,0:26:06.04,0:26:08.45,Default,Komainu,0000,0000,0000,,Hey, shut those two up!
+Dialogue: 0,0:26:08.45,0:26:11.16,Default,Shigeru,0000,0000,0000,,N-No! We weren't trying to cause trouble!
+Dialogue: 0,0:26:11.16,0:26:13.04,Default,Hayatora,0000,0000,0000,,My good men of the Ishizaru family,
+Dialogue: 0,0:26:14.08,0:26:19.49,Default,Hayatora,0000,0000,0000,,who is it that keeps this city above \Nground by the sweat of their labor?
+Dialogue: 0,0:26:19.49,0:26:20.37,Default,Miner C,0000,0000,0000,,It's us!
+Dialogue: 0,0:26:20.37,0:26:21.54,Default,Miner D,0000,0000,0000,,The coal miners!
+Dialogue: 0,0:26:22.16,0:26:26.29,Default,Hayatora,0000,0000,0000,,Right. And what about those Komainu people?
+Dialogue: 0,0:26:26.29,0:26:29.49,Default,Hayatora,0000,0000,0000,,They loom over you all, \Nsqueezing profits they haven't earned
+Dialogue: 0,0:26:29.49,0:26:31.20,Default,Hayatora,0000,0000,0000,,from the markets they control...
+Dialogue: 0,0:26:31.20,0:26:33.54,Default,Hayatora,0000,0000,0000,,But weren't they once miners, too?
+Dialogue: 0,0:26:33.54,0:26:38.16,Default,Hayatora,0000,0000,0000,,And like your friends just said, they're \Napparently getting chummy with the bosses!
+Dialogue: 0,0:26:38.16,0:26:38.66,Default,Hayatora,0000,0000,0000,,Right?
+Dialogue: 0,0:26:38.66,0:26:40.04,Default,Miner C,0000,0000,0000,,That's right! They're traitors!
+Dialogue: 0,0:26:40.04,0:26:41.37,Default,Thug A,0000,0000,0000,,We've gotta crush 'em!
+Dialogue: 0,0:26:41.37,0:26:42.45,Default,Miner D,0000,0000,0000,,That's right!
+Dialogue: 0,0:26:43.79,0:26:46.95,Default,Hayatora,0000,0000,0000,,Then we're all in favor of a raid...
+Dialogue: 0,0:26:46.95,0:26:50.87,Default,Hayatora,0000,0000,0000,,And by tomorrow, \Ntheir territory will be yours.
+Dialogue: 0,0:26:50.87,0:26:53.66,Default,Ishizaru,0000,0000,0000,,I have to admit, you put \Ntogether quite an arsenal.
+Dialogue: 0,0:26:53.66,0:26:56.20,Default,Hayatora,0000,0000,0000,,Well, that {\i1}is{\i0} our business.
+Dialogue: 0,0:26:56.20,0:26:59.70,Default,Ishizaru,0000,0000,0000,,My only other concern is the info broker...
+Dialogue: 0,0:26:59.70,0:27:01.58,Default,Ishizaru,0000,0000,0000,,You know, the one who loans books.
+Dialogue: 0,0:27:01.33,0:27:02.41,Default,Kagari,0000,0000,0000,,Boss...!
+Dialogue: 0,0:27:01.58,0:27:05.49,Default,Ishizaru,0000,0000,0000,,They say he's got ties to the authorities.
+Dialogue: 0,0:27:05.49,0:27:06.99,Default,Hayatora,0000,0000,0000,,An info broker?
+Dialogue: 0,0:27:07.54,0:27:11.54,Default,Hayatora,0000,0000,0000,,We can always sic this on him.
+Dialogue: 0,0:27:37.24,0:27:39.16,Default,Ishizaru,0000,0000,0000,,And these are the birdlime rounds?
+Dialogue: 0,0:27:39.16,0:27:41.41,Default,Ishizaru,0000,0000,0000,,You boys can stay put for a while!
+Dialogue: 0,0:27:41.41,0:27:43.58,Default,Ishizaru,0000,0000,0000,,Gotta say, you dug up quite the find.
+Dialogue: 0,0:27:43.58,0:27:46.29,Default,Hayatora,0000,0000,0000,,I threw in plenty of additional ammo.
+Dialogue: 0,0:27:46.29,0:27:49.33,Default,Hayatora,0000,0000,0000,,We're counting on you \Nto become a big shot, after all.
+Dialogue: 0,0:27:51.37,0:27:56.58,Default,Hayatora,0000,0000,0000,,Well, now... Looks like \Nwe've got a rat lurking about.
+Dialogue: 0,0:27:59.33,0:28:00.54,Default,Ishizaru,0000,0000,0000,,Catch her!
+Dialogue: 0,0:28:06.54,0:28:09.45,Default,Kagari,0000,0000,0000,,This is bad! This is bad! \NThis is really, really bad!
+Dialogue: 0,0:28:25.66,0:28:27.83,Default,Thug A,0000,0000,0000,,Hey, I found her!
+Dialogue: 0,0:28:27.83,0:28:29.83,Default,Thug B,0000,0000,0000,,Damn it, I'm on your side!
+Dialogue: 0,0:28:31.58,0:28:32.99,Default,Kagari,0000,0000,0000,,No other way...
+Dialogue: 0,0:28:44.20,0:28:45.83,Default,Kagari,0000,0000,0000,,Too sturdy!
+Dialogue: 0,0:29:02.08,0:29:04.74,Default,Ishizaru,0000,0000,0000,,What? She works for the info broker?!
+Dialogue: 0,0:29:04.74,0:29:09.20,Default,Thug A,0000,0000,0000,,Right. She's been seen hanging around \Nhis place, like she knows him.
+Dialogue: 0,0:29:10.08,0:29:12.12,Default,Thug A,0000,0000,0000,,I doubt she survived that, though.
+Dialogue: 0,0:29:12.12,0:29:14.74,Default,Ishizaru,0000,0000,0000,,Fool! Better safe than sorry!
+Dialogue: 0,0:29:14.95,0:29:16.33,Default,Ishizaru,0000,0000,0000,,We're moving up our schedule.
+Dialogue: 0,0:29:16.33,0:29:17.74,Default,Thug A,0000,0000,0000,,S-Sure...
+Dialogue: 0,0:29:25.66,0:29:28.24,Default,Shiina,0000,0000,0000,,Good grief, you really are armed.
+Dialogue: 0,0:29:28.24,0:29:29.33,Default,Guide,0000,0000,0000,,Damn right we are.
+Dialogue: 0,0:29:29.33,0:29:35.70,Signs,Shirt sign,0000,0000,0000,,{\bord2\fnArial Black\c&H89A9BE&\3c&H4A6080&\pos(326.5,86)}Northern Pump
+Dialogue: 0,0:29:29.54,0:29:31.24,Default,Guide,0000,0000,0000,,There's been no shortage of looters
+Dialogue: 0,0:29:31.24,0:29:33.95,Default,Guide,0000,0000,0000,,looking to fleece this place \Nsince the hole opened up.
+Dialogue: 0,0:29:33.95,0:29:38.83,Default,Guide,0000,0000,0000,,And in the ten years since the pump \Nwas installed, we've kept it safe.
+Dialogue: 0,0:29:38.83,0:29:39.87,Default,Shiina,0000,0000,0000,,Ten years?
+Dialogue: 0,0:29:39.87,0:29:44.04,Default,Shiina,0000,0000,0000,,The facility looks rather... \Nweathered, considering.
+Dialogue: 0,0:29:44.04,0:29:45.37,Default,Shiina,0000,0000,0000,,What was it originally—
+Dialogue: 0,0:29:45.37,0:29:48.08,Default,Guide,0000,0000,0000,,There it is. The hole you're looking for.
+Dialogue: 0,0:29:48.62,0:29:53.62,Default,Guide,0000,0000,0000,,I'd appreciate it if, once you're done \Nlooking around, you cleared out. Fast.
+Dialogue: 0,0:29:54.04,0:29:55.37,Default,Shiina,0000,0000,0000,,Right. Of course.
+Dialogue: 0,0:29:55.37,0:29:57.79,Default,Guide,0000,0000,0000,,I may owe your friend a debt...
+Dialogue: 0,0:29:57.79,0:30:03.91,Default,Guide,0000,0000,0000,,but if you stir up any trouble around here, \Nmy boys are gonna make a fuss.
+Dialogue: 0,0:30:03.91,0:30:07.08,Default,Shiina,0000,0000,0000,,I know better than to cause problems.
+Dialogue: 0,0:30:31.99,0:30:34.54,Default,Kagari,0000,0000,0000,,So this is where it leads.
+Dialogue: 0,0:30:41.87,0:30:44.29,Default,Yuya,0000,0000,0000,,Whoa, it's me. Calm down.
+Dialogue: 0,0:30:47.33,0:30:49.66,Default,Kagari,0000,0000,0000,,Yuya...
+Dialogue: 0,0:30:56.45,0:30:59.95,Default,Shiina,0000,0000,0000,,I didn't expect to find this \Nbefore I found a map.
+Dialogue: 0,0:31:02.74,0:31:04.12,Default,Candy Shop,0000,0000,0000,,Ma'am...
+Dialogue: 0,0:31:04.83,0:31:06.58,Default,Candy Shop,0000,0000,0000,,What the heck is this?
+Dialogue: 0,0:31:09.99,0:31:13.58,Default,Kagari,0000,0000,0000,,Where have you been, Yuya?
+Dialogue: 0,0:31:14.08,0:31:19.24,Default,Yuya,0000,0000,0000,,I was keeping my distance because I didn't \Nwant to get caught up in the fighting.
+Dialogue: 0,0:31:19.24,0:31:20.37,Default,Kagari,0000,0000,0000,,I see.
+Dialogue: 0,0:31:20.83,0:31:23.79,Default,Kagari,0000,0000,0000,,Well, I should let Iseya know.
+Dialogue: 0,0:31:25.54,0:31:27.83,Default,Iseya,0000,0000,0000,,Hey, you're back.
+Dialogue: 0,0:31:29.24,0:31:31.54,Default,Iseya,0000,0000,0000,,And Yuya's safe, too.
+Dialogue: 0,0:31:31.54,0:31:33.83,Default,Kagari,0000,0000,0000,,That's the map, Boss!
+Dialogue: 0,0:31:34.37,0:31:38.16,Default,Kagari,0000,0000,0000,,I ran into the scariest monster \Ndown past that Mushikui Cavity!
+Dialogue: 0,0:31:39.62,0:31:44.41,Default,Iseya,0000,0000,0000,,I see. It moved on its own, like a tank...
+Dialogue: 0,0:31:44.41,0:31:47.45,Default,Kagari,0000,0000,0000,,It was a metal monster on six legs!
+Dialogue: 0,0:31:48.66,0:31:50.12,Default,Iseya,0000,0000,0000,,I thought as much.
+Dialogue: 0,0:31:50.70,0:31:52.83,Default,Kagari,0000,0000,0000,,You thought what...?
+Dialogue: 0,0:31:54.62,0:31:56.49,Default,Iseya,0000,0000,0000,,It's an Aburamushi.
+Dialogue: 0,0:31:56.79,0:31:58.04,Default,Candy Shop,0000,0000,0000,,Aburamushi?
+Dialogue: 0,0:31:58.04,0:31:58.83,Default,Shiina,0000,0000,0000,,Right.
+Dialogue: 0,0:31:58.83,0:32:02.41,Default,Shiina,0000,0000,0000,,"In the depths of a Mushikui Cavity, \NI spotted an Case Two-Eight."
+Dialogue: 0,0:32:02.87,0:32:06.24,Default,Shiina,0000,0000,0000,,That was the last transmission we \Nreceived from my predecessor...
+Dialogue: 0,0:32:07.08,0:32:10.70,Default,Shiina,0000,0000,0000,,but it looks like some \Ngrave robbers beat us to it.
+Dialogue: 0,0:32:10.70,0:32:12.58,Default,Candy Shop,0000,0000,0000,,A Case Two-Eight...?
+Dialogue: 0,0:32:12.87,0:32:14.79,Default,Shiina,0000,0000,0000,,That's the code name for it.
+Dialogue: 0,0:32:14.79,0:32:16.91,Default,Shiina,0000,0000,0000,,But there's no need for \Nsecrecy at this point.
+Dialogue: 0,0:32:18.20,0:32:21.33,Default,Shiina,0000,0000,0000,,Not with the city in danger.
+Dialogue: 0,0:32:21.33,0:32:23.45,Default,Candy Shop,0000,0000,0000,,What the heck was in there?
+Dialogue: 0,0:32:23.45,0:32:24.95,Default,Candy Shop,0000,0000,0000,,What's an Aburamushi?
+Dialogue: 0,0:32:24.95,0:32:27.99,Default,Shiina,0000,0000,0000,,Something that the Taihei Group...
+Dialogue: 0,0:32:27.99,0:32:32.16,Default,Shiina,0000,0000,0000,,No. More like the legacy of the \Nformer Teriyasu Industries.
+Dialogue: 0,0:32:28.16,0:32:34.58,Signs,Sign,0000,0000,0000,,{\fad(1110,1)\fs18\bord2\fnTimes New Roman\c&H2221D1&\3c&H7273CB&\frz32.83\fax-0.6\pos(360,132.5)}Taihei
+Dialogue: 0,0:32:28.16,0:32:34.58,Signs,Sign,0000,0000,0000,,{\fad(1110,1)\fs18\bord2\fnTimes New Roman\c&H2221D1&\3c&H7273CB&\frz333.9\fax0.5\pos(440.5,127.5)}Taihei
+Dialogue: 0,0:32:32.16,0:32:34.08,Default,Kagari,0000,0000,0000,,Teriyasu?
+Dialogue: 0,0:32:34.58,0:32:39.24,Default,Iseya,0000,0000,0000,,Right. As you might be aware, our overlords \Nat Taihei used to go by that name.
+Dialogue: 0,0:32:39.24,0:32:41.16,Default,Iseya,0000,0000,0000,,But do you know why they changed?
+Dialogue: 0,0:32:41.16,0:32:43.37,Default,Kagari,0000,0000,0000,,Not really, no.
+Dialogue: 0,0:32:43.37,0:32:44.83,Default,Iseya,0000,0000,0000,,Of course not.
+Dialogue: 0,0:32:45.83,0:32:48.33,Default,Iseya,0000,0000,0000,,This happened a considerable time ago.
+Dialogue: 0,0:32:48.33,0:32:51.62,Default,Iseya,0000,0000,0000,,It was described as the \NNew Year's Eve from hell.
+Dialogue: 0,0:32:51.62,0:32:53.04,Default,Kagari,0000,0000,0000,,New Year's Eve?
+Dialogue: 0,0:32:53.04,0:32:54.49,Default,Iseya,0000,0000,0000,,Also known as...
+Dialogue: 0,0:32:54.91,0:32:56.79,Default,Iseya,0000,0000,0000,,the Ushigaeru Incident.
+Dialogue: 0,0:32:57.24,0:33:00.45,Default,Shiina,0000,0000,0000,,Teriyasu Industries used to be \Nthe core of the business group.
+Dialogue: 0,0:33:00.70,0:33:04.08,Default,Shiina,0000,0000,0000,,A line of automatons they \Nwere testing went berserk.
+Dialogue: 0,0:33:04.08,0:33:07.12,Default,Shiina,0000,0000,0000,,They were only supposed to be \Nrobotic rat exterminators,
+Dialogue: 0,0:33:07.12,0:33:09.29,Default,Shiina,0000,0000,0000,,but they turned against humans,
+Dialogue: 0,0:33:09.29,0:33:12.33,Default,Shiina,0000,0000,0000,,and the city became a war zone on \Nwhat was supposed to be a holiday.
+Dialogue: 0,0:33:12.33,0:33:13.41,Default,Shiina,0000,0000,0000,,You know all this, right?
+Dialogue: 0,0:33:13.41,0:33:15.37,Default,Candy Shop,0000,0000,0000,,Of course, considering my age.
+Dialogue: 0,0:33:15.37,0:33:20.04,Default,Candy Shop,0000,0000,0000,,"As a result, the Automaton \NRegulation Act was passed!"
+Dialogue: 0,0:33:20.04,0:33:24.04,Default,Shiina,0000,0000,0000,,There were rumors that someone \Nhad orchestrated the accident.
+Dialogue: 0,0:33:24.04,0:33:27.87,Default,Shiina,0000,0000,0000,,But either way, it sabotaged \Nthe true goal of the plan.
+Dialogue: 0,0:33:27.87,0:33:29.49,Default,Candy Shop,0000,0000,0000,,There was a true goal?
+Dialogue: 0,0:33:29.49,0:33:31.33,Default,Shiina,0000,0000,0000,,Right. They were...
+Dialogue: 0,0:33:31.33,0:33:33.74,Default,Kagari,0000,0000,0000,,Developing unmanned weapons?
+Dialogue: 0,0:33:33.74,0:33:37.20,Default,Iseya,0000,0000,0000,,Right. They would be operated independently \Nby a computational device,
+Dialogue: 0,0:33:37.20,0:33:39.99,Default,Iseya,0000,0000,0000,,seeking out and exterminating their targets.
+Dialogue: 0,0:33:39.99,0:33:43.08,Default,Iseya,0000,0000,0000,,The monster you saw \Nwould've been a prototype.
+Dialogue: 0,0:33:43.37,0:33:45.54,Default,Iseya,0000,0000,0000,,Something that was supposed \Nto have been disposed of.
+Dialogue: 0,0:33:45.54,0:33:46.95,Default,Kagari,0000,0000,0000,,It was?
+Dialogue: 0,0:33:46.95,0:33:49.12,Default,Iseya,0000,0000,0000,,But nothing ever goes as planned.
+Dialogue: 0,0:33:49.37,0:33:52.37,Default,Iseya,0000,0000,0000,,Teriyasu Industries has \Nbeen gone for a long time,
+Dialogue: 0,0:33:52.37,0:33:57.91,Default,Iseya,0000,0000,0000,,and yet their creations still slumber \Nwithin old facilities all over the place.
+Dialogue: 0,0:33:58.33,0:34:01.62,Default,Iseya,0000,0000,0000,,There've been rumors about it all along.
+Dialogue: 0,0:34:01.62,0:34:05.16,Default,Iseya,0000,0000,0000,,But I never would've thought one \Nwould be found in this town.
+Dialogue: 0,0:34:05.16,0:34:06.87,Default,Iseya,0000,0000,0000,,Quite the surprise.
+Dialogue: 0,0:34:06.87,0:34:10.04,Default,Kagari,0000,0000,0000,,How do you know all this, Boss?
+Dialogue: 0,0:34:12.41,0:34:15.91,Default,Iseya,0000,0000,0000,,Well, if I told you any more, \NI'd have to charge you.
+Dialogue: 0,0:34:16.95,0:34:17.95,Default,Kagari,0000,0000,0000,,What was that?
+Dialogue: 0,0:34:27.99,0:34:33.49,Default,Candy Shop,0000,0000,0000,,That felt like another hole \Nopening up in the valley, I think.
+Dialogue: 0,0:34:33.49,0:34:35.45,Default,Shiina,0000,0000,0000,,No. That sound...
+Dialogue: 0,0:34:35.62,0:34:37.41,Default,Guide,0000,0000,0000,,Hey, what was that?
+Dialogue: 0,0:34:37.41,0:34:39.70,Default,Worker,0000,0000,0000,,Seems like there's smoke \Ncoming from the valley.
+Dialogue: 0,0:34:39.70,0:34:42.58,Default,Guide,0000,0000,0000,,What?! We need to know what it is!
+Dialogue: 0,0:34:48.29,0:34:50.04,Default,Shiina,0000,0000,0000,,This signal...
+Dialogue: 0,0:34:51.41,0:34:54.91,Default,Kagari,0000,0000,0000,,They said they weren't doing \Nanything until tomorrow!
+Dialogue: 0,0:34:55.24,0:34:58.33,Default,Yuya,0000,0000,0000,,After you got away, they probably \Ndecided to move things up.
+Dialogue: 0,0:34:58.33,0:34:59.74,Default,Yuya,0000,0000,0000,,We need to get out of here.
+Dialogue: 0,0:34:59.74,0:35:01.29,Default,Kagari,0000,0000,0000,,But the boss...
+Dialogue: 0,0:35:02.24,0:35:05.49,Default,Iseya,0000,0000,0000,,Sorry to keep you waiting. \NLet's take the back route.
+Dialogue: 0,0:35:33.45,0:35:35.29,Default,Ishizaru,0000,0000,0000,,Be a little more gentle, would you?!
+Dialogue: 0,0:35:35.29,0:35:38.58,Default,Ete,0000,0000,0000,,Chief! There was no sign of the librarian!
+Dialogue: 0,0:35:38.58,0:35:41.45,Default,Ishizaru,0000,0000,0000,,Fine! We'll wipe out those \NKomainu dogs instead!
+Dialogue: 0,0:35:42.45,0:35:46.37,Default,Eiwajima,0000,0000,0000,,Well, well... If it isn't \Nthe head of the Ishizaru.
+Dialogue: 0,0:35:46.37,0:35:52.08,Default,Eiwajima,0000,0000,0000,,I regret to inform you that the Komainu \Nmarket is closed for the evening.
+Dialogue: 0,0:35:52.62,0:35:55.91,Default,Eiwajima,0000,0000,0000,,I must sadly ask you to take your leave.
+Dialogue: 0,0:35:56.95,0:35:58.91,Default,Ishizaru,0000,0000,0000,,You're that Komainu brat!
+Dialogue: 0,0:35:58.91,0:36:01.87,Default,Ishizaru,0000,0000,0000,,I'll send you to join your \Npredecessor soon enough!
+Dialogue: 0,0:36:04.91,0:36:08.45,Default,Eiwajima,0000,0000,0000,,Then I'm afraid I must hasten your exit.
+Dialogue: 0,0:36:08.45,0:36:10.45,Default,Eiwajima,0000,0000,0000,,You punks better be ready!
+Dialogue: 0,0:36:13.45,0:36:15.33,Default,Komainu,0000,0000,0000,,Take that!
+Dialogue: 0,0:36:17.08,0:36:19.49,Default,Shiba,0000,0000,0000,,How long's it been since \Nwe had a dynamite fight?!
+Dialogue: 0,0:36:19.49,0:36:21.29,Default,Hazuki,0000,0000,0000,,You've done this before?!
+Dialogue: 0,0:36:21.29,0:36:22.95,Default,Eiwajima,0000,0000,0000,,Shiba, hold things down here.
+Dialogue: 0,0:36:22.95,0:36:23.99,Default,Eiwajima,0000,0000,0000,,I'm gonna lead a charge.
+Dialogue: 0,0:36:23.99,0:36:24.37,Default,Shiba,0000,0000,0000,,Got it!
+Dialogue: 0,0:36:24.37,0:36:25.45,Default,Hazuki,0000,0000,0000,,I'm with you!
+Dialogue: 0,0:36:26.95,0:36:28.45,Default,Kagari,0000,0000,0000,,Something's happening!
+Dialogue: 0,0:36:28.45,0:36:31.04,Default,Yuya,0000,0000,0000,,I don't even know if the \Npark is gonna be safe.
+Dialogue: 0,0:36:31.04,0:36:32.74,Default,Yuya,0000,0000,0000,,We need to get further away.
+Dialogue: 0,0:36:32.74,0:36:35.54,Default,Iseya,0000,0000,0000,,No, it's too soon for that.
+Dialogue: 0,0:36:35.54,0:36:36.83,Default,Iseya,0000,0000,0000,,Besides...
+Dialogue: 0,0:36:38.33,0:36:41.41,Default,Iseya,0000,0000,0000,,This is a problem that we need to solve.
+Dialogue: 0,0:36:41.41,0:36:42.79,Default,Eiwajima,0000,0000,0000,,All right! Push 'em back!
+Dialogue: 0,0:36:43.04,0:36:45.58,Default,Punk A,0000,0000,0000,,Hey! Foot soldiers, move up!
+Dialogue: 0,0:36:45.58,0:36:47.37,Default,Ishizaru,0000,0000,0000,,Hey! Is it ready yet?!
+Dialogue: 0,0:36:47.37,0:36:49.99,Default,Ushiro,0000,0000,0000,,Uh, I think this is how you...?
+Dialogue: 0,0:36:50.33,0:36:54.49,Default,Yuya,0000,0000,0000,,Do you have some kind of plan \Nfor dealing with them?
+Dialogue: 0,0:36:55.74,0:36:56.58,Default,Iseya,0000,0000,0000,,Well...
+Dialogue: 0,0:36:56.58,0:36:59.54,Default,Iseya,0000,0000,0000,,You could say that.
+Dialogue: 0,0:37:01.33,0:37:03.04,Default,Hazuki,0000,0000,0000,,Man, it's just like he told us!
+Dialogue: 0,0:37:03.04,0:37:04.87,Default,Eiwajima,0000,0000,0000,,Hey, their tin cans are here!
+Dialogue: 0,0:37:09.12,0:37:09.70,Default,Hanuma,0000,0000,0000,,Damn it!
+Dialogue: 0,0:37:09.70,0:37:12.66,Default,Ete,0000,0000,0000,,Chief, they seem really well-prepared!
+Dialogue: 0,0:37:12.66,0:37:15.58,Default,Ishizaru,0000,0000,0000,,That damned librarian must've told them!
+Dialogue: 0,0:37:15.58,0:37:19.16,Default,Ishizaru,0000,0000,0000,,Okay, keep them from going on the offensive.
+Dialogue: 0,0:37:19.16,0:37:20.24,Default,Ishizaru,0000,0000,0000,,Take Unit 2 with you!
+Dialogue: 0,0:37:20.24,0:37:23.16,Default,Ete,0000,0000,0000,,You got it. But what about down here?
+Dialogue: 0,0:37:23.62,0:37:26.91,Default,Ishizaru,0000,0000,0000,,I wanted to take the market intact, \Nbut so be it.
+Dialogue: 0,0:37:26.91,0:37:28.62,Default,Ishizaru,0000,0000,0000,,Hey, send out Unit 3!
+Dialogue: 0,0:37:29.66,0:37:31.41,Default,Hazuki,0000,0000,0000,,What the...?
+Dialogue: 0,0:37:32.45,0:37:34.24,Default,Eiwajima,0000,0000,0000,,Here comes the star of the show.
+Dialogue: 0,0:37:34.24,0:37:35.66,Default,Hazuki,0000,0000,0000,,The star?
+Dialogue: 0,0:37:35.66,0:37:36.24,Default,Eiwajima,0000,0000,0000,,Yeah.
+Dialogue: 0,0:37:36.91,0:37:38.75,Default,Eiwajima,0000,0000,0000,,This one's got no mercy...
+Dialogue: 0,0:37:38.75,0:37:40.54,Default,Eiwajima,0000,0000,0000,,and live ammo.
+Dialogue: 0,0:37:43.58,0:37:44.99,Default,Evacuee B,0000,0000,0000,,It lit up again!
+Dialogue: 0,0:37:44.99,0:37:47.87,Default,Hachiko,0000,0000,0000,,Everyone! It's dangerous, \Nso let's get further back!
+Dialogue: 0,0:37:47.87,0:37:51.04,Default,Crowd,0000,0000,0000,,How long are we going to be stuck here?
+Dialogue: 0,0:37:51.04,0:37:54.45,Default,Crowd,0000,0000,0000,,Everyone's holding on. \NI'm sure help is coming.
+Dialogue: 0,0:37:59.45,0:38:00.70,Default,Hachiko,0000,0000,0000,,Kagari!
+Dialogue: 0,0:38:00.70,0:38:02.37,Default,Kagari,0000,0000,0000,,Oh, Hachi.
+Dialogue: 0,0:38:02.37,0:38:04.29,DefaultTop,Hachiko,0000,0000,0000,,Thank goodness you're okay!
+Dialogue: 0,0:38:03.37,0:38:05.87,Default,Yuya,0000,0000,0000,,I guess everyone's here, huh?
+Dialogue: 0,0:38:04.29,0:38:06.12,DefaultTop,Kagari,0000,0000,0000,,Yeah, somehow.
+Dialogue: 0,0:38:05.87,0:38:09.58,Default,Iseya,0000,0000,0000,,Looks like the warning I sent out \Nto evacuate made it in time.
+Dialogue: 0,0:38:09.58,0:38:10.95,Default,Kagari,0000,0000,0000,,You did that, Boss?
+Dialogue: 0,0:38:10.95,0:38:12.54,DefaultTop,Hachiko,0000,0000,0000,,That explosion was closer!
+Dialogue: 0,0:38:11.70,0:38:13.91,Default,Kagari,0000,0000,0000,,Then you knew this would happen?
+Dialogue: 0,0:38:13.91,0:38:14.99,Default,Iseya,0000,0000,0000,,More or less.
+Dialogue: 0,0:38:15.66,0:38:18.08,Default,Kagari,0000,0000,0000,,Wow... I had no idea.
+Dialogue: 0,0:38:18.08,0:38:21.12,Default,Iseya,0000,0000,0000,,You have great judgment in the moment,
+Dialogue: 0,0:38:21.12,0:38:23.29,Default,Iseya,0000,0000,0000,,but predicting several moves ahead \Nis another matter.
+Dialogue: 0,0:38:23.29,0:38:24.87,Default,Kagari,0000,0000,0000,,S-Sorry...
+Dialogue: 0,0:38:24.87,0:38:26.79,Default,Iseya,0000,0000,0000,,That was supposed to be praise!
+Dialogue: 0,0:38:26.79,0:38:27.37,Default,Kagari,0000,0000,0000,,Huh?
+Dialogue: 0,0:38:27.54,0:38:29.49,Default,Iseya,0000,0000,0000,,What you have is what a mapper needs.
+Dialogue: 0,0:38:29.49,0:38:31.45,Default,Iseya,0000,0000,0000,,Isn't that right, Yuya?
+Dialogue: 0,0:38:32.83,0:38:34.79,Default,Townsperson A,0000,0000,0000,,Isn't that over by the drugstore...?
+Dialogue: 0,0:38:34.79,0:38:37.45,Default,Townperson B,0000,0000,0000,,They're really going crazy.
+Dialogue: 0,0:38:37.45,0:38:40.91,Default,Iseya,0000,0000,0000,,If you worried about who would use \Nthe maps you make, and how...
+Dialogue: 0,0:38:40.91,0:38:44.45,Default,Iseya,0000,0000,0000,,That'd only make your info less clear.
+Dialogue: 0,0:38:45.12,0:38:48.41,Default,Iseya,0000,0000,0000,,What you need is the state of mind necessary
+Dialogue: 0,0:38:48.41,0:38:51.08,Default,Iseya,0000,0000,0000,,to simply depict things how they really are.
+Dialogue: 0,0:38:51.08,0:38:52.83,Default,Yuya,0000,0000,0000,,Things... how they really are.
+Dialogue: 0,0:38:52.83,0:38:54.54,Default,Kagari,0000,0000,0000,,That reminds me, Yuya.
+Dialogue: 0,0:38:54.95,0:38:59.33,Default,Kagari,0000,0000,0000,,Your maps of the Mushikui Cavities around here \Nwere just about finished, right?
+Dialogue: 0,0:38:59.87,0:39:00.99,Default,Yuya,0000,0000,0000,,Yeah.
+Dialogue: 0,0:39:00.99,0:39:06.08,Default,Kagari,0000,0000,0000,,But that tunnel from your place \Nwasn't on the map at all.
+Dialogue: 0,0:39:06.08,0:39:07.41,Default,Kagari,0000,0000,0000,,Why's that?
+Dialogue: 0,0:39:10.37,0:39:12.08,Default,Kuchinawa,0000,0000,0000,,The tears...
+Dialogue: 0,0:39:12.87,0:39:14.29,Default,Kagari,0000,0000,0000,,Kuchinawa?
+Dialogue: 0,0:39:14.29,0:39:16.79,Default,Iseya,0000,0000,0000,,And now the players are all here.
+Dialogue: 0,0:39:17.62,0:39:21.99,Default,Kuchinawa,0000,0000,0000,,It's so pitiful... and such a shame.
+Dialogue: 0,0:39:21.99,0:39:24.58,Default,Kuchinawa,0000,0000,0000,,I know you're not at fault, and yet...
+Dialogue: 0,0:39:30.37,0:39:32.83,Default,Iseya,0000,0000,0000,,Ah, so that's their play.
+Dialogue: 0,0:39:35.45,0:39:39.37,Default,Ete,0000,0000,0000,,All right, folks! Simmer down and listen up!
+Dialogue: 0,0:39:39.37,0:39:40.79,Default,Ete,0000,0000,0000,,Got it?
+Dialogue: 0,0:39:40.79,0:39:45.99,Default,Ete,0000,0000,0000,,Starting tomorrow, you folks are gonna be \Ndoing business with the Ishizaru family.
+Dialogue: 0,0:39:45.99,0:39:48.54,Default,Ete,0000,0000,0000,,No objections, I take it? Of course not!
+Dialogue: 0,0:39:48.54,0:39:50.16,Default,Ete,0000,0000,0000,,Ain't that right?!
+Dialogue: 0,0:39:50.16,0:39:51.45,Default,Yuya,0000,0000,0000,,Mr. Iseya...
+Dialogue: 0,0:39:52.20,0:39:54.54,Default,Yuya,0000,0000,0000,,I need you to stay put.
+Dialogue: 0,0:39:56.95,0:39:59.16,Default,Kagari,0000,0000,0000,,Yuya...?
+Dialogue: 0,0:39:59.54,0:40:01.45,Default,Yuya,0000,0000,0000,,Put down your weapons, please.
+Dialogue: 0,0:40:02.33,0:40:05.16,Default,Ete,0000,0000,0000,,Hey, kid, you're still here?
+Dialogue: 0,0:40:05.16,0:40:07.87,Default,Iseya,0000,0000,0000,,Be prepared for the worst...
+Dialogue: 0,0:40:08.66,0:40:11.29,Default,Iseya,0000,0000,0000,,Isn't that what I told you, Kagari?
+Dialogue: 0,0:40:11.29,0:40:12.95,Default,Ete,0000,0000,0000,,Damn! Hand grenades...
+Dialogue: 0,0:40:12.95,0:40:14.95,Default,Kagari,0000,0000,0000,,R-Right, but—
+Dialogue: 0,0:40:14.95,0:40:16.83,Default,Iseya,0000,0000,0000,,This is what I meant.
+Dialogue: 0,0:40:17.54,0:40:18.99,Default,Kagari,0000,0000,0000,,Wait, what?!
+Dialogue: 0,0:40:17.87,0:40:18.99,Default,Yuya,0000,0000,0000,,Enough jokes!
+Dialogue: 0,0:40:19.33,0:40:21.33,Default,Yuya,0000,0000,0000,,And I'd hold off on any \Nbluffs, if I were you.
+Dialogue: 0,0:40:21.33,0:40:23.33,Default,Iseya,0000,0000,0000,,There's no need for all that intensity.
+Dialogue: 0,0:40:23.74,0:40:25.08,Default,Iseya,0000,0000,0000,,All I'm saying is...
+Dialogue: 0,0:40:25.08,0:40:28.29,Default,Iseya,0000,0000,0000,,I had noticed you'd been up \Nto something for a while now.
+Dialogue: 0,0:40:28.29,0:40:28.74,Default,Ete,0000,0000,0000,,Hey!
+Dialogue: 0,0:40:28.74,0:40:30.49,Default,Ete,0000,0000,0000,,Somebody grab this guy!
+Dialogue: 0,0:40:30.49,0:40:33.37,Default,Ete,0000,0000,0000,,Gotta say, kid, you really landed \Na big one! You've earned a reward!
+Dialogue: 0,0:40:33.37,0:40:36.20,Default,Yuya,0000,0000,0000,,In that case, I'd like to ask \Nfor a bit of time.
+Dialogue: 0,0:40:36.20,0:40:38.45,Default,Yuya,0000,0000,0000,,I want to arrange a deal \Nwith the librarian here.
+Dialogue: 0,0:40:38.87,0:40:41.29,Default,Ete,0000,0000,0000,,The librarian?! This is him...?
+Dialogue: 0,0:40:41.29,0:40:42.45,DefaultTop,Subordinate,0000,0000,0000,,What kinda business?
+Dialogue: 0,0:40:42.33,0:40:44.45,Default,Iseya,0000,0000,0000,,Was there something you needed?
+Dialogue: 0,0:40:42.45,0:40:43.62,DefaultTop,Ete,0000,0000,0000,,Eh, just wait.
+Dialogue: 0,0:40:43.62,0:40:44.45,DefaultTop,Subordinate,0000,0000,0000,,Got it.
+Dialogue: 0,0:40:44.45,0:40:46.49,Default,Yuya,0000,0000,0000,,Information, obviously.
+Dialogue: 0,0:40:46.95,0:40:48.20,Default,Iseya,0000,0000,0000,,Information, huh...
+Dialogue: 0,0:40:48.66,0:40:51.95,Default,Yuya,0000,0000,0000,,Something that would command \Nyour highest price...
+Dialogue: 0,0:40:51.95,0:40:55.99,Default,Yuya,0000,0000,0000,,Yeah. The kinda thing a big shot \Nwould pay out the nose for.
+Dialogue: 0,0:40:55.99,0:40:57.33,Default,Iseya,0000,0000,0000,,I see your game.
+Dialogue: 0,0:40:57.74,0:41:01.33,Default,Iseya,0000,0000,0000,,I think you might have \Noverestimated me, though.
+Dialogue: 0,0:41:01.33,0:41:02.62,Default,Yuya,0000,0000,0000,,Don't play dumb.
+Dialogue: 0,0:41:02.62,0:41:04.58,Default,Yuya,0000,0000,0000,,Not when you knew about the Aburamushi.
+Dialogue: 0,0:41:04.58,0:41:07.08,Default,Iseya,0000,0000,0000,,Well, what're you gonna do with it?
+Dialogue: 0,0:41:08.12,0:41:13.79,Default,Iseya,0000,0000,0000,,Having info you're not sure of the value of \Ncan be more trouble than—
+Dialogue: 0,0:41:13.79,0:41:17.41,Default,Yuya,0000,0000,0000,,I am sick and tired of this box garden!
+Dialogue: 0,0:41:17.70,0:41:21.12,Default,Yuya,0000,0000,0000,,I'm gonna go somewhere better, \Nwhere I'll climb my way to the top.
+Dialogue: 0,0:41:21.12,0:41:23.79,Default,Yuya,0000,0000,0000,,And I'll do anything to make that happen!
+Dialogue: 0,0:41:24.33,0:41:26.49,Default,Kagari,0000,0000,0000,,Yuya...
+Dialogue: 0,0:41:28.29,0:41:29.37,Default,Yuya,0000,0000,0000,,Kagari.
+Dialogue: 0,0:41:30.37,0:41:33.41,Default,Yuya,0000,0000,0000,,Do you... want to come with me?
+Dialogue: 0,0:41:39.20,0:41:41.08,Default,Kagari,0000,0000,0000,,Uh, well...
+Dialogue: 0,0:41:41.54,0:41:44.29,Default,Kagari,0000,0000,0000,,Are you... huh?
+Dialogue: 0,0:41:44.29,0:41:45.41,Default,Yuya,0000,0000,0000,,I'm saying it's time
+Dialogue: 0,0:41:45.41,0:41:47.12,Default,Yuya,0000,0000,0000,,to leave this all behind.
+Dialogue: 0,0:41:47.12,0:41:50.04,Default,Yuya,0000,0000,0000,,Enough clinging to our lives \Nin this boring hole.
+Dialogue: 0,0:41:53.12,0:41:55.58,Default,Kagari,0000,0000,0000,,You're wrong about that.
+Dialogue: 0,0:41:57.29,0:42:01.16,Default,Kagari,0000,0000,0000,,Well, you're wrong for now, anyway...
+Dialogue: 0,0:42:01.54,0:42:02.87,Default,Yuya,0000,0000,0000,,Why?
+Dialogue: 0,0:42:03.54,0:42:07.49,Default,Kagari,0000,0000,0000,,Well, I haven't finished \Nmy maps, for one thing.
+Dialogue: 0,0:42:09.54,0:42:10.49,Default,Kagari,0000,0000,0000,,Not to mention!
+Dialogue: 0,0:42:10.79,0:42:16.12,Default,Kagari,0000,0000,0000,,If you're going to leave, it falls to me \Nto chart out all the Mushikui Cavities.
+Dialogue: 0,0:42:16.12,0:42:17.24,Default,Yuya,0000,0000,0000,,Kagari...
+Dialogue: 0,0:42:17.24,0:42:19.08,Default,Yuya,0000,0000,0000,,What are you...?
+Dialogue: 0,0:42:19.08,0:42:20.49,Default,Iseya,0000,0000,0000,,Well, well!
+Dialogue: 0,0:42:20.49,0:42:23.91,Default,Iseya,0000,0000,0000,,Shot down after such a dramatic proposal!
+Dialogue: 0,0:42:23.91,0:42:26.58,Default,Iseya,0000,0000,0000,,How's it feel, Yuya?
+Dialogue: 0,0:42:27.33,0:42:29.99,Default,Ete,0000,0000,0000,,Don't let it get you down, kid!
+Dialogue: 0,0:42:29.99,0:42:31.58,Default,Yuya,0000,0000,0000,,I wasn't...
+Dialogue: 0,0:42:32.08,0:42:33.99,Default,Yuya,0000,0000,0000,,Uh, sirs!
+Dialogue: 0,0:42:34.45,0:42:35.41,Default,Ete,0000,0000,0000,,What's up?
+Dialogue: 0,0:42:35.41,0:42:37.79,Default,Yuya,0000,0000,0000,,I'm... gonna get going.
+Dialogue: 0,0:42:37.79,0:42:40.04,Default,Yuya,0000,0000,0000,,If I could get paid for my maps...
+Dialogue: 0,0:42:40.04,0:42:43.95,Default,Ete,0000,0000,0000,,Boy, you seem to have gotten the wrong idea.
+Dialogue: 0,0:42:44.58,0:42:46.12,Default,Yuya,0000,0000,0000,,But I've only received the down payment—
+Dialogue: 0,0:42:46.12,0:42:48.95,DefaultTop,Evacuee A,0000,0000,0000,,Hey, old-timer. You all right?
+Dialogue: 0,0:42:48.16,0:42:52.95,Default,Ete,0000,0000,0000,,It's thanks to your maps that \Neverything came together nicely.
+Dialogue: 0,0:42:48.95,0:42:49.83,DefaultTop,Ete,0000,0000,0000,,Well, yeah.
+Dialogue: 0,0:42:49.83,0:42:52.41,DefaultTop,Evacuee A,0000,0000,0000,,C'mon, don't die on us.
+Dialogue: 0,0:42:52.95,0:42:57.79,Default,Ete,0000,0000,0000,,Which is why I'm gonna give you the chance \Nto buzz off without getting hurt.
+Dialogue: 0,0:42:57.79,0:42:59.33,Default,Yuya,0000,0000,0000,,But that's...
+Dialogue: 0,0:42:59.33,0:43:03.20,Default,Iseya,0000,0000,0000,,I must say, the Ishizaru family \Nlives up to their reputation!
+Dialogue: 0,0:43:03.20,0:43:07.33,Default,Iseya,0000,0000,0000,,It seems they've no interest in doing \Nbusiness with a child like you.
+Dialogue: 0,0:43:07.33,0:43:10.66,Default,Ete,0000,0000,0000,,You, librarian, \NI'm willing to hear out, though.
+Dialogue: 0,0:43:09.08,0:43:10.62,DefaultTop,Kagari,0000,0000,0000,,Kuchinawa...
+Dialogue: 0,0:43:10.66,0:43:12.29,Default,Ete,0000,0000,0000,,The boss said as much!
+Dialogue: 0,0:43:12.29,0:43:15.54,Default,Iseya,0000,0000,0000,,Well, I am an info broker.
+Dialogue: 0,0:43:15.54,0:43:19.20,Default,Iseya,0000,0000,0000,,So it will depend on how much \Nyou're willing to pay, good sir.
+Dialogue: 0,0:43:19.20,0:43:20.66,Default,Kuchinawa,0000,0000,0000,,The Aburamushi...
+Dialogue: 0,0:43:20.66,0:43:21.54,Default,Yuya,0000,0000,0000,,Don't brush me off!
+Dialogue: 0,0:43:21.99,0:43:25.70,Default,Yuya,0000,0000,0000,,I know the chief will understand.
+Dialogue: 0,0:43:26.79,0:43:31.04,Default,Ete,0000,0000,0000,,He gave you one of those? Guess the boss \Nis nicer than I gave him credit for.
+Dialogue: 0,0:43:31.04,0:43:32.54,Default,Ete,0000,0000,0000,,I'm impressed.
+Dialogue: 0,0:43:32.54,0:43:34.33,Default,Yuya,0000,0000,0000,,That's right. So...
+Dialogue: 0,0:43:34.33,0:43:36.99,Default,Yuya,0000,0000,0000,,I'm gonna talk to him in person!
+Dialogue: 0,0:43:36.99,0:43:38.62,Default,Ete,0000,0000,0000,,Suit yourself, kid!
+Dialogue: 0,0:43:39.04,0:43:40.24,Default,Kagari,0000,0000,0000,,Yuya!
+Dialogue: 0,0:43:40.24,0:43:42.66,Default,Ete,0000,0000,0000,,Everyone else, stay where you are!
+Dialogue: 0,0:43:42.66,0:43:46.24,Default,Ete,0000,0000,0000,,We still need hostages, after all.
+Dialogue: 0,0:43:46.24,0:43:48.12,Default,Kuchinawa,0000,0000,0000,,Oh, my dear child.
+Dialogue: 0,0:43:48.99,0:43:52.08,Default,Kuchinawa,0000,0000,0000,,How you must've suffered. \NHow mortifying it must have been!
+Dialogue: 0,0:43:52.49,0:43:55.99,Default,Kuchinawa,0000,0000,0000,,You had the potential to become anything!
+Dialogue: 0,0:43:55.58,0:43:56.74,DefaultTop,Kagari,0000,0000,0000,,Kuchinawa!
+Dialogue: 0,0:43:56.74,0:43:58.99,Default,Kuchinawa,0000,0000,0000,,A hero that would've defended the people...
+Dialogue: 0,0:43:58.99,0:44:01.74,Default,Kuchinawa,0000,0000,0000,,A god of war that would've \Nwiped out their enemies!
+Dialogue: 0,0:44:02.49,0:44:06.74,Default,Ete,0000,0000,0000,,You trying to get turned \Ninto rat food, old-timer?!
+Dialogue: 0,0:44:08.29,0:44:10.70,Default,Iseya,0000,0000,0000,,I don't think that's necessary.
+Dialogue: 0,0:44:11.62,0:44:15.45,Default,Iseya,0000,0000,0000,,The rats have already taken the bait.
+Dialogue: 0,0:44:18.62,0:44:19.95,Default,Ete,0000,0000,0000,,What the hell?!
+Dialogue: 0,0:44:20.29,0:44:25.20,Default,Iseya,0000,0000,0000,,Which means that now... \NIt's the rat exterminator's turn.
+Dialogue: 0,0:44:25.20,0:44:28.20,Default,Iseya,0000,0000,0000,,Wouldn't you agree, Professor Kuchinawa?
+Dialogue: 0,0:44:34.99,0:44:37.12,Default,Ishizaru Members,0000,0000,0000,,Down it goes!
+Dialogue: 0,0:44:42.20,0:44:44.24,Signs,Sign,0000,0000,0000,,{\bord2\fnArial Black\c&H5B5A41&\3c&H222032&\frz57.66\pos(224,153)}Cigarettes
+Dialogue: 0,0:44:46.41,0:44:49.33,Default,Ishizaru,0000,0000,0000,,Looks like we're just about done.
+Dialogue: 0,0:44:49.79,0:44:52.66,Default,Ishizaru,0000,0000,0000,,All right, pull Unit 3 back.
+Dialogue: 0,0:44:52.66,0:44:54.08,Default,Ushiro,0000,0000,0000,,Already, sir?
+Dialogue: 0,0:44:54.08,0:44:56.08,Default,Ishizaru,0000,0000,0000,,Do you realize how much we paid \Nthe Mujina for these things?!
+Dialogue: 0,0:44:56.58,0:45:01.37,Default,Ishizaru,0000,0000,0000,,Besides, we've just about got them in check.
+Dialogue: 0,0:45:03.54,0:45:05.66,Default,Shiba,0000,0000,0000,,Hey, the big gun you mentioned...
+Dialogue: 0,0:45:06.58,0:45:07.83,Default,Eiwajima,0000,0000,0000,,They pulled it back?
+Dialogue: 0,0:45:07.83,0:45:09.79,Default,Hazuki,0000,0000,0000,,Boss! It's the park!
+Dialogue: 0,0:45:09.79,0:45:10.58,Default,Eiwajima,0000,0000,0000,,What's going on?
+Dialogue: 0,0:45:10.58,0:45:11.79,Default,Hazuki,0000,0000,0000,,W-Well...
+Dialogue: 0,0:45:11.79,0:45:14.08,Default,Comms,0000,0000,0000,,I haven't been able to reach them!
+Dialogue: 0,0:45:14.08,0:45:17.70,Default,Hazuki,0000,0000,0000,,And there've been explosions \Nheard in its direction, too.
+Dialogue: 0,0:45:18.79,0:45:20.12,Default,Eiwajima,0000,0000,0000,,Explosions...
+Dialogue: 0,0:45:24.08,0:45:26.12,Default,Ete,0000,0000,0000,,Somebody do something about that geezer!
+Dialogue: 0,0:45:26.12,0:45:27.29,Default,Underling 1,0000,0000,0000,,Y-you got it!
+Dialogue: 0,0:45:29.16,0:45:31.29,Default,Ete,0000,0000,0000,,Damn it all! Go around him!
+Dialogue: 0,0:45:35.58,0:45:37.04,Default,Kuchinawa,0000,0000,0000,,Sasara, my dear!
+Dialogue: 0,0:45:37.04,0:45:39.45,Default,Kuchinawa,0000,0000,0000,,Wake the rest of the family!
+Dialogue: 0,0:45:45.58,0:45:47.08,Default,Hachiko,0000,0000,0000,,Everyone! Hurry!
+Dialogue: 0,0:46:01.91,0:46:07.16,Default,Iseya,0000,0000,0000,,So that's the rat-exterminating machine \Nnamed Ushigaeru.
+Dialogue: 0,0:46:07.16,0:46:08.62,Default,Kuchinawa,0000,0000,0000,,Now...
+Dialogue: 0,0:46:08.62,0:46:09.87,Default,Kuchinawa,0000,0000,0000,,Let's begin.
+Dialogue: 0,0:46:56.41,0:46:58.33,Flashback,Teriyasu Security A,0000,0000,0000,,Are you all right, Professor?
+Dialogue: 0,0:46:58.91,0:47:00.54,Flashback,Teriyasu Security B,0000,0000,0000,,I need some backup over here!
+Dialogue: 0,0:47:00.54,0:47:02.33,Flashback,Teriyasu Security A,0000,0000,0000,,Got it! I'm on the way!
+Dialogue: 0,0:47:02.33,0:47:05.04,Flashback,Teriyasu Security A,0000,0000,0000,,The eastern corridor should be clear. \NPlease, evacuate.
+Dialogue: 0,0:47:05.74,0:47:07.12,Flashback,Kuchinawa,0000,0000,0000,,Why...?
+Dialogue: 0,0:48:29.70,0:48:30.45,Default,Subordinate 2,0000,0000,0000,,We're getting outta here!
+Dialogue: 0,0:48:30.45,0:48:31.20,Default,Subordinate A,0000,0000,0000,,Run for it!
+Dialogue: 0,0:48:31.20,0:48:32.54,Default,Subordinate 3,0000,0000,0000,,Here it comes!
+Dialogue: 0,0:48:32.54,0:48:33.83,Default,Subordinate 4,0000,0000,0000,,Wait for me!
+Dialogue: 0,0:48:55.91,0:48:57.33,Default,Shiina,0000,0000,0000,,We're out of options.
+Dialogue: 0,0:48:58.41,0:49:00.41,Default,Shiina,0000,0000,0000,,I'll distract it.
+Dialogue: 0,0:49:00.41,0:49:02.20,Default,Candy Shop,0000,0000,0000,,You mean to say...
+Dialogue: 0,0:49:02.20,0:49:04.33,Default,Shiina,0000,0000,0000,,I'm sorry for dragging you into this.
+Dialogue: 0,0:49:04.95,0:49:06.04,Default,Candy Shop,0000,0000,0000,,But...
+Dialogue: 0,0:49:06.04,0:49:06.83,Default,Shiina,0000,0000,0000,,It's fine.
+Dialogue: 0,0:49:07.83,0:49:10.04,Default,Shiina,0000,0000,0000,,Just run to the exit.
+Dialogue: 0,0:49:11.29,0:49:12.37,Default,Shiina,0000,0000,0000,,Over here!
+Dialogue: 0,0:49:13.12,0:49:16.74,Default,Shiina,0000,0000,0000,,That's right. I'm not running or hiding.
+Dialogue: 0,0:49:19.58,0:49:21.45,Default,Shiina,0000,0000,0000,,H-Hey! Not yet!
+Dialogue: 0,0:49:22.58,0:49:23.95,Default,Shiina,0000,0000,0000,,Not that way!
+Dialogue: 0,0:49:32.16,0:49:33.83,Default,Candy Shop,0000,0000,0000,,Why?!
+Dialogue: 0,0:49:46.20,0:49:48.16,Default,Candy Shop,0000,0000,0000,,Now what?!
+Dialogue: 0,0:49:52.45,0:49:54.74,Default,Shiba,0000,0000,0000,,Damn it! We're done for.
+Dialogue: 0,0:49:54.74,0:49:57.12,Default,Eiwajima,0000,0000,0000,,Wanna get in there and try one \Nlast time to take 'em down?
+Dialogue: 0,0:49:57.12,0:49:58.33,Default,Hazuki,0000,0000,0000,,H-Hey!
+Dialogue: 0,0:49:58.91,0:50:01.62,Default,Hazuki,0000,0000,0000,,Something... Something's headed this way!
+Dialogue: 0,0:50:02.62,0:50:03.70,Default,Eiwajima,0000,0000,0000,,What is it?
+Dialogue: 0,0:50:15.58,0:50:16.62,Default,Ishizaru Mobs,0000,0000,0000,,What are those things?!
+Dialogue: 0,0:50:16.62,0:50:18.29,Default,Ishizaru Mobs,0000,0000,0000,,They're coming from above! Look out!
+Dialogue: 0,0:50:17.20,0:50:18.29,Default,Eiwajima,0000,0000,0000,,Wow.
+Dialogue: 0,0:50:18.83,0:50:20.66,Default,Eiwajima,0000,0000,0000,,Just like he said it would happen.
+Dialogue: 0,0:50:22.99,0:50:25.70,Default,Ishizaru Leader,0000,0000,0000,,What the hell is this, now?
+Dialogue: 0,0:50:25.70,0:50:26.74,Default,Subordinate,0000,0000,0000,,I dunno.
+Dialogue: 0,0:50:26.74,0:50:28.08,Default,Fleeing Subordinates,0000,0000,0000,,Everybody run!
+Dialogue: 0,0:50:28.74,0:50:30.87,Default,Shibainu Member,0000,0000,0000,,Now, rush 'em!
+Dialogue: 0,0:50:35.41,0:50:36.87,Default,Shiba,0000,0000,0000,,Down I go!
+Dialogue: 0,0:50:43.12,0:50:46.58,Default,Hayatora,0000,0000,0000,,I think our arrangement here \Nhas come to an end.
+Dialogue: 0,0:50:46.58,0:50:48.58,Default,Hayatora,0000,0000,0000,,"Taihei" might mean "peace"...
+Dialogue: 0,0:50:46.58,0:50:50.58,Signs,Sign,0000,0000,0000,,{\fs18\bord2\fnTimes New Roman\c&H27248C&\3c&H6667D9&\frz32.83\fax-0.8\pos(363,125.5)}Taihei
+Dialogue: 0,0:50:46.58,0:50:50.58,Signs,Sign,0000,0000,0000,,{\fs16\bord2\fnTimes New Roman\c&H27248C&\3c&H6667D9&\fax1.1\frz313\pos(473,138)}Taihei
+Dialogue: 0,0:50:48.58,0:50:52.62,Default,Hayatora,0000,0000,0000,,But we'll see how they live up \Nto that name after this.
+Dialogue: 0,0:50:54.70,0:50:56.45,Default,Minions,0000,0000,0000,,We're done for!
+Dialogue: 0,0:50:55.49,0:50:56.99,DefaultTop,Minions,0000,0000,0000,,Run for it!
+Dialogue: 0,0:50:56.45,0:50:59.12,Default,Ishizaru,0000,0000,0000,,Hey, all of you! Hold it! Come on!
+Dialogue: 0,0:50:56.99,0:50:58.58,DefaultTop,Minions,0000,0000,0000,,Help!
+Dialogue: 0,0:50:59.12,0:51:00.37,Default,Yuya,0000,0000,0000,,Chief!
+Dialogue: 0,0:51:00.95,0:51:03.24,Default,Yuya,0000,0000,0000,,It's me, Yuya!
+Dialogue: 0,0:51:03.24,0:51:06.87,Default,Yuya,0000,0000,0000,,I'm here to get paid for the maps I sold you.
+Dialogue: 0,0:51:06.87,0:51:08.29,Default,Ishizaru,0000,0000,0000,,Get lost, kid!
+Dialogue: 0,0:51:09.37,0:51:12.29,Default,Yuya,0000,0000,0000,,But you couldn't have drawn up \Nyour plan without my maps...
+Dialogue: 0,0:51:12.29,0:51:13.49,Default,Ishizaru,0000,0000,0000,,It was you, wasn't it?!
+Dialogue: 0,0:51:13.49,0:51:14.91,Default,Ishizaru,0000,0000,0000,,Did you tip them off about this?!
+Dialogue: 0,0:51:15.58,0:51:17.79,Default,Yuya,0000,0000,0000,,I'd never try and double-deal like that!
+Dialogue: 0,0:51:18.62,0:51:19.79,Default,Ishizaru,0000,0000,0000,,Do something already!
+Dialogue: 0,0:51:22.62,0:51:25.91,Default,Ishizaru,0000,0000,0000,,Oh, come on! Where do you think \Nyou're going?! Get back here!
+Dialogue: 0,0:51:30.66,0:51:31.58,Default,Yuya,0000,0000,0000,,S-Stop...!
+Dialogue: 0,0:51:31.58,0:51:32.16,Default,Yuya,0000,0000,0000,,I've got this!
+Dialogue: 0,0:51:32.16,0:51:33.33,Default,Ishizaru,0000,0000,0000,,You twit!
+Dialogue: 0,0:51:34.33,0:51:38.41,Default,Ishizaru,0000,0000,0000,,That toy I gave you was just for show!
+Dialogue: 0,0:51:39.29,0:51:40.66,DefaultItalics,Yuya,0000,0000,0000,,It's a toy...?
+Dialogue: 0,0:51:41.91,0:51:43.83,Default,Yuya,0000,0000,0000,,Ow!
+Dialogue: 0,0:52:14.58,0:52:15.66,Default,Yuya,0000,0000,0000,,I'm sorry...
+Dialogue: 0,0:52:17.66,0:52:18.83,Default,Kagari,0000,0000,0000,,Yuya!
+Dialogue: 0,0:52:21.83,0:52:24.91,Default,Kagari,0000,0000,0000,,Hurry and grab it, Yuya!
+Dialogue: 0,0:52:25.74,0:52:26.95,Default,Yuya,0000,0000,0000,,I can't...
+Dialogue: 0,0:52:27.95,0:52:30.54,Default,Yuya,0000,0000,0000,,The Aburamushi is nearby.
+Dialogue: 0,0:52:30.54,0:52:32.99,Default,Yuya,0000,0000,0000,,Leave me behind.
+Dialogue: 0,0:52:34.58,0:52:35.83,Default,Kagari,0000,0000,0000,,I couldn't...
+Dialogue: 0,0:52:35.83,0:52:37.24,Default,Yuya,0000,0000,0000,,Please!
+Dialogue: 0,0:52:38.74,0:52:39.91,Default,Yuya,0000,0000,0000,,Hurry...
+Dialogue: 0,0:52:40.62,0:52:43.70,Default,Kagari,0000,0000,0000,,You were gonna go someplace better...
+Dialogue: 0,0:52:44.74,0:52:50.79,Default,Kagari,0000,0000,0000,,What... What about the part where \Nyou wanted me to come with you?!
+Dialogue: 0,0:52:51.08,0:52:52.58,Default,Kagari,0000,0000,0000,,Yuya!
+Dialogue: 0,0:52:59.99,0:53:01.87,Default,Kagari,0000,0000,0000,,Almost there!
+Dialogue: 0,0:53:13.20,0:53:15.16,Default,Hazuki,0000,0000,0000,,Kagari did {\i1}what{\i0}?!
+Dialogue: 0,0:53:15.16,0:53:17.33,Default,Hachiko,0000,0000,0000,,Someone saw her go inside.
+Dialogue: 0,0:53:17.33,0:53:19.70,Default,Hachiko,0000,0000,0000,,Maybe she was going after that Yuya guy...
+Dialogue: 0,0:53:19.70,0:53:21.83,Default,Hazuki,0000,0000,0000,,You think it might lead to a Mushikui Cavity?
+Dialogue: 0,0:53:21.83,0:53:23.20,Default,Iseya,0000,0000,0000,,That's exactly it.
+Dialogue: 0,0:53:23.66,0:53:28.16,Default,Iseya,0000,0000,0000,,It's a maze down there. And it's still \Ntoo dangerous to go and grab a map.
+Dialogue: 0,0:53:28.16,0:53:29.54,Default,Hazuki,0000,0000,0000,,You think we should just leave her?
+Dialogue: 0,0:53:29.54,0:53:31.95,Default,Iseya,0000,0000,0000,,Those tunnels are the girl's own garden.
+Dialogue: 0,0:53:31.95,0:53:34.66,Default,Iseya,0000,0000,0000,,I say... we should trust her.
+Dialogue: 0,0:53:34.66,0:53:36.95,Default,Kagari,0000,0000,0000,,Yeah, I think we'll be fine.
+Dialogue: 0,0:53:36.95,0:53:41.04,Default,Kagari,0000,0000,0000,,It won't be able to follow, \Nas long as we use the narrower paths.
+Dialogue: 0,0:53:41.04,0:53:42.70,Default,Yuya,0000,0000,0000,,You're amazing.
+Dialogue: 0,0:53:42.70,0:53:47.08,Default,Yuya,0000,0000,0000,,I think even if I noticed these side routes, \NI'd just forget about them and move on.
+Dialogue: 0,0:53:47.08,0:53:49.16,Default,Kagari,0000,0000,0000,,That seems like such a waste...
+Dialogue: 0,0:53:49.16,0:53:50.41,Default,Yuya,0000,0000,0000,,A waste?
+Dialogue: 0,0:53:50.41,0:53:51.24,Default,Kagari,0000,0000,0000,,Yeah.
+Dialogue: 0,0:53:51.24,0:53:54.74,Default,Kagari,0000,0000,0000,,I remember when we were exploring \Ndown here together. It was fun.
+Dialogue: 0,0:53:55.29,0:53:56.49,Default,Yuya,0000,0000,0000,,You remembered...
+Dialogue: 0,0:54:01.33,0:54:04.58,Default,Kuchinawa,0000,0000,0000,,My children! It's time we returned home.
+Dialogue: 0,0:54:05.33,0:54:07.58,Default,Kuchinawa,0000,0000,0000,,Old soldiers never die...
+Dialogue: 0,0:54:07.91,0:54:11.16,Default,Kuchinawa,0000,0000,0000,,Let us return whence we came!
+Dialogue: 0,0:54:13.08,0:54:15.45,Default,Kagari,0000,0000,0000,,Okay, we should be safe.
+Dialogue: 0,0:54:15.45,0:54:17.08,Default,Yuya,0000,0000,0000,,I'm not so sure about that.
+Dialogue: 0,0:54:21.20,0:54:22.45,Default,Yuya,0000,0000,0000,,Run!
+Dialogue: 0,0:54:24.08,0:54:26.54,Default,Yuya,0000,0000,0000,,I remembered, too! Up ahead should be...
+Dialogue: 0,0:54:26.54,0:54:28.70,Default,Kagari,0000,0000,0000,,The shaft...!
+Dialogue: 0,0:54:41.33,0:54:42.70,Default,Kagari,0000,0000,0000,,Yuya!
+Dialogue: 0,0:54:43.29,0:54:44.83,Default,Kagari,0000,0000,0000,,We'll use this!
+Dialogue: 0,0:55:02.08,0:55:05.99,Default,Police Sergeant,0000,0000,0000,,All right, everybody stay where \Nthey are! Come along quietly!
+Dialogue: 0,0:55:05.99,0:55:07.37,Default,Shiba,0000,0000,0000,,Hey, officer!
+Dialogue: 0,0:55:08.33,0:55:10.54,Default,Shiba,0000,0000,0000,,I think you might have shown up late!
+Dialogue: 0,0:55:10.54,0:55:11.33,Default,Police Sergeant,0000,0000,0000,,What?!
+Dialogue: 0,0:55:11.33,0:55:15.91,Default,Shiba,0000,0000,0000,,I'm just saying, \Nwe're more or less done already.
+Dialogue: 0,0:55:15.91,0:55:18.87,Default,Corporal,0000,0000,0000,,Master Sergeant... It happened again.
+Dialogue: 0,0:55:19.12,0:55:22.24,Default,Corporal,0000,0000,0000,,No piece of the action for us this time.
+Dialogue: 0,0:55:22.24,0:55:24.24,Default,Shiina,0000,0000,0000,,Stow the complaints, Corporal.
+Dialogue: 0,0:55:24.95,0:55:27.16,Default,Shiina,0000,0000,0000,,It's a bit odd how smoothly \Nthis came together,
+Dialogue: 0,0:55:27.16,0:55:29.04,Default,Shiina,0000,0000,0000,,but we can leave it to them for now.
+Dialogue: 0,0:55:29.04,0:55:30.87,Default,Shiina,0000,0000,0000,,Right, Candy Shop?
+Dialogue: 0,0:55:30.87,0:55:36.29,Default,Candy Shop,0000,0000,0000,,Seems like being in the secret service doesn't \Nleave a lot of room for the spotlight.
+Dialogue: 0,0:55:36.29,0:55:38.29,Default,Shina,0000,0000,0000,,That's just how it is, I think.
+Dialogue: 0,0:55:41.58,0:55:42.79,Default,Shina,0000,0000,0000,,I knew it...
+Dialogue: 0,0:55:44.70,0:55:48.37,Default,Shina,0000,0000,0000,,Never mind. All right, Corporal, \Nlet's pull out of here.
+Dialogue: 0,0:55:48.37,0:55:48.95,Default,Corporal,0000,0000,0000,,Right!
+Dialogue: 0,0:55:49.24,0:55:50.37,Default,Corporal,0000,0000,0000,,Attention!
+Dialogue: 0,0:55:50.37,0:55:54.33,Default,Corporal,0000,0000,0000,,Our detachment will be \Nwithdrawing immediately!
+Dialogue: 0,0:55:55.83,0:55:58.99,Default,Police Sergeant,0000,0000,0000,,I take it you're the Komainu representative?
+Dialogue: 0,0:55:58.99,0:55:59.91,Default,Eiwajima,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:55:59.91,0:56:05.54,Default,Police Sergeant,0000,0000,0000,,We've just got a few questions, \Nif I could trouble you for a while...
+Dialogue: 0,0:56:05.54,0:56:07.12,Default,Eiwajima,0000,0000,0000,,I know.
+Dialogue: 0,0:56:07.12,0:56:10.54,Default,Eiwajima,0000,0000,0000,,Hey! Iseya the librarian!
+Dialogue: 0,0:56:12.16,0:56:16.95,Default,Eiwajima,0000,0000,0000,,I'm gonna step out for a bit. You handle \Nthings around here in the meantime.
+Dialogue: 0,0:56:17.29,0:56:18.08,Default,Eiwajima,0000,0000,0000,,All right?
+Dialogue: 0,0:56:20.66,0:56:23.58,Default,Iseya,0000,0000,0000,,Fine! You stray rat.
+Dialogue: 0,0:56:24.45,0:56:25.37,Default,Yuya,0000,0000,0000,,Kagari.
+Dialogue: 0,0:56:26.74,0:56:29.58,Default,Yuya,0000,0000,0000,,Why'd you save me?
+Dialogue: 0,0:56:29.58,0:56:33.24,Default,Yuya,0000,0000,0000,,I'm... a traitor.
+Dialogue: 0,0:56:35.41,0:56:36.62,Default,Kagari,0000,0000,0000,,Why, indeed?
+Dialogue: 0,0:56:38.99,0:56:39.83,Default,Hachiko,0000,0000,0000,,Kagari!
+Dialogue: 0,0:56:39.83,0:56:41.41,Default,Hazuki,0000,0000,0000,,Whoa, you're okay!
+Dialogue: 0,0:56:41.41,0:56:42.91,Default,Hachiko,0000,0000,0000,,What a relief!
+Dialogue: 0,0:56:42.91,0:56:47.62,Default,Kagari,0000,0000,0000,,Remember what you said before, \Nabout wanting to get out of here?
+Dialogue: 0,0:56:47.62,0:56:49.70,Default,Yuya,0000,0000,0000,,Uh... Y-Yeah.
+Dialogue: 0,0:56:49.70,0:56:50.62,Default,Kagari,0000,0000,0000,,Well, then...
+Dialogue: 0,0:56:50.62,0:56:56.83,Default,Kagari,0000,0000,0000,,If you do leave, I don't want you \Nto stop making maps.
+Dialogue: 0,0:56:58.54,0:57:00.58,Default,Kagari,0000,0000,0000,,I guess that's weird to ask?
+Dialogue: 0,0:57:00.58,0:57:01.66,Default,Yuya,0000,0000,0000,,But why?
+Dialogue: 0,0:57:01.66,0:57:04.54,Default,Kagari,0000,0000,0000,,Well, it's...
+Dialogue: 0,0:57:04.54,0:57:06.54,Default,Kagari,0000,0000,0000,,It's because...
+Dialogue: 0,0:57:06.54,0:57:10.62,Default,Kagari,0000,0000,0000,,I love your maps, Yuya!
+

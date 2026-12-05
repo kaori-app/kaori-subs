@@ -1,0 +1,1327 @@
+[Script Info]
+Title: English (US)
+Original Script: Kitsune-HentaiBot [http://www.crunchyroll.com/user/HentaiBot]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+LayoutResX: 1920
+LayoutResY: 1080
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,75,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,3.6,1.5,2,180,180,55,1
+Style: sign_generic,Arial,60,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,30,30,30,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:42.71,0:00:45.25,Default,HSBOY1,0,0,0,,I hear Takahashi got suspended \Nfor fare dodging.
+Dialogue: 0,0:00:45.25,0:00:48.71,Default,HSBOY1,0,0,0,,A cab driver saw him jumping \Nthe fence and reported him.
+Dialogue: 0,0:00:48.71,0:00:51.55,Default,HSBOY2,0,0,0,,Seriously? That's hilarious!
+Dialogue: 0,0:00:52.38,0:00:55.76,Default,HSBOY2,0,0,0,,So what, he's stuck at home now?
+Dialogue: 0,0:01:02.31,0:01:03.31,sign_generic,SIGN,0,0,0,,{\bord0\c&H4C4A48&\fnComic Sans MS\pos(1080,274.8)\frz8.916}Star of the South
+Dialogue: 0,0:01:02.81,0:01:04.23,Default,HSBOY2,0,0,0,,Wanna go to his place, then?
+Dialogue: 0,0:01:04.19,0:01:05.44,Default,HSBOY1,0,0,0,,Good idea.
+Dialogue: 0,0:01:06.57,0:01:07.57,sign_generic,SIGN,0,0,0,,{\pos(1230.551,375.6)\org(1219.2,375.6)\fscx95.164\fscy78.787\frz-30.081\fry2.682\frx17.989\fax-0.199\fnComic Sans MS\xbord0\ybord0\c&H1C2420&}Star of the West
+Dialogue: 0,0:01:10.44,0:01:11.45,sign_generic,SIGN,0,0,0,,{\bord0\c&H2C3336&\fnComic Sans MS\frz28.62\pos(1332,147.6)}Star of the North
+Dialogue: 0,0:01:37.68,0:01:38.60,Default,GIRL1,0,0,0,,Let's go.
+Dialogue: 0,0:01:38.56,0:01:39.52,Default,GIRL2,0,0,0,,Yeah.
+Dialogue: 0,0:03:46.68,0:03:49.19,sign_generic,SIGN,0,0,0,,{\bord0\c&H4C4A48&\fnComic Sans MS\an7\fs42\frz345\pos(1244.4,27.6)\bord6\3c&HCCCDD3&}St. Tene\N(Saint Teneritas Southern Girls' Academy)\NThe prefecture's top school for rich girls\NProbably... a treasure trove! Student count: 424\NPure gold!\NAfter school is club activities time\NSports or
+Dialogue: 0,0:03:55.15,0:03:56.86,Default,STSTUDENT1,0,0,0,,Yikes, East High?
+Dialogue: 0,0:03:56.86,0:03:58.49,Default,STSTUDENT2,0,0,0,,That uniform is so ick.
+Dialogue: 0,0:04:03.95,0:04:06.45,sign_generic,SIGN,0,0,0,,{\an7\c&H516476&\3c&H10151C&\b1\bord6}Teneritas
+Dialogue: 0,0:04:06.45,0:04:08.83,Default,YUU,0,0,0,,{\i1}"Tenderness," my foot!
+Dialogue: 0,0:04:10.29,0:04:14.63,Default,STUDENTS,0,0,0,,{\i1}Teneritas, that is tenderness
+Dialogue: 0,0:04:14.63,0:04:19.76,Default,STUDENTS,0,0,0,,{\i1}A sanctuary of compassion and warmth
+Dialogue: 0,0:04:19.72,0:04:25.22,Default,STUDENTS,0,0,0,,{\i1}Glory be our academy
+Dialogue: 0,0:04:25.22,0:04:27.56,Default,STUDENTS,0,0,0,,{\i1}To the stars...
+Dialogue: 0,0:04:39.57,0:04:40.49,Default,STSTUDENT3,0,0,0,,Let's hurry.
+Dialogue: 0,0:04:40.49,0:04:41.24,Default,STSTUDENT4,0,0,0,,Yeah!
+Dialogue: 0,0:04:44.32,0:04:45.70,Default,YUU,0,0,0,,Found you...
+Dialogue: 0,0:04:45.70,0:04:47.33,Default,YUU,0,0,0,,My pure gold ingot!
+Dialogue: 0,0:04:50.25,0:04:52.58,Default,YUU,0,0,0,,My pure gold ingot...
+Dialogue: 0,0:04:53.17,0:04:54.29,Default,TENNIS1,0,0,0,,Hey.
+Dialogue: 0,0:04:54.96,0:04:57.84,Default,TENNIS1,0,0,0,,That uniform... You're from East High?
+Dialogue: 0,0:04:57.84,0:04:59.72,Default,TENNIS1,0,0,0,,Scouting us, are we?
+Dialogue: 0,0:04:59.72,0:05:00.84,Default,YUU,0,0,0,,Wha?!
+Dialogue: 0,0:05:04.39,0:05:06.76,Default,YUU,0,0,0,,{\i1}What...
+Dialogue: 0,0:05:06.76,0:05:09.35,Default,TENNIS1,0,0,0,,Let's see what you've got.
+Dialogue: 0,0:05:09.85,0:05:11.69,Default,TENNIS1,0,0,0,,You'll be against up her.
+Dialogue: 0,0:05:21.32,0:05:24.24,Default,RANKO,0,0,0,,Come at me, like it's the last thing you do!
+Dialogue: 0,0:05:24.95,0:05:26.58,Default,YUU,0,0,0,,Madame Butterfly?
+Dialogue: 0,0:05:34.96,0:05:38.21,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\3c&H7699BA&\c&HC0CBDE&\fs75\move(487.2,253.2,487.2,354)}Spy
+Dialogue: 0,0:05:34.96,0:05:38.21,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\3c&H415262&\c&HC0CBDE&\fs75\move(458.4,594,458.4,694.8)}Katori
+Dialogue: 0,0:05:35.38,0:05:38.21,Default,TENNIS1,0,0,0,,Game, set, and match. Katori wins.
+Dialogue: 0,0:05:39.88,0:05:44.01,Default,TENNIS1,0,0,0,,Hmph! We don't have time to waste on \Na scrub who'd lose to Katori, of all people.
+Dialogue: 0,0:05:44.30,0:05:46.01,Default,TENNIS1,0,0,0,,Get lost.
+Dialogue: 0,0:05:50.27,0:05:52.14,Default,YUU,0,0,0,,What am I even doing?
+Dialogue: 0,0:05:56.27,0:05:57.40,Default,RANKO,0,0,0,,Hey...
+Dialogue: 0,0:06:02.32,0:06:05.07,Default,RANKO,0,0,0,,I wanted to thank you.
+Dialogue: 0,0:06:05.07,0:06:06.11,Default,YUU,0,0,0,,For what?
+Dialogue: 0,0:06:07.16,0:06:11.50,Default,RANKO,0,0,0,,You called me "Madame Butterfly" \Nbefore our match, remember?
+Dialogue: 0,0:06:11.50,0:06:12.33,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,0:06:12.33,0:06:13.91,Default,RANKO,0,0,0,,That made me happy.
+Dialogue: 0,0:06:14.25,0:06:19.59,Default,RANKOKURUMI,0,0,0,,You see, I joined the tennis team \Nbecause I love {\i1}Aim for the Ace!{\i0}
+Dialogue: 0,0:06:19.59,0:06:21.05,Default,YUU,0,0,0,,I'm a fan, too.
+Dialogue: 0,0:06:21.05,0:06:24.51,Default,YUU,0,0,0,,I read the manga in my grandparents' home...
+Dialogue: 0,0:06:25.13,0:06:28.10,Default,RANKO,0,0,0,,You don't play tennis, do you?
+Dialogue: 0,0:06:28.76,0:06:32.39,Default,RANKO,0,0,0,,I wouldn't have beaten you otherwise. \NI can't beat anyone.
+Dialogue: 0,0:06:32.89,0:06:34.31,Default,YUU,0,0,0,,Sorry about that.
+Dialogue: 0,0:06:34.31,0:06:38.52,Default,RANKO,0,0,0,,You have nothing to apologize for. \NI'm just ashamed of myself.
+Dialogue: 0,0:06:39.06,0:06:43.69,Default,RANKO,0,0,0,,I modeled myself after the ultimate tennis \Nplayer, but I can't play to save my life.
+Dialogue: 0,0:06:46.11,0:06:51.33,Default,RANKO,0,0,0,,I'm not really sure what brought you here, \Nbut thank you nonetheless.
+Dialogue: 0,0:06:53.37,0:06:54.71,Default,YUU,0,0,0,,If you want to know why,
+Dialogue: 0,0:06:55.08,0:06:58.29,Default,YUU,0,0,0,,I came to this school to make a friend.
+Dialogue: 0,0:06:58.25,0:07:00.04,Default,RANKO,0,0,0,,A friend, you say?
+Dialogue: 0,0:07:00.04,0:07:01.09,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,0:07:01.09,0:07:02.80,Default,YUU,0,0,0,,It's silly, right?
+Dialogue: 0,0:07:04.88,0:07:06.17,Default,RANKO,0,0,0,,It is silly, yes.
+Dialogue: 0,0:07:07.47,0:07:09.80,Default,YUU,0,0,0,,But I'm serious about it.
+Dialogue: 0,0:07:12.93,0:07:15.39,Default,RANKO,0,0,0,,I suppose we both look \Nvery silly at the moment.
+Dialogue: 0,0:07:19.73,0:07:22.52,Default,RANKO,0,0,0,,As thanks for calling me Madame Butterfly,
+Dialogue: 0,0:07:22.48,0:07:25.36,Default,RANKO,0,0,0,,I'll be your friend, if you don't mind.
+Dialogue: 0,0:07:26.15,0:07:29.03,Default,RANKO,0,0,0,,I'm Ranko Katori.
+Dialogue: 0,0:07:30.53,0:07:33.62,Default,YUU,0,0,0,,And I'm Yuu Azuma!
+Dialogue: 0,0:07:33.62,0:07:35.66,Default,YUU,0,0,0,,Thank you, Miss South!
+Dialogue: 0,0:07:35.66,0:07:37.33,Default,RANKO,0,0,0,,"Miss South"?
+Dialogue: 0,0:07:37.33,0:07:40.83,Default,YUU,0,0,0,,Uh, well... Call it a nickname.
+Dialogue: 0,0:07:40.83,0:07:43.21,Default,YUU,0,0,0,,I'm from East High and \Nmy surname means "east,"
+Dialogue: 0,0:07:43.17,0:07:46.51,Default,YUU,0,0,0,,so I figured you could be Miss South \Nfrom Saint Teneritas Southern.
+Dialogue: 0,0:07:47.22,0:07:48.18,Default,RANKO,0,0,0,,My!
+Dialogue: 0,0:07:48.55,0:07:50.93,Default,RANKO,0,0,0,,Sure, I like it very much!
+Dialogue: 0,0:07:52.43,0:07:56.39,Default,RANKO,0,0,0,,You're the first to ever give me a nickname!
+Dialogue: 0,0:08:10.66,0:08:12.32,Default,RJ,0,0,0,,{\i1}Our first song tonight,
+Dialogue: 0,0:08:12.32,0:08:14.74,Default,RJ,0,0,0,,{\i1}a request from "Lost Lamb Bunny."
+Dialogue: 0,0:08:14.74,0:08:15.95,Default,RJ,0,0,0,,{\i1}Check it out.
+Dialogue: 0,0:08:22.38,0:08:24.92,Default,YUUMUM,0,0,0,,Yuu! Come eat your dinner!
+Dialogue: 0,0:08:24.88,0:08:26.17,Default,YUU,0,0,0,,Coming.
+Dialogue: 0,0:08:28.72,0:08:31.72,sign_generic,SIGN,0,0,0,,{\pos(1145.162,576)\org(1147.2,576)\fscx95.814\fscy98.32\frz-16.011\fry6.918\frx2.12\fax0.055\fs39\b1\xbord0\ybord0\xshad2.874429\yshad2.949587\c&H5A83B2&\3c&HD0F0F9&\4c&H223D45&}West Techno Vocational High School
+Dialogue: 0,0:08:31.72,0:08:36.18,sign_generic,SIGN,0,0,0,,{\fs24\pos(288,654)\c&H635E65&\3c&HE8F5FF&}West Techno \NVocational \NHigh School
+Dialogue: 0,0:08:38.98,0:08:40.10,Default,YUU,0,0,0,,{\i1}Boys.
+Dialogue: 0,0:08:40.44,0:08:41.56,Default,YUU,0,0,0,,{\i1}Boys.
+Dialogue: 0,0:08:41.90,0:08:43.15,Default,YUU,0,0,0,,{\i1}And boys.
+Dialogue: 0,0:08:46.32,0:08:48.24,Default,YUU,0,0,0,,Boys, boys everywhere.
+Dialogue: 0,0:09:00.83,0:09:01.92,Default,YUU,0,0,0,,Hey.
+Dialogue: 0,0:09:01.92,0:09:03.00,Default,SHINJI,0,0,0,,Yes?
+Dialogue: 0,0:09:02.96,0:09:04.33,Default,YUU,0,0,0,,Can I ask you something?
+Dialogue: 0,0:09:04.88,0:09:06.04,Default,SHINJI,0,0,0,,Who, me?
+Dialogue: 0,0:09:06.04,0:09:07.13,Default,YUU,0,0,0,,Who else?
+Dialogue: 0,0:09:07.13,0:09:10.47,Default,YUU,0,0,0,,I'd like to know where \Nthe robot research club works.
+Dialogue: 0,0:09:10.42,0:09:11.26,Default,SHINJI,0,0,0,,Oh.
+Dialogue: 0,0:09:11.68,0:09:12.97,Default,SHINJI,0,0,0,,Uh...
+Dialogue: 0,0:09:14.34,0:09:15.72,Default,SHINJI,0,0,0,,I'll take you there.
+Dialogue: 0,0:09:15.72,0:09:17.31,Default,YUU,0,0,0,,What? Really?
+Dialogue: 0,0:09:17.31,0:09:19.02,Default,SHINJI,0,0,0,,It's kind of hard to find.
+Dialogue: 0,0:09:21.02,0:09:23.02,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\fs39\3c&HB4B3A4&\c&H332335&\pos(1096.8,946.8)}Days: Mon - Fri after school
+Dialogue: 0,0:09:21.02,0:09:23.02,sign_generic,SIGN,0,0,0,,{\fs45\fnComic Sans MS\3c&HB2B29D&\pos(1735.2,987.6)\frz334.8\c&H3B4E32&}3F Art Room
+Dialogue: 0,0:09:21.02,0:09:23.02,sign_generic,SIGN,0,0,0,,{\b1\3c&H2D2628&\c&H957589&\pos(381.6,721.2)}Boys' Basketball Team
+Dialogue: 0,0:09:21.02,0:09:23.02,sign_generic,SIGN,0,0,0,,{\bord0\b1\c&H45357D&\fs45\bord6\3c&HA8A7AB&\pos(480,1052.4)}Newcomers welcome!!
+Dialogue: 0,0:09:21.02,0:09:23.02,sign_generic,SIGN,0,0,0,,{\pos(1365.6,711.6)\c&H2D3337&\fnGeorgia\b1\3c&HC3C9CA&}Film Club & {\fnArial\c&H6A6E9F&}Ani{\c&H8A7387&}ma{\c&HABA297&}ti{\c&H43B0AA&}on {\c&HA29A8D&}Club
+Dialogue: 0,0:09:23.02,0:09:26.65,Default,YUU,0,0,0,,Why were you staring at me earlier?
+Dialogue: 0,0:09:26.61,0:09:28.11,Default,SHINJI,0,0,0,,Well, your uniform...
+Dialogue: 0,0:09:28.11,0:09:29.48,Default,YUU,0,0,0,,Uniform?
+Dialogue: 0,0:09:29.44,0:09:33.82,Default,YUU,0,0,0,,Oh, were you trying to remember \Nwhich school has such a stupid uniform?
+Dialogue: 0,0:09:33.82,0:09:38.70,Default,SHINJI,0,0,0,,Nah. I just... really like \Nhigh school girls' uniforms.
+Dialogue: 0,0:09:40.00,0:09:42.04,Default,TECHBOY1,0,0,0,,Huh? Yo, Kudo, what's going on here?
+Dialogue: 0,0:09:42.04,0:09:44.46,Default,TECHBOY2,0,0,0,,Give us the deets tomorrow.
+Dialogue: 0,0:09:45.00,0:09:46.67,Default,TECHBOY2,0,0,0,,Kudo? With a girl?!
+Dialogue: 0,0:09:47.59,0:09:50.55,Default,YUU,0,0,0,,So, is it true that not many girls \Ngo to vocational schools?
+Dialogue: 0,0:09:50.55,0:09:51.55,Default,SHINJI,0,0,0,,Yeah.
+Dialogue: 0,0:09:51.88,0:09:54.76,Default,YUU,0,0,0,,I haven't seen a single one so far.
+Dialogue: 0,0:09:59.18,0:10:01.18,Default,YUU,0,0,0,,Say, is that...
+Dialogue: 0,0:10:02.77,0:10:04.10,Default,SHINJI,0,0,0,,You recognize her?
+Dialogue: 0,0:10:04.10,0:10:06.90,Default,SHINJI,0,0,0,,She made a name for herself \Nin last year's robotics competition.
+Dialogue: 0,0:10:07.61,0:10:09.94,Default,SHINJI,0,0,0,,She's our princess.
+Dialogue: 0,0:10:09.90,0:10:13.74,Default,SHINJI,0,0,0,,The first month after she appeared on TV \Nwas absolutely crazy.
+Dialogue: 0,0:10:13.74,0:10:16.20,Default,SHINJI,0,0,0,,Her fans showed up at school, too.
+Dialogue: 0,0:10:16.20,0:10:17.62,Default,YUU,0,0,0,,She's cute.
+Dialogue: 0,0:10:18.03,0:10:21.58,Default,SHINJI,0,0,0,,So, what brings you \Nto our robot research club?
+Dialogue: 0,0:10:21.58,0:10:23.08,Default,YUU,0,0,0,,I wanted to see her.
+Dialogue: 0,0:10:23.08,0:10:25.62,Default,SHINJI,0,0,0,,Oh, so you're a fan of hers?
+Dialogue: 0,0:10:26.08,0:10:28.29,Default,YUU,0,0,0,,Something like that, I guess.
+Dialogue: 0,0:10:28.29,0:10:31.92,Default,SHINJI,0,0,0,,I see. Things have calmed down now, \Nso she might be willing to talk to you.
+Dialogue: 0,0:10:41.56,0:10:42.47,Default,SHINJI,0,0,0,,Kurumi.
+Dialogue: 0,0:10:50.15,0:10:51.44,Default,YUU,0,0,0,,H-Hi.
+Dialogue: 0,0:10:51.44,0:10:54.28,Default,YUU,0,0,0,,You're Kurumi Taiga, right? I'm...
+Dialogue: 0,0:10:57.28,0:11:00.12,Default,SHINJI,0,0,0,,Oops. Guess it's still a no-go.
+Dialogue: 0,0:11:00.12,0:11:02.99,Default,YUU,0,0,0,,What now? After I got to see her and all...
+Dialogue: 0,0:11:05.79,0:11:06.75,Default,SHINJI,0,0,0,,Um...
+Dialogue: 0,0:11:08.88,0:11:13.51,Default,SHINJI,0,0,0,,I'll try convincing Kurumi, \Nso can you add me?
+Dialogue: 0,0:11:20.43,0:11:23.22,Default,YUU,0,0,0,,Operation failed, huh?
+Dialogue: 0,0:11:29.94,0:11:32.02,Default,YUU,0,0,0,,What am I even doing?
+Dialogue: 0,0:11:35.90,0:11:37.74,sign_generic,SIGN,0,0,0,,{\an9\3c&H78F67B&\c&H0A2606&}Thanks for today. \NWhat did Kurumi \Nsay after that?
+Dialogue: 0,0:11:35.90,0:11:39.66,sign_generic,SIGN,0,0,0,,{\3c&HFFFEFF&\c&H1A1E1A&\an7}Hey there\N\N She ran because \Nshe thought you \Nwere another \Nannoying fan\N\N
+Dialogue: 0,0:11:37.70,0:11:39.66,sign_generic,SIGN,0,0,0,,{\3c&HFFFEFF&\c&H1A1E1A&\an7}Don't worry,\N I put in a good\N word for you
+Dialogue: 0,0:11:42.03,0:11:44.91,sign_generic,SIGN,0,0,0,,{\3c&HFFFEFF&\c&H1A1E1A&\an9}She says she'd like\N you to come again\N\N
+Dialogue: 0,0:11:43.03,0:11:44.91,sign_generic,SIGN,0,0,0,,{\3c&HFFFEFF&\c&H1A1E1A&\an9}She'll show you \Nher robots this time
+Dialogue: 0,0:11:50.58,0:11:53.59,sign_generic,SIGN,0,0,0,,{\an9\3c&H78F67B&\c&H0A2606&}Thank you! \NI'll be there tomorrow!
+Dialogue: 0,0:12:00.76,0:12:02.35,Default,KURUMI,0,0,0,,So you like robots, huh?
+Dialogue: 0,0:12:02.35,0:12:04.47,Default,YUU,0,0,0,,Uh, yeah? Yeah.
+Dialogue: 0,0:12:04.43,0:12:08.81,Default,KURUMI,0,0,0,,Shin told me all about your love \Nand passion for robotics.
+Dialogue: 0,0:12:09.27,0:12:11.73,Default,YUU,0,0,0,,{\i1}What the heck did he tell her?
+Dialogue: 0,0:12:13.11,0:12:17.74,Default,YUU,0,0,0,,I've been wanting to meet you because \Nthere aren't too many girls into robots.
+Dialogue: 0,0:12:17.74,0:12:19.74,Default,YUU,0,0,0,,You're famous for being one of us.
+Dialogue: 0,0:12:21.91,0:12:25.87,Default,YUU,0,0,0,,Sorry. I know it's not fair that I know \Nabout you, but not the other way round.
+Dialogue: 0,0:12:27.66,0:12:31.21,Default,YUU,0,0,0,,I'm Yuu Azuma, a first-year \Nat Joshu East High.
+Dialogue: 0,0:12:31.21,0:12:35.00,Default,YUU,0,0,0,,I love idols, and I've been taking \Nclassic ballet lessons since I was little.
+Dialogue: 0,0:12:35.00,0:12:38.76,Default,YUU,0,0,0,,I lived in Canada until eighth grade, \Nso I'm good at English.
+Dialogue: 0,0:12:38.76,0:12:42.76,Default,YUU,0,0,0,,I'm having trouble putting together \Nthat robot I bought from Tamiya.
+Dialogue: 0,0:12:42.76,0:12:45.18,Default,KURUMI,0,0,0,,Wow. You really are good.
+Dialogue: 0,0:12:45.18,0:12:48.27,Default,KURUMI,0,0,0,,Did you just say you bought \Na robot from Tamiya?
+Dialogue: 0,0:12:48.27,0:12:48.93,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,0:12:48.93,0:12:50.35,Default,KURUMI,0,0,0,,How nice.
+Dialogue: 0,0:12:50.35,0:12:52.19,Default,KURUMI,0,0,0,,I want one, too.
+Dialogue: 0,0:12:53.73,0:12:56.27,Default,YUU,0,0,0,,Do you always test by the pool?
+Dialogue: 0,0:12:56.27,0:12:58.28,Default,KURUMI,0,0,0,,We're in the middle of a fight.
+Dialogue: 0,0:12:58.23,0:12:59.32,Default,YUU,0,0,0,,A fight?
+Dialogue: 0,0:12:59.78,0:13:04.49,Default,KURUMI,0,0,0,,Our school won the best design award \Nat last year's Nationals.
+Dialogue: 0,0:13:04.87,0:13:08.16,Default,KURUMI,0,0,0,,So everyone wants to go back-to-back \Non that award this year.
+Dialogue: 0,0:13:08.62,0:13:12.50,Default,KURUMI,0,0,0,,But I want us to try using C++ or Java.
+Dialogue: 0,0:13:12.50,0:13:15.84,Default,YUU,0,0,0,,Wow, you know C++?
+Dialogue: 0,0:13:15.84,0:13:17.88,Default,YUU,0,0,0,,At our age? Respect.
+Dialogue: 0,0:13:17.88,0:13:20.09,Default,KURUMI,0,0,0,,Yeah? That makes me happy to hear.
+Dialogue: 0,0:13:20.09,0:13:23.26,Default,KURUMI,0,0,0,,Good design isn't enough to win \Nthe grand prize at Nationals.
+Dialogue: 0,0:13:23.97,0:13:27.31,Default,KURUMI,0,0,0,,I want us to aim higher \Nand put in that extra effort.
+Dialogue: 0,0:13:27.76,0:13:32.48,Default,KURUMI,0,0,0,,But this year's contest is water-based. \NIt's a first for me, and it's not going well.
+Dialogue: 0,0:13:34.06,0:13:37.23,Default,YUU,0,0,0,,This muddy pool can't be helping.
+Dialogue: 0,0:13:37.23,0:13:39.82,Default,KURUMI,0,0,0,,Yep. Not the ideal environment.
+Dialogue: 0,0:13:42.86,0:13:46.16,Default,YUU,0,0,0,,Do you want me to try getting you \Npermission to use my school's pool?
+Dialogue: 0,0:13:46.16,0:13:48.70,Default,KURUMI,0,0,0,,You'd do that? Thank you!
+Dialogue: 0,0:13:56.17,0:13:57.63,Default,RANKO,0,0,0,,Welcome.
+Dialogue: 0,0:13:57.63,0:13:59.59,Default,RANKO,0,0,0,,I'm Ranko Katori.
+Dialogue: 0,0:13:59.59,0:14:01.26,Default,KURUMI,0,0,0,,I'm Kurumi Taiga.
+Dialogue: 0,0:14:03.59,0:14:06.72,Default,YUU,0,0,0,,{\i1}We got denied permission \Nto use the pool at my school,
+Dialogue: 0,0:14:06.72,0:14:08.93,Default,YUU,0,0,0,,{\i1}leaving us with the one \Nin Miss South's place.
+Dialogue: 0,0:14:09.60,0:14:12.98,Default,YUU,0,0,0,,{\i1}I wasn't expecting to introduce West \Nand South so early, but I'll take it.
+Dialogue: 0,0:14:13.81,0:14:17.52,Default,YUU,0,0,0,,{\i1}And so, we started meeting \Nonce a week by the pool here.
+Dialogue: 0,0:14:46.26,0:14:48.30,Default,YUU,0,0,0,,{\i1}Thank you, robot championships.
+Dialogue: 0,0:14:48.93,0:14:53.93,Default,YUU,0,0,0,,{\i1}Thanks to you, East, West, and South \Nare now stuck together like glue.
+Dialogue: 0,0:14:55.48,0:14:58.98,sign_generic,SIGN,0,0,0,,{\fs30\c&H646F72&\bord6\3c&HF3F3F5&\b1\frx0\fry18\frz355.4\move(608.133,418.302,610.395,594)}35th Annual National \NHigh School Robotics Contest
+Dialogue: 0,0:14:59.44,0:15:02.23,Default,KURUMI,0,0,0,,To Team B, who competed with me,
+Dialogue: 0,0:15:02.23,0:15:04.74,sign_generic,SIGN,0,0,0,,{\pos(919.683,898.8)\org(919.2,898.8)\fscx98.651\fscy99.515\fry-3.364\frx2.034\fax-0.016\fnTimes New Roman\fs30\xbord2.96\ybord2.98\3c&H41362E&}35th Annual National \NHigh School Robotics Contest\NRunner Up
+Dialogue: 1,0:15:02.23,0:15:06.32,Default,KURUMI,0,0,0,,and to the club members, \Nwho welcomed me back warmly
+Dialogue: 0,0:15:06.28,0:15:09.03,Default,KURUMI,0,0,0,,even after I took off and did \Nmy own thing for two months,
+Dialogue: 0,0:15:09.03,0:15:11.24,Default,KURUMI,0,0,0,,thank you so—
+Dialogue: 0,0:15:13.75,0:15:17.75,sign_generic,SIGN,0,0,0,,{\pos(343.327,147.6)\org(340.8,147.6)\fscx97.517\fscy98.175\frz14.289\fry5.46\frx-2.777\fax-0.043\b1\xbord0\ybord0\c&H0E0301&}West Techno Voc B
+Dialogue: 0,0:15:20.71,0:15:24.21,sign_generic,,0,0,0,,{\b1\fs45\an7\pos(1385.427,478.302)\c&H4F493D&\3c&HE7DBC6&}35th Annual\N National High\N School\NRobotics\NContest
+Dialogue: 0,0:15:25.09,0:15:26.22,Default,YUU,0,0,0,,Long time no see.
+Dialogue: 0,0:15:26.59,0:15:29.05,Default,SHINJI,0,0,0,,I hear things went well with Kurumi.
+Dialogue: 0,0:15:29.05,0:15:31.05,Default,YUU,0,0,0,,Yeah, thanks to you.
+Dialogue: 0,0:15:31.93,0:15:33.10,Default,YUU,0,0,0,,What are you doing?
+Dialogue: 0,0:15:33.10,0:15:35.02,Default,SHINJI,0,0,0,,I like photography.
+Dialogue: 0,0:15:35.02,0:15:38.98,Default,SHINJI,0,0,0,,I may be a member in name only, but they \Nask me to take pics at events like this.
+Dialogue: 0,0:15:40.36,0:15:42.94,Default,YUU,0,0,0,,Say, can I ask you for a favor?
+Dialogue: 0,0:15:48.49,0:15:50.45,Default,YUU,0,0,0,,Let's get right to it. Show me the goods.
+Dialogue: 0,0:15:50.45,0:15:52.28,Default,SHINJI,0,0,0,,Ah, you mean this, right?
+Dialogue: 0,0:15:54.62,0:15:56.41,Default,SHINJI,0,0,0,,Aren't the pics cute?
+Dialogue: 0,0:15:56.41,0:15:58.21,Default,YUU,0,0,0,,Perfect.
+Dialogue: 0,0:15:58.16,0:16:00.12,Default,YUU,0,0,0,,Give me all of these.
+Dialogue: 0,0:16:00.08,0:16:01.21,Default,SHINJI,0,0,0,,Why?
+Dialogue: 0,0:16:01.21,0:16:02.46,Default,YUU,0,0,0,,Because.
+Dialogue: 0,0:16:03.09,0:16:07.13,Default,SHINJI,0,0,0,,I can't do that unless \Nyou give me a reason.
+Dialogue: 0,0:16:09.01,0:16:10.59,Default,SHINJI,0,0,0,,Wait, Azuma...
+Dialogue: 0,0:16:11.39,0:16:13.14,Default,SHINJI,0,0,0,,Are you into girls?
+Dialogue: 0,0:16:13.14,0:16:14.10,Default,YUU,0,0,0,,Wha?
+Dialogue: 0,0:16:14.10,0:16:16.60,Default,SHINJI,0,0,0,,N-Not that I have a problem \Nwith that, of course.
+Dialogue: 0,0:16:16.60,0:16:18.73,Default,SHINJI,0,0,0,,I mean, Kurumi is really cute.
+Dialogue: 0,0:16:18.73,0:16:22.06,Default,YUU,0,0,0,,No, no. It's not that.
+Dialogue: 0,0:16:22.73,0:16:25.07,Default,YUU,0,0,0,,Do you promise not to laugh?
+Dialogue: 0,0:16:25.44,0:16:27.94,Default,SHINJI,0,0,0,,I won't. I promise.
+Dialogue: 0,0:16:36.16,0:16:41.92,Default,YUU,0,0,0,,I'm trying to form an idol group by gathering\None member from each part of Joshu.
+Dialogue: 0,0:16:43.00,0:16:44.34,Default,YUU,0,0,0,,What's with the look?
+Dialogue: 0,0:16:44.34,0:16:47.21,Default,SHINJI,0,0,0,,Nothing. Everything just clicked for me.
+Dialogue: 0,0:16:47.67,0:16:49.38,Default,SHINJI,0,0,0,,Is Kurumi your West member?
+Dialogue: 0,0:16:49.38,0:16:54.05,Default,YUU,0,0,0,,Yep. Honestly, I want to \Nmake use of her popularity.
+Dialogue: 0,0:16:54.05,0:16:55.81,Default,YUU,0,0,0,,That's why I want her photos.
+Dialogue: 0,0:16:56.35,0:17:01.06,Default,YUU,0,0,0,,With a miracle, one photo \Nis all it takes to become an idol.
+Dialogue: 0,0:17:01.06,0:17:05.90,Default,SHINJI,0,0,0,,Huh... I don't know if Kurumi \Nhas any interest in being any idol.
+Dialogue: 0,0:17:05.90,0:17:11.36,Default,YUU,0,0,0,,Every time I see a beautiful girl, \NI always wish they'd try to be idols.
+Dialogue: 0,0:17:11.91,0:17:14.95,Default,YUU,0,0,0,,Kurumi and Miss South are both super pretty.
+Dialogue: 0,0:17:14.91,0:17:19.12,Default,YUU,0,0,0,,But they'll never be idols \Nif they don't try to be one.
+Dialogue: 0,0:17:19.12,0:17:21.50,Default,YUU,0,0,0,,And I think that's a crying shame.
+Dialogue: 0,0:17:21.92,0:17:24.25,Default,YUU,0,0,0,,I want to make them all idols.
+Dialogue: 0,0:17:24.58,0:17:26.67,Default,YUU,0,0,0,,And I'll create that opportunity for them.
+Dialogue: 0,0:17:29.55,0:17:32.93,Default,YUU,0,0,0,,Idols shine incredibly bright, you know.
+Dialogue: 0,0:17:33.34,0:17:34.64,Default,YUU,0,0,0,,Like stars in the night sky.
+Dialogue: 0,0:17:35.18,0:17:38.35,Default,YUU,0,0,0,,I'd like to shine like that one day too.
+Dialogue: 0,0:17:39.22,0:17:41.06,Default,SHINJI,0,0,0,,So that's your dream.
+Dialogue: 0,0:17:41.68,0:17:43.06,Default,YUU,0,0,0,,It's not.
+Dialogue: 0,0:17:43.35,0:17:46.86,Default,YUU,0,0,0,,I'm going to make it real so it \Ndoesn't end up being just a dream.
+Dialogue: 0,0:17:53.32,0:17:54.45,Default,SHINJI,0,0,0,,Take a look.
+Dialogue: 0,0:17:54.41,0:17:55.53,Default,YUU,0,0,0,,What is it?
+Dialogue: 0,0:17:55.53,0:17:57.24,Default,SHINJI,0,0,0,,A photo from when I went to Lake Tekapo.
+Dialogue: 0,0:17:57.24,0:17:59.66,Default,YUU,0,0,0,,Wait, you took this yourself?
+Dialogue: 0,0:17:59.66,0:18:01.87,Default,SHINJI,0,0,0,,Yeah. When I was in middle school.
+Dialogue: 0,0:18:01.87,0:18:04.08,Default,YUU,0,0,0,,That is beautiful.
+Dialogue: 0,0:18:04.08,0:18:06.29,Default,SHINJI,0,0,0,,I've always been fascinated with the stars.
+Dialogue: 0,0:18:06.29,0:18:09.55,Default,SHINJI,0,0,0,,But it's really hard to capture \Ntheir beauty with a camera.
+Dialogue: 0,0:18:09.55,0:18:12.47,Default,SHINJI,0,0,0,,And the more I practiced, \Nthe more it hooked me.
+Dialogue: 0,0:18:13.30,0:18:15.47,Default,YUU,0,0,0,,I love this photograph.
+Dialogue: 0,0:18:15.47,0:18:16.59,Default,SHINJI,0,0,0,,Thanks.
+Dialogue: 0,0:18:18.35,0:18:21.77,Default,SHINJI,0,0,0,,If you ever need any \Nphotos taken, let me help.
+Dialogue: 0,0:18:22.27,0:18:23.85,Default,YUU,0,0,0,,Hmm...
+Dialogue: 0,0:18:24.31,0:18:26.27,Default,SHINJI,0,0,0,,You're a funny girl, Azuma.
+Dialogue: 0,0:18:26.27,0:18:28.11,Default,YUU,0,0,0,,Can't say I'm too happy to hear it.
+Dialogue: 0,0:18:31.82,0:18:34.28,Default,YUU,0,0,0,,Now, all that remains is North...
+Dialogue: 0,0:18:42.70,0:18:44.41,Default,KURUMI,0,0,0,,Hey, guys!
+Dialogue: 0,0:18:46.50,0:18:47.50,Default,YUU,0,0,0,,A computer?
+Dialogue: 0,0:18:47.50,0:18:52.09,Default,RANKO,0,0,0,,Yes. Watching Kurumi made me \Nwant to try using one myself.
+Dialogue: 0,0:18:52.09,0:18:54.63,Default,KURUMI,0,0,0,,I recommend this one here!
+Dialogue: 0,0:18:55.01,0:18:56.76,sign_generic,SIGN,0,0,0,,{\3c&H5447C9&\c&H7BE6F6&\b1\fs45\pos(674.4,428.4)\frz10.81}Tax Incl.
+Dialogue: 0,0:18:55.01,0:18:56.76,sign_generic,SIGN,0,0,0,,{\3c&H3734BB&\b1\fs45\frz11.71\pos(660,658.8)}Exclusive Price
+Dialogue: 0,0:18:55.01,0:18:56.76,sign_generic,SIGN,0,0,0,,{\fs45\b1\c&H65E1F3&\3c&H352C2E&\frz11.51\pos(1041.6,577.2)}Customer Appreciation
+Dialogue: 0,0:18:55.01,0:18:56.76,sign_generic,SIGN,0,0,0,,{\3c&HDA5A38&\fs39\frz21.37\pos(1423.2,644.4)}cash back
+Dialogue: 0,0:18:55.30,0:18:56.76,Default,YUU,0,0,0,,Cash money...
+Dialogue: 0,0:18:56.76,0:18:59.26,Default,RANKO,0,0,0,,Money is no concern.
+Dialogue: 0,0:18:59.26,0:19:01.97,Default,RANKO,0,0,0,,My parents send me whatever I ask for.
+Dialogue: 0,0:19:02.93,0:19:04.98,Default,KURUMI,0,0,0,,I wanna check out a bookstore.
+Dialogue: 0,0:19:04.98,0:19:06.81,Default,YUU,0,0,0,,Okay, follow me.
+Dialogue: 0,0:19:08.19,0:19:09.48,sign_generic,SIGNRTOL,0,0,0,,{\pos(1594.762,577.2)\org(1598.4,577.2)\fscx98.019\fscy91.291\frz31.485\fry-1.335\frx10.072\fax0.082\fnTimes New Roman\fs45\xbord5.88\ybord5.48\c&H2FC2F9&\3c&HFCF6FC&}Up Your\N Self-Esteem
+Dialogue: 0,0:19:08.19,0:19:09.61,sign_generic,SIGNRTOL,0,0,0,,{\pos(855.375,531.6)\org(859.2,531.6)\fscx98.477\fscy87.236\frz30.071\fry-2.682\frx11.866\fax0.086\fnTimes New Roman\fs45\b1\xbord2.95\ybord2.62\c&H56F3F3&}9 Ways to Succeed
+Dialogue: 0,0:19:08.19,0:19:11.07,sign_generic,SIGNRTOL,0,0,0,,{\c&HFF9A55&\fnTimes New Roman\b1\bord0\fs45\pos(276,538.8)\frz24.3}Become a Well-Liked Person
+Dialogue: 0,0:19:10.11,0:19:11.07,sign_generic,SIGNRTOL,0,0,0,,{\pos(838.575,488.4)\org(842.4,488.4)\fscx98.477\fscy87.236\frz30.071\fry-2.682\frx11.866\fax0.086\fnTimes New Roman\fs45\b1\xbord2.95\ybord2.62\c&H56F3F3&\fade(150,1)}9 Ways to Succeed
+Dialogue: 0,0:19:11.98,0:19:13.19,Default,KURUMI,0,0,0,,Hey, Azuma!
+Dialogue: 0,0:19:13.19,0:19:14.61,Default,YUU,0,0,0,,Yeah?
+Dialogue: 0,0:19:14.57,0:19:17.57,Default,KURUMI,0,0,0,,Check her out. She's really pretty.
+Dialogue: 0,0:19:17.57,0:19:18.74,Default,YUU,0,0,0,,That's rare.
+Dialogue: 0,0:19:18.74,0:19:21.24,Default,YUU,0,0,0,,You don't often take \Nan interest in other girls.
+Dialogue: 0,0:19:22.16,0:19:24.25,Default,YUU,0,0,0,,Yeah, she's pretty,
+Dialogue: 0,0:19:24.54,0:19:26.33,Default,YUU,0,0,0,,but she feels like a player.
+Dialogue: 0,0:19:29.29,0:19:30.59,Default,MIKA,0,0,0,,Azuma?
+Dialogue: 0,0:19:30.59,0:19:31.46,Default,YUU,0,0,0,,Huh?
+Dialogue: 0,0:19:32.96,0:19:35.42,Default,MIKA,0,0,0,,You really are Azuma, aren't you?
+Dialogue: 0,0:19:35.38,0:19:37.01,Default,YUU,0,0,0,,U-Uh...
+Dialogue: 0,0:19:37.01,0:19:39.22,Default,MIKA,0,0,0,,Do you remember me?
+Dialogue: 0,0:19:39.22,0:19:42.97,Default,MIKA,0,0,0,,Mika Kamei. We were classmates in elementary.
+Dialogue: 0,0:19:42.97,0:19:45.02,Default,YUU,0,0,0,,Wait, Kamei?
+Dialogue: 0,0:19:45.02,0:19:46.64,Default,MIKA,0,0,0,,It's been so long!
+Dialogue: 0,0:19:46.98,0:19:49.35,Default,YUU,0,0,0,,You look a lot different now.
+Dialogue: 0,0:19:49.35,0:19:52.48,Default,MIKA,0,0,0,,I know. Sorry about the nasty surprise.
+Dialogue: 0,0:19:53.15,0:19:54.28,Default,YUU,0,0,0,,Don't be.
+Dialogue: 0,0:19:57.40,0:19:59.74,Default,YUUMUM,0,0,0,,Yuu! Dinner!
+Dialogue: 0,0:19:59.74,0:20:01.57,Default,YUU,0,0,0,,Gimme a minute!
+Dialogue: 0,0:20:04.08,0:20:06.08,Default,YUU,0,0,0,,Yeah, her face looks completely different.
+Dialogue: 0,0:20:06.08,0:20:08.46,sign_generic,SIGN,0,0,0,,{\c&H04080D&\bord0\b1\move(969,524.4,969,570)\frx24\fry4}Mika Kamei
+Dialogue: 0,0:20:06.70,0:20:08.08,Default,YUU,0,0,0,,She's a lot prettier now.
+Dialogue: 0,0:20:14.09,0:20:16.67,sign_generic,SIGN,0,0,0,,{\an7\pos(34.8,747.6)\org(34.8,747.6)\fscx99.751\fscy93.739\frz15.729\fry-0.667\frx7.674\fax0.025\fnComic Sans MS\fs45\xbord0\ybord0\c&H594D46&}Mika Kamei\N- Same elementary school\N- Rumors that she tested for a\N different middle school\N- Plastic surgery? <- Fine by me!\NJoshu North High
+Dialogue: 0,0:20:14.96,0:20:16.30,Default,YUU,0,0,0,,North High...
+Dialogue: 0,0:20:17.01,0:20:18.17,Default,YUU,0,0,0,,Hey, North!
+Dialogue: 0,0:20:18.17,0:20:22.51,Default,YUU,0,0,0,,Hm. Hmm...
+Dialogue: 0,0:20:25.81,0:20:26.97,sign_generic,SIGN,0,0,0,,{\pos(924,308.4)\fs45\bord0}Tuesday, July 14
+Dialogue: 0,0:20:25.81,0:20:26.97,sign_generic,SIGN,0,0,0,,{\fs36\an7\pos(759.6,447.6)\3c&HF0DDFB&\c&H574E58&}Kurumi: Now\N Azuma, are you free tomorrow?
+Dialogue: 0,0:20:27.02,0:20:28.94,sign_generic,SIGN,0,0,0,,{\fs36\an7\3c&HF0DDFB&\c&H574E58&\fade(150,1)\pos(771.6,447.6)}Kurumi:	Now\N I met Kamei again after that
+Dialogue: 0,0:20:27.14,0:20:28.94,sign_generic,SIGN,0,0,0,,{\fs36\an7\3c&HF0DDFB&\c&H574E58&\pos(771.6,615.6)\fade(150,1)}Kurumi: Now\N Azuma, are you free tomorrow?
+Dialogue: 0,0:20:30.44,0:20:32.94,sign_generic,SIGN,0,0,0,,{\an7\3c&HF0DDFB&\c&H574E58&\pos(620.4,282)}Kurumi:	Now\N And we're meeting up for coffee tomorrow
+Dialogue: 0,0:20:37.11,0:20:39.53,Default,KURUMI,0,0,0,,You sure love your sweets.
+Dialogue: 0,0:20:39.49,0:20:41.32,Default,YUU,0,0,0,,Like you're one to talk.
+Dialogue: 0,0:20:42.07,0:20:43.53,Default,YUU,0,0,0,,Something wrong?
+Dialogue: 0,0:20:43.83,0:20:46.45,Default,MIKA,0,0,0,,No, just envious at how close you two are.
+Dialogue: 0,0:20:46.41,0:20:48.83,Default,KURUMI,0,0,0,,We've been hanging out all the time lately.
+Dialogue: 0,0:20:48.83,0:20:50.62,Default,KURUMI,0,0,0,,Not the best first impressions, though.
+Dialogue: 0,0:20:50.62,0:20:54.75,Default,MIKA,0,0,0,,Say, might you two be \Ninterested in volunteer work?
+Dialogue: 0,0:21:02.51,0:21:05.51,Default,SHINJI,0,0,0,,So, you've got all four NEWS members now?
+Dialogue: 0,0:21:05.51,0:21:08.39,sign_generic,SIGN,0,0,0,,{\pos(1114.643,438)\org(1116,438)\fscx99.513\fscy93.564\fry2.007\frx7.707\fax0.035\fs39\b1\xbord0\ybord0\c&H61605D&}Niko Kids Blog
+Dialogue: 0,0:21:05.51,0:21:08.39,sign_generic,SIGN,0,0,0,,{\pos(1042.643,716.4)\org(1044,716.4)\fscx99.513\fscy93.564\fry2.007\frx7.707\fax0.035\fs39\b1\xbord0\ybord0\c&H61605D&}Notice of Mountain Climbing
+Dialogue: 0,0:21:05.51,0:21:08.39,sign_generic,SIGN,0,0,0,,{\pos(975.443,915.6)\org(976.8,915.6)\fscx99.513\fscy93.564\frz0\fry2.007\frx7.707\fax0.035\fs39\b1\xbord0\ybord0\c&H61605D&}Activity Report: Regular Recital
+Dialogue: 0,0:21:05.51,0:21:08.39,sign_generic,SIGN,0,0,0,,{\pos(977.843,1064.4)\org(979.2,1064.4)\fscx99.513\fscy93.564\fry2.007\frx7.707\fax0.035\fs39\b1\xbord0\ybord0\c&H61605D&}Notice of Member Recruitment
+Dialogue: 1,0:21:06.06,0:21:08.39,Default,YUU,0,0,0,,Yep. She's the final piece.
+Dialogue: 0,0:21:08.39,0:21:09.81,Default,SHINJI,0,0,0,,Huh.
+Dialogue: 0,0:21:09.81,0:21:11.39,Default,SHINJI,0,0,0,,Niko Kids?
+Dialogue: 0,0:21:11.39,0:21:12.27,Default,YUU,0,0,0,,Yep.
+Dialogue: 0,0:21:12.27,0:21:15.52,Default,YUU,0,0,0,,I'm planning to get us all on this blog now.
+Dialogue: 0,0:21:16.02,0:21:21.03,Default,YUU,0,0,0,,They're going mountain climbing next month. \NIt'll be NEWS's first event together.
+Dialogue: 0,0:21:21.03,0:21:22.91,Default,SHINJI,0,0,0,,Time for me to shine?
+Dialogue: 0,0:21:22.91,0:21:25.53,Default,YUU,0,0,0,,Nah, they have a photographer.
+Dialogue: 0,0:21:25.49,0:21:29.29,Default,SHINJI,0,0,0,,What? I'm sure I could do \Na better job taking cute pics.
+Dialogue: 0,0:21:30.16,0:21:34.13,Default,SHINJI,0,0,0,,By the way, Kurumi's pic \Nracked up 2,000 likes.
+Dialogue: 0,0:21:34.13,0:21:35.96,Default,YUU,0,0,0,,What, that's it?
+Dialogue: 0,0:21:35.96,0:21:38.05,Default,SHINJI,0,0,0,,You're not happy with that?
+Dialogue: 0,0:21:38.00,0:21:42.34,Default,YUU,0,0,0,,I mean, I know not everything's \Ngoing to go perfectly.
+Dialogue: 0,0:21:42.97,0:21:45.72,Default,YUU,0,0,0,,We don't need "cute pics" this time.
+Dialogue: 0,0:21:45.72,0:21:48.85,Default,YUU,0,0,0,,All we need is to show that \Nwe're doing volunteer work.
+Dialogue: 0,0:21:49.27,0:21:52.56,Default,YUU,0,0,0,,It'll give us a positive image. \NMake us look like decent folk.
+Dialogue: 0,0:21:52.56,0:21:53.73,Default,SHINJI,0,0,0,,Phrasing.
+Dialogue: 0,0:21:55.10,0:21:58.23,Default,YUU,0,0,0,,The moment we become idols, \Npeople will start digging into our past.
+Dialogue: 0,0:21:58.77,0:22:00.19,Default,YUU,0,0,0,,Now, a question:
+Dialogue: 0,0:22:00.19,0:22:03.32,Default,YUU,0,0,0,,In one scenario, they find pics \Nof us hanging out with boys.
+Dialogue: 0,0:22:03.32,0:22:06.78,Default,YUU,0,0,0,,In the other, they find pics of us \Ndoing selfless volunteer work.
+Dialogue: 0,0:22:06.78,0:22:09.41,Default,YUU,0,0,0,,Which do you think is better \Nfrom a PR standpoint?
+Dialogue: 0,0:22:09.70,0:22:12.29,Default,SHINJI,0,0,0,,You're assuming you'll become idols \Nand thinking that far ahead?
+Dialogue: 0,0:22:12.58,0:22:15.29,Default,YUU,0,0,0,,Yeah. I'm nothing if not confident.
+Dialogue: 0,0:22:15.29,0:22:16.88,Default,SHINJI,0,0,0,,I like it.
+Dialogue: 0,0:22:25.30,0:22:27.22,Default,SHINJI,0,0,0,,I've been wanting to ask you...
+Dialogue: 0,0:22:27.22,0:22:28.05,Default,YUU,0,0,0,,Yeah?
+Dialogue: 0,0:22:28.43,0:22:31.43,Default,SHINJI,0,0,0,,Why are you so fixated on becoming an idol?
+Dialogue: 0,0:22:36.27,0:22:42.03,Default,YUU,0,0,0,,When I first saw an idol perform, \NI realized that people could actually shine.
+Dialogue: 0,0:22:42.94,0:22:46.99,Default,YUU,0,0,0,,And once I did, I tried all kinds \Nof things to see if I could shine.
+Dialogue: 0,0:22:46.99,0:22:49.28,Default,YUU,0,0,0,,I lied to people, kept secrets from them.
+Dialogue: 0,0:22:50.33,0:22:54.16,Default,YUU,0,0,0,,But I'm nothing special. \NThere are tons more people just like me.
+Dialogue: 0,0:22:54.16,0:22:58.13,Default,YUU,0,0,0,,They've all got unspoken \Ndreams and aspirations,
+Dialogue: 0,0:22:58.13,0:23:01.80,Default,YUU,0,0,0,,and they spend their days planning \Nand working towards them.
+Dialogue: 0,0:23:02.34,0:23:06.22,Default,YUU,0,0,0,,Like those people who say they didn't study \Nand still get a perfect score.
+Dialogue: 0,0:23:06.22,0:23:09.80,Default,SHINJI,0,0,0,,Ironic how they tend to have \Nbags under their eyes that day.
+Dialogue: 0,0:23:09.80,0:23:12.81,Default,YUU,0,0,0,,But I think they're super cool.
+Dialogue: 0,0:23:16.60,0:23:20.31,Default,SHINJI,0,0,0,,Why are shiny things so damn attractive?
+Dialogue: 0,0:23:20.82,0:23:23.11,Default,YUU,0,0,0,,That's my stargazing Shinji.
+Dialogue: 0,0:23:23.11,0:23:24.78,Default,YUU,0,0,0,,You get it.
+Dialogue: 0,0:23:28.16,0:23:29.62,Default,SHINJI,0,0,0,,I'm rooting for you.
+Dialogue: 0,0:23:39.75,0:23:42.38,sign_generic,SIGN,0,0,0,,{\alpha&H33&\an7\bord0\blur0.6\p1\3c&HF8FCF9&\fscx225\fscy200\c&HFFFFFF&}m 0 0 l 540 0 540 270 0 270
+Dialogue: 1,0:23:39.75,0:23:42.38,sign_generic,SIGN,0,0,0,,{\an7\fs45\pos(42,34.8)\fnComic Sans MS\fs57\c&H707072&\3c&HFFFFFF&}- Niko Kids, wheelchair mountain climbing\N- All four of us team up and climb a mountain\N- We'll struggle together and draw closer as a group!\NUnity!\N*Alibis and Teamwork!\N- Us four will become closer through this activity\N(Sweat through a mountain climb and then eat at the summit!)\N->And this is all volunteer work, too\NKilling two birds with one stone
+Dialogue: 0,0:23:48.18,0:23:48.97,Default,YUU,0,0,0,,Okay.
+Dialogue: 0,0:23:48.97,0:23:51.35,Default,KURUMI,0,0,0,,Someone's motivated.
+Dialogue: 0,0:23:52.89,0:23:53.81,Default,YUU,0,0,0,,Morning.
+Dialogue: 0,0:23:54.31,0:23:56.85,Default,YUU,0,0,0,,Sorry for dragging you into this.
+Dialogue: 0,0:23:56.85,0:23:58.56,Default,KURUMI,0,0,0,,You should be.
+Dialogue: 0,0:23:58.56,0:24:00.73,Default,KURUMI,0,0,0,,You're in trouble if this isn't fun.
+Dialogue: 0,0:24:00.73,0:24:02.57,Default,RANKO,0,0,0,,Sorry to keep you waiting.
+Dialogue: 0,0:24:04.23,0:24:05.74,Default,KURUMI,0,0,0,,What's with the getup?
+Dialogue: 0,0:24:08.24,0:24:11.49,Default,RANKO,0,0,0,,I'm a mountain-climbing girl. \NI got the whole set.
+Dialogue: 0,0:24:11.49,0:24:13.37,Default,KURUMI,0,0,0,,It doesn't go with your drills.
+Dialogue: 0,0:24:13.37,0:24:16.50,Default,RANKO,0,0,0,,That contrast is what makes it good.
+Dialogue: 0,0:24:17.20,0:24:17.91,Default,YUU,0,0,0,,Huh?
+Dialogue: 0,0:24:17.91,0:24:19.92,Default,YUU,0,0,0,,We're in different groups?
+Dialogue: 0,0:24:19.92,0:24:20.67,Default,MIKA,0,0,0,,Yeah.
+Dialogue: 0,0:24:20.67,0:24:22.88,Default,MIKA,0,0,0,,But you and I are in the same group.
+Dialogue: 0,0:24:22.88,0:24:25.46,Default,YUU,0,0,0,,But why aren't all four of us together?
+Dialogue: 0,0:24:25.46,0:24:26.55,Default,MIKA,0,0,0,,Huh?
+Dialogue: 0,0:24:29.26,0:24:31.51,Default,MIKA,0,0,0,,Oh, Miss Baba. Um...
+Dialogue: 0,0:24:31.97,0:24:36.10,Default,BABA,0,0,0,,Oh, hey, you two. Thanks for coming.
+Dialogue: 0,0:24:36.10,0:24:37.56,Default,MIKA,0,0,0,,About the groups...
+Dialogue: 0,0:24:39.56,0:24:44.02,Default,BABA,0,0,0,,Sorry, we can't change the groupings.
+Dialogue: 0,0:24:44.02,0:24:45.61,Default,YUU,0,0,0,,Why not?
+Dialogue: 0,0:24:46.28,0:24:50.24,Default,BABA,0,0,0,,We've planned it out so each kid in a \Nwheelchair has five people helping them.
+Dialogue: 0,0:24:50.24,0:24:52.28,Default,BABA,0,0,0,,And they'll all work together to climb.
+Dialogue: 0,0:24:52.74,0:24:56.04,Default,BABA,0,0,0,,Having four of the five be \Nyoung girls might be a problem.
+Dialogue: 0,0:24:56.04,0:24:58.20,Default,BABA,0,0,0,,It'd be a big mess if something went wrong.
+Dialogue: 0,0:24:58.75,0:25:01.79,Default,YUU,0,0,0,,But I thought we could all climb together...
+Dialogue: 0,0:25:01.79,0:25:06.25,Default,BABA,0,0,0,,It'll be okay! Everyone here is really nice.
+Dialogue: 0,0:25:06.25,0:25:07.67,Default,BABA,0,0,0,,Don't worry, okay?
+Dialogue: 0,0:25:08.59,0:25:10.55,Default,BABA,0,0,0,,Well, be seeing you.
+Dialogue: 0,0:25:11.76,0:25:13.89,Default,YUU,0,0,0,,There's no point to this if we're separated.
+Dialogue: 0,0:25:37.87,0:25:39.95,Default,KURUMIRANKO,0,0,0,,One, two!
+Dialogue: 0,0:25:46.42,0:25:48.67,Default,BABA,0,0,0,,Here. Great job.
+Dialogue: 0,0:25:49.59,0:25:50.51,Default,KURUMI,0,0,0,,There she is!
+Dialogue: 0,0:25:50.51,0:25:52.17,Default,KURUMI,0,0,0,,The traitor!
+Dialogue: 0,0:26:01.68,0:26:02.89,Default,MIKA,0,0,0,,Are you tired?
+Dialogue: 0,0:26:02.89,0:26:03.98,Default,YUU,0,0,0,,Nah.
+Dialogue: 0,0:26:04.35,0:26:05.52,Default,MIKA,0,0,0,,What did you think?
+Dialogue: 0,0:26:05.90,0:26:09.48,Default,YUU,0,0,0,,Well, it's my first time, \Nso I'm not really sure.
+Dialogue: 0,0:26:10.15,0:26:11.99,Default,MIKA,0,0,0,,Did you have fun?
+Dialogue: 0,0:26:12.53,0:26:14.28,Default,YUU,0,0,0,,Hmm...
+Dialogue: 0,0:26:14.86,0:26:16.41,Default,MIKA,0,0,0,,Oh.
+Dialogue: 0,0:26:18.49,0:26:22.00,Default,MIKA,0,0,0,,Sorry you had to team up with me.
+Dialogue: 0,0:26:22.00,0:26:23.91,Default,YUU,0,0,0,,Nah, that wasn't the problem.
+Dialogue: 0,0:27:05.83,0:27:08.50,Default,YUU,0,0,0,,Must suck to drown.
+Dialogue: 0,0:27:10.13,0:27:12.30,Default,KURUMI,0,0,0,,Wow, what a savage.
+Dialogue: 0,0:27:13.26,0:27:15.34,Default,YUU,0,0,0,,I-It's not what you think! An ant...
+Dialogue: 0,0:27:15.34,0:27:17.55,Default,KURUMI,0,0,0,,I'm starving.
+Dialogue: 0,0:27:17.51,0:27:20.47,Default,RANKO,0,0,0,,I'm not surprised, given \Nhow much of a fuss you made.
+Dialogue: 0,0:27:20.47,0:27:22.68,Default,KURUMI,0,0,0,,Oh, shut up about that.
+Dialogue: 0,0:27:23.93,0:27:25.64,Default,RANKOKURUMI,0,0,0,,Let's eat.
+Dialogue: 0,0:27:25.98,0:27:28.60,Default,KURUMI,0,0,0,,Ah, the miso soup is so good!
+Dialogue: 0,0:27:28.60,0:27:31.90,Default,RANKO,0,0,0,,It's a good thing I brought \Na big picnic blanket.
+Dialogue: 0,0:27:31.90,0:27:33.82,Default,KURUMI,0,0,0,,You're the best!
+Dialogue: 0,0:27:35.19,0:27:37.82,Default,KURUMI,0,0,0,,What's with the sour look?
+Dialogue: 0,0:27:37.82,0:27:41.95,Default,YUU,0,0,0,,Well, I mean... I thought \Nyou two would be mad at me.
+Dialogue: 0,0:27:41.91,0:27:43.49,Default,KURUMI,0,0,0,,I'm not mad.
+Dialogue: 0,0:27:43.49,0:27:44.58,Default,YUU,0,0,0,,Really?
+Dialogue: 0,0:27:44.58,0:27:49.17,Default,KURUMI,0,0,0,,Honestly? I couldn't believe it \Nwhen you split.
+Dialogue: 0,0:27:49.17,0:27:52.96,Default,RANKO,0,0,0,,She started saying she \Nwanted to leave. It was hell.
+Dialogue: 0,0:27:52.92,0:27:56.42,Default,KURUMI,0,0,0,,I mean, Azuma was the one \Nwho basically forced me into this.
+Dialogue: 0,0:27:57.42,0:28:00.89,Default,KURUMI,0,0,0,,And being left with Miss South \Nonly made me worry even more.
+Dialogue: 0,0:28:00.89,0:28:04.14,Default,RANKO,0,0,0,,Who do you think took care \Nof you all the way here?
+Dialogue: 0,0:28:04.14,0:28:05.22,Default,KURUMI,0,0,0,,Sorry about that.
+Dialogue: 0,0:28:07.10,0:28:09.10,Default,KURUMI,0,0,0,,Hey, you finally smiled.
+Dialogue: 0,0:28:09.10,0:28:10.35,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,0:28:10.98,0:28:11.98,Default,YUU,0,0,0,,Oh, right.
+Dialogue: 0,0:28:12.36,0:28:17.07,Default,YUU,0,0,0,,It's your first time meeting, right? \NThis is Mika Kamei from Joshu North High.
+Dialogue: 0,0:28:17.07,0:28:20.66,Default,RANKO,0,0,0,,We spoke earlier when \Nshe invited us to eat here.
+Dialogue: 0,0:28:20.66,0:28:22.58,Default,YUU,0,0,0,,Wait, you did what?
+Dialogue: 0,0:28:23.12,0:28:27.08,Default,MIKA,0,0,0,,I thought you'd be happier \Nif we were all together.
+Dialogue: 0,0:28:29.46,0:28:34.55,Default,RANKO,0,0,0,,Kamei, I am Ranko Katori. \NIt's a pleasure to meet you.
+Dialogue: 0,0:28:34.55,0:28:37.92,Default,MIKA,0,0,0,,Huh? Then why do they call you Miss South?
+Dialogue: 0,0:28:37.92,0:28:42.89,Default,RANKO,0,0,0,,They call me that because I go to \NSaint Teneritas Southern Girls' Academy.
+Dialogue: 0,0:28:43.72,0:28:44.76,Default,MIKA,0,0,0,,Then...
+Dialogue: 0,0:28:45.26,0:28:48.64,Default,MIKA,0,0,0,,I go to North High, so you can \Njust call me North or something.
+Dialogue: 0,0:28:48.64,0:28:51.77,Default,KURUMI,0,0,0,,What? Am I gonna be West, then?
+Dialogue: 0,0:28:52.65,0:28:53.77,Default,RANKO,0,0,0,,My!
+Dialogue: 0,0:28:53.77,0:28:56.65,Default,RANKO,0,0,0,,We are NEWS, the four cardinal directions!
+Dialogue: 0,0:28:56.65,0:28:57.78,Default,KURUMI,0,0,0,,Wow!
+Dialogue: 0,0:28:57.78,0:28:59.36,Default,MIKA,0,0,0,,What a coincidence!
+Dialogue: 0,0:28:59.36,0:29:02.78,Default,KURUMI,0,0,0,,All right. West it is for me.
+Dialogue: 0,0:29:07.41,0:29:10.00,Default,KURUMI,0,0,0,,Wow, you're amazing, Sacchan!
+Dialogue: 0,0:29:10.00,0:29:10.71,Default,SACHI,0,0,0,,And then...
+Dialogue: 0,0:29:10.71,0:29:11.71,Default,SACHIMUM,0,0,0,,Sachi.
+Dialogue: 0,0:29:11.71,0:29:13.04,Default,SACHI,0,0,0,,Oh, Mommy.
+Dialogue: 0,0:29:13.04,0:29:17.13,Default,SACHIMUM,0,0,0,,I'm happy for you, Sachi. Look at you, \Nsurrounded by all these pretty ladies.
+Dialogue: 0,0:29:17.09,0:29:18.01,Default,SACHI,0,0,0,,Yeah!
+Dialogue: 0,0:29:18.01,0:29:20.42,Default,MIKA,0,0,0,,It's been a while, ma'am.
+Dialogue: 0,0:29:20.42,0:29:22.43,Default,SACHIMUM,0,0,0,,You were in a different group this year?
+Dialogue: 0,0:29:22.43,0:29:23.18,Default,MIKA,0,0,0,,I was.
+Dialogue: 0,0:29:23.18,0:29:24.93,Default,SACHIMUM,0,0,0,,But I'm glad to see you again.
+Dialogue: 0,0:29:24.93,0:29:28.06,Default,KURUMI,0,0,0,,Oh, so Mika and Sacchan's family \Nalready knew each other?
+Dialogue: 0,0:29:28.06,0:29:29.02,Default,SACHI,0,0,0,,Yeah!
+Dialogue: 0,0:29:29.02,0:29:30.68,Default,YUU,0,0,0,,We should get going.
+Dialogue: 0,0:29:30.68,0:29:31.85,Default,KURUMI,0,0,0,,Okay.
+Dialogue: 0,0:29:31.85,0:29:33.35,Default,MIKA,0,0,0,,See you, Sacchan.
+Dialogue: 0,0:29:33.31,0:29:34.73,Default,SACHI,0,0,0,,Bye-bye!
+Dialogue: 0,0:29:34.73,0:29:36.40,Default,RANKO,0,0,0,,A good day to you.
+Dialogue: 0,0:29:39.65,0:29:42.70,Default,RANKO,0,0,0,,Time flies when you're having fun.
+Dialogue: 0,0:29:42.70,0:29:43.66,Default,KURUMI,0,0,0,,Right?
+Dialogue: 0,0:29:43.66,0:29:46.33,Default,RANKO,0,0,0,,I feel like I've done some good today.
+Dialogue: 0,0:29:46.33,0:29:47.79,Default,KURUMI,0,0,0,,Same here.
+Dialogue: 0,0:29:47.79,0:29:49.54,Default,MIKA,0,0,0,,I hope we can do this again.
+Dialogue: 0,0:29:49.54,0:29:50.62,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,0:29:54.50,0:29:59.67,Default,YUU,0,0,0,,{\i1}NEWS didn't spend too much time together \Ntoday, but the results were good.
+Dialogue: 0,0:29:55.79,0:29:56.96,sign_generic,SIGN,0,0,0,,{\pos(991.279,282)\org(991.2,282)\fscx99.959\fscy99.932\frz7.209\fry0.667\frx-0.667\fax-0.001\fs75\b1\xbord0\ybord0\c&H46B9E2&}Unity!
+Dialogue: 0,0:29:57.17,0:29:59.67,sign_generic,SIGN,0,0,0,,{\pos(991.279,282)\org(991.2,282)\fscx99.959\fscy99.932\frz7.209\fry0.667\frx-0.667\fax-0.001\fs75\b1\xbord0\ybord0\c&H46B9E2&}Unity!
+Dialogue: 0,0:29:59.67,0:30:02.55,Default,YUU,0,0,0,,{\i1}I almost want to mark \Ntoday's date on my calendar.
+Dialogue: 0,0:30:02.93,0:30:06.43,sign_generic,SIGN,0,0,0,,{\b1\c&H6DCBE6&\fs45\3c&HEBEBEA&\move(552,402,410.4,423.6)}Unity!
+Dialogue: 0,0:30:02.93,0:30:06.43,sign_generic,SIGN,0,0,0,,{\b1\c&H6DCBE6&\fs39\3c&HEBEBEA&\frz2.399\move(1320,260.4,1166.4,284.4)}Experience a Concert!
+Dialogue: 0,0:30:02.93,0:30:06.43,sign_generic,SIGN,0,0,0,,{\b1\c&H140608&\3c&HF0F0F0&\frz355.3\move(1624.8,918,1480.8,946.8)}Kidomo Dragons \NLive at the Outreach Festival
+Dialogue: 0,0:30:09.43,0:30:12.77,sign_generic,SIGN,0,0,0,,{\b1\bord0\shad3\pos(712.8,255.6)\c&H88A0FF&\4c&H35333A&\3c&H35333A&\bord3}Voc Outreach Festival
+Dialogue: 0,0:30:09.43,0:30:12.77,sign_generic,SIGN,0,0,0,,{\pos(206.301,373.2)\org(208.8,373.2)\fscx81.901\fscy99.374\frz-7.941\fry14.597\frx0.819\fax0.078\fs39\xbord2.46\ybord2.98\c&H7B72E1&\3c&HE8EFF1&}Robot Battles
+Dialogue: 0,0:30:09.43,0:30:12.77,sign_generic,SIGN,0,0,0,,{\b1\c&HAEACDF&\3c&HFAF7F9&\pos(1473.6,296.4)\fs45}Robot\N Show
+Dialogue: 0,0:30:12.77,0:30:14.98,sign_generic,SIGN,0,0,0,,{\pos(1485.083,375.6)\org(1478.4,375.6)\fscx86.005\fscy95.013\frz13.452\fry-13.614\frx4.865\fax-0.185\fs42\b1\xbord2.58\ybord2.85\c&H544E4B&\3c&HF0ECEE&}Robot {\c&H7C92E8&}Keepy-Uppies
+Dialogue: 0,0:30:16.94,0:30:20.28,Default,YUU,0,0,0,,I don't know about boba at a school festival.
+Dialogue: 0,0:30:20.28,0:30:21.69,Default,RANKO,0,0,0,,Oh, there's Kurumi!
+Dialogue: 0,0:30:21.69,0:30:23.49,Default,GIRL1,0,0,0,,You're Kurumi Taiga, right?
+Dialogue: 0,0:30:21.69,0:30:28.08,sign_generic,SIGN,0,0,0,,{\pos(1017.6,824.4)\b1\c&H8A8DD3&\3c&H4F4D4B&\bord3}Boba
+Dialogue: 0,0:30:23.49,0:30:25.36,Default,GIRL2,0,0,0,,May we take a picture with you?
+Dialogue: 0,0:30:25.36,0:30:27.57,Default,KURUMI,0,0,0,,Oh, er...
+Dialogue: 0,0:30:28.70,0:30:30.66,Default,KURUMI,0,0,0,,Hey, guys!
+Dialogue: 0,0:30:33.75,0:30:35.83,Default,MIKA,0,0,0,,There's quite a lot of buzz.
+Dialogue: 0,0:30:35.83,0:30:37.88,Default,YUU,0,0,0,,Say, what do you say we go check this out?
+Dialogue: 0,0:30:37.88,0:30:39.50,sign_generic,SIGN,0,0,0,,{\b1\c&H06060A&\3c&HC5BEC0&\fs54\pos(988.8,562.8)}Kidomo Dragons \NLive at the Outreach Festival
+Dialogue: 0,0:30:37.88,0:30:39.50,sign_generic,SIGN,0,0,0,,{\fs36\pos(991.2,738)\b1\c&H0A0807&\3c&HB4B6B4&\bord4.5\shad3}Date: 9/23 Time: Starts 11:10 AM\N\N\N\N\N\NVenue: Gymnasium Stage
+Dialogue: 0,0:30:37.88,0:30:39.50,sign_generic,SIGN,0,0,0,,{\b1\c&H221D20&\3c&H989390&\fs39\pos(825.6,920.4)}Walk-Ins Welcome
+Dialogue: 0,0:30:37.88,0:30:39.50,sign_generic,SIGN,0,0,0,,{\b1\c&H221D20&\3c&H989390&\fs39\pos(1118.4,918)}No Entry Fee
+Dialogue: 0,0:30:39.50,0:30:41.63,Default,KURUMI,0,0,0,,"Kidomo Dragons"?
+Dialogue: 0,0:30:41.63,0:30:42.97,Default,YUU,0,0,0,,It's a band name.
+Dialogue: 0,0:30:42.97,0:30:46.39,Default,YUU,0,0,0,,They're gonna do that thing where they \Nplay on stage at their school festival.
+Dialogue: 0,0:30:46.39,0:30:48.85,Default,YUU,0,0,0,,If you've never seen a concert \Nor live performance before,
+Dialogue: 0,0:30:48.85,0:30:51.06,Default,YUU,0,0,0,,it might be a good experience.
+Dialogue: 0,0:30:51.06,0:30:53.02,Default,MIKA,0,0,0,,Yeah, that sounds good.
+Dialogue: 0,0:30:53.02,0:30:55.02,Default,YUU,0,0,0,,Let's all go, the—
+Dialogue: 0,0:30:53.85,0:30:55.02,Default,SACHI,0,0,0,,Kurumi!
+Dialogue: 0,0:30:57.31,0:30:59.36,Default,KURUMI,0,0,0,,Hey, Sacchan!
+Dialogue: 0,0:31:00.40,0:31:01.90,Default,RANKO,0,0,0,,It's been forever.
+Dialogue: 0,0:31:01.90,0:31:03.78,Default,MIKA,0,0,0,,I didn't know you'd be here.
+Dialogue: 0,0:31:03.78,0:31:05.65,Default,KURUMI,0,0,0,,I invited her.
+Dialogue: 0,0:31:05.65,0:31:08.24,Default,RANKO,0,0,0,,We only just got here ourselves.
+Dialogue: 0,0:31:08.24,0:31:10.12,Default,KURUMI,0,0,0,,Let's check out the festival together.
+Dialogue: 0,0:31:10.12,0:31:11.54,Default,SACHI,0,0,0,,Yay!
+Dialogue: 0,0:31:11.54,0:31:12.49,Default,KURUMI,0,0,0,,Let's go.
+Dialogue: 0,0:31:12.45,0:31:13.75,Default,SACHI,0,0,0,,Yeah!
+Dialogue: 0,0:31:16.33,0:31:17.75,Default,YUU,0,0,0,,Wait, the concert...
+Dialogue: 0,0:31:20.79,0:31:22.42,sign_generic,SIGN,0,0,0,,{\b1\c&H06060A&\3c&HFAFAFA&\fs45\an7)}Kidomo Dragons \NLive at the Outreach Festival
+Dialogue: 0,0:31:20.79,0:31:22.42,sign_generic,SIGN,0,0,0,,{\fs36\b1\c&H0A0807&\3c&HEDEDED&\bord4.5\shad3\an7}Date: 9/23 Time: Starts 11:10 AM\NVenue: Gymnasium Stage
+Dialogue: 0,0:31:31.26,0:31:32.60,Default,SACHI,0,0,0,,I hit it!
+Dialogue: 0,0:31:32.60,0:31:34.18,Default,KURUMI,0,0,0,,Way to go, Sacchan!
+Dialogue: 0,0:31:32.60,0:31:34.18,Default,GUY,0,0,0,,{\an8}Bravo!
+Dialogue: 0,0:31:35.93,0:31:38.73,Default,RANKO,0,0,0,,It won't move, right? Right?
+Dialogue: 0,0:31:38.73,0:31:40.11,Default,KURUMI,0,0,0,,It won't, don't worry.
+Dialogue: 0,0:31:40.11,0:31:40.86,Default,GHOST,0,0,0,,Boo!
+Dialogue: 0,0:31:40.86,0:31:41.69,Default,RANKO,0,0,0,,Eek!
+Dialogue: 0,0:31:41.69,0:31:42.65,Default,GHOST,0,0,0,,Eek!
+Dialogue: 0,0:31:43.69,0:31:47.15,Default,KURUMI,0,0,0,,Sorry, I didn't expect it to go that hard.
+Dialogue: 0,0:31:49.11,0:31:50.66,Default,RANKO,0,0,0,,Could we have two more?
+Dialogue: 0,0:31:50.66,0:31:51.91,Default,BOYSTAFF,0,0,0,,{\an8}S-Sure!
+Dialogue: 0,0:31:50.66,0:31:51.91,Default,KURUMI,0,0,0,,Careful. It's hot.
+Dialogue: 0,0:31:51.91,0:31:53.12,Default,RANKO,0,0,0,,On the double.
+Dialogue: 0,0:31:51.91,0:31:53.12,Default,SACHI,0,0,0,,{\an8}Thanks.
+Dialogue: 0,0:31:55.16,0:31:57.92,Default,SACHI,0,0,0,,You just said it's hot!
+Dialogue: 0,0:32:01.00,0:32:04.63,Default,KURUMI,0,0,0,,I'm really happy we all got \Nto hang out like this.
+Dialogue: 0,0:32:04.63,0:32:07.93,Default,KURUMI,0,0,0,,I skipped the festival every year before.
+Dialogue: 0,0:32:08.26,0:32:11.14,Default,KURUMI,0,0,0,,I couldn't be bothered \Nplanning and running a stall,
+Dialogue: 0,0:32:11.14,0:32:13.47,Default,KURUMI,0,0,0,,and I didn't have anyone \Nto walk around with.
+Dialogue: 0,0:32:13.43,0:32:14.93,Default,MIKA,0,0,0,,Oh...
+Dialogue: 0,0:32:14.93,0:32:17.43,Default,KURUMI,0,0,0,,But I'm having lots of fun this year.
+Dialogue: 0,0:32:17.85,0:32:19.31,Default,SACHI,0,0,0,,What's happening here?
+Dialogue: 0,0:32:19.31,0:32:21.81,sign_generic,SIGN,0,0,0,,{\pos(636.081,867.6)\org(636,867.6)\fscx98.653\fscy99.998\frz2.302\fry3.364\frx0\fax-0.001\fnComic Sans MS\fs75\b1\xbord2.96\ybord3\c&HA77EE3&\3c&H5136C2&}Cosplay {\c&HD88F4F&\3c&H84BCD9&}Photo Booth{\c&H1D74E4&\3c&HE4E2E2&}\NYou, {\c&H377F0A&}10 Years Later
+Dialogue: 0,0:32:21.81,0:32:22.90,Default,RANKO,0,0,0,,Want to go in?
+Dialogue: 0,0:32:22.90,0:32:23.82,Default,SACHI,0,0,0,,Yeah!
+Dialogue: 0,0:32:24.27,0:32:25.73,Default,HOSTA,0,0,0,,Tumbleweed.
+Dialogue: 0,0:32:27.53,0:32:28.86,Default,HOSTA,0,0,0,,Oh, my!
+Dialogue: 0,0:32:28.86,0:32:30.28,Default,HOSTB,0,0,0,,Welcome!
+Dialogue: 0,0:32:32.91,0:32:34.37,Default,YUU,0,0,0,,What? No way.
+Dialogue: 0,0:32:34.70,0:32:36.54,Default,SHINJI,0,0,0,,Oh, hey there.
+Dialogue: 0,0:32:36.54,0:32:37.79,Default,KURUMI,0,0,0,,Shin?
+Dialogue: 0,0:32:37.79,0:32:40.12,Default,HOSTA,0,0,0,,Aw, come on in!
+Dialogue: 0,0:32:40.12,0:32:43.42,Default,HOSTB,0,0,0,,We almost closed up thinking \Nnobody else was gonna come.
+Dialogue: 0,0:32:43.42,0:32:44.46,Default,HOSTB,0,0,0,,Hey!
+Dialogue: 0,0:32:45.25,0:32:47.51,Default,HOSTA,0,0,0,,Okay, ladies.
+Dialogue: 0,0:32:47.51,0:32:50.51,Default,HOSTA,0,0,0,,Pick out your outfits from here.
+Dialogue: 0,0:32:50.51,0:32:53.60,Default,HOSTA,0,0,0,,How-e-ver, not the ones \Nyou want to wear now.
+Dialogue: 0,0:32:53.60,0:32:55.01,Default,HOSTA,0,0,0,,Picture yourselves ten years from now.
+Dialogue: 0,0:32:55.01,0:32:56.22,Default,SACHI,0,0,0,,Why?
+Dialogue: 0,0:32:56.18,0:32:59.77,Default,HOSTA,0,0,0,,To make it more like \Na time capsule. Fun, right?
+Dialogue: 0,0:32:59.77,0:33:01.69,Default,SHINJI,0,0,0,,I'll handle the photography.
+Dialogue: 0,0:33:03.40,0:33:05.27,Default,KURUMI,0,0,0,,I'll go with this one.
+Dialogue: 0,0:33:05.27,0:33:07.07,Default,SACHI,0,0,0,,I want this!
+Dialogue: 0,0:33:07.07,0:33:08.90,Default,RANKO,0,0,0,,What is it a cosplay of?
+Dialogue: 0,0:33:09.78,0:33:11.11,Default,SACHI,0,0,0,,An idol!
+Dialogue: 0,0:33:11.11,0:33:14.03,Default,MIKA,0,0,0,,You really do love your idols, huh?
+Dialogue: 0,0:33:20.37,0:33:23.83,Default,SACHI,0,0,0,,Oh, but I think I'll take \Na bridal dress instead.
+Dialogue: 0,0:33:23.83,0:33:28.09,Default,RANKO,0,0,0,,But why? You should wear that idol outfit.
+Dialogue: 0,0:33:28.09,0:33:28.84,Default,SACHI,0,0,0,,Nah.
+Dialogue: 0,0:33:29.34,0:33:32.47,Default,SACHI,0,0,0,,I want Azuma to wear it instead.
+Dialogue: 0,0:33:36.14,0:33:38.14,Default,YUU,0,0,0,,I'll do that, then.
+Dialogue: 0,0:33:39.52,0:33:40.56,Default,SACHI,0,0,0,,Great!
+Dialogue: 0,0:33:59.83,0:34:00.79,Default,RANKO,0,0,0,,Hey!
+Dialogue: 0,0:34:00.79,0:34:02.54,Default,KURUMI,0,0,0,,Tell us before you take a picture!
+Dialogue: 0,0:34:02.54,0:34:05.38,Default,SHINJI,0,0,0,,Rest assured, I took a good one.
+Dialogue: 0,0:34:09.42,0:34:12.84,Default,SHINJI,0,0,0,,Kurumi, shouldn't you be heading back soon?
+Dialogue: 0,0:34:12.80,0:34:14.76,Default,KURUMI,0,0,0,,Oh, you're right.
+Dialogue: 0,0:34:14.76,0:34:16.39,Default,YUU,0,0,0,,We should change, too.
+Dialogue: 0,0:34:17.80,0:34:18.89,Default,SACHI,0,0,0,,Azuma.
+Dialogue: 0,0:34:18.89,0:34:19.51,Default,YUU,0,0,0,,Hmm?
+Dialogue: 0,0:34:19.51,0:34:22.02,Default,SACHI,0,0,0,,Thanks for wearing that outfit.
+Dialogue: 0,0:34:22.02,0:34:24.39,Default,SACHI,0,0,0,,You look like a real idol!
+Dialogue: 0,0:34:28.77,0:34:33.20,Default,YUU,0,0,0,,Would you be happy \Nif I really became an idol?
+Dialogue: 0,0:34:33.20,0:34:34.49,Default,SACHI,0,0,0,,Yeah!
+Dialogue: 0,0:34:34.49,0:34:35.61,Default,YUU,0,0,0,,I see.
+Dialogue: 0,0:34:38.87,0:34:41.24,Default,YUU,0,0,0,,I will, I promise.
+Dialogue: 0,0:34:42.62,0:34:45.25,Default,SACHI,0,0,0,,Awesome! It's a promise.
+Dialogue: 0,0:34:50.50,0:34:52.76,sign_generic,SIGN,0,0,0,,{\pos(1524.886,723.6)\org(1516.8,723.6)\fscx91.308\fscy93.015\frz-42.893\fry-0.667\frx12.678\fax-0.164\fs54\b1\xbord0\ybord0\c&H32B8E7&}Experience a Concert!
+Dialogue: 0,0:34:55.51,0:34:58.01,sign_generic,SIGN,0,0,0,,{\pos(1004.572,234)\org(1008,234)\fscx99.265\fscy92.596\frz3.171\fry2.007\frx8.482\fax0.046\fnComic Sans MS\fs75\xbord0\ybord0\c&H4C4DE5&}Dress the Part
+Dialogue: 0,0:34:55.51,0:34:58.01,sign_generic,SIGN,0,0,0,,{\pos(1018.623,754.8)\org(1020,754.8)\fscx99.682\fscy95.762\frz2.65\fry1.335\frx6.195\fax0.023\b1\s1\xbord0\ybord0\c&H67D3F2&}Experience a Concert!
+Dialogue: 0,0:35:04.31,0:35:06.23,Default,YUU,0,0,0,,{\i1}The next plan is...
+Dialogue: 0,0:35:05.02,0:35:07.77,sign_generic,SIGN,0,0,0,,{\an8\fnTimes New Roman\3c&HCFD2D1&\c&H4D4A4F&}Hear It First-Hand! Japan's Most Beloved Spots!
+Dialogue: 0,0:35:09.77,0:35:12.78,sign_generic,Sign,0,0,0,,{\b1\fs75\an7\fnTimes New Roman\bord0\c&HD8F1FA&}Store
+Dialogue: 0,0:35:09.77,0:35:12.78,Default,YUU,0,0,0,,I'm Azuma, and I applied to volunteer here.
+Dialogue: 0,0:35:12.73,0:35:14.53,Default,YUU,0,0,0,,Happy to be working with you all.
+Dialogue: 0,0:35:19.03,0:35:21.28,sign_generic,sign,0,0,0,,{\bord0\fnTimes New Roman\c&HD2DBE7&\fs24\an7\pos(1006.389,493.02)}Main\N Keep
+Dialogue: 0,0:35:19.03,0:35:21.28,sign_generic,sign,0,0,0,,{\an7\pos(1484.973,455.661)\org(1484.973,455.661)\fscx95.756\fscy99.902\frz8.755\fry-6.181\frx0\fax-0.013\fs45\xbord0\ybord0\c&H3A4C6B&}Takeout Meals
+Dialogue: 0,0:35:19.03,0:35:21.28,Default,ITAMI,0,0,0,,Welcome, Ajima.
+Dialogue: 0,0:35:21.62,0:35:23.66,Default,ITAMI,0,0,0,,Thanks for coming.
+Dialogue: 0,0:35:23.66,0:35:25.21,Default,ITAMI,0,0,0,,I'm Itami.
+Dialogue: 0,0:35:25.21,0:35:26.33,Default,AZUMA,0,0,0,,I'm Azuma.
+Dialogue: 0,0:35:26.33,0:35:30.46,Default,OLDMANA,0,0,0,,Have you checked out the museum nearby?
+Dialogue: 0,0:35:30.46,0:35:32.80,Default,YUU,0,0,0,,No, not yet.
+Dialogue: 0,0:35:32.80,0:35:35.76,Default,OLDMANB,0,0,0,,I took this picture there recently.
+Dialogue: 0,0:35:35.76,0:35:38.39,Default,OLDMANB,0,0,0,,Look, isn't it cool?
+Dialogue: 0,0:35:38.39,0:35:40.26,Default,YUU,0,0,0,,R-Right...
+Dialogue: 0,0:35:40.26,0:35:41.81,Default,ITAMI,0,0,0,,Stop it.
+Dialogue: 0,0:35:41.81,0:35:45.18,Default,ITAMI,0,0,0,,You're putting Ajima on the spot.
+Dialogue: 0,0:35:46.60,0:35:48.98,Default,YUU,0,0,0,,{\i1}My next plan involves Oryujo Castle.
+Dialogue: 0,0:35:49.52,0:35:51.94,Default,YUU,0,0,0,,{\i1}Due to a superhit video game being set here,
+Dialogue: 0,0:35:51.94,0:35:54.61,Default,YUU,0,0,0,,{\i1}it's getting a huge influx \Nof foreign tourists.
+Dialogue: 0,0:35:54.61,0:35:56.65,Default,YUU,0,0,0,,Welcome to Oryujo Castle.
+Dialogue: 0,0:35:56.65,0:35:59.11,Default,WEEB,0,0,0,,{\an8}Wow! Nice!
+Dialogue: 0,0:35:56.65,0:36:01.37,Default,YUU,0,0,0,,I'll explain the history of the castle \Nbefore we enter the castle tower.
+Dialogue: 0,0:36:02.03,0:36:06.12,Default,YUU,0,0,0,,{\i1}As it's become a hotspot, \Nit's sure to be featured on TV.
+Dialogue: 0,0:36:06.62,0:36:10.83,Default,YUU,0,0,0,,{\i1}And I plan to get all four of us \Non that show as volunteer guides.
+Dialogue: 0,0:36:15.46,0:36:20.18,Default,YUU,0,0,0,,{\i1}A few weeks after I basically dragged \Nthe others into becoming guides with me,
+Dialogue: 0,0:36:20.18,0:36:23.18,sign_generic,SIGN,0,0,0,,{\bord0\b1\fs45\c&H3A4850&\move(952.8,157.2,952.8,147)}Notice of TV Shoot
+Dialogue: 0,0:36:20.18,0:36:23.18,sign_generic,SIGN,0,0,0,,{\b1\fs45\c&HC4D4EF&\3c&H6D7C8F&\move(960,279.6,960,270)}Hear It First-Hand!
+Dialogue: 0,0:36:20.18,0:36:23.18,sign_generic,SIGN,0,0,0,,{\b1\c&H232E35&\3c&HABBACB&\bord4.5\fs45\pos(960,620.4)}Japan's Most \NBeloved Spots!
+Dialogue: 0,0:36:20.18,0:36:23.18,sign_generic,SIGN,0,0,0,,{\fs30\3c&H808E02&\c&H2B2D06&\move(960,841.2,960,855.6)}"Hear It First-Hand! Japan's Most Beloved Spots!"\Nwill be filming here\Non the following dates.
+Dialogue: 0,0:36:20.64,0:36:22.80,Default,YUU,0,0,0,,{\i1}the day I was waiting for arrived.
+Dialogue: 0,0:36:26.18,0:36:27.35,Default,YUU,0,0,0,,Yes!
+Dialogue: 0,0:36:29.10,0:36:30.94,sign_generic,KOGA,0,0,0,,{\3c&HF6F5FA&\c&H42556B&\an7\fs45\pos(1170.462,370.755)\frz2.715}Dumplings
+Dialogue: 0,0:36:29.10,0:36:30.94,Default,KOGA,0,0,0,,Nice to meet you all!
+Dialogue: 0,0:36:30.94,0:36:35.44,Default,KOGA,0,0,0,,I'm Koga, and I'm an AD at Ermix Productions!
+Dialogue: 0,0:36:35.44,0:36:37.65,Default,KOGA,0,0,0,,Pleased to be working with you all today!
+Dialogue: 0,0:36:37.65,0:36:39.82,Default,MIKA,0,0,0,,I've never been on TV before.
+Dialogue: 0,0:36:39.82,0:36:41.91,Default,RANKO,0,0,0,,This should be fun.
+Dialogue: 0,0:36:41.91,0:36:43.24,Default,YUU,0,0,0,,Where's Kurumi?
+Dialogue: 0,0:36:43.24,0:36:44.62,Default,SHINJI,0,0,0,,She's not here today.
+Dialogue: 0,0:36:44.62,0:36:45.45,Default,YUU,0,0,0,,What?
+Dialogue: 0,0:36:48.46,0:36:48.87,sign_generic,SIGN,0,0,0,,{\c&HFFEDF2&\bord0\fs30\fade(50,1)\pos(979.2,469.2)\frz356}Kurumi
+Dialogue: 0,0:36:48.87,0:36:49.41,Default,ITAMI,0,0,0,,Yeah.
+Dialogue: 0,0:36:49.41,0:36:53.63,Default,KOGA,0,0,0,,I see! Can I get that data later?
+Dialogue: 0,0:36:51.25,0:36:52.42,Default,YUU,0,0,0,,{\an8}She's not answering...
+Dialogue: 0,0:36:53.13,0:36:56.38,sign_generic,SIGN,0,0,0,,{\fs24\bord0\frz336.1\pos(1152,118.8)}Kurumi
+Dialogue: 0,0:36:53.63,0:36:54.00,Default,ITAMI,0,0,0,,Yeah.
+Dialogue: 0,0:36:54.00,0:36:56.38,Default,KOGA,0,0,0,,Oh, for this, too! \NAnd I have a few questions!
+Dialogue: 0,0:36:56.38,0:36:58.59,Default,ITAMI,0,0,0,,Ask me anything.
+Dialogue: 0,0:36:58.59,0:37:00.01,Default,KOGA,0,0,0,,Thank you!
+Dialogue: 0,0:37:00.01,0:37:04.14,Default,KOGA,0,0,0,,I hear you high schoolers \Nare providing a photo service?
+Dialogue: 0,0:37:04.68,0:37:08.35,Default,SHINJI,0,0,0,,I take the photos. \NAnd she handles the English tours.
+Dialogue: 0,0:37:08.35,0:37:10.10,Default,YUU,0,0,0,,I'm Yuu Azuma.
+Dialogue: 0,0:37:10.10,0:37:11.60,Default,KOGA,0,0,0,,Azumacchi, yeah?
+Dialogue: 0,0:37:11.60,0:37:13.06,Default,KOGA,0,0,0,,You speak English?
+Dialogue: 0,0:37:13.06,0:37:16.11,Default,YUU,0,0,0,,Yeah. But I'm not much of a history buff,
+Dialogue: 0,0:37:16.11,0:37:18.57,Default,YUU,0,0,0,,so I had them help me out \Nwith the information.
+Dialogue: 0,0:37:18.57,0:37:21.07,Default,KOGA,0,0,0,,You're all real pretty.
+Dialogue: 0,0:37:21.07,0:37:23.45,Default,KOGA,0,0,0,,Why're you all in different uniforms, though?
+Dialogue: 0,0:37:23.45,0:37:26.33,Default,YUU,0,0,0,,We're fellow volunteers.
+Dialogue: 0,0:37:26.33,0:37:30.66,Default,RANKO,0,0,0,,We've come to Oryujo Castle \Nfrom all four directions.
+Dialogue: 0,0:37:31.08,0:37:36.71,Default,RANKO,0,0,0,,I'm Katori, but they call me Miss South \Nbecause I come from the south.
+Dialogue: 0,0:37:36.71,0:37:41.72,Default,KOGA,0,0,0,,The heck? That sounds funny, \Nso I wanna make room for it.
+Dialogue: 0,0:37:41.72,0:37:43.47,Default,YUU,0,0,0,,Please do!
+Dialogue: 0,0:37:53.94,0:37:55.23,Default,YUU,0,0,0,,Anything from Kurumi?
+Dialogue: 0,0:37:55.69,0:37:57.40,Default,RANKO,0,0,0,,Still not answering.
+Dialogue: 0,0:37:58.40,0:38:02.65,sign_generic,SIGN,0,0,0,,{\3c&H4F3638&\an7}Kurumi
+Dialogue: 0,0:37:58.40,0:38:02.65,sign_generic,SIGN,0,0,0,,{\an7\3c&HF3FAFF&\c&H000000&}Sure
+Dialogue: 0,0:37:58.40,0:38:02.65,sign_generic,SIGN,0,0,0,,{\an9\c&H1F3A23&\3c&H78F57E&}Canceled\N Where are you?\N Canceled
+Dialogue: 0,0:37:58.40,0:38:02.65,Default,YUU,0,0,0,,I wish we could've all gone on TV together.
+Dialogue: 0,0:38:09.49,0:38:10.95,Default,MIKA,0,0,0,,But hey.
+Dialogue: 0,0:38:10.95,0:38:13.92,Default,MIKA,0,0,0,,We're just "fellow volunteers," right?
+Dialogue: 0,0:38:13.92,0:38:15.13,Default,YUU,0,0,0,,Huh?
+Dialogue: 0,0:38:15.13,0:38:18.46,Default,MIKA,0,0,0,,That's what you said to Koga earlier.
+Dialogue: 0,0:38:18.42,0:38:22.01,Default,MIKA,0,0,0,,You made it sound like we only knew \Neach other from volunteering here.
+Dialogue: 0,0:38:22.01,0:38:26.26,Default,YUU,0,0,0,,That's not what I meant. \NI just figured it'd be simpler that way.
+Dialogue: 0,0:38:26.26,0:38:29.10,Default,MIKA,0,0,0,,We were friends first.
+Dialogue: 0,0:38:29.10,0:38:31.89,Default,MIKA,0,0,0,,I wish you could've said that instead.
+Dialogue: 0,0:38:31.89,0:38:33.81,Default,RANKO,0,0,0,,Well, let it go.
+Dialogue: 0,0:38:33.77,0:38:36.27,Default,RANKO,0,0,0,,It's not like Azuma \Nmeant anything by it.
+Dialogue: 0,0:38:41.65,0:38:43.53,sign_generic,SIGN,0,0,0,,{\b1\fs45\c&HE7FEF9&\3c&HB059FE&\pos(276,445.2)}Hear It First-Hand!\N\N\N\N\N\N\N\N\N\N\N\N Japan's Most \NBeloved Spots!
+Dialogue: 0,0:38:41.65,0:38:43.53,Default,ANCHOR,0,0,0,,{\i1}Here's our next story!
+Dialogue: 0,0:38:43.53,0:38:46.32,Default,ANCHORF,0,0,0,,{\i1}Our next spot is Oryujo Castle!
+Dialogue: 0,0:38:46.28,0:38:50.66,Default,ANCHORF,0,0,0,,{\i1}It's currently in the spotlight due to \Na being the stage of a hit video game.
+Dialogue: 0,0:38:50.66,0:38:53.46,Default,ANCHORF,0,0,0,,{\i1}The guides there are \Nalso proving very popular.
+Dialogue: 0,0:38:53.46,0:38:55.71,Default,ANCHORF,0,0,0,,{\i1}We heard from them directly.
+Dialogue: 0,0:38:53.46,0:39:09.85,sign_generic,sign,0,0,0,,{\b1\fs45\c&HE7FEF9&\3c&HB059FE&\pos(276,445.2)}Hear It First-Hand!\N\N\N\N\N\N\N\N\N\N\N\N Japan's Most \NBeloved Spots!
+Dialogue: 0,0:38:56.50,0:39:00.21,Default,ANCHORF,0,0,0,,{\i1}You all provide guided tours here every day?
+Dialogue: 0,0:39:00.21,0:39:01.25,Default,ITAMI,0,0,0,,{\i1}Yes.
+Dialogue: 0,0:39:01.25,0:39:06.30,Default,ITAMI,0,0,0,,{\i1}We've gotten a lot of foreign tourists \Nlately, which is keeping us busy.
+Dialogue: 0,0:39:06.30,0:39:13.18,Default,OLDMANB,0,0,0,,{\i1}Uh, we have volunteer guides from local \Nhigh schools helping out on weekends.
+Dialogue: 0,0:39:13.14,0:39:15.23,Default,OLDMANB,0,0,0,,{\i1}They've been a huge help.
+Dialogue: 0,0:39:15.23,0:39:18.48,Default,ANCHORF,0,0,0,,{\i1}Thank you, silver foxes!
+Dialogue: 0,0:39:18.48,0:39:21.02,Default,YUUMUM,0,0,0,,Hey, Yuu, you were on screen \Nfor just a moment.
+Dialogue: 0,0:39:21.40,0:39:24.61,Default,YUUMUM,0,0,0,,But where was the robot girl? \NAren't you always together?
+Dialogue: 0,0:39:26.24,0:39:27.86,Default,YUU,0,0,0,,She bailed.
+Dialogue: 0,0:39:40.88,0:39:44.88,sign_generic,SIGN,0,0,0,,{\an7\b0\c&H555955&\bord0\fs30\frz18.75\pos(841.2,656.4)}#JapanSpots high school girls\N The high school girls volunteering \Nwere cute #JapanSpots\N Yuuji\NThe high school girls volunteering\Nwere giving it their all. #JapanSpots\N Micchi\NI think one of the volunteer girls\N is from my high school! \N#JapanSpots\N
+Dialogue: 0,0:39:47.88,0:39:49.39,sign_generic,SIGN,0,0,0,,{\bord0\frz16.83\pos(924,294)}Itami
+Dialogue: 0,0:39:52.60,0:39:53.72,Default,YUU,0,0,0,,Hello?
+Dialogue: 0,0:39:53.72,0:39:57.19,Default,ITAMI,0,0,0,,{\i1}Oh, Ajima, you finally answered.
+Dialogue: 0,0:39:57.19,0:40:00.02,Default,ITAMI,0,0,0,,{\i1}Have you been busy lately? \NHow about guide...
+Dialogue: 0,0:39:59.98,0:40:01.77,Default,YUU,0,0,0,,Studies have been taking up my time.
+Dialogue: 0,0:40:01.77,0:40:04.61,Default,ITAMI,0,0,0,,{\i1}Oh, is that so?
+Dialogue: 0,0:40:04.61,0:40:06.61,Default,YUU,0,0,0,,I'll go when I have time.
+Dialogue: 0,0:40:06.61,0:40:09.99,Default,ITAMI,0,0,0,,{\i1}Actually, the TV person from the other day
+Dialogue: 0,0:40:09.99,0:40:12.78,Default,ITAMI,0,0,0,,{\i1}has been asking about how to contact you.
+Dialogue: 0,0:40:19.37,0:40:21.63,Default,KOGA,0,0,0,,Oh, Azumacchi!
+Dialogue: 0,0:40:25.01,0:40:27.05,Default,KOGA,0,0,0,,Sorry about all this!
+Dialogue: 0,0:40:27.05,0:40:29.34,Default,KOGA,0,0,0,,Thank you all for comin'!
+Dialogue: 0,0:40:29.76,0:40:33.93,Default,KOGA,0,0,0,,As an AD on the brink in her third year \Nin the workforce, I have a big favor to ask!
+Dialogue: 0,0:40:34.85,0:40:38.23,Default,KOGA,0,0,0,,You see, aside from the show \Nwe filmed here last time,
+Dialogue: 0,0:40:38.23,0:40:40.10,Default,KOGA,0,0,0,,I'm also working on another show.
+Dialogue: 0,0:40:40.73,0:40:42.02,sign_generic,SIGN,0,0,0,,{\pos(871.204,706.8)\org(868.8,706.8)\fscx97.931\fscy96.452\frz-25.55\fry-1.335\frx6.932\fax-0.055\fs45\xbord0\ybord0\c&H6A7AC6&\fade(150,1)}Confidential\N{\c&H24282D&}New Show Proposal\N Weekly General \NEntertainment TV Show\N Crazy Crazy Fridays (TBD)
+Dialogue: 0,0:40:42.02,0:40:44.61,Default,KOGA,0,0,0,,It's a variety show that \Nairs late-night on Fridays.
+Dialogue: 0,0:40:44.61,0:40:47.15,Default,KOGA,0,0,0,,The brass want to give it a promotion push.
+Dialogue: 0,0:40:47.15,0:40:48.90,Default,KOGA,0,0,0,,I want you to appear on it.
+Dialogue: 0,0:40:49.78,0:40:51.24,Default,RANKO,0,0,0,,You want us?
+Dialogue: 0,0:40:51.24,0:40:55.62,Default,KOGA,0,0,0,,When I mentioned finding some amusing gals \Nat Oryujo in the planning meeting,
+Dialogue: 0,0:40:55.58,0:40:57.45,Default,KOGA,0,0,0,,they asked me if I wanted to run the show.
+Dialogue: 0,0:40:58.00,0:40:59.91,Default,KOGA,0,0,0,,It's my first big break!
+Dialogue: 0,0:41:01.42,0:41:05.75,Default,KOGA,0,0,0,,I'll work around your schedules, and \NI'll also talk to your parents, of course.
+Dialogue: 0,0:41:05.75,0:41:09.13,Default,KOGA,0,0,0,,The show needs a catchy concept like NEWS.
+Dialogue: 0,0:41:09.13,0:41:11.47,Default,KOGA,0,0,0,,So would you all work with me?
+Dialogue: 0,0:41:11.47,0:41:12.55,Default,KOGA,0,0,0,,I'm beggin' you!
+Dialogue: 0,0:41:14.93,0:41:17.43,Default,YUU,0,0,0,,We'll think about it \Nand hopefully make it work.
+Dialogue: 0,0:41:17.43,0:41:21.39,Default,KOGA,0,0,0,,For real?! Then, uh, let me \Ngive you a little rundown...
+Dialogue: 0,0:41:23.61,0:41:25.11,Default,KURUMI,0,0,0,,What'd you think?
+Dialogue: 0,0:41:25.11,0:41:26.69,Default,RANKO,0,0,0,,About the offer?
+Dialogue: 0,0:41:26.69,0:41:27.65,Default,KURUMI,0,0,0,,Yeah.
+Dialogue: 0,0:41:27.65,0:41:29.82,Default,RANKO,0,0,0,,I'm really interested.
+Dialogue: 0,0:41:29.82,0:41:31.28,Default,KURUMI,0,0,0,,But we have entrance exams coming up.
+Dialogue: 0,0:41:31.28,0:41:34.20,Default,RANKO,0,0,0,,Yes. I'm sure everyone \Naround us will bring that up.
+Dialogue: 0,0:41:35.20,0:41:36.28,Default,RANKO,0,0,0,,What did you think?
+Dialogue: 0,0:41:37.41,0:41:40.66,Default,KURUMI,0,0,0,,I'm thinking about it \Nand about what's really important.
+Dialogue: 0,0:41:40.66,0:41:43.83,Default,RANKO,0,0,0,,Nobody knows the answer \Nto that, myself included.
+Dialogue: 0,0:41:44.29,0:41:47.75,Default,RANKO,0,0,0,,But I've been trying to \Nexperience everything once,
+Dialogue: 0,0:41:47.75,0:41:49.26,Default,RANKO,0,0,0,,and I don't regret any of it.
+Dialogue: 0,0:41:49.26,0:41:51.80,Default,RANKO,0,0,0,,Including computers, \Nwhich you taught me about.
+Dialogue: 0,0:41:54.26,0:41:56.68,Default,RANKO,0,0,0,,Let's give it a shot, okay?
+Dialogue: 0,0:42:00.35,0:42:01.35,Default,KURUMI,0,0,0,,Okay.
+Dialogue: 0,0:42:04.69,0:42:07.90,Default,YUU,0,0,0,,Hello, Koga? Everyone's agreed to it.
+Dialogue: 0,0:42:08.57,0:42:11.07,Default,YUU,0,0,0,,Yeah. Looking forward to working with you.
+Dialogue: 0,0:42:30.55,0:42:34.30,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\c&H6C67D1&\an8\3c&HF4F1F4&}NEWS TV Debut Confirmed!!
+Dialogue: 0,0:42:37.51,0:42:39.56,sign_generic,SIGN,0,0,0,,{\an9\c&HC18B8B&\b1\3c&HF9FFFF&}Crazy x 2\N{\fs75\c&HD082FF&}Fr{\c&H8E80F0&}id{\c&H3EDFE1&}ay{\c&HBCE868&}s{\c&H3937BE&}\NFilming
+Dialogue: 0,0:42:43.52,0:42:46.40,Default,KOGA,0,0,0,,Okay, let's begin!
+Dialogue: 0,0:42:45.06,0:42:47.31,sign_generic,SIGN,0,0,0,,{\an8\fnComic Sans MS\3c&HEDEDF0&\c&H312B2E&}(Everyone) Welcome to the NEWS segment!
+Dialogue: 0,0:42:46.94,0:42:49.32,Default,KOGA,0,0,0,,Three, two...
+Dialogue: 0,0:42:51.19,0:42:53.57,Default,ALL,0,0,0,,Welcome to the NEWS segment!
+Dialogue: 0,0:42:55.49,0:42:59.33,Default,YUU,0,0,0,,{\i1}And so began our days \Nof shooting up in popularity.
+Dialogue: 0,0:43:00.08,0:43:04.66,Default,YUU,0,0,0,,{\i1}Everything was so new to us,\N and we were constantly nervous.
+Dialogue: 0,0:43:00.54,0:43:01.62,sign_generic,SIGN,0,0,0,,{\an7\c&HC18B8B&\b1\3c&HF9FFFF&}Crazy x 2\N{\c&HD082FF&}Fr{\c&H8E80F0&}id{\c&H3EDFE1&}ay{\c&HBCE868&}s\N{\b0\fs45\c&H171C0D&}Blog update!\NNEWS (TBD) are\N in Asakusa now.
+Dialogue: 0,0:43:04.66,0:43:08.08,Default,YUU,0,0,0,,{\i1}But the four of us had lots of fun \Ntrying out all sorts of things.
+Dialogue: 0,0:43:09.13,0:43:11.55,Default,YUU,0,0,0,,{\i1}Ranko Katori's intense personality,
+Dialogue: 0,0:43:11.55,0:43:12.42,sign_generic,SIGN,0,0,0,,{\an7\c&HC18B8B&\b1\3c&HF9FFFF&}Crazy x 2\N{\c&HD082FF&}Fr{\c&H8E80F0&}id{\c&H3EDFE1&}ay{\c&HBCE868&}s\N{\b0\fs45\c&H494D42&}First time trying an \Neating challenge\N with yummy rice!\N So full!!
+Dialogue: 0,0:43:12.09,0:43:14.88,Default,YUU,0,0,0,,{\i1}Kurumi Taiga's powerful smile,
+Dialogue: 0,0:43:12.42,0:43:13.55,sign_generic,SIGN,0,0,0,,{\an7\c&HC18B8B&\b1\3c&HF9FFFF&}Crazy x 2\N{\c&HD082FF&}Fr{\c&H8E80F0&}id{\c&H3EDFE1&}ay{\c&HBCE868&}s\N{\fs45\b0\c&H3C4C58&}We're at Tokyo Tower today. \NWe climbed the open-air\N external staircase!!
+Dialogue: 0,0:43:15.51,0:43:18.05,Default,YUU,0,0,0,,{\i1}and Mika Kamei's universal good looks...
+Dialogue: 0,0:43:18.76,0:43:23.06,Default,YUU,0,0,0,,{\i1}My handpicked members proved \Nthat I made the right choices.
+Dialogue: 0,0:43:23.89,0:43:29.94,Default,YUU,0,0,0,,{\i1}NEWS slowly but surely became \Nmore and more mainstream.
+Dialogue: 0,0:43:35.28,0:43:36.78,sign_generic,SIGN,0,0,0,,{\an7\c&HC18B8B&\b1\3c&HF9FFFF&}Crazy x 2\N{\c&HD082FF&}Fr{\c&H8E80F0&}id{\c&H3EDFE1&}ay{\c&HBCE868&}s\N{\fs45\b0\c&H3C4C58&}NEWS (TBD) go wild at\N Hatogawa Sea Land!!
+Dialogue: 0,0:43:36.78,0:43:41.62,Default,YUU,0,0,0,,{\i1}I don't care what kind of expensive \Nbirthday surprises I get
+Dialogue: 0,0:43:41.62,0:43:44.37,Default,YUU,0,0,0,,{\i1}or how passionately I get proposed to.
+Dialogue: 0,0:43:44.75,0:43:47.08,Default,YUU,0,0,0,,{\i1}Nothing could make me \Nhappier than I am now.
+Dialogue: 0,0:44:00.39,0:44:02.81,Default,KOGA,0,0,0,,Huh? To the studio next week?
+Dialogue: 0,0:44:03.64,0:44:04.85,Default,KOGA,0,0,0,,Okay.
+Dialogue: 0,0:44:06.10,0:44:07.14,Default,KOGA,0,0,0,,Huh?
+Dialogue: 0,0:44:08.06,0:44:09.19,Default,KOGA,0,0,0,,Right!
+Dialogue: 0,0:44:12.61,0:44:13.65,sign_generic,SIGN,0,0,0,,{\b1\fs45\3c&HA0A5AE&\c&H7B7D87&\pos(1005,240)\bord0\fade(1,50)}Green Room 212
+Dialogue: 0,0:44:12.61,0:44:13.65,sign_generic,SIGN,0,0,0,,{\b1\c&H7E3B64&\3c&HFFFFFF&\pos(1005,666)\fade(1,50)}Crazy x 2\N\N\N\N\N\N\N{\c&HA667E8&}Fr{\c&H5476FD&}id{\c&H51EFF1&}ay{\c&HA7C480&}s
+Dialogue: 0,0:44:12.61,0:44:13.65,sign_generic,SIGN,0,0,0,,{\b1\c&H34363B&\3c&HFFFFFF&\pos(1005,852)\fade(1,50)}NEWS (TBD)
+Dialogue: 0,0:44:13.69,0:44:16.11,sign_generic,SIGN,0,0,0,,{\b1\fs24\3c&HA0A5AE&\c&H7B7D87&\bord0\pos(871.416,432.453)\fade(50,1)}Green Room 212
+Dialogue: 0,0:44:13.69,0:44:16.11,sign_generic,SIGN,0,0,0,,{\b1\c&H7E3B64&\3c&HFFFFFF&\fs33\pos(879.339,641.094)\fade(50,1)}Crazy x 2\N\N\N\N\N\N\N{\c&HA667E8&}Fr{\c&H5476FD&}id{\c&H51EFF1&}ay{\c&HA7C480&}s
+Dialogue: 0,0:44:13.69,0:44:16.11,sign_generic,SIGN,0,0,0,,{\b1\c&H34363B&\3c&HFFFFFF&\fs33\pos(878.208,719.547)\fade(50,1)}NEWS (TBD)
+Dialogue: 0,0:44:19.78,0:44:21.57,Default,MIKA,0,0,0,,It's like we're in showbiz!
+Dialogue: 0,0:44:21.57,0:44:22.62,Default,YUU,0,0,0,,Right?
+Dialogue: 0,0:44:23.58,0:44:26.45,Default,KOGA,0,0,0,,Say your greetings as loud as you can!
+Dialogue: 0,0:44:41.30,0:44:43.01,Default,ALL,0,0,0,,It's a pleasure to be working with you!
+Dialogue: 0,0:44:43.01,0:44:43.93,Default,ALL,0,0,0,,Likewise!
+Dialogue: 0,0:44:43.89,0:44:45.27,Default,ALL,0,0,0,,Let's do this!
+Dialogue: 0,0:44:47.52,0:44:49.81,Default,COMEDIANA,0,0,0,,What was that announcement you had?
+Dialogue: 0,0:44:49.81,0:44:52.73,Default,COMEDIANB,0,0,0,,Well, we have some big news.
+Dialogue: 0,0:44:52.73,0:44:53.73,Default,COMEDIANB,0,0,0,,Check it out!
+Dialogue: 0,0:44:58.15,0:44:59.28,sign_generic,SIGN,0,0,0,,{\an8\b1\c&HB6F5F6&\4c&HE7F7F6&\shad6\3c&HFB6EBB&\fade(150,1)}Major Announcement
+Dialogue: 0,0:44:58.15,0:44:59.49,Default,COMEDIANB,0,0,0,,Major Announcement!
+Dialogue: 0,0:44:59.49,0:45:00.66,sign_generic,SIGN,0,0,0,,{\an7\b1\c&HB6F5F6&\4c&HE7F7F6&\shad6\3c&HFB6EBB&\fade(150,1)}New Project\NNEWS (TBD)\N{\c&HF0ACEE&}Idol Debut Project\N {\c&HEFED76&}Show Ending {\c&HA1F6EC&}\NTheme Production
+Dialogue: 0,0:44:59.49,0:45:04.66,Default,COMEDIANB,0,0,0,,NEWS (TBD) Idol Debut Project Launched!
+Dialogue: 0,0:45:04.66,0:45:06.91,Default,COMEDIANA,0,0,0,,Hey, congratulations!
+Dialogue: 0,0:45:10.42,0:45:14.59,Default,YUU,0,0,0,,{\i1}Our popular newbie high-schooler \Nsegment underwent a transformation,
+Dialogue: 0,0:45:14.59,0:45:20.63,Default,YUU,0,0,0,,{\i1}becoming a closeup documentary \Nof how NEWS would become idols.
+Dialogue: 0,0:45:21.51,0:45:24.47,Default,YUU,0,0,0,,{\i1}Things progressed \Nat a blinding pace after that.
+Dialogue: 0,0:45:25.01,0:45:27.02,Default,YUU,0,0,0,,{\i1}Everything was all laid out for us.
+Dialogue: 0,0:45:27.81,0:45:30.48,Default,YUU,0,0,0,,{\i1}This is how adult professionals work.
+Dialogue: 0,0:45:31.52,0:45:35.77,Default,YUU,0,0,0,,{\i1}We got busier and busier \Nas we worked toward our debut.
+Dialogue: 0,0:45:36.15,0:45:37.98,Default,YUU,0,0,0,,{\i1}We took lessons to train for our new song,
+Dialogue: 0,0:45:38.36,0:45:40.74,Default,YUU,0,0,0,,{\i1}went to school, had our regular work,
+Dialogue: 0,0:45:40.74,0:45:43.36,Default,YUU,0,0,0,,{\i1}and practiced solo. Each day just flew by.
+Dialogue: 0,0:45:44.12,0:45:46.12,Default,YUU,0,0,0,,{\i1}I'd always dreamed of this life.
+Dialogue: 0,0:45:46.12,0:45:49.87,Default,YUU,0,0,0,,{\i1}I'd lost sight of the dream once, \Nbut now it was within my grasp.
+Dialogue: 0,0:45:50.66,0:45:52.46,Default,YUU,0,0,0,,{\i1}This is where it gets real.
+Dialogue: 0,0:45:52.96,0:45:58.09,Default,YUU,0,0,0,,{\i1}In order to turn us, NEWS, into real idols,
+Dialogue: 0,0:45:58.63,0:46:03.72,Default,YUU,0,0,0,,{\i1}I'll make the others shine \Nmore than ever before.
+Dialogue: 0,0:45:59.71,0:46:03.72,sign_generic,SIGN,0,0,0,,{\an7\3c&HFCF9FE&\c&H151628&}Can't wait for the live debut!
+Dialogue: 0,0:45:59.71,0:46:03.72,sign_generic,SIGN,0,0,0,,{\an9\3c&H6FEA74&\c&H151628&}\N\N\NYeah! I'll do my best
+Dialogue: 0,0:45:59.71,0:46:03.72,sign_generic,SIGN,0,0,0,,{\an7\3c&HFCF9FE&\c&H151628&}\N\N\NI am so nervous already.
+Dialogue: 0,0:45:59.71,0:46:03.72,sign_generic,SIGN,0,0,0,,{\an7\3c&HFCF9FE&\c&H151628&}\N\N\NSame...
+Dialogue: 0,0:46:47.55,0:46:50.06,sign_generic,SIGN,0,0,0,,{\fs45\fnComic Sans MS\c&H72757D&\an9\3c&HE5E5E7&}First Performance\NDon't forget these, no matter how \Ntired or nervous you may be:\NSmile -> Remember, you're an idol!\NSing with confidence\NJust have fun -> I want all of us to enjoy this\NDo a huddle\NIt's our first real step!!\NLay it all out there
+Dialogue: 0,0:46:52.56,0:46:55.56,sign_generic,SIGN,0,0,0,,{\fs45\fnComic Sans MS\c&H72757D&\an9\3c&HE5E5E7&}First Performance\NDon't forget these, no matter how \Ntired or nervous you may be:\NSmile -> Remember, you're an idol!\NSing with confidence\NJust have fun -> I want all of us to enjoy this\NDo a huddle\NIt's our first real step!!\NLay it all out there
+Dialogue: 0,0:47:04.07,0:47:05.74,Default,STAFF,0,0,0,,You're up soon!
+Dialogue: 0,0:47:10.83,0:47:11.99,Default,RANKO,0,0,0,,It'll be fine.
+Dialogue: 0,0:47:11.99,0:47:12.87,Default,MIKA,0,0,0,,Yeah.
+Dialogue: 0,0:47:22.63,0:47:24.76,Default,YUU,0,0,0,,Shall we form a huddle?
+Dialogue: 0,0:47:38.94,0:47:41.86,Default,RANKO,0,0,0,,Let's do this \Nlike it's the last thing we do!
+Dialogue: 0,0:47:45.11,0:47:46.15,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,0:47:46.74,0:47:48.03,Default,YUU,0,0,0,,And let's enjoy this.
+Dialogue: 0,0:47:49.20,0:47:50.32,Default,YUU,0,0,0,,Let's go!
+Dialogue: 0,0:47:50.32,0:47:52.29,Default,ALL,0,0,0,,Yeah!
+Dialogue: 0,0:50:23.77,0:50:25.15,Default,YUU,0,0,0,,Uh, Koga?
+Dialogue: 0,0:50:25.44,0:50:27.65,Default,YUU,0,0,0,,I wanted to talk to you about something.
+Dialogue: 0,0:50:27.65,0:50:29.40,Default,KOGA,0,0,0,,Sure, what is it?
+Dialogue: 0,0:50:29.40,0:50:34.11,Default,YUU,0,0,0,,Isn't it time we joined \Na talent agency or something?
+Dialogue: 0,0:50:34.11,0:50:35.74,Default,KOGA,0,0,0,,Yeah...
+Dialogue: 0,0:50:36.03,0:50:39.49,Default,KOGA,0,0,0,,I can hook you up with \Na few connections I have.
+Dialogue: 0,0:50:43.87,0:50:46.00,sign_generic,SIGN,0,0,0,,{\bord0\fs33\frz348.5\pos(1131,669)\c&HECE0D7&}President and CEO
+Dialogue: 0,0:50:43.87,0:50:46.00,Default,ENDO,0,0,0,,I'm Endo from Maluxact.
+Dialogue: 0,0:50:46.00,0:50:49.88,Default,ENDO,0,0,0,,Koga has told me about you... \NMiss Azuma, was it?
+Dialogue: 0,0:50:49.88,0:50:52.17,Default,YUU,0,0,0,,Yes. I'm Yuu Azuma.
+Dialogue: 0,0:50:53.67,0:50:55.26,Default,YUU,0,0,0,,It's a pleasure to meet you!
+Dialogue: 0,0:50:58.22,0:51:00.81,Default,AKKO,0,0,0,,Azuma, I saw you on TV.
+Dialogue: 0,0:51:00.81,0:51:02.06,Default,YUU,0,0,0,,Thanks.
+Dialogue: 0,0:51:02.06,0:51:04.81,Default,AKKO,0,0,0,,It was amazing. Like, you're in showbiz now.
+Dialogue: 0,0:51:04.81,0:51:06.27,Default,YUU,0,0,0,,Aw...
+Dialogue: 0,0:51:06.23,0:51:08.81,Default,AKKO,0,0,0,,Let me know if you need help \Nwith anything school-related.
+Dialogue: 0,0:51:08.81,0:51:12.44,Default,YUU,0,0,0,,Thanks. I'd really appreciate your help \Nbecause I've had so many shoots lately.
+Dialogue: 0,0:51:12.44,0:51:14.70,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\an8\3c&HD0C9D3&\c&H3B333B&}To BoN\NYuu Azuma
+Dialogue: 0,0:51:13.69,0:51:14.70,Default,SHINJI,0,0,0,,It's crazy.
+Dialogue: 0,0:51:14.70,0:51:19.45,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\an8\3c&HD0C9D3&\c&H3B333B&\fs45\pos(771,102)}To BoN\NYuu Azuma
+Dialogue: 0,0:51:15.40,0:51:17.99,Default,SHINJI,0,0,0,,You're on TV like it's nothing these days.
+Dialogue: 0,0:51:17.99,0:51:19.45,Default,SHINJI,0,0,0,,Oryujo was \Na good stepping stone, huh?
+Dialogue: 0,0:51:19.45,0:51:21.54,Default,YUU,0,0,0,,Don't say that.
+Dialogue: 0,0:51:21.54,0:51:24.04,Default,SHINJI,0,0,0,,The geezers miss having you around.
+Dialogue: 0,0:51:24.50,0:51:26.71,Default,SHINJI,0,0,0,,Oh, but they're praying for your success.
+Dialogue: 0,0:51:26.71,0:51:28.71,Default,YUU,0,0,0,,Are you not gonna quit volunteering?
+Dialogue: 0,0:51:28.71,0:51:31.25,Default,SHINJI,0,0,0,,I offered to do it, so I'll see it through.
+Dialogue: 0,0:51:31.71,0:51:34.92,Default,SHINJI,0,0,0,,It makes people happy, and I get \Nto improve my photography skills.
+Dialogue: 0,0:51:34.92,0:51:36.93,Default,SHINJI,0,0,0,,It's an environment that helps me thrive.
+Dialogue: 0,0:51:36.93,0:51:40.18,Default,YUU,0,0,0,,"Helps you thrive," huh? I'm envious.
+Dialogue: 0,0:51:40.97,0:51:42.35,Default,SHINJI,0,0,0,,How do you feel now?
+Dialogue: 0,0:51:43.22,0:51:48.19,Default,YUU,0,0,0,,Hmm, I dunno... \NI'm realizing how far I've come.
+Dialogue: 0,0:51:48.19,0:51:50.98,Default,YUU,0,0,0,,I'm starting to believe \Nthat my dreams will come true.
+Dialogue: 0,0:51:50.98,0:51:52.23,Default,SHINJI,0,0,0,,Yeah?
+Dialogue: 0,0:51:53.69,0:51:56.24,Default,SHINJI,0,0,0,,I'm glad we got to do \Nthis date one last time.
+Dialogue: 0,0:51:56.24,0:51:58.45,Default,YUU,0,0,0,,Wha? "Date"?
+Dialogue: 0,0:51:58.45,0:52:01.78,Default,SHINJI,0,0,0,,I mean, you don't need \Nstrategy meetings anymore.
+Dialogue: 0,0:52:02.20,0:52:03.66,Default,SHINJI,0,0,0,,We're just hanging out.
+Dialogue: 0,0:52:04.08,0:52:07.33,Default,YUU,0,0,0,,True. I came to express my gratitude today.
+Dialogue: 0,0:52:08.42,0:52:09.67,Default,YUU,0,0,0,,Thank you.
+Dialogue: 0,0:52:12.92,0:52:16.67,Default,SHINJI,0,0,0,,So I won't get to see you anymore, huh? \NI'm going to miss you.
+Dialogue: 0,0:52:18.13,0:52:19.43,Default,YUU,0,0,0,,Sorry about that.
+Dialogue: 0,0:52:22.89,0:52:24.06,Default,YUU,0,0,0,,See you.
+Dialogue: 0,0:52:24.39,0:52:26.39,Default,SHINJI,0,0,0,,Yeah, see you someday.
+Dialogue: 0,0:52:28.81,0:52:29.81,Default,SHINJI,0,0,0,,Oh, right.
+Dialogue: 0,0:52:30.56,0:52:32.15,Default,SHINJI,0,0,0,,Can I ask you something before I go?
+Dialogue: 0,0:52:32.15,0:52:33.15,Default,YUU,0,0,0,,Yeah?
+Dialogue: 0,0:52:33.15,0:52:37.36,Default,SHINJI,0,0,0,,Why didn't you ever try to take \Nauditions to become an idol?
+Dialogue: 0,0:52:37.74,0:52:40.03,Default,SHINJI,0,0,0,,I think that would've been \Nmuch more straightforward.
+Dialogue: 0,0:52:40.70,0:52:44.12,Default,YUU,0,0,0,,Who can say? Not me.
+Dialogue: 0,0:52:45.49,0:52:48.62,Default,SHINJI,0,0,0,,Oh, yeah? Okay, bye.
+Dialogue: 0,0:52:48.62,0:52:49.46,Default,YUU,0,0,0,,Bye.
+Dialogue: 0,0:53:03.97,0:53:08.10,Default,YUU,0,0,0,,How was I supposed to tell him \NI failed them all? That'd sound so lame.
+Dialogue: 0,0:53:21.82,0:53:24.49,Default,YUU,0,0,0,,{\i1}Once we signed on to a talent agency,
+Dialogue: 0,0:53:24.49,0:53:29.50,Default,YUU,0,0,0,,{\i1}we started getting a lot of other work besides \Njust singing our show's ending theme.
+Dialogue: 0,0:53:29.50,0:53:31.33,sign_generic,SIGN,0,0,0,,{\an7\b1\3c&HD9D8DA&\c&H524F53&}Police Chief for a Day\N No tolerance for crime
+Dialogue: 0,0:53:31.04,0:53:35.25,Default,YUU,0,0,0,,{\i1}Before long, our agency told us to start \Npromoting ourselves on social media.
+Dialogue: 0,0:53:35.21,0:53:37.84,Default,TV,0,0,0,,{\i1}It's getting colder and colder lately.
+Dialogue: 0,0:53:36.92,0:53:37.51,sign_generic,SIGN,0,0,0,,{\an7\bord0\fs45\c&HB0877F&\frz12.52\pos(594,360)}Following\h\h\h\h\h\h\h\h\h\hFollowers\h\h\h\h\h\h\h\h\h\h\hLikes
+Dialogue: 0,0:53:36.92,0:53:37.51,sign_generic,SIGN,0,0,0,,{\bord0\fs39\pos(873,477)\frz12.12}Following
+Dialogue: 0,0:53:36.92,0:53:37.51,sign_generic,SIGN,0,0,0,,{\bord0\fs45\c&HA17C7B&\frz13.93\pos(1002,582)}Kurumi from NEWS
+Dialogue: 0,0:53:37.84,0:53:40.55,Default,TV,0,0,0,,{\i1}How are you all spending your time?
+Dialogue: 0,0:53:40.51,0:53:45.18,Default,TV,0,0,0,,{\i1}Oh, I'm at the studio, \Nwhere it's nice and warm.
+Dialogue: 0,0:53:42.34,0:53:45.18,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H823033&}604 comments\N
+Dialogue: 0,0:53:42.84,0:53:45.18,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H823033&\fade(150,1)\fs45}Akira\NOMG you're so cute, marry me\N Hachi\NKurumi cute. God-given good looks.\N Yunochi\NLove u sooo much! I wanna see you!
+Dialogue: 0,0:53:45.18,0:53:47.01,Default,YUU,0,0,0,,Seriously? Wow.
+Dialogue: 0,0:53:47.22,0:53:49.10,sign_generic,SIGN,0,0,0,,{\3c&HFFFFFF&\c&HC2AEAE&\an7\fs39\frz10.19\fade(150,1)\pos(579,165)}Following\h\h\h\h\h\h\h\h\h\h\h\hFollowers\h\h\h\h\h\h\h\h\h\h\h\h\h\hLikes
+Dialogue: 0,0:53:47.22,0:53:49.10,sign_generic,SIGN,0,0,0,,{\c&HFFF1D9&\3c&HFF8031&\fs39\frz11.38\pos(816,294)}Following
+Dialogue: 0,0:53:47.22,0:53:49.10,sign_generic,SIGN,0,0,0,,{\fs30\bord0\c&HBA8C8B&\frz11.31\pos(999,462)\face(150,1)}I'm Ranko Katori from NEWS.\NThank you for checking out my page.
+Dialogue: 0,0:53:51.52,0:53:53.15,Default,YUU,0,0,0,,That's a lot.
+Dialogue: 0,0:53:57.36,0:54:05.24,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H823033&}597 comments\N
+Dialogue: 0,0:53:57.69,0:53:58.78,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H823033&\fade(150,1)\fs45}Higashiya\NThanks for the cosmetics recs! Love you, Mika!\N Yume\NWhoa, so pretty!\N KINUMY\NCould you be any more pretty?
+Dialogue: 0,0:53:58.78,0:54:00.19,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H823033&\fade(150,1)\fs45}paprika\NCould watch this forever\N ria05053\NGoals\N Nattsu\NMika, your makeup recs go hard
+Dialogue: 0,0:54:00.19,0:54:01.28,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H823033&\fade(150,1)\fs45}Ruka\NWhich contacts do you always use? \NI'd love to know
+Dialogue: 0,0:54:02.24,0:54:05.24,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H823033&\fade(150,1)\fs45}Tangerine\NI can't believe your volunteering\N alongside your idol work! I'm proud of ya!
+Dialogue: 0,0:54:05.24,0:54:07.33,Default,YUU,0,0,0,,They know.
+Dialogue: 0,0:54:07.33,0:54:09.62,Default,YUU,0,0,0,,Good thing we got ahead of them.
+Dialogue: 0,0:54:10.25,0:54:13.25,Default,TV,0,0,0,,{\i1}We've got a whole lot of fan mail.
+Dialogue: 0,0:54:30.60,0:54:33.85,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\b1\an9\3c&HFEFBFC&\c&H56DBFD&}Things to do after making our idol debuts\N{\b0\c&H96958A&\fs45} Lyrics -> New song\NConcert (at a big venue), like at a dome\N Radio\NMagazine->Aim for the cover\NTV Series Appearance\N New show\N Improve the social media strategy!
+Dialogue: 0,0:54:34.52,0:54:35.52,Default,YUU,0,0,0,,All right.
+Dialogue: 0,0:54:37.82,0:54:39.40,Default,YUU,0,0,0,,Thank you.
+Dialogue: 0,0:54:40.69,0:54:44.16,Default,AGENCYSTAFF,0,0,0,,Oh, Azuma. You've got fan mail.
+Dialogue: 0,0:54:44.11,0:54:45.87,Default,YUU,0,0,0,,Thank you!
+Dialogue: 0,0:54:49.62,0:54:51.87,sign_generic,SIGN,0,0,0,,{\an7\3c&HDFDEC5&\c&H879284&\fnComic Sans MS}To NEWS (TBD),\N Yuu Azuma
+Dialogue: 0,0:55:03.05,0:55:05.05,sign_generic,SIGN,0,0,0,,{\pos(435,159)\org(435,159)\fscx92.355\fscy100\fry8.442\fs75\b1\xbord0\ybord0\c&H1B1F24&}Studio
+Dialogue: 0,0:55:03.05,0:55:05.05,sign_generic,SIGN,0,0,0,,{\pos(1428.038,198)\org(1428,198)\fscx73.488\fscy100\frz0.13\fry19.043\frx0\fax-0.001\fs36\b1\xbord4.41\ybord6\c&H1B1F24&\3c&HC8D0D6&}Rehearsal \NRoom
+Dialogue: 0,0:55:05.68,0:55:06.93,Default,ANCHOR,0,0,0,,Now, our next question.
+Dialogue: 0,0:55:06.93,0:55:13.77,sign_generic,SIGN,0,0,0,,{\3c&HFFF6D5&\c&H261F14&\fs45\move(1359,798,1176,798)}NEWS (TBD)
+Dialogue: 0,0:55:07.60,0:55:10.85,Default,ANCHOR,0,0,0,,So, this Da Vinci robot \Nis making waves all across the globe.
+Dialogue: 0,0:55:10.85,0:55:13.48,Default,ANCHOR,0,0,0,,What exactly is it used for?
+Dialogue: 0,0:55:13.77,0:55:15.23,Default,ANCHOR,0,0,0,,Oh? NEWS!
+Dialogue: 0,0:55:15.23,0:55:16.90,Default,RANKO,0,0,0,,Here's your chance to shine, Kurumi.
+Dialogue: 0,0:55:29.20,0:55:33.95,sign_generic,SIGN,0,0,0,,{\3c&HFFF6D5&\c&H261F14&\fs54\pos(960,738)}NEWS (TBD)
+Dialogue: 0,0:55:29.99,0:55:32.87,Default,ANCHOR,0,0,0,,I thought you were supposed to \Nbe a robot-loving idol!
+Dialogue: 0,0:55:46.55,0:55:50.89,Default,RANKO,0,0,0,,We've grown capable of going \Nquite far from where we began.
+Dialogue: 0,0:55:52.97,0:55:56.98,Default,RANKO,0,0,0,,I wonder if we'll be taken somewhere \Ncompletely unknown someday.
+Dialogue: 0,0:55:57.48,0:55:59.65,Default,KURUMI,0,0,0,,Well, I wanna run away.
+Dialogue: 0,0:55:59.65,0:56:03.57,Default,RANKO,0,0,0,,It'll be fine. Things have worked out so far.
+Dialogue: 0,0:56:03.53,0:56:08.41,Default,RANKO,0,0,0,,And I'm sure they'll keep working out \Nas long as we keep going with the flow.
+Dialogue: 0,0:56:08.78,0:56:12.66,Default,KURUMI,0,0,0,,Are you okay with not being able \Nto have a normal school life?
+Dialogue: 0,0:56:12.66,0:56:15.87,Default,RANKO,0,0,0,,I am. I don't dislike being in the spotlight.
+Dialogue: 0,0:56:16.29,0:56:20.08,Default,RANKO,0,0,0,,Besides, I'm having fun with all of you.
+Dialogue: 0,0:56:21.79,0:56:23.09,Default,KURUMI,0,0,0,,Oh...
+Dialogue: 0,0:56:25.09,0:56:26.47,Default,RANKO,0,0,0,,Are you crying?
+Dialogue: 0,0:56:28.01,0:56:29.13,Default,KURUMI,0,0,0,,Nah.
+Dialogue: 0,0:56:38.02,0:56:39.69,Default,TEACHER,0,0,0,,Okay, next.
+Dialogue: 0,0:56:42.94,0:56:45.23,Default,ENDO,0,0,0,,Kamei, may I have a moment?
+Dialogue: 0,0:56:45.19,0:56:47.03,Default,MIKA,0,0,0,,Oh, sure.
+Dialogue: 0,0:56:51.12,0:56:52.49,Default,KURUMI,0,0,0,,Wonder what happened?
+Dialogue: 0,0:56:53.53,0:56:55.74,sign_generic,SIGN,0,0,0,,{\3c&HFFFFFF&\c&H302221&\an7}3rd anniversary!
+Dialogue: 0,0:56:57.04,0:56:59.79,Default,YUU,0,0,0,,Wait a second. Are you kidding me?
+Dialogue: 0,0:56:59.79,0:57:03.00,Default,YUU,0,0,0,,Was this last week? Damn it.
+Dialogue: 0,0:57:03.50,0:57:06.63,Default,MIKA,0,0,0,,They found a pic... of me \Nwith my boyfriend...
+Dialogue: 0,0:57:07.13,0:57:09.47,Default,MIKA,0,0,0,,He's a fellow volunteer at Niko Kids.
+Dialogue: 0,0:57:10.97,0:57:12.47,Default,MIKA,0,0,0,,I'm sorry.
+Dialogue: 0,0:57:12.47,0:57:15.89,Default,RANKO,0,0,0,,It's lovely that you're dating someone.
+Dialogue: 0,0:57:15.89,0:57:17.31,Default,RANKO,0,0,0,,Lucky you.
+Dialogue: 0,0:57:17.31,0:57:18.18,Default,YUU,0,0,0,,Tch.
+Dialogue: 0,0:57:18.18,0:57:23.06,Default,ENDO,0,0,0,,She's agreed to break up with him, \Nso there won't be any punishment this time.
+Dialogue: 0,0:57:23.02,0:57:27.61,Default,ENDO,0,0,0,,It wouldn't be NEWS without all of you here.
+Dialogue: 0,0:57:27.57,0:57:30.15,Default,ENDO,0,0,0,,But make sure this never happens again.
+Dialogue: 0,0:57:33.78,0:57:36.29,Default,KURUMI,0,0,0,,Why go that far?
+Dialogue: 0,0:57:39.96,0:57:41.37,Default,YUU,0,0,0,,Why wasn't I told of this?
+Dialogue: 0,0:57:41.96,0:57:45.38,Default,YUU,0,0,0,,If I'd known you had a boyfriend, \NI would've never been friends with you.
+Dialogue: 0,0:57:51.97,0:57:55.51,Default,MIKA,0,0,0,,I'm... so sorry...
+Dialogue: 0,0:57:56.93,0:57:58.18,Default,YUU,0,0,0,,Screw you.
+Dialogue: 0,0:58:07.82,0:58:09.32,Default,YUUMUM,0,0,0,,Welcome home.
+Dialogue: 0,0:58:09.32,0:58:10.99,Default,YUUMUM,0,0,0,,You're back early today.
+Dialogue: 0,0:59:22.06,0:59:22.93,Default,YUU,0,0,0,,Mika.
+Dialogue: 0,0:59:23.27,0:59:25.06,Default,YUU,0,0,0,,Sorry. I shouldn't have said what I said.
+Dialogue: 0,0:59:25.94,0:59:27.19,Default,YUU,0,0,0,,I apologize.
+Dialogue: 0,0:59:27.56,0:59:30.07,Default,MIKA,0,0,0,,Oh, it's okay.
+Dialogue: 0,0:59:32.07,0:59:34.15,Default,KOGA,0,0,0,,Good morning!
+Dialogue: 0,0:59:34.15,0:59:35.78,Default,ALL,0,0,0,,Good morning...
+Dialogue: 0,0:59:36.74,0:59:39.99,Default,KOGA,0,0,0,,What's wrong with y'all? You seem down.
+Dialogue: 0,0:59:41.74,0:59:46.46,Default,KOGA,0,0,0,,Your song "Who I Want to Be" \Nis getting positive reviews.
+Dialogue: 0,0:59:46.46,0:59:49.59,Default,KOGA,0,0,0,,You'll be performing it \Nat a music festival soon.
+Dialogue: 0,0:59:49.96,0:59:51.46,Default,YUU,0,0,0,,Really?!
+Dialogue: 0,0:59:51.46,0:59:56.47,Default,KOGA,0,0,0,,Oh, and your show's also sent in \Na request to record a new song with you.
+Dialogue: 0,0:59:56.43,0:59:57.80,Default,KOGA,0,0,0,,Here's what the demo sounds like.
+Dialogue: 0,1:00:20.95,1:00:24.33,Default,YUU,0,0,0,,U-Um, do they already have a lyricist?
+Dialogue: 0,1:00:24.33,1:00:26.62,Default,KOGA,0,0,0,,No. They said they were looking for someone.
+Dialogue: 0,1:00:26.62,1:00:28.50,Default,YUU,0,0,0,,Can we give it a shot?
+Dialogue: 0,1:00:28.50,1:00:29.29,Default,KOGA,0,0,0,,Huh?
+Dialogue: 0,1:00:29.29,1:00:33.88,Default,YUU,0,0,0,,I believe writing our own lyrics will \Nbring out our personalities even more.
+Dialogue: 0,1:00:34.25,1:00:36.09,Default,ENDO,0,0,0,,I see your point.
+Dialogue: 0,1:00:36.47,1:00:38.63,Default,ENDO,0,0,0,,Go ahead and write up a draft, then.
+Dialogue: 0,1:00:39.47,1:00:40.93,Default,YUU,0,0,0,,Thank you!
+Dialogue: 0,1:00:41.60,1:00:43.18,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&HFCFAFC&\an7}Thank you!\N\N
+Dialogue: 0,1:00:41.60,1:00:43.18,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&HFCFAFC&\an7}Thank you for today. \NUnderstood re: the interview.
+Dialogue: 0,1:00:41.60,1:00:43.18,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&H85E886&\an9}Good news!\NWe're getting a new song!\N\N
+Dialogue: 0,1:00:43.18,1:00:44.56,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&H85E886&\an9\fade(150,1)}Here's the demo\N\N
+Dialogue: 0,1:00:44.56,1:00:46.81,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&H85E886&\an9\fade(150,1)}Lyrics Assignment List.xlsx\N\N
+Dialogue: 0,1:00:44.56,1:00:46.81,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&H85E886&\an9\fade(150,1)}Here's the splits data\N\N
+Dialogue: 0,1:00:46.81,1:00:48.81,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&H85E886&\an9\fade(150,1)}We'll all be writing the\N lyrics for this song\N\N
+Dialogue: 0,1:00:48.81,1:00:51.86,sign_generic,SIGN,0,0,0,,{\c&H1A1D1E&\3c&H85E886&\an9\fade(150,1)}Homework for the next time we meet\N\N
+Dialogue: 0,1:00:54.61,1:00:56.53,sign_generic,SIGN,0,0,0,,{\fnComic Sans MS\bord0\c&HA7A8A8&\pos(1479,951)}New Song Lyrics Ideas\N NEWS - Group Name\NWay back home\NSky\NPositivity
+Dialogue: 0,1:01:14.92,1:01:17.92,Default,RANKO,0,0,0,,I apologize. I did want to give it a try.
+Dialogue: 0,1:01:17.92,1:01:19.68,sign_generic,SIGN,0,0,0,,{\b1\3c&H1292D0&\c&H613941&\fs45\pos(1125,339)}How to Write\N a Hit Song
+Dialogue: 0,1:01:17.92,1:01:21.80,Default,RANKO,0,0,0,,But just reading this took up all my time.
+Dialogue: 0,1:01:21.80,1:01:24.56,Default,MIKA,0,0,0,,I had my hands full with work \Nand volunteering...
+Dialogue: 0,1:01:25.18,1:01:27.52,Default,MIKA,0,0,0,,I'm really sorry, Azuma.
+Dialogue: 0,1:01:27.81,1:01:30.19,Default,KURUMI,0,0,0,,I was studying for exams, too.
+Dialogue: 0,1:01:31.85,1:01:33.69,Default,YUU,0,0,0,,It's fine. You can have an extension.
+Dialogue: 0,1:01:34.44,1:01:36.61,Default,YUU,0,0,0,,For now, let's focus \Non our upcoming concert.
+Dialogue: 0,1:01:36.57,1:01:40.28,Default,YUU,0,0,0,,TV stations will be there, \Nand we're sure to be in the spotlight.
+Dialogue: 0,1:01:40.28,1:01:41.57,Default,RANKO,0,0,0,,Right.
+Dialogue: 0,1:01:42.53,1:01:44.83,Default,RANKO,0,0,0,,Let's do our best, okay?
+Dialogue: 0,1:01:45.45,1:01:48.45,sign_generic,SIGN,0,0,0,,{\c&HFFC8FF&\3c&HC482A9&\b1\fs66\an8}Winter Idol \N{\c&HFDEABD&\3c&HCE9898&}Festival
+Dialogue: 0,1:01:51.62,1:01:52.92,Default,KURUMI,0,0,0,,Huh? Dummy mics?
+Dialogue: 0,1:01:52.92,1:01:55.04,Default,RANKO,0,0,0,,Do we not have to sing?
+Dialogue: 0,1:01:55.00,1:01:57.50,Default,ENDO,0,0,0,,No. You three will lip sync.
+Dialogue: 0,1:01:57.50,1:01:59.34,Default,ENDO,0,0,0,,Azuma will be singing live, though.
+Dialogue: 0,1:01:59.76,1:02:00.97,Default,YUU,0,0,0,,But why?
+Dialogue: 0,1:02:01.43,1:02:06.05,Default,YUU,0,0,0,,Aren't idols supposed to touch people \Nwith song and charm them with dance?
+Dialogue: 0,1:02:07.47,1:02:12.31,Default,RANKO,0,0,0,,B-But... I'm not a very good \Nsinger, so I appreciate it.
+Dialogue: 0,1:02:12.69,1:02:17.48,Default,YUU,0,0,0,,Listen, if you know you're bad at it, \Nwhy don't you practice more?
+Dialogue: 0,1:02:35.38,1:02:37.09,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}Everyone's a good singer except Yuu\N#NEWS(TBD) #Winterfest\NOne of them was off-sync #winterfest #news
+Dialogue: 0,1:02:37.17,1:02:39.38,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&\fade(150,1)}I think only one of them was live, and the \Nothers were lip syncing, but the one who was\N live was so mediocre I wish they'd had them all lip sync instead.\N#WinterIdolFestival\Nwinterfest\NNEWS(TBD)
+Dialogue: 0,1:02:39.38,1:02:40.88,Default,YUU,0,0,0,,Why?
+Dialogue: 0,1:02:46.14,1:02:50.14,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}I'm giving it my all because \NI'm the only one not lip syncing.\N It's not fair that I get all the hate.
+Dialogue: 0,1:02:52.89,1:02:55.90,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}I'm giving it my all because \NI'm the only one not lip syncing.\N It's not fair that I get all the hate.
+Dialogue: 0,1:02:54.81,1:02:57.94,Default,KURUMI,0,0,0,,Hey, are you having fun right now?
+Dialogue: 0,1:02:58.52,1:02:59.65,Default,RANKO,0,0,0,,I was, until recent—
+Dialogue: 0,1:02:59.65,1:03:02.82,Default,KURUMI,0,0,0,,Remember what you said back then?
+Dialogue: 0,1:03:02.78,1:03:05.28,Default,KURUMI,0,0,0,,About going with the flow or whatever?
+Dialogue: 0,1:03:05.61,1:03:07.41,Default,KURUMI,0,0,0,,I don't think I can.
+Dialogue: 0,1:03:08.20,1:03:09.91,Default,KURUMI,0,0,0,,I'm going crazy.
+Dialogue: 0,1:03:12.20,1:03:15.96,Default,RANKO,0,0,0,,I have my doubts about \Nwhere this is going, too.
+Dialogue: 0,1:03:16.33,1:03:19.92,Default,RANKO,0,0,0,,And we're at the stage where \Nwe need to make our career choices.
+Dialogue: 0,1:03:19.92,1:03:23.67,Default,KURUMI,0,0,0,,Did you notice that Mika's stopped smiling?
+Dialogue: 0,1:03:24.42,1:03:25.51,Default,RANKO,0,0,0,,Yes.
+Dialogue: 0,1:03:25.47,1:03:29.81,Default,KURUMI,0,0,0,,People keep running their mouths \Neven though they know nothing about her.
+Dialogue: 0,1:03:27.43,1:03:28.51,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}I liked her most out \Nof all the members. Too bad.\N\N
+Dialogue: 0,1:03:27.43,1:03:28.51,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}She's probably not improving \Nbecause she's goofing off with guys all the time.\N\N
+Dialogue: 0,1:03:27.43,1:03:28.51,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}Who becomes an idol when they have a boyfriend? \NAnd here I was rooting for her
+Dialogue: 0,1:03:28.51,1:03:30.89,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}I wish people who weren't fans\N would just stfu with their hate\N\N
+Dialogue: 0,1:03:30.18,1:03:32.68,Default,KURUMI,0,0,0,,Is this normal in showbiz?
+Dialogue: 0,1:03:30.93,1:03:32.68,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H371F1D&}I hope she can get through this
+Dialogue: 0,1:03:33.56,1:03:36.31,Default,KURUMI,0,0,0,,Why would anyone even want to be famous?
+Dialogue: 0,1:03:36.31,1:03:40.82,Default,RANKO,0,0,0,,I suppose they want the approval \Nof a large group of people.
+Dialogue: 0,1:03:40.82,1:03:42.57,Default,KURUMI,0,0,0,,I don't get it.
+Dialogue: 0,1:03:43.24,1:03:45.24,Default,KURUMI,0,0,0,,I couldn't care less what people think.
+Dialogue: 0,1:03:45.53,1:03:47.07,Default,RANKO,0,0,0,,Kurumi...
+Dialogue: 0,1:03:48.12,1:03:52.29,Default,RANKO,0,0,0,,We're here today because \Nfate brought us together.
+Dialogue: 0,1:03:52.29,1:03:55.71,Default,RANKO,0,0,0,,This is something we may never get \Nthe chance to experience ever again.
+Dialogue: 0,1:03:55.71,1:03:59.29,sign_generic,SIGN,0,0,0,,{\an8\3c&H9E5E22&\c&H00B9D7&\b1}Go See the World\N{\c&HE2E9F2&}Solo overseas trips\N A dream departure to the Philippines
+Dialogue: 0,1:03:56.50,1:03:59.29,Default,KURUMI,0,0,0,,Going with the flow is a huge gamble.
+Dialogue: 0,1:03:59.29,1:04:02.80,Default,RANKO,0,0,0,,But it's a gamble that may \Nmake our dreams come true.
+Dialogue: 0,1:04:03.63,1:04:05.55,Default,KURUMI,0,0,0,,And what is your dream?
+Dialogue: 0,1:04:05.88,1:04:08.84,Default,KURUMI,0,0,0,,Will it really come true by living like this?
+Dialogue: 0,1:04:09.22,1:04:11.30,Default,RANKO,0,0,0,,I don't know, but...
+Dialogue: 0,1:04:11.30,1:04:14.06,Default,KURUMI,0,0,0,,Forget it. Don't say any more.
+Dialogue: 0,1:04:15.06,1:04:21.36,Default,KURUMI,0,0,0,,Please. Set me free before I go insane.
+Dialogue: 0,1:04:42.13,1:04:43.25,Default,KURUMI,0,0,0,,No!
+Dialogue: 0,1:04:43.21,1:04:44.63,Default,AGENCYSTAFF,0,0,0,,Wait, Taiga!
+Dialogue: 0,1:04:44.63,1:04:45.55,Default,AGENCYSTAFF,0,0,0,,Kurumi!
+Dialogue: 0,1:04:45.55,1:04:48.05,Default,KURUMI,0,0,0,,I'm done! I am so done!
+Dialogue: 0,1:04:48.05,1:04:50.26,Default,KURUMI,0,0,0,,I don't wanna be on TV!
+Dialogue: 0,1:04:50.26,1:04:52.35,Default,KURUMI,0,0,0,,Why is this happening?
+Dialogue: 0,1:04:52.35,1:04:54.06,Default,KURUMI,0,0,0,,I hate this!
+Dialogue: 0,1:04:54.06,1:04:56.52,Default,KURUMI,0,0,0,,I'm losing myself!
+Dialogue: 0,1:04:56.52,1:05:00.15,Default,KURUMI,0,0,0,,I don't care about this! \NI don't care about being an idol!
+Dialogue: 0,1:05:00.15,1:05:03.61,Default,KURUMI,0,0,0,,Just let me go! Leave me alone!
+Dialogue: 0,1:05:03.61,1:05:05.15,Default,KURUMI,0,0,0,,Please!
+Dialogue: 0,1:05:13.12,1:05:14.58,Default,RANKO,0,0,0,,What are you planning to do?
+Dialogue: 0,1:05:14.91,1:05:16.91,Default,YUU,0,0,0,,I need to talk to Kurumi.
+Dialogue: 0,1:05:16.87,1:05:18.79,Default,YUU,0,0,0,,We've got a shoot tomorrow, y'know?
+Dialogue: 0,1:05:19.21,1:05:22.38,Default,RANKO,0,0,0,,You really don't understand a thing.
+Dialogue: 0,1:05:23.54,1:05:25.38,Default,RANKO,0,0,0,,Kurumi can't take any more.
+Dialogue: 0,1:05:25.80,1:05:28.34,Default,YUU,0,0,0,,What do you mean?
+Dialogue: 0,1:05:28.30,1:05:33.39,Default,RANKO,0,0,0,,You know she never enjoyed \Nbeing in the spotlight.
+Dialogue: 0,1:05:35.35,1:05:36.89,Default,YUU,0,0,0,,So what now?
+Dialogue: 0,1:05:37.56,1:05:40.64,Default,RANKO,0,0,0,,Let her go back to a normal life.
+Dialogue: 0,1:05:40.64,1:05:42.94,Default,YUU,0,0,0,,But we've made it this far.
+Dialogue: 0,1:05:44.15,1:05:45.65,Default,YUU,0,0,0,,And you want to quit?
+Dialogue: 0,1:05:45.65,1:05:50.32,Default,RANKO,0,0,0,,That's right. I've come \Nto realize something myself.
+Dialogue: 0,1:05:50.32,1:05:52.49,Default,RANKO,0,0,0,,Being an idol is no fun at all.
+Dialogue: 0,1:05:53.74,1:05:55.62,Default,YUU,0,0,0,,That makes no sense!
+Dialogue: 0,1:05:55.62,1:05:59.08,Default,YUU,0,0,0,,We can wear pretty clothes, \Nhave cute hairstyles,
+Dialogue: 0,1:05:59.08,1:06:01.50,Default,YUU,0,0,0,,and bask in the spotlight in the studio...
+Dialogue: 0,1:06:01.50,1:06:04.17,Default,YUU,0,0,0,,Do you have any idea how lucky we are?!
+Dialogue: 0,1:06:04.17,1:06:08.67,Default,RANKO,0,0,0,,You find that fun because you've \Nalways been a fan of idols.
+Dialogue: 0,1:06:08.67,1:06:10.38,Default,YUU,0,0,0,,That can't be true!
+Dialogue: 0,1:06:10.34,1:06:13.22,Default,YUU,0,0,0,,I'm sure you'll find it fun \Nonce you get used to it, too!
+Dialogue: 0,1:06:14.26,1:06:15.22,Default,YUU,0,0,0,,I mean...
+Dialogue: 0,1:06:15.22,1:06:19.89,Default,YUU,0,0,0,,Idols can put smiles \Non so many people's faces!
+Dialogue: 0,1:06:19.89,1:06:22.60,Default,YUU,0,0,0,,Could there be a more \Nwonderful line of work?!
+Dialogue: 0,1:06:23.10,1:06:26.06,Default,MIKA,0,0,0,,B-But you...
+Dialogue: 0,1:06:27.19,1:06:31.86,Default,MIKA,0,0,0,,But you can't even put \Na smile on your friend's face.
+Dialogue: 0,1:06:31.86,1:06:33.11,Default,YUU,0,0,0,,Wha?
+Dialogue: 0,1:06:36.28,1:06:40.45,Default,MIKA,0,0,0,,Something's not right with you now.
+Dialogue: 0,1:06:41.62,1:06:43.08,Default,MIKA,0,0,0,,You're scary.
+Dialogue: 0,1:06:46.46,1:06:47.42,Default,RANKO,0,0,0,,Mika!
+Dialogue: 0,1:07:18.33,1:07:20.04,Default,YUU,0,0,0,,{\i1}A few days later,
+Dialogue: 0,1:07:20.91,1:07:22.95,Default,YUU,0,0,0,,{\i1}the agency called and told me
+Dialogue: 0,1:07:22.95,1:07:25.67,Default,YUU,0,0,0,,{\i1}the three of them were released \Nfrom their contracts.
+Dialogue: 0,1:07:24.41,1:07:26.92,sign_generic,SIGN,0,0,0,,{\an9\b1\c&H4C6F76&\3c&H645754&\fs45\fnComic Sans MS}Things to do after making our idol debuts\N{\b0\c&H252829&}Lyrics -> New song\NConcert\N (at a big venue), like at a dome\N Radio\NMagazine->Aim for the cover\NTV Series Appearance New show\N Improve the social media strategy!\N Put in the work
+Dialogue: 0,1:07:26.92,1:07:29.92,sign_generic,SIGN,0,0,0,,{\an7\3c&H776766&\c&HC3B2AF&\fnTimes New Roman}NEWS (TBD)\N{\c&H773531&\fnArial\fs39\3c&H979497&\b1}Yuu Azuma {\b0\c&H281210&}x{\b1} {\c&H617633&}Mika Kamei {\b0\c&H281210&}x{\b1} {\c&H338585&}Kurumi Taiga {\b0\c&H281210&}x{\b1} {\c&H633E87&}Ranko Katori
+Dialogue: 0,1:07:26.92,1:07:32.92,Default,YUU,0,0,0,,{\i1}A different segment replaced \Nthe NEWS segment on our TV show.
+Dialogue: 0,1:07:33.59,1:07:36.22,Default,YUU,0,0,0,,{\i1}And I stopped getting any work at all.
+Dialogue: 0,1:07:39.97,1:07:42.56,Default,YUUMUM,0,0,0,,Yuu, how are you feeling?
+Dialogue: 0,1:07:44.52,1:07:47.40,Default,YUUMUM,0,0,0,,A teacher from your school called.
+Dialogue: 0,1:07:47.40,1:07:49.77,Default,YUUMUM,0,0,0,,Said the staff's worried about you.
+Dialogue: 0,1:07:53.19,1:07:56.49,Default,YUUMUM,0,0,0,,Please eat lunch. Even a little will do.
+Dialogue: 0,1:08:09.46,1:08:13.51,Default,YUUMUM,0,0,0,,Yuu! You can't sleep forever.
+Dialogue: 0,1:08:14.34,1:08:15.34,Default,YUUMUM,0,0,0,,Come on.
+Dialogue: 0,1:08:35.61,1:08:37.86,Default,YUU,0,0,0,,Hello. This is Azuma.
+Dialogue: 0,1:08:37.86,1:08:39.78,Default,ENDO,0,0,0,,{\i1}Oh, hello, Azuma.
+Dialogue: 0,1:08:40.16,1:08:42.87,Default,ENDO,0,0,0,,{\i1}I'm calling regarding work.
+Dialogue: 0,1:08:44.54,1:08:47.58,Default,ENDO,0,0,0,,{\i1}We've finished the paperwork \Nfor the other three.
+Dialogue: 0,1:08:47.79,1:08:48.87,Default,ENDO,0,0,0,,{\i1}What will you do?
+Dialogue: 0,1:08:53.25,1:08:55.17,Default,YUU,0,0,0,,I'd like to quit, too.
+Dialogue: 0,1:08:57.84,1:09:02.26,Default,YUU,0,0,0,,{\i1}I'd finally attained the status \Nof idol, or so I thought.
+Dialogue: 0,1:09:02.22,1:09:04.89,Default,YUU,0,0,0,,{\i1}But it slipped through \Nmy hands all too quickly.
+Dialogue: 0,1:09:14.65,1:09:18.28,Default,YUUMUM,0,0,0,,I know how you feel, \Nbut you should really go to school.
+Dialogue: 0,1:09:21.32,1:09:24.20,Default,YUUMUM,0,0,0,,Go on, get going. Have a nice day.
+Dialogue: 0,1:09:53.81,1:09:56.61,Default,AKKO,0,0,0,,Oh, it's rare to see you in school.
+Dialogue: 0,1:09:56.61,1:09:59.24,Default,AKKO,0,0,0,,Do you have more free time now?
+Dialogue: 0,1:10:00.11,1:10:05.08,Default,AKKO,0,0,0,,Let me know if you need any help at school.
+Dialogue: 0,1:10:08.24,1:10:09.58,Default,YUU,0,0,0,,Thank you.
+Dialogue: 0,1:10:10.08,1:10:12.71,Default,YUU,0,0,0,,I know you've been bitching about me, okay?
+Dialogue: 0,1:10:20.59,1:10:23.01,Default,YUU,0,0,0,,Why did I do that?
+Dialogue: 0,1:10:33.19,1:10:35.40,Default,ITAMI,0,0,0,,Oh, hey, Ajima!
+Dialogue: 0,1:10:36.86,1:10:38.82,Default,ITAMI,0,0,0,,Long time, no see.
+Dialogue: 0,1:10:39.73,1:10:41.53,Default,ITAMI,0,0,0,,How have you been?
+Dialogue: 0,1:10:41.53,1:10:45.12,Default,ITAMI,0,0,0,,Are the other NEWS members well?
+Dialogue: 0,1:10:48.03,1:10:50.45,Default,YUU,0,0,0,,We quit. Everything.
+Dialogue: 0,1:10:50.45,1:10:53.16,Default,ITAMI,0,0,0,,Oh, is that so?
+Dialogue: 0,1:10:53.54,1:10:56.17,Default,ITAMI,0,0,0,,What will you do moving forward?
+Dialogue: 0,1:10:59.05,1:11:00.67,Default,YUU,0,0,0,,Moving forward?
+Dialogue: 0,1:11:08.22,1:11:09.60,Default,YUU,0,0,0,,Moving forward...
+Dialogue: 0,1:11:12.23,1:11:15.23,sign_generic,SIGN,0,0,0,,{\an9\fs45\3c&H7CF57D&\c&H0C1104&}Here's the splits data\N\N We'll all be writing the lyrics for this song\N\N Homework for the next time we meet\N\N Going NEWS with a Free Pass\N\N I wrote the chorus, check it out!
+Dialogue: 0,1:11:17.11,1:11:19.40,Default,YUU,0,0,0,,I wonder what everyone's up to.
+Dialogue: 0,1:11:25.86,1:11:27.24,Default,YUU,0,0,0,,Here on...
+Dialogue: 0,1:11:27.24,1:11:29.58,Default,SCHOOLGIRL1,0,0,0,,Again, I haven't decided yet.
+Dialogue: 0,1:11:29.53,1:11:32.25,Default,SCHOOLGIRL2,0,0,0,,Hurry up. We're third-years starting next month.
+Dialogue: 0,1:11:32.25,1:11:35.04,Default,SCHOOLGIRL1,0,0,0,,I don't know what I'd go to college for.
+Dialogue: 0,1:11:35.00,1:11:36.83,Default,SCHOOLGIRL2,0,0,0,,Then what are your career plans?
+Dialogue: 0,1:11:36.83,1:11:38.42,Default,SCHOOLGIRL1,0,0,0,,Secret.
+Dialogue: 0,1:11:38.42,1:11:40.63,Default,SCHOOLGIRL2,0,0,0,,So you do have plans. Good.
+Dialogue: 0,1:11:40.63,1:11:42.71,Default,SCHOOLGIRL1,0,0,0,,What about you, huh?
+Dialogue: 0,1:11:42.71,1:11:45.93,Default,SCHOOLGIRL2,0,0,0,,The coolest job, which \Nrequires tons of studying.
+Dialogue: 0,1:11:45.93,1:11:48.09,Default,SCHOOLGIRL1,0,0,0,,Huh? The heck's that?
+Dialogue: 0,1:11:48.05,1:11:50.51,Default,SCHOOLGIRL2,0,0,0,,Uh... like... astronaut?
+Dialogue: 0,1:11:50.51,1:11:51.97,Default,SCHOOLGIRL1,0,0,0,,Oh, nice.
+Dialogue: 0,1:11:51.93,1:11:53.10,Default,YUU,0,0,0,,Moving forward...
+Dialogue: 0,1:11:55.98,1:11:58.02,sign_generic,SIGN,0,0,0,,{\an9\3c&H7A4955&}Koga
+Dialogue: 0,1:12:00.15,1:12:01.32,Default,YUU,0,0,0,,Hello.
+Dialogue: 0,1:12:01.32,1:12:03.15,Default,KOGA,0,0,0,,{\i1}Oh, Azumacchi, long time no talk!
+Dialogue: 0,1:12:03.15,1:12:04.36,Default,KOGA,0,0,0,,{\i1}You doin' all right?
+Dialogue: 0,1:12:04.36,1:12:05.78,Default,YUU,0,0,0,,Y-Yeah.
+Dialogue: 0,1:12:05.74,1:12:07.70,Default,KOGA,0,0,0,,{\i1}Must've been rough.
+Dialogue: 0,1:12:07.70,1:12:12.24,Default,KOGA,0,0,0,,{\i1}I had to deal with a whole mess \Nafter NEWS left.
+Dialogue: 0,1:12:12.24,1:12:13.37,Default,YUU,0,0,0,,Sorry about that.
+Dialogue: 0,1:12:13.37,1:12:14.79,Default,KOGA,0,0,0,,{\i1}Oh, don't be.
+Dialogue: 0,1:12:14.79,1:12:16.54,Default,KOGA,0,0,0,,{\i1}Wait, that's not why I called.
+Dialogue: 0,1:12:16.54,1:12:19.25,Default,KOGA,0,0,0,,{\i1}I just wanted to let you know.
+Dialogue: 0,1:12:19.21,1:12:20.17,Default,YUU,0,0,0,,What?
+Dialogue: 0,1:12:20.17,1:12:24.09,Default,KOGA,0,0,0,,{\i1}We're releasing an album with all \Nthe songs featured on the show soon.
+Dialogue: 0,1:12:20.17,1:12:27.22,sign_generic,SIGN,0,0,0,,{\c&H72E4FF&\3c&H1A1518&\an8}Train arriving
+Dialogue: 0,1:12:24.09,1:12:27.22,Default,KOGA,0,0,0,,{\i1}NEWS's song will also be part of it.
+Dialogue: 0,1:12:28.38,1:12:30.64,Default,KOGA,0,0,0,,{\i1}A bit late for all that, huh?
+Dialogue: 0,1:12:30.64,1:12:33.43,Default,KOGA,0,0,0,,{\i1}But I figured I should let you know.
+Dialogue: 0,1:12:33.89,1:12:38.90,Default,KOGA,0,0,0,,{\i1}I got to experience a ton of \Nfun times thanks to you girls.
+Dialogue: 0,1:12:38.90,1:12:41.15,Default,KOGA,0,0,0,,{\i1}Thank you so much, really.
+Dialogue: 0,1:12:44.78,1:12:48.95,Default,YUU,0,0,0,,No... thank you for everything.
+Dialogue: 0,1:12:57.66,1:12:58.87,Default,COMEDIAN1,0,0,0,,{\i1}Who told you that?
+Dialogue: 0,1:12:57.66,1:13:00.92,sign_generic,SIGN,0,0,0,,{\an9\c&HC18B8B&\b1\3c&HF9FFFF&}Crazy x 2\N{\fs75\c&HD082FF&}Fr{\c&H8E80F0&}id{\c&H3EDFE1&}ay{\c&HBCE868&}s
+Dialogue: 0,1:12:58.87,1:12:59.71,Default,COMEDIAN2,0,0,0,,{\i1}My bro.
+Dialogue: 0,1:12:59.67,1:13:00.92,Default,COMEDIAN1,0,0,0,,{\i1}Ah, your older brother.
+Dialogue: 0,1:13:00.92,1:13:05.09,Default,COMEDIAN2,0,0,0,,{\i1}So, get this. It was my mom, \Nmy mom's mom's only daughter,
+Dialogue: 0,1:13:05.09,1:13:08.34,Default,COMEDIAN2,0,0,0,,{\i1}and my mom's mom's husband's only \Ndaughter. Three of them in total.
+Dialogue: 0,1:13:08.34,1:13:09.59,Default,COMEDIAN1,0,0,0,,{\i1}That's just your mom!
+Dialogue: 0,1:13:17.02,1:13:18.69,Default,YUUMUM,0,0,0,,What are the other girls up to?
+Dialogue: 0,1:13:18.69,1:13:19.69,Default,YUU,0,0,0,,Huh?
+Dialogue: 0,1:13:20.19,1:13:21.90,Default,YUUMUM,0,0,0,,From NEWS.
+Dialogue: 0,1:13:25.11,1:13:27.24,Default,YUUMUM,0,0,0,,You haven't been in touch?
+Dialogue: 0,1:13:28.24,1:13:29.28,Default,YUU,0,0,0,,No.
+Dialogue: 0,1:13:29.70,1:13:30.86,Default,YUUMUM,0,0,0,,I see.
+Dialogue: 0,1:13:32.12,1:13:33.07,Default,YUU,0,0,0,,Tell me...
+Dialogue: 0,1:13:35.70,1:13:40.75,Default,YUU,0,0,0,,I'm a nasty girl, aren't I?
+Dialogue: 0,1:13:47.17,1:13:51.18,Default,YUUMUM,0,0,0,,You can be at times. \NBut you can also be the exact opposite.
+Dialogue: 0,1:13:51.18,1:13:52.43,Default,YUUMUM,0,0,0,,That's my Yuu.
+Dialogue: 0,1:14:13.70,1:14:18.33,sign_generic,SIGN,0,0,0,,{\an8\c&H362922&\3c&H88706D&\fnComic Sans MS\fs75\fade(1,1200)}My exit. I am...
+Dialogue: 0,1:14:35.68,1:14:37.01,Default,MIKA,0,0,0,,Azuma?
+Dialogue: 0,1:14:42.52,1:14:43.73,Default,YUU,0,0,0,,Been a while.
+Dialogue: 0,1:14:45.73,1:14:47.44,Default,YUU,0,0,0,,Sorry to show up randomly.
+Dialogue: 0,1:14:47.86,1:14:48.90,Default,MIKA,0,0,0,,It's fine.
+Dialogue: 0,1:14:50.99,1:14:55.41,Default,YUU,0,0,0,,Hey, there's something I want to ask you.
+Dialogue: 0,1:14:55.41,1:14:57.28,Default,MIKA,0,0,0,,What is it?
+Dialogue: 0,1:14:59.16,1:15:02.87,Default,YUU,0,0,0,,Could you tell me about how I used to be?
+Dialogue: 0,1:15:08.13,1:15:10.42,Default,MIKA,0,0,0,,You don't remember, do you?
+Dialogue: 0,1:15:10.76,1:15:14.84,Default,MIKA,0,0,0,,When I was ostracized by both our \Nclassmates and our teachers,
+Dialogue: 0,1:15:14.80,1:15:17.89,Default,MIKA,0,0,0,,you were the only one who would talk to me.
+Dialogue: 0,1:15:19.68,1:15:24.14,Default,MIKA,0,0,0,,I was so worried that it'd cause you \Nto be bullied with me.
+Dialogue: 0,1:15:24.64,1:15:27.11,Default,MIKA,0,0,0,,But you know what you said?
+Dialogue: 0,1:15:27.48,1:15:31.44,Default,MIKA,0,0,0,,"I'm talking to her because I need \Nsomething. I don't get why you'd stop me.
+Dialogue: 0,1:15:31.44,1:15:36.03,Default,MIKA,0,0,0,,I don't take orders from \Npeople I don't respect."
+Dialogue: 0,1:15:36.36,1:15:38.87,Default,YUU,0,0,0,,So I was always combative.
+Dialogue: 0,1:15:38.87,1:15:39.78,Default,MIKA,0,0,0,,No.
+Dialogue: 0,1:15:39.78,1:15:42.20,Default,MIKA,0,0,0,,You were so cool.
+Dialogue: 0,1:15:42.20,1:15:45.67,Default,MIKA,0,0,0,,Pretty and smart, and you never cried.
+Dialogue: 0,1:15:49.71,1:15:55.55,Default,MIKA,0,0,0,,When you moved to Canada, \NI stopped going to school.
+Dialogue: 0,1:15:56.13,1:16:01.14,Default,MIKA,0,0,0,,I came here to study instead, applied to \Na different middle school, altered my face,
+Dialogue: 0,1:16:01.14,1:16:02.89,Default,MIKA,0,0,0,,and transformed myself.
+Dialogue: 0,1:16:03.43,1:16:05.69,Default,MIKA,0,0,0,,But it didn't work.
+Dialogue: 0,1:16:06.31,1:16:10.36,Default,MIKA,0,0,0,,Someone in North High talked \Nabout how I was bullied.
+Dialogue: 0,1:16:10.69,1:16:15.40,Default,MIKA,0,0,0,,We're out here in the sticks. \NThese things spread like wildfire.
+Dialogue: 0,1:16:18.74,1:16:20.41,Default,MIKA,0,0,0,,I was so surprised.
+Dialogue: 0,1:16:21.16,1:16:23.20,Default,MIKA,0,0,0,,When I ran into you at the bookstore.
+Dialogue: 0,1:16:24.04,1:16:27.96,Default,MIKA,0,0,0,,It'd been years, but I still \Nrecognized you immediately.
+Dialogue: 0,1:16:28.33,1:16:32.04,Default,MIKA,0,0,0,,I realized that my hero \Nhad come back to Japan.
+Dialogue: 0,1:16:32.04,1:16:34.63,Default,MIKA,0,0,0,,I talked to you before \NI had time to think.
+Dialogue: 0,1:16:36.76,1:16:37.97,Default,MIKA,0,0,0,,Azuma.
+Dialogue: 0,1:16:38.72,1:16:43.01,Default,MIKA,0,0,0,,I was your fan before anybody else was.
+Dialogue: 0,1:16:47.35,1:16:48.90,Default,RJ,0,0,0,,{\i1}I get it.
+Dialogue: 0,1:16:48.90,1:16:51.98,Default,RJ,0,0,0,,{\i1}I always ending up buying them too.
+Dialogue: 0,1:16:51.98,1:16:53.44,Default,RJ,0,0,0,,{\i1}Those darn sausages.
+Dialogue: 0,1:16:54.23,1:16:59.95,Default,RJ,0,0,0,,{\i1}Anyway, our next request is from \NSachi of Niko Kids. This is her message.
+Dialogue: 0,1:16:59.95,1:17:02.49,Default,RJ,0,0,0,,{\i1}"Thank you for really becoming an idol."
+Dialogue: 0,1:17:00.62,1:17:02.49,Default,YUU,0,0,0,,{\an8}Wait, Sachi?
+Dialogue: 0,1:17:02.78,1:17:04.45,Default,RJ,0,0,0,,{\i1}"Dreams do come true, huh?"
+Dialogue: 0,1:17:04.83,1:17:10.12,Default,RJ,0,0,0,,{\i1}Here's a song from Crazy Crazy Fridays' \Ntheme song collection, releasing tomorrow.
+Dialogue: 0,1:17:10.71,1:17:14.46,Default,RJ,0,0,0,,{\i1}This is NEWS (TBD) with "Who I Want to Be."
+Dialogue: 0,1:18:01.72,1:18:03.97,sign_generic,SIGN,0,0,0,,{\an7\fs45\b1\3c&HAC8A7D&\c&H65DFDE&}Penguin Shower / PopA\NLinking Pinkies With You / Yuuko Kosame\NGo Hawaii Road / Waihayama 55\NWho I Want to Be / NEWS (TBD)\NClear Dreams / Nadeshoulder\Nkokoro Bubbles / Vice Venom Presidentz\NYou Are Eccentric / Seven VineGUYS\NSNOW Wink / Tsukushi Natsuno
+Dialogue: 0,1:18:11.73,1:18:13.73,sign_generic,SIGN,0,0,0,,{\bord0\c&H708499&\b1\fs45\frz343.9\pos(1182,183)}My Albums
+Dialogue: 0,1:18:11.73,1:18:13.73,sign_generic,SIGN,0,0,0,,{\c&H49464A&\bord0\fs36\pos(669,579)\frz344.6}Recent
+Dialogue: 0,1:18:11.73,1:18:13.73,sign_generic,SIGN,0,0,0,,{\c&H49464A&\bord0\fs30\pos(1038,693)\frz342.4}NEWS
+Dialogue: 0,1:18:11.73,1:18:13.73,sign_generic,SIGN,0,0,0,,{\c&H49464A&\bord0\fs30\frz344.8\pos(498,1026)}Food
+Dialogue: 0,1:18:54.27,1:18:55.27,Default,YUU,0,0,0,,What?
+Dialogue: 0,1:18:58.07,1:19:00.57,Default,YUU,0,0,0,,I'm sorry, guys.
+Dialogue: 0,1:19:02.32,1:19:06.24,Default,YUU,0,0,0,,I was only thinking about myself.
+Dialogue: 0,1:19:06.78,1:19:10.91,Default,YUU,0,0,0,,I had no problems hurting people \Nto make my dreams come true.
+Dialogue: 0,1:19:11.25,1:19:14.42,Default,YUU,0,0,0,,I assumed that anything was possible for us.
+Dialogue: 0,1:19:15.17,1:19:18.71,Default,YUU,0,0,0,,I really feel bad for \Nputting you through all that.
+Dialogue: 0,1:19:20.00,1:19:21.42,Default,KURUMI,0,0,0,,You know...
+Dialogue: 0,1:19:21.42,1:19:24.01,Default,KURUMI,0,0,0,,I knew how much you wanted it.
+Dialogue: 0,1:19:24.59,1:19:28.51,Default,KURUMI,0,0,0,,But I'm just not cut out to be an idol.
+Dialogue: 0,1:19:29.01,1:19:33.23,Default,KURUMI,0,0,0,,Having an influence on the lives \Nof total strangers scared me.
+Dialogue: 0,1:19:33.64,1:19:36.48,Default,KURUMI,0,0,0,,You can't debug idols, you know what I mean?
+Dialogue: 0,1:19:36.85,1:19:38.94,Default,KURUMI,0,0,0,,Sorry I couldn't be of use.
+Dialogue: 0,1:19:39.23,1:19:44.40,Default,KURUMI,0,0,0,,But thanks to you, I got to make friends \Nfor the first time in my life.
+Dialogue: 0,1:19:47.45,1:19:49.12,Default,MIKA,0,0,0,,I'm sorry, too.
+Dialogue: 0,1:19:49.12,1:19:52.29,Default,MIKA,0,0,0,,I shouldn't have taken \Nthat step half-heartedly.
+Dialogue: 0,1:19:52.62,1:19:56.50,Default,MIKA,0,0,0,,I caused trouble for both my boyfriend and you.
+Dialogue: 0,1:19:56.87,1:20:00.04,Default,MIKA,0,0,0,,But I'm still glad I met you all.
+Dialogue: 0,1:20:00.54,1:20:03.30,Default,MIKA,0,0,0,,Will you still be my friends?
+Dialogue: 0,1:20:03.30,1:20:05.01,Default,KURUMI,0,0,0,,Obviously!
+Dialogue: 0,1:20:05.01,1:20:06.38,Default,KURUMI,0,0,0,,Right, Azuma?
+Dialogue: 0,1:20:08.59,1:20:09.64,Default,YUU,0,0,0,,Of course.
+Dialogue: 0,1:20:11.01,1:20:14.10,Default,YUU,0,0,0,,But there's one thing that I just don't get.
+Dialogue: 0,1:20:14.98,1:20:16.89,Default,YUU,0,0,0,,Is dating really that important?
+Dialogue: 0,1:20:17.81,1:20:20.65,Default,MIKA,0,0,0,,You'll understand once you fall in love.
+Dialogue: 0,1:20:21.94,1:20:23.36,Default,RANKO,0,0,0,,Azuma.
+Dialogue: 0,1:20:23.36,1:20:26.82,Default,RANKO,0,0,0,,I've figured out what I want to do in life.
+Dialogue: 0,1:20:26.82,1:20:27.99,Default,YUU,0,0,0,,Have you really?
+Dialogue: 0,1:20:27.99,1:20:28.99,Default,RANKO,0,0,0,,Yes.
+Dialogue: 0,1:20:32.03,1:20:36.25,Default,RANKO,0,0,0,,I'm going to sign up to civilian \Nsupport groups all across the world.
+Dialogue: 0,1:20:36.25,1:20:37.75,Default,MIKA,0,0,0,,Wait, seriously?!
+Dialogue: 0,1:20:37.75,1:20:38.71,Default,KURUMI,0,0,0,,But college entrances...
+Dialogue: 0,1:20:38.71,1:20:40.04,Default,RANKO,0,0,0,,I'm skipping those.
+Dialogue: 0,1:20:40.46,1:20:43.63,Default,RANKO,0,0,0,,Through our volunteering and idol activities,
+Dialogue: 0,1:20:43.63,1:20:47.47,Default,RANKO,0,0,0,,I realized that I can bring joy \Nto people's lives as well.
+Dialogue: 0,1:20:47.84,1:20:52.89,Default,RANKO,0,0,0,,It's only because I tried becoming an idol \Nwith you that my life's started to change.
+Dialogue: 0,1:20:52.89,1:20:54.72,Default,YUU,0,0,0,,You sure put things into action quickly.
+Dialogue: 0,1:20:56.39,1:21:00.60,Default,RANKO,0,0,0,,I believe you're really \Nnot one to talk, Azuma.
+Dialogue: 0,1:21:06.24,1:21:07.45,Default,YUU,0,0,0,,True that.
+Dialogue: 0,1:21:10.03,1:21:11.70,Default,KURUMI,0,0,0,,So, all said and done,
+Dialogue: 0,1:21:11.70,1:21:16.58,Default,KURUMI,0,0,0,,we may have disbanded, but we're all glad \Nwe gave the idol thing a shot, right?
+Dialogue: 0,1:21:16.58,1:21:17.91,Default,YUU,0,0,0,,Wanna try again, then?
+Dialogue: 0,1:21:17.91,1:21:19.21,Default,KURUMI,0,0,0,,Never.
+Dialogue: 0,1:21:21.38,1:21:23.96,Default,YUU,0,0,0,,I'm happy I got to talk to all of you today.
+Dialogue: 0,1:21:43.11,1:21:46.28,sign_generic,SIGN,0,0,0,,{\an9\3c&H86F892&\c&H234737&}I wish I could see you now\NI sit here hoping\NLaughing at my wishful thinking
+Dialogue: 0,1:21:46.32,1:21:47.28,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H535358&}What is this emotion swirling deep down?\NHow beautiful is the flower blooming in the dark\NWho is the one who whispered that?\NI'll go see now, dragging you with me
+Dialogue: 0,1:21:47.32,1:21:48.24,sign_generic,SIGN,0,0,0,,{\an7\3c&HFFFFFF&\c&H535358&\fade(150,1)}The sunsets we spent fighting back the tears\NCalling them memories, badges of honor\NTrying to beautify, justify\NBut thank you, I wave goodbye to the past
+Dialogue: 0,1:21:48.24,1:21:49.61,Default,YUU,0,0,0,,Is this...
+Dialogue: 0,1:21:49.61,1:21:52.87,Default,KURUMI,0,0,0,,We finished our homework from back then.
+Dialogue: 0,1:21:52.87,1:21:53.78,Default,YUU,0,0,0,,But we...
+Dialogue: 0,1:21:53.74,1:21:56.49,Default,KURUMI,0,0,0,,I take homework very seriously, okay?
+Dialogue: 0,1:21:56.45,1:21:58.00,Default,RANKO,0,0,0,,Likewise.
+Dialogue: 0,1:22:11.26,1:22:13.51,Default,MIKA,0,0,0,,It's complete.
+Dialogue: 0,1:22:14.18,1:22:16.01,Default,KURUMI,0,0,0,,Bit late, but yeah.
+Dialogue: 0,1:22:27.19,1:22:33.03,Default,YUU,0,0,0,,{\i1}I stop in place and embrace \Nthe days passing me by
+Dialogue: 0,1:22:38.08,1:22:42.25,Default,YUU,0,0,0,,{\i1}Wanting to know where I'm going
+Dialogue: 0,1:22:42.21,1:22:47.71,Default,YUU,0,0,0,,{\i1}I look up at the sky to see
+Dialogue: 0,1:22:47.67,1:22:54.18,Default,RANKO,0,0,0,,{\i1}What is this emotion swirling deep down?
+Dialogue: 0,1:22:54.18,1:22:59.18,Default,RANKO,0,0,0,,{\i1}How beautiful is the flower \Nblooming in the dark
+Dialogue: 0,1:22:59.18,1:23:02.18,Default,RANKO,0,0,0,,{\i1}Who is the one who whispered that?
+Dialogue: 0,1:23:02.18,1:23:07.65,Default,RANKO,0,0,0,,{\i1}I'll go see now, dragging you with me
+Dialogue: 0,1:23:08.44,1:23:16.32,Default,ALL,0,0,0,,{\i1}North, East, West, and South we go \Nwith our free pass of youth
+Dialogue: 0,1:23:16.32,1:23:20.33,Default,ALL,0,0,0,,{\i1}A reassuring tailwind
+Dialogue: 0,1:23:20.33,1:23:24.33,Default,ALL,0,0,0,,{\i1}Flutters our skirts
+Dialogue: 0,1:23:24.67,1:23:28.34,Default,ALL,0,0,0,,{\i1}Searching for answers to our problems
+Dialogue: 0,1:23:28.34,1:23:32.34,Default,ALL,0,0,0,,{\i1}The notebook we open seeks \Na smile on our faces
+Dialogue: 0,1:23:32.34,1:23:36.34,Default,ALL,0,0,0,,{\i1}We've changed a little again
+Dialogue: 0,1:23:36.34,1:23:42.47,Default,ALL,0,0,0,,{\i1}More than yesterday, the stars tonight
+Dialogue: 0,1:23:42.47,1:23:49.40,Default,ALL,0,0,0,,{\i1}Shine brighter on our lives
+Dialogue: 0,1:23:59.41,1:24:00.66,Default,RANKO,0,0,0,,Azuma.
+Dialogue: 0,1:24:04.04,1:24:07.04,Default,RANKO,0,0,0,,Thank you for finding me.
+Dialogue: 0,1:24:09.17,1:24:13.71,Default,KURUMI,0,0,0,,You were the first girl \Nto be friends with me.
+Dialogue: 0,1:24:14.09,1:24:16.84,Default,MIKA,0,0,0,,I'll always be rooting for you.
+Dialogue: 0,1:24:17.13,1:24:19.35,Default,MIKA,0,0,0,,You haven't given up, have you?
+Dialogue: 0,1:24:28.19,1:24:33.78,Default,YUU,0,0,0,,I pretended to be selfless while \Nbeing incredibly self-centered.
+Dialogue: 0,1:24:34.32,1:24:37.45,Default,YUU,0,0,0,,I pretended to be nice but \Nhad no issues hurting people.
+Dialogue: 0,1:24:38.16,1:24:42.87,Default,YUU,0,0,0,,I know that I have no right to be an idol.
+Dialogue: 0,1:24:44.58,1:24:49.42,Default,YUU,0,0,0,,But I'm as sore a loser as I am nasty.
+Dialogue: 0,1:24:55.42,1:24:59.09,Default,YUU,0,0,0,,I can't give up, even if I want to.
+Dialogue: 0,1:25:04.93,1:25:06.23,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,1:25:06.23,1:25:09.56,Default,YUU,0,0,0,,It was really a series \Nof incredibly good fortune.
+Dialogue: 0,1:25:09.98,1:25:13.19,Default,YUU,0,0,0,,A random audition \NI passed changed everything.
+Dialogue: 0,1:25:13.98,1:25:17.70,Default,YUU,0,0,0,,Yeah, I volunteered for just \Na little bit back in high school.
+Dialogue: 0,1:25:18.11,1:25:22.45,Default,YUU,0,0,0,,It made me happy when I helped \Nput a smile on somebody's face.
+Dialogue: 0,1:25:22.87,1:25:26.95,Default,YUU,0,0,0,,That's why I want to see lots of people \Nsmile in my current work, too.
+Dialogue: 0,1:25:26.95,1:25:28.21,Default,YUU,0,0,0,,Yeah.
+Dialogue: 0,1:25:28.58,1:25:30.25,Default,YUU,0,0,0,,Thank you very much for having me!
+Dialogue: 0,1:25:32.96,1:25:34.42,Default,YUU,0,0,0,,Good work!
+Dialogue: 0,1:25:34.38,1:25:35.46,Default,GUYS,0,0,0,,You too.
+Dialogue: 0,1:25:35.96,1:25:37.67,Default,GIRLS,0,0,0,,That was a good interview!
+Dialogue: 0,1:25:37.67,1:25:39.05,Default,YUU,0,0,0,,Thanks.
+Dialogue: 0,1:25:39.59,1:25:40.97,Default,DUDE,0,0,0,,Great stuff.
+Dialogue: 0,1:25:40.97,1:25:42.39,Default,YUU,0,0,0,,Thanks for the support.
+Dialogue: 0,1:25:42.39,1:25:44.72,Default,KOGA,0,0,0,,Way to go, Azumacchi!
+Dialogue: 0,1:25:45.06,1:25:46.64,Default,YUU,0,0,0,,Great work today.
+Dialogue: 0,1:25:47.52,1:25:49.23,Default,YUU,0,0,0,,I'm about to go meet the girls.
+Dialogue: 0,1:25:49.23,1:25:52.40,Default,KOGA,0,0,0,,For real? Say hi to to them for me!
+Dialogue: 0,1:26:16.05,1:26:18.59,Default,KURUMI,0,0,0,,It's about this place I went to recently.
+Dialogue: 0,1:26:18.59,1:26:19.84,Default,RANKO,0,0,0,,What about it?
+Dialogue: 0,1:26:19.84,1:26:23.09,Default,KURUMI,0,0,0,,It was a cafe where you \Nmade your own soft cream!
+Dialogue: 0,1:26:23.05,1:26:24.14,Default,MIKA,0,0,0,,Wow.
+Dialogue: 0,1:26:24.09,1:26:25.80,Default,KURUMI,0,0,0,,But I messed up.
+Dialogue: 0,1:26:25.76,1:26:28.10,Default,YUU,0,0,0,,Sorry I'm late.
+Dialogue: 0,1:26:30.18,1:26:31.56,Default,KURUMI,0,0,0,,Azuma!
+Dialogue: 0,1:26:31.56,1:26:32.90,Default,MIKA,0,0,0,,Long time no see.
+Dialogue: 0,1:26:32.85,1:26:34.65,Default,RANKO,0,0,0,,Good evening, Azuma.
+Dialogue: 0,1:26:34.65,1:26:38.19,Default,YUU,0,0,0,,Wow, the baby's really grown. \NYour second child, right?
+Dialogue: 0,1:26:38.19,1:26:40.03,Default,MIKA,0,0,0,,Yeah. I'm seven months along.
+Dialogue: 0,1:26:40.03,1:26:41.36,Default,KURUMI,0,0,0,,And your first?
+Dialogue: 0,1:26:41.36,1:26:44.20,Default,MIKA,0,0,0,,Six years old, about \Nto start elementary school.
+Dialogue: 0,1:26:44.20,1:26:46.74,Default,YUU,0,0,0,,Are you still traveling all \Nthe time, Miss South?
+Dialogue: 0,1:26:46.74,1:26:49.79,Default,RANKO,0,0,0,,Indeed. I was in Laos until this morning.
+Dialogue: 0,1:26:49.79,1:26:51.79,Default,YUU,0,0,0,,How's it going with you, Kurumi?
+Dialogue: 0,1:26:51.79,1:26:53.75,Default,KURUMI,0,0,0,,All-nighters every night.
+Dialogue: 0,1:28:10.41,1:28:11.37,Default,MIKA,0,0,0,,Hey!
+Dialogue: 0,1:28:11.70,1:28:13.12,Default,MIKA,0,0,0,,Take a look.
+Dialogue: 0,1:28:15.33,1:28:17.46,Default,YUU,0,0,0,,Is this...
+Dialogue: 0,1:28:17.79,1:28:19.79,sign_generic,SIGN,0,0,0,,{\an8\b1\c&H8896B6&\fade(300,1)}Welcome back.\NHello, 10 Years Later.\NFrom me to you.
+Dialogue: 0,1:28:55.70,1:28:59.08,Default,YUU,0,0,0,,{\i1}I wanted so desperately to be an idol.
+Dialogue: 0,1:29:00.04,1:29:04.80,Default,YUU,0,0,0,,{\i1}Back then, I was so much \Nmore childish, foolish,
+Dialogue: 0,1:29:04.76,1:29:07.26,Default,YUU,0,0,0,,{\i1}uncool, and so damn cool.
+Dialogue: 0,1:29:08.51,1:29:13.60,Default,YUU,0,0,0,,{\i1}Only people who have made their dreams \Ncome true know the joy that it brings.
+Dialogue: 0,1:29:14.51,1:29:17.31,Default,YUU,0,0,0,,{\i1}That is why I can say, \Nwith my head held high...
+Dialogue: 0,1:29:19.48,1:29:22.86,Default,YUU,0,0,0,,{\i1}Thank you, younger me.
+
