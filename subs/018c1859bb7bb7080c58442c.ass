@@ -1,0 +1,146 @@
+[Script Info]
+Title: Utawarerumono OVA - Princess of Tuskuru
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Diverda Sans Com Medium,70,&H00FFFFFF,&H000000FF,&H002E1107,&HA1000000,-1,0,0,0,97,100,0,0,1,3.5,0.7,2,120,120,55,1
+Style: Sign,Iwata Mincho Pro-Madoka L,70,&H00FFFFFF,&H000000FF,&H002E1107,&HA1000000,-1,0,0,0,100,100,0,0,1,0,0,2,120,120,55,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.54,0:00:06.21,Sign,,0,0,0,,{\blur0.6\c&H000000&\t(0,1500,0.8,\blur0.6\c&HFEFEFE&)\t(3770,4693,\c&H000000&)\fnBrush Strokes\fs110\fsp3\pos(808.67,351)\b0}Utawarerumono
+Dialogue: 0,0:00:06.55,0:00:10.72,Sign,,0,0,0,,{\pos(960,472)\blur0.6\c&H000000&\t(0,1000,0.7,\blur0.6\c&HFEFEFE&)\t(3020,4180,2,\c&H000000&)}The Gorgeous Days of the Princess of Tuskuru
+Dialogue: 10,0:00:35.70,0:00:37.25,Default,,0,0,0,,There, there.
+Dialogue: 10,0:00:38.58,0:00:41.30,Default,,0,0,0,,You don't need to concern yourself with this.
+Dialogue: 10,0:00:41.30,0:00:43.29,Default,,0,0,0,,Kuon is still so small.
+Dialogue: 10,0:00:44.09,0:00:45.30,Default,,0,0,0,,But...
+Dialogue: 10,0:00:45.30,0:00:46.71,Default,,0,0,0,,That's right.
+Dialogue: 10,0:00:46.71,0:00:48.38,Default,,0,0,0,,Ku-chan is still just a little girl.
+Dialogue: 10,0:00:48.38,0:00:49.80,Default,,0,0,0,,It can't be helped.
+Dialogue: 10,0:00:50.30,0:00:52.14,Default,,0,0,0,,This is perfectly normal.
+Dialogue: 10,0:00:52.14,0:00:55.37,Default,,0,0,0,,When I was Kuon's age, I used to do it too.
+Dialogue: 10,0:00:55.37,0:00:57.06,Default,,0,0,0,,You don't need to worry about it.
+Dialogue: 10,0:00:57.52,0:01:01.12,Default,,0,0,0,,I wish Aruruu had worried about it a bit more.
+Dialogue: 10,0:01:01.12,0:01:03.31,Default,,0,0,0,,The laundry was a nightmare.
+Dialogue: 10,0:01:03.65,0:01:05.34,Default,,0,0,0,,Hey, Mother?
+Dialogue: 10,0:01:05.34,0:01:07.57,Default,,0,0,0,,Isn't there a medicine to cure bed-wetting?
+Dialogue: 10,0:01:09.32,0:01:12.07,Default,,0,0,0,,Well...
+Dialogue: 10,0:01:14.07,0:01:16.45,Default,,0,0,0,,Here is your medicine.
+Dialogue: 10,0:01:19.20,0:01:21.33,Default,,0,0,0,,This one...
+Dialogue: 10,0:01:21.64,0:01:26.34,Default,,0,0,0,,It's a standard blend, but it's made \Nfrom Petokato calyx and Nagamororo vines.
+Dialogue: 10,0:01:26.34,0:01:28.50,Default,,0,0,0,,This brings back memories!
+Dialogue: 10,0:01:28.50,0:01:30.99,Default,,0,0,0,,It's so bitter.
+Dialogue: 10,0:01:30.99,0:01:33.51,Default,,0,0,0,,Have you already tried this, Kamyu?
+Dialogue: 10,0:01:33.51,0:01:36.89,Default,,0,0,0,,Eh? What are you talking about?
+Dialogue: 10,0:01:36.89,0:01:38.70,Default,,0,0,0,,It was...
+Dialogue: 10,0:01:38.70,0:01:43.39,Default,,0,0,0,,It wasn't me! It was for a friend of mine.
+Dialogue: 10,0:02:14.05,0:02:15.93,Default,,0,0,0,,It's your turn next, Ku.
+Dialogue: 10,0:02:17.14,0:02:19.26,Default,,0,0,0,,Take this one, and that one.
+Dialogue: 10,0:02:22.35,0:02:25.46,Default,,0,0,0,,Ku-chan, are you okay with it being this bitter?
+Dialogue: 10,0:02:25.46,0:02:28.15,Default,,0,0,0,,Yes, it's delicious.
+Dialogue: 10,0:02:31.07,0:02:34.15,Default,,0,0,0,,And since it's medicine, I have to drink a lot of it.
+Dialogue: 10,0:02:34.49,0:02:38.20,Default,,0,0,0,,I... see...
+Dialogue: 10,0:02:43.16,0:02:46.56,Default,,0,0,0,,Kuon, it's time for bed.
+Dialogue: 10,0:02:46.56,0:02:47.67,Default,,0,0,0,,Ehh...
+Dialogue: 10,0:02:47.67,0:02:49.04,Default,,0,0,0,,No "ehhs."
+Dialogue: 10,0:02:49.46,0:02:50.92,Default,,0,0,0,,Yes, ma'am.
+Dialogue: 10,0:02:53.67,0:02:55.05,Default,,0,0,0,,Mother.
+Dialogue: 10,0:02:55.05,0:02:55.97,Default,,0,0,0,,Big sister.
+Dialogue: 10,0:02:56.30,0:02:57.98,Default,,0,0,0,,Good night.
+Dialogue: 10,0:02:57.98,0:02:59.43,Default,,0,0,0,,Good night, Ku-chan.
+Dialogue: 10,0:03:00.26,0:03:01.93,Default,,0,0,0,,Kuon...
+Dialogue: 10,0:03:09.36,0:03:10.48,Default,,0,0,0,,There, there.
+Dialogue: 10,0:03:13.61,0:03:16.15,Default,,0,0,0,,I've thought it over.
+Dialogue: 10,0:03:16.15,0:03:18.09,Default,,0,0,0,,Exactly.
+Dialogue: 10,0:03:18.09,0:03:20.22,Default,,0,0,0,,Since it's come to this, there's no other way.
+Dialogue: 10,0:03:20.22,0:03:24.14,Default,,0,0,0,,I suggest you wear a diaper while you sleep.
+Dialogue: 10,0:03:24.14,0:03:25.46,Default,,0,0,0,,That's right.
+Dialogue: 10,0:03:25.87,0:03:27.99,Default,,0,0,0,,I don't want to wear a diaper!
+Dialogue: 10,0:03:27.99,0:03:29.52,Default,,0,0,0,,Don't worry about it.
+Dialogue: 10,0:03:29.52,0:03:32.21,Default,,0,0,0,,When I was your age, I wore them too.
+Dialogue: 10,0:03:32.92,0:03:35.07,Default,,0,0,0,,So you should wear one, too.
+Dialogue: 10,0:03:35.07,0:03:35.97,Default,,0,0,0,,We'll be buddies!
+Dialogue: 10,0:03:36.42,0:03:38.72,Default,,0,0,0,,No, no!
+Dialogue: 10,0:03:38.72,0:03:44.41,Default,,0,0,0,,It's okay. I expected this might happen \Nand already prepared a diaper for you.
+Dialogue: 10,0:03:44.41,0:03:49.06,Default,,0,0,0,,Furthermore, the diaper holder is an imperial obi—\Na masterpiece by a master artisan.
+Dialogue: 10,0:03:55.99,0:03:59.16,Default,,0,0,0,,No, no, no!
+Dialogue: 10,0:04:00.07,0:04:01.45,Default,,0,0,0,,Ku, don't be selfish.
+Dialogue: 10,0:04:04.29,0:04:06.08,Default,,0,0,0,,I've heard the problem.
+Dialogue: 10,0:04:06.50,0:04:08.87,Default,,0,0,0,,Leave everything to your father.
+Dialogue: 10,0:04:12.25,0:04:15.88,Default,,0,0,0,,That's why I'd like to ask for your assistance.
+Dialogue: 10,0:04:16.26,0:04:18.38,Default,,0,0,0,,So, Young Master...
+Dialogue: 10,0:04:18.76,0:04:20.91,Default,,0,0,0,,Bed-wetting, bed-wetting...
+Dialogue: 10,0:04:20.91,0:04:23.89,Default,,0,0,0,,Kuon-sama is worried about her bed-wetting...
+Dialogue: 10,0:04:23.89,0:04:27.63,Default,,0,0,0,,I'm sure she's heartbroken over this.
+Dialogue: 10,0:04:27.63,0:04:29.39,Default,,0,0,0,,How terrible...
+Dialogue: 10,0:04:29.39,0:04:30.31,Default,,0,0,0,,How about this:
+Dialogue: 10,0:04:30.73,0:04:33.15,Default,,0,0,0,,For the one who finds a solution, I'll give a spec—
+Dialogue: 10,0:04:44.66,0:04:47.16,Default,,0,0,0,,Yo-Young Master!
+Dialogue: 10,0:04:47.54,0:04:49.20,Default,,0,0,0,,Forget it.
+Dialogue: 10,0:04:49.20,0:04:52.27,Default,,0,0,0,,You didn't hear a word of that.
+Dialogue: 10,0:04:52.27,0:04:54.04,Default,,0,0,0,,Is that understood?
+Dialogue: 10,0:04:54.04,0:04:55.42,Default,,0,0,0,,Yes, sir.
+Dialogue: 10,0:05:10.43,0:05:11.99,Default,,0,0,0,,There, there.
+Dialogue: 10,0:05:11.99,0:05:17.07,Default,,0,0,0,,Ku, I made a diaper holder using Dad's obi.
+Dialogue: 10,0:05:17.07,0:05:19.94,Default,,0,0,0,,This should make you happy!
+Dialogue: 10,0:05:24.95,0:05:28.04,Default,,0,0,0,,Hey, you two!
+Dialogue: 10,0:05:28.45,0:05:32.25,Default,,0,0,0,,I told you that wouldn't work.
+Dialogue: 10,0:05:33.04,0:05:34.08,Default,,0,0,0,,Incomprehensible.
+Dialogue: 10,0:05:35.71,0:05:38.13,Default,,0,0,0,,Those two...
+Dialogue: 10,0:05:40.72,0:05:43.30,Default,,0,0,0,,Mother...
+Dialogue: 10,0:05:46.22,0:05:48.47,Default,,0,0,0,,Ah, if we use {\i1}samaniasube{\i0}...
+Dialogue: 10,0:05:51.27,0:05:57.36,Default,,0,0,0,,There's a mushroom called {\i1}samaniasube{\i0}. \NIt's what cured Aruruu.
+Dialogue: 10,0:06:17.42,0:06:19.23,Default,,0,0,0,,I'm sorry, Kuon.
+Dialogue: 10,0:06:19.23,0:06:20.88,Default,,0,0,0,,It's very rare...
+Dialogue: 10,0:06:20.88,0:06:22.88,Default,,0,0,0,,So...
+Dialogue: 10,0:06:31.43,0:06:33.48,Default,,0,0,0,,I've heard the problem.
+Dialogue: 10,0:06:33.48,0:06:35.85,Default,,0,0,0,,Leave it to your father.
+Dialogue: 10,0:06:36.65,0:06:41.44,Default,,0,0,0,,Whoever brings me a {\i1}samaniasube{\i0} shall receive a reward!
+Dialogue: 10,0:06:41.86,0:06:44.75,Default,,0,0,0,,What is a {\i1}samaniasube{\i0}?
+Dialogue: 10,0:06:44.75,0:06:48.03,Default,,0,0,0,,I've heard it's an incredibly rare mushroom.
+Dialogue: 10,0:06:48.03,0:06:52.37,Default,,0,0,0,,Oh, I've heard of it before. But...
+Dialogue: 10,0:06:58.46,0:07:02.51,Default,,0,0,0,,Kuon-chan, I'd like you to have these.
+Dialogue: 10,0:07:02.84,0:07:06.43,Default,,0,0,0,,You've come at a good time. Here, eat this.
+Dialogue: 10,0:07:08.64,0:07:09.89,Default,,0,0,0,,Take these.
+Dialogue: 10,0:07:11.39,0:07:12.39,Default,,0,0,0,,Eat up.
+Dialogue: 10,0:07:13.89,0:07:14.89,Default,,0,0,0,,It's sweet.
+Dialogue: 10,0:07:20.90,0:07:22.19,Default,,0,0,0,,What happened?
+Dialogue: 10,0:07:22.19,0:07:25.44,Default,,0,0,0,,Everyone is being way too kind.
+Dialogue: 10,0:07:29.87,0:07:31.41,Default,,0,0,0,,Lukewarm...
+Dialogue: 10,0:07:52.85,0:07:56.25,Default,,0,0,0,,Young Master, you seem to be in a good mood.
+Dialogue: 10,0:07:56.25,0:07:59.44,Default,,0,0,0,,I've finally done something for my precious daughter.
+Dialogue: 10,0:08:00.94,0:08:03.69,Default,,0,0,0,,It really does feel good to do a good deed.
+Dialogue: 10,0:08:11.03,0:08:12.70,Default,,0,0,0,,What are you doing?
+Dialogue: 10,0:08:12.70,0:08:14.49,Default,,0,0,0,,Why are you standing so far away—
+Dialogue: 10,0:10:05.73,0:10:07.70,Default,,0,0,0,,{\an8}Diaper!
+Dialogue: 10,0:10:07.70,0:10:09.53,Default,,0,0,0,,{\an8}Diaper!
+Dialogue: 10,0:10:10.44,0:10:12.19,Default,,0,0,0,,{\an8}Diaper!
+Dialogue: 10,0:10:11.78,0:10:14.24,Default,,0,0,0,,I don't want to wear a diaper!
+Dialogue: 10,0:10:13.24,0:10:14.86,Default,,0,0,0,,{\an8}Diaper!
+Dialogue: 10,0:10:15.20,0:10:17.70,Default,,0,0,0,,I won't!
+Dialogue: 10,0:10:19.87,0:10:26.96,Default,,0,0,0,,I am the Antecessor; I shall not wear a diaper!
+Dialogue: 10,0:11:14.26,0:11:16.84,Default,,0,0,0,,I drank way too much last night.
+Dialogue: 10,0:11:19.85,0:11:22.01,Default,,0,0,0,,{\an8}What is this?!
+Dialogue: 10,0:11:21.85,0:11:24.18,Default,,0,0,0,,Young Master! What happened?!
+Dialogue: 10,0:11:22.43,0:11:23.68,Default,,0,0,0,,{\an8}Wait a min—
+Dialogue: 10,0:11:27.90,0:11:30.44,Default,,0,0,0,,Yo-Young Master...
+Dialogue: 10,0:11:34.53,0:11:35.86,Default,,0,0,0,,I-It's a mistake.
+Dialogue: 10,0:11:36.20,0:11:38.11,Default,,0,0,0,,There must be some mistake...
+Dialogue: 10,0:12:02.68,0:12:05.43,Default,,0,0,0,,You two, I believe we need to have a talk.
+Dialogue: 10,0:12:10.98,0:12:18.32,Default,,0,0,0,,I told you that one day your behavior \Nwould come back to haunt you, didn't I?
+Dialogue: 10,0:12:31.33,0:12:32.96,Default,,0,0,0,,Kuon.
+Dialogue: 10,0:12:36.80,0:12:38.47,Default,,0,0,0,,Come over here.
+Dialogue: 10,0:12:39.72,0:12:41.47,Default,,0,0,0,,I... I...
+Dialogue: 10,0:12:41.47,0:12:44.35,Default,,0,0,0,,Come over here right now!
+Dialogue: 10,0:12:45.89,0:12:46.81,Default,,0,0,0,,Omission.
+Dialogue: 10,0:12:51.35,0:12:53.36,Default,,0,0,0,,Over here.
+Dialogue: 10,0:12:58.49,0:13:05.91,Default,,0,0,0,,From that day forward, our little princess remained \Na well-behaved girl and never went wild again.
+Comment: 0,0:00:00.00,0:00:00.00,Default,chptr,0,0,0,,{Episode}
+Comment: 0,0:13:20.78,0:13:20.78,Default,chptr,0,0,0,,{Credits}
+
