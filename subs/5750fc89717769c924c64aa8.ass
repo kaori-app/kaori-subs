@@ -1,0 +1,364 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H32000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H32000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H32000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.12,0:00:03.90,Italics,Narrator,0,0,0,,This is Hattusa,
+Dialogue: 0,0:00:04.39,0:00:08.92,Italics,Narrator,0,0,0,,the capital of the Hittite Empire \Nin the 14th century BCE.
+Dialogue: 0,0:00:10.61,0:00:16.10,Italics,Narrator,0,0,0,,This is the story of a girl \Nwho rides the sultry winds
+Dialogue: 0,0:00:16.67,0:00:18.86,Italics,Narrator,0,0,0,,across the vast stretches of Anatolia.
+Dialogue: 0,0:00:27.37,0:00:31.26,Italics,Yuri,0,0,0,,The wind blows strong, \Nkicking up the dry sand.
+Dialogue: 0,0:00:33.24,0:00:34.99,Italics,Yuri,0,0,0,,The wind blows hot,
+Dialogue: 0,0:00:35.75,0:00:37.78,Italics,Yuri,0,0,0,,and I live under these skies,
+Dialogue: 0,0:00:38.42,0:00:40.98,Italics,Yuri,0,0,0,,on the banks of the red river.
+Dialogue: 0,0:00:38.20,0:00:42.54,Default,Sign,0,0,0,,{\an8}RED RIVER
+Dialogue: 0,0:02:06.00,0:02:11.01,Default,Sign,0,0,0,,{\an8s}A SWORD TO FIGHT
+Dialogue: 0,0:02:07.63,0:02:09.60,Italics,Yuri,0,0,0,,A Sword to Fight.
+Dialogue: 0,0:02:13.51,0:02:14.43,Default,Talos,0,0,0,,Yuri?
+Dialogue: 0,0:02:15.08,0:02:19.18,Default,Talos,0,0,0,,You say you are Prince Kail’s \Nfirst official concubine?
+Dialogue: 0,0:02:19.69,0:02:21.58,Default,Yuri,0,0,0,,A-And who are you?
+Dialogue: 0,0:02:22.00,0:02:24.60,Default,Talos,0,0,0,,Who am I? I am Talos.
+Dialogue: 0,0:02:24.60,0:02:26.19,Default,Yuri,0,0,0,,Talos?
+Dialogue: 0,0:02:26.19,0:02:28.37,Italics,Yuri,0,0,0,,That name sounds familiar.
+Dialogue: 0,0:02:28.37,0:02:30.84,Top,Zuwa,0,0,0,,Where'd you go, wench?
+Dialogue: 0,0:02:30.84,0:02:33.90,Default,Yuri,0,0,0,,Please, pretend you didn't see me! \NThat guy's after me!
+Dialogue: 0,0:02:31.19,0:02:32.61,Top,Zuwa; overlap,0,0,0,,I'll have your head,
+Dialogue: 0,0:02:32.61,0:02:34.76,Top,Zuwa; overlap,0,0,0,,no matter where you run off to!
+Dialogue: 0,0:02:35.32,0:02:38.74,Default,Talos,0,0,0,,If you really are Yuri, \NI cannot ignore you.
+Dialogue: 0,0:02:39.17,0:02:41.34,Top,Zuwa,0,0,0,,You're outside, wench?
+Dialogue: 0,0:02:41.80,0:02:45.25,Default,Yuri,0,0,0,,I {\i1}really{\i0} have to go! \NWe'll talk later, I promise!
+Dialogue: 0,0:02:45.25,0:02:47.51,Default,Talos,0,0,0,,There will be no talk.
+Dialogue: 0,0:02:48.21,0:02:51.91,Top,Zuwa; overlap,0,0,0,,You're mine, minx! I'll have your head!
+Dialogue: 0,0:02:48.52,0:02:51.29,Default,Talos,0,0,0,,Zuwa the Kashuga pursues you.
+Dialogue: 0,0:02:51.29,0:02:54.47,Default,Talos,0,0,0,,Then you are to fight him.
+Dialogue: 0,0:02:54.47,0:02:55.38,Default,Talos,0,0,0,,Come.
+Dialogue: 0,0:02:55.38,0:02:56.57,Default,Yuri,0,0,0,,Wh-Why?
+Dialogue: 0,0:02:56.93,0:02:59.94,Italics,Yuri,0,0,0,,Who the heck is this man?
+Dialogue: 0,0:03:02.72,0:03:06.68,Default,Kikkuri,0,0,0,,Do you not know where \Nthe secret passageway leads?
+Dialogue: 0,0:03:06.68,0:03:08.89,Default,Kail,0,0,0,,No, I haven't the first idea.
+Dialogue: 0,0:03:08.89,0:03:10.82,Default,Hadi,0,0,0,,Um, begging your pardon...
+Dialogue: 0,0:03:11.52,0:03:15.28,Default,Hadi,0,0,0,,I believe it connects to the back \Nof my father's workshop.
+Dialogue: 0,0:03:15.61,0:03:19.88,Default,Kikkuri,0,0,0,,Oh, that's right. The Hatti are \Na smithing and metalworking clan.
+Dialogue: 0,0:03:19.88,0:03:23.78,Default,Kikkuri,0,0,0,,A workshop is ideal in emergencies\N since it contain weapons.
+Dialogue: 0,0:03:23.78,0:03:25.32,Default,Kikkuri,0,0,0,,Let's go, Prince Kail.
+Dialogue: 0,0:03:25.32,0:03:26.12,Default,Kail,0,0,0,,Right.
+Dialogue: 0,0:03:26.12,0:03:31.29,Default,Kail,0,0,0,,That man might seek vengeance \Nagainst Yuri, much like the sisters did.
+Dialogue: 0,0:03:31.29,0:03:32.43,Default,Talos,0,0,0,,We're here.
+Dialogue: 0,0:03:35.58,0:03:36.72,Default,Yuri,0,0,0,,What is this place?
+Dialogue: 0,0:03:37.57,0:03:39.22,Default,Talos,0,0,0,,You won't fight barehanded.
+Dialogue: 0,0:03:39.85,0:03:42.05,Default,Talos,0,0,0,,You may choose one weapon.
+Dialogue: 0,0:03:42.37,0:03:44.47,Default,Yuri,0,0,0,,Why are you doing this to me?
+Dialogue: 0,0:03:44.47,0:03:47.00,Default,Talos,0,0,0,,This is my workshop.
+Dialogue: 0,0:03:47.00,0:03:51.14,Default,Talos,0,0,0,,We Hatti make our living \Nforging these things.
+Dialogue: 0,0:03:51.69,0:03:53.73,Default,Yuri,0,0,0,,Hatti? Tito's clan?
+Dialogue: 0,0:03:54.05,0:03:55.28,Default,Talos,0,0,0,,Indeed.
+Dialogue: 0,0:03:55.28,0:03:59.53,Default,Talos,0,0,0,,If he had lived, \Nhe would've been my successor.
+Dialogue: 0,0:03:59.53,0:04:02.12,Default,Yuri,0,0,0,,So that means you're Tito's father.
+Dialogue: 0,0:04:02.12,0:04:03.60,Default,Talos,0,0,0,,Now, choose.
+Dialogue: 0,0:04:03.60,0:04:05.45,Default,Talos,0,0,0,,If you don't, I'll throw you out.
+Dialogue: 0,0:04:05.45,0:04:09.13,Italics,Yuri,0,0,0,,Oh, I see. He also thinks I killed Tito.
+Dialogue: 0,0:04:10.33,0:04:14.81,Italics,Yuri,0,0,0,,But can I honestly say \NI didn't have a hand in it?
+Dialogue: 0,0:04:16.92,0:04:20.41,Default,Talos,0,0,0,,Go on. Choose your weapon \Nand stand before Zuwa.
+Dialogue: 0,0:04:22.60,0:04:26.02,Italics,Yuri,0,0,0,,Staying in this era is\N pointless if I keep running.
+Dialogue: 0,0:04:26.43,0:04:29.08,Italics,Yuri,0,0,0,,And I'll need a sword to fight.
+Dialogue: 0,0:04:35.21,0:04:37.12,Italics,Yuri,0,0,0,,This sword's all rusted.
+Dialogue: 0,0:04:37.12,0:04:40.20,Italics,Yuri,0,0,0,,Why is it the only one that's rusted\Nout of all these fancy swords?
+Dialogue: 0,0:04:40.87,0:04:44.46,Italics,Yuri,0,0,0,,It looks so shoddy and out of place \Namong all the glitz.
+Dialogue: 0,0:04:45.01,0:04:46.62,Italics,Yuri,0,0,0,,Kind of like me.
+Dialogue: 0,0:04:50.12,0:04:51.91,Italics,Yuri,0,0,0,,And it fits perfectly in my hand.
+Dialogue: 0,0:04:54.13,0:04:56.75,Default,Yuri,0,0,0,,If you don't mind, I'll take this one.
+Dialogue: 0,0:05:02.35,0:05:04.51,Default,Zuwa,0,0,0,,Found you, minx!
+Dialogue: 0,0:05:04.51,0:05:07.29,Default,Zuma,0,0,0,,This time, you're mine!
+Dialogue: 0,0:05:13.71,0:05:14.68,Default,Kail,0,0,0,,Talos!
+Dialogue: 0,0:05:18.13,0:05:21.36,Default,Talos,0,0,0,,Why, Prince Kail. It's been an age.
+Dialogue: 0,0:05:21.36,0:05:22.82,Default,Kail,0,0,0,,Did a girl pass by here?
+Dialogue: 0,0:05:23.24,0:05:26.28,Default,Talos,0,0,0,,I sent her to fight Zuwa before you came.
+Dialogue: 0,0:05:26.28,0:05:27.55,Default,Kail,0,0,0,,What?
+Dialogue: 0,0:05:29.72,0:05:32.70,Default,Talos,0,0,0,,You do not need to fret\Nabout the fate of your maiden.
+Dialogue: 0,0:05:33.31,0:05:34.50,Default,Kail,0,0,0,,Meaning what?
+Dialogue: 0,0:05:34.87,0:05:41.30,Default,Talos,0,0,0,,Hadi, when I had the girl pick a sword,\N she quickly chose correctly.
+Dialogue: 0,0:05:42.13,0:05:43.08,Default,Hadi,0,0,0,,You mean...
+Dialogue: 0,0:05:43.08,0:05:44.51,Default,Kail,0,0,0,,What did she choose?
+Dialogue: 0,0:05:44.51,0:05:49.15,Default,Talos,0,0,0,,Your Highness, you know these lands\N are in a constant state of warfare.
+Dialogue: 0,0:05:49.52,0:05:53.08,Default,Talos,0,0,0,,The Mitanni. The Egyptians.\NAnd the Hittites.
+Dialogue: 0,0:05:53.48,0:05:56.08,Default,Talos,0,0,0,,The three powers battle for supremacy,
+Dialogue: 0,0:05:56.08,0:05:59.78,Default,Talos,0,0,0,,and the smaller nations \Nalso fight each other.
+Dialogue: 0,0:06:00.11,0:06:01.82,Default,Talos,0,0,0,,We of the Hatti tribe
+Dialogue: 0,0:06:01.82,0:06:07.91,Default,Talos,0,0,0,,have always prayed for the goddess of war,\N Ishtar, to come to our side.
+Dialogue: 0,0:06:07.91,0:06:14.33,Default,Talos,0,0,0,,And now the townspeople are hailing \Nyour concubine as Ishtar incarnate.
+Dialogue: 0,0:06:14.33,0:06:17.92,Default,Hadi,0,0,0,,Wait a minute. Is that why \Nyou had Lady Yuri choose a sword?
+Dialogue: 0,0:06:17.92,0:06:21.10,Default,Talos,0,0,0,,Indeed. I put her to the test.
+Dialogue: 0,0:06:21.10,0:06:23.60,Default,Talos,0,0,0,,And she chose the correct blade.
+Dialogue: 0,0:06:24.01,0:06:26.62,Default,Talos,0,0,0,,The same blade we have treasured\N for generations.
+Dialogue: 0,0:06:26.62,0:06:27.93,Default,Kail,0,0,0,,A prized sword?
+Dialogue: 0,0:06:27.93,0:06:29.18,Default,Talos,0,0,0,,Prince Kail.
+Dialogue: 0,0:06:29.51,0:06:32.10,Default,Talos,0,0,0,,The sword your concubine picked out
+Dialogue: 0,0:06:32.10,0:06:36.19,Default,Talos,0,0,0,,is a powerful weapon that will decide \Nwho rules the known world.
+Dialogue: 0,0:06:37.94,0:06:39.65,Default,Zuwa,0,0,0,,Halt, wench!
+Dialogue: 0,0:06:40.98,0:06:42.07,Default,Soldier A,0,0,0,,Lady Yuri?
+Dialogue: 0,0:06:43.08,0:06:43.78,Default,Soldier A,0,0,0,,Zuwa!
+Dialogue: 0,0:06:43.78,0:06:46.03,Default,Soldier B,0,0,0,,Lady Yuri, allow us!
+Dialogue: 0,0:06:46.03,0:06:47.70,Default,Zuwa,0,0,0,,Move, weaklings!
+Dialogue: 0,0:06:51.03,0:06:52.20,Default,Zuwa,0,0,0,,You flea!
+Dialogue: 0,0:06:52.99,0:06:54.36,Italics,Yuri,0,0,0,,He's so strong.
+Dialogue: 0,0:06:54.36,0:06:56.71,Italics,Yuri,0,0,0,,And he has such a large sword.
+Dialogue: 0,0:07:01.54,0:07:02.46,Default,Kail,0,0,0,,Yuri!
+Dialogue: 0,0:07:05.50,0:07:06.51,Default,Kail,0,0,0,,Get my arrows.
+Dialogue: 0,0:07:10.89,0:07:12.81,Italics,Yuri,0,0,0,,That's Tito's torc.
+Dialogue: 0,0:07:14.77,0:07:16.43,Italics,Yuri,0,0,0,,I can't just run away.
+Dialogue: 0,0:07:18.61,0:07:21.22,Default,Zuwa,0,0,0,,You'd face me with that piddling blade?
+Dialogue: 0,0:07:21.22,0:07:24.84,Default,Zuwa,0,0,0,,You want me to cleave you in half \Nalong with your sword?
+Dialogue: 0,0:07:25.57,0:07:26.57,Default,Yuri,0,0,0,,I won't run!
+Dialogue: 0,0:07:27.08,0:07:27.86,Default,Kail,0,0,0,,Yuri!
+Dialogue: 0,0:07:32.31,0:07:34.54,Default,Kail,0,0,0,,She broke Zuwa's sword?
+Dialogue: 0,0:07:35.43,0:07:37.20,Default,Zuwa,0,0,0,,I-Insanity.
+Dialogue: 0,0:07:38.29,0:07:41.04,Default,Yuri,0,0,0,,Wh-What's with this sword?
+Dialogue: 0,0:07:41.04,0:07:43.04,Default,Zuwa,0,0,0,,You're mocking me.
+Dialogue: 0,0:07:43.75,0:07:47.93,Default,Zuwa,0,0,0,,I don't need a blade to rip off your head\N with my bare hands.
+Dialogue: 0,0:07:50.33,0:07:52.05,Default,Kail,0,0,0,,I can't get a clear shot.
+Dialogue: 0,0:07:53.48,0:07:56.48,Default,Yuri,0,0,0,,You're gonna pay for what you did to Tito!
+Dialogue: 0,0:08:00.17,0:08:02.50,Default,Yuri,0,0,0,,Please give me strength.
+Dialogue: 0,0:08:02.50,0:08:03.69,Default,Zuwa,0,0,0,,Whoops.
+Dialogue: 0,0:08:03.69,0:08:06.61,Default,Zuwa,0,0,0,,That pitiful sword \Nwon't stop me crushing you.
+Dialogue: 0,0:08:16.32,0:08:18.26,Default,Kikkuri,0,0,0,,He's dead?
+Dialogue: 0,0:08:18.26,0:08:19.38,Default,Soldier D,0,0,0,,Zuwa's dead?
+Dialogue: 0,0:08:19.38,0:08:20.66,Default,Soldier C,0,0,0,,Really?
+Dialogue: 0,0:08:22.50,0:08:24.79,Default,Soldiers,0,0,0,,Zuwa has perished!
+Dialogue: 0,0:08:24.79,0:08:26.88,Default,Soldier C,0,0,0,,My father can finally rest in peace.
+Dialogue: 0,0:08:26.88,0:08:28.28,Default,Soldier D,0,0,0,,So can my little brother.
+Dialogue: 0,0:08:28.28,0:08:29.76,Default,Ryui,0,0,0,,Sister, look.
+Dialogue: 0,0:08:29.76,0:08:31.19,Default,Shala,0,0,0,,It's Tito's torc.
+Dialogue: 0,0:08:31.19,0:08:33.26,Default,Hadi,0,0,0,,So Zuwa did murder Tito.
+Dialogue: 0,0:08:33.90,0:08:35.20,Default,Hadi,0,0,0,,Lady Yuri.
+Dialogue: 0,0:08:38.48,0:08:40.73,Default,All,0,0,0,,Please accept our apologies.
+Dialogue: 0,0:08:42.06,0:08:43.07,Default,Kail,0,0,0,,Yuri.
+Dialogue: 0,0:08:50.87,0:08:51.87,Italics,Yuri,0,0,0,,Tito.
+Dialogue: 0,0:08:53.34,0:08:54.50,Italics,Yuri,0,0,0,,I...
+Dialogue: 0,0:08:56.17,0:08:58.98,Italics,Yuri,0,0,0,,I haven't taken out the queen yet.
+Dialogue: 0,0:08:59.61,0:09:02.12,Italics,Yuri,0,0,0,,But I've killed Zuwa, the man \Nwho murdered and flayed you.
+Dialogue: 0,0:09:03.80,0:09:04.84,Italics,Yuri,0,0,0,,So...
+Dialogue: 0,0:09:05.67,0:09:09.89,Italics,Yuri,0,0,0,,Can we say I'm halfway\Nto avenging you?
+Dialogue: 0,0:09:10.86,0:09:11.72,Default,Kikkuri,0,0,0,,Huh?
+Dialogue: 0,0:09:11.72,0:09:13.39,Default,Kikkuri,0,0,0,,Is that the morning star?
+Dialogue: 0,0:09:14.40,0:09:17.97,Default,Kikkuri,0,0,0,,No, it's not. It's Lady Yuri!
+Dialogue: 0,0:09:18.33,0:09:22.38,Italics,Yuri,0,0,0,,Tito, now I can send you...
+Dialogue: 0,0:09:22.38,0:09:24.79,Italics,Yuri,0,0,0,,I can send you up to heaven.
+Dialogue: 0,0:09:25.90,0:09:28.31,Default,Soldier D,0,0,0,,Lady Yuri really is the goddess of war!
+Dialogue: 0,0:09:28.31,0:09:30.36,Default,Soldier C,0,0,0,,She's the Ishtar of the Hittites!
+Dialogue: 0,0:09:30.36,0:09:31.84,Top,Soldiers,0,0,0,,Hail Lady Yuri!
+Dialogue: 0,0:09:31.84,0:09:34.82,Top,Soldiers,0,0,0,,Hail Ishtar!
+Dialogue: 0,0:09:32.63,0:09:33.54,Default,Kail,0,0,0,,Yuri!
+Dialogue: 0,0:09:34.82,0:09:36.26,Default,Yuri,0,0,0,,Prince Kail!
+Dialogue: 0,0:09:36.74,0:09:39.26,Default,Yuri,0,0,0,,Sorry for making you worry. I—
+Dialogue: 0,0:09:39.26,0:09:40.00,Default,Yuri,0,0,0,,What?
+Dialogue: 0,0:09:40.69,0:09:43.90,Default,Kail,0,0,0,,Yes, I can hear your heart and pulse.
+Dialogue: 0,0:09:43.90,0:09:45.68,Default,Kail,0,0,0,,And your body's warm.
+Dialogue: 0,0:09:45.68,0:09:47.00,Default,Kail,0,0,0,,Thank the gods.
+Dialogue: 0,0:09:47.29,0:09:48.30,Default,Yuri,0,0,0,,Prince!
+Dialogue: 0,0:09:49.48,0:09:51.34,Default,Kail,0,0,0,,What manner of sword is that?
+Dialogue: 0,0:09:51.72,0:09:54.09,Default,Talos,0,0,0,,What kind do you think it is?
+Dialogue: 0,0:09:54.09,0:09:55.22,Default,Kail,0,0,0,,Talos.
+Dialogue: 0,0:09:57.14,0:10:00.47,Default,Talos,0,0,0,,Lady Yuri, why did you pick that sword?
+Dialogue: 0,0:10:00.47,0:10:04.00,Default,Yuri,0,0,0,,Well, the others were too big for me.
+Dialogue: 0,0:10:04.00,0:10:06.74,Default,Yuri,0,0,0,,But this one came with a rusty scabbard,
+Dialogue: 0,0:10:06.74,0:10:08.86,Default,Yuri,0,0,0,,so I thought it was just \Nan average iron sword.
+Dialogue: 0,0:10:08.86,0:10:10.06,Default,Kail,0,0,0,,Iron?
+Dialogue: 0,0:10:10.06,0:10:12.18,Default,Hadi,0,0,0,,Lady Yuri, you know of iron?
+Dialogue: 0,0:10:12.63,0:10:18.49,Default,Talos,0,0,0,,For you to recognize iron on sight \Nis nothing short of impressive.
+Dialogue: 0,0:10:18.49,0:10:20.12,Default,Yuri,0,0,0,,Why's that?
+Dialogue: 0,0:10:20.12,0:10:23.76,Default,Yuri,0,0,0,,An iron sword isn't \Nthat big a deal, is it?
+Dialogue: 0,0:10:23.76,0:10:28.30,Default,Kail,0,0,0,,Iron is a very rare metal only found\N in stones that fall from the sky.
+Dialogue: 0,0:10:28.88,0:10:33.52,Default,Kail,0,0,0,,Every country in the world \Nwould pay mountains of gold for iron.
+Dialogue: 0,0:10:33.52,0:10:37.14,Default,Kail,0,0,0,,Almost no one has seen iron, \Nyet you recognized it.
+Dialogue: 0,0:10:37.14,0:10:40.34,Italics,Yuri,0,0,0,,They're telling me iron is super rare?
+Dialogue: 0,0:10:40.34,0:10:44.60,Italics,Yuri,0,0,0,,Am I so far back in time\Niron is practically nonexistent?
+Dialogue: 0,0:10:44.60,0:10:47.00,Default,Talos,0,0,0,,But since ancient times,
+Dialogue: 0,0:10:47.00,0:10:51.35,Default,Talos,0,0,0,,our clan has known how to retrieve iron \Nfrom ore found in the earth.
+Dialogue: 0,0:10:51.35,0:10:54.61,Default,Talos,0,0,0,,That knowledge is \Nthe real treasure of the Hatti.
+Dialogue: 0,0:10:54.61,0:10:56.96,Default,Kail,0,0,0,,Your clan knows iron-making?
+Dialogue: 0,0:10:56.96,0:10:58.14,Default,Hadi,0,0,0,,Lady Yuri.
+Dialogue: 0,0:10:58.53,0:11:01.86,Default,Hadi,0,0,0,,You may impose \Nthe ultimate penalty upon us.
+Dialogue: 0,0:11:01.86,0:11:03.34,Default,Hadi,0,0,0,,We were deceived,
+Dialogue: 0,0:11:03.34,0:11:07.17,Default,Hadi,0,0,0,,but harming you, Ishtar herself,\N is still a mortal sin.
+Dialogue: 0,0:11:07.17,0:11:09.52,Default,Yuri,0,0,0,,The death penalty? No way.
+Dialogue: 0,0:11:09.52,0:11:13.83,Default,Yuri,0,0,0,,Prince, Hadi and the twins \Nwere tricked by the queen, right?
+Dialogue: 0,0:11:13.83,0:11:18.11,Default,Kail,0,0,0,,They were, but they still \Ncaused you deadly harm.
+Dialogue: 0,0:11:18.11,0:11:20.55,Default,Kail,0,0,0,,How do you wish to deal with them?
+Dialogue: 0,0:11:20.55,0:11:22.76,Default,Yuri,0,0,0,,I-I'm not doing anything to them.
+Dialogue: 0,0:11:22.76,0:11:26.32,Default,Yuri,0,0,0,,It's my fault in the first place \Nfor not talking to them sooner.
+Dialogue: 0,0:11:26.32,0:11:27.52,Default,Hadi,0,0,0,,Lady Yuri?
+Dialogue: 0,0:11:28.91,0:11:34.34,Default,Kail,0,0,0,,Fortunately for them, very few people\N know that they poisoned you.
+Dialogue: 0,0:11:35.54,0:11:36.28,Default,Kail,0,0,0,,Talos.
+Dialogue: 0,0:11:36.28,0:11:37.01,Default,Talos,0,0,0,,Highness.
+Dialogue: 0,0:11:37.01,0:11:40.11,Default,Kail,0,0,0,,Right now, my palace \Nhas no ladies-in-waiting.
+Dialogue: 0,0:11:40.11,0:11:42.87,Default,Kail,0,0,0,,I wish to provide Yuri \Nwith a handmaid or three.
+Dialogue: 0,0:11:43.21,0:11:48.22,Default,Kail,0,0,0,,Will you have your daughters attend \Nto Yuri as her personal servants?
+Dialogue: 0,0:11:51.20,0:11:53.13,Default,Talos,0,0,0,,I thank you, Your Highness.
+Dialogue: 0,0:11:53.13,0:11:54.81,Italics,Yuri,0,0,0,,Thank god.
+Dialogue: 0,0:11:54.81,0:11:58.44,Italics,Yuri,0,0,0,,I hope this will serve as some \Nform of apology to Tito.
+Dialogue: 0,0:11:58.44,0:12:00.26,Default,Talos,0,0,0,,One more thing, Lady Yuri.
+Dialogue: 0,0:12:00.80,0:12:04.38,Default,Talos,0,0,0,,Our clan has lost the heir \Nto our ironworking secrets.
+Dialogue: 0,0:12:04.96,0:12:09.81,Default,Talos,0,0,0,,But you loved Tito enough\Nto avenge his cruel death.
+Dialogue: 0,0:12:10.15,0:12:15.69,Default,Talos,0,0,0,,So we, the Hatti, will also pass on \Nthe ironworking arts to you.
+Dialogue: 0,0:12:15.69,0:12:20.38,Default,Kail,0,0,0,,You mean Yuri is free to do as she \Nwishes with your iron-making?
+Dialogue: 0,0:12:20.38,0:12:25.95,Default,Talos,0,0,0,,Indeed. We offer to Yuri the very art \Nthat will conquer the world.
+Dialogue: 0,0:12:26.77,0:12:28.02,Default,Yuri,0,0,0,,To me?
+Dialogue: 0,0:12:29.88,0:12:31.46,Default,King,0,0,0,,You've done well, Kail.
+Dialogue: 0,0:12:31.46,0:12:34.04,Default,King,0,0,0,,Not only did you repel the Kashugas,
+Dialogue: 0,0:12:34.04,0:12:36.57,Default,King,0,0,0,,you have returned with \Nthe great prize of iron-making.
+Dialogue: 0,0:12:36.57,0:12:40.59,Default,King,0,0,0,,It will make our military \Nthe most powerful in the world.
+Dialogue: 0,0:12:40.59,0:12:45.72,Default,Kail,0,0,0,,In truth, it was Yuri who was granted \Nthe secrets of iron, not me.
+Dialogue: 0,0:12:46.57,0:12:50.81,Default,King,0,0,0,,All the same, our country \Nnow possesses the secret.
+Dialogue: 0,0:12:50.81,0:12:55.61,Default,King,0,0,0,,We're also now inclined to believe\Nthat your concubine is Ishtar herself.
+Dialogue: 0,0:12:55.61,0:12:57.16,Default,King,0,0,0,,Aren't we, my queen?
+Dialogue: 0,0:12:57.16,0:12:58.44,Default,Nakia,0,0,0,,Undoubtedly.
+Dialogue: 0,0:12:58.98,0:13:03.70,Default,Nakia,0,0,0,,I must applaud you, Prince Kail. \NYou have impeccable taste in women.
+Dialogue: 0,0:13:04.25,0:13:06.36,Default,Kail,0,0,0,,You are very kind, mother.
+Dialogue: 0,0:13:07.16,0:13:12.05,Default,King,0,0,0,,So tell me, Kail. Can we produce \Nthe iron weapons immediately?
+Dialogue: 0,0:13:12.05,0:13:15.78,Default,King,0,0,0,,I would like to have them ready\Nbefore a war with the Mitanni.
+Dialogue: 0,0:13:16.18,0:13:18.28,Default,Kail,0,0,0,,Have the Mitanni made a move?
+Dialogue: 0,0:13:18.28,0:13:22.97,Default,King,0,0,0,,Yes. We believe we will be at war \Nbefore the end of the year.
+Dialogue: 0,0:13:23.28,0:13:25.38,Default,King,0,0,0,,It won't be like our previous skirmishes.
+Dialogue: 0,0:13:25.38,0:13:29.22,Default,King,0,0,0,,This war will determine \Nthe survival of our nation.
+Dialogue: 0,0:13:29.22,0:13:32.52,Default,King,0,0,0,,I have ordered the princes \Nto repatriate from their domains.
+Dialogue: 0,0:13:32.52,0:13:36.00,Default,King,0,0,0,,Kail, I will also expect you \Nto stay prepared.
+Dialogue: 0,0:13:36.00,0:13:36.82,Default,Kail,0,0,0,,Sire.
+Dialogue: 0,0:13:38.19,0:13:40.58,Italics,Kail,0,0,0,,So a war with the Mitanni.
+Dialogue: 0,0:13:41.25,0:13:42.66,Default,King,0,0,0,,And Kail.
+Dialogue: 0,0:13:43.68,0:13:47.05,Default,King,0,0,0,,Your concubine must \Naccompany you into battle again.
+Dialogue: 0,0:13:47.05,0:13:49.36,Default,King,0,0,0,,Whether she's truly Ishtar or not,
+Dialogue: 0,0:13:49.36,0:13:52.04,Default,King,0,0,0,,her presence certainly \Ninspires the troops.
+Dialogue: 0,0:13:52.04,0:13:53.22,Default,King,0,0,0,,Understood?
+Dialogue: 0,0:13:54.54,0:13:56.72,Default,Yuri,0,0,0,,Ah! Wh-Whoa there, boy!
+Dialogue: 0,0:13:56.72,0:13:58.62,Top,Yuri overlap,0,0,0,,Slow down a little!
+Dialogue: 0,0:13:57.04,0:14:00.05,Default,Kikkuri,0,0,0,,You need to sit up straight\N and maintain your balance.
+Dialogue: 0,0:14:00.88,0:14:04.35,Default,Yuri,0,0,0,,I would if I could, but I can't!
+Dialogue: 0,0:14:06.26,0:14:09.62,Default,Kikkuri,0,0,0,,Anyway, why are you so eager \Nto train for battle?
+Dialogue: 0,0:14:09.62,0:14:10.77,Default,Yuri,0,0,0,,Well...
+Dialogue: 0,0:14:11.64,0:14:14.11,Italics,Yuri,0,0,0,,I was able to take revenge\N on Tito's killer,
+Dialogue: 0,0:14:14.11,0:14:16.75,Italics,Yuri,0,0,0,,but I'm going to be here for a while,
+Dialogue: 0,0:14:16.75,0:14:19.54,Italics,Yuri,0,0,0,,and I don't want to be \Na liability for Kail.
+Dialogue: 0,0:14:19.54,0:14:20.90,Default,Hadi,0,0,0,,Lady Yuri.
+Dialogue: 0,0:14:21.43,0:14:23.42,Default,Hadi,0,0,0,,What do you think you're doing?
+Dialogue: 0,0:14:23.42,0:14:25.84,Default,Hadi,0,0,0,,Prince Kail is about to grace us\N with his presence.
+Dialogue: 0,0:14:25.84,0:14:28.31,Default,Shala,0,0,0,,Why would his consort wear\N such an outfit?
+Dialogue: 0,0:14:28.31,0:14:30.02,Default,Ryui,0,0,0,,Come on. Let's go change.
+Dialogue: 0,0:14:30.97,0:14:33.41,Default,Hadi,0,0,0,,Oh, goodness! How fetching!
+Dialogue: 0,0:14:33.41,0:14:35.42,Default,Ryui,0,0,0,,I like this one, too.
+Dialogue: 0,0:14:35.92,0:14:37.84,Default,Shala,0,0,0,,Gorgeous.
+Dialogue: 0,0:14:38.67,0:14:40.19,Default,Yuri,0,0,0,,That's enough now.
+Dialogue: 0,0:14:40.19,0:14:42.49,Default,Yuri,0,0,0,,I look stupid in gowns.
+Dialogue: 0,0:14:42.49,0:14:44.12,Default,Hadi,0,0,0,,No, we insist.
+Dialogue: 0,0:14:44.12,0:14:46.87,Default,Hadi,0,0,0,,We have been hired \Nas your ladies-in-waiting,
+Dialogue: 0,0:14:46.87,0:14:50.76,Default,Hadi,0,0,0,,so we will take care of your hair \Nand skin as well as your attire.
+Dialogue: 0,0:14:50.76,0:14:52.10,Default,Yuri,0,0,0,,Wait, you're gonna bathe me?
+Dialogue: 0,0:14:52.10,0:14:56.21,Default,Shala,0,0,0,,The days are growing hotter, \Nand the dry air will ruin your skin.
+Dialogue: 0,0:14:56.21,0:14:57.15,Default,Hadi,0,0,0,,Yes, indeed.
+Dialogue: 0,0:14:57.53,0:15:00.24,Default,Hadi,0,0,0,,If you are to sleep \Nwith Prince Kail tonight,
+Dialogue: 0,0:15:00.24,0:15:02.77,Default,Hadi,0,0,0,,we need to massage you \Nwith aromatic oils.
+Dialogue: 0,0:15:04.06,0:15:05.49,Default,Kail,0,0,0,,I like that idea.
+Dialogue: 0,0:15:05.49,0:15:08.28,Default,Hadi,0,0,0,,Oh, Your Highness. Welcome back.
+Dialogue: 0,0:15:10.74,0:15:12.12,Default,Yuri,0,0,0,,Get out of here!
+Dialogue: 0,0:15:12.12,0:15:14.52,Default,Ryui,0,0,0,,Wh-Why are you so rude to the prince?
+Dialogue: 0,0:15:14.52,0:15:17.26,Default,Shala,0,0,0,,Why are you ashamed to be seen\Nby the one you bed with?
+Dialogue: 0,0:15:17.83,0:15:20.80,Italics,Yuri,0,0,0,,She'd have a point \Nif I were really his concubine.
+Dialogue: 0,0:15:21.96,0:15:24.58,Italics,Yuri,0,0,0,,But I'm not even that to him.
+Dialogue: 0,0:15:28.97,0:15:30.22,Default,Hadi,0,0,0,,Lady Yuri.
+Dialogue: 0,0:15:30.22,0:15:32.49,Default,Hadi,0,0,0,,You're wearing that outfit again?
+Dialogue: 0,0:15:32.49,0:15:35.18,Default,Yuri,0,0,0,,I'm good. It's the easiest\N to move around in.
+Dialogue: 0,0:15:36.17,0:15:39.90,Default,Guard A,0,0,0,,A word, Your Highness. \NPrince Zannanza has returned home.
+Dialogue: 0,0:15:40.28,0:15:42.36,Default,Kail,0,0,0,,What? Zannanza?
+Dialogue: 0,0:15:43.61,0:15:45.49,Default,Kail,0,0,0,,Zannanza, I welcome you back.
+Dialogue: 0,0:15:46.95,0:15:49.32,Default,Zannanza,0,0,0,,Brother, it's been too long.
+Dialogue: 0,0:15:49.32,0:15:50.57,Default,Kail,0,0,0,,I see you are well.
+Dialogue: 0,0:15:50.57,0:15:53.70,Default,Zannanza,0,0,0,,As always. And you are as I remember.
+Dialogue: 0,0:15:53.70,0:15:58.71,Default,Kail,0,0,0,,Yes. But as you have heard, \Nthe Mitanni seek war with us.
+Dialogue: 0,0:15:58.71,0:16:00.00,Default,Yuri,0,0,0,,Who's that?
+Dialogue: 0,0:16:00.00,0:16:03.70,Default,Ilbani,0,0,0,,Prince Zannanza, \Nfourth in line to the throne.
+Dialogue: 0,0:16:03.70,0:16:06.74,Default,Ilbani,0,0,0,,While he and Kail do not share\N the same mother,
+Dialogue: 0,0:16:06.74,0:16:11.72,Default,Ilbani,0,0,0,,they were raised together and \Ntreat one another as full brothers.
+Dialogue: 0,0:16:11.72,0:16:15.99,Default,Ilbani,0,0,0,,Prince Zannanza is indispensable \Nfor Prince Kail to rule the world.
+Dialogue: 0,0:16:16.35,0:16:18.60,Default,Zannanza,0,0,0,,But anyway, where is \Nyour "goddess," brother?
+Dialogue: 0,0:16:19.21,0:16:20.95,Default,Zannanza,0,0,0,,I've heard the news.
+Dialogue: 0,0:16:20.95,0:16:25.07,Default,Zannanza,0,0,0,,A princess of sublime beauty\Nhas won your heart.
+Dialogue: 0,0:16:25.07,0:16:28.00,Default,Zannanza,0,0,0,,Ah, yes. She certainly is beautiful.
+Dialogue: 0,0:16:30.49,0:16:32.15,Default,Zannanza,0,0,0,,Oh? Have I erred?
+Dialogue: 0,0:16:34.09,0:16:36.66,Default,Zannanza,0,0,0,,This is your consort?
+Dialogue: 0,0:16:37.04,0:16:39.17,Default,Zannanza,0,0,0,,I thought you were a servant boy.
+Dialogue: 0,0:16:39.17,0:16:41.74,Default,Hadi,0,0,0,,We did tell her to change her attire.
+Dialogue: 0,0:16:39.41,0:16:44.04,Top,Zannanza overlap,0,0,0,,No, upon closer inspection, your looks\N and charms are truly one of a kind.
+Dialogue: 0,0:16:44.43,0:16:46.45,Default,Zannanza,0,0,0,,Please forgive me.
+Dialogue: 0,0:16:46.45,0:16:50.24,Default,Zannanza,0,0,0,,She looks very different from \Nyour past lovers, brother.
+Dialogue: 0,0:16:50.24,0:16:51.55,Default,Kail,0,0,0,,Zannanza.
+Dialogue: 0,0:16:51.55,0:16:54.33,Default,Zannanza,0,0,0,,No, I don't doubt you, brother.
+Dialogue: 0,0:16:54.33,0:16:56.62,Default,Zannanza,0,0,0,,You have truly chosen Ishtar incarnate.
+Dialogue: 0,0:16:56.62,0:16:58.56,Default,Zannanza,0,0,0,,We'll beat the Mitanni.
+Dialogue: 0,0:16:58.56,0:17:00.90,Default,Ilbani,0,0,0,,It cannot be any other way.
+Dialogue: 0,0:17:00.90,0:17:05.07,Default,Ilbani,0,0,0,,This war is our prime opportunity \Nto spread Prince Kail's fame.
+Dialogue: 0,0:17:05.07,0:17:06.69,Default,Kikkuri,0,0,0,,All will be well.
+Dialogue: 0,0:17:06.69,0:17:09.32,Default,Kikkuri,0,0,0,,There is no greater warrior \Nthan Prince Kail.
+Dialogue: 0,0:17:09.32,0:17:13.82,Default,Kail,0,0,0,,We mustn't get overconfident.\NDefeat will spell the end of the Hittites.
+Dialogue: 0,0:17:13.82,0:17:17.04,Default,Yuri,0,0,0,,Prince, do you want to rule the world?
+Dialogue: 0,0:17:18.45,0:17:22.40,Default,Kail,0,0,0,,I strive for an ideal governance \Nonce I grace the throne.
+Dialogue: 0,0:17:22.82,0:17:24.62,Default,Kail,0,0,0,,I seek a world without war,
+Dialogue: 0,0:17:24.62,0:17:28.58,Default,Kail,0,0,0,,where we don't invade others \Nand others don't invade us.
+Dialogue: 0,0:17:29.12,0:17:32.99,Default,Kail,0,0,0,,So you see the contradiction \Nin my preparing for battle?
+Dialogue: 0,0:17:34.51,0:17:38.10,Default,Kail,0,0,0,,But there is scant reward\Nfor platitudes in today's world.
+Dialogue: 0,0:17:38.65,0:17:41.26,Default,Kail,0,0,0,,Weak nations get quickly \Noverrun by neighbors.
+Dialogue: 0,0:17:41.89,0:17:44.88,Default,Kail,0,0,0,,Peace is only won \Nthrough the pain of battle.
+Dialogue: 0,0:17:45.40,0:17:47.42,Default,Kail,0,0,0,,If that is necessary for peace,
+Dialogue: 0,0:17:47.77,0:17:50.28,Default,Kail,0,0,0,,then I shall conquer the world.
+Dialogue: 0,0:17:50.28,0:17:52.02,Default,Zannanza,0,0,0,,I'm with you, brother.
+Dialogue: 0,0:17:52.02,0:17:55.23,Default,Zannanza,0,0,0,,Needless to say, I'll assist you \Nin your grand endeavor.
+Dialogue: 0,0:17:56.41,0:17:59.80,Italics,Yuri,0,0,0,,The more I get to know the prince, \Nthe farther out of reach he seems.
+Dialogue: 0,0:18:02.16,0:18:05.73,Default,Yuri,0,0,0,,We're out of wine, so I'll get some more.
+Dialogue: 0,0:18:05.73,0:18:07.09,Default,Kail,0,0,0,,Uh, please.
+Dialogue: 0,0:18:07.59,0:18:12.99,Default,Ilbani,0,0,0,,Your Highness, I am still against \Nyou having a concubine,
+Dialogue: 0,0:18:12.99,0:18:16.22,Default,Ilbani,0,0,0,,but it appears I must accept Lady Yuri.
+Dialogue: 0,0:18:17.12,0:18:22.30,Default,Ilbani,0,0,0,,She will prove useful to you until \Nthe day you take a lawful bride.
+Dialogue: 0,0:18:23.37,0:18:27.94,Default,Kail,0,0,0,,Il, I don't keep Yuri close \Njust because she's Ishtar.
+Dialogue: 0,0:18:47.95,0:18:49.13,Default,Kail,0,0,0,,Yuri.
+Dialogue: 0,0:18:49.93,0:18:51.18,Default,Yuri,0,0,0,,Prince Kail.
+Dialogue: 0,0:18:52.94,0:18:57.09,Default,Kail,0,0,0,,You know, I can have a \N palace built for you.
+Dialogue: 0,0:18:57.09,0:19:00.97,Default,Kail,0,0,0,,You'll be protected by the best guards\N so that we can live apart.
+Dialogue: 0,0:19:01.26,0:19:01.98,Default,Yuri,0,0,0,,What?
+Dialogue: 0,0:19:02.43,0:19:04.93,Default,Kail,0,0,0,,Will you separate from me?
+Dialogue: 0,0:19:05.90,0:19:08.69,Default,Yuri,0,0,0,,I guess it's, uh, an idea.
+Dialogue: 0,0:19:09.17,0:19:12.88,Italics,Yuri,0,0,0,,He needs to find an actual wife, anyway.
+Dialogue: 0,0:19:14.70,0:19:18.32,Default,Yuri,0,0,0,,Well, if that's what you want.
+Dialogue: 0,0:19:22.33,0:19:27.71,Default,Kail,0,0,0,,Keeping you with me would put you\N in the middle of our war.
+Dialogue: 0,0:19:30.80,0:19:35.74,Default,Kail,0,0,0,,You're not my property, \Nyet I'm ensnaring you in my ambitions.
+Dialogue: 0,0:19:36.05,0:19:39.05,Default,Kail,0,0,0,,I'd just be using you.
+Dialogue: 0,0:19:44.88,0:19:47.56,Default,Yuri,0,0,0,,So I'm useful to you?
+Dialogue: 0,0:19:47.56,0:19:49.52,Default,Kail,0,0,0,,Yes, exceedingly so.
+Dialogue: 0,0:19:50.14,0:19:52.90,Default,Kail,0,0,0,,But that wasn't why \NI seized you from the queen.
+Dialogue: 0,0:20:03.74,0:20:05.20,Default,Yuri,0,0,0,,If I won't be a hindrance...
+Dialogue: 0,0:20:07.42,0:20:09.05,Default,Yuri,0,0,0,,then take me with you.
+Dialogue: 0,0:20:12.19,0:20:14.23,Italics,Yuri,0,0,0,,I know he won't be mine.
+Dialogue: 0,0:20:14.23,0:20:15.71,Italics,Yuri,0,0,0,,But right now...
+Dialogue: 0,0:20:16.01,0:20:18.22,Italics,Yuri,0,0,0,,I just want to be with Kail.
+Dialogue: 0,0:20:43.26,0:20:46.41,Italics,Yuri,0,0,0,,I really want to help him.
+Dialogue: 0,0:20:51.06,0:20:52.71,Default,Nakia,0,0,0,,How can this be?
+Dialogue: 0,0:20:52.71,0:20:57.57,Default,Nakia,0,0,0,,Kail and Zannanza, the two crown jewels\N of the Hittites are united.
+Dialogue: 0,0:20:57.57,0:21:01.72,Default,Urhi,0,0,0,,Even the people are starting to revere \Nthat maiden as the coming of Ishtar.
+Dialogue: 0,0:21:02.23,0:21:09.18,Default,Urhi,0,0,0,,If Kail prevails against the Mitanni, he will \Nsecure his ascendance to the throne.
+Dialogue: 0,0:21:09.49,0:21:10.52,Default,Nakia,0,0,0,,Curse him.
+Dialogue: 0,0:21:11.49,0:21:14.16,Default,Nakia,0,0,0,,I will not allow that to happen.
+Dialogue: 0,0:21:15.32,0:21:18.53,Default,CREDITS,0,0,0,,{\an8}TRANSLATION: GAD ONYENEHO
+Dialogue: 0,0:21:18.82,0:21:21.99,Default,CREDITS,0,0,0,,{\an8}TIMING: KRZYSZTOF KUNC\NEDITING: SMR
+Dialogue: 0,0:21:22.28,0:21:25.45,Default,CREDITS,0,0,0,,{\an8}QUALITY CONTROL: ALICIA ASHBY\NTRANSLATION CHECK: DAVID SAYLOR
+Dialogue: 0,0:22:44.99,0:22:49.99,Default,Sign,0,0,0,,{\an8}THE ONE I CAN'T LOVE
+

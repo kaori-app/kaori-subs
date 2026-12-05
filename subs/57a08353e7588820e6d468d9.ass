@@ -1,0 +1,372 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Default_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,20,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Title,Times New Roman,26,&H002F3094,&H000000FF,&H7FFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,35,1
+Style: Title2,Times New Roman,20,&H002F3094,&H000000FF,&H89FFFCF4,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,40,1
+Style: Ep Title,Arial,24,&H17FFFFFF,&H000000FF,&H00759AEC,&H0094A5ED,0,0,0,0,100,100,0,0,1,2,1,1,30,20,30,1
+Style: Eyecatch_small,Times New Roman,17,&H002F3094,&H000000FF,&H00F2F8FA,&H00251A59,-1,0,0,0,100,100,0,0,1,3,0,5,20,430,20,1
+Style: Eyecatch_big_top,Times New Roman,26,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,45,1
+Style: Eyecatch_big_bottom,Times New Roman,20,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,55,1
+Style: Credits,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00434344,&H00251A59,-1,0,0,0,100,100,0,0,1,1.5,0,8,20,20,20,1
+Style: Credits2,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00D8B47A,&H00251A59,-1,0,0,0,100,100,0,0,1,1.5,0,8,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.18,0:00:16.27,Title,SIGN,0,0,0,,{\fad(2500,1000)}Hello, I Am a {\fs35\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:00:11.18,0:00:16.27,Title2,SIGN,0,0,0,,{\fad(2500,1000)}and My {\fs26}Crush {\fs20}Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:01:30.05,0:01:33.50,Ep Title,SIGN,0,0,0,,{\fad(1000,1)\pos(138,65)}Episode 8: Witch of the Sleeping Forest
+Dialogue: 0,0:01:34.18,0:01:37.13,Default,ROSE,0,0,0,,I know you said you'd \Ncome again soon, but…
+Dialogue: 0,0:01:37.13,0:01:39.72,Default,ROSE,0,0,0,,I wasn't expecting you \Nto be back {\i1}this{\i0} soon.
+Dialogue: 0,0:01:39.72,0:01:41.60,Default,HARIJ,0,0,0,,Didn't I properly state I would?
+Dialogue: 0,0:01:41.60,0:01:44.28,Italics,ROSE-Internal,0,0,0,,Er, no one would've expected it\N to be on the same day…
+Dialogue: 0,0:01:44.73,0:01:46.07,Default,ROSE,0,0,0,,What of Princess Lau?
+Dialogue: 0,0:01:46.07,0:01:47.58,Default,HARIJ,0,0,0,,I delivered her safely.
+Dialogue: 0,0:01:47.58,0:01:50.70,Default,HARIJ,0,0,0,,I'm not the only knight after all,\Nso I've left the rest to them.
+Dialogue: 0,0:01:50.70,0:01:51.86,Default,HARIJ,0,0,0,,More importantly…
+Dialogue: 0,0:01:54.10,0:01:55.71,Default,HARIJ,0,0,0,,I've caused you much trouble.
+Dialogue: 0,0:01:55.71,0:01:57.49,Default,HARIJ,0,0,0,,Thank you for safely securing her.
+Dialogue: 0,0:01:57.83,0:01:59.25,Default,HARIJ,0,0,0,,You have my deepest gratitude.
+Dialogue: 0,0:01:59.58,0:02:02.79,Default,ROSE,0,0,0,,Not in the least. She is \Nmy dear client, after all.
+Dialogue: 0,0:02:02.79,0:02:04.10,Default,HARIJ,0,0,0,,I apologize.
+Dialogue: 0,0:02:04.10,0:02:06.92,Default,HARIJ,0,0,0,,I doubt she'll be sneaking out\N of the castle again, but…
+Dialogue: 0,0:02:06.92,0:02:08.27,Default,ROSE,0,0,0,,It's happened before?
+Dialogue: 0,0:02:08.27,0:02:13.52,Default,HARIJ,0,0,0,,No, she's never behaved in\Nsuch a reckless manner before.
+Dialogue: 0,0:02:15.47,0:02:17.70,Italics,ROSE-Internal,0,0,0,,That's why he was so frantic.
+Dialogue: 0,0:02:18.46,0:02:20.28,Default,HARIJ,0,0,0,,I've truly caused you trouble.
+Dialogue: 0,0:02:20.28,0:02:21.32,Default,ROSE,0,0,0,,It's fine.
+Dialogue: 0,0:02:24.90,0:02:27.93,Default,ROSE,0,0,0,,Um, what seems to be the matter?
+Dialogue: 0,0:02:27.93,0:02:30.40,Default,HARIJ,0,0,0,,Are you heading out \Nsomewhere at this hour?
+Dialogue: 0,0:02:30.40,0:02:33.16,Default,ROSE,0,0,0,,Yes, I am. I was heading for the lake.
+Dialogue: 0,0:02:33.47,0:02:35.08,Default,HARIJ,0,0,0,,At {\i1}this{\i0} hour?
+Dialogue: 0,0:02:36.10,0:02:37.94,Default,HARIJ,0,0,0,,I see you had a spare pair of boots.
+Dialogue: 0,0:02:38.32,0:02:40.72,Default,ROSE,0,0,0,,The ones earlier {\i1}were{\i0} the \Nspare pair of boots.
+Dialogue: 0,0:02:40.72,0:02:43.15,Default,ROSE,0,0,0,,Besides that, what a rude thing to say.
+Dialogue: 0,0:02:43.15,0:02:44.78,Default,HARIJ,0,0,0,,Can you truly blame me?
+Dialogue: 0,0:02:45.13,0:02:47.79,Default,HARIJ,0,0,0,,You had no spare robes back then.
+Dialogue: 0,0:02:48.28,0:02:50.25,Default,ROSE,0,0,0,,That incident!
+Dialogue: 0,0:02:50.64,0:02:53.60,Default,HARIJ,0,0,0,,I don't usually think about it. \NDon't worry.
+Dialogue: 0,0:02:53.95,0:02:55.86,Default,HARIJ,0,0,0,,However, in my haste,
+Dialogue: 0,0:02:55.86,0:02:59.18,Default,HARIJ,0,0,0,,I forgot to bring back those \Nboots she had borrowed earlier.
+Dialogue: 0,0:02:59.18,0:03:00.98,Default,HARIJ,0,0,0,,You need those, don't you?
+Dialogue: 0,0:03:01.64,0:03:03.32,Default,ROSE,0,0,0,,You needn't worry.
+Dialogue: 0,0:03:03.32,0:03:05.85,Default,ROSE,0,0,0,,I have someone who'll get \Nme clothes, if need be.
+Dialogue: 0,0:03:05.85,0:03:08.55,Italics,ROSE-Internal,0,0,0,,Though it's Tien who sends them to me.
+Dialogue: 0,0:03:10.31,0:03:13.58,Default,HARIJ,0,0,0,,Did he give you those\N clothes and shoes, as well?
+Dialogue: 0,0:03:13.58,0:03:14.26,Default,ROSE,0,0,0,,What?
+Dialogue: 0,0:03:17.69,0:03:22.81,Default,ROSE,0,0,0,,He gifted me those seal-skinned boots\N I gave to Princess Lau earlier.
+Dialogue: 0,0:03:24.76,0:03:27.62,Italics,ROSE-Internal,0,0,0,,Why is Lord Harij so tense?
+Dialogue: 0,0:03:28.07,0:03:29.94,Default,HARIJ,0,0,0,,You said you {\i1}gave{\i0} them to her, correct?
+Dialogue: 0,0:03:29.94,0:03:32.60,Default,HARIJ,0,0,0,,Then I shall arrange for a \Nreplacement pair of boots.
+Dialogue: 0,0:03:32.60,0:03:35.30,Default,ROSE,0,0,0,,No, it's something I arbitrarily \Ngave to her so it's fine.
+Dialogue: 0,0:03:35.30,0:03:36.50,Default,HARIJ,0,0,0,,I shall arrange it.
+Dialogue: 0,0:03:36.50,0:03:37.71,Default,ROSE,0,0,0,,No, like I was saying…
+Dialogue: 0,0:03:37.71,0:03:38.88,Default,HARIJ,0,0,0,,I shall arrange it.
+Dialogue: 0,0:03:40.40,0:03:42.74,Italics,ROSE-Internal,0,0,0,,He really doesn't have to.
+Dialogue: 0,0:03:42.74,0:03:45.51,Italics,ROSE-Internal,0,0,0,,But well, if it's something \Nhe's offering.
+Dialogue: 0,0:03:45.88,0:03:48.67,Default,ROSE,0,0,0,,Understood. Thank you.
+Dialogue: 0,0:03:48.67,0:03:49.49,Default,HARIJ,0,0,0,,Yeah.
+Dialogue: 0,0:03:52.10,0:03:53.56,Italics,ROSE-Internal,0,0,0,,This is so awkward…
+Dialogue: 0,0:03:54.29,0:03:58.65,Default,ROSE,0,0,0,,Um, would you like to \Njoin me on the lake?
+Dialogue: 0,0:04:06.71,0:04:07.89,Default,ROSE,0,0,0,,Here's the spot.
+Dialogue: 0,0:04:08.19,0:04:10.00,Default,HARIJ,0,0,0,,What is…
+Dialogue: 0,0:04:26.67,0:04:27.93,Default,HARIJ,0,0,0,,What is that?
+Dialogue: 0,0:04:27.93,0:04:30.25,Default,ROSE,0,0,0,,It's an ingredient for the love potion.
+Dialogue: 0,0:04:30.25,0:04:33.02,Default,ROSE,0,0,0,,It's a trade secret, so please \Nkeep it to yourself, okay?
+Dialogue: 0,0:04:37.21,0:04:38.67,Default,ROSE,0,0,0,,Isn't it beautiful?
+Dialogue: 0,0:04:43.74,0:04:44.74,Default,HARIJ,0,0,0,,Yeah.
+Dialogue: 0,0:05:01.25,0:05:04.97,Default,ROSE,0,0,0,,D-Don't stare at me so much. \NYou'll make my hand slip.
+Dialogue: 0,0:05:07.16,0:05:08.88,Italics,ROSE-Internal,0,0,0,,I can't tell him to leave
+Dialogue: 0,0:05:08.88,0:05:11.64,Italics,ROSE-Internal,0,0,0,,because that's not how I truly \Nfeel. I'm pathetic.
+Dialogue: 0,0:05:14.09,0:05:16.37,Default,ROSE,0,0,0,,It makes me nervous when \Nyou're this silent.
+Dialogue: 0,0:05:16.37,0:05:18.35,Default,ROSE,0,0,0,,Please talk about something.
+Dialogue: 0,0:05:18.35,0:05:20.68,Default,HARIJ,0,0,0,,You're surprisingly quite \Na handful, aren't you?
+Dialogue: 0,0:05:42.50,0:05:44.93,Default,HARIJ,0,0,0,,This is my first time seeing magic.
+Dialogue: 0,0:05:44.93,0:05:47.62,Default,ROSE,0,0,0,,There is no merit in showing \Nit to anyone after all.
+Dialogue: 0,0:05:48.05,0:05:51.75,Default,HARIJ,0,0,0,,Is it magic that alerts you \Nwhen a client arrives, as well?
+Dialogue: 0,0:05:51.75,0:05:53.09,Default,ROSE,0,0,0,,Why do you ask?
+Dialogue: 0,0:05:53.09,0:05:55.26,Default,HARIJ,0,0,0,,You're always peeking\N through the window.
+Dialogue: 0,0:05:56.57,0:05:59.16,Default,ROSE,0,0,0,,My ancestors have cast \Na spell on that bell so that,
+Dialogue: 0,0:05:59.16,0:06:04.03,Default,ROSE,0,0,0,,whenever someone arrives \Nat the forest pier, it rings.
+Dialogue: 0,0:06:04.03,0:06:05.29,Default,HARIJ,0,0,0,,I see.
+Dialogue: 0,0:06:05.69,0:06:08.78,Default,HARIJ,0,0,0,,You said you hid whenever\N anyone suspicious came.
+Dialogue: 0,0:06:08.78,0:06:10.13,Default,HARIJ,0,0,0,,That bell must've—
+Dialogue: 0,0:06:11.65,0:06:13.64,Default,HARIJ,0,0,0,,Rose, are you listening?
+Dialogue: 0,0:06:15.04,0:06:18.76,Default,ROSE,0,0,0,,Pardon, but you'll to make my hands slip,\N so could you please stop talking?
+Dialogue: 0,0:06:19.19,0:06:21.66,Default,HARIJ,0,0,0,,You're the one who told me to talk.
+Dialogue: 0,0:06:26.40,0:06:28.88,Default,ROSE,0,0,0,,So… What were you saying?
+Dialogue: 0,0:06:29.77,0:06:34.02,Default,HARIJ,0,0,0,,You've just reminded me that you \Ngo at your own pace. Thanks.
+Dialogue: 0,0:06:34.02,0:06:35.36,Default,ROSE,0,0,0,,You're very welcome.
+Dialogue: 0,0:06:35.36,0:06:38.23,Default,HARIJ,0,0,0,,And, until when does the bell ring?
+Dialogue: 0,0:06:38.23,0:06:40.31,Default,ROSE,0,0,0,,What do you mean "until when"?
+Dialogue: 0,0:06:40.31,0:06:43.19,Default,HARIJ,0,0,0,,Don't tell me it rings \Nwell into the night?
+Dialogue: 0,0:06:43.78,0:06:45.28,Default,ROSE,0,0,0,,It rings.
+Dialogue: 0,0:06:45.55,0:06:47.56,Default,ROSE,0,0,0,,Whether it be morning, noon, or at night.
+Dialogue: 0,0:06:47.56,0:06:48.44,Default,HARIJ,0,0,0,,What?
+Dialogue: 0,0:06:48.73,0:06:52.70,Default,ROSE,0,0,0,,Besides, most come to visit \Nthe witch at night.
+Dialogue: 0,0:06:52.70,0:06:55.88,Default,ROSE,0,0,0,,I've even trained my body \Nto promptly wake up.
+Dialogue: 0,0:06:56.26,0:07:00.12,Default,ROSE,0,0,0,,After all, I'm the only witch left\N who lives around here.
+Dialogue: 0,0:07:01.61,0:07:02.92,Default,HARIJ,0,0,0,,Wait a minute.
+Dialogue: 0,0:07:02.92,0:07:06.64,Default,HARIJ,0,0,0,,For instance, if you were to sleep right \Nnow and the bell were to ring in an hour?
+Dialogue: 0,0:07:06.64,0:07:07.84,Default,ROSE,0,0,0,,I'd wake up.
+Dialogue: 0,0:07:07.84,0:07:11.93,Default,HARIJ,0,0,0,,And if that client leaves, you get back \Nin bed, fall asleep, and the bell rings?
+Dialogue: 0,0:07:11.93,0:07:13.04,Default,ROSE,0,0,0,,I'd wake up.
+Dialogue: 0,0:07:13.04,0:07:16.01,Default,HARIJ,0,0,0,,And if the bell was to ring \Nconstantly until the morning?
+Dialogue: 0,0:07:16.01,0:07:17.57,Default,ROSE,0,0,0,,Obviously, I'd wake up.
+Dialogue: 0,0:07:17.57,0:07:21.00,Default,ROSE,0,0,0,,Well, it's rare for someone to \Nvisit in the morning, but…
+Dialogue: 0,0:07:21.00,0:07:23.18,Default,HARIJ,0,0,0,,Have you lived that way this whole time?
+Dialogue: 0,0:07:23.18,0:07:26.07,Default,ROSE,0,0,0,,Yes, ever since I became a witch.
+Dialogue: 0,0:07:28.39,0:07:31.36,Default,HARIJ,0,0,0,,Then you haven't had\N a proper amount of sleep in years.
+Dialogue: 0,0:07:31.36,0:07:35.08,Default,ROSE,0,0,0,,I am sleeping. I just have it so \Nthat I can wake up at any time.
+Dialogue: 0,0:07:38.48,0:07:41.19,Default,HARIJ,0,0,0,,That's what you call not \Nsleeping properly!
+Dialogue: 0,0:07:42.67,0:07:44.87,Default,ROSE,0,0,0,,Dear client, what are you—
+Dialogue: 0,0:07:49.56,0:07:50.51,Default,HARIJ,0,0,0,,Sleep!
+Dialogue: 0,0:07:50.51,0:07:51.66,Default,ROSE,0,0,0,,Wha—
+Dialogue: 0,0:07:52.22,0:07:53.50,Default,HARIJ,0,0,0,,Go to sleep!
+Dialogue: 0,0:07:53.92,0:07:56.43,Default,HARIJ,0,0,0,,You're always working \Ntoo hard on your own!
+Dialogue: 0,0:07:56.43,0:07:59.13,Default,ROSE,0,0,0,,However, dear client, you \Nas a knight are the same—
+Dialogue: 0,0:07:59.13,0:08:02.10,Default,HARIJ,0,0,0,,We have people to replace us. \NWe take time off as well.
+Dialogue: 0,0:08:02.10,0:08:03.49,Default,HARIJ,0,0,0,,But you…
+Dialogue: 0,0:08:15.26,0:08:16.71,Default,HARIJ,0,0,0,,Rest assured.
+Dialogue: 0,0:08:16.71,0:08:19.92,Default,HARIJ,0,0,0,,I would not stoop so low as to take \Nadvantage of a woman who is asleep.
+Dialogue: 0,0:08:19.92,0:08:21.02,Default,HARIJ,0,0,0,,I swear it.
+Dialogue: 0,0:08:22.11,0:08:25.86,Default,ROSE,0,0,0,,I know. I'm not worried about that.
+Dialogue: 0,0:08:28.58,0:08:30.06,Default,HARIJ,0,0,0,,Then sleep.
+Dialogue: 0,0:08:31.31,0:08:34.51,Default,HARIJ,0,0,0,,If you have any visitors, I'll \Ntake the boat and pick them up.
+Dialogue: 0,0:08:34.51,0:08:36.01,Default,ROSE,0,0,0,,But that would be…
+Dialogue: 0,0:08:36.01,0:08:37.53,Default,HARIJ,0,0,0,,There is no need to worry.
+Dialogue: 0,0:08:41.31,0:08:44.18,Italics,ROSE-Internal,0,0,0,,If I rely on him again here,
+Dialogue: 0,0:08:44.18,0:08:46.18,Italics,ROSE-Internal,0,0,0,,I'll remember his kindness,
+Dialogue: 0,0:08:46.18,0:08:49.89,Italics,ROSE-Internal,0,0,0,,and the nights spent alone will \Nbecome painful. And yet…
+Dialogue: 0,0:08:54.57,0:08:57.64,Default,HARIJ,0,0,0,,Just clear your mind, \Nand rest peacefully.
+Dialogue: 0,0:09:14.34,0:09:15.70,Default,ROSE,0,0,0,,Morning…
+Dialogue: 0,0:09:16.23,0:09:19.68,Italics,ROSE-Internal,0,0,0,,I slept like a log. It's almost \Nridiculous how much I slept.
+Dialogue: 0,0:09:22.37,0:09:26.15,Italics,ROSE-Internal,0,0,0,,My health has been at its best lately.
+Dialogue: 0,0:09:26.56,0:09:29.85,Italics,ROSE-Internal,0,0,0,,Perhaps I may have been at my limit.
+Dialogue: 0,0:09:31.64,0:09:32.66,Default,HARIJ,0,0,0,,Are you awake?
+Dialogue: 0,0:09:32.66,0:09:33.57,Default,ROSE,0,0,0,,Yesh!
+Dialogue: 0,0:09:34.51,0:09:37.77,Italics,ROSE-Internal,0,0,0,,That's right, I fell asleep \Nright in front of him!
+Dialogue: 0,0:09:37.96,0:09:40.64,Italics,ROSE-Internal,0,0,0,,Was I snoring or anything?!
+Dialogue: 0,0:09:40.64,0:09:42.73,Italics,ROSE-Internal,0,0,0,,If I said something \Nweird in my sleep…
+Dialogue: 0,0:09:42.73,0:09:44.63,Italics,ROSE-Internal,0,0,0,,Ah, I want to die.
+Dialogue: 0,0:09:45.20,0:09:47.61,Default,ROSE,0,0,0,,Um, I've caused you…
+Dialogue: 0,0:09:47.61,0:09:49.41,Default,ROSE,0,0,0,,Much trouble, and…
+Dialogue: 0,0:09:49.41,0:09:51.39,Default,HARIJ,0,0,0,,Enough with your mumbling.
+Dialogue: 0,0:09:51.39,0:09:53.38,Default,HARIJ,0,0,0,,Start preparing yourself \Nand slowly get up.
+Dialogue: 0,0:09:53.38,0:09:54.54,Default,ROSE,0,0,0,,Yesh, sir!
+Dialogue: 0,0:10:01.55,0:10:07.27,Italics,ROSE-Internal,0,0,0,,I didn't want to know\NI could become this weak.
+Dialogue: 0,0:10:08.43,0:10:11.03,Italics,ROSE-Internal,0,0,0,,I had always thought I was strong.
+Dialogue: 0,0:10:19.72,0:10:21.24,Default,ROSE,0,0,0,,That smells good.
+Dialogue: 0,0:10:21.24,0:10:23.36,Default,HARIJ,0,0,0,,If you're out here, \Ncome sit in the chair.
+Dialogue: 0,0:10:23.36,0:10:24.65,Default,ROSE,0,0,0,,Yesh, sir.
+Dialogue: 0,0:10:28.32,0:10:29.54,Italics,ROSE-Internal,0,0,0,,Oh…
+Dialogue: 0,0:10:29.54,0:10:31.37,Italics,ROSE-Internal,0,0,0,,It's tidied up.
+Dialogue: 0,0:10:33.97,0:10:36.67,Default,ROSE,0,0,0,,What… is this?
+Dialogue: 0,0:10:36.67,0:10:37.99,Default,HARIJ,0,0,0,,It's breakfast.
+Dialogue: 0,0:10:38.39,0:10:42.40,Default,HARIJ,0,0,0,,I fried the fish from the lake in the \Nleftover apple butter from the other day,
+Dialogue: 0,0:10:42.40,0:10:44.05,Default,HARIJ,0,0,0,,and made a sandwich.
+Dialogue: 0,0:10:44.47,0:10:47.94,Default,HARIJ,0,0,0,,I used some of the parsley from the \Ngarden, as well as some salt and spices.
+Dialogue: 0,0:10:47.94,0:10:51.53,Default,HARIJ,0,0,0,,It was okay to use some of the lettuce\N being chilled in the lake, right?
+Dialogue: 0,0:10:51.53,0:10:55.02,Default,HARIJ,0,0,0,,More importantly, you're depleting \Nyour stockpile way too slowly.
+Dialogue: 0,0:10:55.35,0:10:56.16,Default,ROSE,0,0,0,,What?
+Dialogue: 0,0:10:56.16,0:10:59.07,Default,HARIJ,0,0,0,,It looks like you've barely used the \Napple butter or seasonings.
+Dialogue: 0,0:10:59.07,0:11:00.68,Default,HARIJ,0,0,0,,Are you eating properly?
+Dialogue: 0,0:11:01.02,0:11:02.48,Default,ROSE,0,0,0,,Yes.
+Dialogue: 0,0:11:03.24,0:11:06.25,Italics,ROSE-Internal,0,0,0,,He kept an eye on my stockpile usage.
+Dialogue: 0,0:11:06.25,0:11:08.13,Default,HARIJ,0,0,0,,I've tidied up your room as well.
+Dialogue: 0,0:11:08.13,0:11:12.45,Default,HARIJ,0,0,0,,Though I've left the things over there as \Nis since I wasn't certain what's important.
+Dialogue: 0,0:11:12.45,0:11:15.75,Default,HARIJ,0,0,0,,Still, the room is always way too messy!
+Dialogue: 0,0:11:15.75,0:11:17.71,Default_Top,HARIJ {FADES TO BACKGROUND},0,0,0,,Don't just place anything on the floor!
+Dialogue: 0,0:11:17.71,0:11:20.64,Default_Top,HARIJ {FADES TO BACKGROUND},0,0,0,,When you take something out, it should \Nbe put back in its original—
+Dialogue: 0,0:11:16.16,0:11:17.71,Italics,ROSE-Internal {OVERLAPS},0,0,0,,It looks so delicious.
+Dialogue: 0,0:11:18.15,0:11:20.64,Italics,ROSE-Internal {OVERLAPS},0,0,0,,I can't believe I'm having \Nsuch a breakfast.
+Dialogue: 0,0:11:21.85,0:11:23.59,Default,ROSE,0,0,0,,Just like Grandma.
+Dialogue: 0,0:11:23.59,0:11:25.17,Default,HARIJ,0,0,0,,Huh?! What did you just say?!
+Dialogue: 0,0:11:25.17,0:11:26.30,Default,ROSE,0,0,0,,N-Nothing!
+Dialogue: 0,0:11:27.75,0:11:29.25,Default,ROSE,0,0,0,,Thank you for the meal.
+Dialogue: 0,0:11:30.74,0:11:31.69,Default,HARIJ,0,0,0,,Yeah.
+Dialogue: 0,0:11:40.87,0:11:43.47,Italics,ROSE-Internal,0,0,0,,Yeah, this is just like…
+Dialogue: 0,0:11:44.37,0:11:46.92,Italics,ROSE-Internal,0,0,0,,when Grandma was alive.
+Dialogue: 0,0:11:51.49,0:11:54.91,Italics,ROSE-Internal,0,0,0,,Ah, today's breakfast is the \Nbest I've ever had in my life.
+Dialogue: 0,0:11:53.75,0:11:56.97,Eyecatch_small,SIGN,0,0,0,,{\fad(750,1)\3c&HF2F8FA&\3a&H91&\pos(130,206)}Hello, I Am a {\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h {\c&H2F3094&}and\NMy Crush Wants Me to\NMake a {\c&H7E42E6&}Love Potion
+Dialogue: 0,0:11:56.97,0:11:59.97,Eyecatch_big_bottom,SIGN,0,0,0,,and My {\fs26}Crush{\fs20} Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:11:56.97,0:11:59.97,Eyecatch_big_top,SIGN,0,0,0,,Hello, I am a {\fs30\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:12:05.93,0:12:07.63,Default,ROSE,0,0,0,,Please accept this.
+Dialogue: 0,0:12:07.63,0:12:08.84,Default,ROSE,0,0,0,,It's the love potion.
+Dialogue: 0,0:12:12.14,0:12:14.51,Default,HARIJ,0,0,0,,Hold it, isn't it done \Na bit too quickly?
+Dialogue: 0,0:12:14.93,0:12:19.28,Default,ROSE,0,0,0,,When I prepared your previous request, \NI brewed extra of the mixture.
+Dialogue: 0,0:12:19.86,0:12:24.08,Default,ROSE,0,0,0,,I used most of the leftover materials from\N last time, so no need for payment.
+Dialogue: 0,0:12:24.08,0:12:26.16,Default,ROSE,0,0,0,,You've done so much for me, after all.
+Dialogue: 0,0:12:26.16,0:12:29.54,Default,HARIj,0,0,0,,It was something I chose to do \Non my own. I will pay for it.
+Dialogue: 0,0:12:29.54,0:12:32.28,Default,HARIj,0,0,0,,Or so I'd like to, \Nbut I currently don't have payment.
+Dialogue: 0,0:12:33.24,0:12:34.89,Default,ROSE,0,0,0,,I am aware.
+Dialogue: 0,0:12:34.89,0:12:37.71,Default,HARIJ,0,0,0,,Besides, the Princess's wedding \Nprocession has been moved up.
+Dialogue: 0,0:12:38.67,0:12:40.97,Default,ROSE,0,0,0,,I'm glad you made it\N in time for her departure.
+Dialogue: 0,0:12:40.97,0:12:43.31,Default,ROSE,0,0,0,,Please, there truly is no \Nneed for the payment.
+Dialogue: 0,0:12:44.39,0:12:47.89,Default,HARIJ,0,0,0,,Has anyone ever told you \Nthat you're heartless?
+Dialogue: 0,0:12:51.90,0:12:55.65,Italics,ROSE-Internal,0,0,0,,A witch does not form bonds with \Nothers, at least not to an extent
+Dialogue: 0,0:12:55.65,0:12:57.87,Italics,ROSE-Internal,0,0,0,,that one would consider me \Nheartless to begin with.
+Dialogue: 0,0:12:57.87,0:13:02.23,Italics,ROSE-Internal,0,0,0,,There is hardly any direct contact with \Na client nor do we hold conversations.
+Dialogue: 0,0:13:02.86,0:13:04.10,Italics,ROSE-Internal,0,0,0,,And yet,
+Dialogue: 0,0:13:04.75,0:13:07.11,Italics,ROSE-Internal,0,0,0,,here I find myself dreaming \Na foolish dream,
+Dialogue: 0,0:13:07.39,0:13:09.42,Italics,ROSE-Internal,0,0,0,,hoping these days will continue forever.
+Dialogue: 0,0:13:09.77,0:13:12.64,Italics,ROSE-Internal,0,0,0,,That is not something a \Nwitch is permitted to have.
+Dialogue: 0,0:13:13.11,0:13:15.58,Italics,ROSE-Internal,0,0,0,,I know that…
+Dialogue: 0,0:13:16.22,0:13:18.43,Italics,ROSE-Internal,0,0,0,,which is why I must end it this time.
+Dialogue: 0,0:13:19.53,0:13:21.25,Default,ROSE,0,0,0,,U-Um…
+Dialogue: 0,0:13:22.00,0:13:23.63,Default,ROSE,0,0,0,,Pardon me for a moment.
+Dialogue: 0,0:13:26.92,0:13:28.67,Italics,ROSE-Internal,0,0,0,,More clients?!
+Dialogue: 0,0:13:28.67,0:13:31.76,Default,HARIJ,0,0,0,,Looking at those uniforms, \Nthey must be town guards.
+Dialogue: 0,0:13:31.76,0:13:33.40,Default,ROSE,0,0,0,,What business would they have?
+Dialogue: 0,0:13:33.40,0:13:37.93,Default,HARIJ,0,0,0,,I don't know the specifics, but this \Nplace shouldn't be on their patrol route.
+Dialogue: 0,0:13:38.27,0:13:40.11,Default,HARIJ,0,0,0,,Which means it's a troubling matter.
+Dialogue: 0,0:13:40.35,0:13:41.99,Italics,ROSE-Internal,0,0,0,,This is a problem…
+Dialogue: 0,0:13:41.99,0:13:44.24,Italics,ROSE-Internal,0,0,0,,Well, the boat is on this side, so—
+Dialogue: 0,0:13:44.69,0:13:46.87,Default,ROSE,0,0,0,,Wh-Why is the boat over there?!
+Dialogue: 0,0:13:47.41,0:13:48.41,Default,HARIJ,0,0,0,,Oh.
+Dialogue: 0,0:13:48.41,0:13:53.17,Default,HARIJ,0,0,0,,I thought you might have visitors, so\NI brought the boat over to the other side.
+Dialogue: 0,0:13:54.37,0:13:56.35,Italics,ROSE-Internal,0,0,0,,You shouldn't have done such a thing!
+Dialogue: 0,0:13:57.08,0:13:59.52,Italics,ROSE-Internal,0,0,0,,Oh gosh, they're already \Nheaded this way!
+Dialogue: 0,0:14:00.79,0:14:03.99,Italics,ROSE-Internal,0,0,0,,At this rate, they'll see Lord Harij!
+Dialogue: 0,0:14:24.28,0:14:26.86,Default,HARIJ,0,0,0,,Hey! What's going on?! Open up!
+Dialogue: 0,0:14:26.86,0:14:29.76,Default,ROSE,0,0,0,,Please do not make a single sound.
+Dialogue: 0,0:14:37.23,0:14:39.95,Default,ROSE,0,0,0,,Yes? Are you my dear clients?
+Dialogue: 0,0:14:39.95,0:14:42.27,Default,NAJA,0,0,0,,Is this the home of the Witch of the Lake?
+Dialogue: 0,0:14:42.67,0:14:46.34,Default,ROSE,0,0,0,,Indeed. I am the good Witch of the Lake.
+Dialogue: 0,0:14:46.34,0:14:48.14,Default,ROSE,0,0,0,,What business do you bring?
+Dialogue: 0,0:14:48.14,0:14:50.84,Default,KAPH,0,0,0,,As if we'd have any business \Nwith an eerie witch like you.
+Dialogue: 0,0:14:51.66,0:14:53.80,Default,ROSE,0,0,0,,Is that so? Well, then…
+Dialogue: 0,0:14:53.80,0:14:54.69,Default,KAPH,0,0,0,,Wha?!
+Dialogue: 0,0:14:54.69,0:14:57.26,Default,KAPH,0,0,0,,You think you can get \Naway with that attitude?!
+Dialogue: 0,0:14:57.26,0:14:58.76,Default,ROSE,0,0,0,,I do.
+Dialogue: 0,0:14:58.76,0:15:00.73,Default,ROSE,0,0,0,,I am a witch after all.
+Dialogue: 0,0:15:05.06,0:15:09.80,Italics,ROSE-Internal,0,0,0,,Witches differ from people\N and nations, and defy the law.
+Dialogue: 0,0:15:10.20,0:15:13.06,Italics,ROSE-Internal,0,0,0,,In exchange for not having a nation \Nto protect nor law to uphold,
+Dialogue: 0,0:15:13.06,0:15:16.40,Italics,ROSE-Internal,0,0,0,,it is a realm where one can neither \Ncommit nor be subjected to violations.
+Dialogue: 0,0:15:17.72,0:15:21.35,Italics,ROSE-Internal,0,0,0,,Witches live in a different \Nworld from people.
+Dialogue: 0,0:15:23.56,0:15:25.82,Default,ROSE,0,0,0,,Please, take your leave.
+Dialogue: 0,0:15:27.47,0:15:28.59,Default,KAPH,0,0,0,,Why, you…
+Dialogue: 0,0:15:28.87,0:15:31.58,Default,KAPH,0,0,0,,You think you can say what you want\N because you're a woman?!
+Dialogue: 0,0:15:31.58,0:15:34.03,Default,NAJA,0,0,0,,Hey, you give it a rest yourself.
+Dialogue: 0,0:15:34.42,0:15:37.17,Default,NAJA,0,0,0,,Dear Witch of the Lake, \Nplease pardon our rudeness.
+Dialogue: 0,0:15:37.17,0:15:39.45,Default,NAJA,0,0,0,,You see, there is something \Nwe'd ask of you.
+Dialogue: 0,0:15:39.77,0:15:43.63,Default,NAJA,0,0,0,,Recently, there has been a surge in \Nthefts around the royal capital,
+Dialogue: 0,0:15:43.63,0:15:46.02,Default,NAJA,0,0,0,,with reports from even \Nthe high noble houses,
+Dialogue: 0,0:15:46.02,0:15:48.48,Default,NAJA,0,0,0,,and the establishments of \Nextremely wealthy merchants.
+Dialogue: 0,0:15:48.48,0:15:49.60,Default,ROSE,0,0,0,,I see.
+Dialogue: 0,0:15:49.60,0:15:51.62,Default,NAJA,0,0,0,,To put it bluntly,
+Dialogue: 0,0:15:51.95,0:15:54.35,Default,NAJA,0,0,0,,the reports describe a man\N going to and from this shack,
+Dialogue: 0,0:15:54.35,0:15:58.29,Default,NAJA,0,0,0,,who bears a striking \Nresemblance to the thief.
+Dialogue: 0,0:15:58.29,0:15:59.29,Default,ROSE,0,0,0,,Oh…
+Dialogue: 0,0:15:59.74,0:16:00.70,Default,ROSE,0,0,0,,Huh?!
+Dialogue: 0,0:16:00.70,0:16:03.07,Default,ROSE,0,0,0,,A man? And not me?
+Dialogue: 0,0:16:03.96,0:16:06.23,Italics,ROSE-Internal,0,0,0,,Lord Harij is being suspected?!
+Dialogue: 0,0:16:06.62,0:16:10.22,Default,NAJA,0,0,0,,We've come to conduct an investigation \Nwith potential collusion in mind.
+Dialogue: 0,0:16:10.59,0:16:13.59,Italics,ROSE-Internal,0,0,0,,Oh, goodness…
+Dialogue: 0,0:16:13.59,0:16:15.99,Italics,ROSE-Internal,0,0,0,,Because witches have \Nsuch a bad reputation,
+Dialogue: 0,0:16:15.99,0:16:19.80,Italics,ROSE-Internal,0,0,0,,innocent Lord Harij may be \Naccused and captured for it.
+Dialogue: 0,0:16:19.80,0:16:22.56,Default,NAJA,0,0,0,,Witch of the Lake, we hope you understand.
+Dialogue: 0,0:16:22.56,0:16:27.96,Default,NAJA,0,0,0,,We must protect our people, and \Npunish those who break the law.
+Dialogue: 0,0:16:28.70,0:16:31.23,Default,ROSE,0,0,0,,I am aware of that.
+Dialogue: 0,0:16:31.49,0:16:33.61,Default,NAJA,0,0,0,,Then we ask for your cooperation.
+Dialogue: 0,0:16:38.73,0:16:42.31,Default,ROSE,0,0,0,,Please, wait! You can't enter right now!
+Dialogue: 0,0:16:42.31,0:16:45.28,Default,KAPH,0,0,0,,Is it because you have \Nstolen goods in here?
+Dialogue: 0,0:16:45.28,0:16:47.39,Default,KAPH,0,0,0,,This area looks suspicious.
+Dialogue: 0,0:16:47.99,0:16:50.46,Default,ROSE,0,0,0,,That's necessary for making remedies!
+Dialogue: 0,0:16:50.46,0:16:52.03,Default,KAPH,0,0,0,,Is it really?
+Dialogue: 0,0:16:52.03,0:16:53.40,Default,KAPH,0,0,0,,For a woman living alone,
+Dialogue: 0,0:16:53.40,0:16:56.29,Default,KAPH,0,0,0,,you sure have too many things \Nand it's way too cluttered.
+Dialogue: 0,0:16:56.29,0:17:00.26,Italics,ROSE-Internal,0,0,0,,You just don't know how sloppy women \Nget when we live alone!
+Dialogue: 0,0:17:00.26,0:17:02.98,Default,ROSE,0,0,0,,Haven't you looked enough?! \NPlease be on your way!
+Dialogue: 0,0:17:02.98,0:17:07.46,Default,KAPH,0,0,0,,Is the reason why you want us to leave \Nbecause you're hiding a man?
+Dialogue: 0,0:17:09.14,0:17:11.63,Default,ROSE,0,0,0,,There are no thieves here.
+Dialogue: 0,0:17:12.10,0:17:13.48,Default,KAPH,0,0,0,,I see.
+Dialogue: 0,0:17:13.48,0:17:16.31,Default,KAPH,0,0,0,,So you don't happen to recall a \Nyoung, tall man with gray hair,
+Dialogue: 0,0:17:16.31,0:17:21.68,Default,KAPH,0,0,0,,who has been reported to be \Ncoming and going from here?
+Dialogue: 0,0:17:23.58,0:17:27.14,Italics,ROSE-Internal,0,0,0,,I am a witch. Witches cannot tell a lie.
+Dialogue: 0,0:17:27.71,0:17:31.92,Italics,ROSE-Internal,0,0,0,,However, they mustn't find out \Nthat Lord Harij is here.
+Dialogue: 0,0:17:32.34,0:17:37.34,Italics,ROSE-Internal,0,0,0,,These guards are a perfect example of\N the public's impression of witches.
+Dialogue: 0,0:17:38.83,0:17:41.76,Italics,ROSE-Internal,0,0,0,,I… love Lord Harij.
+Dialogue: 0,0:17:42.30,0:17:44.62,Italics,ROSE-Internal,0,0,0,,The blood of nobility which \Nsupports the country,
+Dialogue: 0,0:17:44.62,0:17:48.03,Italics,ROSE-Internal,0,0,0,,the Princess's sword must not \Nstay at a witch's hermitage.
+Dialogue: 0,0:17:48.86,0:17:52.02,Italics,ROSE-Internal,0,0,0,,If it's to protect him, I would…
+Dialogue: 0,0:17:53.48,0:17:55.65,Default,ROSE,0,0,0,,Yes, of course.
+Dialogue: 0,0:18:00.59,0:18:02.11,Default,ROSE,0,0,0,,I do…
+Dialogue: 0,0:18:02.11,0:18:03.21,Default,ROSE,0,0,0,,not…
+Dialogue: 0,0:18:07.01,0:18:10.99,Default,ROSE,0,0,0,,kn…ow…
+Dialogue: 0,0:18:15.09,0:18:17.75,Default,ROSE,0,0,0,,…one.
+Dialogue: 0,0:18:28.58,0:18:29.73,Default,HARIJ,0,0,0,,Are you all right?
+Dialogue: 0,0:18:32.25,0:18:34.06,Default,ROSE,0,0,0,,Lord Harij?
+Dialogue: 0,0:18:34.74,0:18:36.96,Default,HARIJ,0,0,0,,Don't push yourself\N if you're feeling unwell.
+Dialogue: 0,0:18:37.29,0:18:39.46,Default,HARIJ,0,0,0,,Now be good and go sleep \Nin the bed in the back.
+Dialogue: 0,0:18:40.59,0:18:42.28,Default,ROSE,0,0,0,,Why?
+Dialogue: 0,0:18:42.28,0:18:44.40,Default,ROSE,0,0,0,,Why did you come out?
+Dialogue: 0,0:18:44.66,0:18:47.62,Default,ROSE,0,0,0,,Why can't you just understand what I—
+Dialogue: 0,0:18:50.95,0:18:53.53,Default,HARIJ,0,0,0,,It's all right. Just behave.
+Dialogue: 0,0:18:56.59,0:18:58.08,Default,HARIJ,0,0,0,,I'm just going to lay you down.
+Dialogue: 0,0:19:15.42,0:19:17.69,Default,HARIJ,0,0,0,,Then… stay here.
+Dialogue: 0,0:19:28.50,0:19:31.09,Default,HARIJ,0,0,0,,What is your affiliation?\NYour names?
+Dialogue: 0,0:19:31.45,0:19:33.71,Default,KAPH,0,0,0,,Huh? Who the heck are…
+Dialogue: 0,0:19:33.71,0:19:35.96,Default,NAJA,0,0,0,,I am Naja Hasara,
+Dialogue: 0,0:19:35.96,0:19:39.33,Default,NAJA,0,0,0,,member of the Sixth Patrol Unit with \Nthe Arnab Salihafa Guards, sir!
+Dialogue: 0,0:19:41.18,0:19:43.36,Default,KAPH,0,0,0,,The same, I am Kaph Bizele.
+Dialogue: 0,0:19:43.36,0:19:45.24,Default,HARIJ,0,0,0,,Captain Filsuf's unit, I take it?
+Dialogue: 0,0:19:45.64,0:19:46.54,Default,NAJA,0,0,0,,Yes, sir!
+Dialogue: 0,0:19:46.54,0:19:50.34,Default,HARIJ,0,0,0,,When Captain Filsuf was young, \Nhe served as my father's squire.
+Dialogue: 0,0:19:50.34,0:19:52.67,Default,HARIJ,0,0,0,,He has treated me well \Nsince my childhood.
+Dialogue: 0,0:19:53.21,0:19:56.34,Default,NAJA,0,0,0,,Pardon me, sir, but are you…
+Dialogue: 0,0:19:56.34,0:19:59.78,Default,HARIJ,0,0,0,,Yeah. I am Harij Azm. A royal knight.
+Dialogue: 0,0:20:03.99,0:20:08.21,Default,HARIJ,0,0,0,,Coincidentally, I am a \Nyoung man with gray hair.
+Dialogue: 0,0:20:08.21,0:20:10.61,Default,NAJA,0,0,0,,O-Our deepest apologies \Nfor the rudeness, sir!
+Dialogue: 0,0:20:10.61,0:20:13.63,Default,NAJA,0,0,0,,We were unaware it was you, but we \Napologize for the accusations, Lord Azm!
+Dialogue: 0,0:20:13.63,0:20:15.67,Default,HARIJ,0,0,0,,Forget about getting my involvement.
+Dialogue: 0,0:20:15.67,0:20:18.89,Default,HARIJ,0,0,0,,My primary concern is, well…\N You understand, don't you?
+Dialogue: 0,0:20:20.08,0:20:21.05,Default,NAJA,0,0,0,,Yes, sir!
+Dialogue: 0,0:20:21.05,0:20:23.71,Default,NAJA,0,0,0,,Our deepest apologies for causing \Nyou trouble as well, Lady Witch!
+Dialogue: 0,0:20:23.71,0:20:27.42,Default,NAJA,0,0,0,,We shall responsibly handle \Nthis matter for certain, sir!
+Dialogue: 0,0:20:27.42,0:20:28.39,Default,HARIJ,0,0,0,,I leave it to you.
+Dialogue: 0,0:20:28.80,0:20:33.27,Default,KAPH,0,0,0,,Um… Pardon my boldness, sir, \Nbut why are you here, Lord Azm?
+Dialogue: 0,0:20:33.27,0:20:34.90,Default,NAJA,0,0,0,,You idiot! Quit it!
+Dialogue: 0,0:20:39.69,0:20:42.44,Default,HARIJ,0,0,0,,I am a man and she is a woman.
+Dialogue: 0,0:20:43.15,0:20:45.61,Default,HARIJ,0,0,0,,Must I explain further?
+Dialogue: 0,0:20:45.61,0:20:46.90,Default,KAPH,0,0,0,,N-No, sir!
+Dialogue: 0,0:20:46.90,0:20:48.56,Default,BOTH,0,0,0,,Pardon us, sir!
+Dialogue: 0,0:20:53.49,0:20:54.75,Default,ROSE,0,0,0,,Dear client!
+Dialogue: 0,0:20:54.75,0:20:56.71,Default,HARIJ,0,0,0,,What is it, darling?
+Dialogue: 0,0:20:56.71,0:20:59.08,Default,HARIJ,0,0,0,,You know you may call me \NHarij again if you wish.
+Dialogue: 0,0:20:59.08,0:21:00.55,Default,ROSE,0,0,0,,I will not!
+Dialogue: 0,0:21:00.55,0:21:02.71,Default,ROSE,0,0,0,,More importantly,\Nwhy did you tell such a lie?
+Dialogue: 0,0:21:03.32,0:21:05.56,Default,HARIJ,0,0,0,,You as well, Rose.\NWhy did you cover for me?
+Dialogue: 0,0:21:06.14,0:21:08.28,Default,ROSE,0,0,0,,That's because I had \Nthought my dear client
+Dialogue: 0,0:21:08.28,0:21:11.22,Default,ROSE,0,0,0,,didn't want anyone to find \Nout about his presence here.
+Dialogue: 0,0:21:11.22,0:21:13.35,Default,HARIJ,0,0,0,,Enough to attempt to lie,\N which you cannot?
+Dialogue: 0,0:21:14.36,0:21:17.73,Default,HARIJ,0,0,0,,You went through all\Nthat pain as a result.
+Dialogue: 0,0:21:17.73,0:21:20.65,Default,ROSE,0,0,0,,I didn't know I would \Nbecome ill like that!
+Dialogue: 0,0:21:20.65,0:21:23.07,Default,ROSE,0,0,0,,It was the first time I've ever lied!
+Dialogue: 0,0:21:23.40,0:21:24.78,Default,HARIJ,0,0,0,,Are you truly all right?
+Dialogue: 0,0:21:24.78,0:21:26.06,Default,ROSE,0,0,0,,Furthermore!
+Dialogue: 0,0:21:26.06,0:21:32.24,Default,ROSE,0,0,0,,Why did you have to show yourself after \Nall that I suffered to try and hide you?!
+Dialogue: 0,0:21:32.62,0:21:35.76,Default,ROSE,0,0,0,,And for you to reveal your true \Nidentity like that, and…
+Dialogue: 0,0:21:36.71,0:21:43.24,Default,ROSE,0,0,0,,c-claiming that you, my dear client,\Nand I are in a romantic relationship…
+Dialogue: 0,0:21:44.62,0:21:47.68,Default,HARIJ,0,0,0,,How unusual to see you \Nflustered like this.
+Dialogue: 0,0:21:48.61,0:21:50.62,Default,HARIJ,0,0,0,,Let me see your face.
+Dialogue: 0,0:21:54.06,0:21:56.53,Default,ROSE,0,0,0,,Don't you dare mess with me like that!
+Dialogue: 0,0:22:04.22,0:22:06.31,Default,ROSE,0,0,0,,You damned tactless dung beetle!
+Dialogue: 0,0:22:06.31,0:22:08.85,Default,ROSE,0,0,0,,Go home!
+Dialogue: 0,0:22:10.91,0:22:17.46,Credits,SIGN,0,0,0,,{\fad(500,500)}Translation - Yukari Murase-Louden
+Dialogue: 0,0:22:18.50,0:22:23.47,Credits,SIGN,0,0,0,,{\fad(500,500)}Timing - Edgar Cruz
+Dialogue: 0,0:22:24.59,0:22:32.02,Credits2,SIGN,0,0,0,,{\fad(500,500)}Editing - Tara Campbell
+Dialogue: 0,0:22:32.52,0:22:38.02,Credits2,SIGN,0,0,0,,{\fad(500,500)}QC - Elisabeth Crist
+Dialogue: 0,0:22:38.52,0:22:43.03,Credits2,SIGN,0,0,0,,{\fad(500,500)}FQC - Michelle Tymon
+

@@ -1,0 +1,412 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+ScaledBorderAndShadow: yes
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.10,0:00:09.28,Main,Akira,0,0,0,,Eirene.
+Dialogue: 0,0:00:09.71,0:00:11.76,Main,Akira,0,0,0,,Do you still feel unwell?
+Dialogue: 0,0:00:11.76,0:00:14.73,Main,Eirene,0,0,0,,Thank you, but it's not that.
+Dialogue: 0,0:00:14.73,0:00:16.46,Main,Akira,0,0,0,,If you're not a fan of parties,
+Dialogue: 0,0:00:16.46,0:00:18.97,Main,Akira,0,0,0,,you don't have to force\Nyourself to attend.
+Dialogue: 0,0:00:18.97,0:00:21.93,Main,Eirene,0,0,0,,It's fine. \NGoblin parties are so charming.
+Dialogue: 0,0:00:21.93,0:00:22.93,Main,Akira,0,0,0,,Okay.
+Dialogue: 0,0:00:22.93,0:00:25.19,Main,Chloe,0,0,0,,She doesn't get involved much.
+Dialogue: 0,0:00:25.19,0:00:28.45,Main,Chloe,0,0,0,,Eirene's always been one to stay upwind.
+Dialogue: 0,0:00:28.45,0:00:29.76,Main,Akira,0,0,0,,Upwind?
+Dialogue: 0,0:00:29.76,0:00:32.90,Main,Chloe,0,0,0,,So she can use her skill \Nanytime, as it happens.
+Dialogue: 0,0:00:32.90,0:00:35.11,Main,Akira,0,0,0,,Huh? Can you use poison or something?
+Dialogue: 0,0:00:35.11,0:00:37.34,Main,Eirene,0,0,0,,My skill is called Pheromone.
+Dialogue: 0,0:00:37.34,0:00:40.53,Main,Eirene,0,0,0,,My body emits scents that \Nhave a range of effects.
+Dialogue: 0,0:00:41.21,0:00:43.62,Main,Eirene,0,0,0,,They can be harmful, or helpful.
+Dialogue: 0,0:00:43.83,0:00:45.28,Main,Chloe,0,0,0,,Hiss.
+Dialogue: 0,0:00:45.28,0:00:46.92,Main,Akira,0,0,0,,That sounds convenient.
+Dialogue: 0,0:00:47.16,0:00:48.83,Main,Akira,0,0,0,,Is it a unique skill?
+Dialogue: 0,0:00:48.83,0:00:51.20,Main,Eirene,0,0,0,,It's not all that big a deal.
+Dialogue: 0,0:00:51.20,0:00:53.05,Main,Eirene,0,0,0,,It's just a bit rare.
+Dialogue: 0,0:00:53.05,0:00:54.64,Main,Akira,0,0,0,,A rare skill, eh?
+Dialogue: 0,0:00:54.92,0:00:56.21,Main,Karen,0,0,0,,Akira.
+Dialogue: 0,0:00:56.50,0:00:59.75,Main,Karen,0,0,0,,Prince Albert says he \Nwishes to meet with you.
+Dialogue: 0,0:01:00.14,0:01:01.56,Main,Akira,0,0,0,,The prince does?
+Dialogue: 0,0:01:01.56,0:01:05.21,Main,Karen,0,0,0,,Yes. His position leaves him unable to \Nenter the village without permission,
+Dialogue: 0,0:01:05.21,0:01:07.20,Main,Karen,0,0,0,,so he asks to meet outside the forest.
+Dialogue: 0,0:01:07.20,0:01:09.11,Main,Akira,0,0,0,,All right, I'll go.
+Dialogue: 0,0:01:09.11,0:01:13.21,Main,Eirene,0,0,0,,Albert is the human who hunted \Nthat man down, isn't he?
+Dialogue: 0,0:01:13.53,0:01:14.57,Main,Akira,0,0,0,,Huh?
+Dialogue: 0,0:01:14.57,0:01:15.48,Main,Akira,0,0,0,,Yes.
+Dialogue: 0,0:01:15.48,0:01:17.45,Main,Eirene,0,0,0,,Then I will accompany you.
+Dialogue: 0,0:01:17.45,0:01:19.84,Main,Eirene,0,0,0,,Is that all right, Inspector?
+Dialogue: 0,0:01:20.88,0:01:24.26,Main,Karen,0,0,0,,As long as you stay where \NAkira and I can see you.
+Dialogue: 0,0:01:25.00,0:01:35.09,Sign_Basic,title,0,0,0,,SO WHAT'S WRONG WITH\NGETTING REBORN AS A GOBLIN?
+Dialogue: 0,0:02:55.54,0:02:59.72,Sign_Basic,text,0,0,0,,{\an3\pos(606,305)}EPISODE 6: SO WHAT'S WRONG WITH\NWAGING WARDROBE WARFARE?
+Dialogue: 0,0:02:56.46,0:02:58.79,Main - Top,Albert,0,0,0,,It's been a while, Akira.
+Dialogue: 0,0:02:58.79,0:02:59.67,Main - Top,Akira,0,0,0,,Yes.
+Dialogue: 0,0:03:00.30,0:03:02.57,Main,Albert,0,0,0,,She's one of the elves you mentioned?
+Dialogue: 0,0:03:02.57,0:03:03.71,Main,Akira,0,0,0,,Right.
+Dialogue: 0,0:03:03.71,0:03:08.40,Main,Albert,0,0,0,,I see. So, you really did \Novercome the elven illness.
+Dialogue: 0,0:03:08.40,0:03:10.19,Main,Akira,0,0,0,,Why the sudden visit?
+Dialogue: 0,0:03:10.19,0:03:13.11,Main,Albert,0,0,0,,Ah yes, I have a proposal for you.
+Dialogue: 0,0:03:13.11,0:03:14.27,Main,Akira,0,0,0,,Proposal?
+Dialogue: 0,0:03:14.66,0:03:17.56,Main,Albert,0,0,0,,Do you have designs on \Nstarting a kingdom?
+Dialogue: 0,0:03:18.96,0:03:20.16,Main,Akira,0,0,0,,Come again?
+Dialogue: 0,0:03:20.64,0:03:23.82,Main,Albert,0,0,0,,Any plans to turn your \Nvillage into a kingdom?
+Dialogue: 0,0:03:23.82,0:03:27.11,Main,Albert,0,0,0,,I'd like you to be king \Nof a goblin kingdom.
+Dialogue: 0,0:03:27.11,0:03:32.55,Main,Albert,0,0,0,,We're trying to forbid adventurers from \Ntrespassing here, but it's not going well.
+Dialogue: 0,0:03:32.55,0:03:34.41,Main,Albert,0,0,0,,There's no law strongly prohibiting it
+Dialogue: 0,0:03:34.41,0:03:36.61,Main,Albert,0,0,0,,for a Monster village,\Nnor can we make one.
+Dialogue: 0,0:03:37.05,0:03:40.89,Main,Albert,0,0,0,,But if the other party becomes \Na kingdom, that changes things.
+Dialogue: 0,0:03:41.26,0:03:44.04,Main,Akira,0,0,0,,Ah, so that's how it works.
+Dialogue: 0,0:03:44.97,0:03:47.26,Sign_Basic,text,0,0,0,,PHEROMONE
+Dialogue: 0,0:03:44.92,0:03:46.85,Main,Eirene,0,0,0,,What's the real truth?
+Dialogue: 0,0:03:53.61,0:03:55.47,Main,Eirene,0,0,0,,What's the real truth?
+Dialogue: 0,0:03:55.47,0:03:59.15,Main,Albert,0,0,0,,It's a step toward someday having \Nhim become the Archfiend.
+Dialogue: 0,0:04:00.07,0:04:02.39,Main,Eirene,0,0,0,,Why make him the Archfiend?
+Dialogue: 0,0:04:02.39,0:04:04.19,Main,Albert,0,0,0,,For two reasons.
+Dialogue: 0,0:04:04.19,0:04:07.53,Main,Albert,0,0,0,,One, he's a goblin who's reasonable.
+Dialogue: 0,0:04:07.53,0:04:09.25,Main,Albert,0,0,0,,The other is that he's...
+Dialogue: 0,0:04:14.73,0:04:18.71,Main,Albert,0,0,0,,Well, that was rather careless of me.
+Dialogue: 0,0:04:20.09,0:04:21.50,Main,Albert,0,0,0,,Restart.
+Dialogue: 0,0:04:25.35,0:04:27.64,Main,Albert,0,0,0,,It's been a while, Akira.
+Dialogue: 0,0:04:27.64,0:04:28.50,Main,Akira,0,0,0,,Yes.
+Dialogue: 0,0:04:31.59,0:04:34.51,Main,Albert,0,0,0,,Sorry for being so direct,
+Dialogue: 0,0:04:34.51,0:04:37.93,Main,Albert,0,0,0,,but would you give any thought \Nto forming a goblin kingdom?
+Dialogue: 0,0:04:38.34,0:04:40.12,Main,Akira,0,0,0,,A goblin kingdom?
+Dialogue: 0,0:04:40.61,0:04:43.19,Main,Akira,0,0,0,,Give me a little time to consider.
+Dialogue: 0,0:04:43.19,0:04:46.53,Main,Albert,0,0,0,,Of course. I'll be hoping \Nfor a favorable response.
+Dialogue: 0,0:04:49.91,0:04:53.90,Main,Akira,0,0,0,,Eirene, did you try to \Nuse some power on him?
+Dialogue: 0,0:04:53.90,0:04:55.25,Main,Eirene,0,0,0,,You could tell?
+Dialogue: 0,0:04:56.62,0:04:59.47,Main,Akira,0,0,0,,Because you two were obviously \Nwary of each other,
+Dialogue: 0,0:04:59.47,0:05:02.29,Main,Akira,0,0,0,,and he deliberately moved upwind.
+Dialogue: 0,0:05:02.29,0:05:04.96,Main,Eirene,0,0,0,,I meant him no harm.
+Dialogue: 0,0:05:04.96,0:05:07.09,Main,Akira,0,0,0,,What kind of pheromone did you use?
+Dialogue: 0,0:05:07.09,0:05:09.79,Main,Eirene,0,0,0,,One that would make him tell me anything.
+Dialogue: 0,0:05:09.79,0:05:11.95,Main,Eirene,0,0,0,,It's easy to apply, but it \Nalso quickly loses effect.
+Dialogue: 0,0:05:11.95,0:05:13.88,Main,Eirene,0,0,0,,It can't brainwash or anything.
+Dialogue: 0,0:05:13.88,0:05:16.69,Main,Akira,0,0,0,,Have you ever used your \Npowers on him before?
+Dialogue: 0,0:05:16.69,0:05:18.10,Main,Eirene,0,0,0,,No.
+Dialogue: 0,0:05:18.10,0:05:19.16,Main,Akira,0,0,0,,All right.
+Dialogue: 0,0:05:20.02,0:05:25.44,Italics,Akira,0,0,0,,In that case, I'm almost certain his \Npower has to do with rewinding.
+Dialogue: 0,0:05:25.44,0:05:27.81,Italics,Akira,0,0,0,,He really is a handful.
+Dialogue: 0,0:05:28.12,0:05:30.75,Main,goblin A,0,0,0,,Mayor!
+Dialogue: 0,0:05:33.75,0:05:35.21,Main,Akira,0,0,0,,What's the matter?
+Dialogue: 0,0:05:35.21,0:05:39.14,Main,goblin A,0,0,0,,Echigoya got attacked by a human!
+Dialogue: 0,0:05:41.68,0:05:42.97,Main,goblin B,0,0,0,,Mayor!
+Dialogue: 0,0:05:42.97,0:05:45.41,Main,goblin B,0,0,0,,Heal isn't helping at all!
+Dialogue: 0,0:05:46.45,0:05:48.05,Main,Akira,0,0,0,,You did the best you could.
+Dialogue: 0,0:05:48.05,0:05:50.06,Main,Akira,0,0,0,,He'll be fine now that I'm here.
+Dialogue: 0,0:05:51.14,0:05:52.48,Main,Akira,0,0,0,,Great Heal.
+Dialogue: 0,0:05:59.15,0:06:01.05,Main,Karen,0,0,0,,What's the meaning of this?!
+Dialogue: 0,0:06:01.05,0:06:02.48,Main,merchant 1,0,0,0,,Inspector...
+Dialogue: 0,0:06:02.48,0:06:03.63,Main,merchant 2,0,0,0,,You see...
+Dialogue: 0,0:06:08.70,0:06:09.71,Main,Karen,0,0,0,,Akira.
+Dialogue: 0,0:06:10.23,0:06:11.42,Main,Karen,0,0,0,,Are you...?
+Dialogue: 0,0:06:11.96,0:06:12.99,Main,Akira,0,0,0,,What?
+Dialogue: 0,0:06:13.42,0:06:15.79,Main,Karen,0,0,0,,No, never mind.
+Dialogue: 0,0:06:15.79,0:06:16.87,Main,Akira,0,0,0,,All right.
+Dialogue: 0,0:06:16.87,0:06:19.26,Main,Akira,0,0,0,,Karen, look after Echigoya.
+Dialogue: 0,0:06:19.26,0:06:20.78,Main,Akira,0,0,0,,He's no longer in danger from his wounds,
+Dialogue: 0,0:06:20.78,0:06:23.76,Main,Akira,0,0,0,,but he should get plenty \Nof rest and nourishment.
+Dialogue: 0,0:06:23.76,0:06:24.80,Main,Karen,0,0,0,,All right.
+Dialogue: 0,0:06:25.22,0:06:27.21,Main,Karen,0,0,0,,I'll have Masamune cook him something.
+Dialogue: 0,0:06:28.18,0:06:30.72,Main,Akira,0,0,0,,So... what about you two?
+Dialogue: 0,0:06:31.56,0:06:33.64,Main,merchant 1,0,0,0,,We're sorry! Things got complicated!
+Dialogue: 0,0:06:33.64,0:06:37.05,Main,Akira,0,0,0,,Yes, but that's not what I want to know.
+Dialogue: 0,0:06:38.90,0:06:42.44,Main,merchant 1,0,0,0,,Just after Mister Echigoya left our shop,
+Dialogue: 0,0:06:42.44,0:06:45.05,Main,merchant 1,0,0,0,,an adventurer suddenly attacked him.
+Dialogue: 0,0:06:45.47,0:06:48.04,Main,Akira,0,0,0,,Suddenly? Was it at random?
+Dialogue: 0,0:06:48.04,0:06:52.06,Main,merchant 1,0,0,0,,No. You see, his forehead was tattooed.
+Dialogue: 0,0:06:49.74,0:06:49.78,Sign_Basic,text,0,0,0,,I LOST TO A GOBLIN
+Dialogue: 0,0:06:53.82,0:06:56.12,Main,merchant 1,0,0,0,,We'll make sure he's held accountable...
+Dialogue: 0,0:06:56.12,0:06:58.11,Main,Akira,0,0,0,,All right, I've heard enough.
+Dialogue: 0,0:06:58.11,0:07:02.94,Italics,Akira,0,0,0,,In other words, someone's hatred \Nof me got taken out on Echigoya.
+Dialogue: 0,0:07:02.25,0:07:03.88,Sign_Basic,text,0,0,0,,FLOAT
+Dialogue: 0,0:07:17.52,0:07:20.67,Main,Simon,0,0,0,,We've figured out where the culprit is.
+Dialogue: 0,0:07:20.67,0:07:23.77,Main,Akira,0,0,0,,Figured out? You haven't caught him yet?
+Dialogue: 0,0:07:24.05,0:07:27.61,Main,Simon,0,0,0,,We don't have a legal basis for doing so.
+Dialogue: 0,0:07:27.99,0:07:30.07,Main,Simon,0,0,0,,This time, it's namely...
+Dialogue: 0,0:07:30.64,0:07:35.47,Main,Akira,0,0,0,,He simply attacked a Monster \Nthat wandered into town, eh?
+Dialogue: 0,0:07:35.47,0:07:36.51,Main,Simon,0,0,0,,Mhm.
+Dialogue: 0,0:07:37.04,0:07:39.96,Italics,Akira,0,0,0,,I guess that tracks, \Nfrom a human standpoint.
+Dialogue: 0,0:07:39.96,0:07:43.17,Italics,Akira,0,0,0,,If things go the way the \Nprince suggested...
+Dialogue: 0,0:07:44.87,0:07:47.67,Main,Akira,0,0,0,,Simon, I have one question for you.
+Dialogue: 0,0:07:47.67,0:07:49.00,Main,Simon,0,0,0,,What's that?
+Dialogue: 0,0:07:49.48,0:07:50.66,Main,Akira,0,0,0,,You didn't...
+Dialogue: 0,0:07:52.58,0:07:55.12,Main,Akira,0,0,0,,set this up yourself, right?
+Dialogue: 0,0:07:57.26,0:08:01.56,Main,Simon,0,0,0,,You'll just... have to trust me.
+Dialogue: 0,0:08:04.27,0:08:05.30,Main,Akira,0,0,0,,All right.
+Dialogue: 0,0:08:05.71,0:08:08.47,Main,Akira,0,0,0,,It would've been more \Nsuccessful, had it been you.
+Dialogue: 0,0:08:08.47,0:08:10.40,Main,Akira,0,0,0,,I'll trust you, based on that.
+Dialogue: 0,0:08:10.40,0:08:11.75,Main,Simon,0,0,0,,You sure?
+Dialogue: 0,0:08:11.75,0:08:13.41,Main,Simon,0,0,0,,What do we do about this?
+Dialogue: 0,0:08:13.41,0:08:14.52,Main,Akira,0,0,0,,I'll leave it to you.
+Dialogue: 0,0:08:14.52,0:08:18.65,Main,Akira,0,0,0,,You left it up to me previously. \NIt's the same as that.
+Dialogue: 0,0:08:18.65,0:08:21.95,Main,Simon,0,0,0,,And you're okay with the culprit \Nbeing declared innocent?
+Dialogue: 0,0:08:21.95,0:08:22.95,Main,Akira,0,0,0,,Yes.
+Dialogue: 0,0:08:24.15,0:08:26.16,Main,Simon,0,0,0,,What are you up to?
+Dialogue: 0,0:08:26.16,0:08:27.24,Main,Akira,0,0,0,,Nothing.
+Dialogue: 0,0:08:27.68,0:08:32.62,Main,Akira,0,0,0,,However, I'm going to completely stop \Nsending Echigoya and the others here,
+Dialogue: 0,0:08:32.62,0:08:35.63,Main,Akira,0,0,0,,until goblins are guaranteed \Nrights and safety.
+Dialogue: 0,0:08:36.69,0:08:38.18,Main,Simon,0,0,0,,Understood.
+Dialogue: 0,0:08:40.68,0:08:45.05,Main,maid,0,0,0,,Something about Master Akira \Nseemed different today.
+Dialogue: 0,0:08:45.40,0:08:48.57,Main,maid,0,0,0,,My Lord, what has happened?
+Dialogue: 0,0:08:48.57,0:08:52.59,Main,Simon,0,0,0,,He's a more dreadful man than I imagined.
+Dialogue: 0,0:08:53.10,0:08:53.98,Main,maid,0,0,0,,What?
+Dialogue: 0,0:08:53.98,0:08:58.41,Main,Simon,0,0,0,,The angrier he gets, \Nthe calmer he becomes.
+Dialogue: 0,0:08:58.41,0:09:01.32,Main,Simon,0,0,0,,He's a man who can be ruthless.
+Dialogue: 0,0:09:03.75,0:09:09.04,Main,Simon,0,0,0,,If he stops sending goblins, \Nthe clothing's scarcity value will rise.
+Dialogue: 0,0:09:09.04,0:09:12.17,Main,Simon,0,0,0,,But is that his only aim?
+Dialogue: 0,0:09:12.17,0:09:13.69,Main,spy,0,0,0,,My Lord.
+Dialogue: 0,0:09:14.25,0:09:15.46,Main,Simon,0,0,0,,What is it?
+Dialogue: 0,0:09:15.46,0:09:19.51,Main,spy,0,0,0,,The goblin leader has made contact \Nwith some local hoodlums.
+Dialogue: 0,0:09:19.51,0:09:22.82,Main,spy,0,0,0,,He appears to be planning \Nto smuggle clothing.
+Dialogue: 0,0:09:23.71,0:09:25.15,Main,Simon,0,0,0,,Aha.
+Dialogue: 0,0:09:26.35,0:09:31.22,Main,Simon,0,0,0,,I see he's not averse to \Nusing drastic measures.
+Dialogue: 0,0:09:34.33,0:09:36.48,Main,Tony's wife,0,0,0,,Hey, what's going on here?!
+Dialogue: 0,0:09:36.48,0:09:39.59,Main,Tony's wife,0,0,0,,I thought Echigoya's clothes \Nwere due to come in today!
+Dialogue: 0,0:09:39.59,0:09:41.59,Main,woman 1,0,0,0,,I was looking forward to \Nseeing the new goods!
+Dialogue: 0,0:09:41.59,0:09:43.76,Main,woman 2,0,0,0,,What am I supposed to wear \Nfor my date next week?!
+Dialogue: 0,0:09:43.76,0:09:47.57,Main,shopkeeper,0,0,0,,I apologize! I'd love nothing \Nmore than to sell some to you.
+Dialogue: 0,0:09:47.57,0:09:49.67,Main,Tony's wife,0,0,0,,Why aren't they here?!
+Dialogue: 0,0:09:49.67,0:09:53.95,Main,shopkeeper,0,0,0,,I heard it has something \Nto do with an adventurer.
+Dialogue: 0,0:09:56.73,0:09:57.72,Main,Tony's wife,0,0,0,,Hubby!
+Dialogue: 0,0:09:57.95,0:10:01.92,Main,Tony's wife,0,0,0,,I was told you're letting the culprit \Nwho wounded little Echigoya go free!
+Dialogue: 0,0:10:02.58,0:10:06.90,Main,Tony,0,0,0,,Go free? He's kind of... \Nnot guilty of any crime...
+Dialogue: 0,0:10:06.90,0:10:10.06,Main,Tony's wife,0,0,0,,Unbelievable! Why don't you punish him?!
+Dialogue: 0,0:10:10.06,0:10:15.73,Main,Tony,0,0,0,,Well, it comes down to him having \Ndefeated a Monster that entered town.
+Dialogue: 0,0:10:15.73,0:10:16.68,Main,Tony,0,0,0,,No punishment for that.
+Dialogue: 0,0:10:16.68,0:10:21.86,Main,Tony's wife,0,0,0,,What?! You'd call those cute, \Ninnocent little guys Monsters?!
+Dialogue: 0,0:10:22.13,0:10:24.09,Main,Tony's wife,0,0,0,,If you'd do your job properly,
+Dialogue: 0,0:10:24.09,0:10:27.22,Main,Tony's wife,0,0,0,,I'd be able to get my hands on some \Nof little Echigoya's new clothes!
+Dialogue: 0,0:10:27.22,0:10:31.22,Main,Tony,0,0,0,,This is overblown. \NYou have lots of other clothes.
+Dialogue: 0,0:10:31.22,0:10:33.45,Main,Tony's wife,0,0,0,,Was that supposed to be a joke?
+Dialogue: 0,0:10:34.19,0:10:35.46,Main,Tony,0,0,0,,I'm sorry.
+Dialogue: 0,0:10:35.46,0:10:36.41,Main,Tony's wife,0,0,0,,Whatever!
+Dialogue: 0,0:10:41.45,0:10:44.17,Main,Tony,0,0,0,,I'd better fix this soon, or else.
+Dialogue: 0,0:10:47.97,0:10:50.27,Main,Karen,0,0,0,,The mood's begun to shift in the city.
+Dialogue: 0,0:10:51.89,0:10:53.04,Main,Akira,0,0,0,,Huh?
+Dialogue: 0,0:10:53.51,0:10:57.09,Main,Karen,0,0,0,,The ladies in particular are denouncing \Nthe adventurer who attacked Echigoya,
+Dialogue: 0,0:10:57.09,0:11:00.10,Main,Karen,0,0,0,,and the guild for offering him work.
+Dialogue: 0,0:11:00.87,0:11:04.28,Main,Karen,0,0,0,,If the law's not on your side, \Nyou'll retaliate in more subtle ways?
+Dialogue: 0,0:11:04.28,0:11:05.98,Main,Akira,0,0,0,,It's not about that.
+Dialogue: 0,0:11:06.69,0:11:09.37,Main,Akira,0,0,0,,Retaliation is for when all \Nother means are exhausted.
+Dialogue: 0,0:11:09.79,0:11:12.68,Main,Akira,0,0,0,,The thing to do now \Nis prevent it from recurring.
+Dialogue: 0,0:11:12.68,0:11:16.47,Main,Akira,0,0,0,,I was naive when I said we'd just \Ngive up on trading if it failed.
+Dialogue: 0,0:11:16.47,0:11:21.54,Main,Akira,0,0,0,,I didn't take into account that failure \Nmight mean endangering goblin lives.
+Dialogue: 0,0:11:21.54,0:11:23.82,Main,Akira,0,0,0,,This was entirely my mistake.
+Dialogue: 0,0:11:23.82,0:11:26.62,Main,Akira,0,0,0,,So I have to make sure \Nit never happens again.
+Dialogue: 0,0:11:26.96,0:11:31.42,Main,Karen,0,0,0,,Your scheme has managed \Nto shift public opinion.
+Dialogue: 0,0:11:31.42,0:11:33.40,Main,Karen,0,0,0,,To the point where a group of women
+Dialogue: 0,0:11:33.40,0:11:37.27,Main,Karen,0,0,0,,has already submitted a request \Nto the guild to protect goblins.
+Dialogue: 0,0:11:37.27,0:11:42.06,Main,Akira,0,0,0,,If that shift is happening, \Nmaybe we won't need a law to be safe.
+Dialogue: 0,0:11:44.56,0:11:46.93,Main,Karen,0,0,0,,I can't tell you not to brood,
+Dialogue: 0,0:11:46.93,0:11:49.91,Main,Karen,0,0,0,,but the situation is improving \Nthanks to your decision.
+Dialogue: 0,0:11:49.91,0:11:51.30,Main,Karen,0,0,0,,Well played.
+Dialogue: 0,0:11:56.22,0:11:58.98,Italics,Akira,0,0,0,,I made Karen worry \Nover this whole thing.
+Dialogue: 0,0:12:00.90,0:12:02.45,Italics,Akira,0,0,0,,But she's got it wrong.
+Dialogue: 0,0:12:03.33,0:12:07.52,Italics,Akira,0,0,0,,I used Survival of the Fittest to \Nsway public sentiment in the city.
+Dialogue: 0,0:12:07.52,0:12:10.38,Italics,Akira,0,0,0,,And I'm the one who indirectly \Nsubmitted the protection request.
+Dialogue: 0,0:12:13.43,0:12:16.43,Main,Akira,0,0,0,,Archfiend powers, huh...?
+Dialogue: 0,0:12:23.31,0:12:24.73,Main,Karen,0,0,0,,You showed up late.
+Dialogue: 0,0:12:25.38,0:12:27.41,Main,Akira,0,0,0,,Yeah, a little bit.
+Dialogue: 0,0:12:27.41,0:12:29.58,Main,Akira,0,0,0,,You're not going back to the city?
+Dialogue: 0,0:12:29.93,0:12:32.74,Main,Karen,0,0,0,,When I'm there, \Nthe ladies demand to know
+Dialogue: 0,0:12:32.74,0:12:35.76,Main,Karen,0,0,0,,if I can arrange something \Nwith Echigoya's clothes.
+Dialogue: 0,0:12:35.76,0:12:38.07,Main,Akira,0,0,0,,Ah. Sorry.
+Dialogue: 0,0:12:38.07,0:12:40.23,Main,Akira,0,0,0,,It'll probably all calm down soon.
+Dialogue: 0,0:12:41.59,0:12:43.49,Main,Karen,0,0,0,,Are you carrying out some plan?
+Dialogue: 0,0:12:48.59,0:12:51.72,Main,Karen,0,0,0,,Akira, what's your take on her?
+Dialogue: 0,0:12:54.16,0:12:57.50,Main,Akira,0,0,0,,My take? I'd say she's enjoying herself.
+Dialogue: 0,0:12:58.20,0:12:59.31,Main,Karen,0,0,0,,That's right.
+Dialogue: 0,0:12:59.79,0:13:02.32,Main,Karen,0,0,0,,But she wasn't when she \Ncame to the village.
+Dialogue: 0,0:13:03.34,0:13:08.04,Italics,Akira,0,0,0,,Back then, Chloe's face \Nlooked like it was possessed
+Dialogue: 0,0:13:08.04,0:13:11.33,Italics,Akira,0,0,0,,by negative urges like \Nhatred and revenge.
+Dialogue: 0,0:13:13.25,0:13:17.29,Main,Karen,0,0,0,,The look on one's face \Naffects those around them.
+Dialogue: 0,0:13:17.71,0:13:21.33,Main,Karen,0,0,0,,As she's gotten more involved with \Nyou and the childlike goblins,
+Dialogue: 0,0:13:21.33,0:13:23.42,Main,Karen,0,0,0,,she's been smiling more.
+Dialogue: 0,0:13:26.93,0:13:30.97,Main,Karen,0,0,0,,Right now, you look like \Nshe did not long ago.
+Dialogue: 0,0:13:32.56,0:13:34.26,Main,Akira,0,0,0,,Do I?
+Dialogue: 0,0:13:37.44,0:13:39.41,Main,Karen,0,0,0,,Hey, everyone!
+Dialogue: 0,0:13:39.97,0:13:41.82,Main,goblin C,0,0,0,,Yes, Karen?
+Dialogue: 0,0:13:41.82,0:13:43.03,Main,goblin D,0,0,0,,What's up?
+Dialogue: 0,0:13:43.36,0:13:45.82,Main,Karen,0,0,0,,Looks like Akira's done working.
+Dialogue: 0,0:13:47.11,0:13:48.33,Main,goblin C,0,0,0,,Really?
+Dialogue: 0,0:13:48.33,0:13:49.34,Main,goblin D,0,0,0,,It's break time?
+Dialogue: 0,0:13:49.34,0:13:51.08,Main,Akira,0,0,0,,No, I still have...
+Dialogue: 0,0:13:51.08,0:13:52.60,Main,goblin E,0,0,0,,Then it's party time!
+Dialogue: 0,0:13:52.60,0:13:54.59,Main,goblin F,0,0,0,,Let's dance with the mayor!
+Dialogue: 0,0:13:53.78,0:13:55.07,Main - Top,Akira,0,0,0,,H-Hey!
+Dialogue: 0,0:13:55.07,0:13:57.51,Main,goblin C,0,0,0,,You always work so hard, Mayor.
+Dialogue: 0,0:13:57.51,0:13:59.73,Main,goblin G,0,0,0,,Want to drink? Or dance with me?
+Dialogue: 0,0:13:59.73,0:14:02.84,Main,goblin G,0,0,0,,Or maybe make—a—baby?
+Dialogue: 0,0:14:02.84,0:14:04.62,Main,Chloe,0,0,0,,None of that!
+Dialogue: 0,0:14:04.62,0:14:08.33,Main,Chloe,0,0,0,,Akira happens to be tired, \Nso let him take it easy!
+Dialogue: 0,0:14:09.19,0:14:14.23,Italics,Akira,0,0,0,,I was getting all worked up \Nfor their sakes, I thought.
+Dialogue: 0,0:14:14.63,0:14:16.81,Italics,Akira,0,0,0,,Some silly things went through my head.
+Dialogue: 0,0:14:17.51,0:14:21.42,Italics,Akira,0,0,0,,The look on one's face affects \Nthose around them, eh?
+Dialogue: 0,0:14:22.30,0:14:23.69,Main,Akira,0,0,0,,Thank you, Karen.
+Dialogue: 0,0:14:24.83,0:14:29.75,Main,Akira,0,0,0,,It must be thanks to Karen that \NI'm able to smile right now.
+Dialogue: 0,0:14:33.13,0:14:34.58,Main,girl,0,0,0,,Here you are.
+Dialogue: 0,0:14:34.58,0:14:35.67,Main,Akira,0,0,0,,Thanks again today.
+Dialogue: 0,0:14:36.24,0:14:38.40,Main,Akira,0,0,0,,Be careful going home.
+Dialogue: 0,0:14:38.40,0:14:40.08,Main,girl,0,0,0,,Bye-bye!
+Dialogue: 0,0:14:40.08,0:14:41.54,Main,Karen,0,0,0,,Who was that?
+Dialogue: 0,0:14:42.85,0:14:45.33,Main,Akira,0,0,0,,She's a city resident.
+Dialogue: 0,0:14:45.33,0:14:46.89,Main,Karen,0,0,0,,What did you get from her?
+Dialogue: 0,0:14:46.89,0:14:48.14,Main,Akira,0,0,0,,Oh, this?
+Dialogue: 0,0:14:49.10,0:14:51.46,Main,Karen,0,0,0,,Stones? What are these for?
+Dialogue: 0,0:14:51.99,0:14:54.34,Main,Akira,0,0,0,,I'm doing a Survival of the Fittest test.
+Dialogue: 0,0:14:55.68,0:14:57.63,Main,Akira,0,0,0,,Not so I can misuse it!
+Dialogue: 0,0:14:58.03,0:15:00.72,Main,Akira,0,0,0,,I want to have a full \Nunderstanding of how it works.
+Dialogue: 0,0:15:02.04,0:15:04.37,Main,Karen,0,0,0,,So, what have you learned?
+Dialogue: 0,0:15:04.37,0:15:06.19,Main,Akira,0,0,0,,Broadly speaking, two things.
+Dialogue: 0,0:15:06.19,0:15:09.73,Main,Akira,0,0,0,,First, I can make someone repeatedly \Nperform the same behavior.
+Dialogue: 0,0:15:09.73,0:15:14.08,Main,Akira,0,0,0,,Second, they won't obey the order \Nif it's impossible for them.
+Dialogue: 0,0:15:14.08,0:15:16.62,Main,Karen,0,0,0,,Won't obey it? What do you mean?
+Dialogue: 0,0:15:16.62,0:15:20.38,Main,Akira,0,0,0,,I mean things that are beyond \Ntheir ability, like "grow wings"
+Dialogue: 0,0:15:20.38,0:15:22.53,Main,Akira,0,0,0,,or "turn into a cat."
+Dialogue: 0,0:15:22.99,0:15:24.46,Main,Karen,0,0,0,,That makes sense.
+Dialogue: 0,0:15:25.20,0:15:26.80,Main,Karen,0,0,0,,From what I've heard,
+Dialogue: 0,0:15:26.80,0:15:29.61,Main,Karen,0,0,0,,I suspect you're making better use \Nof it than the previous Archfiend.
+Dialogue: 0,0:15:29.61,0:15:31.02,Main,Akira,0,0,0,,You think so?
+Dialogue: 0,0:15:31.46,0:15:34.64,Main,Karen,0,0,0,,Like you could control a \Nkingdom from the shadows.
+Dialogue: 0,0:15:35.68,0:15:37.80,Main,Akira,0,0,0,,Not that I'd do such a thing.
+Dialogue: 0,0:15:38.04,0:15:41.85,Main,Karen,0,0,0,,True, you wouldn't do \Nso without a reason.
+Dialogue: 0,0:15:43.70,0:15:44.68,Main,Akira,0,0,0,,Karen.
+Dialogue: 0,0:15:46.15,0:15:49.21,Main,Akira,0,0,0,,Sorry, and thank you.
+Dialogue: 0,0:15:49.82,0:15:51.74,Main,Karen,0,0,0,,Wh-What brought this on?
+Dialogue: 0,0:15:51.74,0:15:54.46,Main,Akira,0,0,0,,You helped me change course.
+Dialogue: 0,0:15:54.46,0:15:55.68,Main,Akira,0,0,0,,I'm grateful.
+Dialogue: 0,0:15:56.03,0:15:57.88,Main,Karen,0,0,0,,Are you better now?
+Dialogue: 0,0:15:58.45,0:16:02.03,Main,Akira,0,0,0,,Yes. I'll never lose \Nsight of my goal again.
+Dialogue: 0,0:16:02.59,0:16:06.33,Main,Akira,0,0,0,,I just want my people \Nto live happy lives.
+Dialogue: 0,0:16:08.08,0:16:09.37,Main,Karen,0,0,0,,All right.
+Dialogue: 0,0:16:09.37,0:16:11.93,Main,Karen,0,0,0,,Keep things on track, Mayor.
+Dialogue: 0,0:16:11.93,0:16:13.05,Main,Akira,0,0,0,,Yeah.
+Dialogue: 0,0:16:20.14,0:16:21.61,Main,Akira,0,0,0,,I'm sorry.
+Dialogue: 0,0:16:23.39,0:16:26.85,Main,Simon,0,0,0,,Wh-What's the matter, my brother in arms?
+Dialogue: 0,0:16:26.85,0:16:28.64,Main,Akira,0,0,0,,I was wrong before.
+Dialogue: 0,0:16:28.64,0:16:30.97,Main,Akira,0,0,0,,I got angry, and I let it go to my head.
+Dialogue: 0,0:16:30.97,0:16:32.18,Main,Akira,0,0,0,,I hope you forgive me.
+Dialogue: 0,0:16:32.18,0:16:34.92,Main,Simon,0,0,0,,Hey, you couldn't help it.
+Dialogue: 0,0:16:34.92,0:16:39.19,Main,Simon,0,0,0,,Even so, I'm surprised by how \Nquickly you bounced back.
+Dialogue: 0,0:16:39.53,0:16:41.36,Main,Akira,0,0,0,,Karen told me off.
+Dialogue: 0,0:16:45.43,0:16:48.04,Main,Simon,0,0,0,,Well then, I suppose that'd do it.
+Dialogue: 0,0:16:48.04,0:16:50.16,Italics,Akira,0,0,0,,I think maybe he misunderstands a little.
+Dialogue: 0,0:16:50.16,0:16:52.90,Main,Akira,0,0,0,,And so, I have a proposal.
+Dialogue: 0,0:16:53.52,0:16:54.72,Main,Simon,0,0,0,,Such as?
+Dialogue: 0,0:16:54.72,0:16:58.89,Main,Akira,0,0,0,,Could we set up an area under joint \Ndominion between the village and the city?
+Dialogue: 0,0:17:00.01,0:17:01.30,Main,Simon,0,0,0,,Oh?
+Dialogue: 0,0:17:01.30,0:17:04.83,Main,Akira,0,0,0,,I'd like a place where I'd \Nfeel safe sending goblins.
+Dialogue: 0,0:17:05.22,0:17:06.86,Main,Simon,0,0,0,,It's true
+Dialogue: 0,0:17:06.86,0:17:12.78,Main,Simon,0,0,0,,that immediately outlawing harm \Ntoward goblins would be difficult.
+Dialogue: 0,0:17:12.78,0:17:15.14,Main,Akira,0,0,0,,We have a similar problem.
+Dialogue: 0,0:17:15.14,0:17:17.60,Main,Akira,0,0,0,,If the goblins were to \Nsuddenly form a kingdom,
+Dialogue: 0,0:17:17.60,0:17:20.41,Main,Akira,0,0,0,,that would alarm everyone around us.
+Dialogue: 0,0:17:20.41,0:17:26.27,Italics,Akira,0,0,0,,Maybe someday we'll have to be a kingdom, \Nbut for now, the risk is too great.
+Dialogue: 0,0:17:26.27,0:17:30.72,Italics,Akira,0,0,0,,Simon is one thing, but I still don't \Nknow that prince's true motives.
+Dialogue: 0,0:17:30.72,0:17:32.78,Main,Akira,0,0,0,,If we make a joint-dominion zone,
+Dialogue: 0,0:17:32.78,0:17:36.52,Main,Akira,0,0,0,,we can make human and goblin rights \Nequal in a limited fashion,
+Dialogue: 0,0:17:36.52,0:17:38.76,Main,Akira,0,0,0,,and it'll be a deterrent if \Nthere are laws involved.
+Dialogue: 0,0:17:39.10,0:17:41.19,Main,Simon,0,0,0,,Always comes back to laws, eh?
+Dialogue: 0,0:17:41.77,0:17:46.93,Main,Simon,0,0,0,,It was terrifying how you went after \Npeople's emotions the way you did.
+Dialogue: 0,0:17:46.93,0:17:51.86,Italics,Akira,0,0,0,,I guess he {\i0}did{\i1} know I was stirring up \Nthe ladies from behind the scenes.
+Dialogue: 0,0:17:51.86,0:17:53.90,Main,Akira,0,0,0,,There's one issue.
+Dialogue: 0,0:17:54.19,0:17:56.75,Main,Akira,0,0,0,,The customs fees collected \Non Echigoya's clothes.
+Dialogue: 0,0:17:56.75,0:17:59.31,Main,Akira,0,0,0,,You'd no longer be able to collect them \Nin a joint-dominion zone.
+Dialogue: 0,0:17:59.31,0:18:04.00,Main,Simon,0,0,0,,I don't mind. \NIt's way better than quarreling.
+Dialogue: 0,0:18:04.32,0:18:06.25,Main,Akira,0,0,0,,Thank you, Simon!
+Dialogue: 0,0:18:06.67,0:18:08.88,Main,Akira,0,0,0,,That takes care of that!
+Dialogue: 0,0:18:17.89,0:18:20.63,Main,soldier,0,0,0,,Highness! I apologize.
+Dialogue: 0,0:18:20.63,0:18:22.94,Main,soldier,0,0,0,,We lost sight of the Dark-Sky Dragon.
+Dialogue: 0,0:18:22.94,0:18:25.77,Main,soldier,0,0,0,,It's suspected to have \Nentered goblin territory.
+Dialogue: 0,0:18:28.47,0:18:31.27,Main,Albert,0,0,0,,Continue searching right \Nup to the boundary line.
+Dialogue: 0,0:18:31.27,0:18:33.23,Main,Albert,0,0,0,,Take care not to violate their territory.
+Dialogue: 0,0:18:33.23,0:18:34.36,Main,soldier,0,0,0,,Yes, Highness.
+Dialogue: 0,0:18:34.66,0:18:37.86,Main,Albert,0,0,0,,At times like this, \Nmy ability is no help.
+Dialogue: 0,0:18:38.61,0:18:44.28,Sign_Basic,text,0,0,0,,EIGHTH TIME'S THE CHARM
+Dialogue: 0,0:18:38.40,0:18:41.27,Italics,Albert,0,0,0,,Eighth Time's the Charm \Nis a powerful skill
+Dialogue: 0,0:18:41.27,0:18:44.27,Italics,Albert,0,0,0,,that can rewind time and undo an \Nevent as if nothing ever happened,
+Dialogue: 0,0:18:44.27,0:18:46.09,Italics,Albert,0,0,0,,but it has major restrictions.
+Dialogue: 0,0:18:46.09,0:18:49.48,Italics,Albert,0,0,0,,It can only rewind the same event,
+Dialogue: 0,0:18:49.48,0:18:52.99,Italics,Albert,0,0,0,,or target person, up to seven times.
+Dialogue: 0,0:18:52.99,0:18:54.53,Italics,Albert,0,0,0,,The clock's always ticking,
+Dialogue: 0,0:18:54.53,0:18:57.77,Italics,Albert,0,0,0,,as only mistakes under \Nthirty minutes old can be rewound.
+Dialogue: 0,0:18:58.15,0:19:01.25,Italics,Albert,0,0,0,,After half an hour, \Nan event becomes set in stone.
+Dialogue: 0,0:19:01.63,0:19:06.06,Italics,Albert,0,0,0,,And I can only rewind things within \Nthe bounds of my perception,
+Dialogue: 0,0:19:06.06,0:19:08.10,Italics,Albert,0,0,0,,which rules out this situation.
+Dialogue: 0,0:19:08.90,0:19:09.81,Main,Albert,0,0,0,,Saxon.
+Dialogue: 0,0:19:09.81,0:19:10.81,Main,Saxon,0,0,0,,Highness.
+Dialogue: 0,0:19:10.81,0:19:12.63,Main,Albert,0,0,0,,Go back before me,
+Dialogue: 0,0:19:12.63,0:19:15.52,Main,Albert,0,0,0,,and put more guards to watching the \NDuke of Fiends and the Spirit Princess.
+Dialogue: 0,0:19:15.52,0:19:16.60,Main,Saxon,0,0,0,,As you command.
+Dialogue: 0,0:19:18.80,0:19:22.41,Italics,Albert,0,0,0,,It's too soon for the Noble Triad \Nto come in contact with Akira.
+Dialogue: 0,0:19:23.23,0:19:27.47,Main,Tony,0,0,0,,I am Tony Weston. I serve in \Nthe position of guildmaster.
+Dialogue: 0,0:19:27.47,0:19:29.48,Main,Tony,0,0,0,,This is my chum of many years.
+Dialogue: 0,0:19:29.48,0:19:32.35,Main,Tony,0,0,0,,He's known as Kainas, the Unformed Blade.
+Dialogue: 0,0:19:33.16,0:19:34.43,Main,Akira,0,0,0,,The Unformed Blade.
+Dialogue: 0,0:19:34.88,0:19:36.08,Sign_Basic,text,0,0,0,,SEARCH EYE
+Dialogue: 0,0:19:34.90,0:19:36.08,Italics,Akira,0,0,0,,Search Eye.
+Dialogue: 0,0:19:36.08,0:19:39.30,Sign_Basic,text,0,0,0,,WEAPON MASTER
+Dialogue: 0,0:19:36.59,0:19:39.47,Italics,Akira,0,0,0,,That's a rare skill. He's no pushover.
+Dialogue: 0,0:19:39.55,0:19:41.51,Sign_Basic,text,0,0,0,,NOTHING
+Dialogue: 0,0:19:41.50,0:19:43.80,Main,Akira,0,0,0,,So, you had something to discuss?
+Dialogue: 0,0:19:43.80,0:19:47.84,Main,Tony,0,0,0,,Would you mind taking him on \Nas a bodyguard for a time?
+Dialogue: 0,0:19:47.84,0:19:49.62,Main,Akira,0,0,0,,Whose bodyguard?
+Dialogue: 0,0:19:49.62,0:19:53.55,Main,Tony,0,0,0,,Echigoya's. He's my number-one swordsman.
+Dialogue: 0,0:19:53.55,0:19:55.76,Main,Akira,0,0,0,,Wow, your number one?
+Dialogue: 0,0:19:56.11,0:19:58.61,Main,Akira,0,0,0,,But why would you ask for such a thing?
+Dialogue: 0,0:19:58.61,0:20:02.97,Main,Tony,0,0,0,,Well, the thing is, my wife is \Na big fan of Echigoya's brand.
+Dialogue: 0,0:20:02.97,0:20:05.15,Main,Tony,0,0,0,,I really caught some hell.
+Dialogue: 0,0:20:05.75,0:20:09.42,Italics,Akira,0,0,0,,Sounds like things are going my \Nway even more than expected.
+Dialogue: 0,0:20:10.56,0:20:14.16,Italics,Akira,0,0,0,,Echigoya's threads have become \Na popular brand in town.
+Dialogue: 0,0:20:14.16,0:20:19.23,Italics,Akira,0,0,0,,I knew once supply dried up, \Nthe ladies would voice their discontent.
+Dialogue: 0,0:20:19.23,0:20:23.96,Italics,Akira,0,0,0,,And when the ladies are upset, \Nthat affects the men.
+Dialogue: 0,0:20:23.96,0:20:26.44,Main,Tony,0,0,0,,It happened to him too, matter of fact.
+Dialogue: 0,0:20:26.44,0:20:27.37,Main,Akira,0,0,0,,Huh?
+Dialogue: 0,0:20:27.37,0:20:29.05,Main,Tony,0,0,0,,It was his daughter.
+Dialogue: 0,0:20:29.05,0:20:33.97,Flashback,Kainas's daughter,0,0,0,,Daddy, you're so important, \Nbut you can't protect a single goblin?
+Dialogue: 0,0:20:33.97,0:20:35.77,Main,Tony,0,0,0,,That's what she said to him.
+Dialogue: 0,0:20:35.77,0:20:38.20,Main,Kainas,0,0,0,,No point in bringing that up now.
+Dialogue: 0,0:20:38.20,0:20:40.90,Italics,Akira,0,0,0,,Oh? I didn't expect him to \Nhave a soft spot like that.
+Dialogue: 0,0:20:40.90,0:20:42.05,Main,Akira,0,0,0,,About that.
+Dialogue: 0,0:20:42.56,0:20:44.02,Main,Akira,0,0,0,,Gotta say, I'm sorry.
+Dialogue: 0,0:20:45.59,0:20:47.99,Main,Tony,0,0,0,,I wasn't expecting any apologies.
+Dialogue: 0,0:20:47.99,0:20:51.02,Main,Akira,0,0,0,,Well, even if it's not my fault,
+Dialogue: 0,0:20:51.02,0:20:54.42,Main,Akira,0,0,0,,I still feel bad about the \Nwhole daughter thing.
+Dialogue: 0,0:20:55.51,0:21:00.05,Main,Tony,0,0,0,,You don't quite seem to be \Nwhat I was envisioning.
+Dialogue: 0,0:21:01.55,0:21:04.51,Main,Tony,0,0,0,,Even an accomplished tactician \Nwould have trouble
+Dialogue: 0,0:21:04.81,0:21:07.24,Main,Tony,0,0,0,,executing that pinpoint plan of yours.
+Dialogue: 0,0:21:07.69,0:21:13.18,Main,Tony,0,0,0,,So, I thought you'd be \Nmore, well... ruthless.
+Dialogue: 0,0:21:13.88,0:21:17.14,Italics,Akira,0,0,0,,That might not be altogether mistaken.
+Dialogue: 0,0:21:19.24,0:21:23.47,Italics,Akira,0,0,0,,Had I kept going, there's a good chance \NI would have cast myself into darkness.
+Dialogue: 0,0:21:24.09,0:21:27.03,Italics,Akira,0,0,0,,I really owe Karen big this time around.
+Dialogue: 0,0:21:27.36,0:21:29.14,Main,Akira,0,0,0,,I've heard your offer.
+Dialogue: 0,0:21:29.14,0:21:32.54,Main,Akira,0,0,0,,Let's try this out by having him accompany\NEchigoya to the city as his bodyguard.
+Dialogue: 0,0:21:33.03,0:21:36.45,Main,Tony,0,0,0,,Okay! I'm glad you agreed!
+Dialogue: 0,0:21:37.37,0:21:40.91,Italics,Akira,0,0,0,,I'd been thinking of mending \Nfences with the human side.
+Dialogue: 0,0:21:40.91,0:21:42.39,Italics,Akira,0,0,0,,This is a timely offer.
+Dialogue: 0,0:23:14.38,0:23:18.13,Main,goblin H/I/J,0,0,0,,Mayor! Don't come over here!
+Dialogue: 0,0:23:18.13,0:23:19.71,Italics,Akira,0,0,0,,Something must have happened.
+Dialogue: 0,0:23:19.71,0:23:23.27,Main,Akira,0,0,0,,There's really nothing there? \NYou shouldn't do dangerous stuff.
+Dialogue: 0,0:23:23.27,0:23:25.24,Main,goblin J,0,0,0,,We're sorry!
+Dialogue: 0,0:23:25.24,0:23:27.44,Main,goblin I,0,0,0,,We thought you'd get mad.
+Dialogue: 0,0:23:27.69,0:23:30.72,Main,goblin I,0,0,0,,There's a poor little one \Ncollapsed over there!
+Dialogue: 0,0:23:30.72,0:23:32.35,Main,Akira,0,0,0,,Someone's been hurt?!
+Dialogue: 0,0:23:32.82,0:23:34.37,Main,goblin H,0,0,0,,That's the one.
+Dialogue: 0,0:23:35.26,0:23:36.48,Main,Akira,0,0,0,,Is that...
+Dialogue: 0,0:23:37.44,0:23:38.73,Main,Akira,0,0,0,,a dragon?
+

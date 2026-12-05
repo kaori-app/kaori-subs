@@ -1,0 +1,333 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Default_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,20,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,20,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Title,Times New Roman,26,&H002F3094,&H000000FF,&H7FFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,35,1
+Style: Title2,Times New Roman,20,&H002F3094,&H000000FF,&H89FFFCF4,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,40,1
+Style: Ep Title,Arial,24,&H17FFFFFF,&H000000FF,&H00759AEC,&H0094A5ED,0,0,0,0,100,100,0,0,1,2,1,1,30,20,30,1
+Style: Eyecatch_small,Times New Roman,17,&H002F3094,&H000000FF,&H00F2F8FA,&H00251A59,-1,0,0,0,100,100,0,0,1,3,0,5,20,430,20,1
+Style: Eyecatch_big_top,Times New Roman,26,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,45,1
+Style: Eyecatch_big_bottom,Times New Roman,20,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,55,1
+Style: Credits,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00434344,&H00251A59,-1,0,0,0,100,100,0,0,1,1.5,0,8,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:07.92,0:00:09.62,Default,FEMALE STORE OWNER,0,0,0,,Young man! Young man!
+Dialogue: 0,0:00:10.11,0:00:12.89,Default,FEMALE STORE OWNER,0,0,0,,You're looking to get a gift \Ntoday as well, aren't you?
+Dialogue: 0,0:00:12.89,0:00:14.30,Default,HARIJ,0,0,0,,Well, I suppose…
+Dialogue: 0,0:00:14.30,0:00:19.00,Default,FEMALE STORE OWNER,0,0,0,,How about some cookies with dried \Napples for that girlfriend of yours!
+Dialogue: 0,0:00:19.32,0:00:21.64,Default,HARIJ,0,0,0,,I'm telling you, she isn't.
+Dialogue: 0,0:00:22.48,0:00:24.68,Default,HARIJ,0,0,0,,Well, they do look delicious.
+Dialogue: 0,0:00:25.00,0:00:27.04,Default,HARIJ,0,0,0,,Just pack some for two, please.
+Dialogue: 0,0:00:27.04,0:00:28.15,Default,FEMALE STORE OWNER,0,0,0,,Thank you as always!
+Dialogue: 0,0:00:32.09,0:00:34.43,Italics,HARIJ-Internal,0,0,0,,Lady Witch said as much, but…
+Dialogue: 0,0:00:34.94,0:00:36.98,Flashback,HARIJ-FLASHBACK,0,0,0,,Do something about it on your own?
+Dialogue: 0,0:00:36.98,0:00:37.96,Flashback,ROSE-FLASHBACK,0,0,0,,Yes.
+Dialogue: 0,0:00:38.27,0:00:41.53,Flashback,ROSE-FLASHBACK,0,0,0,,I have made it on my own \Nall along after all.
+Dialogue: 0,0:00:44.82,0:00:45.96,Default,FEMALE STORE OWNER,0,0,0,,Here ya go!
+Dialogue: 0,0:00:46.66,0:00:47.97,Default,HARIJ,0,0,0,,Thank you.
+Dialogue: 0,0:00:49.57,0:00:55.46,Italics,HARIJ-Internal,0,0,0,,In any case, she must properly eat so \Nshe can quickly finish the potion.
+Dialogue: 0,0:01:03.36,0:01:04.90,Default,HARIJ,0,0,0,,Pardon.
+Dialogue: 0,0:01:04.90,0:01:06.06,Default,HARIJ,0,0,0,,Hm?
+Dialogue: 0,0:01:12.59,0:01:14.13,Default,HARIJ,0,0,0,,What's the matter?
+Dialogue: 0,0:01:14.13,0:01:16.50,Default,HARIJ,0,0,0,,Don't tell me you need another\N troublesome ingre—
+Dialogue: 0,0:01:16.50,0:01:17.72,Default,ROSE,0,0,0,,Thank you for waiting.
+Dialogue: 0,0:01:20.98,0:01:22.81,Default,ROSE,0,0,0,,Here is the promised potion.
+Dialogue: 0,0:01:23.87,0:01:27.07,Default,ROSE,0,0,0,,The love potion is complete.
+Dialogue: 0,0:01:41.02,0:01:46.11,Title,SIGN,0,0,0,,{\fad(2500,1000)}Hello, I Am a {\fs35\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:01:41.02,0:01:46.06,Title2,SIGN,0,0,0,,{\fad(2500,1000)}and My {\fs26}Crush {\fs20}Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:03:04.51,0:03:07.67,Default,ROSE,0,0,0,,Whoever takes this potion \Nwill, for half a day,
+Dialogue: 0,0:03:07.67,0:03:10.36,Default,ROSE,0,0,0,,feel affectionate towards the \Nperson who gave it to them.
+Dialogue: 0,0:03:10.40,0:03:17.86,Ep Title,SIGN,0,0,0,,{\fad(900,1)\pos(136,288)}Episode 6: The Witch and\Nthe Promised Love Potion
+Dialogue: 0,0:03:10.36,0:03:12.93,Default_Top,ROSE,0,0,0,,More than anyone they've long \Nyearned for and adored.
+Dialogue: 0,0:03:12.93,0:03:15.62,Default_Top,ROSE,0,0,0,,More than a lifelong partner \Nthey've spent many years with.
+Dialogue: 0,0:03:15.62,0:03:17.85,Default_Top,ROSE,0,0,0,,More than their siblings with \Nwhom they share blood.
+Dialogue: 0,0:03:17.86,0:03:21.56,Default,HARIJ,0,0,0,,It lasts half a day, huh? \NI see it's not very long.
+Dialogue: 0,0:03:22.75,0:03:27.86,Default,ROSE,0,0,0,,That intense memory will remain even \Nafter the effects have worn off.
+Dialogue: 0,0:03:27.86,0:03:31.08,Default,ROSE,0,0,0,,In the heart, the body, and the soul.
+Dialogue: 0,0:03:31.46,0:03:35.04,Default,ROSE,0,0,0,,It becomes a stain that never fades, \Nand continues to grow for all eternity.
+Dialogue: 0,0:03:35.04,0:03:36.99,Default,HARIJ,0,0,0,,It's almost like a curse.
+Dialogue: 0,0:03:38.33,0:03:41.73,Default,ROSE,0,0,0,,And as a result, one will love \Nfrom the depths of their heart,
+Dialogue: 0,0:03:41.73,0:03:44.36,Default,ROSE,0,0,0,,from the marrow of their bones, \Nfrom the root of their soul.
+Dialogue: 0,0:03:44.36,0:03:49.48,Default,ROSE,0,0,0,,The natural desires that human beings \Npossess will intensify as well.
+Dialogue: 0,0:03:49.75,0:03:53.29,Default,ROSE,0,0,0,,In other words, as a possible side \Neffect, sexual desires may—
+Dialogue: 0,0:03:52.69,0:03:54.30,Default_Top,HARIJ,0,0,0,,There's no need to get into that.
+Dialogue: 0,0:03:54.71,0:03:56.39,Default,HARIJ,0,0,0,,How do you use it?
+Dialogue: 0,0:03:57.48,0:04:00.50,Default,ROSE,0,0,0,,The giver must mix it with their\N bodily fluids prior to its ingestion.
+Dialogue: 0,0:04:00.50,0:04:01.52,Default,HARIJ,0,0,0,,Bodily…
+Dialogue: 0,0:04:02.12,0:04:03.78,Default,HARIJ,0,0,0,,That may be difficult.
+Dialogue: 0,0:04:03.78,0:04:05.02,Default,HARIJ,0,0,0,,What can be…
+Dialogue: 0,0:04:05.58,0:04:08.91,Default,ROSE,0,0,0,,The common way is to pour the potion \Ninto a glass you've sipped from,
+Dialogue: 0,0:04:08.91,0:04:12.04,Default,ROSE,0,0,0,,then have the other person drink from it.
+Dialogue: 0,0:04:12.04,0:04:13.69,Default,HARIJ,0,0,0,,You seem quite knowledgeable.
+Dialogue: 0,0:04:13.69,0:04:15.76,Default,ROSE,0,0,0,,That's what was written \Nin the literature.
+Dialogue: 0,0:04:20.25,0:04:21.75,Default,HARIJ,0,0,0,,Understood.
+Dialogue: 0,0:04:21.75,0:04:26.73,Default,HARIJ,0,0,0,,From now on, I shall never accept \Na glass offered to me by anyone.
+Dialogue: 0,0:04:28.11,0:04:29.34,Italics,ROSE-Internal,0,0,0,,He smiled.
+Dialogue: 0,0:04:32.39,0:04:34.41,Italics,ROSE-Internal,0,0,0,,Lord Harij smiled.
+Dialogue: 0,0:04:35.15,0:04:37.76,Italics,ROSE-Internal,0,0,0,,I told myself I'd stay composed today,
+Dialogue: 0,0:04:38.10,0:04:41.83,Italics,ROSE-Internal,0,0,0,,but even something as small \Nas this makes me happy.
+Dialogue: 0,0:04:43.31,0:04:45.53,Default,ROSE,0,0,0,,If you are concerned about the effects,
+Dialogue: 0,0:04:48.93,0:04:53.49,Default,ROSE,0,0,0,,I have a trial sample that will \Nwork for this hourglass worth,
+Dialogue: 0,0:04:53.49,0:04:54.62,Default,ROSE,0,0,0,,if you're interested—
+Dialogue: 0,0:04:53.80,0:04:55.13,Default_Top,HARIJ,0,0,0,,Then go on and drink it.
+Dialogue: 0,0:04:55.13,0:04:55.90,Default,ROSE,0,0,0,,What?!
+Dialogue: 0,0:04:59.16,0:05:00.86,Default,ROSE,0,0,0,,You want me to drink it?!
+Dialogue: 0,0:05:00.86,0:05:02.62,Default,HARIJ,0,0,0,,It's the only rational way.
+Dialogue: 0,0:05:04.14,0:05:08.20,Italics,ROSE-Internal,0,0,0,,Knowing that, as a witch,\NI cannot tell a lie, he—
+Dialogue: 0,0:05:08.20,0:05:12.34,Italics,ROSE-Internal,0,0,0,,No, I mean I get why we're the most \Nsuitable test subjects, but!
+Dialogue: 0,0:05:13.85,0:05:16.14,Default,ROSE,0,0,0,,Well, I don't mind.
+Dialogue: 0,0:05:16.82,0:05:21.53,Default,ROSE,0,0,0,,But it may be difficult \Nto see any changes in me.
+Dialogue: 0,0:05:21.53,0:05:22.88,Default,HARIJ,0,0,0,,Why is that?
+Dialogue: 0,0:05:22.88,0:05:26.24,Default,HARIJ,0,0,0,,Do witches' secret remedies \Nnot work on witches?
+Dialogue: 0,0:05:30.48,0:05:33.00,Italics,ROSE-Internal,0,0,0,,That's because I'm already \Nin love with you.
+Dialogue: 0,0:05:47.05,0:05:48.23,Default,HARIJ,0,0,0,,Would this work?
+Dialogue: 0,0:05:55.64,0:05:58.36,Italics,ROSE-Internal,0,0,0,,Once he obtains the potion he requested,
+Dialogue: 0,0:05:58.36,0:06:02.60,Italics,ROSE-Internal,0,0,0,,there's no longer any reason for a royal\N knight to set foot in a place like this.
+Dialogue: 0,0:06:03.07,0:06:07.24,Italics,ROSE-Internal,0,0,0,,Today is the last day I will be \Nable to see Lord Harij like this.
+Dialogue: 0,0:06:12.48,0:06:15.38,Italics,ROSE-Internal,0,0,0,,Today… is the last day.
+Dialogue: 0,0:06:32.83,0:06:34.27,Italics,ROSE-Internal,0,0,0,,Shoot.
+Dialogue: 0,0:06:45.35,0:06:47.39,Italics,ROSE-Internal,0,0,0,,It's not that I underestimated\N my own skills
+Dialogue: 0,0:06:47.39,0:06:50.56,Italics,ROSE-Internal,0,0,0,,or the witch's secret \Nremedy for that matter.
+Dialogue: 0,0:06:51.13,0:06:52.07,Italics,ROSE-Internal,0,0,0,,It's just that…
+Dialogue: 0,0:06:51.54,0:06:52.75,Default_Top,HARIJ,0,0,0,,Lady Witch?
+Dialogue: 0,0:06:53.41,0:06:54.53,Default,HARIJ,0,0,0,,Lady Witch!
+Dialogue: 0,0:06:54.53,0:06:57.59,Italics,ROSE-Internal,0,0,0,,To think even more intense feelings
+Dialogue: 0,0:06:58.50,0:07:01.94,Italics,ROSE-Internal,0,0,0,,can emerge for someone I'm \Nalready so deeply in love with.
+Dialogue: 0,0:06:55.37,0:06:58.50,Default_Top,HARIJ {background},0,0,0,,What's wrong, Lady Witch?! Lady Witch?!
+Dialogue: 0,0:07:02.45,0:07:04.37,Default,HARIJ,0,0,0,,Are you listening to me?
+Dialogue: 0,0:07:05.84,0:07:06.96,Italics,ROSE-Internal,0,0,0,,Oh…
+Dialogue: 0,0:07:08.82,0:07:11.04,Italics,ROSE-Internal,0,0,0,,What a wonderful person he is.
+Dialogue: 0,0:07:11.92,0:07:16.22,Italics,ROSE-Internal,0,0,0,,To care for someone like a witch, \Nand to always be so kind to me.
+Dialogue: 0,0:07:25.82,0:07:27.00,Default,HARIJ,0,0,0,,Lady Witch?
+Dialogue: 0,0:07:31.60,0:07:34.33,Italics,ROSE-Internal,0,0,0,,It's no use, I can't hold it in!
+Dialogue: 0,0:07:35.19,0:07:38.12,Default,HARIJ,0,0,0,,What's wrong? Look this way.
+Dialogue: 0,0:07:38.12,0:07:39.59,Italics,ROSE-Internal,0,0,0,,There's no way.
+Dialogue: 0,0:07:40.21,0:07:41.77,Default,HARIJ,0,0,0,,What are you doing?
+Dialogue: 0,0:07:41.77,0:07:43.67,Default,HARIJ,0,0,0,,I can't tell if the potion is working.
+Dialogue: 0,0:07:43.67,0:07:47.29,Italics,ROSE-Internal,0,0,0,,I don't care if you don't \Nbuy the potion anymore.
+Dialogue: 0,0:07:47.29,0:07:51.01,Default,HARIJ,0,0,0,,Hey. Did the witch's secret \Nremedy have no effect?
+Dialogue: 0,0:07:51.01,0:07:52.74,Italics,ROSE-Internal,0,0,0,,It's working just fine.
+Dialogue: 0,0:07:53.21,0:07:57.35,Italics,ROSE-Internal,0,0,0,,However, if things continue as they \Nare, he'd think less of witches.
+Dialogue: 0,0:07:57.35,0:07:59.36,Italics,ROSE-Internal,0,0,0,,And I don't want that.
+Dialogue: 0,0:08:00.55,0:08:04.38,Italics,ROSE-Internal,0,0,0,,But I absolutely don't want to \Ntell him I love him either.
+Dialogue: 0,0:08:04.73,0:08:07.46,Italics,ROSE-Internal,0,0,0,,I don't want to confess a \Nlove that bears no hope.
+Dialogue: 0,0:08:08.28,0:08:13.51,Italics,ROSE-Internal,0,0,0,,All I can do is desperately \Nprotect myself from getting hurt.
+Dialogue: 0,0:08:14.05,0:08:16.80,Italics,ROSE-Internal,0,0,0,,I could just say that \Nit's from the potion.
+Dialogue: 0,0:08:16.80,0:08:18.75,Italics,ROSE-Internal,0,0,0,,But I don't even have \Nthe courage to do that.
+Dialogue: 0,0:08:20.31,0:08:21.33,Italics,ROSE-Internal,0,0,0,,Because,
+Dialogue: 0,0:08:21.95,0:08:25.31,Italics,ROSE-Internal,0,0,0,,I really love him.
+Dialogue: 0,0:08:26.16,0:08:27.86,Default,HARIJ,0,0,0,,This is going nowhere.
+Dialogue: 0,0:08:27.86,0:08:29.47,Default,HARIJ,0,0,0,,Anyway, just turn this way.
+Dialogue: 0,0:08:29.47,0:08:30.33,Default,ROSE,0,0,0,,I-I refuse!
+Dialogue: 0,0:08:33.83,0:08:36.23,Default,HARIJ,0,0,0,,Oh, I see…
+Dialogue: 0,0:08:37.00,0:08:40.76,Default,HARIJ,0,0,0,,So, does that mean, well…
+Dialogue: 0,0:08:42.72,0:08:45.42,Default,HARIJ,0,0,0,,You have feelings for me, Lady Witch?
+Dialogue: 0,0:08:46.47,0:08:50.39,Italics,ROSE-Internal,0,0,0,,Huh? Is he an idiot? \NIs he really an idiot?
+Dialogue: 0,0:08:50.68,0:08:53.09,Italics,ROSE-Internal,0,0,0,,Even if it's to confirm \Nthe effects of the potion,
+Dialogue: 0,0:08:53.09,0:08:56.79,Italics,ROSE-Internal,0,0,0,,is that really what you're going to \Nask a girl who's in love with you?!
+Dialogue: 0,0:08:56.79,0:08:59.56,Italics,ROSE-Internal,0,0,0,,You absolutely tactless dung beetle!
+Dialogue: 0,0:08:59.87,0:09:03.79,Italics,ROSE-Internal,0,0,0,,I absolutely don't want to \Nanswer a question like that…
+Dialogue: 0,0:09:06.74,0:09:07.78,Default,ROSE,0,0,0,,Yes.
+Dialogue: 0,0:09:10.28,0:09:13.60,Italics,ROSE-Internal,0,0,0,,What a pathetic response that doesn't \Neven come close to my four years' worth
+Dialogue: 0,0:09:13.60,0:09:15.78,Italics,ROSE-Internal,0,0,0,,of unrequited love in the slightest bit.
+Dialogue: 0,0:09:25.10,0:09:26.89,Default,HARIJ,0,0,0,,Would you mind if I touched you?
+Dialogue: 0,0:09:57.30,0:09:58.71,Default,HARIJ,0,0,0,,My apologies.
+Dialogue: 0,0:10:01.16,0:10:04.63,Default,HARIJ,0,0,0,,Does taking this potion cause \Nany strain on the body?
+Dialogue: 0,0:10:06.23,0:10:07.57,Default,ROSE,0,0,0,,No, it doesn't.
+Dialogue: 0,0:10:08.30,0:10:10.97,Default,ROSE,0,0,0,,I'm just feeling forlorn.
+Dialogue: 0,0:10:13.21,0:10:14.77,Default,HARIJ,0,0,0,,Forlorn?
+Dialogue: 0,0:10:16.59,0:10:17.65,Italics,ROSE-Internal,0,0,0,,Ah…
+Dialogue: 0,0:10:19.59,0:10:22.62,Italics,ROSE-Internal,0,0,0,,I love him. I love him.
+Dialogue: 0,0:10:24.09,0:10:25.29,Italics,ROSE-Internal,0,0,0,,I love him.
+Dialogue: 0,0:10:29.16,0:10:35.49,Default,ROSE,0,0,0,,It's because you have someone you love.
+Dialogue: 0,0:10:43.05,0:10:44.72,Default,HARIJ,0,0,0,,Why do you think that?
+Dialogue: 0,0:10:44.72,0:10:48.69,Default,ROSE,0,0,0,,Because you came to purchase \Na love potion, didn't you?
+Dialogue: 0,0:10:52.79,0:10:57.03,Default,ROSE,0,0,0,,No! Stop! Don't be kind to me!\NDon't get my hopes up!
+Dialogue: 0,0:10:57.03,0:10:59.77,Default,HARIJ,0,0,0,,What?! You know, this potion is…
+Dialogue: 0,0:11:04.48,0:11:07.57,Default,HARIJ,0,0,0,,Something I cannot speak of, \Nbut I want you to understand.
+Dialogue: 0,0:11:08.20,0:11:10.16,Default,HARIJ,0,0,0,,It is not meant for me to use.
+Dialogue: 0,0:11:14.88,0:11:17.10,Default,ROSE,0,0,0,,Is that… true?
+Dialogue: 0,0:11:18.65,0:11:19.74,Default,HARIJ,0,0,0,,That's right.
+Dialogue: 0,0:11:28.27,0:11:29.80,Default,ROSE,0,0,0,,That makes me so happy.
+Dialogue: 0,0:11:43.56,0:11:44.86,Italics,ROSE-Internal,0,0,0,,I'm so happy.
+Dialogue: 0,0:11:45.24,0:11:46.75,Italics,ROSE-Internal,0,0,0,,I'm so happy.
+Dialogue: 0,0:11:47.21,0:11:51.16,Italics,ROSE-Internal,0,0,0,,Oh… I can't contain myself.
+Dialogue: 0,0:11:55.22,0:11:56.73,Default,ROSE,0,0,0,,Lord Harij.
+Dialogue: 0,0:11:58.44,0:12:02.84,Default,ROSE,0,0,0,,Please, if you will call me\N"Rose," just this once.
+Dialogue: 0,0:12:07.51,0:12:09.40,Default,HARIJ,0,0,0,,You would allow me to say your name?
+Dialogue: 0,0:12:09.40,0:12:10.48,Default,ROSE,0,0,0,,Yes.
+Dialogue: 0,0:12:12.94,0:12:14.19,Default,HARIJ,0,0,0,,Rose.
+Dialogue: 0,0:12:15.30,0:12:16.38,Default,ROSE,0,0,0,,Yes?
+Dialogue: 0,0:12:18.07,0:12:19.11,Default,HARIJ,0,0,0,,Rose.
+Dialogue: 0,0:12:19.41,0:12:20.53,Default,ROSE,0,0,0,,Yes?
+Dialogue: 0,0:12:21.07,0:12:24.70,Italics,ROSE-Internal,0,0,0,,My love is overflowing with joy.
+Dialogue: 0,0:12:50.77,0:12:52.94,Default,ROSE,0,0,0,,Has this satisfied you?
+Dialogue: 0,0:12:58.75,0:13:01.30,Default,ROSE,0,0,0,,Thank you for your visit.
+Dialogue: 0,0:13:13.74,0:13:15.21,Default,ROSE,0,0,0,,It burns.
+Dialogue: 0,0:13:15.63,0:13:17.54,Default,ROSE,0,0,0,,My heart hurts.
+Dialogue: 0,0:13:20.40,0:13:23.51,Default,ROSE,0,0,0,,Lord Harij was so close to me.
+Dialogue: 0,0:13:27.21,0:13:30.13,Default,ROSE,0,0,0,,I want to forget about it!\NI shall forget it!
+Dialogue: 0,0:13:32.77,0:13:36.46,Italics,ROSE-Internal,0,0,0,,The one using the love potion isn't him.
+Dialogue: 0,0:13:36.88,0:13:40.11,Italics,ROSE-Internal,0,0,0,,That never even crossed my mind.
+Dialogue: 0,0:13:40.83,0:13:45.19,Italics,ROSE-Internal,0,0,0,,Even if I'm happy about it, \NI will still never see Lord Harij again.
+Dialogue: 0,0:13:46.82,0:13:49.32,Italics,ROSE-Internal,0,0,0,,Maybe I should have ripped him off more.
+Dialogue: 0,0:13:50.87,0:13:54.18,Italics,ROSE-Internal,0,0,0,,That way, he may have remembered me
+Dialogue: 0,0:13:54.18,0:13:57.54,Italics,ROSE-Internal,0,0,0,,as that one "greedy witch" \Nthat used to exist.
+Dialogue: 0,0:14:02.27,0:14:04.47,Default,ROSE,0,0,0,,Okay, time to tidy up.
+Dialogue: 0,0:14:04.47,0:14:06.46,Italics,ROSE-Internal,0,0,0,,There is no end to this line of thought.
+Dialogue: 0,0:14:06.46,0:14:09.81,Italics,ROSE-Internal,0,0,0,,So, there's no point in \Nthinking about it any longer.
+Dialogue: 0,0:14:12.14,0:14:15.49,Italics,ROSE-Internal,0,0,0,,The sound of the cowbell which made \Nmy heart leap every time I heard it.
+Dialogue: 0,0:14:17.93,0:14:20.96,Italics,ROSE-Internal,0,0,0,,The beautiful plates and \Ncups for the two of us.
+Dialogue: 0,0:14:22.64,0:14:25.60,Italics,ROSE-Internal,0,0,0,,I should put away the tablecloth, too.
+Dialogue: 0,0:14:28.38,0:14:31.21,Italics,ROSE-Internal,0,0,0,,Because my heart will get \Nits hopes up on its own.
+Dialogue: 0,0:14:31.93,0:14:34.46,Italics,ROSE-Internal,0,0,0,,Because they'll remind me of the times
+Dialogue: 0,0:14:34.46,0:14:36.83,Italics,ROSE-Internal,0,0,0,,when I smelled the scent \Nof those sweet apples.
+Dialogue: 0,0:14:40.41,0:14:41.46,Default,ROSE,0,0,0,,Oh,
+Dialogue: 0,0:14:42.80,0:14:44.64,Default,ROSE,0,0,0,,he left these behind.
+Dialogue: 0,0:14:47.75,0:14:49.11,Default,ROSE,0,0,0,,Cookies.
+Dialogue: 0,0:15:02.88,0:15:04.51,Default,ROSE,0,0,0,,They have no taste.
+Dialogue: 0,0:15:03.07,0:15:06.03,Eyecatch_small,SIGN,0,0,0,,{\fad(750,1)\pos(131,206)\3c&HF2F8FA&\3a&H91&}Hello, I Am a {\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h {\c&H2F3094&}and\NMy Crush Wants Me to\NMake a {\c&H7E42E6&}Love Potion
+Dialogue: 0,0:15:06.03,0:15:09.03,Eyecatch_big_bottom,SIGN,0,0,0,,and My {\fs26}Crush{\fs20} Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:15:06.03,0:15:09.03,Eyecatch_big_top,SIGN,0,0,0,,Hello, I am a {\fs30\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:15:12.42,0:15:15.47,Italics,ROSE-Internal,0,0,0,,A few days after handing \Nover the love potion…
+Dialogue: 0,0:15:17.13,0:15:20.61,Italics,ROSE-Internal,0,0,0,,Why in the world is he here?
+Dialogue: 0,0:15:21.98,0:15:24.36,Default,ROSE,0,0,0,,Welcome… in?
+Dialogue: 0,0:15:24.70,0:15:26.19,Default,HARIJ,0,0,0,,Pardon.
+Dialogue: 0,0:15:26.19,0:15:27.42,Default,ROSE,0,0,0,,Sure…
+Dialogue: 0,0:15:27.68,0:15:29.10,Italics,ROSE-Internal,0,0,0,,What's going on?
+Dialogue: 0,0:15:29.10,0:15:30.93,Italics,ROSE-Internal,0,0,0,,His request has been fulfilled.
+Dialogue: 0,0:15:30.93,0:15:33.99,Italics,ROSE-Internal,0,0,0,,There's no need to ever\N come back here, is there?
+Dialogue: 0,0:15:35.12,0:15:38.13,Default,ROSE,0,0,0,,Was there an issue with the \Npotion I gave you?
+Dialogue: 0,0:15:38.13,0:15:40.34,Default,HARIJ,0,0,0,,Its efficacy is beyond doubt.
+Dialogue: 0,0:15:40.34,0:15:42.99,Italics,ROSE-Internal,0,0,0,,Oh? He's not filing a complaint.
+Dialogue: 0,0:15:43.47,0:15:45.06,Italics,ROSE-Internal,0,0,0,,Then why is he here?
+Dialogue: 0,0:15:45.06,0:15:48.87,Default,HARIJ,0,0,0,,Besides, the potion is no \Nlonger in my hands now.
+Dialogue: 0,0:15:48.87,0:15:52.41,Default,HARIJ,0,0,0,,As for when or how it's to be used, \Nthat is beyond my knowledge.
+Dialogue: 0,0:15:53.29,0:15:57.31,Default,HARIJ,0,0,0,,Though with that said, I have warned \Nthem three times of how to use it.
+Dialogue: 0,0:15:57.98,0:16:00.95,Default,HARIJ,0,0,0,,As well as how one behaves \Nafter ingesting said potion.
+Dialogue: 0,0:16:02.16,0:16:06.11,Italics,ROSE-Internal,0,0,0,,Don't tell me… He's going to \Nbring up what happened again?
+Dialogue: 0,0:16:08.42,0:16:13.34,Italics,ROSE-Internal,0,0,0,,Of course, I still remember very \Nvividly what happened, but…
+Dialogue: 0,0:16:15.61,0:16:18.95,Italics,ROSE-Internal,0,0,0,,I would've been happy if, \Nat some point in his life,
+Dialogue: 0,0:16:18.95,0:16:22.27,Italics,ROSE-Internal,0,0,0,,he recalled his time with me, \Neven if it were just once.
+Dialogue: 0,0:16:22.80,0:16:25.19,Italics,ROSE-Internal,0,0,0,,That is what I was thinking.
+Dialogue: 0,0:16:25.61,0:16:28.39,Italics,ROSE-Internal,0,0,0,,But I can't possibly allow him\N to remember my shameful act.
+Dialogue: 0,0:16:28.81,0:16:32.20,Default,ROSE,0,0,0,,Please forget about what I did \Nwhile under the spell.
+Dialogue: 0,0:16:32.62,0:16:37.19,Default,ROSE,0,0,0,,As for me, the effects of the potion \Nhave already worn off completely.
+Dialogue: 0,0:16:38.73,0:16:43.92,Italics,ROSE-Internal,0,0,0,,More like, I never want this nightmare \Nof a topic to ever come up again.
+Dialogue: 0,0:16:43.92,0:16:45.38,Italics,ROSE-Internal,0,0,0,,I'll change the subject.
+Dialogue: 0,0:16:45.70,0:16:48.17,Default,ROSE,0,0,0,,Was there anything else you needed?
+Dialogue: 0,0:16:48.17,0:16:52.20,Italics,ROSE-Internal,0,0,0,,No one would willingly choose to \Ncome to a shady place like this.
+Dialogue: 0,0:16:52.87,0:16:55.91,Italics,ROSE-Internal,0,0,0,,Why go through the trouble\N of disguising himself
+Dialogue: 0,0:16:55.91,0:16:57.69,Italics,ROSE-Internal,0,0,0,,in travel attire again?
+Dialogue: 0,0:17:07.90,0:17:09.03,Default,HARIJ,0,0,0,,Rose.
+Dialogue: 0,0:17:11.55,0:17:13.51,Flashback,ROSE-FLASHBACK,0,0,0,,Please, if you will call me "Rose,"
+Dialogue: 0,0:17:14.47,0:17:16.10,Flashback,ROSE-FLASHBACK,0,0,0,,just this once.
+Dialogue: 0,0:17:16.49,0:17:18.98,Default,ROSE,0,0,0,,That was the potion's influence—
+Dialogue: 0,0:17:22.36,0:17:24.32,Default,HARIJ,0,0,0,,You put the tablecloth away?
+Dialogue: 0,0:17:28.19,0:17:30.57,Default,ROSE,0,0,0,,I was unaware of its importance to you…
+Dialogue: 0,0:17:30.57,0:17:32.31,Default,ROSE,0,0,0,,I shall return it right away.
+Dialogue: 0,0:17:32.31,0:17:34.30,Default,HARIJ,0,0,0,,That's not what I want.
+Dialogue: 0,0:17:35.13,0:17:38.38,Default,ROSE,0,0,0,,I was under the assumption that \Nthere would be no further visits,
+Dialogue: 0,0:17:38.38,0:17:40.05,Default,ROSE,0,0,0,,so I've deemed it unnecessary.
+Dialogue: 0,0:17:44.60,0:17:46.47,Default,HARIJ,0,0,0,,Don't do it for me.
+Dialogue: 0,0:17:47.55,0:17:50.76,Default,HARIJ,0,0,0,,Do it for your own sake and understand \Nthe importance of having a meal.
+Dialogue: 0,0:17:52.22,0:17:55.43,Default,ROSE,0,0,0,,No, I have already received payment.
+Dialogue: 0,0:17:55.43,0:17:57.91,Default,ROSE,0,0,0,,To accept anything further would be…
+Dialogue: 0,0:17:58.42,0:18:02.36,Italics,ROSE-Internal,0,0,0,,If I were to accept his offer even \Nonce, I would surely desire the next.
+Dialogue: 0,0:18:03.10,0:18:07.59,Italics,ROSE-Internal,0,0,0,,Tomorrow, the following day,\Nand the one after that, as well.
+Dialogue: 0,0:18:08.16,0:18:10.90,Italics,ROSE-Internal,0,0,0,,I would get my hopes up and \Nexpect him to come see me.
+Dialogue: 0,0:18:11.88,0:18:15.61,Italics,ROSE-Internal,0,0,0,,An unrequited love with no defined \Nend to it is terrifying.
+Dialogue: 0,0:18:20.88,0:18:22.01,Default,HARIJ,0,0,0,,In that case…
+Dialogue: 0,0:18:22.55,0:18:24.43,Default,HARIJ,0,0,0,,I'd like to request another potion.
+Dialogue: 0,0:18:29.33,0:18:30.35,Default,ROSE,0,0,0,,Excuse me?
+Dialogue: 0,0:18:31.39,0:18:32.61,Default,ROSE,0,0,0,,What kind?
+Dialogue: 0,0:18:33.13,0:18:34.59,Default,HARIJ,0,0,0,,A love potion.
+Dialogue: 0,0:18:37.35,0:18:39.98,Default,ROSE,0,0,0,,I-Is this one for yourself, this time?
+Dialogue: 0,0:18:39.98,0:18:43.15,Default,HARIJ,0,0,0,,Is it the witch's hobby to pry \Ninto the affairs of their client?
+Dialogue: 0,0:18:43.87,0:18:44.88,Default,HARIJ,0,0,0,,{\i1}Rose{\i0}.
+Dialogue: 0,0:18:48.36,0:18:49.95,Default,ROSE,0,0,0,,My apologies.
+Dialogue: 0,0:18:50.71,0:18:53.16,Italics,ROSE-Internal,0,0,0,,That was certainly my fault.
+Dialogue: 0,0:18:53.51,0:18:56.68,Italics,ROSE-Internal,0,0,0,,Now I can't even rebuke him for \Nsaying my name after that.
+Dialogue: 0,0:18:56.68,0:18:58.03,Default,HARIJ,0,0,0,,What's the matter?
+Dialogue: 0,0:18:58.03,0:19:01.40,Default,HARIJ,0,0,0,,You're not going to accept \Nmy new request, {\i1}Rose{\i0}?
+Dialogue: 0,0:19:06.51,0:19:10.51,Default,ROSE,0,0,0,,Very well. I accept your request.
+Dialogue: 0,0:19:10.51,0:19:12.72,Default,ROSE,0,0,0,,It'll take some time again, you know.
+Dialogue: 0,0:19:13.76,0:19:15.24,Default,HARIJ,0,0,0,,Exactly as I'd hoped.
+Dialogue: 0,0:19:24.11,0:19:26.19,Default,SAFINA,0,0,0,,Welcome home.
+Dialogue: 0,0:19:26.19,0:19:29.84,Default,SAFINA,0,0,0,,My lord, shall I prepare a bottle?
+Dialogue: 0,0:19:29.84,0:19:31.27,Default,HARIJ,0,0,0,,I'm retiring for the night.
+Dialogue: 0,0:19:31.65,0:19:33.57,Default,HARIJ,0,0,0,,You two may turn in as well, Safina.
+Dialogue: 0,0:19:34.01,0:19:35.75,Default,SAFINA,0,0,0,,Understood.
+Dialogue: 0,0:19:44.16,0:19:45.19,Italics,HARIJ-Internal,0,0,0,,Rose.
+Dialogue: 0,0:19:46.02,0:19:50.09,Italics,HARIJ-Internal,0,0,0,,Lady Witch's name, which\NI was not permitted to say.
+Dialogue: 0,0:19:52.84,0:19:56.06,Italics,HARIJ-Internal,0,0,0,,I don't particularly care to \Ncall a woman by her name.
+Dialogue: 0,0:19:56.53,0:20:00.16,Italics,HARIJ-Internal,0,0,0,,But, when I was told not to, \NI felt a moment of irritation.
+Dialogue: 0,0:20:01.05,0:20:02.67,Italics,HARIJ-Internal,0,0,0,,Still, at the time,
+Dialogue: 0,0:20:02.67,0:20:06.23,Italics,HARIJ-Internal,0,0,0,,I thought perhaps there was some custom\N among witches that I wasn't aware of,
+Dialogue: 0,0:20:06.23,0:20:07.66,Italics,HARIJ-Internal,0,0,0,,so I felt a sense of relief.
+Dialogue: 0,0:20:09.95,0:20:11.36,Italics,HARIJ-Internal,0,0,0,,That is until…
+Dialogue: 0,0:20:12.98,0:20:14.95,Flashback,ROSE-FLASHBACK,0,0,0,,Please, if you will call me "Rose,"
+Dialogue: 0,0:20:15.95,0:20:17.54,Flashback,ROSE-FLASHBACK,0,0,0,,just this once.
+Dialogue: 0,0:20:19.18,0:20:23.89,Italics,HARIJ-Internal,0,0,0,,After taking the love potion, she readily\N allowed me to call her by her name.
+Dialogue: 0,0:20:24.94,0:20:28.62,Italics,HARIJ-Internal,0,0,0,,A name she wouldn't allow me to say \Nwhen she's not in love with me.
+Dialogue: 0,0:20:29.34,0:20:30.72,Italics,HARIJ-Internal,0,0,0,,I boiled with anger.
+Dialogue: 0,0:20:31.14,0:20:32.91,Italics,HARIJ-Internal,0,0,0,,See if I ever call you by that name!
+Dialogue: 0,0:20:34.06,0:20:36.58,Italics,HARIJ-Internal,0,0,0,,When it was you who first insisted \Nthat I shouldn't say it.
+Dialogue: 0,0:20:37.74,0:20:40.91,Italics,HARIJ-Internal,0,0,0,,However, as I looked at her,
+Dialogue: 0,0:20:42.27,0:20:44.42,Italics,HARIJ-Internal,0,0,0,,I couldn't bring myself to berate her.
+Dialogue: 0,0:20:49.58,0:20:52.43,Italics,HARIJ-Internal,0,0,0,,Her every gesture, her expression,
+Dialogue: 0,0:20:53.03,0:20:55.18,Italics,HARIJ-Internal,0,0,0,,everything about her was so captivating
+Dialogue: 0,0:20:55.99,0:20:57.94,Italics,HARIJ-Internal,0,0,0,,that I couldn't think of anything else.
+Dialogue: 0,0:21:02.84,0:21:06.70,Italics,HARIJ-Internal,0,0,0,,That day, I did nothing but reproach \Nmyself for my misconduct.
+Dialogue: 0,0:21:07.44,0:21:10.21,Italics,HARIJ-Internal,0,0,0,,I told myself I would not toy \Nwith her romantic feelings
+Dialogue: 0,0:21:10.21,0:21:13.23,Italics,HARIJ-Internal,0,0,0,,created by the potion,\Nand yet, here I am.
+Dialogue: 0,0:21:15.04,0:21:16.82,Italics,HARIJ-Internal,0,0,0,,In the days that followed,
+Dialogue: 0,0:21:17.23,0:21:21.59,Italics,HARIJ-Internal,0,0,0,,awake or asleep, I could not forget \Nher voice, the warmth of her body,
+Dialogue: 0,0:21:21.59,0:21:23.70,Italics,HARIJ-Internal,0,0,0,,or the tears in her eyes…
+Dialogue: 0,0:21:24.78,0:21:27.00,Italics,HARIJ-Internal,0,0,0,,I couldn't settle the \Npounding in my chest.
+Dialogue: 0,0:21:28.99,0:21:32.23,Italics,HARIJ-Internal,0,0,0,,It was as if I were the one who \Nhad been given the love potion.
+Dialogue: 0,0:21:33.38,0:21:36.30,Italics,HARIJ-Internal,0,0,0,,I wondered if seeing her \Nwould clear things up.
+Dialogue: 0,0:21:36.86,0:21:38.68,Italics,HARIJ-Internal,0,0,0,,That is what I thought, but…
+Dialogue: 0,0:21:39.92,0:21:43.40,Flashback,ROSE-FLASHBACK,0,0,0,,Please forget about what I did \N while under the spell.
+Dialogue: 0,0:21:44.80,0:21:49.38,Flashback,ROSE-FLASHBACK,0,0,0,,As for me, the effects of the potion \Nhave already worn off completely.
+Dialogue: 0,0:21:50.96,0:21:53.11,Italics,HARIJ-Internal,0,0,0,,It was a complete rejection.
+Dialogue: 0,0:21:57.75,0:21:59.31,Italics,HARIJ-Internal,0,0,0,,The tablecloth is gone.
+Dialogue: 0,0:22:04.48,0:22:07.68,Italics,HARIJ-Internal,0,0,0,,Basking in the sun's warmth, I'd assumed\N my days of enjoying my time there,
+Dialogue: 0,0:22:07.68,0:22:12.19,Italics,HARIJ-Internal,0,0,0,,drinking that rich cup of tea with its \Nblend of spices, would naturally continue.
+Dialogue: 0,0:22:14.97,0:22:19.42,Italics,HARIJ-Internal,0,0,0,,Does Lady Witch truly believe she can \Nturn me away with something such as this?
+Dialogue: 0,0:22:19.91,0:22:24.36,Italics,HARIJ-Internal,0,0,0,,The thought made me feel an irresistible \Nurge to retaliate back.
+Dialogue: 0,0:22:24.83,0:22:25.90,Flashback,HARIJ-FLASHBACK,0,0,0,,Rose.
+Dialogue: 0,0:22:29.07,0:22:30.62,Italics,HARIJ-Internal,0,0,0,,Serves you right.
+Dialogue: 0,0:22:33.72,0:22:37.66,Italics,HARIJ-Internal,0,0,0,,Why does this mocking heart hurt so much?
+Dialogue: 0,0:22:39.18,0:22:41.66,Italics,HARIJ-Internal,0,0,0,,It truly was an illusion
+Dialogue: 0,0:22:42.65,0:22:44.18,Italics,HARIJ-Internal,0,0,0,,created by the potion.
+Dialogue: 0,0:22:46.23,0:22:50.40,Italics,HARIJ-Internal,0,0,0,,With the way things were, I felt like \NI would lose everything forever.
+Dialogue: 0,0:22:51.30,0:22:53.23,Italics,HARIJ-Internal,0,0,0,,So I blurted it out.
+Dialogue: 0,0:22:54.83,0:22:56.66,Flashback,HARIJ-FLASHBACK,0,0,0,,I'd like to request another potion.
+Dialogue: 0,0:23:02.75,0:23:04.13,Flashback,HARIJ-FLASHBACK,0,0,0,,A love potion.
+Dialogue: 0,0:23:09.51,0:23:15.29,Italics,HARIJ-Internal,0,0,0,,I don't understand why her \Nrejection affects me this much?
+Dialogue: 0,0:23:16.18,0:23:21.03,Italics_top,HARIJ-Internal,0,0,0,,However, oddly enough, I feel \Nsatisfied, so it's fine.
+Dialogue: 0,0:23:21.65,0:23:25.55,Italics,HARIJ-Internal,0,0,0,,I knew making a love potion \Nwould take a long time.
+Dialogue: 0,0:23:25.91,0:23:29.01,Italics,HARIJ-Internal,0,0,0,,Still, if she spends long enough on it,
+Dialogue: 0,0:23:29.50,0:23:33.36,Italics,HARIJ-Internal,0,0,0,,surely she won't think \Nof rejecting me anymore.
+Dialogue: 0,0:23:35.59,0:23:39.19,Default,HARIJ,0,0,0,,Now then, what shall \NI bring her next time?
+Dialogue: 0,0:23:06.01,0:23:08.72,Credits,SIGN,0,0,0,,Translation\NYukari Murase-Louden
+Dialogue: 0,0:23:08.72,0:23:10.76,Credits,SIGN,0,0,0,,Timing - Edgar Cruz
+Dialogue: 0,0:23:13.77,0:23:16.19,Credits,SIGN,0,0,0,,Editing - Tara Campbell
+Dialogue: 0,0:23:21.65,0:23:25.65,Credits,SIGN,0,0,0,,QC - Elisabeth Crist
+Dialogue: 0,0:23:25.65,0:23:29.32,Credits,SIGN,0,0,0,,FQC - Michelle Tymon
+

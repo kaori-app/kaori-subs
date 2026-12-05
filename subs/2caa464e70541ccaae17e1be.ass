@@ -1,0 +1,348 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Default_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,20,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Italics_top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,20,1
+Style: Title,Times New Roman,26,&H002F3094,&H000000FF,&H7FFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,35,1
+Style: Title2,Times New Roman,20,&H002F3094,&H000000FF,&H89FFFCF4,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,40,1
+Style: Ep Title,Arial,24,&H17FFFFFF,&H000000FF,&H00759AEC,&H0094A5ED,0,0,0,0,100,100,0,0,1,2,1,1,30,20,30,1
+Style: Eyecatch_small,Times New Roman,17,&H002F3094,&H000000FF,&H00F2F8FA,&H00251A59,-1,0,0,0,100,100,0,0,1,3,0,5,20,430,20,1
+Style: Eyecatch_big_top,Times New Roman,26,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,45,1
+Style: Eyecatch_big_bottom,Times New Roman,20,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,55,1
+Style: Credits,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00434344,&H00251A59,-1,0,0,0,100,100,0,0,1,1.5,0,8,20,20,20,1
+Style: Credits2,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00D8B47A,&H00251A59,-1,0,0,0,100,100,0,0,1,1.5,0,8,20,20,20,1
+Style: sfx2,Verdana,20,&H00313C4D,&H000000FF,&H00D5F4FE,&H00617149,-1,0,0,0,100,100,0,0,1,0,0,8,20,20,26,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.28,0:00:06.62,Default,TIEN,0,0,0,,A remedy that attracts women when \Nused to wash one's armpit.
+Dialogue: 0,0:00:06.62,0:00:09.65,Default,TIEN,0,0,0,,A remedy that relieves itching when \Napplied to the soles of the feet.
+Dialogue: 0,0:00:10.17,0:00:13.38,Default,TIEN,0,0,0,,A remedy that you burn to repel insects.
+Dialogue: 0,0:00:13.38,0:00:15.09,Default,TIEN,0,0,0,,Yep, they're all here.
+Dialogue: 0,0:00:15.93,0:00:18.63,Default,TIEN,0,0,0,,I'll take good care of your merchandise.
+Dialogue: 0,0:00:19.36,0:00:24.17,Default,TIEN,0,0,0,,Oh, by the way, this remedy has been \Nselling well since you changed the packaging.
+Dialogue: 0,0:00:24.17,0:00:24.93,Default,ROSE,0,0,0,,Okay.
+Dialogue: 0,0:00:24.93,0:00:28.72,Default,TIEN,0,0,0,,I'm keeping a close eye on the \Nsales, so don't you worry.
+Dialogue: 0,0:00:28.72,0:00:31.27,Default,TIEN,0,0,0,,I'm calling it "Old Man Banking."
+Dialogue: 0,0:00:31.26,0:00:33.00,Default,ROSE,0,0,0,,You're still saying that?
+Dialogue: 0,0:00:33.00,0:00:35.09,Default,ROSE,0,0,0,,And what a shady name.
+Dialogue: 0,0:00:35.09,0:00:36.50,Default,ROSE,0,0,0,,You're definitely skimming off the top.
+Dialogue: 0,0:00:36.50,0:00:39.25,Default,TIEN,0,0,0,,I really want you to trust me on that.
+Dialogue: 0,0:00:39.25,0:00:42.73,Default,TIEN,0,0,0,,If it's something you need,\NI'll see to it that you get it,
+Dialogue: 0,0:00:42.73,0:00:44.44,Default,TIEN,0,0,0,,be it money, remedy, or anything at all.
+Dialogue: 0,0:00:54.33,0:00:56.27,Italics,ROSE-Internal,0,0,0,,There's no deep meaning behind it.
+Dialogue: 0,0:00:56.67,0:00:59.81,Italics,ROSE-Internal,0,0,0,,I just want a replacement, because \Nthe one I'm wearing is getting old.
+Dialogue: 0,0:00:59.81,0:01:00.72,Italics,ROSE-Internal,0,0,0,,No reason behind it.
+Dialogue: 0,0:01:01.06,0:01:02.42,Default,ROSE,0,0,0,,Come to think of it...
+Dialogue: 0,0:01:03.19,0:01:05.38,Default,ROSE,0,0,0,,Did you bring any robes with you?
+Dialogue: 0,0:01:05.38,0:01:07.15,Default,ROSE,0,0,0,,It can be anything, really.
+Dialogue: 0,0:01:08.00,0:01:10.10,Default,TIEN,0,0,0,,I didn't bring them today.
+Dialogue: 0,0:01:10.55,0:01:11.72,Default,ROSE,0,0,0,,Oh, all right.
+Dialogue: 0,0:01:12.90,0:01:14.62,Default,TIEN,0,0,0,,But you know!
+Dialogue: 0,0:01:15.61,0:01:17.46,Default,TIEN,0,0,0,,I'll bring them right away!
+Dialogue: 0,0:01:17.46,0:01:19.78,Default,TIEN,0,0,0,,And I mean immediately! With haste!
+Dialogue: 0,0:01:24.74,0:01:27.42,Italics,ROSE-Internal,0,0,0,,Is what we spoke about yesterday.
+Dialogue: 0,0:01:29.63,0:01:31.59,Italics,ROSE-Internal,0,0,0,,And today...
+Dialogue: 0,0:01:50.11,0:01:55.15,Title,SIGN,0,0,0,,{\fad(2500,1000)}Hello, I Am a {\fs35\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:01:50.11,0:01:55.15,Title2,SIGN,0,0,0,,{\fad(2500,1000)}and My {\fs26}Crush {\fs20}Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:03:09.02,0:03:13.48,Ep Title,SIGN,0,0,0,,{\fad(900,1)}Episode 2:\NThe Good Witch of the Lake
+Dialogue: 0,0:03:13.48,0:03:16.79,Default,TIEN,0,0,0,,This fabric is embroidered \Nwith beads used by the royals
+Dialogue: 0,0:03:16.79,0:03:19.62,Default,TIEN,0,0,0,,that depicts a flower which only \Nblooms in that certain oasis.
+Dialogue: 0,0:03:20.10,0:03:24.66,Default,TIEN,0,0,0,,And this is the fur of a monster that only appears on the day of the midnight sun.
+Dialogue: 0,0:03:25.24,0:03:26.08,Default,ROSE,0,0,0,,Uh-huh.
+Dialogue: 0,0:03:26.08,0:03:27.53,Default,TIEN,0,0,0,,This fabric, too.
+Dialogue: 0,0:03:27.53,0:03:31.49,Default,TIEN,0,0,0,,Yup. It's dyed with the sacred water\N from the snow nation, so it's vibrant.
+Dialogue: 0,0:03:31.49,0:03:33.86,Default,TIEN {OVERLAP},0,0,0,,And the color doesn't fade, \Nno matter how how much you wash it.
+Dialogue: 0,0:03:32.98,0:03:36.45,Italics_top,ROSE-Internal,0,0,0,,I didn't think he'd bring \Nso many the very next day.
+Dialogue: 0,0:03:36.45,0:03:40.88,Default,TIEN,0,0,0,,Come now! What shall I get for you, \NRose, the "Witch of the Lake"?
+Dialogue: 0,0:03:42.09,0:03:45.55,Default,TIEN,0,0,0,,By the way, my favorite would\Nprobably be this lavender one.
+Dialogue: 0,0:03:45.55,0:03:47.71,Default,TIEN,0,0,0,,Yup, it'd look great on you!
+Dialogue: 0,0:03:48.51,0:03:51.72,Default,TIEN,0,0,0,,Though truthfully, I really want you \Nto wear a rose pink one, but...
+Dialogue: 0,0:03:51.72,0:03:53.18,Default,ROSE,0,0,0,,Absolutely not!
+Dialogue: 0,0:03:53.18,0:03:56.21,Default,TIEN,0,0,0,,Yeah, thought so. I figured as much.
+Dialogue: 0,0:03:56.21,0:03:58.14,Default,TIEN,0,0,0,,That's exactly what I'm talking about, Rose.
+Dialogue: 0,0:03:58.50,0:04:00.73,Italics,ROSE-Internal,0,0,0,,Th-This guy.
+Dialogue: 0,0:04:00.73,0:04:03.71,Italics,ROSE-Internal,0,0,0,,Shall I jam the remedy that makes even\N black glowing monsters flip over
+Dialogue: 0,0:04:03.71,0:04:06.04,Italics,ROSE-Internal,0,0,0,,when placed in the corner\Nof a house down his throat?
+Dialogue: 0,0:04:06.04,0:04:09.64,Italics,ROSE-Internal,0,0,0,,No, it might be better just to use {\i0}that{\i1}...
+Dialogue: 0,0:04:10.30,0:04:13.04,Italics,ROSE-Internal,0,0,0,,Oh, no, no. I suppose that \Nwould be going too far.
+Dialogue: 0,0:04:14.18,0:04:17.25,Default,ROSE,0,0,0,,Why did you only bring \Nthese fancy colored ones?
+Dialogue: 0,0:04:17.25,0:04:18.96,Default,TIEN,0,0,0,,You ask why but...
+Dialogue: 0,0:04:19.53,0:04:21.79,Default,TIEN,0,0,0,,{\i1}The{\i0} Rose, who only wore \Nhand-me-downs from her mother,
+Dialogue: 0,0:04:21.79,0:04:25.01,Default,TIEN,0,0,0,,claiming they were still wearable, and \Nshowed no interest in beautifying herself!
+Dialogue: 0,0:04:25.01,0:04:27.39,Default,TIEN,0,0,0,,And even when you took over \Nthe "Witch of the Lake" title,
+Dialogue: 0,0:04:27.39,0:04:30.89,Default,TIEN,0,0,0,,I strongly suggested you get\Nsomething nice tailored, and you didn't!
+Dialogue: 0,0:04:30.89,0:04:32.60,Default,TIEN,0,0,0,,That's who we're talking about here!
+Dialogue: 0,0:04:33.26,0:04:34.81,Default,TIEN,0,0,0,,But now, you're interested!
+Dialogue: 0,0:04:35.20,0:04:38.52,Default,TIEN,0,0,0,,How can I {\i1}not{\i0} go all out?
+Dialogue: 0,0:04:39.76,0:04:42.77,Default,TIEN,0,0,0,,Come now, you don't have to \Nworry about the amount.
+Dialogue: 0,0:04:42.77,0:04:46.52,Default,TIEN,0,0,0,,It's plenty late, but let me give \Nthis to you as a celebration gift.
+Dialogue: 0,0:04:47.15,0:04:50.86,Default,TIEN,0,0,0,,So, pick out one outfit here and, \Nbam, make it an adorable one.
+Dialogue: 0,0:04:50.86,0:04:52.67,Default,ROSE,0,0,0,,What do you mean "an adorable one"?
+Dialogue: 0,0:04:53.18,0:04:58.12,Italics,ROSE-Internal,0,0,0,,I must be frozen in time \Nat ten years old to Tien.
+Dialogue: 0,0:04:58.66,0:05:01.11,Italics,ROSE-Internal,0,0,0,,We first met behind my \Ngrandmother's skirt.
+Dialogue: 0,0:05:01.48,0:05:05.43,Italics,ROSE-Internal,0,0,0,,Before that, Tien's father used to come \Nto peddle business and I met Tien
+Dialogue: 0,0:05:05.43,0:05:07.69,Italics,ROSE-Internal,0,0,0,,when he decided to take over.
+Dialogue: 0,0:05:08.86,0:05:12.88,Italics,ROSE-Internal,0,0,0,,When my grandmother passed away, \Ntoo, if it weren't for the Côngs,
+Dialogue: 0,0:05:12.88,0:05:15.51,Italics,ROSE-Internal,0,0,0,,I might not have been able \Nto give her a burial.
+Dialogue: 0,0:05:15.83,0:05:18.37,Italics,ROSE-Internal,0,0,0,,They've both been very good to me.
+Dialogue: 0,0:05:21.58,0:05:26.50,Italics,ROSE-Internal,0,0,0,,That's why when he says stuff like that, \Nit's hard for me to say anything back.
+Dialogue: 0,0:05:27.23,0:05:29.20,Default,TIEN,0,0,0,,Come now, which one will it be?
+Dialogue: 0,0:05:29.52,0:05:32.91,Default,ROSE,0,0,0,,I don't know about how adorable or \Nfashionable something is, but...
+Dialogue: 0,0:05:32.91,0:05:37.12,Default,ROSE,0,0,0,,I can tell when something is impossible \Nfor me to wear while brewing my remedies.
+Dialogue: 0,0:05:37.36,0:05:40.71,Default,TIEN,0,0,0,,Just the fact that you know that \Nmuch shows you've improved.
+Dialogue: 0,0:05:40.71,0:05:42.27,Default,TIEN,0,0,0,,When it came to you and clothing,
+Dialogue: 0,0:05:42.27,0:05:44.84,Default,TIEN,0,0,0,,you used to dirty whatever you \Nwore without a second thought.
+Dialogue: 0,0:05:44.84,0:05:47.06,Default,ROSE,0,0,0,,Don't say it like I've no common sense!
+Dialogue: 0,0:05:47.06,0:05:48.59,Default,ROSE,0,0,0,,I just wasn't interested!
+Dialogue: 0,0:05:48.59,0:05:51.26,Default,TIEN,0,0,0,,Don't say it like you've got common sense.
+Dialogue: 0,0:05:51.26,0:05:55.05,Default,TIEN,0,0,0,,Still, I'm happy to see that you've \Ntaken some interest in it.
+Dialogue: 0,0:05:55.05,0:05:58.40,Default,ROSE,0,0,0,,It's not like it's not\N that sort of thing...
+Dialogue: 0,0:05:59.27,0:06:00.02,Default,ROSE,0,0,0,,Oh.
+Dialogue: 0,0:06:01.77,0:06:03.91,Default,TIEN,0,0,0,,What? You're curious about that one?
+Dialogue: 0,0:06:03.91,0:06:05.23,Default,TIEN,0,0,0,,Let's try holding it up against you.
+Dialogue: 0,0:06:04.73,0:06:05.44,Default,ROSE,0,0,0,,Stop it.
+Dialogue: 0,0:06:06.55,0:06:08.16,Default,ROSE,0,0,0,,Tien, please stop.
+Dialogue: 0,0:06:10.37,0:06:13.61,Italics,ROSE-Internal,0,0,0,,This is practically the same as \Ntelling him I'm curious about it!
+Dialogue: 0,0:06:14.61,0:06:16.47,Italics,ROSE-Internal,0,0,0,,But, I can't.
+Dialogue: 0,0:06:16.47,0:06:18.94,Italics,ROSE-Internal,0,0,0,,I'm sure if I had a robe \Ntailored out of this,
+Dialogue: 0,0:06:18.94,0:06:22.40,Italics,ROSE-Internal,0,0,0,,it'd probably feel like I'm \Nbeing wrapped in his cloak.
+Dialogue: 0,0:06:23.61,0:06:25.62,Italics,ROSE-Internal,0,0,0,,I might start getting the wrong idea.
+Dialogue: 0,0:06:25.62,0:06:28.50,Italics,ROSE-Internal,0,0,0,,I might start fantasizing \Nabout such a dream, and...
+Dialogue: 0,0:06:31.43,0:06:33.09,Default,TIEN,0,0,0,,Here, look at this.
+Dialogue: 0,0:06:33.09,0:06:34.93,Default,TIEN,0,0,0,,This is the color that suits you.
+Dialogue: 0,0:06:36.38,0:06:39.79,Default,TIEN,0,0,0,,This and this fabric \Nmay look a bit plain,
+Dialogue: 0,0:06:39.79,0:06:43.10,Default,TIEN,0,0,0,,but it's purposely woven this way \Nto make it look like a flower.
+Dialogue: 0,0:06:43.47,0:06:45.56,Default,TIEN,0,0,0,,You'll see it best when\N you're in the sunlight.
+Dialogue: 0,0:06:45.93,0:06:49.54,Default,ROSE,0,0,0,,I mostly don't go out into the sunlight, \Nso something safe and simple is fine.
+Dialogue: 0,0:06:49.93,0:06:51.48,Default,TIEN,0,0,0,,Then this color would be good.
+Dialogue: 0,0:06:51.84,0:06:55.71,Default,TIEN,0,0,0,,It's called viridian blue, and it's \Nthe color of the forest you love.
+Dialogue: 0,0:06:56.54,0:06:59.10,Italics,ROSE-Internal,0,0,0,,The color of the forest \Nreflected in the lake.
+Dialogue: 0,0:06:59.41,0:07:00.85,Default,TIEN,0,0,0,,Let's go with this one!
+Dialogue: 0,0:07:00.85,0:07:03.39,Default,TIEN,0,0,0,,Silk and gold threads were \Nwoven into it when it was made,
+Dialogue: 0,0:07:03.39,0:07:06.75,Default,TIEN,0,0,0,,so when lamplight hits it,\Nit looks exceptionally beautiful.
+Dialogue: 0,0:07:07.04,0:07:10.44,Default,ROSE,0,0,0,,It's not like I want to show anyone \Nhow beautiful it is or anything.
+Dialogue: 0,0:07:10.44,0:07:15.72,Default,TIEN,0,0,0,,See, even if you don't, I'm obligated\N to explain my products, all right?
+Dialogue: 0,0:07:19.73,0:07:22.50,Default,TIEN,0,0,0,,Since we're at it, how about \Nsome lip balm and blush, too?
+Dialogue: 0,0:07:22.50,0:07:23.94,Default,TIEN,0,0,0,,It'll bring out your complexion.
+Dialogue: 0,0:07:23.94,0:07:27.14,Default,ROSE,0,0,0,,If it's complexion, just slapping \Nmy cheeks is good enough.
+Dialogue: 0,0:07:27.14,0:07:29.63,Default,TIEN,0,0,0,,I can't just stand by and \Nwatch my adorable witch
+Dialogue: 0,0:07:29.63,0:07:32.38,Default,TIEN,0,0,0,,continue to slap her \Nown cheeks like that.
+Dialogue: 0,0:07:32.38,0:07:36.52,Default,TIEN,0,0,0,,You have fair skin, so a cool-toned pink \Ncolor would definitely suit you well.
+Dialogue: 0,0:07:36.52,0:07:39.00,Default,ROSE,0,0,0,,Even if I did buy it, when would I...
+Dialogue: 0,0:07:39.30,0:07:41.12,Default,TIEN,0,0,0,,I don't want the money.
+Dialogue: 0,0:07:41.12,0:07:43.45,Default,TIEN,0,0,0,,I want to buy it for you, Rose.
+Dialogue: 0,0:07:45.45,0:07:47.47,Default,TIEN,0,0,0,,Now, which one will it be?
+Dialogue: 0,0:07:47.47,0:07:50.10,Default,TIEN {slowly fades to background},0,0,0,,This cameo over here is one \Neveryone in the royal capital
+Dialogue: 0,0:07:50.10,0:07:51.99,Default,TIEN {slowly fades to background},0,0,0,,knows of and is the cutting \Nedge of fashion...
+Dialogue: 0,0:07:49.27,0:07:50.98,Italics_top,ROSE-Internal,0,0,0,,It's no use trying to stop him.
+Dialogue: 0,0:07:50.98,0:07:52.54,Italics_top,ROSE-Internal,0,0,0,,I'll go back to work.
+Dialogue: 0,0:08:44.44,0:08:49.40,Italics,ROSE-Internal,0,0,0,,It's far too obvious if I suddenly \Nstart wearing a brand-new robe.
+Dialogue: 0,0:09:09.73,0:09:10.87,Default,ROSE,0,0,0,,All right.
+Dialogue: 0,0:09:19.44,0:09:23.43,Italics,ROSE,0,0,0,,Ten, nine, eight, seven...
+Dialogue: 0,0:09:25.40,0:09:28.86,Italics,ROSE,0,0,0,,Four, three, two.
+Dialogue: 0,0:09:33.98,0:09:38.44,Default,ROSE,0,0,0,,Welcome. Have you managed to acquire \Nthe things I've asked for?
+Dialogue: 0,0:09:38.65,0:09:39.66,Default,HARIJ,0,0,0,,Yeah.
+Dialogue: 0,0:09:52.74,0:09:54.04,Default,HARIJ,0,0,0,,Please check it.
+Dialogue: 0,0:10:03.63,0:10:06.75,Default,ROSE,0,0,0,,Um, are you tired?
+Dialogue: 0,0:10:06.75,0:10:10.25,Default,ROSE,0,0,0,,I have a remedy that \Ninstantly relieves fatigue.
+Dialogue: 0,0:10:10.25,0:10:11.59,Default,HARIJ,0,0,0,,I've no need for it.
+Dialogue: 0,0:10:11.96,0:10:14.13,Italics,ROSE-Internal,0,0,0,,That look of skepticism on his face.
+Dialogue: 0,0:10:14.13,0:10:16.53,Italics,ROSE-Internal,0,0,0,,Does he not believe \Nin a witch's secret remedies?
+Dialogue: 0,0:10:19.02,0:10:21.63,Italics,ROSE-Internal,0,0,0,,Then why would he \Nask for a love potion?
+Dialogue: 0,0:10:21.63,0:10:27.25,Italics,ROSE-Internal,0,0,0,,As if I haven't already mulled over \Nthe reasons why he'd want a love potion.
+Dialogue: 0,0:10:29.54,0:10:32.14,Italics,ROSE-Internal,0,0,0,,I was right. I'm glad I didn't \Nput on the lip balm.
+Dialogue: 0,0:10:43.68,0:10:44.68,Default,HARIJ,0,0,0,,What's going on?
+Dialogue: 0,0:10:46.56,0:10:48.85,Default,HARIJ,0,0,0,,Can't you tidy up a bit?
+Dialogue: 0,0:10:51.31,0:10:55.95,Default,ROSE,0,0,0,,Unfortunately, I do not have any magic \Nthat automatically tidies up a room.
+Dialogue: 0,0:10:56.43,0:10:58.27,Default,HARIJ,0,0,0,,You can just use your \Ntwo hands, can't you?
+Dialogue: 0,0:10:59.49,0:11:04.07,Italics,ROSE-Internal,0,0,0,,These two hands may be able to cast \Nmagic, but they cannot tidy up.
+Dialogue: 0,0:11:04.07,0:11:05.62,Italics,ROSE-Internal,0,0,0,,Because I'm a witch after all.
+Dialogue: 0,0:11:06.12,0:11:08.04,Italics,ROSE-Internal,0,0,0,,Because... I'm a witch after all.
+Dialogue: 0,0:11:09.16,0:11:11.25,Default,HARIJ,0,0,0,,Hm? What is this?
+Dialogue: 0,0:11:11.25,0:11:14.91,Default,ROSE,0,0,0,,Huh?! Oh, I would say that's \Nlettuce from a few days ago.
+Dialogue: 0,0:11:16.80,0:11:20.39,Default,HARIJ,0,0,0,,Lady Witch, you always seem to \Nbe eating nothing but lettuce.
+Dialogue: 0,0:11:20.39,0:11:21.65,Default,HARIJ,0,0,0,,Is it some sort of preference you have?
+Dialogue: 0,0:11:21.65,0:11:25.68,Default,ROSE,0,0,0,,No. It's just that lettuce is the only \Nvegetable planted in the garden patch.
+Dialogue: 0,0:11:25.68,0:11:27.97,Default,ROSE,0,0,0,,After all, you can even eat \Nit without cooking it.
+Dialogue: 0,0:11:28.81,0:11:29.73,Default,HARIJ,0,0,0,,Huh?
+Dialogue: 0,0:11:31.87,0:11:33.02,Default,HARIJ,0,0,0,,Huh?
+Dialogue: 0,0:11:33.34,0:11:34.97,Italics,ROSE-Internal,0,0,0,,He said it twice.
+Dialogue: 0,0:11:35.28,0:11:37.53,Default,HARIJ,0,0,0,,Have you been only eating lettuce?
+Dialogue: 0,0:11:37.53,0:11:41.12,Default,ROSE,0,0,0,,I do eat other things whenever \NI go into town, but...
+Dialogue: 0,0:11:41.12,0:11:42.94,Default,ROSE,0,0,0,,Yeah, basically.
+Dialogue: 0,0:11:58.78,0:12:01.80,Default,HARIJ,0,0,0,,A chicken's leg has more meat than this.
+Dialogue: 0,0:12:01.80,0:12:03.50,Default,ROSE,0,0,0,,That's ridiculous.
+Dialogue: 0,0:12:06.34,0:12:08.38,Italics,ROSE-Internal,0,0,0,,Lord Harij is looking at me.
+Dialogue: 0,0:12:08.38,0:12:10.71,Italics,ROSE-Internal,0,0,0,,He's so close. His eyelashes are \Nlong. His face is handsome.
+Dialogue: 0,0:12:10.71,0:12:13.85,Italics,ROSE-Internal,0,0,0,,To think I'm able to bask before an \Narmament of a face at point-blank range...
+Dialogue: 0,0:12:17.65,0:12:18.92,Default,HARIJ,0,0,0,,My apologies.
+Dialogue: 0,0:12:18.92,0:12:19.86,Default,ROSE,0,0,0,,It's fine.
+Dialogue: 0,0:12:23.53,0:12:26.72,Default,ROSE,0,0,0,,For now, I will proceed with dispensing \Nthe ingredients I have received.
+Dialogue: 0,0:12:26.72,0:12:28.78,Default,ROSE,0,0,0,,Please come back again in a month.
+Dialogue: 0,0:12:30.04,0:12:32.00,Default,HARIJ,0,0,0,,It's going to take a \Nlong time again, huh?
+Dialogue: 0,0:12:32.04,0:12:36.00,Eyecatch_small,SIGN,0,0,0,,{\fad(750,1)\pos(131,206)\3c&HF2F8FA&\3a&H91&}Hello, I Am a {\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h {\c&H2F3094&}and\NMy Crush Wants Me to\NMake a {\c&H7E42E6&}Love Potion
+Dialogue: 0,0:12:36.00,0:12:39.01,Eyecatch_big_bottom,SIGN,0,0,0,,and My {\fs26}Crush{\fs20} Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:12:36.00,0:12:39.01,Eyecatch_big_top,SIGN,0,0,0,,Hello, I am a {\fs30\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:12:46.49,0:12:48.87,Default,ROSE,0,0,0,,It really feels like summer now.
+Dialogue: 0,0:12:49.72,0:12:54.21,Italics,ROSE-Internal,0,0,0,,Lately, I've started to bathe \Nmore often, even if I find it a hassle.
+Dialogue: 0,0:12:59.92,0:13:02.19,Default,ROSE,0,0,0,,It must be because it's gotten so hot.
+Dialogue: 0,0:13:02.19,0:13:04.10,Default,ROSE,0,0,0,,Not that there's a reason behind it.
+Dialogue: 0,0:13:06.90,0:13:09.02,Default,ROSE,0,0,0,,One month, huh...
+Dialogue: 0,0:13:09.32,0:13:14.43,Italics,ROSE-Internal,0,0,0,,A month's span is the actual time \Nrequired to process the materials.
+Dialogue: 0,0:13:15.00,0:13:18.75,Italics,ROSE-Internal,0,0,0,,Until then, Lord Harij \Nwill not be coming here.
+Dialogue: 0,0:13:20.32,0:13:24.68,Default,ROSE,0,0,0,,And here I thought I was good \Nat hiding my emotions, too.
+Dialogue: 0,0:13:24.95,0:13:27.14,Italics,ROSE-Internal,0,0,0,,I've lived my whole life \Nkeeping it hidden.
+Dialogue: 0,0:13:27.14,0:13:28.92,Italics,ROSE-Internal,0,0,0,,Because I am a witch.
+Dialogue: 0,0:13:29.42,0:13:32.67,Italics,ROSE-Internal,0,0,0,,There is a reason why only witches \Ncan create remedies with potency
+Dialogue: 0,0:13:32.67,0:13:35.16,Italics,ROSE-Internal,0,0,0,,far beyond what humans are \Ncapable of producing.
+Dialogue: 0,0:13:35.93,0:13:40.71,Italics,ROSE-Internal,0,0,0,,It's because a witch who uses a lie known \Nas magic, cannot use any other kind of lie.
+Dialogue: 0,0:13:41.28,0:13:44.14,Italics,ROSE-Internal,0,0,0,,The reason we're unsociable and ominous
+Dialogue: 0,0:13:44.14,0:13:46.90,Italics,ROSE-Internal,0,0,0,,is to keep others from realizing \Nthat we cannot tell a lie.
+Dialogue: 0,0:13:47.44,0:13:50.98,Italics,ROSE-Internal,0,0,0,,It's all to keep others at a distance.
+Dialogue: 0,0:13:51.53,0:13:57.02,Italics,ROSE-Internal,0,0,0,,Even though we cannot lie, we can still \Nhide the truth or steer conversation away.
+Dialogue: 0,0:13:57.47,0:14:00.87,Italics,ROSE-Internal,0,0,0,,Until now, that's how I've managed \Nto survive all on my own.
+Dialogue: 0,0:14:01.64,0:14:06.59,Default,ROSE-Internal,0,0,0,,And I will continue to live on like \Nthis forever, all on my own.
+Dialogue: 0,0:14:14.80,0:14:15.64,Default,ROSE,0,0,0,,Okay!
+Dialogue: 0,0:14:15.64,0:14:18.09,Default,ROSE,0,0,0,,The weather is nice, so \NI'll wash my chemise, too!
+Dialogue: 0,0:14:36.99,0:14:38.38,Default,ROSE,0,0,0,,Is it a deer?
+Dialogue: 0,0:14:38.50,0:14:40.37,sfx2,SCREENCAP,0,0,0,,{\pos(361,91)}Smug
+Dialogue: 0,0:14:38.38,0:14:40.37,Default,ROSE,0,0,0,,Is it that smug-faced deer again?
+Dialogue: 0,0:14:41.63,0:14:42.48,Default,ROSE,0,0,0,,Huh?
+Dialogue: 0,0:14:54.44,0:14:55.79,Default,HARIJ,0,0,0,,M-My apologies!
+Dialogue: 0,0:15:06.18,0:15:08.60,Italics,ROSE-Internal,0,0,0,,Did he see me? He saw me.\NHe saw me!
+Dialogue: 0,0:15:08.82,0:15:13.49,Italics,ROSE-Internal,0,0,0,,To think Lord Harij, of all people, \Nwould see me with my pale skinned,
+Dialogue: 0,0:15:13.49,0:15:16.08,Italics,ROSE-Internal,0,0,0,,sloppy figure that's not even \Nconstrained by a corset!
+Dialogue: 0,0:15:16.08,0:15:18.03,Italics,ROSE-Internal,0,0,0,,More like, why is he here?!
+Dialogue: 0,0:15:18.03,0:15:21.13,Italics,ROSE-Internal,0,0,0,,A month hasn't even passed yet,\Nand it's the middle of the day!
+Dialogue: 0,0:15:23.91,0:15:26.03,Default,ROSE,0,0,0,,For now, let me at least don a robe.
+Dialogue: 0,0:15:39.52,0:15:41.24,Default,ROSE,0,0,0,,Thank you for waiting.
+Dialogue: 0,0:15:41.24,0:15:42.77,Default,ROSE,0,0,0,,Please come this way.
+Dialogue: 0,0:15:51.48,0:15:53.69,Default,HARIJ,0,0,0,,I sincerely apologize for \Nwhat happened earlier.
+Dialogue: 0,0:15:53.69,0:15:56.24,Default,ROSE,0,0,0,,No, it is I who must apologize.
+Dialogue: 0,0:15:56.24,0:15:59.15,Default,ROSE,0,0,0,,I never imagined you'd\Nbe here right now, Lord Harij.
+Dialogue: 0,0:16:01.03,0:16:03.46,Default,HARIJ,0,0,0,,You know who I am?
+Dialogue: 0,0:16:04.92,0:16:06.25,Italics,ROSE-Internal,0,0,0,,Shoot!
+Dialogue: 0,0:16:06.25,0:16:08.62,Italics,ROSE-Internal,0,0,0,,Lord Harij has never once \Nmentioned his name.
+Dialogue: 0,0:16:10.65,0:16:12.30,Default,HARIJ,0,0,0,,You know, don't you?
+Dialogue: 0,0:16:12.96,0:16:15.57,Default,ROSE,0,0,0,,Yes. Yes, I do.
+Dialogue: 0,0:16:15.57,0:16:16.75,Default,HARIJ,0,0,0,,Since when?
+Dialogue: 0,0:16:18.07,0:16:20.73,Italics,ROSE-Internal,0,0,0,,I can't come up with the right \Nwords to dodge the question.
+Dialogue: 0,0:16:21.27,0:16:22.82,Default,HARIJ,0,0,0,,I'll have you answer me.
+Dialogue: 0,0:16:23.92,0:16:25.42,Default,ROSE,0,0,0,,Four years ago.
+Dialogue: 0,0:16:25.42,0:16:27.03,Default,HARIJ,0,0,0,,That long ago?
+Dialogue: 0,0:16:29.99,0:16:32.65,Default,ROSE,0,0,0,,Um, please have mercy on me!
+Dialogue: 0,0:16:32.65,0:16:35.80,Default,ROSE,0,0,0,,I shall never disclose my dear \Nclient's information to anyone!
+Dialogue: 0,0:16:35.80,0:16:39.15,Default,ROSE,0,0,0,,R-Right now, I'm in a \Nvery abnormal situation!
+Dialogue: 0,0:16:39.15,0:16:40.89,Default,ROSE,0,0,0,,Something is very wrong with me!
+Dialogue: 0,0:16:40.89,0:16:42.14,Default,ROSE,0,0,0,,If I were asked anything more...
+Dialogue: 0,0:16:42.14,0:16:42.98,Default,HARIJ,0,0,0,,What?
+Dialogue: 0,0:16:43.65,0:16:47.88,Italics,ROSE-Internal,0,0,0,,Ah, I'm running out of\Noxygen. My head's spinning.
+Dialogue: 0,0:16:48.53,0:16:49.59,Default,HARIJ,0,0,0,,What do you mean by that?
+Dialogue: 0,0:16:50.98,0:16:54.56,Italics,ROSE-Internal,0,0,0,,Lord Harij is looking at me.\NHe's staring at me.
+Dialogue: 0,0:16:55.72,0:16:57.45,Default,ROSE,0,0,0,,W-Witches...
+Dialogue: 0,0:16:57.45,0:17:01.93,Default,ROSE,0,0,0,,In exchange for using magic, \Nwitches cannot tell lies!
+Dialogue: 0,0:17:02.25,0:17:04.13,Default,HARIJ,0,0,0,,Cannot tell lies?
+Dialogue: 0,0:17:04.39,0:17:05.60,Italics,ROSE-Internal,0,0,0,,It's over.
+Dialogue: 0,0:17:05.89,0:17:07.92,Italics,ROSE-Internal,0,0,0,,I even revealed the witch's secret,
+Dialogue: 0,0:17:07.92,0:17:10.57,Italics,ROSE-Internal,0,0,0,,which is the one thing we must \Nnever disclose to anyone.
+Dialogue: 0,0:17:11.10,0:17:12.42,Default,HARIJ,0,0,0,,What do you—
+Dialogue: 0,0:17:12.42,0:17:14.87,Default,ROSE,0,0,0,,Please! I'm really sorry!
+Dialogue: 0,0:17:14.87,0:17:16.53,Default,ROSE,0,0,0,,I-I cannot say more...
+Dialogue: 0,0:17:18.48,0:17:22.03,Default,HARIJ,0,0,0,,Er, I understand that you have \Nyour own reasons, Lady Witch.
+Dialogue: 0,0:17:22.48,0:17:26.24,Default,HARIJ,0,0,0,,However, as a knight, I have \Nthings I must ask as well.
+Dialogue: 0,0:17:26.54,0:17:31.57,Italics,ROSE-Internal,0,0,0,,If he continues to question me like this, \NI'll end up telling Lord Harij everything.
+Dialogue: 0,0:17:31.57,0:17:35.06,Default,HARIJ,0,0,0,,About knowing me from four years ago...
+Dialogue: 0,0:17:35.34,0:17:39.00,Italics,ROSE-Internal,0,0,0,,There's nothing that can be done now \Nthat he knows of the witch's weakness.
+Dialogue: 0,0:17:39.76,0:17:43.68,Italics,ROSE-Internal,0,0,0,,But what if he finds out \Nabout my feelings for him?
+Dialogue: 0,0:17:44.27,0:17:47.24,Italics,ROSE-Internal,0,0,0,,What if he were to find out \Nabout how a wretched, weak,
+Dialogue: 0,0:17:47.24,0:17:51.95,Italics,ROSE-Internal,0,0,0,,despicable witch has fallen in love with \Na beautiful, strong, noble man like him?
+Dialogue: 0,0:17:52.48,0:17:54.89,Default,ROSE,0,0,0,,If that's the case, I'd rather die.
+Dialogue: 0,0:17:55.73,0:17:56.36,Default,HARIJ,0,0,0,,Hey!
+Dialogue: 0,0:17:58.30,0:18:01.40,Italics,ROSE-Internal,0,0,0,,It was so obvious that I had \Nforgotten all about it.
+Dialogue: 0,0:18:01.78,0:18:04.36,Italics,ROSE-Internal,0,0,0,,That sort of remedy is my specialty.
+Dialogue: 0,0:18:06.28,0:18:08.74,Italics,ROSE-Internal,0,0,0,,I am a witch after all.
+Dialogue: 0,0:18:10.18,0:18:11.71,Default,HARIJ,0,0,0,,What are you doing?!
+Dialogue: 0,0:18:18.84,0:18:21.84,Default,ROSE,0,0,0,,I-It's not that I'm a nymphomaniac! \NI'm a witch, and...
+Dialogue: 0,0:18:21.84,0:18:22.70,Default,ROSE,0,0,0,,That's right!
+Dialogue: 0,0:18:22.70,0:18:25.67,Default,ROSE,0,0,0,,Most of my earnings go toward ingredients\N for the next batch of remedies,
+Dialogue: 0,0:18:25.67,0:18:28.75,Default,ROSE,0,0,0,,and since I'm far too indifferent about \Nmy appearance, I don't have spare clothes—
+Dialogue: 0,0:18:27.89,0:18:30.05,Default_Top,HARIJ,0,0,0,,I understand. Hold on, I apologize.
+Dialogue: 0,0:18:30.05,0:18:31.35,Default,HARIJ,0,0,0,,Truly.
+Dialogue: 0,0:18:31.35,0:18:34.69,Default,HARIJ,0,0,0,,I clearly understand that you're deeply \Nshaken by all this, Lady Witch.
+Dialogue: 0,0:18:49.12,0:18:50.36,Default,HARIJ,0,0,0,,Pardon me.
+Dialogue: 0,0:18:53.51,0:18:55.33,Default,ROSE,0,0,0,,U-Um...
+Dialogue: 0,0:18:55.60,0:19:00.27,Default,HARIJ,0,0,0,,I offer my apologies for having exposed a \Nsecret that would drive you to choose death.
+Dialogue: 0,0:19:00.58,0:19:04.50,Default,HARIJ,0,0,0,,Of course, I shall keep what\N happened earlier to myself.
+Dialogue: 0,0:19:04.50,0:19:06.52,Default,HARIJ,0,0,0,,I shall never speak a \Nword of it to anyone.
+Dialogue: 0,0:19:06.52,0:19:07.67,Default,HARIJ,0,0,0,,As a knight, I swear it.
+Dialogue: 0,0:19:07.92,0:19:09.07,Default,HARIJ,0,0,0,,I pray you believe me.
+Dialogue: 0,0:19:12.44,0:19:14.79,Default,ROSE,0,0,0,,How did you know it was poison?
+Dialogue: 0,0:19:14.79,0:19:17.44,Default,HARIJ,0,0,0,,I didn't know what kind of remedy it was,
+Dialogue: 0,0:19:17.44,0:19:19.45,Default,HARIJ,0,0,0,,but I remembered seeing \Nthat look in your eyes.
+Dialogue: 0,0:19:19.65,0:19:23.65,Default,HARIJ,0,0,0,,People who feel backed into a corner \Noften have that look on their faces.
+Dialogue: 0,0:19:24.05,0:19:26.63,Default,HARIJ,0,0,0,,So, I'm glad I made it in time.
+Dialogue: 0,0:19:27.02,0:19:29.39,Italics,ROSE-Internal,0,0,0,,Oh, that's right.
+Dialogue: 0,0:19:29.39,0:19:31.78,Italics,ROSE-Internal,0,0,0,,This is the kind of \Nperson Lord Harij is.
+Dialogue: 0,0:19:32.20,0:19:36.57,Italics,ROSE-Internal,0,0,0,,A kind person who cares even \Nabout the life of a mere witch.
+Dialogue: 0,0:19:41.88,0:19:43.58,Default,HARIJ,0,0,0,,Have you calmed down a bit?
+Dialogue: 0,0:19:45.01,0:19:46.68,Default,HARIJ,0,0,0,,I'm glad then.
+Dialogue: 0,0:19:46.68,0:19:49.86,Default,HARIJ,0,0,0,,I almost ended up having to \Neat all of this by myself.
+Dialogue: 0,0:19:52.93,0:19:54.15,Default,ROSE,0,0,0,,Bread.
+Dialogue: 0,0:19:54.15,0:19:56.74,Default,HARIJ,0,0,0,,You hadn't been eating anything decent,
+Dialogue: 0,0:19:56.74,0:19:58.10,Default,HARIJ,0,0,0,,having nothing but lettuce.
+Dialogue: 0,0:19:58.55,0:20:00.70,Default,HARIJ,0,0,0,,Anyway, you're...
+Dialogue: 0,0:20:00.70,0:20:05.33,Default,HARIJ,0,0,0,,Uh, a young lady, so you need \Nto put on a little more weight.
+Dialogue: 0,0:20:05.87,0:20:07.90,Default_Top,HARIJ,0,0,0,,Anyway, you're dealing with remedies.
+Dialogue: 0,0:20:07.90,0:20:10.77,Default_Top,HARIJ,0,0,0,,You face danger more than \Nthe average person...
+Dialogue: 0,0:20:10.79,0:20:14.05,Default_Top,HARIJ,0,0,0,,and if you fall ill with that\Nmeatless body, you won't survive.
+Dialogue: 0,0:20:05.33,0:20:07.11,Italics,ROSE-Internal,0,0,0,,He worried about me.
+Dialogue: 0,0:20:07.63,0:20:10.78,Italics,ROSE-Internal,0,0,0,,Even if it's but for a moment, \Nhe thought about me.
+Dialogue: 0,0:20:10.78,0:20:14.22,Italics,ROSE-Internal,0,0,0,,Oh, this is what joy is.
+Dialogue: 0,0:20:14.99,0:20:16.56,Default,ROSE,0,0,0,,It looks delicious.
+Dialogue: 0,0:20:16.56,0:20:17.75,Default,ROSE,0,0,0,,Thank you.
+Dialogue: 0,0:20:17.75,0:20:18.45,Default,HARIJ,0,0,0,,Wait!
+Dialogue: 0,0:20:18.45,0:20:20.14,Default,HARIJ,0,0,0,,Do you intend on eating it there?
+Dialogue: 0,0:20:20.14,0:20:22.29,Default,ROSE,0,0,0,,Huh? I was?
+Dialogue: 0,0:20:22.29,0:20:25.19,Default,HARIJ,0,0,0,,First, clear off this table.
+Dialogue: 0,0:20:29.12,0:20:31.67,Default,ROSE,0,0,0,,Heh, this is why nobles are so—
+Dialogue: 0,0:20:31.67,0:20:33.15,Default,HARIJ,0,0,0,,I can hear you, you know.
+Dialogue: 0,0:20:33.15,0:20:34.69,Default,ROSE,0,0,0,,I'm making sure you hear it.
+Dialogue: 0,0:20:45.68,0:20:47.12,Italics,ROSE-Internal,0,0,0,,So nitpicky.
+Dialogue: 0,0:20:47.12,0:20:48.69,Italics,ROSE-Internal,0,0,0,,What is he? A mother-in-law?
+Dialogue: 0,0:20:50.24,0:20:51.70,Default,HARIJ,0,0,0,,Well, I suppose that'll do.
+Dialogue: 0,0:20:52.15,0:20:53.88,Default,ROSE,0,0,0,,I'm glad to hear that.
+Dialogue: 0,0:20:57.40,0:20:59.95,Italics,ROSE-Internal,0,0,0,,Wh-What? Is it still dirty somewhere?
+Dialogue: 0,0:20:59.95,0:21:01.30,Italics,ROSE-Internal,0,0,0,,My face? Is it my face?
+Dialogue: 0,0:21:01.30,0:21:03.22,Italics,ROSE-Internal,0,0,0,,There's nothing I can \Nreally do about that!
+Dialogue: 0,0:21:03.60,0:21:04.76,Default,HARIJ,0,0,0,,Aren't you going to sit down?
+Dialogue: 0,0:21:04.76,0:21:06.71,Default,ROSE,0,0,0,,R-Right.
+Dialogue: 0,0:21:17.41,0:21:19.10,Italics,ROSE-Internal,0,0,0,,It's not an illusion.
+Dialogue: 0,0:21:19.47,0:21:22.48,Italics,ROSE-Internal,0,0,0,,Lord Harij is sitting \Nright in front of me.
+Dialogue: 0,0:21:22.48,0:21:24.48,Italics,ROSE-Internal,0,0,0,,I never imagined a day \Nlike this would come.
+Dialogue: 0,0:21:28.79,0:21:29.80,Default,HARIJ,0,0,0,,What is it?
+Dialogue: 0,0:21:30.45,0:21:33.61,Default,ROSE,0,0,0,,Oh, no. I just found it unusual.
+Dialogue: 0,0:21:33.61,0:21:35.16,Default,ROSE,0,0,0,,Is that butter?
+Dialogue: 0,0:21:35.16,0:21:37.11,Default,HARIJ,0,0,0,,Apparently, it's apple butter.
+Dialogue: 0,0:21:37.11,0:21:38.88,Default,HARIJ,0,0,0,,I heard it tastes delicious \Nspread on bread.
+Dialogue: 0,0:21:38.88,0:21:42.33,Default,ROSE,0,0,0,,Oh, I like apples,\Nso that makes me happy.
+Dialogue: 0,0:21:42.33,0:21:44.33,Default,HARIJ,0,0,0,,I see. Here.
+Dialogue: 0,0:21:44.33,0:21:45.80,Default,ROSE,0,0,0,,Thank you.
+Dialogue: 0,0:21:51.06,0:21:53.21,Italics,ROSE-Internal,0,0,0,,A sweet apple scent.
+Dialogue: 0,0:22:10.91,0:22:17.46,Credits,SIGN,0,0,0,,{\fad(500,500)}Translation - Yukari Murase-Louden
+Dialogue: 0,0:22:18.50,0:22:23.47,Credits,SIGN,0,0,0,,{\fad(500,500)}Timing - Edgar Cruz
+Dialogue: 0,0:22:24.59,0:22:32.02,Credits2,SIGN,0,0,0,,{\fad(500,500)}Editing - Tara Campbell
+Dialogue: 0,0:22:32.52,0:22:38.02,Credits2,SIGN,0,0,0,,{\fad(500,500)}QC - Elisabeth Crist
+Dialogue: 0,0:22:38.52,0:22:43.03,Credits2,SIGN,0,0,0,,{\fad(500,500)}FQC - Michelle Tymon
+

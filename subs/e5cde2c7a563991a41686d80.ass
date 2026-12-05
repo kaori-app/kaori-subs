@@ -1,0 +1,326 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Default_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,20,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,20,1
+Style: Title,Times New Roman,26,&H002F3094,&H000000FF,&H7FFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,35,1
+Style: Title2,Times New Roman,20,&H002F3094,&H000000FF,&H89FFFCF4,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,40,1
+Style: Ep Title,Arial,24,&H17FFFFFF,&H000000FF,&H00759AEC,&H0094A5ED,0,0,0,0,100,100,0,0,1,2,1,1,30,20,30,1
+Style: Eyecatch_small,Times New Roman,17,&H002F3094,&H000000FF,&H00F2F8FA,&H00251A59,-1,0,0,0,100,100,0,0,1,3,0,5,20,430,20,1
+Style: Eyecatch_big_top,Times New Roman,26,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,45,1
+Style: Eyecatch_big_bottom,Times New Roman,20,&H0032258B,&H000000FF,&H4EFEFFFE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,10,10,55,1
+Style: Credits,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00434344,&H00251A59,-1,0,0,0,100,100,0,0,1,1.5,0,8,20,20,20,1
+Style: Credits2,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00D8B47A,&H00251A59,-1,0,0,0,100,100,0,0,1,1.5,0,8,20,20,20,1
+Style: sfx,Verdana,17,&H00323235,&H000000FF,&H00FFFFFF,&H003E3F43,0,0,0,0,100,100,0,0,1,4,2,8,20,20,26,1
+Style: White,Georgia,30,&H00FFFFFF,&H000000FF,&H00D5F4FE,&H8D000000,-1,0,0,0,100,100,0,0,1,0,1,2,260,20,100,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:12.28,0:00:14.83,Default,HARIJ,0,0,0,,So this is where you were, Geones.
+Dialogue: 0,0:00:14.83,0:00:16.21,Default,HARIJ,0,0,0,,It's almost time for our shift change—
+Dialogue: 0,0:00:16.59,0:00:18.07,Default,HARIJ,0,0,0,,Prince Yašm?
+Dialogue: 0,0:00:18.07,0:00:20.65,Default,YAŠM,0,0,0,,My head… It aches.
+Dialogue: 0,0:00:21.17,0:00:23.97,Default,GEONES,0,0,0,,I happened upon His Highness\N suffering, and well…
+Dialogue: 0,0:00:24.34,0:00:25.80,Default,HARIJ,0,0,0,,Did he drink too much?
+Dialogue: 0,0:00:25.80,0:00:29.15,Default,GEONES,0,0,0,,You know, Princess Billaura \Nis to wed soon after all.
+Dialogue: 0,0:00:29.15,0:00:30.16,Default,HARIJ,0,0,0,,Right…
+Dialogue: 0,0:00:30.16,0:00:31.86,Default,YAŠM,0,0,0,,Can you blame me?!
+Dialogue: 0,0:00:32.12,0:00:36.20,Default,YAŠM,0,0,0,,My beloved little sister is about to wed \Na man who is forty years older than her!
+Dialogue: 0,0:00:36.20,0:00:40.97,Default,GEONES,0,0,0,,King Nefrit is certainly an impeccable \Nmatch in terms of status, at least.
+Dialogue: 0,0:00:40.97,0:00:43.82,Default,YAŠM,0,0,0,,To hell with status!\NI refuse to acknowledge it!
+Dialogue: 0,0:00:43.82,0:00:47.87,Default,HARIJ,0,0,0,,If you find it so distasteful, \Nshouldn't you have officially opposed it?
+Dialogue: 0,0:00:49.08,0:00:52.38,Default,YAŠM,0,0,0,,How can a royal object to a \Nmarriage that would bring prosperity
+Dialogue: 0,0:00:52.38,0:00:54.72,Default,YAŠM,0,0,0,,to the nation and the royal house?
+Dialogue: 0,0:00:55.32,0:00:58.00,Default,YAŠM,0,0,0,,Laura is fully aware of that as well.
+Dialogue: 0,0:00:58.30,0:01:02.77,Default,HARIJ,0,0,0,,Is that why you are avoiding being alone \Nwith your sister at every chance?
+Dialogue: 0,0:01:03.80,0:01:09.39,Default,HARIJ,0,0,0,,Princess Billaura mentioned wanting to \Nenjoy tea with her brother before she wed.
+Dialogue: 0,0:01:09.39,0:01:11.08,Default,YAŠM,0,0,0,,I will not see her.
+Dialogue: 0,0:01:11.08,0:01:14.80,Default,YAŠM,0,0,0,,As the second prince, I may say \Nsomething shameful, after all.
+Dialogue: 0,0:01:14.80,0:01:15.78,Default,HARIJ,0,0,0,,Your Highness.
+Dialogue: 0,0:01:15.78,0:01:17.89,Default,YAŠM,0,0,0,,I won't attend the \Nwedding procession either.
+Dialogue: 0,0:01:17.89,0:01:19.49,Default,YAŠM,0,0,0,,I certainly will not!
+Dialogue: 0,0:01:19.80,0:01:21.21,Default,HARIJ,0,0,0,,Your Highness.
+Dialogue: 0,0:01:22.90,0:01:24.22,Default,YAŠM,0,0,0,,Harij!
+Dialogue: 0,0:01:24.22,0:01:27.03,Default,YAŠM,0,0,0,,You go have tea with \NBillaura in my stead.
+Dialogue: 0,0:01:27.03,0:01:27.87,Default,HARIJ,0,0,0,,Huh?
+Dialogue: 0,0:01:27.87,0:01:31.21,Default,YAŠM,0,0,0,,That's right. That would be good. \NLaura would be pleased as well.
+Dialogue: 0,0:01:31.21,0:01:35.58,Default,YAŠM,0,0,0,,I also consider you a brother, \Nwho shares the same blood!
+Dialogue: 0,0:01:35.58,0:01:38.47,Default,HARIJ,0,0,0,,It is not possible for me to \Nreplace you, Your Highness.
+Dialogue: 0,0:01:38.47,0:01:39.67,Default,YAŠM,0,0,0,,Why is that?
+Dialogue: 0,0:01:39.67,0:01:43.86,Default,YAŠM,0,0,0,,Don't tell me you've forgotten that day \Nwhen we intimately shared the same bath?
+Dialogue: 0,0:01:43.86,0:01:46.05,Default,HARIJ,0,0,0,,Stop. Don't say things \Nout of context like that.
+Dialogue: 0,0:01:46.05,0:01:48.77,Default,YAŠM,0,0,0,,What?! You and I are that\N close, aren't we?!
+Dialogue: 0,0:01:48.77,0:01:53.48,Default,HARIJ,0,0,0,,Rumors circulate about you fancying men\N because you word things like that.
+Dialogue: 0,0:01:55.22,0:01:59.01,Default,HARIJ,0,0,0,,Please be certain to properly go \Nsee Princess Billaura yourself.
+Dialogue: 0,0:02:13.13,0:02:18.22,Title,SIGN,0,0,0,,{\fad(2500,1000)}Hello, I Am a {\fs35\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:02:13.13,0:02:18.22,Title2,SIGN,0,0,0,,{\fad(2500,1000)}and My {\fs26}Crush {\fs20}Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:03:33.67,0:03:38.00,Ep Title,SIGN,0,0,0,,{\fad(1000,1)\pos(15,318)}Episode 9: The Witch and\Nthe Wedding Celebration
+Dialogue: 0,0:03:46.87,0:03:48.54,Default,BILLAURA,0,0,0,,Aren't you going to drink any?
+Dialogue: 0,0:03:48.54,0:03:49.64,Default,BILLAURA,0,0,0,,It's delicious.
+Dialogue: 0,0:03:49.64,0:03:52.75,Default,HARIJ,0,0,0,,Although Prince Yašm persistently\N and tearfully pleaded with me,
+Dialogue: 0,0:03:52.75,0:03:57.05,Default,HARIJ,0,0,0,,my status is not so high as to be having \Ntea at the same table as you, Princess.
+Dialogue: 0,0:03:57.05,0:04:01.78,Default,BILLAURA,0,0,0,,The three of us drank tea \Ntogether in the past, did we not?
+Dialogue: 0,0:04:01.78,0:04:03.68,Default,HARIJ,0,0,0,,That was a long time ago.
+Dialogue: 0,0:04:03.68,0:04:06.48,Default,HARIJ,0,0,0,,Back then, I didn't yet \Nfully understand my position.
+Dialogue: 0,0:04:06.48,0:04:09.87,Default,BILLAURA,0,0,0,,However, that position will \Nnot last long either.
+Dialogue: 0,0:04:12.82,0:04:17.50,Default,BILLAURA,0,0,0,,This will likely be the last time\N I even speak with you in this manner.
+Dialogue: 0,0:04:20.10,0:04:23.57,Default,BILLAURA,0,0,0,,Surely, even God would forgive me for \Ntoday, were I to wear my favorite shoes
+Dialogue: 0,0:04:23.57,0:04:28.50,Default,BILLAURA,0,0,0,,and hold a tea party with my brother,\Njust as we did when we were children.
+Dialogue: 0,0:04:32.76,0:04:34.90,Default,HARIJ,0,0,0,,Truly, its just for today, all right?
+Dialogue: 0,0:04:39.61,0:04:43.56,Default,HARIJ,0,0,0,,You've been so busy for\N a while now, it's dizzying.
+Dialogue: 0,0:04:43.56,0:04:45.67,Default,HARIJ,0,0,0,,Did you ensure you'd have no regrets?
+Dialogue: 0,0:04:46.02,0:04:48.65,Default,BILLAURA,0,0,0,,Yes, it was fulfilling.
+Dialogue: 0,0:04:48.65,0:04:50.83,Default,BILLAURA,0,0,0,,I no longer have a single regret left.
+Dialogue: 0,0:04:50.83,0:04:54.92,Default,BILLAURA,0,0,0,,Though in terms of the degree of \Nfulfillment, I may lose to you.
+Dialogue: 0,0:04:54.92,0:05:00.67,Default,HARIJ,0,0,0,,Thanks to a certain mischievous princess,
+Dialogue: 0,0:05:01.02,0:05:03.86,Default,HARIJ,0,0,0,,my guard duties have \Nsoared two or threefold.
+Dialogue: 0,0:05:04.13,0:05:07.32,Default,BILLAURA,0,0,0,,I truly feel guilty \Nabout that, however…
+Dialogue: 0,0:05:08.09,0:05:11.80,Default,BILLAURA,0,0,0,,I was instead referring\Nto your private affairs.
+Dialogue: 0,0:05:11.80,0:05:13.12,Default,HARIJ,0,0,0,,My private affairs?
+Dialogue: 0,0:05:13.51,0:05:18.48,Default,BILLAURA,0,0,0,,I was under the impression that you \Nhad found someone of interest.
+Dialogue: 0,0:05:18.48,0:05:19.39,Default,HARIJ,0,0,0,,Wha—
+Dialogue: 0,0:05:19.39,0:05:24.24,Default,BILLAURA,0,0,0,,Lately, I've noticed you deeply lost in \Nthought and troubled while you work.
+Dialogue: 0,0:05:24.24,0:05:27.94,Default,BILLAURA,0,0,0,,I thought perhaps there was someone \Nwho refuses to leave your mind.
+Dialogue: 0,0:05:27.94,0:05:31.63,Default,HARIJ,0,0,0,,I have not once slacked off \Nwhile attending to my duties.
+Dialogue: 0,0:05:31.90,0:05:34.63,Default,BILLAURA,0,0,0,,I know. I know.
+Dialogue: 0,0:05:34.95,0:05:38.49,Default,BILLAURA,0,0,0,,Oh, very well. I have no intention \Nof pressing you for an answer.
+Dialogue: 0,0:05:38.49,0:05:40.41,Default,BILLAURA,0,0,0,,We shall leave this conversation at that.
+Dialogue: 0,0:05:43.51,0:05:48.81,Default,BILLAURA,0,0,0,,I'm changing subjects, but how is \Nthe good witch of the lake faring?
+Dialogue: 0,0:05:51.02,0:05:53.77,Default,HARIJ,0,0,0,,You haven't changed subjects at all.
+Dialogue: 0,0:05:53.77,0:05:57.33,Default,BILLAURA,0,0,0,,Oh? I had meant it to be unrelated.
+Dialogue: 0,0:05:57.33,0:05:58.02,Default,HARIJ,0,0,0,,Huh?
+Dialogue: 0,0:05:58.02,0:06:01.26,Default,BILLAURA,0,0,0,,Was it not you who steered \Nthe conversation back?
+Dialogue: 0,0:06:07.15,0:06:10.02,Default,BILLAURA,0,0,0,,It seems she really \Nwon't leave your mind.
+Dialogue: 0,0:06:10.02,0:06:14.99,Default,BILLAURA,0,0,0,,Perhaps you have an ailment that even \Nthe witch's secret remedy cannot cure.
+Dialogue: 0,0:06:14.99,0:06:16.70,Default,HARIJ,0,0,0,,Princess Billaura.
+Dialogue: 0,0:06:16.70,0:06:17.93,Default,BILLAURA,0,0,0,,My apologies.
+Dialogue: 0,0:06:17.93,0:06:20.55,Default,BILLAURA,0,0,0,,I said I have no regrets,\N but there is just one thing…
+Dialogue: 0,0:06:20.55,0:06:21.34,Default,HARIJ,0,0,0,,Yes?
+Dialogue: 0,0:06:21.61,0:06:27.10,Default,BILLAURA,0,0,0,,That I cannot attend your wedding \Nthat you may someday have is…
+Dialogue: 0,0:06:27.51,0:06:28.88,Default,BILLAURA,0,0,0,,Truly…
+Dialogue: 0,0:06:30.15,0:06:32.05,Default,BILLAURA,0,0,0,,Truly unfortunate.
+Dialogue: 0,0:06:36.47,0:06:40.05,Default,BILLAURA,0,0,0,,Please live your life without regrets,
+Dialogue: 0,0:06:40.52,0:06:41.68,Default,BILLAURA,0,0,0,,Harij.
+Dialogue: 0,0:06:53.15,0:06:59.37,Default,HARIJ,0,0,0,,Even in Nefrit, may Princess \NLaura find eternal happiness.
+Dialogue: 0,0:07:01.34,0:07:02.63,Default,BILLAURA,0,0,0,,Thank you.
+Dialogue: 0,0:07:03.54,0:07:08.21,Default,BILLAURA,0,0,0,,I simply pray for both your \Nhappiness and that of the one
+Dialogue: 0,0:07:08.79,0:07:10.93,Default,BILLAURA,0,0,0,,who is closely by your side.
+Dialogue: 0,0:07:26.89,0:07:28.65,Default,ROSE,0,0,0,,Is he here again?
+Dialogue: 0,0:07:29.15,0:07:30.35,Flashback,ROSE-FLASHBACK,0,0,0,,Furthermore!
+Dialogue: 0,0:07:30.35,0:07:36.61,Flashback,ROSE-FLASHBACK,0,0,0,,Why did you have to show yourself after \Nall that I suffered to try and hide you?!
+Dialogue: 0,0:07:36.89,0:07:40.08,Flashback,ROSE-FLASHBACK,0,0,0,,And for you to reveal your true \Nidentity like that, and…
+Dialogue: 0,0:07:40.08,0:07:45.04,Flashback,ROSE-FLASHBACK,0,0,0,,c-claiming that you, my dear client,\Nand I are in a romantic relationship…
+Dialogue: 0,0:07:45.32,0:07:48.25,Flashback,HARIJ-FLASHBACK,0,0,0,,How unusual to see you \Nflustered like this.
+Dialogue: 0,0:07:48.82,0:07:50.59,Flashback,HARIJ-FLASHBACK,0,0,0,,Let me see your face.
+Dialogue: 0,0:07:51.94,0:07:54.21,Flashback,ROSE-FLASHBACK,0,0,0,,Don't you dare mess with me like that!
+Dialogue: 0,0:07:57.57,0:08:00.16,Italics,ROSE-Internal,0,0,0,,That damned tactless dung beetle…
+Dialogue: 0,0:08:00.16,0:08:02.82,Italics,ROSE-Internal,0,0,0,,I am absolutely not letting \Nhim into this house today.
+Dialogue: 0,0:08:02.82,0:08:04.64,Italics,ROSE-Internal,0,0,0,,I won't speak to him, \Nnor show him my face!
+Dialogue: 0,0:08:15.81,0:08:18.35,Default,ROSE,0,0,0,,The shop is currently on break!
+Dialogue: 0,0:08:20.69,0:08:21.74,Default,ROSE,0,0,0,,Huh?
+Dialogue: 0,0:08:23.76,0:08:27.95,Default,SAFINA,0,0,0,,It is a pleasure to meet \Nyou. My name is Safina.
+Dialogue: 0,0:08:27.95,0:08:29.78,Default,ROSE,0,0,0,,Oh, hello.
+Dialogue: 0,0:08:30.42,0:08:35.67,Default,SAFINA,0,0,0,,I am a servant to my lord, Harij Azm.
+Dialogue: 0,0:08:36.33,0:08:37.40,Default,ROSE,0,0,0,,Uh-huh.
+Dialogue: 0,0:08:37.40,0:08:41.39,Default,SAFINA,0,0,0,,I have been tasked to deliver the \Npayment for the remedy from my lord.
+Dialogue: 0,0:08:41.39,0:08:44.68,Default,ROSE,0,0,0,,I have already informed him that \Nsuch payment is not necessary.
+Dialogue: 0,0:08:47.77,0:08:51.57,Default,SAFINA,0,0,0,,And here are the ingredients \Nfor today as well.
+Dialogue: 0,0:08:51.57,0:08:53.03,Default,ROSE,0,0,0,,Ingredients?
+Dialogue: 0,0:08:56.65,0:09:00.87,Default,SAFINA,0,0,0,,If you do not accept it, \NI will lose my job.
+Dialogue: 0,0:09:00.87,0:09:02.82,Italics,ROSE-Internal,0,0,0,,He can't be serious…
+Dialogue: 0,0:09:06.42,0:09:07.79,Default,ROSE,0,0,0,,Then…
+Dialogue: 0,0:09:11.50,0:09:14.04,Default,ROSE,0,0,0,,Please tell him I shall \Naccept it this one time.
+Dialogue: 0,0:09:17.76,0:09:21.43,White,SIGN,0,0,0,,{\fad(700,1)}Two days later
+Dialogue: 0,0:09:22.88,0:09:23.61,Default,ROSE,0,0,0,,Huh?
+Dialogue: 0,0:09:24.86,0:09:27.12,Default,SAFINA,0,0,0,,Please pardon me.
+Dialogue: 0,0:09:27.12,0:09:31.31,Default,SAFINA,0,0,0,,These are my lord's "ingredients \N chosen on a whim" for today.
+Dialogue: 0,0:09:34.07,0:09:37.74,White,SIGN,0,0,0,,{\fad(700,1)\pos(420,264)}Two more days later
+Dialogue: 0,0:09:37.73,0:09:39.53,Default,SAFINA,0,0,0,,If I may be so bold,
+Dialogue: 0,0:09:39.53,0:09:43.83,Default,SAFINA,0,0,0,,I come bearing my lord's "ingredients\N chosen on a whim" again today.
+Dialogue: 0,0:09:45.45,0:09:49.12,White,SIGN,0,0,0,,{\fad(700,1)\pos(386,264)}Two more days after that
+Dialogue: 0,0:09:49.35,0:09:52.54,Default,SAFINA,0,0,0,,I have brought over \Ntoday's ingredients—
+Dialogue: 0,0:09:52.54,0:09:54.79,Default,ROSE,0,0,0,,Please come inside.
+Dialogue: 0,0:10:01.93,0:10:04.69,Default,SAFINA,0,0,0,,We have prepared it at the mansion.
+Dialogue: 0,0:10:04.69,0:10:06.20,Default,SAFINA,0,0,0,,It is truly delicious.
+Dialogue: 0,0:10:06.20,0:10:08.21,Default,ROSE,0,0,0,,I am grateful for that, but…
+Dialogue: 0,0:10:08.21,0:10:12.36,Default,SAFINA,0,0,0,,I have strict orders not to return home \Nuntil Lady Witch has finished her meal.
+Dialogue: 0,0:10:12.56,0:10:14.39,Italics,ROSE-Internal,0,0,0,,I don't understand…
+Dialogue: 0,0:10:14.39,0:10:16.82,Italics,ROSE-Internal,0,0,0,,Is this really something you'd \Nask someone else to do?
+Dialogue: 0,0:10:18.78,0:10:22.66,Default,SAFINA,0,0,0,,I'm certain my lord would \Nhave liked to come himself.
+Dialogue: 0,0:10:22.66,0:10:25.48,Default,SAFINA,0,0,0,,However, he's currently so busy\N that he barely has time to rest.
+Dialogue: 0,0:10:25.48,0:10:26.76,Default,ROSE,0,0,0,,Is it work?
+Dialogue: 0,0:10:26.76,0:10:30.75,Default,SAFINA,0,0,0,,Yes. It seems the Princess's wedding \Nprocession has been moved up.
+Dialogue: 0,0:10:30.75,0:10:34.08,Italics,ROSE-Internal,0,0,0,,That's why he came at such \Na weird time the other day.
+Dialogue: 0,0:10:35.70,0:10:42.19,Italics,ROSE-Internal,0,0,0,,Still, I'd imagine it'd be unbearable\N having to deliver meals for one's lord.
+Dialogue: 0,0:10:43.25,0:10:44.28,Default,ROSE,0,0,0,,Please, if you'd like.
+Dialogue: 0,0:10:44.65,0:10:48.59,Default,ROSE,0,0,0,,Also, do you require a remedy \Nto curse your lord or anything?
+Dialogue: 0,0:10:48.59,0:10:50.94,Default,SAFINA,0,0,0,,I'll only accept the \Nkind gesture for both.
+Dialogue: 0,0:11:02.94,0:11:07.65,Default,ROSE,0,0,0,,Well, if you don't at least accept this, \Nthen I shall not eat anything either.
+Dialogue: 0,0:11:07.65,0:11:09.38,Default,SAFINA,0,0,0,,And that is?
+Dialogue: 0,0:11:09.38,0:11:12.33,Default,ROSE,0,0,0,,It is a remedy that warms \None up when rubbed.
+Dialogue: 0,0:11:12.33,0:11:15.71,Default,ROSE,0,0,0,,As my apology for making you walk \Nall this way to such a remote forest.
+Dialogue: 0,0:11:16.10,0:11:18.90,Default,SAFINA,0,0,0,,I shall gratefully accept it.
+Dialogue: 0,0:11:19.30,0:11:23.20,Default,ROSE,0,0,0,,After it's completely cooled off, it can\N be used to remove odors from clothes.
+Dialogue: 0,0:11:23.20,0:11:25.51,Default,SAFINA,0,0,0,,Well, that's quite convenient.
+Dialogue: 0,0:11:26.42,0:11:27.72,Default,ROSE,0,0,0,,My apologies as always.
+Dialogue: 0,0:11:27.72,0:11:29.74,Default,SAFINA,0,0,0,,Nonsense.
+Dialogue: 0,0:11:29.74,0:11:33.65,Default,ROSE,0,0,0,,I've already received payment for the \Nremedy, so why is that man
+Dialogue: 0,0:11:33.65,0:11:36.53,Default,ROSE,0,0,0,,always making you do\Ntroublesome things, Mr. Safina?
+Dialogue: 0,0:11:36.94,0:11:39.35,Default,SAFINA,0,0,0,,I am not troubled at all.
+Dialogue: 0,0:11:39.35,0:11:41.16,Default,SAFINA,0,0,0,,On the contrary, I'm delighted.
+Dialogue: 0,0:11:41.16,0:11:42.51,Default,ROSE,0,0,0,,Delighted?
+Dialogue: 0,0:11:43.16,0:11:45.96,Default,SAFINA,0,0,0,,I have been serving him for \Na very long time.
+Dialogue: 0,0:11:45.96,0:11:51.00,Default,SAFINA,0,0,0,,But this is the first time my lord has \Never made a selfish request of a servant.
+Dialogue: 0,0:11:51.00,0:11:52.96,Default,ROSE,0,0,0,,Is that so?
+Dialogue: 0,0:11:52.96,0:11:59.96,Default,SAFINA,0,0,0,,Yes. My lord always treats \Nus servants with great care.
+Dialogue: 0,0:12:00.48,0:12:03.74,Default,SAFINA,0,0,0,,He is sometimes easily prone \Nto being misunderstood.
+Dialogue: 0,0:12:03.74,0:12:09.26,Default,SAFINA,0,0,0,,However, his true nature is to be \Nstrict with himself and kind to others.
+Dialogue: 0,0:12:10.41,0:12:15.79,Default,SAFINA,0,0,0,,If you would forgive my lord's selfishness\Nand this old man's joy for a bit longer,
+Dialogue: 0,0:12:15.79,0:12:19.40,Default,SAFINA,0,0,0,,I would truly appreciate it, \NGood Witch of the Lake.
+Dialogue: 0,0:12:21.95,0:12:25.04,Flashback,HARIJ-FLASHBACK,0,0,0,,You best pray that she's a "good" witch.
+Dialogue: 0,0:12:30.88,0:12:34.08,Italics,ROSE-Internal,0,0,0,,The words that Lord Harij \Nhas likely forgotten,
+Dialogue: 0,0:12:34.08,0:12:36.20,Italics,ROSE-Internal,0,0,0,,I still remember to this day.
+Dialogue: 0,0:12:36.20,0:12:39.24,Italics,ROSE-Internal,0,0,0,,I've even made those words\N my own guiding principle in life.
+Dialogue: 0,0:12:39.65,0:12:41.22,Italics,ROSE-Internal,0,0,0,,The "good witch."
+Dialogue: 0,0:12:41.22,0:12:44.46,Italics,ROSE-Internal,0,0,0,,When I am addressed in such a way,\NI find myself unable to refuse anything.
+Dialogue: 0,0:12:47.15,0:12:48.49,Default,ROSE,0,0,0,,Thank you for the meal.
+Dialogue: 0,0:12:48.97,0:12:51.22,Default,SAFINA,0,0,0,,Please, help yourself.
+Dialogue: 0,0:12:53.85,0:12:57.32,Default,SAFINA,0,0,0,,I suppose my role in \Nbringing these meals
+Dialogue: 0,0:12:57.32,0:13:01.64,Default,SAFINA,0,0,0,,will only continue until my lord has \Nfinished and returned from his duties.
+Dialogue: 0,0:13:01.64,0:13:03.07,Default,ROSE,0,0,0,,Is that so?
+Dialogue: 0,0:13:07.68,0:13:10.91,Italics,ROSE-Internal,0,0,0,,"Has finished and returned from \Nhis duties," which means…
+Dialogue: 0,0:13:11.16,0:13:15.63,Italics,ROSE-Internal,0,0,0,,Once he returns, I wonder if Lord Harij \Nwill start bringing food himself again.
+Dialogue: 0,0:13:20.66,0:13:23.17,Italics,ROSE-Internal,0,0,0,,What excessive service.
+Dialogue: 0,0:13:23.17,0:13:27.44,Italics,ROSE-Internal,0,0,0,,I haven't the slightest idea\Nwhat Lord Harij is thinking.
+Dialogue: 0,0:13:29.30,0:13:31.51,Default,SAFINA,0,0,0,,Is it not to your liking?
+Dialogue: 0,0:13:31.51,0:13:34.89,Default,ROSE,0,0,0,,Oh, no, it's fine… Thank you.
+Dialogue: 0,0:13:41.18,0:13:43.21,Default,ROSE,0,0,0,,Oh? What's…
+Dialogue: 0,0:13:43.21,0:13:44.90,Default,SAFINA,0,0,0,,It's coming from the town.
+Dialogue: 0,0:13:44.90,0:13:48.37,Default,ROSE,0,0,0,,It does seem livelier today than usual.
+Dialogue: 0,0:13:48.37,0:13:53.21,Default,SAFINA,0,0,0,,They're holding a festival in celebration \Nof the princess's wedding.
+Dialogue: 0,0:13:53.21,0:13:55.28,Default,ROSE,0,0,0,,I see, a festival…
+Dialogue: 0,0:13:55.28,0:14:00.00,Default,SAFINA,0,0,0,,If you don't have any plans, perhaps \Nyou should try going this evening?
+Dialogue: 0,0:14:00.00,0:14:01.54,Default,ROSE,0,0,0,,Is the evening better?
+Dialogue: 0,0:14:01.54,0:14:05.22,Default,SAFINA,0,0,0,,Indeed. If at all possible, \NI recommend the evening.
+Dialogue: 0,0:14:05.81,0:14:07.25,Default,ROSE,0,0,0,,Hm?
+Dialogue: 0,0:14:05.26,0:14:07.97,Eyecatch_small,SIGN,0,0,0,,{\fad(750,1)\3c&HF2F8FA&\3a&H91&\pos(513,206)}Hello, I Am a {\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h {\c&H2F3094&}and\NMy Crush Wants Me to\NMake a {\c&H7E42E6&}Love Potion
+Dialogue: 0,0:14:07.97,0:14:12.98,Eyecatch_big_bottom,SIGN,0,0,0,,and My {\fs26}Crush{\fs20} Wants Me to Make a {\fs26\c&H7E42E6&}Love Potion
+Dialogue: 0,0:14:07.97,0:14:12.98,Eyecatch_big_top,SIGN,0,0,0,,Hello, I am a {\fs30\c&HFABB4F&}W{\c&HD99F7B&}i{\c&HC88498&}t{\c&HB279B9&}c{\c&H8C65FB&}h
+Dialogue: 0,0:14:28.38,0:14:31.08,Default,ROSE,0,0,0,,There are so many people and stores.
+Dialogue: 0,0:14:31.08,0:14:33.36,Default,ROSE,0,0,0,,The town is livelier than usual.
+Dialogue: 0,0:14:35.28,0:14:36.28,Default,CHILD B,0,0,0,,Watch out!
+Dialogue: 0,0:14:36.62,0:14:38.02,Default,CHILD C,0,0,0,,I'm sorr—
+Dialogue: 0,0:14:42.77,0:14:43.84,Default,ROSE,0,0,0,,Oh.
+Dialogue: 0,0:14:44.20,0:14:45.87,Flashback,CHILD BOSS-FLASHBACK,0,0,0,,Heh, you dumb witch!
+Dialogue: 0,0:14:45.87,0:14:47.87,Flashback,CHILD E-FLASHBACK,0,0,0,,No! Put me down!
+Dialogue: 0,0:14:47.87,0:14:50.34,Flashback,CHILD BOSS-FLASHBACK,0,0,0,,I'm so sorry!
+Dialogue: 0,0:14:52.24,0:14:53.30,Default,CHILD A,0,0,0,,The witch of the—
+Dialogue: 0,0:14:53.30,0:14:54.31,Default,CHILD BOSS,0,0,0,,You idiot!
+Dialogue: 0,0:14:55.77,0:14:57.33,Default,CHILD BOSS,0,0,0,,Let's go, guys!
+Dialogue: 0,0:14:57.33,0:14:58.02,Default,CHILD B,0,0,0,,Yeah.
+Dialogue: 0,0:14:58.02,0:14:59.22,Default,CHILD C,0,0,0,,W-Wait…
+Dialogue: 0,0:15:09.82,0:15:12.07,Italics,ROSE-Internal,0,0,0,,Children are so energetic.
+Dialogue: 0,0:15:12.43,0:15:15.86,Default,FEMALE STORE OWNER,0,0,0,,Miss, being lost in thought\Nlike that is dangerous!
+Dialogue: 0,0:15:16.23,0:15:18.44,Default,FEMALE STORE OWNER,0,0,0,,Please come take a look at my goods.
+Dialogue: 0,0:15:24.07,0:15:25.63,Default,ROSE,0,0,0,,It smells so good.
+Dialogue: 0,0:15:26.39,0:15:30.10,Default,FEMALE STORE OWNER,0,0,0,,Looking around like that makes you\N seem lost. Are you from out of town?
+Dialogue: 0,0:15:30.30,0:15:36.11,Default,ROSE,0,0,0,,No, I live nearby, but… It's my \Nfirst time coming to a festival.
+Dialogue: 0,0:15:36.11,0:15:39.80,Default,FEMALE STORE OWNER,0,0,0,,Oh, dear! Was your family just too busy?
+Dialogue: 0,0:15:39.80,0:15:44.03,Default,ROSE,0,0,0,,Yes, perhaps. My grandmother \Ndisliked crowds.
+Dialogue: 0,0:15:44.03,0:15:47.69,Default,ROSE,0,0,0,,And on my own, it was hard to set my \Nmind and find the right time for it.
+Dialogue: 0,0:15:47.69,0:15:49.53,Default,FEMALE STORE OWNER,0,0,0,,That must have been difficult.
+Dialogue: 0,0:15:49.53,0:15:52.90,Default,FEMALE STORE OWNER,0,0,0,,Well then, a little something on\N the house for your first time here!
+Dialogue: 0,0:15:55.95,0:15:57.46,Default,ROSE,0,0,0,,Oh, I couldn't possibly.
+Dialogue: 0,0:15:57.46,0:16:01.47,Default,FEMALE STORE OWNER,0,0,0,,On a joyous day like this, it'd be \Na sin not to share with others.
+Dialogue: 0,0:16:01.47,0:16:03.59,Default,FEMALE STORE OWNER,0,0,0,,May happiness be with Princess Billaura!
+Dialogue: 0,0:16:04.15,0:16:06.03,Default,ROSE,0,0,0,,Are you truly sure of this?
+Dialogue: 0,0:16:06.03,0:16:06.87,Default,FEMALE STORE OWNER,0,0,0,,Of course!
+Dialogue: 0,0:16:07.12,0:16:08.58,Default,FEMALE STORE OWNER,0,0,0,,Just between the two of us,
+Dialogue: 0,0:16:08.58,0:16:13.06,Default,FEMALE STORE OWNER,0,0,0,,there's a good-looking man who comes by \Nevery day to make a purchase without fail.
+Dialogue: 0,0:16:13.06,0:16:15.07,Default,FEMALE STORE OWNER,0,0,0,,My pockets are full.
+Dialogue: 0,0:16:15.39,0:16:16.34,Default,ROSE,0,0,0,,Right…
+Dialogue: 0,0:16:16.57,0:16:19.87,Default,FEMALE STORE OWNER,0,0,0,,I'm betting it's a gift for a lover.
+Dialogue: 0,0:16:19.87,0:16:22.65,Default,FEMALE STORE OWNER,0,0,0,,He must be head over heels for that one!
+Dialogue: 0,0:16:22.65,0:16:23.56,Default,ROSE,0,0,0,,I see…
+Dialogue: 0,0:16:23.75,0:16:27.51,Default,FEMALE STORE OWNER,0,0,0,,The two of them might even \Nbe out on a date today!
+Dialogue: 0,0:16:27.86,0:16:29.15,Default,ROSE,0,0,0,,Uh-huh.
+Dialogue: 0,0:16:29.52,0:16:32.47,Default,FEMALE STORE OWNER,0,0,0,,Oops, not into gossip much?
+Dialogue: 0,0:16:32.47,0:16:35.06,Default,ROSE,0,0,0,,It's just something that's \Nirrelevant to me.
+Dialogue: 0,0:16:35.06,0:16:36.99,Default,ROSE,0,0,0,,But thank you.
+Dialogue: 0,0:16:40.99,0:16:42.98,Italics,ROSE-Internal,0,0,0,,I ended up accepting it.
+Dialogue: 0,0:16:43.70,0:16:46.66,Default,STORE OWNER A,0,0,0,,You two over there! How about \Nsome freshly baked bread?
+Dialogue: 0,0:16:46.66,0:16:49.63,Default,STORE OWNER B,0,0,0,,We've got vegetables, too! \NWhy not add some to tonight's dinner?
+Dialogue: 0,0:16:49.63,0:16:52.83,Default,STORE OWNER C,0,0,0,,Take a look at these accessories! \NPerfect for your girlfriend!
+Dialogue: 0,0:16:52.83,0:16:55.35,Default,ROSE,0,0,0,,Everyone looks so happy.
+Dialogue: 0,0:16:55.35,0:16:57.80,Default,MALE STORE OWNER,0,0,0,,Madam! You, right there!
+Dialogue: 0,0:16:57.80,0:17:00.18,Default,MALE STORE OWNER,0,0,0,,Hey, Madam! Madam!
+Dialogue: 0,0:17:00.18,0:17:03.22,Default,MALE STORE OWNER,0,0,0,,Yes, you! The madam with the basket!
+Dialogue: 0,0:17:03.22,0:17:05.95,Default,MALE STORE OWNER,0,0,0,,Why don't you buy some of \Nthese apples, too, Madam?
+Dialogue: 0,0:17:06.26,0:17:06.93,Default,ROSE,0,0,0,,Mad—
+Dialogue: 0,0:17:08.56,0:17:16.40,sfx,SIGN,0,0,0,,{\pos(576,123)}Has reached\Nthat certain age
+Dialogue: 0,0:17:08.31,0:17:16.40,sfx,SIGN,0,0,0,,{\pos(272,9)}Tired face
+Dialogue: 0,0:17:08.65,0:17:16.40,sfx,SIGN,0,0,0,,{\pos(141,62)}Outdated\Ndress
+Dialogue: 0,0:17:08.19,0:17:11.92,Italics,ROSE-Internal,0,0,0,,An out-dated dress, and a woman \Nwho looks of that certain age.
+Dialogue: 0,0:17:11.92,0:17:16.41,Italics,ROSE-Internal,0,0,0,,I've heard it's not unusual for women my \Nage to even have children by now, but…
+Dialogue: 0,0:17:16.41,0:17:19.43,Default,ROSE,0,0,0,,Unless you make it dirt cheap, \NI'm not going to buy it.
+Dialogue: 0,0:17:19.93,0:17:23.42,Default,MALE STORE OWNER,0,0,0,,Oh, all right. Did I say something \Nthat might have upset you?
+Dialogue: 0,0:17:23.67,0:17:25.51,Default,MALE STORE OWNER,0,0,0,,Our apples are delicious.
+Dialogue: 0,0:17:25.51,0:17:27.63,Default,MALE STORE OWNER,0,0,0,,How about this much for five apples?
+Dialogue: 0,0:17:29.63,0:17:31.38,Default,MALE STORE OWNER,0,0,0,,H-Huh?
+Dialogue: 0,0:17:33.40,0:17:36.35,Default,MALE STORE OWNER,0,0,0,,Now, that's going a bit \Ntoo far, don't ya think?
+Dialogue: 0,0:17:36.86,0:17:39.21,Default,ROSE,0,0,0,,May happiness be with Princess Billaura.
+Dialogue: 0,0:17:42.02,0:17:43.56,Default,MALE STORE OWNER,0,0,0,,You're right…
+Dialogue: 0,0:17:43.56,0:17:45.39,Default,MALE STORE OWNER,0,0,0,,Today {\i1}is{\i0} a joyous festival day, after all!
+Dialogue: 0,0:17:45.39,0:17:46.72,Default,MALE STORE OWNER,0,0,0,,Darn it! Take it all!
+Dialogue: 0,0:17:57.44,0:17:59.44,Default,MALE STORE OWNER,0,0,0,,Oh, it's a wanted poster.
+Dialogue: 0,0:17:59.44,0:18:01.89,Default,MALE STORE OWNER,0,0,0,,The guards have been on edge lately.
+Dialogue: 0,0:18:01.89,0:18:04.67,Default,MALE STORE OWNER,0,0,0,,Madam, have you ever \Nseen anyone like him?
+Dialogue: 0,0:18:04.67,0:18:08.87,Italics,ROSE-Internal,0,0,0,,A young man, who's tall with gray hair…
+Dialogue: 0,0:18:08.87,0:18:10.61,Italics,ROSE-Internal,0,0,0,,I have seen someone like that.
+Dialogue: 0,0:18:10.61,0:18:13.88,Italics,ROSE-Internal,0,0,0,,But it's not the man \Nwho's shown there.
+Dialogue: 0,0:18:12.98,0:18:16.12,Default_Top,MALE STORE OWNER,0,0,0,,Hey, Madam? Madam, hey!
+Dialogue: 0,0:18:16.60,0:18:18.37,Default,MALE STORE OWNER,0,0,0,,What's wrong, Madam?
+Dialogue: 0,0:18:18.80,0:18:20.26,Default,ROSE,0,0,0,,I'll have you know…
+Dialogue: 0,0:18:21.71,0:18:23.18,Default,ROSE,0,0,0,,I am {\i1}not{\i0} married!
+Dialogue: 0,0:18:35.23,0:18:37.14,Default,ROSE,0,0,0,,I'm exhausted.
+Dialogue: 0,0:18:38.12,0:18:41.67,Italics,ROSE-Internal,0,0,0,,For a shut-in, even a little\N walking is brutal.
+Dialogue: 0,0:18:41.67,0:18:43.38,Italics,ROSE-Internal,0,0,0,,I'll head home soon.
+Dialogue: 0,0:18:52.38,0:18:54.54,Italics,ROSE-Internal,0,0,0,,I wonder what's about to start.
+Dialogue: 0,0:19:01.45,0:19:03.13,Default,CITIZEN A,0,0,0,,It's Princess Billaura!
+Dialogue: 0,0:19:03.13,0:19:04.66,Default,CITIZEN B,0,0,0,,Hooray, hooray!
+Dialogue: 0,0:19:04.66,0:19:06.48,Default,CITIZEN B,0,0,0,,Hooray for the kingdom!
+Dialogue: 0,0:19:06.79,0:19:09.06,Default,CITIZEN C,0,0,0,,May happiness be with Princess Billaura!
+Dialogue: 0,0:19:09.06,0:19:11.44,Default,CITIZEN D,0,0,0,,May happiness be upon \Nthe Kingdom of Marjan!
+Dialogue: 0,0:19:33.62,0:19:36.34,Default,CITIZEN A,0,0,0,,Oh, how beautiful she is.
+Dialogue: 0,0:19:36.34,0:19:38.60,Default,CITIZEN B,0,0,0,,She's too good for Nefrit!
+Dialogue: 0,0:19:45.51,0:19:48.60,Default,TIEN,0,0,0,,Wow, that's the Kingdom \Nof Marjan for you,
+Dialogue: 0,0:19:48.60,0:19:50.23,Default,TIEN,0,0,0,,What a massive line.
+Dialogue: 0,0:19:50.23,0:19:52.19,Default,YAŠM,0,0,0,,Laura!
+Dialogue: 0,0:19:52.90,0:19:55.43,Default_Top,YAŠM,0,0,0,,Laura!
+Dialogue: 0,0:19:54.14,0:19:58.04,Italics,TIEN-Internal,0,0,0,,I don't know who that is, but he's \Ncertainly passionately seeing her off.
+Dialogue: 0,0:20:02.06,0:20:06.08,Italics,TIEN-Internal,0,0,0,,If Rose were to get married, \NI would probably cry, too.
+Dialogue: 0,0:20:06.76,0:20:09.62,Italics,TIEN-Internal,0,0,0,,So, this must be what being \Na father feels like.
+Dialogue: 0,0:20:11.16,0:20:12.57,Default,YAŠM,0,0,0,,Laura…
+Dialogue: 0,0:20:14.14,0:20:17.73,Italics,ROSE-Internal,0,0,0,,Princess Billaura looks \Nso beautiful, but…
+Dialogue: 0,0:20:19.07,0:20:21.89,Italics,ROSE-Internal,0,0,0,,I can't see her well from here.
+Dialogue: 0,0:20:56.54,0:21:00.50,Default,ROSE,0,0,0,,So, {\i1}this{\i0} is what he meant \Nby "go in the evening…"
+Dialogue: 0,0:21:14.29,0:21:15.53,Default,BILLAURA,0,0,0,,Please stop the carriage.
+Dialogue: 0,0:21:19.11,0:21:20.04,Default,CARRIAGE DRIVER,0,0,0,,Yes, ma'am.
+Dialogue: 0,0:21:49.88,0:21:52.58,Default,BILLAURA,0,0,0,,My apologies. Let us depart.
+Dialogue: 0,0:22:10.91,0:22:17.46,Credits,SIGN,0,0,0,,{\fad(500,500)}Translation - Yukari Murase-Louden
+Dialogue: 0,0:22:18.50,0:22:23.47,Credits,SIGN,0,0,0,,{\fad(500,500)}Timing - Edgar Cruz
+Dialogue: 0,0:22:24.59,0:22:32.02,Credits2,SIGN,0,0,0,,{\fad(500,500)}Editing - Tara Campbell
+Dialogue: 0,0:22:32.52,0:22:38.02,Credits2,SIGN,0,0,0,,{\fad(500,500)}QC - Elisabeth Crist
+Dialogue: 0,0:22:38.52,0:22:43.03,Credits2,SIGN,0,0,0,,{\fad(500,500)}FQC - Michelle Tymon
+
