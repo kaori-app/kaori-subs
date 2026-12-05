@@ -1,0 +1,1210 @@
+[Script Info]
+Title: English (US)
+Original Script: aniplex  [http://www.crunchyroll.com/user/aniplex]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0020,0
+Style: Title,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0030,0100,0030,0
+Style: Next Title,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0020,0040,0120,0
+Style: RightSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0400,0120,0040,0
+Style: LeftSign,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0120,0400,0040,0
+Style: EpNum,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0050,0400,0250,0
+Style: LowerLeft,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0020,0400,0020,0
+Style: LowerLeft2,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,1,0030,0200,0080,0
+Style: LowerRight,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0200,0060,0100,0
+Style: MidLow,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0060,0
+Style: LeftSignM,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0050,0400,0110,0
+Style: LeftSignM2,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0130,0300,0110,0
+Style: RightSignRe,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0250,0130,0060,0
+Style: RightSignM2,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0300,0130,0110,0
+Style: LeftSignM4,Arial,22,&H00FFFFFF,&H00FF0000,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0200,0360,0070,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:04.04,0:00:07.04,Default,NTP,0000,0000,0000,,{\i1}Sun-chan.\NIt must've been so frustrating to you.{\i0}
+Dialogue: 0,0:00:07.17,0:00:09.46,Default,NTP,0000,0000,0000,,{\i1}You were so close to Koushien.{\i0}
+Dialogue: 0,0:00:14.80,0:00:15.88,Default,NTP,0000,0000,0000,,Hey.
+Dialogue: 0,0:00:16.38,0:00:17.59,Default,NTP,0000,0000,0000,,What?
+Dialogue: 0,0:00:19.80,0:00:22.68,Default,NTP,0000,0000,0000,,{\i1}She's the beautiful girl from the bleachers!{\i0}
+Dialogue: 0,0:00:22.68,0:00:25.02,Default,NTP,0000,0000,0000,,Oh, that's an interesting expression.
+Dialogue: 0,0:00:28.06,0:00:28.94,Default,NTP,0000,0000,0000,,Ahem.
+Dialogue: 0,0:00:28.94,0:00:31.11,Default,NTP,0000,0000,0000,,I-Is there something I can help you with?
+Dialogue: 0,0:00:31.11,0:00:33.74,Default,NTP,0000,0000,0000,,I spoke to you because I'm interested in you.
+Dialogue: 0,0:00:34.36,0:00:36.45,Default,NTP,0000,0000,0000,,A-Am I being a nuisance?
+Dialogue: 0,0:00:36.61,0:00:39.41,Default,NTP,0000,0000,0000,,No, no, not at all!
+Dialogue: 0,0:00:39.99,0:00:41.16,Default,NTP,0000,0000,0000,,That's good.
+Dialogue: 0,0:00:41.16,0:00:43.04,Default,NTP,0000,0000,0000,,{\i1}She's cute!{\i0}
+Dialogue: 0,0:00:43.04,0:00:44.91,Default,NTP,0000,0000,0000,,Can I make a proposal?
+Dialogue: 0,0:00:45.12,0:00:47.12,Default,NTP,0000,0000,0000,,By all means! What is it?
+Dialogue: 0,0:00:47.12,0:00:50.88,Default,NTP,0000,0000,0000,,It's still hot out here,\Nso could we move to a cooler place?
+Dialogue: 0,0:00:51.09,0:00:54.80,Default,NTP,0000,0000,0000,,Maybe a coffee shop?\NI'd like to talk to you more.
+Dialogue: 0,0:00:55.01,0:00:55.80,Default,NTP,0000,0000,0000,,No?
+Dialogue: 0,0:00:55.80,0:00:57.68,Default,NTP,0000,0000,0000,,Sorry, I can't.
+Dialogue: 0,0:00:57.97,0:00:59.05,Default,NTP,0000,0000,0000,,Why is that?
+Dialogue: 0,0:00:59.05,0:01:01.47,Default,NTP,0000,0000,0000,,I'm waiting here for someone.
+Dialogue: 0,0:01:01.72,0:01:03.14,Default,NTP,0000,0000,0000,,My best friend.
+Dialogue: 0,0:01:03.47,0:01:05.14,Default,NTP,0000,0000,0000,,You already have plans?
+Dialogue: 0,0:01:05.14,0:01:07.48,Default,NTP,0000,0000,0000,,Nope. I'm waiting here on my own volition.
+Dialogue: 0,0:01:07.85,0:01:10.36,Default,NTP,0000,0000,0000,,The guy I'm waiting for...
+Dialogue: 0,0:01:10.36,0:01:12.11,Default,NTP,0000,0000,0000,,{\an4}NISHIKIZUTA\NTOSHOBU
+Dialogue: 0,0:01:10.94,0:01:14.78,Default,NTP,0000,0000,0000,,When he feels down,\Nhe takes the whole burden on himself.
+Dialogue: 0,0:01:15.11,0:01:16.32,Default,NTP,0000,0000,0000,,That's why...
+Dialogue: 0,0:01:17.45,0:01:18.78,Default,NTP,0000,0000,0000,,I don't want him to be alone.
+Dialogue: 0,0:01:20.95,0:01:21.91,Default,NTP,0000,0000,0000,,I see.
+Dialogue: 0,0:01:21.95,0:01:25.20,Default,NTP,0000,0000,0000,,So why don't we continue this another day?
+Dialogue: 0,0:01:25.20,0:01:27.12,Default,NTP,0000,0000,0000,,Yes, why don't we?
+Dialogue: 0,0:01:28.08,0:01:31.17,Default,NTP,0000,0000,0000,,I'd like to make fun memories with you then.
+Dialogue: 0,0:01:31.96,0:01:36.84,Default,NTP,0000,0000,0000,,I don't have any friends at school,\Nso I'm lonely.
+Dialogue: 0,0:01:37.13,0:01:39.26,Default,NTP,0000,0000,0000,,Then I'll make them for you.
+Dialogue: 0,0:01:39.88,0:01:43.26,Default,NTP,0000,0000,0000,,Awesome friends. No, best friends!
+Dialogue: 0,0:01:45.22,0:01:47.48,Default,NTP,0000,0000,0000,,You don't know how thrilled I am.
+Dialogue: 0,0:01:48.14,0:01:49.10,Default,NTP,0000,0000,0000,,That's a promise.
+Dialogue: 0,0:01:49.19,0:01:50.35,Default,NTP,0000,0000,0000,,Leave it to me!
+Dialogue: 0,0:01:50.35,0:01:51.98,Default,NTP,0000,0000,0000,,Then I'll be on my way.
+Dialogue: 0,0:01:52.94,0:01:55.32,Default,NTP,0000,0000,0000,,H-Hey! Can I get your name and contact info?
+Dialogue: 0,0:01:55.32,0:01:57.82,Default,NTP,0000,0000,0000,,Don't worry. We'll meet again.
+Dialogue: 0,0:01:58.44,0:01:59.90,Default,NTP,0000,0000,0000,,Seriously?
+Dialogue: 0,0:02:00.36,0:02:02.49,Default,NTP,0000,0000,0000,,Oh, well. Can't do anything about it now.
+Dialogue: 0,0:02:04.95,0:02:08.20,Default,NTP,0000,0000,0000,,I hope Sun-chan comes out soon.
+Dialogue: 0,0:03:41.80,0:03:45.51,Default,NTP,0000,0000,0000,,{\i1}That's right.\NI'm not the main character of this story.{\i0}
+Dialogue: 0,0:03:46.39,0:03:48.60,Default,NTP,0000,0000,0000,,{\i1}I'm fully aware of that.{\i0}
+Dialogue: 0,0:03:50.01,0:03:52.89,Default,NTP,0000,0000,0000,,{\i1}But just for a little bit.{\i0}
+Dialogue: 0,0:03:53.81,0:03:55.77,Default,NTP,0000,0000,0000,,{\i1}It's just for a little bit.{\i0}
+Dialogue: 0,0:03:56.69,0:03:59.19,Default,NTP,0000,0000,0000,,{\i1}Would you listen to my story?{\i0}
+Dialogue: 0,0:04:09.83,0:04:10.74,Default,NTP,0000,0000,0000,,All right!
+Dialogue: 0,0:04:12.12,0:04:13.25,Default,NTP,0000,0000,0000,,Nice ball!
+Dialogue: 0,0:04:16.00,0:04:17.04,Default,NTP,0000,0000,0000,,Yes!
+Dialogue: 0,0:04:17.04,0:04:19.63,Default,NTP,0000,0000,0000,,That's the way, Oga!
+Dialogue: 0,0:04:19.63,0:04:22.09,Default,NTP,0000,0000,0000,,Pitch just like that for our next game!
+Dialogue: 0,0:04:22.09,0:04:24.59,Default,NTP,0000,0000,0000,,Y-Yes, sir! Th-Thank you!
+Dialogue: 0,0:04:25.63,0:04:27.76,Default,NTP,0000,0000,0000,,{\i1}Back in elementary school,{\i0}
+Dialogue: 0,0:04:26.84,0:04:28.76,Default,NTP,0000,0000,0000,,{\an8}Have more confidence in yourself!
+Dialogue: 0,0:04:27.76,0:04:33.68,Default,NTP,0000,0000,0000,,{\i1}because of my reserved personality, it was\Nhard making friends with my fellow teammates.{\i0}
+Dialogue: 0,0:04:33.98,0:04:35.98,Default,NTP,0000,0000,0000,,You're amazing, Oga!
+Dialogue: 0,0:04:35.98,0:04:38.94,Default,NTP,0000,0000,0000,,As expected from our team's ace,\Nnumber four, right?
+Dialogue: 0,0:04:39.40,0:04:40.65,Default,NTP,0000,0000,0000,,Y-Yeah.
+Dialogue: 0,0:04:42.65,0:04:47.28,Default,NTP,0000,0000,0000,,{\i1}Only the catcher, Shiba, would really talk to me.{\i0}
+Dialogue: 0,0:04:47.28,0:04:48.36,Default,NTP,0000,0000,0000,,Thanks.
+Dialogue: 0,0:04:49.82,0:04:54.37,Default,NTP,0000,0000,0000,,{\i1}So Shiba was someone\Nwho was precious to me.{\i0}
+Dialogue: 0,0:04:54.91,0:04:56.62,Default,NTP,0000,0000,0000,,So tired...
+Dialogue: 0,0:04:57.50,0:04:59.63,Default,NTP,0000,0000,0000,,Huh? What's that?
+Dialogue: 0,0:05:00.25,0:05:01.46,Default,NTP,0000,0000,0000,,Oh, this?
+Dialogue: 0,0:05:01.92,0:05:03.71,Default,NTP,0000,0000,0000,,A Nomo keychain.
+Dialogue: 0,0:05:03.88,0:05:05.67,Default,NTP,0000,0000,0000,,It's my treasure.
+Dialogue: 0,0:05:06.88,0:05:07.80,Default,NTP,0000,0000,0000,,Nomo, huh?
+Dialogue: 0,0:05:08.55,0:05:10.35,Default,NTP,0000,0000,0000,,That's cool.
+Dialogue: 0,0:05:11.30,0:05:12.43,Default,NTP,0000,0000,0000,,Thanks.
+Dialogue: 0,0:05:12.68,0:05:15.35,Default,NTP,0000,0000,0000,,Go straight home, without stopping anywhere!
+Dialogue: 0,0:05:15.35,0:05:17.64,Default,NTP,0000,0000,0000,,Yes, sir! Goodbye!
+Dialogue: 0,0:05:17.85,0:05:19.85,Default,NTP,0000,0000,0000,,- I'm starving.\N- I'm so tired!
+Dialogue: 0,0:05:19.85,0:05:21.90,Default,NTP,0000,0000,0000,,I want to get something to eat!
+Dialogue: 0,0:05:23.48,0:05:26.57,Default,NTP,0000,0000,0000,,It's gone! It was right here just before!
+Dialogue: 0,0:05:26.57,0:05:28.07,Default,NTP,0000,0000,0000,,What's wrong, Oga?
+Dialogue: 0,0:05:28.07,0:05:29.86,Default,NTP,0000,0000,0000,,My keychain is gone!
+Dialogue: 0,0:05:30.62,0:05:31.95,Default,NTP,0000,0000,0000,,That's terrible!
+Dialogue: 0,0:05:31.95,0:05:34.37,Default,NTP,0000,0000,0000,,- What should I do?\N- We just have to look for it!
+Dialogue: 0,0:05:34.37,0:05:36.79,Default,NTP,0000,0000,0000,,Okay, I'll check the field!
+Dialogue: 0,0:05:36.79,0:05:37.87,Default,NTP,0000,0000,0000,,Shiba!
+Dialogue: 0,0:05:38.96,0:05:40.33,Default,NTP,0000,0000,0000,,Thank you.
+Dialogue: 0,0:05:40.33,0:05:42.50,Default,NTP,0000,0000,0000,,It's nothing. After all, we're friends.
+Dialogue: 0,0:05:43.25,0:05:44.75,Default,NTP,0000,0000,0000,,Shiba...
+Dialogue: 0,0:05:45.71,0:05:49.84,Default,NTP,0000,0000,0000,,There's no way\NI would've dropped it around here, right?
+Dialogue: 0,0:05:50.05,0:05:51.89,Default,NTP,0000,0000,0000,,You're a riot, Shiba.
+Dialogue: 0,0:05:51.89,0:05:53.68,Default,NTP,0000,0000,0000,,You can count on me!
+Dialogue: 0,0:05:54.68,0:05:58.27,Default,NTP,0000,0000,0000,,He'll never find that keychain now.
+Dialogue: 0,0:05:59.06,0:06:00.44,Default,NTP,0000,0000,0000,,Right?
+Dialogue: 0,0:06:00.81,0:06:04.90,Default,NTP,0000,0000,0000,,Oga trusts me, after all. It was child's play.
+Dialogue: 0,0:06:05.61,0:06:06.48,Default,NTP,0000,0000,0000,,Shiba...
+Dialogue: 0,0:06:06.48,0:06:09.40,Default,NTP,0000,0000,0000,,It's no fair that the coach\Nalways singles him out.
+Dialogue: 0,0:06:09.40,0:06:12.12,Default,NTP,0000,0000,0000,,I wish that jerk would just quit the team.
+Dialogue: 0,0:06:12.12,0:06:13.58,Default,NTP,0000,0000,0000,,I know.
+Dialogue: 0,0:06:14.74,0:06:17.83,Default,NTP,0000,0000,0000,,If Oga weren't around, I'd be...
+Dialogue: 0,0:06:18.54,0:06:21.42,Default,NTP,0000,0000,0000,,They hate me.
+Dialogue: 0,0:06:21.83,0:06:23.13,Default,NTP,0000,0000,0000,,What should I do?
+Dialogue: 0,0:06:23.42,0:06:25.04,Default,NTP,0000,0000,0000,,{\i1}Pathetic, right?{\i0}
+Dialogue: 0,0:06:25.84,0:06:28.63,Default,NTP,0000,0000,0000,,{\i1}I believed in Shiba, but he betrayed me.{\i0}
+Dialogue: 0,0:06:28.63,0:06:30.84,Default,NTP,0000,0000,0000,,{\i1}And yet, instead of being angry, I was scared.{\i0}
+Dialogue: 0,0:06:31.43,0:06:35.26,Default,NTP,0000,0000,0000,,{\i1}I was scared of being hated.{\i0}
+Dialogue: 0,0:06:36.06,0:06:38.77,Default,NTP,0000,0000,0000,,{\i1}I was scared of being rejected.{\i0}
+Dialogue: 0,0:06:39.93,0:06:41.31,Default,NTP,0000,0000,0000,,{\i1}That's why I...{\i0}
+Dialogue: 0,0:06:42.35,0:06:46.94,Default,NTP,0000,0000,0000,,Hey, everybody!\NFrom today, start calling me Sun-chan!
+Dialogue: 0,0:06:47.48,0:06:51.45,Default,NTP,0000,0000,0000,,All right! Let's work hard together today!
+Dialogue: 0,0:06:52.11,0:06:55.99,Default,NTP,0000,0000,0000,,{\i1}I hid my true self and became "Sun-chan."{\i0}
+Dialogue: 0,0:06:56.37,0:07:00.58,Default,NTP,0000,0000,0000,,{\i1}Whatever the circumstances,\NI'd smile and try to shine light on everyone.{\i0}
+Dialogue: 0,0:07:15.80,0:07:18.93,Default,NTP,0000,0000,0000,,{\an8}JULY
+Dialogue: 0,0:07:16.60,0:07:18.93,Default,NTP,0000,0000,0000,,{\i1}It's finally here.{\i0}
+Dialogue: 0,0:07:18.93,0:07:22.35,Default,NTP,0000,0000,0000,,{\an8}REGIONAL TOURNAMENT FINAL!!
+Dialogue: 0,0:07:19.89,0:07:21.89,Default,NTP,0000,0000,0000,,{\i1}The day of reckoning.{\i0}
+Dialogue: 0,0:07:24.02,0:07:25.31,Default,NTP,0000,0000,0000,,For now...
+Dialogue: 0,0:07:26.44,0:07:28.53,Default,NTP,0000,0000,0000,,Previously, with Amatsuyu Kisaragi...
+Dialogue: 0,0:07:29.11,0:07:33.61,Default,NTP,0000,0000,0000,,{\i1}Hose is Pansy's mortal enemy and a naturally dense\Nmain character of a romantic comedy.{\i0}
+Dialogue: 0,0:07:34.03,0:07:38.28,Default,NTP,0000,0000,0000,,{\i1}My one job was to keep them apart,\Nbut I facilitated their reunion.{\i0}
+Dialogue: 0,0:07:38.91,0:07:44.25,Default,NTP,0000,0000,0000,,{\i1}As a result, the immediate problem\Nof the school library closure was solved,{\i0}
+Dialogue: 0,0:07:44.50,0:07:47.17,Default,NTP,0000,0000,0000,,{\i1}but at the cost\Nof an even greater problem arising.{\i0}
+Dialogue: 0,0:07:47.17,0:07:51.80,Default,NTP,0000,0000,0000,,{\i1}So in order to set Pansy free\Nfrom the curse of Hose's good intentions,{\i0}
+Dialogue: 0,0:07:51.80,0:07:55.22,Default,NTP,0000,0000,0000,,{\i1}I challenged him, with Pansy on the line.{\i0}
+Dialogue: 0,0:07:55.64,0:07:57.55,Default,NTP,0000,0000,0000,,{\i1}Or that was the idea.{\i0}
+Dialogue: 0,0:07:57.76,0:08:01.22,Default,NTP,0000,0000,0000,,{\i1}But for some reason, three beautiful girls{\i0}
+Dialogue: 0,0:08:01.22,0:08:06.02,Default,NTP,0000,0000,0000,,{\i1}made the situation much more complicated\Nby confessing their love to me!{\i0}
+Dialogue: 0,0:08:06.40,0:08:10.73,Default,NTP,0000,0000,0000,,It's okay. You can give me your answer\Nafter your challenge is settled.
+Dialogue: 0,0:08:13.15,0:08:17.20,Default,NTP,0000,0000,0000,,I'll wait for you! After all, I really love you!
+Dialogue: 0,0:08:19.03,0:08:22.29,Default,NTP,0000,0000,0000,,I'll be waitin' for your answer.
+Dialogue: 0,0:08:23.25,0:08:25.58,Default,NTP,0000,0000,0000,,O-Okay, I get it!
+Dialogue: 0,0:08:25.83,0:08:27.58,Default,NTP,0000,0000,0000,,I'll be waiting for you, Joro!
+Dialogue: 0,0:08:27.92,0:08:30.55,Default,NTP,0000,0000,0000,,{\i1}What the hell kind of twist is this?{\i0}
+Dialogue: 0,0:08:31.13,0:08:36.47,Default,NTP,0000,0000,0000,,Okay, you have that squared away,\Nso now let's cut to the chase.
+Dialogue: 0,0:08:36.47,0:08:37.68,Default,NTP,0000,0000,0000,,The chase?
+Dialogue: 0,0:08:37.68,0:08:40.01,Default,NTP,0000,0000,0000,,Yeah, about your challenge.
+Dialogue: 0,0:08:40.31,0:08:44.52,Default,NTP,0000,0000,0000,,The six of us girls each have a barrette,\Nso let each one of us add a rule.
+Dialogue: 0,0:08:44.81,0:08:46.27,Default,NTP,0000,0000,0000,,Why?
+Dialogue: 0,0:08:46.44,0:08:48.44,Default,NTP,0000,0000,0000,,Because you might cheat otherwise.
+Dialogue: 0,0:08:48.44,0:08:50.23,Default,NTP,0000,0000,0000,,{\i1}They're on to me!{\i0}
+Dialogue: 0,0:08:50.57,0:08:52.28,Default,NTP,0000,0000,0000,,Stare.
+Dialogue: 0,0:08:52.28,0:08:54.74,Default,NTP,0000,0000,0000,,We agree with that proposal.
+Dialogue: 0,0:08:55.11,0:08:56.03,Default,NTP,0000,0000,0000,,Indeed.
+Dialogue: 0,0:08:56.03,0:08:57.70,Default,NTP,0000,0000,0000,,{\i1}I'm surrounded by too many enemies!{\i0}
+Dialogue: 0,0:08:58.07,0:09:00.03,Default,NTP,0000,0000,0000,,So what kind of rules?
+Dialogue: 0,0:09:00.03,0:09:01.66,Default,NTP,0000,0000,0000,,Well, I'll start.
+Dialogue: 0,0:09:01.66,0:09:02.58,Default,NTP,0000,0000,0000,,Go ahead.
+Dialogue: 0,0:09:02.58,0:09:06.79,Default,NTP,0000,0000,0000,,First, each girl can only give\None barrette to one guy.
+Dialogue: 0,0:09:07.17,0:09:08.17,Default,NTP,0000,0000,0000,,That makes sense.
+Dialogue: 0,0:09:08.17,0:09:09.29,Default,NTP,0000,0000,0000,,Yep!
+Dialogue: 0,0:09:09.29,0:09:10.29,Default,NTP,0000,0000,0000,,Roger.
+Dialogue: 0,0:09:10.29,0:09:11.75,Default,NTP,0000,0000,0000,,- I'm next.\N- Sure.
+Dialogue: 0,0:09:12.09,0:09:15.17,Default,NTP,0000,0000,0000,,Once you've given a barrette,\Nthere are no do-overs.
+Dialogue: 0,0:09:15.17,0:09:16.47,Default,NTP,0000,0000,0000,,Good one.
+Dialogue: 0,0:09:16.47,0:09:17.13,Default,NTP,0000,0000,0000,,Roger!
+Dialogue: 0,0:09:17.38,0:09:19.18,Default,NTP,0000,0000,0000,,Okay, me!
+Dialogue: 0,0:09:19.18,0:09:25.02,Default,NTP,0000,0000,0000,,After the six of us have given our barrettes\Nand the regional's final game is over,
+Dialogue: 0,0:09:25.02,0:09:26.89,Default,NTP,0000,0000,0000,,so is this challenge!
+Dialogue: 0,0:09:26.89,0:09:27.81,Default,NTP,0000,0000,0000,,Agreed!
+Dialogue: 0,0:09:27.81,0:09:28.60,Default,NTP,0000,0000,0000,,Roger.
+Dialogue: 0,0:09:28.60,0:09:29.90,Default,NTP,0000,0000,0000,,{\i1}So it can't be prolonged.{\i0}
+Dialogue: 0,0:09:29.90,0:09:31.65,Default,NTP,0000,0000,0000,,- All right, I've got one.\N- Go ahead.
+Dialogue: 0,0:09:31.98,0:09:36.32,Default,NTP,0000,0000,0000,,Let's make it so we can only give a barrette\Nwhen Joro and Hose are together.
+Dialogue: 0,0:09:36.32,0:09:37.82,Default,NTP,0000,0000,0000,,Good idea!
+Dialogue: 0,0:09:37.82,0:09:38.61,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:09:38.61,0:09:40.11,Default,NTP,0000,0000,0000,,- I see.\N- Sniff.
+Dialogue: 0,0:09:40.11,0:09:41.20,Default,NTP,0000,0000,0000,,I'm next.
+Dialogue: 0,0:09:41.62,0:09:44.37,Default,NTP,0000,0000,0000,,Of course there's no stealing barrettes.
+Dialogue: 0,0:09:44.37,0:09:46.91,Default,NTP,0000,0000,0000,,Only the intention of the person\Nwho gives it counts.
+Dialogue: 0,0:09:47.12,0:09:48.41,Default,NTP,0000,0000,0000,,- Yeah!\N- Agreed.
+Dialogue: 0,0:09:48.41,0:09:51.04,Default,NTP,0000,0000,0000,,{\i1}All of these rules are aimed at me!{\i0}
+Dialogue: 0,0:09:51.25,0:09:53.46,Default,NTP,0000,0000,0000,,And last but not least, Sumirekocchi!
+Dialogue: 0,0:09:55.09,0:09:58.17,Default,NTP,0000,0000,0000,,The punishment definitely applies\Nto whomever loses.
+Dialogue: 0,0:09:59.55,0:10:01.64,Default,NTP,0000,0000,0000,,These are all good rules.
+Dialogue: 0,0:10:01.93,0:10:05.27,Default,NTP,0000,0000,0000,,Joro, Hose, there are no problems\Nwith any of these, right?
+Dialogue: 0,0:10:05.27,0:10:07.52,Default,NTP,0000,0000,0000,,Nope! No problems at all!
+Dialogue: 0,0:10:08.02,0:10:11.15,Default,NTP,0000,0000,0000,,No, I sure don't.
+Dialogue: 0,0:10:13.19,0:10:17.32,Default,NTP,0000,0000,0000,,I've already been through\Na lifetime's worth of misery!
+Dialogue: 0,0:10:17.90,0:10:19.65,Default,NTP,0000,0000,0000,,{\an8}HINATA
+Dialogue: 0,0:10:21.57,0:10:23.91,Default,NTP,0000,0000,0000,,{\i1}Joro? Good morning! Were you awake?{\i0}
+Dialogue: 0,0:10:23.91,0:10:24.70,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:24.70,0:10:28.96,Default,NTP,0000,0000,0000,,{\i1}So let's go to the ball park together\Nfor today's final game!{\i0}
+Dialogue: 0,0:10:28.96,0:10:29.87,Default,NTP,0000,0000,0000,,Together?
+Dialogue: 0,0:10:30.16,0:10:31.08,Default,NTP,0000,0000,0000,,Yeah!
+Dialogue: 0,0:10:31.08,0:10:32.42,Default,NTP,0000,0000,0000,,Himawari.
+Dialogue: 0,0:10:32.92,0:10:35.55,Default,NTP,0000,0000,0000,,{\i1}Do you think you can hold on to Joro?{\i0}
+Dialogue: 0,0:10:35.55,0:10:37.17,Default,NTP,0000,0000,0000,,{\i1}Yeah, I've got this!{\i0}
+Dialogue: 0,0:10:37.30,0:10:41.01,Default,NTP,0000,0000,0000,,Then as soon as you get to the ball park,\Nif you meet up with Cherry and the others...
+Dialogue: 0,0:10:41.30,0:10:42.34,Default,NTP,0000,0000,0000,,Right!
+Dialogue: 0,0:10:44.26,0:10:49.56,Default,NTP,0000,0000,0000,,So listen, I'm on my way to your place now,\Nso take your time getting ready.
+Dialogue: 0,0:10:49.56,0:10:51.31,Default,NTP,0000,0000,0000,,Yeah, of course!
+Dialogue: 0,0:10:51.31,0:10:52.27,Default,NTP,0000,0000,0000,,{\i1}See you!{\i0}
+Dialogue: 0,0:10:53.77,0:10:55.77,Default,NTP,0000,0000,0000,,{\an8}REGIONAL TOURNAMENT FINAL!!
+Dialogue: 0,0:10:55.86,0:10:57.86,Default,NTP,0000,0000,0000,,All right.
+Dialogue: 0,0:11:00.28,0:11:02.28,Default,NTP,0000,0000,0000,,Hurry!
+Dialogue: 0,0:11:02.82,0:11:05.24,Default,NTP,0000,0000,0000,,- Where is he?\N- Joro, where are you!
+Dialogue: 0,0:11:07.24,0:11:09.29,Default,NTP,0000,0000,0000,,He must've beaten us here!
+Dialogue: 0,0:11:09.29,0:11:11.66,Default,NTP,0000,0000,0000,,To think he would devise a plan to escape...
+Dialogue: 0,0:11:12.79,0:11:14.63,Default,NTP,0000,0000,0000,,How could he have realized?
+Dialogue: 0,0:11:14.63,0:11:17.42,Default,NTP,0000,0000,0000,,Let's stay calm and split up to search for him!
+Dialogue: 0,0:11:17.05,0:11:22.13,Default,NTP,0000,0000,0000,,{\an8}GENKI YAKITORI
+Dialogue: 0,0:11:17.42,0:11:20.67,Default,NTP,0000,0000,0000,,- Right.\N- Okay. Joro!
+Dialogue: 0,0:11:21.09,0:11:22.13,Default,NTP,0000,0000,0000,,They're gone.
+Dialogue: 0,0:11:24.89,0:11:28.31,Default,NTP,0000,0000,0000,,I-I won't get caught that easily.
+Dialogue: 0,0:11:31.39,0:11:35.36,Default,NTP,0000,0000,0000,,If they make me and Hose meet up now,\NI'll definitely lose!
+Dialogue: 0,0:11:36.81,0:11:40.61,Default,NTP,0000,0000,0000,,So before that can happen,\NI have to persuade the other girls!
+Dialogue: 0,0:11:41.78,0:11:43.07,Default,NTP,0000,0000,0000,,The coast is clear.
+Dialogue: 0,0:11:43.40,0:11:46.78,Default,NTP,0000,0000,0000,,All right! Let's go! Play ball!
+Dialogue: 0,0:11:46.78,0:11:48.24,Default,NTP,0000,0000,0000,,Here you go.
+Dialogue: 0,0:11:49.62,0:11:50.91,Default,NTP,0000,0000,0000,,And this.
+Dialogue: 0,0:11:52.83,0:11:53.96,Default,NTP,0000,0000,0000,,This is...
+Dialogue: 0,0:11:53.96,0:11:58.67,Default,NTP,0000,0000,0000,,Yep! Since we helped hide you,\Nyou can help my sister with sales!
+Dialogue: 0,0:12:00.84,0:12:02.17,Default,NTP,0000,0000,0000,,What's with this day?
+Dialogue: 0,0:12:04.55,0:12:07.43,Default,NTP,0000,0000,0000,,This is going to be a hot day.
+Dialogue: 0,0:12:08.01,0:12:09.56,Default,NTP,0000,0000,0000,,All right.
+Dialogue: 0,0:12:10.39,0:12:13.43,Default,NTP,0000,0000,0000,,{\i1}Even after becoming a middle school student,{\i0}
+Dialogue: 0,0:12:13.43,0:12:17.27,Default,NTP,0000,0000,0000,,{\i1}I was still "Sun-chan,"\Nbehaving as sunny and bright as the sun.{\i0}
+Dialogue: 0,0:12:20.94,0:12:21.78,Default,NTP,0000,0000,0000,,Hey, listen.
+Dialogue: 0,0:12:21.78,0:12:23.53,Default,NTP,0000,0000,0000,,What is it?
+Dialogue: 0,0:12:23.90,0:12:26.87,Default,NTP,0000,0000,0000,,Have you already decided on a club?
+Dialogue: 0,0:12:26.87,0:12:30.45,Default,NTP,0000,0000,0000,,I'm going to be on the baseball team!\NMy dream is to join the major league!
+Dialogue: 0,0:12:30.45,0:12:32.62,Default,NTP,0000,0000,0000,,Huh. That's awesome!
+Dialogue: 0,0:12:33.71,0:12:35.37,Default,NTP,0000,0000,0000,,Boom!
+Dialogue: 0,0:12:36.50,0:12:38.25,Default,NTP,0000,0000,0000,,Let me in on this!
+Dialogue: 0,0:12:38.84,0:12:41.21,Default,NTP,0000,0000,0000,,That hurt, Himawari!
+Dialogue: 0,0:12:42.01,0:12:44.09,Default,NTP,0000,0000,0000,,You ogre!
+Dialogue: 0,0:12:45.47,0:12:47.09,Default,NTP,0000,0000,0000,,C-Crap!
+Dialogue: 0,0:12:47.09,0:12:48.18,Default,NTP,0000,0000,0000,,Joro?
+Dialogue: 0,0:12:48.18,0:12:50.18,Default,NTP,0000,0000,0000,,I-It's nothing!
+Dialogue: 0,0:12:50.18,0:12:52.31,Default,NTP,0000,0000,0000,,Everything's fine.
+Dialogue: 0,0:12:52.31,0:12:53.93,Default,NTP,0000,0000,0000,,You just surprised me.
+Dialogue: 0,0:12:55.44,0:12:56.69,Default,NTP,0000,0000,0000,,Weird Joro!
+Dialogue: 0,0:12:57.06,0:12:58.31,Default,NTP,0000,0000,0000,,A-Am I?
+Dialogue: 0,0:12:58.31,0:13:00.06,Default,NTP,0000,0000,0000,,Are you...
+Dialogue: 0,0:13:01.98,0:13:03.74,Default,NTP,0000,0000,0000,,Nice!
+Dialogue: 0,0:13:03.74,0:13:05.36,Default,NTP,0000,0000,0000,,That's great!
+Dialogue: 0,0:13:06.07,0:13:08.11,Default,NTP,0000,0000,0000,,Tell me your name.
+Dialogue: 0,0:13:08.11,0:13:09.66,Default,NTP,0000,0000,0000,,Let's be friends!
+Dialogue: 0,0:13:09.66,0:13:11.24,Default,NTP,0000,0000,0000,,You want to be friends with me?
+Dialogue: 0,0:13:11.24,0:13:12.49,Default,NTP,0000,0000,0000,,Yeah!
+Dialogue: 0,0:13:12.49,0:13:15.71,Default,NTP,0000,0000,0000,,I'm Taiyo Oga. But call me Sun-chan!
+Dialogue: 0,0:13:16.12,0:13:19.67,Default,NTP,0000,0000,0000,,I'm Amatsuyu Kisaragi. Call me Joro!
+Dialogue: 0,0:13:22.42,0:13:25.22,Default,NTP,0000,0000,0000,,I'm Aoi Hinata. Call me Himawari!
+Dialogue: 0,0:13:25.22,0:13:26.38,Default,NTP,0000,0000,0000,,Sure!
+Dialogue: 0,0:13:27.34,0:13:29.09,Default,NTP,0000,0000,0000,,Nice to meet you, Himawari!
+Dialogue: 0,0:13:29.09,0:13:30.14,Default,NTP,0000,0000,0000,,Likewise!
+Dialogue: 0,0:13:30.72,0:13:32.56,Default,NTP,0000,0000,0000,,{\i1}That's how Joro and I met.{\i0}
+Dialogue: 0,0:13:33.39,0:13:36.27,Default,NTP,0000,0000,0000,,{\i1}I'd met someone who was just like me.{\i0}
+Dialogue: 0,0:13:38.85,0:13:40.27,Default,NTP,0000,0000,0000,,- There's Oga!\N- Good luck!
+Dialogue: 0,0:13:40.27,0:13:42.36,Default,NTP,0000,0000,0000,,- We're counting on you!\N- There he is!
+Dialogue: 0,0:13:43.53,0:13:45.40,Default,NTP,0000,0000,0000,,The ace is in the house!
+Dialogue: 0,0:13:45.40,0:13:47.57,Default,NTP,0000,0000,0000,,Hey, how is everybody?
+Dialogue: 0,0:13:47.57,0:13:49.61,Default,NTP,0000,0000,0000,,It's going to be another hot day today.
+Dialogue: 0,0:13:49.61,0:13:52.45,Default,NTP,0000,0000,0000,,Make sure you stay hydrated. Don't forget!
+Dialogue: 0,0:13:54.49,0:13:56.96,Default,NTP,0000,0000,0000,,{\i1}I guess none of them came.{\i0}
+Dialogue: 0,0:13:56.96,0:14:00.50,Default,NTP,0000,0000,0000,,Sun-chan, we'll be fighting with you\Nfrom the rooting section!
+Dialogue: 0,0:14:01.04,0:14:02.63,Default,NTP,0000,0000,0000,,That's encouraging.
+Dialogue: 0,0:14:03.67,0:14:06.46,Default,NTP,0000,0000,0000,,{\i1}As always, "Sun-chan" is a popular guy.{\i0}
+Dialogue: 0,0:14:06.76,0:14:07.47,Default,NTP,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:14:08.63,0:14:10.18,Default,NTP,0000,0000,0000,,Refreshments for you.
+Dialogue: 0,0:14:10.97,0:14:12.93,Default,NTP,0000,0000,0000,,Let's both win here today!
+Dialogue: 0,0:14:14.01,0:14:16.43,Default,NTP,0000,0000,0000,,Yeah! We're invincible!
+Dialogue: 0,0:14:20.35,0:14:21.56,Default,NTP,0000,0000,0000,,Shiba.
+Dialogue: 0,0:14:22.27,0:14:24.98,Default,NTP,0000,0000,0000,,Is something wrong, Oga?
+Dialogue: 0,0:14:24.98,0:14:26.57,Default,NTP,0000,0000,0000,,Nah, it's nothing.
+Dialogue: 0,0:14:26.82,0:14:28.57,Default,NTP,0000,0000,0000,,All right, let's go!
+Dialogue: 0,0:14:29.86,0:14:31.20,Default,NTP,0000,0000,0000,,Play ball!
+Dialogue: 0,0:14:35.74,0:14:39.87,Default,NTP,0000,0000,0000,,All right! Before the challenge begins,\Nlet's explain the rules.
+Dialogue: 0,0:14:39.87,0:14:42.58,Default,NTP,0000,0000,0000,,It's a complicated challenge,\Nso let's go through it once more.
+Dialogue: 0,0:14:42.58,0:14:48.01,Default,NTP,0000,0000,0000,,Whoever loses can never approach Pansy again\Nor even talk to her, so these are high stakes!
+Dialogue: 0,0:14:48.01,0:14:49.76,Default,NTP,0000,0000,0000,,And now...
+Dialogue: 0,0:14:49.76,0:14:51.51,Default,NTP,0000,0000,0000,,...the countdown!
+Dialogue: 0,0:14:53.85,0:14:56.22,Default,NTP,0000,0000,0000,,Each girl holding a barrette
+Dialogue: 0,0:14:56.22,0:14:59.98,Default,NTP,0000,0000,0000,,gives it to either you or me,\Nwhoever they think "should be with Pansy."
+Dialogue: 0,0:14:59.98,0:15:03.23,Default,NTP,0000,0000,0000,,The person who has the most barrettes\Nat the end is the winner.
+Dialogue: 0,0:15:05.61,0:15:08.28,Default,NTP,0000,0000,0000,,At the final game, if Nishikizuta wins,\NI get an extra barrette.
+Dialogue: 0,0:15:08.40,0:15:12.74,Default,NTP,0000,0000,0000,,If Toshobu wins, Hose gets an extra barrette.
+Dialogue: 0,0:15:15.24,0:15:18.41,Default,NTP,0000,0000,0000,,Each girl can only give one barrette to one guy.
+Dialogue: 0,0:15:20.79,0:15:24.13,Default,NTP,0000,0000,0000,,Once you've given a barrette,\Nthere are no do-overs.
+Dialogue: 0,0:15:26.04,0:15:30.42,Default,NTP,0000,0000,0000,,After the six of us have given our barrettes\Nand the regional's final game is over,
+Dialogue: 0,0:15:30.42,0:15:32.34,Default,NTP,0000,0000,0000,,so is this challenge!
+Dialogue: 0,0:15:34.64,0:15:38.81,Default,NTP,0000,0000,0000,,We can only give a barrette\Nwhen Joro and Hose are together.
+Dialogue: 0,0:15:41.18,0:15:44.27,Default,NTP,0000,0000,0000,,Of course there's no stealing barrettes.
+Dialogue: 0,0:15:46.65,0:15:49.48,Default,NTP,0000,0000,0000,,The punishment definitely applies\Nto whomever loses.
+Dialogue: 0,0:15:49.73,0:15:53.78,Default,NTP,0000,0000,0000,,Currently, Hose has three barrettes\Nand Joro has zero.
+Dialogue: 0,0:15:53.78,0:15:59.24,Default,NTP,0000,0000,0000,,If Hose gets just one more barrette, Joro loses!\NJoro is in a major pinch!
+Dialogue: 0,0:15:59.24,0:16:01.83,Default,NTP,0000,0000,0000,,After all, there are a total of seven barrettes.
+Dialogue: 0,0:16:01.83,0:16:04.46,Default,NTP,0000,0000,0000,,But will it end as easily as that?
+Dialogue: 0,0:16:05.25,0:16:06.29,Default,NTP,0000,0000,0000,,And so...
+Dialogue: 0,0:16:06.29,0:16:08.71,Default,NTP,0000,0000,0000,,please continue to enjoy the show!
+Dialogue: 0,0:16:14.09,0:16:15.34,Default,NTP,0000,0000,0000,,Strike!
+Dialogue: 0,0:16:19.68,0:16:21.10,Default,NTP,0000,0000,0000,,Hey!
+Dialogue: 0,0:16:21.93,0:16:23.77,Default,NTP,0000,0000,0000,,It's already started!
+Dialogue: 0,0:16:23.77,0:16:25.77,Default,NTP,0000,0000,0000,,Oh no!
+Dialogue: 0,0:16:25.77,0:16:28.90,Default,NTP,0000,0000,0000,,I'm finally freed from selling food!
+Dialogue: 0,0:16:32.57,0:16:34.07,Default,NTP,0000,0000,0000,,Found her!
+Dialogue: 0,0:16:38.53,0:16:40.91,Default,NTP,0000,0000,0000,,Strike three! Batter out!
+Dialogue: 0,0:16:41.45,0:16:44.29,Default,NTP,0000,0000,0000,,H-Hey, Pansy.
+Dialogue: 0,0:16:44.29,0:16:46.00,Default,NTP,0000,0000,0000,,Oh, Joro.
+Dialogue: 0,0:16:46.00,0:16:49.50,Default,NTP,0000,0000,0000,,Just another day for you, full of trouble.
+Dialogue: 0,0:16:49.50,0:16:51.46,Default,NTP,0000,0000,0000,,It'd be nice if you shared my stress.
+Dialogue: 0,0:16:51.46,0:16:53.55,Default,NTP,0000,0000,0000,,So what do you want?
+Dialogue: 0,0:16:53.55,0:16:55.55,Default,NTP,0000,0000,0000,,Um, well...
+Dialogue: 0,0:16:55.55,0:16:59.05,Default,NTP,0000,0000,0000,,Would you give me your barrette?
+Dialogue: 0,0:17:00.31,0:17:02.31,Default,NTP,0000,0000,0000,,Tell me, Joro.
+Dialogue: 0,0:17:03.31,0:17:06.90,Default,NTP,0000,0000,0000,,What do you think of me?
+Dialogue: 0,0:17:07.52,0:17:09.77,Default,NTP,0000,0000,0000,,Wh-What do I think?
+Dialogue: 0,0:17:10.90,0:17:12.44,Default,NTP,0000,0000,0000,,I want to know.
+Dialogue: 0,0:17:12.57,0:17:16.15,Default,NTP,0000,0000,0000,,W-Well, um...
+Dialogue: 0,0:17:16.82,0:17:17.78,Default,NTP,0000,0000,0000,,Time's up.
+Dialogue: 0,0:17:17.78,0:17:18.91,Default,NTP,0000,0000,0000,,Time's up?
+Dialogue: 0,0:17:18.91,0:17:20.12,Default,NTP,0000,0000,0000,,Look.
+Dialogue: 0,0:17:21.87,0:17:23.45,Default,NTP,0000,0000,0000,,Hose!
+Dialogue: 0,0:17:23.70,0:17:25.37,Default,NTP,0000,0000,0000,,Crap!
+Dialogue: 0,0:17:26.50,0:17:27.62,Default,NTP,0000,0000,0000,,Sorry.
+Dialogue: 0,0:17:28.29,0:17:30.04,Default,NTP,0000,0000,0000,,In what sense?
+Dialogue: 0,0:17:31.09,0:17:33.05,Default,NTP,0000,0000,0000,,{\an8}I can't answer you right now.
+Dialogue: 0,0:17:34.96,0:17:36.05,Default,NTP,0000,0000,0000,,All right.
+Dialogue: 0,0:17:36.05,0:17:37.01,Default,NTP,0000,0000,0000,,See you!
+Dialogue: 0,0:17:40.05,0:17:41.22,Default,NTP,0000,0000,0000,,Strike three!
+Dialogue: 0,0:17:41.47,0:17:42.93,Default,NTP,0000,0000,0000,,Batter out!
+Dialogue: 0,0:17:45.10,0:17:46.98,Default,NTP,0000,0000,0000,,That bastard!
+Dialogue: 0,0:17:47.48,0:17:48.94,Default,NTP,0000,0000,0000,,Damn it!
+Dialogue: 0,0:17:48.94,0:17:51.15,Default,NTP,0000,0000,0000,,What should I do? Go back?
+Dialogue: 0,0:17:51.15,0:17:54.86,Default,NTP,0000,0000,0000,,No, I don't have much time, so...
+Dialogue: 0,0:17:59.41,0:18:01.12,Default,NTP,0000,0000,0000,,- What? What is this?\N- Sis, where are you!
+Dialogue: 0,0:18:01.12,0:18:03.08,Default,NTP,0000,0000,0000,,A lost kid?
+Dialogue: 0,0:18:03.08,0:18:05.41,Default,NTP,0000,0000,0000,,Right when I'm busy...
+Dialogue: 0,0:18:05.41,0:18:08.46,Default,NTP,0000,0000,0000,,I'm lonely! I'm scared!
+Dialogue: 0,0:18:11.13,0:18:12.42,Default,NTP,0000,0000,0000,,What's with this day?
+Dialogue: 0,0:18:17.01,0:18:18.97,Default,NTP,0000,0000,0000,,Thank you so much!
+Dialogue: 0,0:18:18.97,0:18:20.34,Default,NTP,0000,0000,0000,,It was nothing.
+Dialogue: 0,0:18:20.34,0:18:21.93,Default,NTP,0000,0000,0000,,Thank you!
+Dialogue: 0,0:18:21.93,0:18:22.76,Default,NTP,0000,0000,0000,,Sure.
+Dialogue: 0,0:18:22.76,0:18:24.97,Default,NTP,0000,0000,0000,,- Just don't wander away again, okay?\N- Yep!
+Dialogue: 0,0:18:25.06,0:18:26.43,Default,NTP,0000,0000,0000,,Now then...
+Dialogue: 0,0:18:27.43,0:18:30.31,Default,NTP,0000,0000,0000,,- Don't let go of my hand, okay?\N- Sorry, sis.
+Dialogue: 0,0:18:30.31,0:18:33.23,Default,NTP,0000,0000,0000,,Taking the time to help a lost girl. I'm so nice!
+Dialogue: 0,0:18:33.57,0:18:36.86,Default,NTP,0000,0000,0000,,I imagine Cherry\Nwould give a nice guy like me her barrette.
+Dialogue: 0,0:18:36.86,0:18:39.03,Default,NTP,0000,0000,0000,,You're not getting it.
+Dialogue: 0,0:18:41.95,0:18:44.03,Default,NTP,0000,0000,0000,,I didn't think so.
+Dialogue: 0,0:18:44.37,0:18:46.45,Default,NTP,0000,0000,0000,,So give it up already!
+Dialogue: 0,0:18:46.45,0:18:49.33,Default,NTP,0000,0000,0000,,Wait! I have something important to tell you.
+Dialogue: 0,0:18:51.00,0:18:53.79,Default,NTP,0000,0000,0000,,{\i1}Calm down! In a way,\Nthis situation is your chance.{\i0}
+Dialogue: 0,0:18:54.09,0:18:55.38,Default,NTP,0000,0000,0000,,Something important to tell—
+Dialogue: 0,0:18:55.38,0:19:01.05,Default,NTP,0000,0000,0000,,Listen! Even if Hose wins,\Nhe and Pansy will never become a couple!
+Dialogue: 0,0:19:01.63,0:19:03.01,Default,NTP,0000,0000,0000,,Huh. How's that?
+Dialogue: 0,0:19:03.39,0:19:06.93,Default,NTP,0000,0000,0000,,It's because Pansy doesn't have\Nthose kinds of feelings for him.
+Dialogue: 0,0:19:06.93,0:19:10.94,Default,NTP,0000,0000,0000,,In other words, even if Hose wins,\Nit won't mean anything.
+Dialogue: 0,0:19:10.94,0:19:13.61,Default,NTP,0000,0000,0000,,So please give me your barrette!
+Dialogue: 0,0:19:20.49,0:19:22.53,Default,NTP,0000,0000,0000,,Don't worry!
+Dialogue: 0,0:19:22.74,0:19:25.91,Default,NTP,0000,0000,0000,,He'll have our full support\Nand we'll get them together no matter what!
+Dialogue: 0,0:19:26.37,0:19:31.41,Default,NTP,0000,0000,0000,,{\i1}This girl is a sub-heroine specialist\Nwho's supportive of the main character at all times!{\i0}
+Dialogue: 0,0:19:31.41,0:19:34.17,Default,NTP,0000,0000,0000,,So I'll call Hosecchi over.
+Dialogue: 0,0:19:36.50,0:19:38.21,Default,NTP,0000,0000,0000,,{\i1}Since it's come to this...{\i0}
+Dialogue: 0,0:19:38.38,0:19:39.46,Default,NTP,0000,0000,0000,,Cherry...
+Dialogue: 0,0:19:41.30,0:19:43.05,Default,NTP,0000,0000,0000,,Boob brouhaha!
+Dialogue: 0,0:19:46.18,0:19:49.43,Default,NTP,0000,0000,0000,,You perverted swine!
+Dialogue: 0,0:19:51.52,0:19:53.06,Default,NTP,0000,0000,0000,,My plan worked-oink.
+Dialogue: 0,0:19:54.40,0:19:55.61,Default,NTP,0000,0000,0000,,The garbage can...
+Dialogue: 0,0:19:55.61,0:19:57.90,Default,NTP,0000,0000,0000,,What are we supposed to do?
+Dialogue: 0,0:19:58.69,0:19:59.65,Default,NTP,0000,0000,0000,,Oink!
+Dialogue: 0,0:19:59.82,0:20:01.99,Default,NTP,0000,0000,0000,,Oink! Oink!
+Dialogue: 0,0:20:01.99,0:20:03.99,Default,NTP,0000,0000,0000,,I'll let you take care of that!
+Dialogue: 0,0:20:04.32,0:20:05.87,Default,NTP,0000,0000,0000,,Scoundrel!
+Dialogue: 0,0:20:08.33,0:20:10.25,Default,NTP,0000,0000,0000,,Maybe I went too far.
+Dialogue: 0,0:20:10.25,0:20:13.46,Default,NTP,0000,0000,0000,,But it was an emergency, so I had no choice.
+Dialogue: 0,0:20:14.75,0:20:15.88,Default,NTP,0000,0000,0000,,Sun-chan!
+Dialogue: 0,0:20:15.88,0:20:17.92,Default,NTP,0000,0000,0000,,What's wrong? Something on your mind?
+Dialogue: 0,0:20:18.17,0:20:22.76,Default,NTP,0000,0000,0000,,Yeah, I wasn't sure\Nif I should check on the game.
+Dialogue: 0,0:20:24.09,0:20:25.64,Default,NTP,0000,0000,0000,,Hi, Joro.
+Dialogue: 0,0:20:27.97,0:20:31.47,Default,NTP,0000,0000,0000,,Wow, this has been a tough challenge\Nbecause I couldn't find you.
+Dialogue: 0,0:20:31.85,0:20:35.23,Default,NTP,0000,0000,0000,,Are you here for something else, too?
+Dialogue: 0,0:20:36.06,0:20:38.98,Default,NTP,0000,0000,0000,,I was just talking to Pansy and Cherry.
+Dialogue: 0,0:20:39.23,0:20:40.48,Default,NTP,0000,0000,0000,,I see.
+Dialogue: 0,0:20:41.44,0:20:45.03,Default,NTP,0000,0000,0000,,Did you ask Sumireko for her barrette?
+Dialogue: 0,0:20:45.03,0:20:47.41,Default,NTP,0000,0000,0000,,I can't tell you that.
+Dialogue: 0,0:20:47.41,0:20:49.24,Default,NTP,0000,0000,0000,,Well, it doesn't matter.
+Dialogue: 0,0:20:49.24,0:20:50.33,Default,NTP,0000,0000,0000,,Excuse me?
+Dialogue: 0,0:20:50.74,0:20:55.16,Default,NTP,0000,0000,0000,,I mean, Sumireko just has\Nthe one barrette, right?
+Dialogue: 0,0:20:55.16,0:20:59.04,Default,NTP,0000,0000,0000,,In the end, the winner is the person\Nwith the most, so I can afford to give up one.
+Dialogue: 0,0:20:59.88,0:21:01.34,Default,NTP,0000,0000,0000,,Well, yeah, but...
+Dialogue: 0,0:21:01.34,0:21:05.63,Default,NTP,0000,0000,0000,,More importantly, we're both here now,\Nso let's get this show on the road.
+Dialogue: 0,0:21:06.01,0:21:07.64,Default,NTP,0000,0000,0000,,Oh, shoot!
+Dialogue: 0,0:21:07.64,0:21:11.10,Default,NTP,0000,0000,0000,,I'll call everyone... Huh?
+Dialogue: 0,0:21:11.97,0:21:13.85,Default,NTP,0000,0000,0000,,I'm not getting any service here.
+Dialogue: 0,0:21:13.85,0:21:15.69,Default,NTP,0000,0000,0000,,R-Really?
+Dialogue: 0,0:21:15.69,0:21:17.02,Default,NTP,0000,0000,0000,,- Joro.\N- Yes?
+Dialogue: 0,0:21:17.27,0:21:20.36,Default,NTP,0000,0000,0000,,I'm going to the stands,\Nand I'll contact them from there.
+Dialogue: 0,0:21:22.19,0:21:24.49,Default,NTP,0000,0000,0000,,Service, service...
+Dialogue: 0,0:21:25.03,0:21:28.36,Default,NTP,0000,0000,0000,,Wow, talk about opportunity knocking!
+Dialogue: 0,0:21:28.36,0:21:30.41,Default,NTP,0000,0000,0000,,Even I get lucky once in a while.
+Dialogue: 0,0:21:31.70,0:21:33.58,Default,NTP,0000,0000,0000,,{\an8}SAKURA AKINO
+Dialogue: 0,0:21:34.58,0:21:35.04,Default,NTP,0000,0000,0000,,Hel—
+Dialogue: 0,0:21:35.04,0:21:38.12,Default,NTP,0000,0000,0000,,{\i1}Lord Kisaragi! We have an emergency!\NA looming emergency!{\i0}
+Dialogue: 0,0:21:38.12,0:21:42.67,Default,NTP,0000,0000,0000,,{\i1}I see. She's so nervous playing a part\Nthat she's turned into a samurai?{\i0}
+Dialogue: 0,0:21:38.75,0:21:42.67,Default,NTP,0000,0000,0000,,{\an8}{\i1}Lord Kisaragi? Lord Kisaragi!{\i0}
+Dialogue: 0,0:21:42.96,0:21:44.09,Default,NTP,0000,0000,0000,,What is it?
+Dialogue: 0,0:21:44.09,0:21:46.26,Default,NTP,0000,0000,0000,,{\i1}Lord Kisaragi, I wish to apprehe...{\i0}
+Dialogue: 0,0:21:48.05,0:21:50.64,Default,NTP,0000,0000,0000,,{\i1}This humble servant wishes to aid thee!{\i0}
+Dialogue: 0,0:21:50.64,0:21:52.89,Default,NTP,0000,0000,0000,,{\i1}You were going to say "apprehend,"\Nweren't you?{\i0}
+Dialogue: 0,0:21:52.89,0:21:56.52,Default,NTP,0000,0000,0000,,Really? Then let's meet up near gate 5!
+Dialogue: 0,0:21:56.52,0:21:58.48,Default,NTP,0000,0000,0000,,{\i1}Great! This way you'll...{\i0}
+Dialogue: 0,0:21:58.48,0:22:01.40,Default,NTP,0000,0000,0000,,{\i1}Don't sound so happy about it.\NI'm not really going to go.{\i0}
+Dialogue: 0,0:22:01.40,0:22:03.23,Default,NTP,0000,0000,0000,,{\i1}Then I shall see thee soon!{\i0}
+Dialogue: 0,0:22:04.94,0:22:07.40,Default,NTP,0000,0000,0000,,{\i1}The reception is fine right here.{\i0}
+Dialogue: 0,0:22:08.03,0:22:09.78,Default,NTP,0000,0000,0000,,Anyway, right now...
+Dialogue: 0,0:22:12.91,0:22:15.91,Default,NTP,0000,0000,0000,,I lost my house key!
+Dialogue: 0,0:22:16.62,0:22:17.37,Default,NTP,0000,0000,0000,,Your key?
+Dialogue: 0,0:22:17.37,0:22:18.75,Default,NTP,0000,0000,0000,,Can somebody...
+Dialogue: 0,0:22:18.75,0:22:20.58,Default,NTP,0000,0000,0000,,Somebody, um...
+Dialogue: 0,0:22:21.13,0:22:23.55,Default,NTP,0000,0000,0000,,If you have any sympathy, give me my key!
+Dialogue: 0,0:22:24.09,0:22:26.26,Default,NTP,0000,0000,0000,,This day sucks!
+Dialogue: 0,0:22:26.26,0:22:27.92,Default,NTP,0000,0000,0000,,If you have any sympathy...
+Dialogue: 0,0:22:27.92,0:22:29.38,Default,NTP,0000,0000,0000,,{\an4}NISHIKIZUTA\NTOSHOBU
+Dialogue: 0,0:22:29.84,0:22:31.09,Default,NTP,0000,0000,0000,,You did it!
+Dialogue: 0,0:22:31.09,0:22:32.51,Default,NTP,0000,0000,0000,,Our first hit!
+Dialogue: 0,0:22:32.51,0:22:34.68,Default,NTP,0000,0000,0000,,This is our chance!
+Dialogue: 0,0:22:35.52,0:22:39.69,Default,NTP,0000,0000,0000,,We still only have one out!\NCome on, time for the cleanup hitter!
+Dialogue: 0,0:22:43.19,0:22:47.57,Default,NTP,0000,0000,0000,,{\i1}I can't hear that annoying voice\NI'm used to hearing.{\i0}
+Dialogue: 0,0:22:47.90,0:22:51.99,Default,NTP,0000,0000,0000,,{\i1}Well, he's in the middle of some dumb challenge,\Nso he's got his hands full.{\i0}
+Dialogue: 0,0:22:53.16,0:22:55.95,Default,NTP,0000,0000,0000,,I'm me and he's him.
+Dialogue: 0,0:22:56.74,0:22:58.33,Default,NTP,0000,0000,0000,,I'm counting on you, Shiba.
+Dialogue: 0,0:23:00.67,0:23:01.96,Default,NTP,0000,0000,0000,,Strike!
+Dialogue: 0,0:23:02.46,0:23:05.34,Default,NTP,0000,0000,0000,,Another full swing as you try to hit a home run?
+Dialogue: 0,0:23:08.01,0:23:10.76,Default,NTP,0000,0000,0000,,Oh no. He knows what you're going for.
+Dialogue: 0,0:23:14.10,0:23:15.26,Default,NTP,0000,0000,0000,,Shiba!
+Dialogue: 0,0:23:18.22,0:23:18.85,Default,NTP,0000,0000,0000,,You're out!
+Dialogue: 0,0:23:19.81,0:23:21.19,Default,NTP,0000,0000,0000,,Out!
+Dialogue: 0,0:23:22.69,0:23:24.90,Default,NTP,0000,0000,0000,,We've got the field again!
+Dialogue: 0,0:23:25.40,0:23:27.86,Default,NTP,0000,0000,0000,,{\i1}Why did he go after that obvious bad pitch?{\i0}
+Dialogue: 0,0:23:29.03,0:23:29.82,Default,NTP,0000,0000,0000,,What?
+Dialogue: 0,0:23:30.45,0:23:32.32,Default,NTP,0000,0000,0000,,Don't worry about it, Shiba.
+Dialogue: 0,0:23:38.33,0:23:40.71,Default,NTP,0000,0000,0000,,{\i1}We're not good enough, huh?{\i0}
+Dialogue: 0,0:23:41.33,0:23:43.71,Default,NTP,0000,0000,0000,,The key to my house's safe!
+Dialogue: 0,0:23:43.96,0:23:45.17,Default,NTP,0000,0000,0000,,Safe?
+Dialogue: 0,0:23:45.17,0:23:46.59,Default,NTP,0000,0000,0000,,I'm glad we found it.
+Dialogue: 0,0:23:46.59,0:23:51.01,Default,NTP,0000,0000,0000,,Thank you! Now I won't go hungry anymore!
+Dialogue: 0,0:23:52.01,0:23:52.97,Default,NTP,0000,0000,0000,,Sasanqua.
+Dialogue: 0,0:23:52.97,0:23:54.47,Default,NTP,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:23:54.76,0:23:58.01,Default,NTP,0000,0000,0000,,Thanks for looking with me.\NYou were a big help.
+Dialogue: 0,0:23:58.01,0:24:02.31,Default,NTP,0000,0000,0000,,I-I didn't do it for your sake.\NWait, what are you making me say?
+Dialogue: 0,0:24:02.52,0:24:04.27,Default,NTP,0000,0000,0000,,{\i1}You're just saying things on your own!{\i0}
+Dialogue: 0,0:24:04.56,0:24:07.57,Default,NTP,0000,0000,0000,,You owe me a reward for this. Got it?
+Dialogue: 0,0:24:07.57,0:24:10.53,Default,NTP,0000,0000,0000,,Reward? Y-Yes, of course.
+Dialogue: 0,0:24:11.24,0:24:13.66,Default,NTP,0000,0000,0000,,Y... Yay!
+Dialogue: 0,0:24:13.66,0:24:15.24,Default,NTP,0000,0000,0000,,Excellent!
+Dialogue: 0,0:24:16.62,0:24:17.99,Default,NTP,0000,0000,0000,,- W-Well...\N- Yes?
+Dialogue: 0,0:24:18.33,0:24:20.66,Default,NTP,0000,0000,0000,,I'm going back to the rooting section.
+Dialogue: 0,0:24:20.66,0:24:21.75,Default,NTP,0000,0000,0000,,Okay.
+Dialogue: 0,0:24:22.66,0:24:24.08,Default,NTP,0000,0000,0000,,Good for you!
+Dialogue: 0,0:24:24.08,0:24:26.29,Default,NTP,0000,0000,0000,,Uh, see you later!
+Dialogue: 0,0:24:26.54,0:24:28.67,Default,NTP,0000,0000,0000,,- That went well!\N- We're rooting for you!
+Dialogue: 0,0:24:29.75,0:24:34.18,Default,NTP,0000,0000,0000,,Well, how kind am I,\Nto help a girl who lost her key?
+Dialogue: 0,0:24:34.18,0:24:37.93,Default,NTP,0000,0000,0000,,I imagine Tsukimi would reward me\Nwith her barrette for being so kind.
+Dialogue: 0,0:24:37.93,0:24:39.35,Default,NTP,0000,0000,0000,,I'm not giving it to you.
+Dialogue: 0,0:24:40.10,0:24:41.60,Default,NTP,0000,0000,0000,,No chance.
+Dialogue: 0,0:24:42.68,0:24:44.77,Default,NTP,0000,0000,0000,,{\i1}Seriously, what's with them?{\i0}
+Dialogue: 0,0:24:45.10,0:24:47.73,Default,NTP,0000,0000,0000,,Since I found you, I'm going to call Hose.
+Dialogue: 0,0:24:48.73,0:24:49.73,Default,NTP,0000,0000,0000,,{\i1}This feeling!{\i0}
+Dialogue: 0,0:24:49.90,0:24:51.65,Default,NTP,0000,0000,0000,,{\i1}Oh, no!{\i0}
+Dialogue: 0,0:24:51.65,0:24:53.19,Default,NTP,0000,0000,0000,,We got Joro!
+Dialogue: 0,0:24:53.19,0:24:55.11,Default,NTP,0000,0000,0000,,You can't escape now!
+Dialogue: 0,0:24:56.36,0:24:59.12,Default,NTP,0000,0000,0000,,{\i1}Making matters worse,\Nthe airheads have me anchored!{\i0}
+Dialogue: 0,0:24:59.41,0:25:01.54,Default,NTP,0000,0000,0000,,H-Hey, Tsukimi.
+Dialogue: 0,0:25:01.54,0:25:02.62,Default,NTP,0000,0000,0000,,What?
+Dialogue: 0,0:25:02.62,0:25:07.38,Default,NTP,0000,0000,0000,,If you help me here,\NI'll try to help you get with Hose.
+Dialogue: 0,0:25:07.38,0:25:08.46,Default,NTP,0000,0000,0000,,No thanks.
+Dialogue: 0,0:25:08.46,0:25:10.46,Default,NTP,0000,0000,0000,,I don't like that kind of thing.
+Dialogue: 0,0:25:10.46,0:25:16.47,Default,NTP,0000,0000,0000,,{\i1}Damn it. Can't this sub-heroine specialist\Nact out of her own self-interest for once?{\i0}
+Dialogue: 0,0:25:16.80,0:25:19.68,Default,NTP,0000,0000,0000,,I'm going to help Hose.\NI won't give you my barrette.
+Dialogue: 0,0:25:21.06,0:25:24.06,Default,NTP,0000,0000,0000,,{\i1}I won't give up.\NI have to do something before he gets here!{\i0}
+Dialogue: 0,0:25:24.06,0:25:25.14,Default,NTP,0000,0000,0000,,Hey there.
+Dialogue: 0,0:25:26.94,0:25:27.90,Default,NTP,0000,0000,0000,,Short time no see!
+Dialogue: 0,0:25:27.90,0:25:29.27,Default,NTP,0000,0000,0000,,{\i1}He's here!{\i0}
+Dialogue: 0,0:25:29.27,0:25:32.69,Default,NTP,0000,0000,0000,,Joro, the two of you are here.
+Dialogue: 0,0:25:33.36,0:25:35.11,Default,NTP,0000,0000,0000,,Then it's showtime!
+Dialogue: 0,0:25:36.57,0:25:38.74,Default,NTP,0000,0000,0000,,Worst day ever!
+Dialogue: 0,0:25:39.95,0:25:41.83,Default,NTP,0000,0000,0000,,Thank you, everyone.
+Dialogue: 0,0:25:43.75,0:25:44.79,Default,NTP,0000,0000,0000,,Well, Joro...
+Dialogue: 0,0:25:46.46,0:25:48.25,Default,NTP,0000,0000,0000,,Why don't we talk, just you and me?
+Dialogue: 0,0:25:48.71,0:25:50.08,Default,NTP,0000,0000,0000,,Before the final judgment.
+Dialogue: 0,0:25:51.96,0:25:53.96,Default,NTP,0000,0000,0000,,{\an4}NISHIKIZUTA\NTOSHOBU
+Dialogue: 0,0:26:06.18,0:26:08.48,Default,NTP,0000,0000,0000,,Finally the turnaround point.
+Dialogue: 0,0:26:09.81,0:26:14.94,Default,NTP,0000,0000,0000,,{\i1}Ever since middle school started, I had a blast.{\i0}
+Dialogue: 0,0:26:15.44,0:26:21.12,Default,NTP,0000,0000,0000,,{\i1}There are various reasons,\Nbut the biggest one was Joro.{\i0}
+Dialogue: 0,0:26:21.87,0:26:24.08,Default,NTP,0000,0000,0000,,{\i1}Every day was so much fun.{\i0}
+Dialogue: 0,0:26:25.08,0:26:27.08,Default,NTP,0000,0000,0000,,{\i1}That's why I didn't realize it.{\i0}
+Dialogue: 0,0:26:28.08,0:26:30.54,Default,NTP,0000,0000,0000,,{\i1}I didn't realize my big mistake.{\i0}
+Dialogue: 0,0:26:31.08,0:26:34.21,Default,NTP,0000,0000,0000,,I actually hate Oga.
+Dialogue: 0,0:26:34.34,0:26:38.68,Default,NTP,0000,0000,0000,,Why, Shiba? You've been pitcher and catcher\Ntogether since elementary school.
+Dialogue: 0,0:26:38.93,0:26:42.89,Default,NTP,0000,0000,0000,,After all, he became a starter\Nright after beginning middle school.
+Dialogue: 0,0:26:43.26,0:26:46.64,Default,NTP,0000,0000,0000,,Meanwhile, I finally made it after two years.
+Dialogue: 0,0:26:46.64,0:26:48.06,Default,NTP,0000,0000,0000,,Shiba.
+Dialogue: 0,0:26:48.48,0:26:50.77,Default,NTP,0000,0000,0000,,{\an8}It was the same thing in elementary school.
+Dialogue: 0,0:26:50.94,0:26:52.81,Default,NTP,0000,0000,0000,,{\an8}He was the coach's favorite in no time.
+Dialogue: 0,0:26:53.06,0:26:55.78,Default,NTP,0000,0000,0000,,Yeah, but isn't that inevitable,\Ngiven how good he is?
+Dialogue: 0,0:26:56.69,0:27:00.03,Default,NTP,0000,0000,0000,,His ability? Yeah, that may be part of it, but...
+Dialogue: 0,0:27:01.49,0:27:04.24,Default,NTP,0000,0000,0000,,He's good at brown-nosing.
+Dialogue: 0,0:27:06.70,0:27:09.50,Default,NTP,0000,0000,0000,,Hey bastard, what did you just say?
+Dialogue: 0,0:27:12.29,0:27:14.96,Default,NTP,0000,0000,0000,,{\i1}When that happened, I was shocked.{\i0}
+Dialogue: 0,0:27:15.09,0:27:22.64,Default,NTP,0000,0000,0000,,{\i1}Doesn't that make sense? He was just like me,\Nhiding his true self so people would like him.{\i0}
+Dialogue: 0,0:27:22.64,0:27:23.97,Default,NTP,0000,0000,0000,,{\i1}Yet he confronted Shiba.{\i0}
+Dialogue: 0,0:27:24.22,0:27:26.31,Default,NTP,0000,0000,0000,,What? It's none of your business.
+Dialogue: 0,0:27:26.31,0:27:29.18,Default,NTP,0000,0000,0000,,Take back what you said a minute ago.
+Dialogue: 0,0:27:29.98,0:27:32.19,Default,NTP,0000,0000,0000,,A minute ago? What are you talking about?
+Dialogue: 0,0:27:32.69,0:27:34.61,Default,NTP,0000,0000,0000,,Brown-nosing?
+Dialogue: 0,0:27:34.61,0:27:36.27,Default,NTP,0000,0000,0000,,You're wrong.
+Dialogue: 0,0:27:36.27,0:27:39.90,Default,NTP,0000,0000,0000,,Sun-chan just wants to get better\Nat baseball and that's all.
+Dialogue: 0,0:27:40.49,0:27:44.66,Default,NTP,0000,0000,0000,,So much that he asked an upperclassman\Nto stay after practice and help him train!
+Dialogue: 0,0:27:46.12,0:27:48.91,Default,NTP,0000,0000,0000,,Just another example of Oga\Ngetting special treatment!
+Dialogue: 0,0:27:48.91,0:27:50.50,Default,NTP,0000,0000,0000,,That's why I hate him.
+Dialogue: 0,0:27:50.50,0:27:53.29,Default,NTP,0000,0000,0000,,He didn't ask you to train with him?
+Dialogue: 0,0:27:53.58,0:27:55.42,Default,NTP,0000,0000,0000,,W-Well...
+Dialogue: 0,0:27:56.67,0:28:01.97,Default,NTP,0000,0000,0000,,I don't forgive anyone who runs their mouth off\Nwith lies designed to sabotage my best friend!
+Dialogue: 0,0:28:01.97,0:28:04.43,Default,NTP,0000,0000,0000,,So take it back!
+Dialogue: 0,0:28:04.43,0:28:06.39,Default,NTP,0000,0000,0000,,A-All right! I take it back!
+Dialogue: 0,0:28:06.85,0:28:08.10,Default,NTP,0000,0000,0000,,Then we're good.
+Dialogue: 0,0:28:08.26,0:28:10.48,Default,NTP,0000,0000,0000,,H-Hey, let's go.
+Dialogue: 0,0:28:10.48,0:28:11.68,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:28:17.61,0:28:18.98,Default,NTP,0000,0000,0000,,I was so scared.
+Dialogue: 0,0:28:20.11,0:28:22.53,Default,NTP,0000,0000,0000,,I said too much again.
+Dialogue: 0,0:28:22.53,0:28:25.20,Default,NTP,0000,0000,0000,,This is why I hate this version of me.
+Dialogue: 0,0:28:27.41,0:28:28.95,Default,NTP,0000,0000,0000,,I was wrong.
+Dialogue: 0,0:28:30.16,0:28:32.62,Default,NTP,0000,0000,0000,,He isn't like me.
+Dialogue: 0,0:28:33.58,0:28:35.92,Default,NTP,0000,0000,0000,,{\i1}He wasn't doing it so people would like him.{\i0}
+Dialogue: 0,0:28:36.29,0:28:39.63,Default,NTP,0000,0000,0000,,{\i1}He kept his true self hidden so he could protect\Nthose who were closest to him.{\i0}
+Dialogue: 0,0:28:40.30,0:28:42.76,Default,NTP,0000,0000,0000,,{\i1}That's the kind of man Joro is.{\i0}
+Dialogue: 0,0:28:49.39,0:28:53.69,Default,NTP,0000,0000,0000,,{\i1}He thinks judgment is at hand,\Nbut only gave me a perfect opportunity.{\i0}
+Dialogue: 0,0:28:53.69,0:28:56.40,Default,NTP,0000,0000,0000,,{\i1}I'll wait for my chance\Nand then make a break for it!{\i0}
+Dialogue: 0,0:28:57.15,0:28:59.82,Default,NTP,0000,0000,0000,,So what did you want to talk about?
+Dialogue: 0,0:28:59.82,0:29:02.99,Default,NTP,0000,0000,0000,,Actually, I'd like to make a slight adjustment\Nto the punishment part.
+Dialogue: 0,0:29:06.16,0:29:08.70,Default,NTP,0000,0000,0000,,{\an8}Make an adjustment?
+Dialogue: 0,0:29:08.99,0:29:12.91,Default,NTP,0000,0000,0000,,{\i1}Number four, third baseman, Tokusho.{\i0}
+Dialogue: 0,0:29:21.13,0:29:22.96,Default,NTP,0000,0000,0000,,{\i1}I'm not Joro.{\i0}
+Dialogue: 0,0:29:27.26,0:29:29.30,Default,NTP,0000,0000,0000,,{\i1}I can't become Joro!{\i0}
+Dialogue: 0,0:29:33.43,0:29:34.06,Default,NTP,0000,0000,0000,,Right!
+Dialogue: 0,0:29:35.81,0:29:36.90,Default,NTP,0000,0000,0000,,- Go!\N- We can get a run!
+Dialogue: 0,0:29:38.44,0:29:40.11,Default,NTP,0000,0000,0000,,Don't intercept it!
+Dialogue: 0,0:29:47.74,0:29:48.70,Default,NTP,0000,0000,0000,,Out!
+Dialogue: 0,0:29:49.41,0:29:51.70,Default,NTP,0000,0000,0000,,Shiba, you...
+Dialogue: 0,0:29:54.91,0:29:56.96,Default,NTP,0000,0000,0000,,Make an adjustment?
+Dialogue: 0,0:29:58.00,0:29:59.29,Default,NTP,0000,0000,0000,,In what way?
+Dialogue: 0,0:29:59.46,0:30:05.63,Default,NTP,0000,0000,0000,,Well, right now, the loser\Ncan't approach or talk to Sumireko.
+Dialogue: 0,0:30:05.63,0:30:06.88,Default,NTP,0000,0000,0000,,But I want to add...
+Dialogue: 0,0:30:06.88,0:30:11.43,Default,NTP,0000,0000,0000,,The loser can't approach or talk\Nto any of Sumireko's friends either.
+Dialogue: 0,0:30:13.10,0:30:16.89,Default,NTP,0000,0000,0000,,I want you to lose everything.
+Dialogue: 0,0:30:18.39,0:30:19.60,Default,NTP,0000,0000,0000,,Hey...
+Dialogue: 0,0:30:20.94,0:30:21.81,Default,NTP,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:30:22.48,0:30:25.44,Default,NTP,0000,0000,0000,,Who the hell are you?
+Dialogue: 0,0:30:25.82,0:30:28.53,Default,NTP,0000,0000,0000,,I'm Hazuki. Yasuo Hazuki.
+Dialogue: 0,0:30:28.82,0:30:30.91,Default,NTP,0000,0000,0000,,Your former friend and now...
+Dialogue: 0,0:30:30.91,0:30:36.08,Default,NTP,0000,0000,0000,,I'm the man who is trying to expunge\Nevery trace of you from within Sumireko.
+Dialogue: 0,0:30:37.87,0:30:39.58,Default,NTP,0000,0000,0000,,I've been thinking about it for a while now.
+Dialogue: 0,0:30:39.87,0:30:43.88,Default,NTP,0000,0000,0000,,What you said and what it really means.
+Dialogue: 0,0:30:44.00,0:30:45.55,Default,NTP,0000,0000,0000,,Then I finally understood.
+Dialogue: 0,0:30:46.05,0:30:48.42,Default,NTP,0000,0000,0000,,Wait, you mean...
+Dialogue: 0,0:30:48.72,0:30:54.14,Default,NTP,0000,0000,0000,,There are feelings you show on the surface\Nand then the other ones you have.
+Dialogue: 0,0:30:54.89,0:30:56.85,Default,NTP,0000,0000,0000,,{\i1}He realized?{\i0}
+Dialogue: 0,0:30:57.27,0:31:00.60,Default,NTP,0000,0000,0000,,{\i1}That he's the protagonist\Nof the romantic comedy.{\i0}
+Dialogue: 0,0:31:01.52,0:31:03.48,Default,NTP,0000,0000,0000,,I know everything.
+Dialogue: 0,0:31:03.82,0:31:06.69,Default,NTP,0000,0000,0000,,The feelings of the girls around me.
+Dialogue: 0,0:31:06.99,0:31:10.82,Default,NTP,0000,0000,0000,,And Sumireko's true feelings, too.
+Dialogue: 0,0:31:11.28,0:31:13.78,Default,NTP,0000,0000,0000,,{\i1}He already has a firm grasp of everything.{\i0}
+Dialogue: 0,0:31:15.12,0:31:17.00,Default,NTP,0000,0000,0000,,{\i1}Even the feelings under the surface.{\i0}
+Dialogue: 0,0:31:17.37,0:31:21.46,Default,NTP,0000,0000,0000,,That's why I'm going to eradicate you, Joro.
+Dialogue: 0,0:31:21.46,0:31:23.88,Default,NTP,0000,0000,0000,,The you that takes up space\Nin Sumireko's heart.
+Dialogue: 0,0:31:24.38,0:31:27.05,Default,NTP,0000,0000,0000,,{\an8}That's why I'm going to fine-tune\Nthe punishment.
+Dialogue: 0,0:31:27.38,0:31:29.13,Default,NTP,0000,0000,0000,,{\an8}It's my final decision.
+Dialogue: 0,0:31:29.47,0:31:32.09,Default,NTP,0000,0000,0000,,{\an8}Fine with me. Let's go with it.
+Dialogue: 0,0:31:32.59,0:31:34.80,Default,NTP,0000,0000,0000,,You seem very confident.
+Dialogue: 0,0:31:34.97,0:31:36.35,Default,NTP,0000,0000,0000,,Yeah, well...
+Dialogue: 0,0:31:36.35,0:31:41.31,Default,NTP,0000,0000,0000,,It looks like you've underestimated our bond.
+Dialogue: 0,0:31:41.77,0:31:44.23,Default,NTP,0000,0000,0000,,You're about to lose that bond.
+Dialogue: 0,0:31:44.52,0:31:47.44,Default,NTP,0000,0000,0000,,No, I won't. Not until the day I die.
+Dialogue: 0,0:31:47.82,0:31:49.90,Default,NTP,0000,0000,0000,,Then why don't we pull the trigger and see?
+Dialogue: 0,0:31:49.90,0:31:53.49,Default,NTP,0000,0000,0000,,It's time for the hammy background actor\Nto shuffle off the stage.
+Dialogue: 0,0:31:55.20,0:31:55.95,Default,NTP,0000,0000,0000,,{\an4}NISHIKIZUTA\NTOSHOBU
+Dialogue: 0,0:31:59.50,0:32:01.71,Default,NTP,0000,0000,0000,,{\i1}I can only throw for one more inning.{\i0}
+Dialogue: 0,0:32:01.87,0:32:03.63,Default,NTP,0000,0000,0000,,{\i1}If we go into extra innings...{\i0}
+Dialogue: 0,0:32:08.88,0:32:10.67,Default,NTP,0000,0000,0000,,Empty...
+Dialogue: 0,0:32:12.05,0:32:19.31,Default,NTP,0000,0000,0000,,{\i1}After I found out about the true Joro,\NI had mixed feelings, but I was still happy.{\i0}
+Dialogue: 0,0:32:20.85,0:32:23.10,Default,NTP,0000,0000,0000,,It's tough studying for entrance exams.
+Dialogue: 0,0:32:23.56,0:32:25.31,Default,NTP,0000,0000,0000,,Thanks for helping me out again.
+Dialogue: 0,0:32:25.65,0:32:27.90,Default,NTP,0000,0000,0000,,Not at all. I don't mind.
+Dialogue: 0,0:32:28.23,0:32:33.66,Default,NTP,0000,0000,0000,,{\i1}She seemed like an innocent, sweet girl.\NI was in love with her.{\i0}
+Dialogue: 0,0:32:34.41,0:32:38.83,Default,NTP,0000,0000,0000,,I wonder if we'll be able to study\Nwith Joro and Himawari too tomorrow.
+Dialogue: 0,0:32:38.99,0:32:43.54,Default,NTP,0000,0000,0000,,Probably. Today those two\Njust happened to have other plans.
+Dialogue: 0,0:32:44.58,0:32:45.54,Default,NTP,0000,0000,0000,,I see.
+Dialogue: 0,0:32:53.05,0:32:55.47,Default,NTP,0000,0000,0000,,- L-Listen—\N- H-Hey.
+Dialogue: 0,0:32:56.72,0:33:00.56,Default,NTP,0000,0000,0000,,Oga, I want to talk to you about something.
+Dialogue: 0,0:33:01.35,0:33:02.98,Default,NTP,0000,0000,0000,,If it's okay?
+Dialogue: 0,0:33:03.31,0:33:04.27,Default,NTP,0000,0000,0000,,What's up?
+Dialogue: 0,0:33:05.90,0:33:07.27,Default,NTP,0000,0000,0000,,Um...
+Dialogue: 0,0:33:12.28,0:33:15.45,Default,NTP,0000,0000,0000,,First, would you sit next to me?
+Dialogue: 0,0:33:15.74,0:33:18.37,Default,NTP,0000,0000,0000,,Y-Yeah. Sure.
+Dialogue: 0,0:33:22.33,0:33:25.75,Default,NTP,0000,0000,0000,,A-Actually, um...
+Dialogue: 0,0:33:26.04,0:33:29.42,Default,NTP,0000,0000,0000,,There's someone I like.
+Dialogue: 0,0:33:29.42,0:33:30.50,Default,NTP,0000,0000,0000,,Someone you like?
+Dialogue: 0,0:33:30.92,0:33:35.30,Default,NTP,0000,0000,0000,,When I think about him, my chest feels tight.
+Dialogue: 0,0:33:35.30,0:33:39.14,Default,NTP,0000,0000,0000,,But even just getting to see him\Nevery day makes me happy.
+Dialogue: 0,0:33:42.93,0:33:44.27,Default,NTP,0000,0000,0000,,You see, I...
+Dialogue: 0,0:33:54.24,0:33:57.16,Default,NTP,0000,0000,0000,,I'm in love with your best friend, Joro.
+Dialogue: 0,0:34:07.29,0:34:10.67,Default,NTP,0000,0000,0000,,This is our big chance!
+Dialogue: 0,0:34:12.75,0:34:13.71,Default,NTP,0000,0000,0000,,Shiba.
+Dialogue: 0,0:34:14.96,0:34:16.17,Default,NTP,0000,0000,0000,,Strike!
+Dialogue: 0,0:34:16.47,0:34:18.43,Default,NTP,0000,0000,0000,,Trying to hit a homer again?
+Dialogue: 0,0:34:19.72,0:34:20.93,Default,NTP,0000,0000,0000,,Strike two!
+Dialogue: 0,0:34:22.26,0:34:25.48,Default,NTP,0000,0000,0000,,{\i1}It's okay. Baseball is about teamwork.{\i0}
+Dialogue: 0,0:34:25.48,0:34:27.56,Default,NTP,0000,0000,0000,,{\i1}If Shiba can't do it, I'll take a crack.{\i0}
+Dialogue: 0,0:34:29.69,0:34:30.52,Default,NTP,0000,0000,0000,,Ball!
+Dialogue: 0,0:34:37.45,0:34:38.61,Default,NTP,0000,0000,0000,,Is he...
+Dialogue: 0,0:34:39.61,0:34:41.12,Default,NTP,0000,0000,0000,,{\an8}{\i1}Hey, Joro.{\i0}
+Dialogue: 0,0:34:41.99,0:34:46.16,Default,NTP,0000,0000,0000,,{\an8}{\i1}Bottom of the ninth, one out, a man on third.\NThe score is tied.{\i0}
+Dialogue: 0,0:34:46.16,0:34:48.33,Default,NTP,0000,0000,0000,,{\an8}{\i1}One run in, and we win.{\i0}
+Dialogue: 0,0:34:48.33,0:34:52.96,Default,NTP,0000,0000,0000,,{\an8}{\i1}At a time like that,\Nwhat do you think the batter should do?{\i0}
+Dialogue: 0,0:34:56.63,0:34:57.42,Default,NTP,0000,0000,0000,,Safe!
+Dialogue: 0,0:34:57.42,0:34:58.30,Default,NTP,0000,0000,0000,,First!
+Dialogue: 0,0:34:59.13,0:34:59.84,Default,NTP,0000,0000,0000,,Out!
+Dialogue: 0,0:35:01.43,0:35:03.01,Default,NTP,0000,0000,0000,,A squeeze bunt...
+Dialogue: 0,0:35:03.01,0:35:05.10,Default,NTP,0000,0000,0000,,Shiba bunted,
+Dialogue: 0,0:35:05.77,0:35:07.48,Default,NTP,0000,0000,0000,,and we scored a run.
+Dialogue: 0,0:35:08.81,0:35:10.94,Default,NTP,0000,0000,0000,,Is that what he's been going for all along?
+Dialogue: 0,0:35:11.35,0:35:13.65,Default,NTP,0000,0000,0000,,Was he taking a series of full swings\Non purpose?
+Dialogue: 0,0:35:15.48,0:35:17.28,Default,NTP,0000,0000,0000,,I can finally see it!
+Dialogue: 0,0:35:17.28,0:35:22.91,Default,NTP,0000,0000,0000,,The day I make my debut as an executive,\Ncharismatic, international, galactic, extreme idol!
+Dialogue: 0,0:35:23.16,0:35:25.58,Default,NTP,0000,0000,0000,,And so, Oga!
+Dialogue: 0,0:35:26.33,0:35:29.25,Default,NTP,0000,0000,0000,,Please use this for our final defense!
+Dialogue: 0,0:35:31.54,0:35:32.75,Default,NTP,0000,0000,0000,,This is...
+Dialogue: 0,0:35:33.84,0:35:40.01,Default,NTP,0000,0000,0000,,That hat is imbued with the world's biggest desire\Nfor you to win, Oga.
+Dialogue: 0,0:35:40.22,0:35:42.51,Default,NTP,0000,0000,0000,,O-Oh. Thank you.
+Dialogue: 0,0:35:44.72,0:35:47.10,Default,NTP,0000,0000,0000,,L-Listen, Shiba...
+Dialogue: 0,0:35:47.68,0:35:49.60,Default,NTP,0000,0000,0000,,That bunt saved us.
+Dialogue: 0,0:35:49.60,0:35:52.65,Default,NTP,0000,0000,0000,,As expected... from my partner.
+Dialogue: 0,0:35:54.86,0:35:56.36,Default,NTP,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:35:57.90,0:35:59.69,Default,NTP,0000,0000,0000,,I'm giving this back to you.
+Dialogue: 0,0:36:02.24,0:36:03.78,Default,NTP,0000,0000,0000,,This is...
+Dialogue: 0,0:36:04.07,0:36:07.08,Default,NTP,0000,0000,0000,,I've been jealous of you all these years, Oga.
+Dialogue: 0,0:36:07.87,0:36:11.71,Default,NTP,0000,0000,0000,,I was envious. Because everyone relied on you.
+Dialogue: 0,0:36:13.00,0:36:15.96,Default,NTP,0000,0000,0000,,I... wanted to be you, Oga.
+Dialogue: 0,0:36:18.71,0:36:21.80,Default,NTP,0000,0000,0000,,But I didn't have it in me.
+Dialogue: 0,0:36:21.80,0:36:25.68,Default,NTP,0000,0000,0000,,That was so frustrating and yet,\NI still wanted to win badly.
+Dialogue: 0,0:36:26.97,0:36:29.47,Default,NTP,0000,0000,0000,,So badly that I made the mistake\Nof choosing dirty tricks.
+Dialogue: 0,0:36:29.93,0:36:31.77,Default,NTP,0000,0000,0000,,I'm sorry, for all these years!
+Dialogue: 0,0:36:32.52,0:36:33.69,Default,NTP,0000,0000,0000,,You don't have to apologize.
+Dialogue: 0,0:36:35.86,0:36:38.40,Default,NTP,0000,0000,0000,,I'm the same.
+Dialogue: 0,0:36:39.32,0:36:41.19,Default,NTP,0000,0000,0000,,I admired this one guy.
+Dialogue: 0,0:36:41.65,0:36:44.11,Default,NTP,0000,0000,0000,,I wanted to beat him\Nand didn't care how I had to do it.
+Dialogue: 0,0:36:44.57,0:36:48.49,Default,NTP,0000,0000,0000,,So I made the mistake\Nof going with dirty tricks, too.
+Dialogue: 0,0:36:48.99,0:36:52.54,Default,NTP,0000,0000,0000,,But no matter what I did, I didn't win.
+Dialogue: 0,0:36:53.08,0:36:54.42,Default,NTP,0000,0000,0000,,{\an8}CHALLENGE
+Dialogue: 0,0:36:53.08,0:36:57.13,Default,NTP,0000,0000,0000,,Every time, he would make me realize\Nthe vast gulf between our strengths.
+Dialogue: 0,0:36:57.92,0:36:59.71,Default,NTP,0000,0000,0000,,I wanted to get close to that level.
+Dialogue: 0,0:36:59.92,0:37:01.55,Default,NTP,0000,0000,0000,,I wanted to become him.
+Dialogue: 0,0:37:02.34,0:37:03.17,Default,NTP,0000,0000,0000,,But...
+Dialogue: 0,0:37:04.97,0:37:07.68,Default,NTP,0000,0000,0000,,I can't be anyone but myself.
+Dialogue: 0,0:37:09.06,0:37:10.31,Default,NTP,0000,0000,0000,,Oga...
+Dialogue: 0,0:37:12.27,0:37:15.81,Default,NTP,0000,0000,0000,,So your Joro was me, huh?
+Dialogue: 0,0:37:16.77,0:37:18.48,Default,NTP,0000,0000,0000,,All right, bottom of the ninth!
+Dialogue: 0,0:37:18.48,0:37:19.65,Default,NTP,0000,0000,0000,,You and me...
+Dialogue: 0,0:37:19.65,0:37:23.11,Default,NTP,0000,0000,0000,,No, all of us together, let's win this thing!
+Dialogue: 0,0:37:23.70,0:37:26.11,Default,NTP,0000,0000,0000,,We can do it, can't we, partner?
+Dialogue: 0,0:37:27.28,0:37:30.20,Default,NTP,0000,0000,0000,,You bet, Sun-chan!
+Dialogue: 0,0:37:31.58,0:37:34.08,Default,NTP,0000,0000,0000,,Joro, how dare you trick me like that?
+Dialogue: 0,0:37:34.54,0:37:36.42,Default,NTP,0000,0000,0000,,But now we're all here.
+Dialogue: 0,0:37:39.42,0:37:42.59,Default,NTP,0000,0000,0000,,Sorry, Pansy. The situation has changed a bit.
+Dialogue: 0,0:37:43.42,0:37:46.59,Default,NTP,0000,0000,0000,,Sumireko. I'm not the person I was before.
+Dialogue: 0,0:37:46.59,0:37:48.80,Default,NTP,0000,0000,0000,,I swear I'll beat Joro here.
+Dialogue: 0,0:37:49.30,0:37:50.56,Default,NTP,0000,0000,0000,,Hey, Pansy.
+Dialogue: 0,0:37:51.39,0:37:55.73,Default,NTP,0000,0000,0000,,I want you to watch to the very end\Nand then decide what to do.
+Dialogue: 0,0:37:59.77,0:38:00.69,Default,NTP,0000,0000,0000,,Okay.
+Dialogue: 0,0:38:01.23,0:38:03.61,Default,NTP,0000,0000,0000,,Well, let's get this over with.
+Dialogue: 0,0:38:03.61,0:38:04.74,Default,NTP,0000,0000,0000,,Right, Tsukimicchi?
+Dialogue: 0,0:38:05.95,0:38:06.82,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:38:09.66,0:38:11.16,Default,NTP,0000,0000,0000,,Before that...
+Dialogue: 0,0:38:11.53,0:38:12.66,Default,NTP,0000,0000,0000,,Joro.
+Dialogue: 0,0:38:13.29,0:38:16.62,Default,NTP,0000,0000,0000,,Before you make your decision,\Nlet's have a warm-up match.
+Dialogue: 0,0:38:21.46,0:38:24.13,Default,NTP,0000,0000,0000,,What are you doing, Cosmoscchi?
+Dialogue: 0,0:38:24.13,0:38:26.97,Default,NTP,0000,0000,0000,,Right now, you're a nuisance.
+Dialogue: 0,0:38:27.18,0:38:29.09,Default,NTP,0000,0000,0000,,Move, Himawari.
+Dialogue: 0,0:38:30.05,0:38:31.55,Default,NTP,0000,0000,0000,,You can't do the opposite!
+Dialogue: 0,0:38:34.31,0:38:36.52,Default,NTP,0000,0000,0000,,The opposite? What do you mean?
+Dialogue: 0,0:38:36.85,0:38:38.77,Default,NTP,0000,0000,0000,,Cherry, Tsukimi.
+Dialogue: 0,0:38:38.77,0:38:43.48,Default,NTP,0000,0000,0000,,Don't use Pansy to make yourselves give up\Non your own love.
+Dialogue: 0,0:38:45.15,0:38:49.99,Default,NTP,0000,0000,0000,,I'm sorry. To be honest,\NI realized that when we talked at the cafe.
+Dialogue: 0,0:38:49.99,0:38:51.74,Default,NTP,0000,0000,0000,,We were the same way.
+Dialogue: 0,0:38:52.03,0:38:53.99,Default,NTP,0000,0000,0000,,S-Same?
+Dialogue: 0,0:38:54.95,0:38:58.67,Default,NTP,0000,0000,0000,,Before, we were in love with someone else.
+Dialogue: 0,0:38:59.08,0:39:04.92,Default,NTP,0000,0000,0000,,Then he asked us to help him succeed\Nin getting together with Pansy.
+Dialogue: 0,0:39:05.30,0:39:08.93,Default,NTP,0000,0000,0000,,I didn't want him to hate me, so I helped.
+Dialogue: 0,0:39:10.09,0:39:11.39,Default,NTP,0000,0000,0000,,Both of you?
+Dialogue: 0,0:39:11.85,0:39:14.18,Default,NTP,0000,0000,0000,,I'm ashamed of myself then.
+Dialogue: 0,0:39:14.76,0:39:16.68,Default,NTP,0000,0000,0000,,That's how I figured it out.
+Dialogue: 0,0:39:17.43,0:39:23.06,Default,NTP,0000,0000,0000,,You two were lying about your own feelings\Nand acting so the person you love wouldn't hate you.
+Dialogue: 0,0:39:23.36,0:39:25.57,Default,NTP,0000,0000,0000,,We're not lying.
+Dialogue: 0,0:39:26.11,0:39:29.70,Default,NTP,0000,0000,0000,,The truth is you don't want him to win,\Nbut you're trying to help him win, right?
+Dialogue: 0,0:39:31.20,0:39:32.16,Default,NTP,0000,0000,0000,,No...
+Dialogue: 0,0:39:32.53,0:39:35.41,Default,NTP,0000,0000,0000,,Then why did you ask for help?
+Dialogue: 0,0:39:38.54,0:39:40.33,Default,NTP,0000,0000,0000,,{\i1}Joro. Please help.{\i0}
+Dialogue: 0,0:39:40.79,0:39:45.21,Default,NTP,0000,0000,0000,,You wanted an excuse so you could completely\Ngive up on your feelings, didn't you?
+Dialogue: 0,0:39:48.97,0:39:50.88,Default,NTP,0000,0000,0000,,You saw right through us?
+Dialogue: 0,0:39:51.18,0:39:53.64,Default,NTP,0000,0000,0000,,That's right. Exactly!
+Dialogue: 0,0:39:54.43,0:39:56.39,Default,NTP,0000,0000,0000,,It's all your fault!
+Dialogue: 0,0:39:56.60,0:40:00.56,Default,NTP,0000,0000,0000,,If it hadn't been for you,\Nwe would've always been able to...
+Dialogue: 0,0:40:04.02,0:40:07.86,Default,NTP,0000,0000,0000,,But I have to apologize to Jorocchi.
+Dialogue: 0,0:40:08.19,0:40:09.57,Default,NTP,0000,0000,0000,,M-Me?
+Dialogue: 0,0:40:09.74,0:40:15.08,Default,NTP,0000,0000,0000,,Sorry. That first time we met,\NI'm the one who beat up that book.
+Dialogue: 0,0:40:16.12,0:40:18.08,Default,NTP,0000,0000,0000,,But we were looking for it together.
+Dialogue: 0,0:40:18.08,0:40:22.58,Default,NTP,0000,0000,0000,,We were, but before we started\Nlooking for it together, I spotted it.
+Dialogue: 0,0:40:22.58,0:40:25.54,Default,NTP,0000,0000,0000,,I recognized the book and...
+Dialogue: 0,0:40:27.21,0:40:30.47,Default,NTP,0000,0000,0000,,{\an8}Why did he choose you and not us?
+Dialogue: 0,0:40:30.88,0:40:33.22,Default,NTP,0000,0000,0000,,It's unforgivable. It's not fair.
+Dialogue: 0,0:40:36.22,0:40:37.89,Default,NTP,0000,0000,0000,,Himawari?
+Dialogue: 0,0:40:37.89,0:40:38.89,Default,NTP,0000,0000,0000,,You're wrong.
+Dialogue: 0,0:40:39.27,0:40:41.31,Default,NTP,0000,0000,0000,,At first, that's what I thought, too.
+Dialogue: 0,0:40:41.31,0:40:43.10,Default,NTP,0000,0000,0000,,That Pansy wasn't playing fair.
+Dialogue: 0,0:40:43.48,0:40:46.40,Default,NTP,0000,0000,0000,,But that was my mistake.\NPansy didn't do anything wrong!
+Dialogue: 0,0:40:46.40,0:40:49.40,Default,NTP,0000,0000,0000,,It's my own fault!\NBecause I didn't tell him how I felt!
+Dialogue: 0,0:40:49.78,0:40:51.28,Default,NTP,0000,0000,0000,,Just a little bit.
+Dialogue: 0,0:40:51.28,0:40:54.91,Default,NTP,0000,0000,0000,,Just muster a little bit of courage.\NThat's all I ask.
+Dialogue: 0,0:40:57.24,0:41:02.12,Default,NTP,0000,0000,0000,,It's okay. If you put your feelings\Nin your words, they'll get right through.
+Dialogue: 0,0:41:02.46,0:41:07.59,Default,NTP,0000,0000,0000,,That's right. Whatever happens,\NI have no intention of leaving his side.
+Dialogue: 0,0:41:08.80,0:41:11.05,Default,NTP,0000,0000,0000,,Joro and I will always be buddies!
+Dialogue: 0,0:41:11.30,0:41:12.92,Default,NTP,0000,0000,0000,,Please look at me.
+Dialogue: 0,0:41:12.92,0:41:16.18,Default,NTP,0000,0000,0000,,See? Even now, I can be with him like this.
+Dialogue: 0,0:41:17.39,0:41:22.14,Default,NTP,0000,0000,0000,,Jeez, all three of you\Nare more vicious than Sumirekocchi.
+Dialogue: 0,0:41:22.60,0:41:24.77,Default,NTP,0000,0000,0000,,But you're right.
+Dialogue: 0,0:41:25.19,0:41:29.86,Default,NTP,0000,0000,0000,,Hey, Hosecchi. Will you listen to us for a bit?
+Dialogue: 0,0:41:30.36,0:41:33.45,Default,NTP,0000,0000,0000,,Please listen to how I feel.
+Dialogue: 0,0:41:33.65,0:41:34.61,Default,NTP,0000,0000,0000,,Sure.
+Dialogue: 0,0:41:37.41,0:41:40.41,Default,NTP,0000,0000,0000,,I love you, Hose.
+Dialogue: 0,0:41:40.41,0:41:43.50,Default,NTP,0000,0000,0000,,So I want to be your girlfriend!
+Dialogue: 0,0:41:43.87,0:41:47.17,Default,NTP,0000,0000,0000,,I... love you, Hose.
+Dialogue: 0,0:41:47.33,0:41:50.21,Default,NTP,0000,0000,0000,,Let me be by your side more than anyone.
+Dialogue: 0,0:41:52.88,0:41:55.38,Default,NTP,0000,0000,0000,,I'm sorry. I can't agree to either wish.
+Dialogue: 0,0:41:55.76,0:41:57.84,Default,NTP,0000,0000,0000,,Yeah. I knew that.
+Dialogue: 0,0:42:00.68,0:42:02.68,Default,NTP,0000,0000,0000,,I feel refreshed!
+Dialogue: 0,0:42:02.89,0:42:06.98,Default,NTP,0000,0000,0000,,Now, can we get back\Nto the passing of the barrettes, huh?
+Dialogue: 0,0:42:06.98,0:42:08.10,Default,NTP,0000,0000,0000,,Tsukimicchi.
+Dialogue: 0,0:42:08.27,0:42:09.19,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:42:13.11,0:42:14.40,Default,NTP,0000,0000,0000,,Jorocchi.
+Dialogue: 0,0:42:14.40,0:42:16.15,Default,NTP,0000,0000,0000,,I'm giving you mine.
+Dialogue: 0,0:42:16.36,0:42:17.61,Default,NTP,0000,0000,0000,,For my own sake.
+Dialogue: 0,0:42:19.53,0:42:20.74,Default,NTP,0000,0000,0000,,Are you sure?
+Dialogue: 0,0:42:20.74,0:42:21.66,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:42:22.54,0:42:24.08,Default,NTP,0000,0000,0000,,Thank you.
+Dialogue: 0,0:42:24.41,0:42:28.58,Default,NTP,0000,0000,0000,,I don't want Hose to be sad.
+Dialogue: 0,0:42:29.17,0:42:32.05,Default,NTP,0000,0000,0000,,Thank you, Tsukimi.
+Dialogue: 0,0:42:32.80,0:42:38.18,Default,NTP,0000,0000,0000,,Out of the seven barrettes,\NHose has four and I have one.
+Dialogue: 0,0:42:39.80,0:42:41.55,Default,NTP,0000,0000,0000,,Joro, that clinches—
+Dialogue: 0,0:42:41.55,0:42:42.93,Default,NTP,0000,0000,0000,,Not yet.
+Dialogue: 0,0:42:43.43,0:42:45.06,Default,NTP,0000,0000,0000,,That was the warm-up.
+Dialogue: 0,0:42:45.06,0:42:48.65,Default,NTP,0000,0000,0000,,Now it's time to show my real strategy.
+Dialogue: 0,0:42:48.94,0:42:51.36,Default,NTP,0000,0000,0000,,What are you talking about, Joro?
+Dialogue: 0,0:42:51.94,0:42:54.23,Default,NTP,0000,0000,0000,,Hi. Sorry I took so long, Joro.
+Dialogue: 0,0:42:54.23,0:42:57.74,Default,NTP,0000,0000,0000,,Tsubaki! What are you doing here?\NI thought you had to work today.
+Dialogue: 0,0:42:57.90,0:43:02.45,Default,NTP,0000,0000,0000,,I had someone switch with me for a little bit.\NSo I could support Joro here.
+Dialogue: 0,0:43:02.70,0:43:04.08,Default,NTP,0000,0000,0000,,Here you go.
+Dialogue: 0,0:43:05.54,0:43:08.16,Default,NTP,0000,0000,0000,,W-Wait, what?
+Dialogue: 0,0:43:08.16,0:43:09.79,Default,NTP,0000,0000,0000,,Certainly, the rules state...
+Dialogue: 0,0:43:10.92,0:43:12.46,Default,NTP,0000,0000,0000,,That's right.
+Dialogue: 0,0:43:12.79,0:43:14.67,Default,NTP,0000,0000,0000,,So that's what it is.
+Dialogue: 0,0:43:14.96,0:43:20.89,Default,NTP,0000,0000,0000,,There's no rule that states\NI can only accept barrettes from you six.
+Dialogue: 0,0:43:20.89,0:43:26.06,Default,NTP,0000,0000,0000,,In other words, as long as there's a woman\Nwith a barrette, it's fair game.
+Dialogue: 0,0:43:26.06,0:43:27.93,Default,NTP,0000,0000,0000,,Oh, I see!
+Dialogue: 0,0:43:28.85,0:43:30.23,Default,NTP,0000,0000,0000,,You're sneaky, Joro!
+Dialogue: 0,0:43:30.52,0:43:33.19,Default,NTP,0000,0000,0000,,So you planned that from the beginning.
+Dialogue: 0,0:43:33.44,0:43:38.15,Default,NTP,0000,0000,0000,,That's right. I didn't just try to convince\NCherry and Tsukimi.
+Dialogue: 0,0:43:38.82,0:43:45.74,Default,NTP,0000,0000,0000,,I made my pitch to other girls too,\Nasking them to come right here and now!
+Dialogue: 0,0:43:46.49,0:43:49.29,Default,NTP,0000,0000,0000,,Sorry we're late!
+Dialogue: 0,0:43:49.50,0:43:52.00,Default,NTP,0000,0000,0000,,Short time no see, Kisaragi!
+Dialogue: 0,0:43:52.13,0:43:54.71,Default,NTP,0000,0000,0000,,Thanks for waiting for me!
+Dialogue: 0,0:43:54.96,0:43:56.67,Default,NTP,0000,0000,0000,,Here you go!
+Dialogue: 0,0:43:57.01,0:44:00.76,Default,NTP,0000,0000,0000,,Hose, this brings my total to five,\Nand you have four.
+Dialogue: 0,0:44:00.76,0:44:02.39,Default,NTP,0000,0000,0000,,I turned the tables on you, huh?
+Dialogue: 0,0:44:02.68,0:44:05.64,Default,NTP,0000,0000,0000,,Well, I have to get back to work.
+Dialogue: 0,0:44:05.64,0:44:07.35,Default,NTP,0000,0000,0000,,See you later, Joro.
+Dialogue: 0,0:44:07.60,0:44:09.48,Default,NTP,0000,0000,0000,,Yep. You're a lifesaver, Tsubaki.
+Dialogue: 0,0:44:10.81,0:44:11.81,Default,NTP,0000,0000,0000,,Come on, Sasanqua!
+Dialogue: 0,0:44:11.81,0:44:13.19,Default,NTP,0000,0000,0000,,D-Don't push me!
+Dialogue: 0,0:44:13.19,0:44:15.27,Default,NTP,0000,0000,0000,,I don't have to be the one standing in front!
+Dialogue: 0,0:44:15.27,0:44:17.15,Default,NTP,0000,0000,0000,,After everything, what are you talking about?
+Dialogue: 0,0:44:17.48,0:44:20.86,Default,NTP,0000,0000,0000,,Sorry for the hassle, Sasanqua.\NI appreciate you coming though.
+Dialogue: 0,0:44:22.28,0:44:26.62,Default,NTP,0000,0000,0000,,It's no big deal!\NI just feel like giving away my barrette today.
+Dialogue: 0,0:44:26.62,0:44:30.62,Default,NTP,0000,0000,0000,,So you'd better not get the wrong idea.\NIt was just for convenience, that's all!
+Dialogue: 0,0:44:30.79,0:44:33.08,Default,NTP,0000,0000,0000,,{\an8}- Here you go.\N- Good luck!
+Dialogue: 0,0:44:31.12,0:44:33.08,Default,NTP,0000,0000,0000,,{\i1}Convenient for what?{\i0}
+Dialogue: 0,0:44:33.25,0:44:36.63,Default,NTP,0000,0000,0000,,Well, we're going back, so do your best.
+Dialogue: 0,0:44:36.63,0:44:38.17,Default,NTP,0000,0000,0000,,Y-Yeah.
+Dialogue: 0,0:44:38.17,0:44:40.55,Default,NTP,0000,0000,0000,,- You did it!\N- That's one step forward!
+Dialogue: 0,0:44:42.97,0:44:44.55,Default,NTP,0000,0000,0000,,That makes ten.
+Dialogue: 0,0:44:44.55,0:44:47.85,Default,NTP,0000,0000,0000,,You're not going to accuse me\Nof breaking the rules, are you?
+Dialogue: 0,0:44:48.18,0:44:49.68,Default,NTP,0000,0000,0000,,No, I won't accuse you.
+Dialogue: 0,0:44:50.60,0:44:52.73,Default,NTP,0000,0000,0000,,Then the winner is...
+Dialogue: 0,0:44:52.98,0:44:56.52,Default,NTP,0000,0000,0000,,D-Did you ask any other girls to come over?
+Dialogue: 0,0:44:56.77,0:44:59.23,Default,NTP,0000,0000,0000,,No, that was all of them.
+Dialogue: 0,0:45:00.90,0:45:02.45,Default,NTP,0000,0000,0000,,I see.
+Dialogue: 0,0:45:08.37,0:45:13.46,Default,NTP,0000,0000,0000,,{\an8}You should've called for this showdown\Nthe first time I saw you today.
+Dialogue: 0,0:45:14.29,0:45:18.92,Default,NTP,0000,0000,0000,,You realized, didn't you?\NThat I let you get away on purpose then.
+Dialogue: 0,0:45:20.21,0:45:24.18,Default,NTP,0000,0000,0000,,My purpose was to uncover\Nwhat you were thinking.
+Dialogue: 0,0:45:24.18,0:45:28.85,Default,NTP,0000,0000,0000,,That's why I asked you,\N"Are you here for something else, too?"
+Dialogue: 0,0:45:29.93,0:45:33.77,Default,NTP,0000,0000,0000,,I wondered why you didn't tell me\Nabout helping the little lost girl.
+Dialogue: 0,0:45:35.27,0:45:37.90,Default,NTP,0000,0000,0000,,That clued me in to your strategy.
+Dialogue: 0,0:45:38.15,0:45:41.69,Default,NTP,0000,0000,0000,,That's why I was inwardly desperate\Nto escape from you.
+Dialogue: 0,0:45:44.95,0:45:48.58,Default,NTP,0000,0000,0000,,It was extremely frustrating. However...
+Dialogue: 0,0:45:50.04,0:45:53.66,Default,NTP,0000,0000,0000,,- Something about a barrette?\N- Oh, there he is.
+Dialogue: 0,0:45:54.00,0:45:55.87,Default,NTP,0000,0000,0000,,N-No way.
+Dialogue: 0,0:45:56.62,0:45:59.75,Default,NTP,0000,0000,0000,,Hi, everyone. Thank you for coming.
+Dialogue: 0,0:46:00.96,0:46:03.42,Default,NTP,0000,0000,0000,,Of course we're happy to help you, Hose!
+Dialogue: 0,0:46:03.42,0:46:04.97,Default,NTP,0000,0000,0000,,So without further ado...
+Dialogue: 0,0:46:09.47,0:46:12.85,Default,NTP,0000,0000,0000,,Well, Hose, I don't know\Nwhat this is about, but good luck!
+Dialogue: 0,0:46:13.35,0:46:15.81,Default,NTP,0000,0000,0000,,Thank you! You were all a big help!
+Dialogue: 0,0:46:21.90,0:46:24.11,Default,NTP,0000,0000,0000,,I have a total of 98.
+Dialogue: 0,0:46:24.49,0:46:28.16,Default,NTP,0000,0000,0000,,This is the difference\Nbetween the main character and the extra.
+Dialogue: 0,0:46:29.45,0:46:32.62,Default,NTP,0000,0000,0000,,So what are you going to do?\NAny more desperate ploys?
+Dialogue: 0,0:46:36.00,0:46:38.29,Default,NTP,0000,0000,0000,,No. Enough.
+Dialogue: 0,0:46:41.38,0:46:44.09,Default,NTP,0000,0000,0000,,I lost.
+Dialogue: 0,0:46:45.51,0:46:49.59,Default,NTP,0000,0000,0000,,Then why don't we tell them\Nabout the punishment revision?
+Dialogue: 0,0:46:50.47,0:46:56.52,Default,NTP,0000,0000,0000,,It changed to "never approaching or talking\Nto Sumireko or any of her friends."
+Dialogue: 0,0:46:57.35,0:47:01.52,Default,NTP,0000,0000,0000,,Hence, if Joro loses,\Nall of you will be out of his life.
+Dialogue: 0,0:47:01.52,0:47:05.36,Default,NTP,0000,0000,0000,,Then I'll give Joro a barrette, too!\NI'll give him a lot! Then—
+Dialogue: 0,0:47:05.57,0:47:08.24,Default,NTP,0000,0000,0000,,Each person can only give one barrette.
+Dialogue: 0,0:47:08.41,0:47:10.37,Default,NTP,0000,0000,0000,,One girl can't give lots of them.
+Dialogue: 0,0:47:11.20,0:47:13.58,Default,NTP,0000,0000,0000,,Th-Then I'll change the person\NI gave my barrette to—
+Dialogue: 0,0:47:13.74,0:47:16.91,Default,NTP,0000,0000,0000,,Once you've give a barrette,\Nthere are no do-overs.
+Dialogue: 0,0:47:16.91,0:47:18.58,Default,NTP,0000,0000,0000,,You can't change that rule now.
+Dialogue: 0,0:47:19.42,0:47:20.75,Default,NTP,0000,0000,0000,,You're playing dirty, Hose!
+Dialogue: 0,0:47:21.08,0:47:25.67,Default,NTP,0000,0000,0000,,Don't worry. There's still a good way\Nthat you can be with Joro.
+Dialogue: 0,0:47:25.88,0:47:27.76,Default,NTP,0000,0000,0000,,A good way?
+Dialogue: 0,0:47:29.26,0:47:31.30,Default,NTP,0000,0000,0000,,Just stop being Sumireko's friend.
+Dialogue: 0,0:47:32.97,0:47:34.60,Default,NTP,0000,0000,0000,,So what'll it be?
+Dialogue: 0,0:47:34.60,0:47:36.64,Default,NTP,0000,0000,0000,,That's a no-brainer.
+Dialogue: 0,0:47:36.64,0:47:39.69,Default,NTP,0000,0000,0000,,I have no intention\Nof giving up my friendship with Pansy!
+Dialogue: 0,0:47:39.69,0:47:40.52,Default,NTP,0000,0000,0000,,Me either!
+Dialogue: 0,0:47:40.52,0:47:42.36,Default,NTP,0000,0000,0000,,I ain't going to stop bein' her friend either!
+Dialogue: 0,0:47:43.44,0:47:44.57,Default,NTP,0000,0000,0000,,Everyone...
+Dialogue: 0,0:47:47.07,0:47:50.95,Default,NTP,0000,0000,0000,,After the challenge, I look forward to seeing\Nwhether your feelings will stay the same.
+Dialogue: 0,0:47:51.95,0:47:53.41,Default,NTP,0000,0000,0000,,Well, let's try this again.
+Dialogue: 0,0:47:54.74,0:47:58.41,Default,NTP,0000,0000,0000,,Sumireko, I want you to be my girlfriend.
+Dialogue: 0,0:47:58.41,0:48:00.79,Default,NTP,0000,0000,0000,,Stop looking at that background actor.
+Dialogue: 0,0:48:01.04,0:48:02.54,Default,NTP,0000,0000,0000,,Look at the main character.
+Dialogue: 0,0:48:02.54,0:48:04.42,Default,NTP,0000,0000,0000,,The challenge isn't over.
+Dialogue: 0,0:48:04.42,0:48:08.51,Default,NTP,0000,0000,0000,,True. But only your barrette is left.
+Dialogue: 0,0:48:08.88,0:48:10.59,Default,NTP,0000,0000,0000,,Once you give that, I—
+Dialogue: 0,0:48:12.55,0:48:14.80,Default,NTP,0000,0000,0000,,What's the idea, Joro?
+Dialogue: 0,0:48:15.14,0:48:16.72,Default,NTP,0000,0000,0000,,You already lost, remember?
+Dialogue: 0,0:48:16.72,0:48:19.64,Default,NTP,0000,0000,0000,,Yeah. I already lost.
+Dialogue: 0,0:48:19.64,0:48:20.77,Default,NTP,0000,0000,0000,,But...
+Dialogue: 0,0:48:21.64,0:48:23.90,Default,NTP,0000,0000,0000,,We haven't lost yet.
+Dialogue: 0,0:48:23.90,0:48:25.90,Default,NTP,0000,0000,0000,,Hey! Sorry I'm late.
+Dialogue: 0,0:48:26.23,0:48:27.40,Default,NTP,0000,0000,0000,,Joro!
+Dialogue: 0,0:48:27.65,0:48:28.61,Default,NTP,0000,0000,0000,,Y-You...
+Dialogue: 0,0:48:29.28,0:48:30.82,Default,NTP,0000,0000,0000,,I've been waiting for you, Sun-chan.
+Dialogue: 0,0:48:33.95,0:48:36.62,Default,NTP,0000,0000,0000,,The headliner is here!
+Dialogue: 0,0:48:36.79,0:48:38.58,Default,NTP,0000,0000,0000,,What? Tampopocchi?
+Dialogue: 0,0:48:39.04,0:48:42.12,Default,NTP,0000,0000,0000,,Long time no see, Sakurabara and Kusami!
+Dialogue: 0,0:48:42.37,0:48:46.63,Default,NTP,0000,0000,0000,,But I don't have time\Nto get involved with you two right now.
+Dialogue: 0,0:48:47.09,0:48:49.59,Default,NTP,0000,0000,0000,,Here you go, Kisaragi!
+Dialogue: 0,0:48:49.59,0:48:51.05,Default,NTP,0000,0000,0000,,Oh, thank you.
+Dialogue: 0,0:48:51.05,0:48:53.47,Default,NTP,0000,0000,0000,,Tampopo, what are you doing?
+Dialogue: 0,0:48:55.55,0:49:00.23,Default,NTP,0000,0000,0000,,Hazuki, I'm just doing something\Nso I could become happy!
+Dialogue: 0,0:49:01.27,0:49:03.90,Default,NTP,0000,0000,0000,,- Hey, is this where we're supposed to go?\N- Yeah, I think so.
+Dialogue: 0,0:49:04.06,0:49:08.86,Default,NTP,0000,0000,0000,,I asked all the supporters\Nof the baseball team to help out.
+Dialogue: 0,0:49:09.94,0:49:11.07,Default,NTP,0000,0000,0000,,Best friend!
+Dialogue: 0,0:49:11.19,0:49:12.86,Default,NTP,0000,0000,0000,,I knew my best friend would come through.
+Dialogue: 0,0:49:12.86,0:49:18.24,Default,NTP,0000,0000,0000,,H-How? I've been watching\Nsince Joro came to the ball park!
+Dialogue: 0,0:49:18.24,0:49:20.08,Default,NTP,0000,0000,0000,,He never had a chance to speak with Sun-chan!
+Dialogue: 0,0:49:20.66,0:49:23.71,Default,NTP,0000,0000,0000,,See, that's where you're wrong, Hose.
+Dialogue: 0,0:49:23.71,0:49:24.54,Default,NTP,0000,0000,0000,,I'm wrong?
+Dialogue: 0,0:49:24.54,0:49:26.92,Default,NTP,0000,0000,0000,,Think back carefully.
+Dialogue: 0,0:49:26.92,0:49:28.96,Default,NTP,0000,0000,0000,,What was I doing at the very beginning?
+Dialogue: 0,0:49:28.96,0:49:30.30,Default,NTP,0000,0000,0000,,At the beginning?
+Dialogue: 0,0:49:30.84,0:49:34.76,Default,NTP,0000,0000,0000,,Y-You were walking around,\Nselling chicken skewers...
+Dialogue: 0,0:49:35.72,0:49:41.18,Default,NTP,0000,0000,0000,,See, this is why I said\Nyou were underestimating our bond.
+Dialogue: 0,0:49:41.64,0:49:43.10,Default,NTP,0000,0000,0000,,{\i1}Refreshments for you.{\i0}
+Dialogue: 0,0:49:43.98,0:49:45.65,Default,NTP,0000,0000,0000,,{\i1}Let's both win here today!{\i0}
+Dialogue: 0,0:49:47.02,0:49:49.44,Default,NTP,0000,0000,0000,,{\i1}Yeah! We're invincible!{\i0}
+Dialogue: 0,0:49:49.69,0:49:54.32,Default,NTP,0000,0000,0000,,Then, at the very end,\NI had Pansy buy me some time.
+Dialogue: 0,0:49:54.32,0:49:56.32,Default,NTP,0000,0000,0000,,You know why, right?
+Dialogue: 0,0:49:58.12,0:50:03.25,Default,NTP,0000,0000,0000,,After the first six girls give away their barrettes\Nand the game is over, so is the challenge!
+Dialogue: 0,0:50:04.04,0:50:08.79,Default,NTP,0000,0000,0000,,Even if the game is over, the challenge isn't\Nuntil Pansy gives away her barrette!
+Dialogue: 0,0:50:10.80,0:50:12.63,Default,NTP,0000,0000,0000,,You're sneaky, Joro!
+Dialogue: 0,0:50:12.63,0:50:15.05,Default,NTP,0000,0000,0000,,You mean... from the very beginning...
+Dialogue: 0,0:50:15.30,0:50:17.43,Default,NTP,0000,0000,0000,,All right, I'm counting on everyone!
+Dialogue: 0,0:50:17.43,0:50:18.80,Default,NTP,0000,0000,0000,,Okay!
+Dialogue: 0,0:50:19.97,0:50:26.69,Default,NTP,0000,0000,0000,,22, 23, 24, 25, 26...
+Dialogue: 0,0:50:26.90,0:50:31.27,Default,NTP,0000,0000,0000,,57, 58, 59, 60...
+Dialogue: 0,0:50:31.27,0:50:35.74,Default,NTP,0000,0000,0000,,75, 76, 77, 78...
+Dialogue: 0,0:50:35.74,0:50:40.99,Default,NTP,0000,0000,0000,,94, 95, 96, 97...
+Dialogue: 0,0:50:41.45,0:50:42.83,Default,NTP,0000,0000,0000,,98!
+Dialogue: 0,0:50:43.70,0:50:45.79,Default,NTP,0000,0000,0000,,I caught up, Hose.
+Dialogue: 0,0:50:46.54,0:50:48.00,Default,NTP,0000,0000,0000,,Joro.
+Dialogue: 0,0:50:48.25,0:50:49.83,Default,NTP,0000,0000,0000,,Th-That's right!
+Dialogue: 0,0:50:49.83,0:50:53.51,Default,NTP,0000,0000,0000,,How did the game end?\NIf Toshobu won, I still have a...
+Dialogue: 0,0:50:53.51,0:50:56.34,Default,NTP,0000,0000,0000,,Oh, that's right.
+Dialogue: 0,0:50:56.47,0:50:58.13,Default,NTP,0000,0000,0000,,The result of the game.
+Dialogue: 0,0:51:03.60,0:51:05.14,Default,NTP,0000,0000,0000,,{\an4}NISHIKIZUTA\NTOSHOBU
+Dialogue: 0,0:51:10.48,0:51:11.94,Default,NTP,0000,0000,0000,,{\i1}Crap.{\i0}
+Dialogue: 0,0:51:12.07,0:51:15.40,Default,NTP,0000,0000,0000,,{\i1}Number four, third baseman, Tokusho.{\i0}
+Dialogue: 0,0:51:16.44,0:51:17.36,Default,NTP,0000,0000,0000,,Time out!
+Dialogue: 0,0:51:18.99,0:51:20.07,Default,NTP,0000,0000,0000,,What do you want to do?
+Dialogue: 0,0:51:20.49,0:51:22.62,Default,NTP,0000,0000,0000,,Tokusho's gotten a hit with every at-bat today.
+Dialogue: 0,0:51:22.62,0:51:23.74,Default,NTP,0000,0000,0000,,Intentional walk...
+Dialogue: 0,0:51:24.45,0:51:25.62,Default,NTP,0000,0000,0000,,Sun-chan?
+Dialogue: 0,0:51:26.41,0:51:28.00,Default,NTP,0000,0000,0000,,Of course, we'll go all out!
+Dialogue: 0,0:51:28.00,0:51:29.04,Default,NTP,0000,0000,0000,,Got it.
+Dialogue: 0,0:51:49.94,0:51:52.52,Default,NTP,0000,0000,0000,,{\i1}I can't do this. I can't beat him.{\i0}
+Dialogue: 0,0:51:52.73,0:51:55.36,Default,NTP,0000,0000,0000,,{\i1}Yes, you can win! You'd better win!{\i0}
+Dialogue: 0,0:52:03.53,0:52:05.45,Default,NTP,0000,0000,0000,,{\i1}You realize it, don't you?{\i0}
+Dialogue: 0,0:52:05.45,0:52:08.29,Default,NTP,0000,0000,0000,,{\i1}None of them are cheering you on.{\i0}
+Dialogue: 0,0:52:08.29,0:52:10.92,Default,NTP,0000,0000,0000,,{\i1}It's because they're all crazy about him.{\i0}
+Dialogue: 0,0:52:11.21,0:52:13.08,Default,NTP,0000,0000,0000,,{\i1}Yeah.{\i0}
+Dialogue: 0,0:52:13.92,0:52:15.38,Default,NTP,0000,0000,0000,,{\i1}None of them are here.{\i0}
+Dialogue: 0,0:52:15.88,0:52:17.46,Default,NTP,0000,0000,0000,,{\i1}None of them.{\i0}
+Dialogue: 0,0:52:17.80,0:52:19.51,Default,NTP,0000,0000,0000,,{\i1}The library group...{\i0}
+Dialogue: 0,0:52:20.30,0:52:22.72,Default,NTP,0000,0000,0000,,{\i1}Why am I all alone here?{\i0}
+Dialogue: 0,0:52:22.89,0:52:24.72,Default,NTP,0000,0000,0000,,{\i1}They're with him.{\i0}
+Dialogue: 0,0:52:29.56,0:52:32.52,Default,NTP,0000,0000,0000,,{\an8}DON'T FORGET THE ROSIN BAG!!
+Dialogue: 0,0:52:30.98,0:52:32.52,Default,NTP,0000,0000,0000,,{\i1}Don't forget the rosin bag!{\i0}
+Dialogue: 0,0:52:34.98,0:52:37.23,Default,NTP,0000,0000,0000,,This lousy handwriting is...
+Dialogue: 0,0:52:38.57,0:52:44.24,Default,NTP,0000,0000,0000,,{\i1}My last pitch for that game,\Nmy control was off a bit.{\i0}
+Dialogue: 0,0:52:44.24,0:52:46.79,Default,NTP,0000,0000,0000,,{\i1}If I'd only used my rosin bag then...{\i0}
+Dialogue: 0,0:52:47.20,0:52:53.38,Default,NTP,0000,0000,0000,,{\i1}That hat is imbued with the world's biggest desire\Nfor you to win, Oga.{\i0}
+Dialogue: 0,0:52:57.50,0:52:58.71,Default,NTP,0000,0000,0000,,I'm...
+Dialogue: 0,0:52:59.38,0:53:00.30,Default,NTP,0000,0000,0000,,not going to win.
+Dialogue: 0,0:53:00.59,0:53:01.97,Default,NTP,0000,0000,0000,,Let's shut 'em down!
+Dialogue: 0,0:53:03.93,0:53:05.60,Default,NTP,0000,0000,0000,,{\i1}Let's shut 'em down.{\i0}
+Dialogue: 0,0:53:05.60,0:53:07.14,Default,NTP,0000,0000,0000,,{\i1}Not only me.{\i0}
+Dialogue: 0,0:53:07.31,0:53:08.81,Default,NTP,0000,0000,0000,,{\i1}We're going to win together!{\i0}
+Dialogue: 0,0:53:09.31,0:53:10.73,Default,NTP,0000,0000,0000,,{\i1}I mean, of course.{\i0}
+Dialogue: 0,0:53:10.73,0:53:12.52,Default,NTP,0000,0000,0000,,{\i1}Trust and effort.{\i0}
+Dialogue: 0,0:53:12.69,0:53:15.23,Default,NTP,0000,0000,0000,,{\i1}Believe in what you and your friends\Nhave done all this time{\i0}
+Dialogue: 0,0:53:15.81,0:53:18.44,Default,NTP,0000,0000,0000,,{\i1}and never run away,\Nbut give it everything you've got!{\i0}
+Dialogue: 0,0:53:19.19,0:53:20.53,Default,NTP,0000,0000,0000,,{\i1}That's...{\i0}
+Dialogue: 0,0:53:20.53,0:53:21.95,Default,NTP,0000,0000,0000,,{\i1}Sun-chan!{\i0}
+Dialogue: 0,0:53:24.57,0:53:25.70,Default,NTP,0000,0000,0000,,Cover!
+Dialogue: 0,0:53:27.28,0:53:28.16,Default,NTP,0000,0000,0000,,Sun-chan!
+Dialogue: 0,0:53:28.16,0:53:28.87,Default,NTP,0000,0000,0000,,C'mere!
+Dialogue: 0,0:53:36.42,0:53:37.46,Default,NTP,0000,0000,0000,,Out!
+Dialogue: 0,0:53:38.09,0:53:39.92,Default,NTP,0000,0000,0000,,That's the game!
+Dialogue: 0,0:53:47.30,0:53:48.81,Default,NTP,0000,0000,0000,,- Sun-chan!\N- Shiba!
+Dialogue: 0,0:53:49.35,0:53:50.81,Default,NTP,0000,0000,0000,,We won, didn't we?
+Dialogue: 0,0:53:51.64,0:53:53.64,Default,NTP,0000,0000,0000,,Yeah! We won!
+Dialogue: 0,0:53:53.85,0:53:55.06,Default,NTP,0000,0000,0000,,We did it!
+Dialogue: 0,0:53:55.06,0:53:57.61,Default,NTP,0000,0000,0000,,We're going to Koushien! Koushien!\NCongrats...
+Dialogue: 0,0:54:00.28,0:54:02.32,Default,NTP,0000,0000,0000,,- I can't stop crying!\N- Sun-chan, you're amazing!
+Dialogue: 0,0:54:02.49,0:54:04.53,Default,NTP,0000,0000,0000,,- Koushien! Koushien!\N- One day, with everyone...
+Dialogue: 0,0:54:04.53,0:54:05.61,Default,NTP,0000,0000,0000,,Shiba!
+Dialogue: 0,0:54:06.53,0:54:07.99,Default,NTP,0000,0000,0000,,We got a lot more games left!
+Dialogue: 0,0:54:09.12,0:54:10.20,Default,NTP,0000,0000,0000,,Yeah!
+Dialogue: 0,0:54:14.29,0:54:17.00,Default,NTP,0000,0000,0000,,Hey, Sun-chan. About the last ball...
+Dialogue: 0,0:54:17.00,0:54:19.17,Default,NTP,0000,0000,0000,,Yeah. The last pitch...
+Dialogue: 0,0:54:20.80,0:54:21.88,Default,NTP,0000,0000,0000,,was a forkball.
+Dialogue: 0,0:54:22.42,0:54:24.05,Default,NTP,0000,0000,0000,,Figures.
+Dialogue: 0,0:54:29.93,0:54:30.89,Default,NTP,0000,0000,0000,,Hose.
+Dialogue: 0,0:54:30.89,0:54:32.27,Default,NTP,0000,0000,0000,,Hosecchi.
+Dialogue: 0,0:54:32.27,0:54:34.31,Default,NTP,0000,0000,0000,,We're not straightforward.
+Dialogue: 0,0:54:34.31,0:54:36.81,Default,NTP,0000,0000,0000,,We veer off along the way and make mistakes.
+Dialogue: 0,0:54:36.81,0:54:38.90,Default,NTP,0000,0000,0000,,But we still keep moving forward.
+Dialogue: 0,0:54:41.36,0:54:43.74,Default,NTP,0000,0000,0000,,A slightly bent victory sign.
+Dialogue: 0,0:54:43.94,0:54:46.49,Default,NTP,0000,0000,0000,,This is our winning shot.
+Dialogue: 0,0:54:49.24,0:54:50.62,Default,NTP,0000,0000,0000,,Aw, no. I almost forgot!
+Dialogue: 0,0:54:51.74,0:54:54.62,Default,NTP,0000,0000,0000,,Hey, Pansy. We had that promise, remember?
+Dialogue: 0,0:54:55.37,0:55:00.00,Default,NTP,0000,0000,0000,,If it's decided that Nishikizuta goes to Koushien,\Nyou'll be my girlfriend.
+Dialogue: 0,0:55:00.92,0:55:01.67,Default,NTP,0000,0000,0000,,Y-Yes.
+Dialogue: 0,0:55:02.42,0:55:06.05,Default,NTP,0000,0000,0000,,Sorry, but I want to call that off.
+Dialogue: 0,0:55:09.01,0:55:10.10,Default,NTP,0000,0000,0000,,Sure.
+Dialogue: 0,0:55:11.22,0:55:12.31,Default,NTP,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:55:12.60,0:55:14.47,Default,NTP,0000,0000,0000,,Why are you apologizing?
+Dialogue: 0,0:55:14.47,0:55:16.81,Default,NTP,0000,0000,0000,,I'm the one who broke the promise.
+Dialogue: 0,0:55:21.27,0:55:23.27,Default,NTP,0000,0000,0000,,Well, I'm going back.
+Dialogue: 0,0:55:23.57,0:55:24.90,Default,NTP,0000,0000,0000,,See you, Pansy!
+Dialogue: 0,0:55:25.57,0:55:28.07,Default,NTP,0000,0000,0000,,Goodbye, Sun-chan.
+Dialogue: 0,0:55:29.07,0:55:32.16,Default,NTP,0000,0000,0000,,It's not over. It's not over yet!
+Dialogue: 0,0:55:33.12,0:55:37.37,Default,NTP,0000,0000,0000,,It's over when the six of us\Nhave given our barrettes and the game is done.
+Dialogue: 0,0:55:37.54,0:55:41.04,Default,NTP,0000,0000,0000,,Th-Then I'll forcefully take\NSumireko's barrette if I have to!
+Dialogue: 0,0:55:41.29,0:55:44.50,Default,NTP,0000,0000,0000,,Naturally, stealing a barrette doesn't count.
+Dialogue: 0,0:55:44.71,0:55:48.47,Default,NTP,0000,0000,0000,,Then if some other girl gives me her barrette...
+Dialogue: 0,0:55:48.47,0:55:53.05,Default,NTP,0000,0000,0000,,Joro and Hose can only get barrettes\Nwhen the two of them are together.
+Dialogue: 0,0:55:53.05,0:55:54.14,Default,NTP,0000,0000,0000,,That's the rule.
+Dialogue: 0,0:55:55.43,0:55:57.39,Default,NTP,0000,0000,0000,,President Cherry! Tsukimi!
+Dialogue: 0,0:55:57.39,0:55:59.69,Default,NTP,0000,0000,0000,,Convince Sumireko!
+Dialogue: 0,0:56:03.31,0:56:05.40,Default,NTP,0000,0000,0000,,There's no way. I can't do that.
+Dialogue: 0,0:56:05.90,0:56:07.49,Default,NTP,0000,0000,0000,,Sorry, Hose.
+Dialogue: 0,0:56:10.91,0:56:13.41,Default,NTP,0000,0000,0000,,You finally resemble a human.
+Dialogue: 0,0:56:14.91,0:56:18.96,Default,NTP,0000,0000,0000,,Damn it! If not for you...\NIf it hadn't been for you...
+Dialogue: 0,0:56:19.83,0:56:22.79,Default,NTP,0000,0000,0000,,S-Sumireko! Give me your barrette!
+Dialogue: 0,0:56:22.79,0:56:25.25,Default,NTP,0000,0000,0000,,If you give it to me, it'll be a tie!
+Dialogue: 0,0:56:29.34,0:56:30.38,Default,NTP,0000,0000,0000,,{\an8}It's okay.
+Dialogue: 0,0:56:30.63,0:56:32.59,Default,NTP,0000,0000,0000,,{\an8}You can do what you want to do.
+Dialogue: 0,0:56:33.14,0:56:34.55,Default,NTP,0000,0000,0000,,{\an8}It's not my decision.
+Dialogue: 0,0:56:46.57,0:56:48.61,Default,NTP,0000,0000,0000,,The girl from the flower dance!
+Dialogue: 0,0:56:49.15,0:56:50.11,Default,NTP,0000,0000,0000,,She's beautiful!
+Dialogue: 0,0:57:01.16,0:57:02.50,Default,NTP,0000,0000,0000,,Sumireko.
+Dialogue: 0,0:57:02.50,0:57:04.58,Default,NTP,0000,0000,0000,,Hazuki, I...
+Dialogue: 0,0:57:04.58,0:57:05.88,Default,NTP,0000,0000,0000,,Y-Yes?
+Dialogue: 0,0:57:06.34,0:57:07.63,Default,NTP,0000,0000,0000,,I...
+Dialogue: 0,0:57:16.01,0:57:18.60,Default,NTP,0000,0000,0000,,I'm in love with Joro.
+Dialogue: 0,0:57:20.06,0:57:21.06,Default,NTP,0000,0000,0000,,Pansy.
+Dialogue: 0,0:57:25.19,0:57:27.82,Default,NTP,0000,0000,0000,,Be with me. Forever.
+Dialogue: 0,0:57:28.23,0:57:30.86,Default,NTP,0000,0000,0000,,Thank you. I'm really happy.
+Dialogue: 0,0:57:31.95,0:57:33.61,Default,NTP,0000,0000,0000,,How?
+Dialogue: 0,0:57:33.95,0:57:35.62,Default,NTP,0000,0000,0000,,How could I have lost?
+Dialogue: 0,0:57:35.62,0:57:37.12,Default,NTP,0000,0000,0000,,You're an extra!
+Dialogue: 0,0:57:37.12,0:57:40.70,Default,NTP,0000,0000,0000,,An average, run-of-the-mill nobody!
+Dialogue: 0,0:57:42.21,0:57:45.08,Default,NTP,0000,0000,0000,,You're right. I'm a nobody.
+Dialogue: 0,0:57:45.08,0:57:47.79,Default,NTP,0000,0000,0000,,But I'm nobody's pawn.
+Dialogue: 0,0:57:48.38,0:57:53.59,Default,NTP,0000,0000,0000,,Nobody's a foil. No one exists\Nto make someone else look better.
+Dialogue: 0,0:57:54.63,0:57:56.05,Default,NTP,0000,0000,0000,,Also...
+Dialogue: 0,0:57:57.47,0:58:01.39,Default,NTP,0000,0000,0000,,an average, run-of-the-mill nobody\Ncan't fight alone.
+Dialogue: 0,0:58:06.77,0:58:10.48,Default,NTP,0000,0000,0000,,The punishment\Ndefinitely applies to whomever loses.
+Dialogue: 0,0:58:10.48,0:58:16.07,Default,NTP,0000,0000,0000,,Never approach or talk to me\Nor any of my friends again.
+Dialogue: 0,0:58:17.95,0:58:20.24,Default,NTP,0000,0000,0000,,- Whoa, Hosecchi!\N- Get a hold of yourself.
+Dialogue: 0,0:58:26.37,0:58:27.50,Default,NTP,0000,0000,0000,,This challenge...
+Dialogue: 0,0:58:30.09,0:58:33.30,Default,NTP,0000,0000,0000,,We all won it.
+Dialogue: 0,0:58:37.39,0:58:39.93,Default,NTP,0000,0000,0000,,Well, we're out of here.
+Dialogue: 0,0:58:39.93,0:58:40.60,Default,NTP,0000,0000,0000,,Bye-bye.
+Dialogue: 0,0:58:40.81,0:58:41.72,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,0:58:41.72,0:58:43.68,Default,NTP,0000,0000,0000,,Bye, Cherry and Tsukimi!
+Dialogue: 0,0:58:44.02,0:58:46.39,Default,NTP,0000,0000,0000,,Well, now we've got the real moment of truth.
+Dialogue: 0,0:58:46.39,0:58:47.56,Default,NTP,0000,0000,0000,,- Yeah.\N- Right.
+Dialogue: 0,0:58:48.10,0:58:50.57,Default,NTP,0000,0000,0000,,You mean there's something else?
+Dialogue: 0,0:58:50.57,0:58:53.82,Default,NTP,0000,0000,0000,,We've all told Joro that we love him.
+Dialogue: 0,0:58:53.94,0:58:56.53,Default,NTP,0000,0000,0000,,So now he's going to give us an answer.
+Dialogue: 0,0:58:57.11,0:59:00.53,Default,NTP,0000,0000,0000,,Wh-Wh...What?\NHe didn't tell me anything about that!
+Dialogue: 0,0:59:01.12,0:59:02.49,Default,NTP,0000,0000,0000,,Well, um...
+Dialogue: 0,0:59:03.37,0:59:04.75,Default,NTP,0000,0000,0000,,After all, I also...
+Dialogue: 0,0:59:07.50,0:59:08.46,Default,NTP,0000,0000,0000,,H-Hey.
+Dialogue: 0,0:59:08.46,0:59:10.92,Default,NTP,0000,0000,0000,,Whatever! Do what you want!
+Dialogue: 0,0:59:10.92,0:59:12.71,Default,NTP,0000,0000,0000,,Y-Yeah.
+Dialogue: 0,0:59:14.30,0:59:16.93,Default,NTP,0000,0000,0000,,{\i1}But once you decide to do something, you do it!{\i0}
+Dialogue: 0,0:59:17.05,0:59:19.30,Default,NTP,0000,0000,0000,,{\i1}That's my motto!{\i0}
+Dialogue: 0,0:59:21.85,0:59:25.31,Default,NTP,0000,0000,0000,,You all want to hear my answer, right?
+Dialogue: 0,0:59:27.02,0:59:28.35,Default,NTP,0000,0000,0000,,Here it is.
+Dialogue: 0,0:59:37.53,0:59:38.91,Default,NTP,0000,0000,0000,,The person I love is...
+Dialogue: 0,0:59:42.53,0:59:44.62,Default,NTP,0000,0000,0000,,Sumireko Sanshokuin.
+Dialogue: 0,0:59:44.62,0:59:46.54,Default,NTP,0000,0000,0000,,I love you, damn it.
+Dialogue: 0,0:59:46.54,0:59:48.62,Default,NTP,0000,0000,0000,,I want to be your boyfriend.
+Dialogue: 0,0:59:51.96,0:59:54.25,Default,NTP,0000,0000,0000,,Th-Thank you.
+Dialogue: 0,0:59:56.38,0:59:58.84,Default,NTP,0000,0000,0000,,U-Um, Joro...
+Dialogue: 0,0:59:58.84,1:00:01.59,Default,NTP,0000,0000,0000,,From now on, I want to... Huh?
+Dialogue: 0,1:00:03.97,1:00:05.39,Default,NTP,0000,0000,0000,,Sakura Akino.
+Dialogue: 0,1:00:05.68,1:00:07.23,Default,NTP,0000,0000,0000,,I love you.
+Dialogue: 0,1:00:07.23,1:00:09.02,Default,NTP,0000,0000,0000,,So please be my woman.
+Dialogue: 0,1:00:12.69,1:00:14.07,Default,NTP,0000,0000,0000,,Aoi Hinata.
+Dialogue: 0,1:00:14.07,1:00:16.07,Default,NTP,0000,0000,0000,,I want to go out with you.
+Dialogue: 0,1:00:16.07,1:00:17.49,Default,NTP,0000,0000,0000,,Be my girlfriend!
+Dialogue: 0,1:00:20.61,1:00:21.91,Default,NTP,0000,0000,0000,,Hina Hanetachi.
+Dialogue: 0,1:00:21.91,1:00:24.33,Default,NTP,0000,0000,0000,,Stay by my side for eternity.
+Dialogue: 0,1:00:24.33,1:00:25.33,Default,NTP,0000,0000,0000,,As my lover!
+Dialogue: 0,1:00:31.92,1:00:35.96,Default,NTP,0000,0000,0000,,{\i1}Once you decide to do something, you do it!\NThat's my motto!{\i0}
+Dialogue: 0,1:00:38.34,1:00:39.63,Default,NTP,0000,0000,0000,,What's the meaning of this?
+Dialogue: 0,1:00:39.63,1:00:41.89,Default,NTP,0000,0000,0000,,Oh, sorry, was it hard to understand?
+Dialogue: 0,1:00:41.89,1:00:43.14,Default,NTP,0000,0000,0000,,In a nutshell...
+Dialogue: 0,1:00:44.05,1:00:46.14,Default,NTP,0000,0000,0000,,Monday is for President Cosmos.
+Dialogue: 0,1:00:46.14,1:00:47.72,Default,NTP,0000,0000,0000,,Tuesday is Himawari's day.
+Dialogue: 0,1:00:47.72,1:00:49.48,Default,NTP,0000,0000,0000,,Wednesday belongs to Asunaro.
+Dialogue: 0,1:00:49.48,1:00:53.65,Default,NTP,0000,0000,0000,,And Thursday\Nis Pansy's turn to be my girlfriend.
+Dialogue: 0,1:00:54.48,1:00:57.23,Default,NTP,0000,0000,0000,,I mean, we love each other!
+Dialogue: 0,1:00:57.23,1:00:59.90,Default,NTP,0000,0000,0000,,Did you really think that would fly?
+Dialogue: 0,1:01:00.20,1:01:03.28,Default,NTP,0000,0000,0000,,Certainly, that leaves Friday open.
+Dialogue: 0,1:01:03.41,1:01:05.37,Default,NTP,0000,0000,0000,,But don't worry!
+Dialogue: 0,1:01:06.58,1:01:08.04,Default,NTP,0000,0000,0000,,Wh-What?
+Dialogue: 0,1:01:08.04,1:01:09.16,Default,NTP,0000,0000,0000,,Stare...
+Dialogue: 0,1:01:09.16,1:01:11.12,Default,NTP,0000,0000,0000,,What are you staring at?
+Dialogue: 0,1:01:11.12,1:01:14.17,Default,NTP,0000,0000,0000,,I have that day open,\Nso you get to be my Friday girl.
+Dialogue: 0,1:01:15.21,1:01:17.17,Default,NTP,0000,0000,0000,,I can sneak you in there.
+Dialogue: 0,1:01:18.30,1:01:20.80,Default,NTP,0000,0000,0000,,That solves it!
+Dialogue: 0,1:01:23.09,1:01:26.85,Default,NTP,0000,0000,0000,,- What's wrong? Are you overcome with emotion?\N- D-D-D...
+Dialogue: 0,1:01:26.85,1:01:29.18,Default,NTP,0000,0000,0000,,Die!
+Dialogue: 0,1:01:29.43,1:01:33.44,Default,NTP,0000,0000,0000,,I-It can't be! Nowadays violent heroines\Nare on the outs, so how...
+Dialogue: 0,1:01:33.44,1:01:35.23,Default,NTP,0000,0000,0000,,Hmph! See you!
+Dialogue: 0,1:01:37.27,1:01:39.44,Default,NTP,0000,0000,0000,,Why don't we go too?
+Dialogue: 0,1:01:39.44,1:01:42.57,Default,NTP,0000,0000,0000,,And leave this industrial waste behind.
+Dialogue: 0,1:01:42.99,1:01:43.86,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,1:01:43.86,1:01:45.03,Default,NTP,0000,0000,0000,,Good idea.
+Dialogue: 0,1:01:45.03,1:01:46.37,Default,NTP,0000,0000,0000,,Let's go!
+Dialogue: 0,1:01:49.08,1:01:51.20,Default,NTP,0000,0000,0000,,How did this happen?
+Dialogue: 0,1:01:52.83,1:01:58.34,Default,NTP,0000,0000,0000,,So after you made a doomed attempt\Nto date all of them, they got mad and left?
+Dialogue: 0,1:01:58.80,1:02:01.84,Default,NTP,0000,0000,0000,,There's no girl who'd go along\Nwith an arrangement like that.
+Dialogue: 0,1:02:01.84,1:02:05.68,Default,NTP,0000,0000,0000,,That's fine. They're all still friends.
+Dialogue: 0,1:02:06.72,1:02:08.05,Default,NTP,0000,0000,0000,,So that's what it was about?
+Dialogue: 0,1:02:08.05,1:02:09.43,Default,NTP,0000,0000,0000,,Wh-What?
+Dialogue: 0,1:02:09.43,1:02:13.14,Default,NTP,0000,0000,0000,,Instead of becoming Pansy's boyfriend,\Nyou gave her best friends, right?
+Dialogue: 0,1:02:13.98,1:02:19.82,Default,NTP,0000,0000,0000,,In fact, not only Pansy,\Nbut Cosmos, Himawari, and Asunaro, too.
+Dialogue: 0,1:02:21.90,1:02:22.86,Default,NTP,0000,0000,0000,,It figures.
+Dialogue: 0,1:02:23.78,1:02:28.12,Default,NTP,0000,0000,0000,,You thought if you chose one,\Nit would fracture their relationships.
+Dialogue: 0,1:02:28.12,1:02:29.53,Default,NTP,0000,0000,0000,,Wrong.
+Dialogue: 0,1:02:28.12,1:02:31.45,Default,NTP,0000,0000,0000,,{\an8}CHEERFUL SKEWERS
+Dialogue: 0,1:02:30.41,1:02:34.00,Default,NTP,0000,0000,0000,,In the first place, I'm in no position to choose.
+Dialogue: 0,1:02:34.25,1:02:36.92,Default,NTP,0000,0000,0000,,All I can do is report.
+Dialogue: 0,1:02:38.13,1:02:39.21,Default,NTP,0000,0000,0000,,I see.
+Dialogue: 0,1:02:39.21,1:02:41.30,Default,NTP,0000,0000,0000,,Well, I'd better get going.
+Dialogue: 0,1:02:42.30,1:02:45.97,Default,NTP,0000,0000,0000,,But Joro, do you know where that person is?
+Dialogue: 0,1:02:46.34,1:02:47.55,Default,NTP,0000,0000,0000,,Of course I do.
+Dialogue: 0,1:02:48.47,1:02:51.10,Default,NTP,0000,0000,0000,,We're talking about the person I love!
+Dialogue: 0,1:02:52.64,1:02:57.98,Default,NTP,0000,0000,0000,,Geez, if you go around talking like that,\NPansy and the others will get mad again.
+Dialogue: 0,1:03:17.83,1:03:20.17,Default,NTP,0000,0000,0000,,Hey! It took you long enough!
+Dialogue: 0,1:03:24.09,1:03:26.80,Default,NTP,0000,0000,0000,,What are you doing here?
+Dialogue: 0,1:03:27.76,1:03:30.01,Default,NTP,0000,0000,0000,,Didn't you tell me before?
+Dialogue: 0,1:03:30.01,1:03:33.26,Default,NTP,0000,0000,0000,,When you don't want anyone to see you crying,\Nyou take the south exit.
+Dialogue: 0,1:03:34.02,1:03:36.27,Default,NTP,0000,0000,0000,,{\an8}Then you should've stayed away!
+Dialogue: 0,1:03:36.60,1:03:39.27,Default,NTP,0000,0000,0000,,{\an8}I didn't want anyone to see me!
+Dialogue: 0,1:03:39.98,1:03:42.36,Default,NTP,0000,0000,0000,,I can't agree to that.
+Dialogue: 0,1:03:42.36,1:03:44.94,Default,NTP,0000,0000,0000,,This was my top priority.
+Dialogue: 0,1:03:47.82,1:03:49.28,Default,NTP,0000,0000,0000,,You're an idiot.
+Dialogue: 0,1:03:49.61,1:03:51.83,Default,NTP,0000,0000,0000,,Do you remember that one promise?
+Dialogue: 0,1:03:51.83,1:03:52.99,Default,NTP,0000,0000,0000,,Promise?
+Dialogue: 0,1:03:53.45,1:03:59.71,Default,NTP,0000,0000,0000,,The competition we had at the pool,\Nwhere you have to do whatever the winner says.
+Dialogue: 0,1:03:59.71,1:04:01.33,Default,NTP,0000,0000,0000,,Oh, that.
+Dialogue: 0,1:04:01.92,1:04:04.05,Default,NTP,0000,0000,0000,,Go ahead. Say anything.
+Dialogue: 0,1:04:06.80,1:04:09.63,Default,NTP,0000,0000,0000,,Let's share those skewers.
+Dialogue: 0,1:04:09.88,1:04:11.47,Default,NTP,0000,0000,0000,,That's your command?
+Dialogue: 0,1:04:11.47,1:04:12.35,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,1:04:12.68,1:04:14.26,Default,NTP,0000,0000,0000,,That's what I want.
+Dialogue: 0,1:04:15.10,1:04:16.31,Default,NTP,0000,0000,0000,,Is that a no?
+Dialogue: 0,1:04:18.64,1:04:19.89,Default,NTP,0000,0000,0000,,It works for me!
+Dialogue: 0,1:04:24.02,1:04:26.94,Default,NTP,0000,0000,0000,,Let's see, a good place...
+Dialogue: 0,1:04:27.74,1:04:29.03,Default,NTP,0000,0000,0000,,How about there?
+Dialogue: 0,1:04:38.08,1:04:39.91,Default,NTP,0000,0000,0000,,It can't be...
+Dialogue: 0,1:04:42.67,1:04:44.25,Default,NTP,0000,0000,0000,,Come on, let's eat!
+Dialogue: 0,1:04:44.84,1:04:46.09,Default,NTP,0000,0000,0000,,Thanks.
+Dialogue: 0,1:04:47.92,1:04:50.09,Default,NTP,0000,0000,0000,,What are you doing? It's going to get cold!
+Dialogue: 0,1:04:50.09,1:04:51.05,Default,NTP,0000,0000,0000,,Right.
+Dialogue: 0,1:04:54.60,1:04:56.06,Default,NTP,0000,0000,0000,,It's delicious.
+Dialogue: 0,1:04:56.06,1:04:57.52,Default,NTP,0000,0000,0000,,Yeah, right?
+Dialogue: 0,1:05:00.02,1:05:02.65,Default,NTP,0000,0000,0000,,Yum! Praise Tsubaki!
+Dialogue: 0,1:05:02.65,1:05:03.56,Default,NTP,0000,0000,0000,,Yeah.
+Dialogue: 0,1:05:03.56,1:05:07.15,Default,NTP,0000,0000,0000,,If you dawdle,\NI'm going to eat them all, best friend!
+Dialogue: 0,1:05:07.57,1:05:09.82,Default,NTP,0000,0000,0000,,{\i1}Hey, you're up, Sun-chan!{\i0}
+Dialogue: 0,1:05:13.99,1:05:15.74,Default,NTP,0000,0000,0000,,Delicious!
+Dialogue: 0,1:05:15.95,1:05:18.95,Default,NTP,0000,0000,0000,,I'll show you how to gobble down a kabob!
+Dialogue: 0,1:05:18.95,1:05:21.16,Default,NTP,0000,0000,0000,,You're finally getting hungry, huh?
+Dialogue: 0,1:05:21.83,1:05:23.00,Default,NTP,0000,0000,0000,,Hey, Joro!
+Dialogue: 0,1:05:23.12,1:05:26.88,Default,NTP,0000,0000,0000,,I won today. I'm going to Koushien!
+Dialogue: 0,1:05:27.71,1:05:29.34,Default,NTP,0000,0000,0000,,What do you think? Isn't that awesome?
+Dialogue: 0,1:05:29.34,1:05:31.72,Default,NTP,0000,0000,0000,,Yeah, you're awesome, Sun-chan!
+Dialogue: 0,1:05:31.72,1:05:33.43,Default,NTP,0000,0000,0000,,That's my best friend!
+Dialogue: 0,1:05:33.43,1:05:34.97,Default,NTP,0000,0000,0000,,Of course!
+Dialogue: 0,1:05:35.60,1:05:37.43,Default,NTP,0000,0000,0000,,Now you're getting excited.
+Dialogue: 0,1:05:37.43,1:05:39.85,Default,NTP,0000,0000,0000,,This is the way I am!
+Dialogue: 0,1:05:39.85,1:05:43.14,Default,NTP,0000,0000,0000,,Yeah. This is the way you are, Sun-chan.
+Dialogue: 0,1:05:44.73,1:05:47.15,Default,NTP,0000,0000,0000,,{\i1}Hey, Joro, you knew it, right?{\i0}
+Dialogue: 0,1:05:47.82,1:05:51.36,Default,NTP,0000,0000,0000,,{\i1}Himawari and Cosmos were in love with me.{\i0}
+Dialogue: 0,1:05:52.24,1:05:56.95,Default,NTP,0000,0000,0000,,{\i1}But then the next thing I know,\Nthey all fell in love with you.{\i0}
+Dialogue: 0,1:05:57.49,1:06:00.29,Default,NTP,0000,0000,0000,,{\i1}One by one, they all accepted you.{\i0}
+Dialogue: 0,1:06:01.33,1:06:03.12,Default,NTP,0000,0000,0000,,{\i1}I want you to be my girlfriend.{\i0}
+Dialogue: 0,1:06:10.05,1:06:12.88,Default,NTP,0000,0000,0000,,{\i1}Whereas Oga's cycle of rejection continued.{\i0}
+Dialogue: 0,1:06:13.30,1:06:17.60,Default,NTP,0000,0000,0000,,{\i1}Why are you the only one\Nwho accepts that Oga?{\i0}
+Dialogue: 0,1:06:17.85,1:06:21.35,Default,NTP,0000,0000,0000,,{\i1}If possible,\NI really wanted a cute girl to be the one.{\i0}
+Dialogue: 0,1:06:21.81,1:06:23.31,Default,NTP,0000,0000,0000,,What's wrong, Sun-chan?
+Dialogue: 0,1:06:24.69,1:06:28.23,Default,NTP,0000,0000,0000,,Are you the only one who loves me?
+Dialogue: 0,1:06:32.32,1:06:33.78,Default,NTP,0000,0000,0000,,I ate too much.
+Dialogue: 0,1:06:33.78,1:06:36.11,Default,NTP,0000,0000,0000,,No more food for the rest of the day.
+Dialogue: 0,1:06:38.78,1:06:40.29,Default,NTP,0000,0000,0000,,Good evening...
+Dialogue: 0,1:06:40.29,1:06:42.79,Default,NTP,0000,0000,0000,,Joro, who loves his friend.
+Dialogue: 0,1:06:45.21,1:06:48.21,Default,NTP,0000,0000,0000,,Wh-What do you want, Pansy?
+Dialogue: 0,1:06:48.21,1:06:52.59,Default,NTP,0000,0000,0000,,I have something to say to the industrial waste\Nin front of me, so I've been waiting.
+Dialogue: 0,1:06:52.59,1:06:54.30,Default,NTP,0000,0000,0000,,Something to say to me?
+Dialogue: 0,1:06:54.30,1:06:55.47,Default,NTP,0000,0000,0000,,Yes.
+Dialogue: 0,1:06:56.01,1:06:57.59,Default,NTP,0000,0000,0000,,Well...
+Dialogue: 0,1:06:59.97,1:07:01.22,Default,NTP,0000,0000,0000,,Thank you.
+Dialogue: 0,1:07:01.22,1:07:03.89,Default,NTP,0000,0000,0000,,You kept your promise to me,\Nthe one you made when we first met.
+Dialogue: 0,1:07:04.98,1:07:07.10,Default,NTP,0000,0000,0000,,You remembered, didn't you?
+Dialogue: 0,1:07:07.23,1:07:08.52,Default,NTP,0000,0000,0000,,Who knows?
+Dialogue: 0,1:07:10.32,1:07:13.90,Default,NTP,0000,0000,0000,,We can all keep meeting in the school library.
+Dialogue: 0,1:07:13.90,1:07:16.53,Default,NTP,0000,0000,0000,,That makes me very, very happy.
+Dialogue: 0,1:07:17.95,1:07:18.95,Default,NTP,0000,0000,0000,,Well, I'd better—
+Dialogue: 0,1:07:18.95,1:07:19.78,Default,NTP,0000,0000,0000,,Wait.
+Dialogue: 0,1:07:20.99,1:07:24.95,Default,NTP,0000,0000,0000,,I'm buying my dinner at the convenience store,\Nso I'll walk that far with you.
+Dialogue: 0,1:07:28.46,1:07:29.79,Default,NTP,0000,0000,0000,,Just this once.
+Dialogue: 0,1:07:34.17,1:07:35.55,Default,NTP,0000,0000,0000,,You know, Joro...
+Dialogue: 0,1:07:36.51,1:07:41.43,Default,NTP,0000,0000,0000,,I really do love you.
+Dialogue: 0,1:07:43.81,1:07:46.48,Default,NTP,0000,0000,0000,,The moon is pretty tonight, huh?
+
+

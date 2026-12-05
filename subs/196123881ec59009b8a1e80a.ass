@@ -1,0 +1,983 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Default - Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Flashback_Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: Title,Arial,30,&H00ECF6FF,&H000000FF,&H00594AB9,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,172,172,18,0
+Style: sign_2149_33_Asuo_Keiichi_is_,Arial,14,&H00D6E2ED,&H000000FF,&H002C427A,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0,336,227,0
+Style: sign_4863_61_Tsuzuki_Ushio_Re,Arial,18,&H00696B6C,&H000000FF,&H00BDC1C3,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,18,10,18,0
+Style: sign_5780_72_Tsuzuki_Ushio_at,Arial,18,&H00696B6C,&H000000FF,&H00BDC1C3,&H00000000,-1,0,0,0,100,100,0,-10,1,3,0,2,50,248,39,0
+Style: sign_5882_74_Openly_bisexual,Arial,22,&H007C7E80,&H000000FF,&H00D6D8D8,&H00000000,-1,0,0,0,100,100,0,-15,1,3,0,2,64,388,185,0
+Style: sign_5882_74_He_is_openly_bis,Arial,22,&H007C7E80,&H000000FF,&H00D6D8D8,&H00000000,-1,0,0,0,100,100,0,-15,1,3,0,2,168,214,144,0
+Style: sign_6490_80_Saito_Contractor,Times New Roman,20,&H004A4444,&H000000FF,&H00767775,&H00000000,-1,0,0,0,100,100,0,7,1,3,0,2,65,403,93,0
+Style: sign_7020_86_Tsuzuki,Comic Sans MS,30,&H00201A19,&H000000FF,&H00DEE2E3,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,383,161,48,0
+Style: sign_9685_131_Japanese_Pronunc,Arial,16,&H00D6E2ED,&H000000FF,&H00B574C1,&H00000000,0,0,0,0,100,100,0,105,1,3,0,8,84,364,253,0
+Style: sign_18521_277_Tsuzuki,Comic Sans MS,30,&H00201A19,&H000000FF,&H007F7A78,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,281,263,37,0
+Style: sign_30734_431_Tsuzuki,Comic Sans MS,30,&H00201A19,&H000000FF,&H005B504C,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,141,403,44,0
+Style: sign_38252_528_Tanmi_ya,Times New Roman,20,&H00ABA171,&H000000FF,&H00F8F7F2,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,263,283,265,0
+Style: sign_44647_608_Conference_Room,Times New Roman,20,&H0050616B,&H000000FF,&H009EB7C5,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,241,235,90,0
+Style: sign_45980_625_Flush,Arial,24,&H004C413A,&H000000FF,&H001E180E,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,313,255,84,0
+Style: sign_47657_646_Newscaster_Kunie,Roboto Medium,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: sign_48781_660_Asuo_Keiichi_is_,Arial,14,&H00B4CBE2,&H000000FF,&H002C427A,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,298,38,50,0
+Style: sign_48781_661_I_ll_be_filling_,Arial,14,&H006E757C,&H000000FF,&H00E9E9E9,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,429,113,101,0
+Style: sign_54749_736_Episode_1__Speci,Arial,20,&H00717374,&H000000FF,&H00F7F8F8,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,192,184,25,0
+Style: sign_55945_748_Tsuzuki,Arial,20,&H00DCDCDC,&H000000FF,&H00262004,&H00000000,0,0,0,0,100,100,0,10,1,3,0,2,256,306,281,0
+Style: sign_58033_770_Japanese_Pronunc,Arial,20,&H00B6ACC3,&H000000FF,&H007C5097,&H00000000,-1,0,0,0,100,100,0,1,1,3,0,7,212,169,20,0
+Style: sign_58899_779_Interparty_Debat,Times New Roman,28,&H00B8F5FB,&H000000FF,&H00394E60,&H00394E60,-1,0,0,0,100,100,0,0,1,2,2,8,10,10,18,0
+Style: sign_69106_900_Show_Ratings__Th,Arial,18,&H00E3BBFC,&H000000FF,&H00A251E3,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,350,10,21,0
+Style: sign_69106_901_Revamp_First_Epi,Arial,18,&H00959595,&H000000FF,&H00FBFFFA,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,350,10,18,0
+Style: sign_75598_921_Locker_Room,Arial,20,&H009B8A82,&H000000FF,&H0017140E,&H00000000,0,-1,0,0,100,100,0,7,1,3,0,2,11,495,245,0
+Style: sign_75695_924_Minagawa_Tatsuki,Arial,20,&H0026202A,&H000000FF,&H00D2D4D4,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,235,213,263,0
+Style: sign_76106_929_The_End,Arial,30,&H00F0F1F5,&H000000FF,&H00BCB6E0,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,10,10,206,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.11,0:00:04.60,Italics,com,0,0,0,,Man, the future really is here, isn't it?
+Dialogue: 0,0:00:04.60,0:00:07.45,Italics,com,0,0,0,,That was today's look into the \Nwild world of home appliances.
+Dialogue: 0,0:00:07.45,0:00:09.54,Italics,com,0,0,0,,Tomorrow we'll look at the secrets\N of the sponge gourd
+Dialogue: 0,0:00:09.54,0:00:11.21,Italics,com,0,0,0,,everyone seems to be talking about.
+Dialogue: 0,0:00:11.21,0:00:12.47,Italics,com,0,0,0,,See you then.
+Dialogue: 0,0:00:13.13,0:00:16.60,Italics,kei,0,0,0,,That's it for tonight's {\i0}Evening File.{\i1}
+Dialogue: 0,0:00:16.60,0:00:17.91,Italics,kei,0,0,0,,We'll see you tomorrow.
+Dialogue: 0,0:00:24.11,0:00:25.48,Default,ad,0,0,0,,Great work, everyone!
+Dialogue: 0,0:00:26.03,0:00:26.86,Default,kei,0,0,0,,Great work.
+Dialogue: 0,0:00:26.86,0:00:29.17,Default,ad,0,0,0,,Kunieda-san, I'm so sorry!
+Dialogue: 0,0:00:29.17,0:00:31.98,Default,ad,0,0,0,,That news flash script \NI gave you was a page short!
+Dialogue: 0,0:00:32.44,0:00:33.92,Default,kei,0,0,0,,That's all right.
+Dialogue: 0,0:00:33.92,0:00:36.22,Default,kei,0,0,0,,The show still went on just fine.
+Dialogue: 0,0:00:36.22,0:00:39.56,Default,kei,0,0,0,,It just surprised me, is all. \NYou didn't hear my voice crack?
+Dialogue: 0,0:00:39.56,0:00:41.70,Default,a,0,0,0,,Not at all! You sounded great, as usual!
+Dialogue: 0,0:00:41.70,0:00:43.22,Default,kei,0,0,0,,Then all's well that ends well.
+Dialogue: 0,0:00:43.22,0:00:44.41,Default,kei,0,0,0,,See you tomorrow.
+Dialogue: 0,0:00:44.41,0:00:45.66,Default,ad,0,0,0,,See you tomorrow!
+Dialogue: 0,0:00:48.52,0:00:52.17,Italics,kei,0,0,0,,These stupid assholes don't have \Na goddamned clue what they're doin'!
+Dialogue: 0,0:00:52.17,0:00:54.87,Italics,kei,0,0,0,,This studio's staffed with incompetents.
+Dialogue: 0,0:00:58.14,0:01:05.98,Title,sign,0,0,0,,{\fad(900,1)}Yes, No, or Maybe?
+Dialogue: 0,0:01:06.39,0:01:08.94,Default,loc,0,0,0,,Here's tomorrow's on-location script \Nand subject dossier.
+Dialogue: 0,0:01:08.94,0:01:10.51,Default,loc,0,0,0,,Sorry it's so late.
+Dialogue: 0,0:01:10.51,0:01:11.57,Default,kei,0,0,0,,Not at all.
+Dialogue: 0,0:01:12.02,0:01:13.74,Default,kei,0,0,0,,Thank you so much.
+Dialogue: 0,0:01:13.74,0:01:14.96,Italics,kei,0,0,0,,You {\i0}better{\i1} be sorry!
+Dialogue: 0,0:01:14.96,0:01:17.45,Italics,kei,0,0,0,,You're always handin' your crappy \Nscripts in at the last minute!
+Dialogue: 0,0:01:17.45,0:01:18.54,Italics,kei,0,0,0,,Incompetent!
+Dialogue: 0,0:01:18.88,0:01:21.19,Default,kei,0,0,0,,I'm interviewing an animator, then?
+Dialogue: 0,0:01:21.19,0:01:24.26,Default,loc,0,0,0,,Yeah, he's doing the new \Nopening for {\i1}The News{\i0}.
+Dialogue: 0,0:01:24.26,0:01:27.38,Default,loc,0,0,0,,Not sure why we need to \Ndo a story on it, personally...
+Dialogue: 0,0:01:27.38,0:01:31.38,Default,kei,0,0,0,,It's all hands on deck for \Nthe show's renewal, I suppose.
+Dialogue: 0,0:01:29.63,0:01:34.38,sign_2149_33_Asuo_Keiichi_is_,sign,0,0,0,,Asuo Keiichi is reinventing the nightly news.
+Dialogue: 0,0:01:31.38,0:01:34.71,Default,loc,0,0,0,,Our producer, Shitara-san, really does \Nlike arranging things, doesn't he?
+Dialogue: 0,0:01:34.71,0:01:37.61,Default,loc,0,0,0,,The interviewee's a great guy, \Nthough. No worries.
+Dialogue: 0,0:01:37.61,0:01:40.09,Default,kei,0,0,0,,I'm glad to hear it.
+Dialogue: 0,0:01:52.58,0:01:56.12,Italics,kei,0,0,0,,"Newscaster" is a curious occupation.
+Dialogue: 0,0:01:57.46,0:02:00.76,Italics,kei,0,0,0,,You're on TV, so you're a bit like a celebrity,
+Dialogue: 0,0:02:00.76,0:02:03.12,Italics,kei,0,0,0,,but status-wise, you're a cog in a machine.
+Dialogue: 0,0:02:03.83,0:02:06.67,Italics,kei,0,0,0,,You can collect a good paycheck \Nwithout selling yourself constantly,
+Dialogue: 0,0:02:07.25,0:02:09.83,Italics,kei,0,0,0,,but as long as you're on TV,
+Dialogue: 0,0:02:09.83,0:02:14.79,Italics,kei,0,0,0,,you have to refrain from activities \Nthat might turn the viewers against you.
+Dialogue: 0,0:02:15.45,0:02:17.02,Italics,kei,0,0,0,,But, look...
+Dialogue: 0,0:02:17.02,0:02:20.09,Italics,kei,0,0,0,,Sometimes I wanna thumb through the \Ntrashy mags at the convenience store,
+Dialogue: 0,0:02:20.09,0:02:23.23,Italics,kei,0,0,0,,or buy just 100 grams of pre-prepared meals \Nat the department store grocery,
+Dialogue: 0,0:02:23.23,0:02:27.81,Italics,kei,0,0,0,,or clap back at a taxi driver \Nwho's mouthing off at me.
+Dialogue: 0,0:02:28.99,0:02:31.73,Italics,kei,0,0,0,,If I had to always keep on \Nmy newscaster face,
+Dialogue: 0,0:02:31.73,0:02:34.84,Italics,kei,0,0,0,,holding back on all those little things...
+Dialogue: 0,0:02:34.84,0:02:36.32,Italics,kei,0,0,0,,I'd suffocate and die.
+Dialogue: 0,0:02:37.66,0:02:42.22,Italics,kei,0,0,0,,I spend time as this almost \Nsus-looking character
+Dialogue: 0,0:02:42.22,0:02:47.79,Italics,kei,0,0,0,,to let out all the stress \N"Kunieda Kei" can't.
+Dialogue: 0,0:02:48.33,0:02:52.38,Italics,kei,0,0,0,,The brief minutes I spend like this \Nare a precious breath of fresh air.
+Dialogue: 0,0:02:54.61,0:02:56.30,Default,kei,0,0,0,,I'm droolin' here!
+Dialogue: 0,0:02:57.02,0:02:58.30,Default,kei,0,0,0,,Time to dig in!
+Dialogue: 0,0:03:00.37,0:03:01.64,Default,kei,0,0,0,,So good!
+Dialogue: 0,0:03:05.21,0:03:08.43,Italics,cas,0,0,0,,Good evening. I'm News \NNetwork Broadcaster Aidawara.
+Dialogue: 0,0:03:08.43,0:03:11.22,Italics,cas,0,0,0,,A quick report on the shark \Nfound in Yodogawa, Osaka.
+Dialogue: 0,0:03:11.22,0:03:13.16,Italics,cas,0,0,0,,We have a reporter on scene. \N Okehazama-san, over to you.
+Dialogue: 0,0:03:13.16,0:03:15.06,Italics,cas,0,0,0,,This is Okehazama here in Yodogawa.
+Dialogue: 0,0:03:20.85,0:03:22.82,Default,kei,0,0,0,,Better review that stuff, I guess.
+Dialogue: 0,0:03:22.82,0:03:25.82,sign_4863_61_Tsuzuki_Ushio_Re,sign,0,0,0,,{\b1}Tsuzuki Ushio\N{\b0}\NRecent Works\N{\fs16}ITORY, "Mineral Water Born in the Mountains" \NITORY, "Tea Craft"\NShishin Food Products, "SIO Ramen" \NKanai Pharmaceuticals, "E4 Premium Eyedrops"\NKB Cosmetics, "FAKE" Brand ads\Nbv, "More Family Connections" series
+Dialogue: 0,0:03:23.98,0:03:25.82,Default,kei,0,0,0,,Tsuzuki Ushio, huh?
+Dialogue: 0,0:03:32.59,0:03:35.35,Default,kei,0,0,0,,Oh, it's one of these?
+Dialogue: 0,0:03:35.35,0:03:39.10,Default,kei,0,0,0,,Move the model an inch, film it, \Nthen move it another inch...
+Dialogue: 0,0:03:39.10,0:03:42.30,Default,kei,0,0,0,,What kind of weirdo likes doing that stuff?
+Dialogue: 0,0:03:42.79,0:03:45.42,Italics,kei,0,0,0,,"Tsuzuki Ushio, 27 years old."
+Dialogue: 0,0:03:45.42,0:03:46.96,Italics,kei,0,0,0,,Same age as me, huh?
+Dialogue: 0,0:03:46.96,0:03:51.57,Italics,kei,0,0,0,,"Began making original stop-motion pieces \Nwhile attending art school.
+Dialogue: 0,0:03:51.57,0:03:54.02,Italics,kei,0,0,0,,Streaming sites catapulted him \Nto worldwide attention.
+Dialogue: 0,0:03:54.02,0:03:57.23,Italics,kei,0,0,0,,His animated short depicting \Na bird's life from hatching to death
+Dialogue: 0,0:03:57.23,0:04:00.46,Italics,kei,0,0,0,,racked up over ten million views."
+Dialogue: 0,0:04:01.07,0:04:02.57,sign_5780_72_Tsuzuki_Ushio_at,sign,0,0,0,,Tsuzuki Ushio at Awards Ceremony
+Dialogue: 0,0:04:03.07,0:04:04.74,Default,kei,0,0,0,,Prettyboy, huh?
+Dialogue: 0,0:04:05.32,0:04:07.32,sign_5882_74_He_is_openly_bis,sign,0,0,0,,He is openly bisexual.
+Dialogue: 0,0:04:08.15,0:04:10.66,Default,kei,0,0,0,,What if he falls for me?
+Dialogue: 0,0:04:17.58,0:04:19.00,Default,kei,0,0,0,,Kunieda Kei.
+Dialogue: 0,0:04:19.00,0:04:21.65,Default,kei,0,0,0,,Can you keep up the masquerade another day?
+Dialogue: 0,0:04:26.34,0:04:28.55,Italics,kei,0,0,0,,I thought this place looked familiar...
+Dialogue: 0,0:04:28.55,0:04:30.68,Italics,kei,0,0,0,,It's my neighborhood.
+Dialogue: 0,0:04:30.68,0:04:32.68,sign_6490_80_Saito_Contractor,sign,0,0,0,,Saito Contractors
+Dialogue: 0,0:04:32.68,0:04:35.94,Italics,sign,0,0,0,,Wow, I wonder if we shop \Nat the same stores...
+Dialogue: 0,0:04:39.11,0:04:41.24,Default,dir,0,0,0,,The first floor is his \Nstudio-slash-workshop.
+Dialogue: 0,0:04:41.24,0:04:42.66,Default,dir,0,0,0,,The second floor is where he lives.
+Dialogue: 0,0:04:42.66,0:04:43.98,Default,dir,0,0,0,,The front door is this way.
+Dialogue: 0,0:04:48.72,0:04:50.20,Default,ad,0,0,0,,You think he's asleep?
+Dialogue: 0,0:04:52.79,0:04:53.62,sign_7020_86_Tsuzuki,sign,0,0,0,,Tsuzuki
+Dialogue: 0,0:04:55.85,0:04:57.03,Default,ushi,0,0,0,,Hey.
+Dialogue: 0,0:04:57.49,0:04:59.31,Default - Top,loc,0,0,0,,Good morning, Tsuzuki-san.
+Dialogue: 0,0:04:59.31,0:05:01.30,Default - Top,loc,0,0,0,,We're very sorry to wake you.
+Dialogue: 0,0:05:00.41,0:05:02.24,Italics,kei,0,0,0,,This jerk!
+Dialogue: 0,0:05:01.30,0:05:04.69,Default - Top,ushi,0,0,0,,I really am sorry. \NI thought it was tomorrow.
+Dialogue: 0,0:05:02.24,0:05:06.05,Italics,kei,0,0,0,,Who does he think he's fooling \Nwith that yawning act?
+Dialogue: 0,0:05:05.35,0:05:08.58,Default - Top,loc,0,0,0,,Oh, no! Didn't they call you yesterday?
+Dialogue: 0,0:05:06.05,0:05:08.58,Italics,kei,0,0,0,,We freakin' {\i0}told you {\i1}when \Nthe interview was scheduled!
+Dialogue: 0,0:05:08.58,0:05:10.49,Default - Top,ushi,0,0,0,,Do I have time to wash up and change?
+Dialogue: 0,0:05:08.58,0:05:10.49,Italics,kei,0,0,0,,Even if you're not gonna have tea prepared,
+Dialogue: 0,0:05:10.49,0:05:13.25,Italics,kei,0,0,0,,at least be waitin' like a proper adult!
+Dialogue: 0,0:05:10.49,0:05:13.69,Default - Top,loc,0,0,0,,We'll get some exterior shots.
+Dialogue: 0,0:05:13.69,0:05:16.29,Default,loc,0,0,0,,Is it all right if Kunieda waits inside?
+Dialogue: 0,0:05:16.29,0:05:17.31,Default,ushi,0,0,0,,Sure.
+Dialogue: 0,0:05:17.66,0:05:21.04,Default,loc,0,0,0,,Oh, this is Kunieda. \NHe'll be handling the interview.
+Dialogue: 0,0:05:21.04,0:05:23.59,Default,loc,0,0,0,,He's our secondary newscaster \Nfor {\i1}Evening File{\i0}.
+Dialogue: 0,0:05:24.73,0:05:27.03,Default,kei,0,0,0,,A pleasure. I'm Kunieda Kei.
+Dialogue: 0,0:05:27.03,0:05:29.04,Default,kei,0,0,0,,Let's have a great interview.
+Dialogue: 0,0:05:29.04,0:05:30.00,Default,ushi,0,0,0,,Hey.
+Dialogue: 0,0:05:30.50,0:05:32.74,Default,kei,0,0,0,,I'll do my best to make it good, so—
+Dialogue: 0,0:05:32.74,0:05:34.18,Default,ushi,0,0,0,,Just do whatever.
+Dialogue: 0,0:05:34.18,0:05:35.81,Default,ushi,0,0,0,,I'm sure you've got better things to do.
+Dialogue: 0,0:05:35.81,0:05:38.41,Default,ushi,0,0,0,,I don't have a lot of time \Nfor cameras, either.
+Dialogue: 0,0:05:38.41,0:05:40.00,Default,ushi,0,0,0,,I'm on a deadline, after all.
+Dialogue: 0,0:05:41.06,0:05:44.46,Italics,kei,0,0,0,,Yeah, right! "Great guy," my ass!
+Dialogue: 0,0:05:53.96,0:05:57.09,Default,kei,0,0,0,,Is it all right that I put my things there?
+Dialogue: 0,0:05:57.09,0:05:58.27,Default,ushi,0,0,0,,Go ahead.
+Dialogue: 0,0:06:00.66,0:06:02.50,Default,kei,0,0,0,,Do you handle all the work yourself?
+Dialogue: 0,0:06:02.50,0:06:05.03,Default,ushi,0,0,0,,No money for assistants.
+Dialogue: 0,0:06:05.47,0:06:06.94,Italics,kei,0,0,0,,Yeah, I'll bet!
+Dialogue: 0,0:06:07.45,0:06:08.96,Default,kei,0,0,0,,That must be hard.
+Dialogue: 0,0:06:08.96,0:06:12.80,Default,ushi,0,0,0,,Nah, I'm grateful just to be able\N to make a living doing it.
+Dialogue: 0,0:06:12.80,0:06:15.99,Default,ushi,0,0,0,,I'm getting paid for my hobby, more or less.
+Dialogue: 0,0:06:16.47,0:06:18.41,Italics,kei,0,0,0,,Good on you for getting it!
+Dialogue: 0,0:06:18.41,0:06:22.39,Italics,kei,0,0,0,,Creators are always up their asses \Nabout how important they are...
+Dialogue: 0,0:06:22.39,0:06:24.90,Default,ad,0,0,0,,Tsuzuki-san, are you ready?
+Dialogue: 0,0:06:25.27,0:06:28.15,Default,ad,0,0,0,,We'd like to get some footage \Nof you in the studio, first.
+Dialogue: 0,0:06:28.15,0:06:28.92,Default,ushi,0,0,0,,Sure thing.
+Dialogue: 0,0:06:29.50,0:06:33.06,Default,ad,0,0,0,,If there's anything you don't want \Non-camera, feel free to hide it.
+Dialogue: 0,0:06:33.06,0:06:34.43,Default,ushi,0,0,0,,There's not.
+Dialogue: 0,0:06:35.12,0:06:38.46,Italics,kei,0,0,0,,Oh, hey... he can be kinda chill, too.
+Dialogue: 0,0:06:38.46,0:06:39.92,Italics,kei,0,0,0,,He should do that more oft—
+Dialogue: 0,0:06:41.56,0:06:42.83,Default,loc,0,0,0,,You idiot!
+Dialogue: 0,0:06:42.83,0:06:43.94,Default,ad,0,0,0,,I'm sorry!
+Dialogue: 0,0:06:43.94,0:06:45.13,Default,loc,0,0,0,,Darn it...
+Dialogue: 0,0:06:43.94,0:06:46.19,sign_9685_131_Japanese_Pronunc,sign,0,0,0,,Japanese Pronunciation\NInflection\NDictionary
+Dialogue: 0,0:06:45.13,0:06:46.67,Default,ad,0,0,0,,I'm sorry, I'm sorry!
+Dialogue: 0,0:06:46.67,0:06:47.42,Default,kei,0,0,0,,Are you all right?
+Dialogue: 0,0:06:47.42,0:06:49.15,Default,ad,0,0,0,,Kunieda-san... I'm so sorry.
+Dialogue: 0,0:06:49.15,0:06:50.70,Default,kei,0,0,0,,Really, it's nothing.
+Dialogue: 0,0:06:50.70,0:06:52.55,Italics,kei,0,0,0,,Damn klutz!
+Dialogue: 0,0:06:52.55,0:06:54.20,Default,kei,0,0,0,,You weren't hurt?
+Dialogue: 0,0:06:54.83,0:06:56.79,Default,ad,0,0,0,,No... I'm so sorry.
+Dialogue: 0,0:06:58.61,0:07:00.29,Default,kei,0,0,0,,What is it?
+Dialogue: 0,0:07:00.65,0:07:03.29,Default,ushi,0,0,0,,Oh... nothing—
+Dialogue: 0,0:07:02.03,0:07:04.42,Default,loc,0,0,0,,Okay, let's get rolling!
+Dialogue: 0,0:07:04.42,0:07:05.76,Default,staff,0,0,0,,Sure!
+Dialogue: 0,0:07:07.01,0:07:09.97,Italics,kei,0,0,0,,Crap! The nightly roundtable \Nis about to start!
+Dialogue: 0,0:07:09.97,0:07:12.30,Italics,kei,0,0,0,,How could I have forgotten to tape it?
+Dialogue: 0,0:07:13.10,0:07:16.01,Italics,kei,0,0,0,,Asuo-san is moderating, \Nso I can't afford to—
+Dialogue: 0,0:07:20.99,0:07:22.69,Default,kei,0,0,0,,That was close!
+Dialogue: 0,0:07:22.69,0:07:24.15,Default,kei,0,0,0,,Oh, crap!
+Dialogue: 0,0:07:25.14,0:07:27.65,Default,kei,0,0,0,,Thank goodness... it's intact.
+Dialogue: 0,0:07:27.65,0:07:28.85,Default,ushi,0,0,0,,Hey!
+Dialogue: 0,0:07:29.27,0:07:30.51,Default,ushi,0,0,0,,You bastard...
+Dialogue: 0,0:07:30.51,0:07:32.43,Default,ushi,0,0,0,,You just leap out into the road,
+Dialogue: 0,0:07:32.43,0:07:35.08,Default,ushi,0,0,0,,and your first concern is your damned food?!
+Dialogue: 0,0:07:35.08,0:07:37.81,Italics,kei,0,0,0,,Oh, please. You're unscathed \Nenough to bitch about it...
+Dialogue: 0,0:07:38.59,0:07:40.42,Default,ushi,0,0,0,,Hey! You're not going anywhere!
+Dialogue: 0,0:07:40.42,0:07:41.75,Default,kei,0,0,0,,Let me go, you—
+Dialogue: 0,0:07:46.31,0:07:48.37,Default,ushi,0,0,0,,Ow...
+Dialogue: 0,0:07:48.37,0:07:51.82,Italics,kei,0,0,0,,Tsuzuki... Ushio?
+Dialogue: 0,0:07:53.20,0:07:54.72,Italics,kei,0,0,0,,Don't worry.
+Dialogue: 0,0:07:54.72,0:07:57.01,Italics,kei,0,0,0,,He won't know you're Kunieda Kei.
+Dialogue: 0,0:07:57.01,0:07:59.18,Default,ushi,0,0,0,,What's your problem, anyway?
+Dialogue: 0,0:07:59.18,0:08:02.37,Default,ushi,0,0,0,,C'mon, help me get my bike up!
+Dialogue: 0,0:08:02.37,0:08:04.68,Default,ushi,0,0,0,,My hand hurts and feels stiff.
+Dialogue: 0,0:08:05.59,0:08:07.82,Default,ushi,0,0,0,,I think you bent the frame...
+Dialogue: 0,0:08:07.82,0:08:09.07,Default,kei,0,0,0,,How much do you want?
+Dialogue: 0,0:08:10.67,0:08:12.56,Default,kei,0,0,0,,For the bike and \Nthe treatment for your hand.
+Dialogue: 0,0:08:12.56,0:08:15.10,Default,kei,0,0,0,,Hundred thousand? Two hundred thousand? \NName your price.
+Dialogue: 0,0:08:15.10,0:08:16.07,Default,kei,0,0,0,,I can cover it.
+Dialogue: 0,0:08:17.32,0:08:19.18,Default,kei,0,0,0,,Look, I'm in a hurry!
+Dialogue: 0,0:08:19.83,0:08:22.16,Default,ushi,0,0,0,,You're in a hurry, so you can \Njust ignore the light?
+Dialogue: 0,0:08:22.16,0:08:24.15,Default,kei,0,0,0,,I didn't ignore the light.
+Dialogue: 0,0:08:24.83,0:08:26.46,Default,kei,0,0,0,,It was green!
+Dialogue: 0,0:08:27.15,0:08:30.81,Default,kei,0,0,0,,There're no cameras set up, \Nand no other witnesses.
+Dialogue: 0,0:08:30.81,0:08:32.84,Default,kei,0,0,0,,So it's your word against mine.
+Dialogue: 0,0:08:33.35,0:08:35.66,Default,kei,0,0,0,,Just let me pay to fix—
+Dialogue: 0,0:08:37.17,0:08:38.11,Default - Top,,0,0,0,,Ow!
+Dialogue: 0,0:08:37.84,0:08:40.65,Default,,0,0,0,,Ow! That hurt me, too, dumbass!
+Dialogue: 0,0:08:41.21,0:08:43.72,Default,ushi,0,0,0,,You made me use my injured hand...
+Dialogue: 0,0:08:43.72,0:08:44.69,Default,kei,0,0,0,,What's wrong with you?!
+Dialogue: 0,0:08:44.69,0:08:46.97,Default,ushi,0,0,0,,Who in the world raised you?!
+Dialogue: 0,0:08:46.97,0:08:50.83,Default,ushi,0,0,0,,Why wasn't "I'm sorry" the first \Nthing outta your mouth?!
+Dialogue: 0,0:08:50.83,0:08:54.24,Default,ushi,0,0,0,,Only trash can't manage \Na simple "thanks" or "sorry"!
+Dialogue: 0,0:08:55.47,0:08:56.55,Default,kei,0,0,0,,My bad.
+Dialogue: 0,0:08:56.62,0:08:57.91,Default,ushi,0,0,0,,You little...
+Dialogue: 0,0:08:57.91,0:09:00.05,Default,ushi,0,0,0,,I'll wallop you with my good hand this time!
+Dialogue: 0,0:09:01.15,0:09:02.21,Default,ushi,0,0,0,,Darn it...
+Dialogue: 0,0:09:02.69,0:09:05.93,Default,ushi,0,0,0,,Look. Help me walk the bike, would you?
+Dialogue: 0,0:09:05.93,0:09:07.31,Default,ushi,0,0,0,,My foot hurts, too.
+Dialogue: 0,0:09:07.78,0:09:09.46,Default,kei,0,0,0,,Fine...
+Dialogue: 0,0:09:18.89,0:09:20.34,Default,ushi,0,0,0,,I see your bag.
+Dialogue: 0,0:09:22.81,0:09:25.56,Default,ushi,0,0,0,,The gyudon at Sudo-tei is pretty great, huh?
+Dialogue: 0,0:09:26.25,0:09:29.25,Default,ushi,0,0,0,,The... broth, sauce, \Nwhatever you'd call it...
+Dialogue: 0,0:09:29.25,0:09:30.92,Default,ushi,0,0,0,,It's been different lately, right?
+Dialogue: 0,0:09:30.92,0:09:32.57,Default,kei,0,0,0,,I hear you.
+Dialogue: 0,0:09:33.43,0:09:35.99,Default,kei,0,0,0,,They changed the ratio of sugar \Nand soy sauce slightly.
+Dialogue: 0,0:09:35.99,0:09:37.13,Default,ushi,0,0,0,,Right?
+Dialogue: 0,0:09:37.13,0:09:38.77,Default,ushi,0,0,0,,Do you eat it in?
+Dialogue: 0,0:09:38.77,0:09:40.20,Default,kei,0,0,0,,Take-out only.
+Dialogue: 0,0:09:40.20,0:09:45.54,Default,ushi,0,0,0,,I sometimes eat in, \Nbut their beer is the worst.
+Dialogue: 0,0:09:46.06,0:09:48.36,Default,kei,0,0,0,,Beer is the same everywhere.
+Dialogue: 0,0:09:48.36,0:09:49.70,Default,ushi,0,0,0,,Hard disagree!
+Dialogue: 0,0:09:49.70,0:09:53.71,Default,ushi,0,0,0,,The head's totally run down \Nby the time it reaches the table.
+Dialogue: 0,0:09:53.71,0:09:57.60,Default,ushi,0,0,0,,I don't know if the pourer sucks at \Nhis job or the server is slow or what...
+Dialogue: 0,0:09:59.49,0:10:00.71,Default,ushi,0,0,0,,Feelings on yakitori?
+Dialogue: 0,0:10:00.71,0:10:01.58,Default,kei,0,0,0,,Positive.
+Dialogue: 0,0:10:01.58,0:10:04.42,Default,ushi,0,0,0,,Tanmi-ya behind the post office \Nhas the good stuff.
+Dialogue: 0,0:10:06.16,0:10:07.40,Default,kei,0,0,0,,Do they do take-out?
+Dialogue: 0,0:10:07.40,0:10:09.52,Default,ushi,0,0,0,,Heck yeah, they do!
+Dialogue: 0,0:10:12.59,0:10:14.28,Default,ushi,0,0,0,,That's cold!
+Dialogue: 0,0:10:16.67,0:10:17.58,Default,kei,0,0,0,,Well, bye.
+Dialogue: 0,0:10:17.58,0:10:19.28,Default,ushi,0,0,0,,Wait, hang on!
+Dialogue: 0,0:10:19.28,0:10:20.54,Default,kei,0,0,0,,What now?
+Dialogue: 0,0:10:20.54,0:10:22.57,Default,ushi,0,0,0,,We're not done yet!
+Dialogue: 0,0:10:22.57,0:10:25.27,Default,ushi,0,0,0,,By the way, why aren't you asking?
+Dialogue: 0,0:10:25.27,0:10:26.60,Default,kei,0,0,0,,About what?
+Dialogue: 0,0:10:26.60,0:10:28.98,Default,ushi,0,0,0,,About all the stuff I have lying around...
+Dialogue: 0,0:10:28.98,0:10:31.63,Default,ushi,0,0,0,,Aren't you curious about who I really am?
+Dialogue: 0,0:10:31.63,0:10:33.39,Italics,kei,0,0,0,,I already know, stupid!
+Dialogue: 0,0:10:33.39,0:10:34.63,Default,kei,0,0,0,,No interest.
+Dialogue: 0,0:10:34.63,0:10:37.05,Default,ushi,0,0,0,,I don't think it's about interest...
+Dialogue: 0,0:10:37.05,0:10:38.35,Default,ushi,0,0,0,,Ah, well.
+Dialogue: 0,0:10:38.35,0:10:41.59,Default,ushi,0,0,0,,I make videos.
+Dialogue: 0,0:10:41.59,0:10:43.22,Default,ushi,0,0,0,,I create everything by hand.
+Dialogue: 0,0:10:43.22,0:10:47.53,Default,ushi,0,0,0,,And I just got a big contract which \NI'm in the middle of planning out.
+Dialogue: 0,0:10:47.53,0:10:49.84,Default,ushi,0,0,0,,I'm even getting TV interviews about it.
+Dialogue: 0,0:10:51.09,0:10:54.83,Default,ushi,0,0,0,,A disabled left hand is really \Ngoing to set me back.
+Dialogue: 0,0:10:54.83,0:10:58.24,Default,ushi,0,0,0,,So you should take some responsibility \Nand help me for a while.
+Dialogue: 0,0:10:58.24,0:10:59.04,Default,kei,0,0,0,,No way.
+Dialogue: 0,0:10:59.04,0:11:01.00,Default,ushi,0,0,0,,Are you really in a position to refuse?
+Dialogue: 0,0:11:01.00,0:11:02.89,Default,kei,0,0,0,,I already told you I'd pay!
+Dialogue: 0,0:11:02.89,0:11:05.00,Default,kei,0,0,0,,Get yourself a part-timer or something!
+Dialogue: 0,0:11:05.00,0:11:06.84,Default,ushi,0,0,0,,Always money, money, money...
+Dialogue: 0,0:11:06.84,0:11:08.36,Default,ushi,0,0,0,,Don't you feel ashamed of yourself?
+Dialogue: 0,0:11:08.36,0:11:09.68,Default,kei,0,0,0,,Hell no!
+Dialogue: 0,0:11:10.85,0:11:12.34,Default,kei,0,0,0,,Let's get this straight.
+Dialogue: 0,0:11:12.34,0:11:14.90,Default,kei,0,0,0,,I'm not a millionaire or anything!
+Dialogue: 0,0:11:14.90,0:11:17.25,Default,kei,0,0,0,,I'm working my ass off all the damn time,
+Dialogue: 0,0:11:17.25,0:11:19.84,Default,kei,0,0,0,,trying to make as much money as I can!
+Dialogue: 0,0:11:19.84,0:11:21.66,Default,kei,0,0,0,,And I wanna use that money \Nto take responsibility!
+Dialogue: 0,0:11:21.66,0:11:23.12,Default,kei,0,0,0,,I guess you think that's wrong, huh?!
+Dialogue: 0,0:11:23.74,0:11:26.22,Default,kei,0,0,0,,But I'm not one bit ashamed!
+Dialogue: 0,0:11:29.37,0:11:30.60,Default,kei,0,0,0,,What now?
+Dialogue: 0,0:11:30.60,0:11:33.60,Default,ushi,0,0,0,,Well, you've got a point!
+Dialogue: 0,0:11:33.60,0:11:36.36,Default,ushi,0,0,0,,You're a pretty convincing person, you know.
+Dialogue: 0,0:11:37.52,0:11:38.99,Default,kei,0,0,0,,Don't expect me to celebrate.
+Dialogue: 0,0:11:38.99,0:11:41.12,Default,ushi,0,0,0,,What's your name?
+Dialogue: 0,0:11:41.95,0:11:44.00,Default,ushi,0,0,0,,Your name.
+Dialogue: 0,0:11:44.00,0:11:45.45,Default,ushi,0,0,0,,I'm Tsuzuki.
+Dialogue: 0,0:11:46.76,0:11:48.76,Italics,kei,0,0,0,,I didn't think that far ahead...
+Dialogue: 0,0:11:48.76,0:11:51.82,Italics,kei,0,0,0,,A name... just make up a name...
+Dialogue: 0,0:11:51.82,0:11:54.14,Italics,kei,0,0,0,,If he's "Tsuzuki..."
+Dialogue: 0,0:11:54.14,0:11:55.08,Default,kei,0,0,0,,Owari.
+Dialogue: 0,0:11:55.08,0:11:58.06,Default,ushi,0,0,0,,Wow, Owari?
+Dialogue: 0,0:11:58.06,0:11:59.55,Default,ushi,0,0,0,,Tsuzuki, continuation... and Owari, ending...
+Dialogue: 0,0:11:59.55,0:12:03.31,Default,ushi,0,0,0,,They're kind of close. Or maybe not, huh?
+Dialogue: 0,0:12:03.31,0:12:04.55,Default,ushi,0,0,0,,What's your first name?
+Dialogue: 0,0:12:04.55,0:12:06.60,Default,owa,0,0,0,,Why do you care?
+Dialogue: 0,0:12:06.60,0:12:08.78,Default,ushi,0,0,0,,Well, fair enough.
+Dialogue: 0,0:12:08.78,0:12:11.63,Default,ushi,0,0,0,,Tomorrow night, come by for two hours.
+Dialogue: 0,0:12:11.63,0:12:14.60,Default,ushi,0,0,0,,You can pick the time yourself.
+Dialogue: 0,0:12:14.60,0:12:16.61,Default,owa,0,0,0,,Did you hear what I said?
+Dialogue: 0,0:12:16.61,0:12:19.11,Default,ushi,0,0,0,,Seriously, the job isn't hard.
+Dialogue: 0,0:12:19.11,0:12:20.38,Italics,owa,0,0,0,,Wait just a damn minute!
+Dialogue: 0,0:12:20.38,0:12:23.08,Default,ushi,0,0,0,,You're an interesting guy.
+Dialogue: 0,0:12:23.08,0:12:25.61,Default,ushi,0,0,0,,It'd be a shame to let things end like this.
+Dialogue: 0,0:12:25.61,0:12:27.49,Italics,owa,0,0,0,,No, let's end it!
+Dialogue: 0,0:12:27.49,0:12:29.33,Italics,owa,0,0,0,,I named myself "ending" for a reason, dude!
+Dialogue: 0,0:12:29.33,0:12:31.53,Default,ushi,0,0,0,,I'll pay you a bit, too.
+Dialogue: 0,0:12:31.53,0:12:32.37,Default,owa,0,0,0,,How much?
+Dialogue: 0,0:12:32.71,0:12:35.48,Default,ushi,0,0,0,,How about a bowl of gyudon per day?
+Dialogue: 0,0:12:36.86,0:12:38.54,Default,owa,0,0,0,,Cheap-ass...
+Dialogue: 0,0:12:39.07,0:12:40.60,Default,ushi,0,0,0,,See you tomorrow.
+Dialogue: 0,0:12:40.60,0:12:42.21,Default,owa,0,0,0,,Will not.
+Dialogue: 0,0:12:42.21,0:12:43.94,Default,owa,0,0,0,,I ain't comin', got it?
+Dialogue: 0,0:12:45.28,0:12:46.69,Default,owa,0,0,0,,I ain't, got it?
+Dialogue: 0,0:12:48.49,0:12:50.09,Default,owa,0,0,0,,I ain't comin'!
+Dialogue: 0,0:12:50.09,0:12:52.22,Default,owa,0,0,0,,No way in hell am I comin'!
+Dialogue: 0,0:12:52.47,0:12:53.39,sign_18521_277_Tsuzuki,sign,0,0,0,,Tsuzuki
+Dialogue: 0,0:12:54.63,0:12:55.73,Default,ushi,0,0,0,,Hey!
+Dialogue: 0,0:12:57.57,0:13:00.76,Default,owa,0,0,0,,I left my gyudon here last night.
+Dialogue: 0,0:13:00.76,0:13:01.89,Default,ushi,0,0,0,,I ate it.
+Dialogue: 0,0:13:03.68,0:13:04.86,Default,owa,0,0,0,,Thief!
+Dialogue: 0,0:13:08.34,0:13:09.39,Default,owa,0,0,0,,What's this stuff?
+Dialogue: 0,0:13:09.39,0:13:14.27,Default,ushi,0,0,0,,I'm making an animation for \Nthe opening of a news program.
+Dialogue: 0,0:13:14.27,0:13:16.12,Italics,owa,0,0,0,,Tell me somethin' I don't know!
+Dialogue: 0,0:13:16.73,0:13:21.13,Default,ushi,0,0,0,,I wanted to create a scene like \Nthe Shibuya Scramble Crossing.
+Dialogue: 0,0:13:21.55,0:13:23.01,Default,owa,0,0,0,,You're a masochist.
+Dialogue: 0,0:13:23.01,0:13:24.79,Default,ushi,0,0,0,,I want you to paint them.
+Dialogue: 0,0:13:24.79,0:13:25.50,Default,owa,0,0,0,,Hell no!
+Dialogue: 0,0:13:25.50,0:13:28.09,Default,ushi,0,0,0,,Just paint them however \Nyou think looks best.
+Dialogue: 0,0:13:29.06,0:13:31.17,Default,owa,0,0,0,,So I can paint their faces green?
+Dialogue: 0,0:13:31.17,0:13:33.59,Default,ushi,0,0,0,,Do what you like, within reason.
+Dialogue: 0,0:13:33.59,0:13:35.99,Default,ushi,0,0,0,,When it's done, you'll \Nbe able to brag about it.
+Dialogue: 0,0:13:35.99,0:13:38.27,Default,ushi,0,0,0,,"I'm the one who painted that!"
+Dialogue: 0,0:13:38.27,0:13:40.44,Default,owa,0,0,0,,Who'd brag about that?
+Dialogue: 0,0:13:40.44,0:13:42.82,Italics,owa,0,0,0,,I'm already on TV plenty!
+Dialogue: 0,0:13:42.82,0:13:45.59,Default,ushi,0,0,0,,Boy, my hand hurts...
+Dialogue: 0,0:13:45.59,0:13:49.04,Default,ushi,0,0,0,,They said it was a strain. \NIt'll take two or three weeks to heal!
+Dialogue: 0,0:13:49.57,0:13:52.66,Default,ushi,0,0,0,,Dunno what'll happen \Nif I miss my deadline...
+Dialogue: 0,0:13:52.66,0:13:54.52,Default,ushi,0,0,0,,The client's a TV station, after all...
+Dialogue: 0,0:13:54.52,0:13:57.65,Default,ushi,0,0,0,,I might be blacklisted from the industry!
+Dialogue: 0,0:13:57.65,0:14:00.71,Default,ushi,0,0,0,,I might even get fined \Nfor breach of contract!
+Dialogue: 0,0:14:01.07,0:14:02.96,Default,owa,0,0,0,,Fine! I'm doin' it, already!
+Dialogue: 0,0:14:08.15,0:14:10.26,Default,owa,0,0,0,,What? I'm not taking revisions.
+Dialogue: 0,0:14:10.26,0:14:12.54,Default,ushi,0,0,0,,Actually, I'm impressed.
+Dialogue: 0,0:14:12.54,0:14:14.43,Default,ushi,0,0,0,,You took it more seriously than I expected.
+Dialogue: 0,0:14:15.74,0:14:16.99,Default,owa,0,0,0,,What?
+Dialogue: 0,0:14:16.99,0:14:19.72,Default,ushi,0,0,0,,A person's personality \Ncomes out in their work.
+Dialogue: 0,0:14:19.72,0:14:21.94,Default,ushi,0,0,0,,More than they ever realize.
+Dialogue: 0,0:14:22.56,0:14:26.80,Default,ushi,0,0,0,,You're a fast learner, \Nyou're smart, and you're quick.
+Dialogue: 0,0:14:27.57,0:14:30.73,Default,ushi,0,0,0,,But despite your insistence, \Nyou did a proper coloring job.
+Dialogue: 0,0:14:30.73,0:14:33.85,Default,ushi,0,0,0,,You're surprisingly honest. Timid, even.
+Dialogue: 0,0:14:33.85,0:14:36.33,Default,owa,0,0,0,,You said to do it "within reason"!
+Dialogue: 0,0:14:36.33,0:14:39.45,Default,ushi,0,0,0,,Even so, you still did it correctly.
+Dialogue: 0,0:14:39.45,0:14:42.31,Default,ushi,0,0,0,,You're an honest guy, for better or worse.
+Dialogue: 0,0:14:42.31,0:14:45.84,Default,ushi,0,0,0,,From the way you act, \NI thought you'd be more of a troll.
+Dialogue: 0,0:14:46.51,0:14:47.84,Default,ushi,0,0,0,,Keep up the good work!
+Dialogue: 0,0:14:47.84,0:14:49.88,Italics,owa,0,0,0,,He pisses me off!
+Dialogue: 0,0:14:49.88,0:14:53.68,Italics,owa,0,0,0,,Don't act like you know me! \NWe only met yesterday!
+Dialogue: 0,0:14:53.68,0:14:56.50,Italics,owa,0,0,0,,And his certainty about it \Npisses me off even more!
+Dialogue: 0,0:14:56.50,0:14:58.63,Italics,owa,0,0,0,,You ain't even seen through \Nmy disguise, loser!
+Dialogue: 0,0:14:58.63,0:14:59.82,Default,ushi,0,0,0,,Kunieda Kei.
+Dialogue: 0,0:15:00.19,0:15:02.44,Default,ushi,0,0,0,,He's a newscaster... ever heard of him?
+Dialogue: 0,0:15:03.13,0:15:05.69,Italics,kei,0,0,0,,Is he trying to set me up?
+Dialogue: 0,0:15:05.69,0:15:08.52,Default,ushi,0,0,0,,I had an interview with him recently.
+Dialogue: 0,0:15:08.52,0:15:09.95,Default,ow,0,0,0,,Oh?
+Dialogue: 0,0:15:10.38,0:15:12.76,Italics,ow,0,0,0,,Seriously, what's he playing at?
+Dialogue: 0,0:15:12.76,0:15:14.28,Default,ushi,0,0,0,,I was rude to him.
+Dialogue: 0,0:15:15.32,0:15:19.90,Default,ushi,0,0,0,,I had a separate TV interview before him.
+Dialogue: 0,0:15:19.90,0:15:22.33,Default,ushi,0,0,0,,A newscaster around the same age came by.
+Dialogue: 0,0:15:22.79,0:15:25.39,Default,ushi,0,0,0,,He was all smiles at first.
+Dialogue: 0,0:15:25.39,0:15:30.35,Default,ushi,0,0,0,,But when I left for a second, \Nhe started shouting insults at the PA,
+Dialogue: 0,0:15:30.35,0:15:32.69,Default,ushi,0,0,0,,and even kicked him really hard...
+Dialogue: 0,0:15:32.69,0:15:36.58,Default,ushi,0,0,0,,When I got back, he was all smiles again.
+Dialogue: 0,0:15:36.58,0:15:39.97,Default,ushi,0,0,0,,I could feel my skin crawl in disgust.
+Dialogue: 0,0:15:40.40,0:15:45.85,Default,ushi,0,0,0,,It made me remember the people who \Ntreated me like vermin when I started out
+Dialogue: 0,0:15:45.85,0:15:52.05,Default,ushi,0,0,0,,who suddenly changed their tune \Nthe moment I made a name for myself.
+Dialogue: 0,0:15:53.25,0:15:56.15,Default,ushi,0,0,0,,I realized I still held a grudge,
+Dialogue: 0,0:15:56.15,0:16:00.33,Default,ushi,0,0,0,,and I was so annoyed at my own \Npettiness that I couldn't work.
+Dialogue: 0,0:16:00.33,0:16:05.13,Default,ushi,0,0,0,,I went to sleep in a huff, \Nand then Kunieda-san came by.
+Dialogue: 0,0:16:05.13,0:16:09.18,Default,ushi,0,0,0,,I was convinced he'd be abusing \Nhis underlings in private, too.
+Dialogue: 0,0:16:09.18,0:16:10.82,Default,ushi,0,0,0,,I was brusque with him.
+Dialogue: 0,0:16:11.26,0:16:16.26,Default,ushi,0,0,0,,But a PA knocked over his bag, \Nand Kunieda-san smiled at him.
+Dialogue: 0,0:16:17.04,0:16:19.78,Default,ushi,0,0,0,,He even asked if he was okay!
+Dialogue: 0,0:16:20.25,0:16:23.47,Default,ushi,0,0,0,,With that well-worn, dog-eared \Ninflection guide in his hand...
+Dialogue: 0,0:16:23.47,0:16:26.90,Italics,owa,0,0,0,,You bought that act, huh? \NWow, what a simpleton!
+Dialogue: 0,0:16:26.90,0:16:30.42,Default,ushi,0,0,0,,I think he actually works really hard.
+Dialogue: 0,0:16:30.99,0:16:34.56,Default,ushi,0,0,0,,But I treated him badly due to \Nmy own foolish prejudice.
+Dialogue: 0,0:16:35.10,0:16:37.02,Default,ushi,0,0,0,,I'm supposed to see him again,
+Dialogue: 0,0:16:37.02,0:16:39.34,Default,ushi,0,0,0,,but I'm not sure he'll \Nforgive me if I apologize.
+Dialogue: 0,0:16:39.34,0:16:40.96,Default,owa,0,0,0,,You're such an asshole.
+Dialogue: 0,0:16:41.82,0:16:43.85,Default,owa,0,0,0,,If the only reason you \Napologize is to be forgiven,
+Dialogue: 0,0:16:43.85,0:16:45.58,Default,owa,0,0,0,,you shouldn't bother.
+Dialogue: 0,0:16:45.58,0:16:48.66,Default,owa,0,0,0,,It means you're not really serious.
+Dialogue: 0,0:16:48.66,0:16:51.21,Default,ushi,0,0,0,,Surprisingly sound advice \Nfrom a scoundrel like you.
+Dialogue: 0,0:16:51.60,0:16:52.71,Default,owa,0,0,0,,Shut up!
+Dialogue: 0,0:16:52.71,0:16:54.86,Default,ushi,0,0,0,,You're right, though.
+Dialogue: 0,0:16:54.86,0:16:56.18,Default,ushi,0,0,0,,I should apologize, regardless.
+Dialogue: 0,0:16:57.68,0:16:59.93,Default,loc,0,0,0,,Okay, cut! We're all clear.
+Dialogue: 0,0:17:00.26,0:17:01.62,Default,pa,0,0,0,,Great work!
+Dialogue: 0,0:17:01.14,0:17:02.38,Default,ushi,0,0,0,,I'm sorry.
+Dialogue: 0,0:17:01.62,0:17:03.06,Default,pa,0,0,0,,Okay!
+Dialogue: 0,0:17:03.37,0:17:06.24,Default,ushi,0,0,0,,I was rude to you before.
+Dialogue: 0,0:17:06.24,0:17:09.61,Default,ushi,0,0,0,,I had my reasons, but I shouldn't \Nhave taken it out on you.
+Dialogue: 0,0:17:10.32,0:17:12.11,Default,ushi,0,0,0,,At any rate, I'm sorry.
+Dialogue: 0,0:17:12.11,0:17:14.88,Italics,kei,0,0,0,,Check it out! He really apologized!
+Dialogue: 0,0:17:15.39,0:17:18.33,Default,kei,0,0,0,,Really, I wasn't offended...
+Dialogue: 0,0:17:18.33,0:17:19.43,Default,ushi,0,0,0,,Really?
+Dialogue: 0,0:17:19.43,0:17:20.79,Default,kei,0,0,0,,Of course not.
+Dialogue: 0,0:17:20.79,0:17:21.92,Default,ushi,0,0,0,,Oh, good!
+Dialogue: 0,0:17:22.49,0:17:25.69,Default,ushi,0,0,0,,A friend of mine said I should apologize.
+Dialogue: 0,0:17:25.69,0:17:26.96,Default,kei,0,0,0,,Oh, really?
+Dialogue: 0,0:17:26.96,0:17:29.42,Italics,kei,0,0,0,,"Friend"? Is he talkin' about me?!
+Dialogue: 0,0:17:29.42,0:17:31.88,Italics,kei,0,0,0,,As if! I ain't your friend, bub!
+Dialogue: 0,0:17:31.88,0:17:33.64,Default,ushi,0,0,0,,We just met recently.
+Dialogue: 0,0:17:33.64,0:17:35.32,Default,ushi,0,0,0,,He's a bit odd, of course..
+Dialogue: 0,0:17:35.95,0:17:37.78,Default,ushi,0,0,0,,He's got such a foul mouth...
+Dialogue: 0,0:17:37.78,0:17:42.22,Default,ushi,0,0,0,,Yes, I'm sure you'd die before you \Nsaid some of the things he does.
+Dialogue: 0,0:17:42.68,0:17:43.93,Default,kei,0,0,0,,Do you think so?
+Dialogue: 0,0:17:43.93,0:17:45.64,Italics,kei,0,0,0,,You bastard!
+Dialogue: 0,0:17:45.64,0:17:48.88,Default,ushi,0,0,0,,By the way, do you have that \Ninflection dictionary with you today?
+Dialogue: 0,0:17:49.74,0:17:52.89,Default,kei,0,0,0,,Yes. I don't need it for location work,
+Dialogue: 0,0:17:52.89,0:17:54.87,Default,kei,0,0,0,,but it's a bit of a lucky charm.
+Dialogue: 0,0:17:54.87,0:17:58.75,Default,kei,0,0,0,,When I'm nervous before a live show, \NI like to flip through it.
+Dialogue: 0,0:18:00.11,0:18:03.87,Default,kei,0,0,0,,When you're nervous, it's important \Nto find comfort in routine.
+Dialogue: 0,0:18:03.87,0:18:06.51,Default,ushi,0,0,0,,Your voice is very soothing.
+Dialogue: 0,0:18:07.05,0:18:10.46,Default,ushi,0,0,0,,It's so soft and rich,
+Dialogue: 0,0:18:10.46,0:18:13.90,Default,ushi,0,0,0,,and you're articulate without being slow.
+Dialogue: 0,0:18:13.90,0:18:16.91,Default,ushi,0,0,0,,I guess you'd have to \Nstudy daily to achieve that.
+Dialogue: 0,0:18:16.91,0:18:18.91,Default,kei,0,0,0,,I'm afraid I still have a lot to learn.
+Dialogue: 0,0:18:18.91,0:18:20.47,Default,ushi,0,0,0,,So do I.
+Dialogue: 0,0:18:21.27,0:18:26.80,Default,ushi,0,0,0,,Everything I create is a long series \Nof "If only I'd done this or that."
+Dialogue: 0,0:18:27.28,0:18:29.59,Default,ushi,0,0,0,,When I'm frustrated over \Nhow one project turned out,
+Dialogue: 0,0:18:29.59,0:18:32.56,Default,ushi,0,0,0,,the only way to clear my head \Nis to start a new project.
+Dialogue: 0,0:18:33.39,0:18:35.29,Default,kei,0,0,0,,That's a great story.
+Dialogue: 0,0:18:35.29,0:18:38.19,Default,kei,0,0,0,,You should have let it out \Nwhile the cameras were rolling.
+Dialogue: 0,0:18:39.45,0:18:40.83,Default,ushi,0,0,0,,Heck no.
+Dialogue: 0,0:18:58.18,0:18:59.17,Default,ushi,0,0,0,,Here.
+Dialogue: 0,0:18:59.70,0:19:00.63,Default,owa,0,0,0,,What?
+Dialogue: 0,0:19:00.63,0:19:04.51,Default,ushi,0,0,0,,Sometimes I'm so engrossed in my work, \NI don't hear the doorbell.
+Dialogue: 0,0:19:04.51,0:19:06.01,Default,owa,0,0,0,,Seems a little careless...
+Dialogue: 0,0:19:46.05,0:19:47.81,Default,owa,0,0,0,,Who's the alien, anyway?
+Dialogue: 0,0:19:47.81,0:19:49.81,Default,ushi,0,0,0,,An Earthling from the future.
+Dialogue: 0,0:19:50.15,0:19:51.63,Default,ushi,0,0,0,,A descendant of humanity
+Dialogue: 0,0:19:51.63,0:19:55.87,Default,ushi,0,0,0,,after they moved to other planets \Nwhen Earth was destroyed.
+Dialogue: 0,0:19:55.87,0:19:58.65,Default,ushi,0,0,0,,But he's all alone now.
+Dialogue: 0,0:19:58.65,0:20:03.82,Default,ushi,0,0,0,,The sight of how many people used \Nto be on Earth brings him to tears.
+Dialogue: 0,0:20:04.38,0:20:05.78,Default,owa,0,0,0,,That's dark.
+Dialogue: 0,0:20:07.17,0:20:10.79,Default,ushi,0,0,0,,Creative types do tend towards the dour.
+Dialogue: 0,0:20:11.34,0:20:13.06,Italics,owa,0,0,0,,This guy? Dour?
+Dialogue: 0,0:20:14.37,0:20:17.49,Default,ushi,0,0,0,,They want to do another shoot here tomorrow.
+Dialogue: 0,0:20:17.49,0:20:19.80,Default,ushi,0,0,0,,I guess I can't do any work today.
+Dialogue: 0,0:20:20.41,0:20:23.57,Default,owa,0,0,0,,Doesn't it annoy you, having to bow \Nto someone else's schedule,
+Dialogue: 0,0:20:23.57,0:20:28.27,Default,owa,0,0,0,,letting in cameras \Nand interrupting your work?
+Dialogue: 0,0:20:28.71,0:20:30.75,Default,ushi,0,0,0,,I'm sure it's inconvenient for them, too.
+Dialogue: 0,0:20:30.75,0:20:33.31,Default,ushi,0,0,0,,Carrying all that heavy equipment around...
+Dialogue: 0,0:20:33.31,0:20:36.81,Default,ushi,0,0,0,,Besides, I like seeing Kunieda-san.
+Dialogue: 0,0:20:37.46,0:20:41.42,Default,ushi,0,0,0,,I always thought I was a pretty quiet guy,
+Dialogue: 0,0:20:41.42,0:20:45.14,Default,ushi,0,0,0,,but something about him \Njust gets the words flowing.
+Dialogue: 0,0:20:45.48,0:20:48.94,Default,ushi,0,0,0,,He's good at listening... \Nor asking questions, I guess.
+Dialogue: 0,0:20:50.46,0:20:53.06,Default,ushi,0,0,0,,Say, Owari, do you have a girlfriend?
+Dialogue: 0,0:20:54.00,0:20:56.41,Default,owa,0,0,0,,No way! Girls are annoying.
+Dialogue: 0,0:20:56.41,0:20:57.66,Default,ushi,0,0,0,,A boyfriend, then?
+Dialogue: 0,0:20:57.66,0:20:58.79,Default,owa,0,0,0,,Double no!
+Dialogue: 0,0:20:59.19,0:21:02.34,Default,ushi,0,0,0,,What kind of person \Nhates both men and women?
+Dialogue: 0,0:21:02.34,0:21:05.99,Default,ushi,0,0,0,,Or are you mostly just \Nin love with yourself?
+Dialogue: 0,0:21:07.30,0:21:08.63,Default,owa,0,0,0,,Back off!
+Dialogue: 0,0:21:09.88,0:21:11.65,Default,ushi,0,0,0,,Hey, watch out!
+Dialogue: 0,0:21:11.65,0:21:13.91,Default,ushi,0,0,0,,You almost hit the set!
+Dialogue: 0,0:21:13.91,0:21:15.01,Default,ushi,0,0,0,,Hey!
+Dialogue: 0,0:21:18.81,0:21:21.13,Italics,owa,0,0,0,,Run your stupid mouth all you like!
+Dialogue: 0,0:21:21.86,0:21:26.82,sign_30734_431_Tsuzuki,sign,0,0,0,,Tsuzuki
+Dialogue: 0,0:21:22.79,0:21:25.02,Italics,sign,0,0,0,,You still haven't even \Nrealized who I really am!
+Dialogue: 0,0:21:31.68,0:21:36.29,Default,shi,0,0,0,,Thanks for taking time out of\N your schedules, both of you.
+Dialogue: 0,0:21:36.29,0:21:37.74,Default,both,0,0,0,,Not at all.
+Dialogue: 0,0:21:37.74,0:21:41.05,Italics,kei,0,0,0,,Why do I need to have dinner \Nwith this jerk {\i0}now{\i0}?!
+Dialogue: 0,0:21:41.05,0:21:43.26,Italics,kei,0,0,0,,Dammit... if the invitation \Nhadn't been from my producer,
+Dialogue: 0,0:21:43.26,0:21:44.86,Italics,kei,0,0,0,,I'd have turned it down flat!
+Dialogue: 0,0:21:44.86,0:21:47.30,Default,set,0,0,0,,Ushio-kun. Are things going smoothly?
+Dialogue: 0,0:21:47.30,0:21:51.11,Default,ushi,0,0,0,,You could come to see it \Nyourself, Shitara-san.
+Dialogue: 0,0:21:51.11,0:21:53.75,Default,shi,0,0,0,,I prefer to wait for the finished product.
+Dialogue: 0,0:21:53.75,0:21:57.31,Default,ushi,0,0,0,,I hope you won't have any complaints \Nafter waiting that long.
+Dialogue: 0,0:21:57.31,0:22:00.86,Default,shi,0,0,0,,Don't worry. I'm a fan of yours.
+Dialogue: 0,0:22:00.86,0:22:04.82,Default,shi,0,0,0,,And I have free rein on this \Nproject, so I'm not worried.
+Dialogue: 0,0:22:04.82,0:22:08.74,Default,ushi,0,0,0,,I'm afraid that just makes me \Neven more nervous!
+Dialogue: 0,0:22:09.40,0:22:12.34,Default,ushi,0,0,0,,Speaking of, Kunieda-san...
+Dialogue: 0,0:22:12.34,0:22:14.79,Default,ushi,0,0,0,,What made you want to be a newscaster?
+Dialogue: 0,0:22:14.79,0:22:16.89,Default,kei,0,0,0,,That's quite sudden...
+Dialogue: 0,0:22:16.89,0:22:19.77,Default,ushi,0,0,0,,Actually, I've been wondering that for a while.
+Dialogue: 0,0:22:19.77,0:22:21.88,Default,ushi,0,0,0,,I just couldn't find the right time to ask.
+Dialogue: 0,0:22:23.08,0:22:25.80,Default,shi,0,0,0,,You didn't actually want to at first, right?
+Dialogue: 0,0:22:26.61,0:22:28.55,Default,kei,0,0,0,,You knew that, sir?
+Dialogue: 0,0:22:28.55,0:22:30.58,Default,shi,0,0,0,,Everyone knows it.
+Dialogue: 0,0:22:30.58,0:22:33.20,Default,shi,0,0,0,,Everyone around the station, at least.
+Dialogue: 0,0:22:33.72,0:22:35.24,Default,ushi,0,0,0,,You didn't want to?
+Dialogue: 0,0:22:38.71,0:22:42.69,Default,kei,0,0,0,,I originally took the test \Nfor a regular staff position.
+Dialogue: 0,0:22:43.16,0:22:45.37,Default,kei,0,0,0,,But in the final interview \Nwith the president,
+Dialogue: 0,0:22:45.37,0:22:48.17,Default,kei,0,0,0,,he suddenly asked if I might\N try reading the news...
+Dialogue: 0,0:22:48.97,0:22:51.64,Default,ushi,0,0,0,,He saw talent in you, I suppose.
+Dialogue: 0,0:22:51.64,0:22:53.03,Default,kei,0,0,0,,I wonder.
+Dialogue: 0,0:22:53.57,0:23:00.04,Default,kei,0,0,0,,When I asked him why, \Nhe said I had "good nasals."
+Dialogue: 0,0:23:00.04,0:23:01.54,Default,ushi,0,0,0,,Nasals?
+Dialogue: 0,0:23:02.21,0:23:05.24,Default,shi,0,0,0,,It means that when he says a hard "g,"
+Dialogue: 0,0:23:05.24,0:23:07.81,Default,shi,0,0,0,,he sounds it a little through the nose.
+Dialogue: 0,0:23:07.81,0:23:09.05,Default,ushi,0,0,0,,How, exactly?
+Dialogue: 0,0:23:09.05,0:23:13.31,Default,shi,0,0,0,,It's kind of like an "ng" sound, \Nthough that's a bit exaggerated.
+Dialogue: 0,0:23:13.31,0:23:17.50,Default,shi,0,0,0,,"Forget" becomes "for-nget" \Nand "vulgar" becomes "vul-ngar".
+Dialogue: 0,0:23:17.50,0:23:19.06,Default,shi,0,0,0,,Those are nasals.
+Dialogue: 0,0:23:19.06,0:23:25.39,Default,shi,0,0,0,,But if the "g" comes at the start of a word, \Nyou just pronounce it normally.
+Dialogue: 0,0:23:25.39,0:23:27.72,Default,shi,0,0,0,,Like "garage" or "gold".
+Dialogue: 0,0:23:27.72,0:23:29.99,Default,shi,0,0,0,,Though there's a little more \Nto it, of course...
+Dialogue: 0,0:23:29.99,0:23:32.07,Default,ushi,0,0,0,,Does any of that really matter?
+Dialogue: 0,0:23:33.05,0:23:36.80,Default,shi,0,0,0,,Voices that fail to master the nasal consonant \Nare a little harder on the ears.
+Dialogue: 0,0:23:36.80,0:23:39.42,Default,shi,0,0,0,,You'd be surprised what \Na difference it makes.
+Dialogue: 0,0:23:40.12,0:23:41.16,Default,shi,0,0,0,,Oh, now...
+Dialogue: 0,0:23:44.22,0:23:45.79,Default,shi,0,0,0,,Excuse me a minute.
+Dialogue: 0,0:23:45.79,0:23:47.08,Default,shi,0,0,0,,Go ahead and eat without me.
+Dialogue: 0,0:23:48.52,0:23:50.13,Default,ushi,0,0,0,,Kunieda-san?
+Dialogue: 0,0:23:50.13,0:23:50.83,Default,kei,0,0,0,,Yes?
+Dialogue: 0,0:23:50.83,0:23:54.43,Default,ushi,0,0,0,,Why didn't you say no when they \Nasked you to read the news?
+Dialogue: 0,0:23:55.55,0:23:58.35,Default,kei,0,0,0,,I thought fate was trying to\N tell me something, I suppose.
+Dialogue: 0,0:23:58.35,0:23:59.43,Default,ushi,0,0,0,,I see.
+Dialogue: 0,0:23:59.75,0:24:03.34,Default,ushi,0,0,0,,I may not really get that \Nwhole "nasals" thing,
+Dialogue: 0,0:24:03.34,0:24:07.94,Default,ushi,0,0,0,,but I do think your voice \Nis very easy on the ears.
+Dialogue: 0,0:24:07.94,0:24:12.14,Default,ushi,0,0,0,,It's not just that you have a nice voice.
+Dialogue: 0,0:24:12.14,0:24:15.83,Default,ushi,0,0,0,,I suppose there's a lot of technique \Ninvolved that a layman wouldn't understand.
+Dialogue: 0,0:24:15.83,0:24:18.03,Default,ushi,0,0,0,,You really are amazing.
+Dialogue: 0,0:24:18.39,0:24:20.70,Default,kei,0,0,0,,It's nothing, really...
+Dialogue: 0,0:24:21.38,0:24:22.99,Italics,kei,0,0,0,,What's with this guy?!
+Dialogue: 0,0:24:22.99,0:24:25.12,Italics,kei,0,0,0,,Quit starin' at me like that!
+Dialogue: 0,0:24:28.33,0:24:32.08,Italics,kei,0,0,0,,You never look at Owari that way...
+Dialogue: 0,0:24:32.53,0:24:34.51,Italics,kei,0,0,0,,Wait, what am I thinking?!
+Dialogue: 0,0:24:34.51,0:24:35.55,Default,ushi,0,0,0,,Kunieda-san?
+Dialogue: 0,0:24:36.73,0:24:37.87,Default,ushi,0,0,0,,Are you all right?
+Dialogue: 0,0:24:37.87,0:24:39.95,Default,kuni,0,0,0,,Oh, er...
+Dialogue: 0,0:24:39.95,0:24:42.72,Default,kuni,0,0,0,,If I might ask, how have \Nthings been with your friend?
+Dialogue: 0,0:24:43.06,0:24:45.63,Default,kuni,0,0,0,,You know, the one you mentioned before...
+Dialogue: 0,0:24:45.63,0:24:48.00,Default,ushi,0,0,0,,Oh, him...
+Dialogue: 0,0:24:48.87,0:24:50.44,Default,ushi,0,0,0,,I think he's mad at me.
+Dialogue: 0,0:24:50.44,0:24:53.31,Default,ushi,0,0,0,,I said something to him... \NI didn't mean anything by it,
+Dialogue: 0,0:24:53.31,0:24:55.27,Default,ushi,0,0,0,,but I think it set him off.
+Dialogue: 0,0:24:55.27,0:24:56.66,Default,kei,0,0,0,,I see...
+Dialogue: 0,0:24:56.98,0:24:59.43,Default,ushi,0,0,0,,He'll be fine, though.
+Dialogue: 0,0:24:59.80,0:25:01.79,Italics,kei,0,0,0,,How can you be so flippant about it?!
+Dialogue: 0,0:25:01.79,0:25:03.07,Italics,kei,0,0,0,,Try and give a crap!
+Dialogue: 0,0:25:03.07,0:25:04.96,Default,ushi,0,0,0,,I call him my friend, but...
+Dialogue: 0,0:25:05.41,0:25:08.92,Default,ushi,0,0,0,,I really only know his \Nlast name and cell number.
+Dialogue: 0,0:25:08.92,0:25:12.09,Default,ushi,0,0,0,,The last name he gave sounded fake,
+Dialogue: 0,0:25:12.09,0:25:14.42,Default,ushi,0,0,0,,but when I ask more, \Nhe gets mad or ignores me.
+Dialogue: 0,0:25:14.42,0:25:18.46,Default,ushi,0,0,0,,I figure he doesn't want to tell me.
+Dialogue: 0,0:25:19.61,0:25:25.18,Default,ushi,0,0,0,,He just barges in, \Nhangs around, then leaves,
+Dialogue: 0,0:25:25.18,0:25:28.85,Default,ushi,0,0,0,,like a stray cat... I never \Nknow what he's thinking.
+Dialogue: 0,0:25:30.05,0:25:31.85,Default,ushi,0,0,0,,It's strange, really...
+Dialogue: 0,0:25:31.85,0:25:35.75,Default,ushi,0,0,0,,I prefer to work alone.
+Dialogue: 0,0:25:35.75,0:25:38.70,Default,ushi,0,0,0,,At least, I thought I did.
+Dialogue: 0,0:25:38.70,0:25:41.97,Default,ushi,0,0,0,,But when he's at my place, hanging out,
+Dialogue: 0,0:25:41.97,0:25:47.67,Default,ushi,0,0,0,,flipping through a manga, \Nwatching TV, muttering to himself...
+Dialogue: 0,0:25:47.67,0:25:50.11,Default,ushi,0,0,0,,I'm not even thinking about it,
+Dialogue: 0,0:25:50.11,0:25:55.65,Default,ushi,0,0,0,,but working while I listen \Nto him feels nice...
+Dialogue: 0,0:25:55.65,0:25:57.55,Default,ushi,0,0,0,,it's calming.
+Dialogue: 0,0:26:09.44,0:26:12.19,Default,owa,0,0,0,,I just ate, but I'm still hungry...
+Dialogue: 0,0:26:20.13,0:26:21.52,Default,owa,0,0,0,,What?
+Dialogue: 0,0:26:21.52,0:26:23.91,Italics,ushi,0,0,0,,Sorry about before.
+Dialogue: 0,0:26:23.91,0:26:25.75,Default,owa,0,0,0,,I don't forgive you.
+Dialogue: 0,0:26:25.75,0:26:29.09,Italics,ushi,0,0,0,,Yeah, but I still need to apologize.
+Dialogue: 0,0:26:29.09,0:26:31.25,Italics,ushi,0,0,0,,Just like you taught me.
+Dialogue: 0,0:26:31.25,0:26:32.84,Default,owa,0,0,0,,You're {\i1}really{\i0} pissing me off now.
+Dialogue: 0,0:26:32.84,0:26:35.42,Italics,ushi,0,0,0,,Want to stop by for some yakitori?
+Dialogue: 0,0:26:35.42,0:26:39.07,Default,ushi,0,0,0,,I bought some from \Nthe place I mentioned earlier.
+Dialogue: 0,0:26:35.42,0:26:41.09,sign_38252_528_Tanmi_ya,sign,0,0,0,,Tanmi-ya
+Dialogue: 0,0:26:39.07,0:26:41.25,Default,ushi,0,0,0,,I had a good meal earlier,
+Dialogue: 0,0:26:41.25,0:26:44.43,Default,ushi,0,0,0,,but I'm already hungry again.
+Dialogue: 0,0:26:45.43,0:26:46.43,Italics,ushi,0,0,0,,What do you say?
+Dialogue: 0,0:26:49.30,0:26:50.43,Default,owa,0,0,0,,Fine.
+Dialogue: 0,0:26:51.50,0:26:52.94,Default,both,0,0,0,,Let's eat!
+Dialogue: 0,0:26:54.77,0:26:57.62,Italics,both,0,0,0,,Crap! I can't eat like this...
+Dialogue: 0,0:26:58.44,0:27:01.60,Default,ushi,0,0,0,,Hey, what's the matter? Are you still mad?
+Dialogue: 0,0:27:01.99,0:27:04.10,Default,owa,0,0,0,,I don't want you watching me eat.
+Dialogue: 0,0:27:04.10,0:27:05.16,Default,ushi,0,0,0,,Why not?
+Dialogue: 0,0:27:05.48,0:27:08.08,Default,owa,0,0,0,,I... I've got bad teeth.
+Dialogue: 0,0:27:08.08,0:27:09.91,Default,owa,0,0,0,,It's why I'm always wearing a mask.
+Dialogue: 0,0:27:09.91,0:27:11.60,Default,shio,0,0,0,,I thought you were afraid of getting sick.
+Dialogue: 0,0:27:11.60,0:27:13.32,Default,owa,0,0,0,,That's part of it, too!
+Dialogue: 0,0:27:13.32,0:27:16.72,Default,owa,0,0,0,,Just don't peek, okay? \NIt'll hurt my feelings.
+Dialogue: 0,0:27:25.09,0:27:26.43,Default,ushi,0,0,0,,Hey, Owari...
+Dialogue: 0,0:27:27.07,0:27:29.33,Default,owa,0,0,0,,What? Lemme eat in peace.
+Dialogue: 0,0:27:29.33,0:27:33.45,Default,ushi,0,0,0,,If your teeth bother you,\N you can get them fixed.
+Dialogue: 0,0:27:33.45,0:27:34.98,Default,ushi,0,0,0,,Though apparently, it hurts.
+Dialogue: 0,0:27:36.05,0:27:37.69,Default,owa,0,0,0,,It's fine.
+Dialogue: 0,0:27:37.69,0:27:38.82,Default,ushi,0,0,0,,Why?
+Dialogue: 0,0:27:38.82,0:27:41.53,Default,ushi,0,0,0,,If money's an issue, I'll lend you some.
+Dialogue: 0,0:27:41.53,0:27:44.76,Default,ushi,0,0,0,,Or, wait... You said you had money...
+Dialogue: 0,0:27:44.76,0:27:46.17,Default,wa,0,0,0,,What are you, stupid?
+Dialogue: 0,0:27:46.17,0:27:49.66,Default,wa,0,0,0,,Don't lend money to someone you barely know.
+Dialogue: 0,0:27:49.66,0:27:51.96,Default,ushi,0,0,0,,You're not just "someone," though.
+Dialogue: 0,0:27:53.07,0:27:58.35,Default,ushi,0,0,0,,I'm happy to lend you money, \Nbecause I don't care if you pay it back.
+Dialogue: 0,0:27:58.35,0:27:59.67,Default,owa,0,0,0,,I'm not taking your money.
+Dialogue: 0,0:27:59.67,0:28:03.72,Default,ushi,0,0,0,,Then you're just gonna wear a mask \Nfor the rest of your life?
+Dialogue: 0,0:28:08.41,0:28:09.43,Default,owa,0,0,0,,Yes!
+Dialogue: 0,0:28:09.43,0:28:13.06,Default,owa,0,0,0,,I'm going to wear a mask \Nfor the {\i1}rest of my life{\i0}!
+Dialogue: 0,0:28:13.68,0:28:15.63,Default,owa,0,0,0,,You got a problem with that?
+Dialogue: 0,0:28:15.63,0:28:17.57,Default,owa,0,0,0,,Does that {\i1}offend{\i0} you somehow?!
+Dialogue: 0,0:28:20.63,0:28:21.85,Default,owa,0,0,0,,I'm leaving.
+Dialogue: 0,0:28:21.85,0:28:24.32,Default,ushi,0,0,0,,Hey! Wait!
+Dialogue: 0,0:28:24.32,0:28:26.46,Default,owa,0,0,0,,Let me go! Don't touch me!
+Dialogue: 0,0:28:28.22,0:28:29.54,Default,ushi,0,0,0,,Would you chill out?!
+Dialogue: 0,0:28:30.06,0:28:31.64,Default,ushi,0,0,0,,Where'd all that come from?
+Dialogue: 0,0:28:32.27,0:28:34.27,Default,kei,0,0,0,,I just decided I wanted to leave.
+Dialogue: 0,0:28:34.27,0:28:35.35,Default,kei,0,0,0,,You got a problem?
+Dialogue: 0,0:28:35.35,0:28:38.89,Default,ushi,0,0,0,,Not a problem, exactly... \NI'm just asking {\i1}why{\i0}.
+Dialogue: 0,0:28:38.89,0:28:41.01,Default,ushi,0,0,0,,Is it really worth getting angry about?
+Dialogue: 0,0:28:41.01,0:28:42.17,Default,owa,0,0,0,,Shut up.
+Dialogue: 0,0:28:42.87,0:28:44.05,Default,owa,0,0,0,,Just shut up!
+Dialogue: 0,0:28:44.05,0:28:45.05,Default,ushi,0,0,0,,Owari!
+Dialogue: 0,0:28:46.15,0:28:47.56,Default,owa,0,0,0,,Shut up!
+Dialogue: 0,0:28:47.56,0:28:49.26,Default,owa,0,0,0,,Shut up, shut up!
+Dialogue: 0,0:28:50.64,0:28:54.36,Italics,owa,0,0,0,,Owari isn't my name!
+Dialogue: 0,0:28:55.68,0:28:57.68,Italics,owa,0,0,0,,But I'm not "Kunieda-san," either...
+Dialogue: 0,0:28:58.56,0:29:00.89,Italics,owa,0,0,0,,I don't know who I am anymore.
+Dialogue: 0,0:29:00.89,0:29:04.42,Italics,owa,0,0,0,,Why? When did it all get so weird?
+Dialogue: 0,0:29:05.59,0:29:09.03,Italics,owa,0,0,0,,If I hadn't met you that night...
+Dialogue: 0,0:29:09.83,0:29:11.54,Italics,owa,0,0,0,,This is all your fault!
+Dialogue: 0,0:29:11.90,0:29:12.82,Default,ushi,0,0,0,,Hey...
+Dialogue: 0,0:29:14.15,0:29:15.77,Default,owa,0,0,0,,It's your fault.
+Dialogue: 0,0:29:15.77,0:29:17.68,Default,ushi,0,0,0,,Okay, I'll accept that.
+Dialogue: 0,0:29:17.68,0:29:22.95,Default,ushi,0,0,0,,But I can't make it right unless \Nyou tell me what I did wrong!
+Dialogue: 0,0:29:23.92,0:29:27.44,Default,ushi,0,0,0,,Do you have that little trust in me?
+Dialogue: 0,0:29:27.44,0:29:30.08,Default,ushi,0,0,0,,You can't just tell me how you really feel?
+Dialogue: 0,0:29:30.08,0:29:33.68,Default,ushi,0,0,0,,If I matter so little to you, why did \Nyou keep coming to see me?
+Dialogue: 0,0:29:33.68,0:29:37.10,Default,ushi,0,0,0,,I know I dragged you into this at first.
+Dialogue: 0,0:29:37.10,0:29:40.40,Default,ushi,0,0,0,,But you kept coming after that!
+Dialogue: 0,0:29:40.40,0:29:42.27,Default,ushi,0,0,0,,Even when there was no more work to do...
+Dialogue: 0,0:29:42.27,0:29:45.77,Default,ushi,0,0,0,,I thought you were enjoying it. Was I wrong?
+Dialogue: 0,0:29:45.77,0:29:47.57,Default,ushi,0,0,0,,I enjoyed it!
+Dialogue: 0,0:29:47.57,0:29:52.26,Default,owa,0,0,0,,I... liked it.
+Dialogue: 0,0:29:52.26,0:29:54.08,Default,ushi,0,0,0,,But you don't now?
+Dialogue: 0,0:29:54.41,0:29:56.09,Default,owa,0,0,0,,No...
+Dialogue: 0,0:29:56.09,0:30:00.40,Default,owa,0,0,0,,My head's full of things \NI never thought about before.
+Dialogue: 0,0:30:00.98,0:30:04.05,Default,owa,0,0,0,,It's all your fault. It's all your fault!
+Dialogue: 0,0:30:04.05,0:30:07.46,Default,ushi,0,0,0,,Explain it to me, then.
+Dialogue: 0,0:30:07.46,0:30:08.49,Default,owa,0,0,0,,No!
+Dialogue: 0,0:30:08.49,0:30:09.47,Default,ushi,0,0,0,,Explain!
+Dialogue: 0,0:30:09.47,0:30:10.55,Default,owa,0,0,0,,Why?!
+Dialogue: 0,0:30:10.55,0:30:12.50,Default,ushi,0,0,0,,Because I want to know!
+Dialogue: 0,0:30:12.96,0:30:16.64,Default,ushi,0,0,0,,I want to really understand you!
+Dialogue: 0,0:30:22.59,0:30:24.20,Italics,owa,0,0,0,,His eyes are so beautiful...
+Dialogue: 0,0:30:44.62,0:30:47.67,Default,owa,0,0,0,,What the hell's wrong with you?! Pervert!
+Dialogue: 0,0:30:47.67,0:30:50.18,Default,owa,0,0,0,,You disgust me! Asshole!
+Dialogue: 0,0:31:02.15,0:31:07.61,sign_44647_608_Conference_Room,sign,0,0,0,,{\fad(1,934)}Conference Room
+Dialogue: 0,0:31:03.19,0:31:04.52,Default,kei,0,0,0,,Excuse me.
+Dialogue: 0,0:31:11.18,0:31:12.66,Flashback_Italics,kei,0,0,0,,Asuo-san's in the hospital?
+Dialogue: 0,0:31:12.96,0:31:14.92,Flashback_Italics,chief,0,0,0,,Early-stage stomach cancer.
+Dialogue: 0,0:31:14.92,0:31:18.19,Flashback_Italics,chief,0,0,0,,Fortunately, it's entirely treatable,
+Dialogue: 0,0:31:18.19,0:31:21.99,Flashback,chief,0,0,0,,but he'll need to focus \Non recovery for a while.
+Dialogue: 0,0:31:21.99,0:31:29.17,Flashback,shi,0,0,0,,So, we'd like you to pinch hit for him \Nas moderator of {\i1}The News{\i0}.
+Dialogue: 0,0:31:29.17,0:31:32.18,Flashback,shi,0,0,0,,There's no replacement for\N Asuo Keiichi at our station.
+Dialogue: 0,0:31:32.18,0:31:35.14,Flashback_Italics,shi,0,0,0,,His name recognition, \Nhis talent, his grace...
+Dialogue: 0,0:31:35.14,0:31:37.68,Flashback_Italics,shi,0,0,0,,Everyone I could choose \Nis lacking something.
+Dialogue: 0,0:31:37.68,0:31:41.69,Flashback,shi,0,0,0,,So I've decided to wager on your potential.
+Dialogue: 0,0:31:42.14,0:31:42.90,Default,kei,0,0,0,,Screw you!
+Dialogue: 0,0:31:42.90,0:31:45.87,Flashback_Italics,shi,0,0,0,,The first broadcast \Nwill be a special project.
+Dialogue: 0,0:31:45.87,0:31:48.90,Flashback_Italics,shi,0,0,0,,A debate between the heads \Nof the ruling and opposition parties.
+Dialogue: 0,0:31:48.90,0:31:52.51,Flashback,shi,0,0,0,,Kunieda-kun. You've never met \Na prime minister, have you?
+Dialogue: 0,0:31:52.51,0:31:53.70,Flashback,shi,0,0,0,,Lucky you.
+Dialogue: 0,0:31:53.70,0:31:55.56,Default,kei,0,0,0,,You stupid asshole!
+Dialogue: 0,0:31:55.56,0:31:57.74,Default,kei,0,0,0,,I didn't ask for any of this...
+Dialogue: 0,0:31:57.74,0:32:00.12,sign_45980_625_Flush,sign,0,0,0,,Flush
+Dialogue: 0,0:31:57.74,0:32:00.12,Default,kei,0,0,0,,You think I'm grateful to have \Nthat just thrown at me?
+Dialogue: 0,0:32:00.12,0:32:03.08,Flashback,shi,0,0,0,,There's just a month before broadcast,
+Dialogue: 0,0:32:03.08,0:32:04.74,Flashback,shi,0,0,0,,so we don't have time to waste.
+Dialogue: 0,0:32:05.09,0:32:07.62,Flashback,shi,0,0,0,,We need to get right to work.
+Dialogue: 0,0:32:07.62,0:32:11.12,Flashback,shi,0,0,0,,That means no more \Ninterviews with Tsuzuki-kun.
+Dialogue: 0,0:32:11.12,0:32:12.84,Flashback,shi,0,0,0,,We can send someone else to do it.
+Dialogue: 0,0:32:12.84,0:32:15.78,Italics,kei,0,0,0,,That's my last tie to him cut.
+Dialogue: 0,0:32:15.78,0:32:18.39,Italics,kei,0,0,0,,I won't have to think about him anymore.
+Dialogue: 0,0:32:18.94,0:32:21.58,Italics,kei,0,0,0,,That's a relief, at least.
+Dialogue: 0,0:32:22.27,0:32:24.11,Italics,kei,0,0,0,,Why'd he have to freakin' kiss me?!
+Dialogue: 0,0:32:24.11,0:32:25.70,Italics,kei,0,0,0,,It makes no damn sense!
+Dialogue: 0,0:32:26.17,0:32:29.06,Italics,kei,0,0,0,,Plus it's been a whole day, \Nand he hasn't even called!
+Dialogue: 0,0:32:29.68,0:32:32.74,Italics,kei,0,0,0,,I might even forgive him \Nif he apologized a hundred times...
+Dialogue: 0,0:32:33.18,0:32:34.70,Italics,kei,0,0,0,,Say something already!
+Dialogue: 0,0:32:35.94,0:32:37.60,Italics,kei,0,0,0,,These freaking people...
+Dialogue: 0,0:32:39.24,0:32:40.70,Default,kei,0,0,0,,Good day, everyone.
+Dialogue: 0,0:32:40.70,0:32:43.14,Default,kei,0,0,0,,I'm your moderator, Kunieda Kei.
+Dialogue: 0,0:32:43.14,0:32:44.36,Default,kei,0,0,0,,Tonight, we're...
+Dialogue: 0,0:32:45.90,0:32:48.21,Default,kei,0,0,0,,Tonight, we're... what were we doing again?
+Dialogue: 0,0:33:06.18,0:33:08.64,Default - Top,sign,0,0,0,,{\i1}I have an announcement to make.
+Dialogue: 0,0:33:07.69,0:33:24.33,sign_47657_646_Newscaster_Kunie,sign,0,0,0,,Newscaster Kunieda Graduates!
+Dialogue: 0,0:33:08.64,0:33:13.69,Default - Top,sign,0,0,0,,{\i1}I, Kunieda, have officially \Ngraduated from {\i0}Evening File{\i1}.
+Dialogue: 0,0:33:14.31,0:33:16.27,Default - Top,sign,0,0,0,,{\i1}To everyone who's watched me \Nthese past two years,
+Dialogue: 0,0:33:16.27,0:33:18.82,Default - Top,sign,0,0,0,,{\i1}thank you for coming along for the ride.
+Dialogue: 0,0:33:19.28,0:33:23.06,Default - Top,sign,0,0,0,,{\i1}I can't wait to see you again \Nin primetime for {\i0}The News{\i1}.
+Dialogue: 0,0:33:27.19,0:33:28.86,Default,shi,0,0,0,,Congratulations, Kunieda-kun!
+Dialogue: 0,0:33:29.23,0:33:31.88,Default,shi,0,0,0,,I saw your last show from the monitors.
+Dialogue: 0,0:33:31.88,0:33:33.78,Default,shi,0,0,0,,The bouquet is a great match!
+Dialogue: 0,0:33:33.78,0:33:35.59,Default,kei,0,0,0,,Well, thank you.
+Dialogue: 0,0:33:35.59,0:33:37.89,Default,shi,0,0,0,,You're not looking well...
+Dialogue: 0,0:33:37.89,0:33:42.23,Default,shi,0,0,0,,Well, we've been working you \Nhard with those meetings.
+Dialogue: 0,0:33:42.23,0:33:44.28,Default,shi,0,0,0,,It's enough to wear out even a young man.
+Dialogue: 0,0:33:47.05,0:33:49.35,Default,shi,0,0,0,,Just don't you go collapsing on us, too.
+Dialogue: 0,0:33:54.57,0:33:57.12,sign_48781_660_Asuo_Keiichi_is_,sign,0,0,0,,{\fad(1,1025)}Asuo Keiichi is reinventing the nightly news.
+Dialogue: 0,0:33:54.57,0:33:57.12,sign_48781_661_I_ll_be_filling_,sign,0,0,0,,{\fad(1,1025)}I'll be filling in!
+Dialogue: 0,0:33:54.57,0:33:57.35,Italics,kei,0,0,0,,Meeting after meeting...
+Dialogue: 0,0:33:57.91,0:34:00.32,Italics,kei,0,0,0,,Rehearsal, studying the news...
+Dialogue: 0,0:34:01.14,0:34:03.58,Italics,kei,0,0,0,,I haven't had time \Nfor my nightly walks lately.
+Dialogue: 0,0:34:04.34,0:34:07.36,Italics,kei,0,0,0,,That's right... I don't even have a vase.
+Dialogue: 0,0:34:10.21,0:34:11.54,Default,ushi,0,0,0,,Kunieda-san?
+Dialogue: 0,0:34:14.12,0:34:16.09,Default,ushi,0,0,0,,What are you doing here?
+Dialogue: 0,0:34:16.51,0:34:17.71,Default,kei,0,0,0,,A vase...
+Dialogue: 0,0:34:17.71,0:34:19.76,Default,kei,0,0,0,,Do you have a vase?
+Dialogue: 0,0:34:19.76,0:34:23.08,Default,kei,0,0,0,,They gave me these flowers... \NI graduated today.
+Dialogue: 0,0:34:23.08,0:34:25.62,Default,kei,0,0,0,,But I don't have a vase at home.
+Dialogue: 0,0:34:25.62,0:34:26.60,Default,uchi,0,0,0,,A vase?
+Dialogue: 0,0:34:27.87,0:34:30.91,Default,kei,0,0,0,,Oh... n-nothing. \NForget I said anything, please.
+Dialogue: 0,0:34:30.91,0:34:32.91,Default,kei,0,0,0,,Oh, r-right!
+Dialogue: 0,0:34:32.91,0:34:35.25,Default,kei,0,0,0,,We had a big change in schedule, \Nso I haven't been by.
+Dialogue: 0,0:34:35.25,0:34:36.82,Default,kei,0,0,0,,I'm so very sorry!
+Dialogue: 0,0:34:37.31,0:34:38.82,Default,ushi,0,0,0,,Kunieda-san...
+Dialogue: 0,0:34:38.82,0:34:40.63,Default,ushi,0,0,0,,Want to stop by my place?
+Dialogue: 0,0:34:40.63,0:34:42.36,Default,ushi,0,0,0,,I do have a vase.
+Dialogue: 0,0:34:44.63,0:34:47.82,Default,kei,0,0,0,,You finished the filming and the editing?
+Dialogue: 0,0:34:47.82,0:34:48.80,Default,ushi,0,0,0,,Yeah.
+Dialogue: 0,0:34:48.80,0:34:51.41,Default,ushi,0,0,0,,Shitara-san just needs to look at it,
+Dialogue: 0,0:34:51.41,0:34:54.80,Default,ushi,0,0,0,,and I'll do a few tweaks on my computer.
+Dialogue: 0,0:34:54.80,0:34:56.10,Default,kei,0,0,0,,I see...
+Dialogue: 0,0:34:56.10,0:34:59.77,Default,kei,0,0,0,,I guess congratulations... \Naren't quite in order yet?
+Dialogue: 0,0:35:00.31,0:35:02.58,Default,ushi,0,0,0,,Aren't you the one \Ndeserving congratulations?
+Dialogue: 0,0:35:03.22,0:35:06.37,Default,ushi,0,0,0,,You got chosen as the new host, \Nright? It's incredible.
+Dialogue: 0,0:35:06.37,0:35:09.96,Default,ushi,0,0,0,,It feels a little strange that the news \Nshow I've watched since I was a kid
+Dialogue: 0,0:35:09.96,0:35:11.44,Default,ushi,0,0,0,,will be hosted by someone I know.
+Dialogue: 0,0:35:11.44,0:35:13.99,Default,ushi,0,0,0,,You start tomorrow, right? Nervous?
+Dialogue: 0,0:35:13.99,0:35:15.19,Default,kei,0,0,0,,A little...
+Dialogue: 0,0:35:15.19,0:35:19.95,Default,ushi,0,0,0,,But I'm sure they wouldn't have chosen you \Nunless they knew you could do it.
+Dialogue: 0,0:35:19.95,0:35:23.42,Default,kei,0,0,0,,I appreciate that. \NThat's what they all say...
+Dialogue: 0,0:35:24.67,0:35:28.41,Italics,kei,0,0,0,,Superficially, I've always \Ngotten along with everyone...
+Dialogue: 0,0:35:29.08,0:35:33.45,Italics,kei,0,0,0,,Always smiling, never getting mad \Nor yelling at anyone.
+Dialogue: 0,0:35:33.45,0:35:37.08,Italics,kei,0,0,0,,It's exhausting to speak from the heart, \Nor to hear other people do it.
+Dialogue: 0,0:35:37.46,0:35:42.27,Italics,kei,0,0,0,,But if I tell him that \NI really am scared as hell...
+Dialogue: 0,0:35:42.85,0:35:44.72,Italics,kei,0,0,0,,What would he do?
+Dialogue: 0,0:35:44.72,0:35:49.03,Italics,kei,0,0,0,,Is now the time to remove \Nthe mask of Kunieda Kei,
+Dialogue: 0,0:35:49.03,0:35:51.27,Italics,kei,0,0,0,,tied on so tightly by so many lies?
+Dialogue: 0,0:35:51.27,0:35:54.80,Italics,kei,0,0,0,,Is now the time to tell him everything?
+Dialogue: 0,0:35:55.44,0:35:59.44,Italics,kei,0,0,0,,Everything I've kept from him... \NOr about Owari, at last...
+Dialogue: 0,0:36:00.87,0:36:03.45,Italics,kei,0,0,0,,This might be my last chance.
+Dialogue: 0,0:36:03.97,0:36:05.29,Default,kei,0,0,0,,Um...
+Dialogue: 0,0:36:05.29,0:36:06.07,Default,ushi,0,0,0,,Sorry.
+Dialogue: 0,0:36:06.07,0:36:10.16,Default,ushi,0,0,0,,I know I called you by, but \NI'm actually a little busy right now.
+Dialogue: 0,0:36:10.16,0:36:13.06,Default,ushi,0,0,0,,There's more I need \Nto change than I thought.
+Dialogue: 0,0:36:13.06,0:36:15.54,Default,ushi,0,0,0,,I need to work it all out by tomorrow.
+Dialogue: 0,0:36:15.54,0:36:17.34,Default,ushi,0,0,0,,Do you mind if I focus on work?
+Dialogue: 0,0:36:18.40,0:36:21.14,Default,ushi,0,0,0,,You can stay as long as you like.
+Dialogue: 0,0:36:31.32,0:36:34.07,Default,kei,0,0,0,,Reading the news and hosting a roundtable
+Dialogue: 0,0:36:34.07,0:36:36.35,Default,kei,0,0,0,,are totally different levels of difficulty.
+Dialogue: 0,0:36:37.06,0:36:39.77,Default,kei,0,0,0,,You need to know the content by heart,
+Dialogue: 0,0:36:39.77,0:36:42.77,Default,kei,0,0,0,,control the flow while keeping things light,
+Dialogue: 0,0:36:43.51,0:36:46.82,Default,kei,0,0,0,,insert little comments \Nto fill a gap in conversation,
+Dialogue: 0,0:36:46.82,0:36:49.33,Default,kei,0,0,0,,and remain visible \Nwithout stealing the show...
+Dialogue: 0,0:36:50.11,0:36:53.18,Default,kei,0,0,0,,And my first show will be \Nan interparty debate.
+Dialogue: 0,0:36:53.18,0:36:57.18,Default,kei,0,0,0,,Playing traffic cop to people scrambling \Nfor every scrap of airtime.
+Dialogue: 0,0:36:58.21,0:37:02.92,Default,kei,0,0,0,,It sounds nice to say it was \Na flash of inspiration to choose me,
+Dialogue: 0,0:37:02.92,0:37:04.89,Default,kei,0,0,0,,but it was really just a whim.
+Dialogue: 0,0:37:05.59,0:37:09.72,Default,kei,0,0,0,,In a profession you have to win \Nthousands of competitions to get ahead...
+Dialogue: 0,0:37:10.54,0:37:12.20,Default,kei,0,0,0,,Even I am just a substitute,
+Dialogue: 0,0:37:12.20,0:37:14.73,Default,kei,0,0,0,,I landed the hosting job \Nof the station's flagship show.
+Dialogue: 0,0:37:14.73,0:37:18.04,Default,kei,0,0,0,,I've worked so hard, trying to beat \Nout people who went for this job
+Dialogue: 0,0:37:18.04,0:37:19.31,Default,kei,0,0,0,,because they wanted it...
+Dialogue: 0,0:37:20.29,0:37:21.60,Default,kei,0,0,0,,I was always...
+Dialogue: 0,0:37:22.50,0:37:26.23,Default,kei,0,0,0,,I was... Always...
+Dialogue: 0,0:37:29.77,0:37:31.02,Default,ushi,0,0,0,,Kunieda-san?
+Dialogue: 0,0:37:32.57,0:37:34.33,Default,ushi,0,0,0,,It's 6 AM.
+Dialogue: 0,0:37:38.69,0:37:40.61,Default,kei,0,0,0,,I'm sorry to be a bother.
+Dialogue: 0,0:37:40.61,0:37:44.08,Default,ushi,0,0,0,,No, maybe I should have woken you up.
+Dialogue: 0,0:37:44.08,0:37:45.36,Default,ushi,0,0,0,,You want some coffee?
+Dialogue: 0,0:37:45.36,0:37:47.24,Default,kei,0,0,0,,No, I'd better head home.
+Dialogue: 0,0:37:55.08,0:37:56.10,Italics,kei,0,0,0,,Wait...
+Dialogue: 0,0:37:57.14,0:37:59.84,Italics,kei,0,0,0,,Was the studio always this big?
+Dialogue: 0,0:38:03.48,0:38:05.69,sign_54749_736_Episode_1__Speci,sign,0,0,0,,{\fad(250,1)}Episode 1  Special Event\N {\fs24}Live Studio Debate
+Dialogue: 0,0:38:08.41,0:38:10.41,Italics,kei,0,0,0,,Forty minutes to showtime.
+Dialogue: 0,0:38:10.41,0:38:11.62,Default,man,0,0,0,,Excuse me.
+Dialogue: 0,0:38:12.45,0:38:15.45,Default,man,0,0,0,,Can I mic you up?
+Dialogue: 0,0:38:16.28,0:38:17.58,Italics,kei,0,0,0,,Please, no...
+Dialogue: 0,0:38:17.58,0:38:19.12,Default,staff,0,0,0,,Kunieda-san?
+Dialogue: 0,0:38:19.12,0:38:20.71,Default,kei,0,0,0,,Oh, sorry.
+Dialogue: 0,0:38:20.71,0:38:22.90,Default,kei,0,0,0,,Could I go to the restroom \None more time first?
+Dialogue: 0,0:38:22.90,0:38:24.96,Default,staff,0,0,0,,Oh, of course!
+Dialogue: 0,0:38:44.02,0:38:45.56,Default,kei,0,0,0,,I can't run away.
+Dialogue: 0,0:38:47.11,0:38:48.65,Italics,kei,0,0,0,,I'm scared.
+Dialogue: 0,0:38:48.65,0:38:50.45,Italics,kei,0,0,0,,No! I can't do this!
+Dialogue: 0,0:38:53.37,0:38:54.45,sign_55945_748_Tsuzuki,sign,0,0,0,,{\fad(250,1)}Tsuzuki
+Dialogue: 0,0:38:59.13,0:39:00.38,Default,sign,0,0,0,,What?
+Dialogue: 0,0:39:01.45,0:39:03.96,Italics,ushi,0,0,0,,I was wondering what you'd been up to.
+Dialogue: 0,0:39:04.57,0:39:07.52,Italics,ushi,0,0,0,,I made my deadline, \Nso I've got some time again.
+Dialogue: 0,0:39:07.52,0:39:11.47,Italics,ushi,0,0,0,,It's about to go live, so park\N yourself in front of the TV!
+Dialogue: 0,0:39:12.82,0:39:14.02,Default,kei,0,0,0,,Please help me.
+Dialogue: 0,0:39:15.06,0:39:16.02,Italics,ushi,0,0,0,,Sure thing.
+Dialogue: 0,0:39:16.85,0:39:18.76,Italics,ushi,0,0,0,,I'll come save you right away.
+Dialogue: 0,0:39:18.76,0:39:19.85,Italics,ushi,0,0,0,,Where are you?
+Dialogue: 0,0:39:21.44,0:39:23.07,Default,ushi,0,0,0,,This again?
+Dialogue: 0,0:39:23.07,0:39:25.70,Default,ushi,0,0,0,,You're always like this.
+Dialogue: 0,0:39:25.70,0:39:29.95,Default,ushi,0,0,0,,You put up those walls and never \Ntell me anything important.
+Dialogue: 0,0:39:30.63,0:39:31.63,Default,kei,0,0,0,,It's just...
+Dialogue: 0,0:39:32.39,0:39:36.31,Italics,kei,0,0,0,,It's just, you're the one person \NI want to understand me...
+Dialogue: 0,0:39:36.31,0:39:40.00,Italics,kei,0,0,0,,But I also don't want you to know...
+Dialogue: 0,0:39:40.45,0:39:41.96,Italics,ushi,0,0,0,,It's okay.
+Dialogue: 0,0:39:41.96,0:39:44.90,Default,ushi,0,0,0,,Look... the man I love once told me
+Dialogue: 0,0:39:44.90,0:39:48.46,Default,ushi,0,0,0,,that when you're nervous, \Nyou can find comfort in routine.
+Dialogue: 0,0:39:49.86,0:39:52.60,Italics,ushi,0,0,0,,Maybe you should try that, too.
+Dialogue: 0,0:39:52.60,0:39:54.87,Italics,ushi,0,0,0,,Anyway, be sure to watch the show!
+Dialogue: 0,0:39:55.47,0:39:57.09,Default,kei,0,0,0,,What's with him?
+Dialogue: 0,0:39:57.09,0:40:00.89,Default,kei,0,0,0,,I'm suffering here, and \Nhe's spouting off nonsense...
+Dialogue: 0,0:40:20.45,0:40:25.46,sign_58033_770_Japanese_Pronunc,sign,0,0,0,,Japanese Pronunciation\NInflection\NDictionary
+Dialogue: 0,0:40:22.93,0:40:25.12,Italics,kei,0,0,0,,Find comfort in routine...
+Dialogue: 0,0:40:32.24,0:40:33.25,Default,kei,0,0,0,,Is that...
+Dialogue: 0,0:40:34.35,0:40:35.53,Default,kei,0,0,0,,What is it?
+Dialogue: 0,0:40:44.10,0:40:46.56,Default,kei,0,0,0,,Oh... he {\i1}did{\i0} know.
+Dialogue: 0,0:40:47.01,0:40:48.65,Default,staff,0,0,0,,Kunieda-san, excuse me...
+Dialogue: 0,0:40:48.65,0:40:50.46,Default,staff,0,0,0,,Your microphone...
+Dialogue: 0,0:40:51.04,0:40:53.72,Default,kei,0,0,0,,I'm sorry. Go ahead.
+Dialogue: 0,0:40:53.72,0:40:54.93,Default,staff,0,0,0,,Here.
+Dialogue: 0,0:40:56.57,0:41:08.08,sign_58899_779_Interparty_Debat,sign,0,0,0,,Interparty Debate Special
+Dialogue: 0,0:40:57.05,0:40:58.26,Italics,kei,0,0,0,,Damn...
+Dialogue: 0,0:40:58.26,0:41:01.68,Italics,kei,0,0,0,,Drawing his stupid doodles \Nin a guy's work material...
+Dialogue: 0,0:41:01.68,0:41:04.04,Italics,kei,0,0,0,,I'll give him a real piece \Nof my mind when this is over!
+Dialogue: 0,0:41:05.54,0:41:07.45,Default,ad,0,0,0,,Okay, we're about to roll!
+Dialogue: 0,0:41:07.45,0:41:09.19,Default,ad,0,0,0,,Five seconds to live!
+Dialogue: 0,0:41:09.61,0:41:11.54,Default,ad,0,0,0,,Four, three...
+Dialogue: 0,0:41:35.27,0:41:37.30,Italics,kei,0,0,0,,I hate to admit it, but I wanna see him...
+Dialogue: 0,0:41:44.19,0:41:45.08,Default,kei,0,0,0,,Good evening.
+Dialogue: 0,0:41:45.90,0:41:49.50,Default,kei,0,0,0,,This is the first episode of \Nthe all-new {\i1}The News{\i0}.
+Dialogue: 0,0:41:50.34,0:41:53.33,Default,kei,0,0,0,,I'll be your host today, Kunieda Kei.
+Dialogue: 0,0:42:20.92,0:42:21.78,Default,ushi,0,0,0,,Which are you?
+Dialogue: 0,0:42:23.04,0:42:25.78,Default,ushi,0,0,0,,Kunieda-san or Owari?
+Dialogue: 0,0:42:29.29,0:42:31.29,Default,kei,0,0,0,,Half of each, I guess...
+Dialogue: 0,0:42:31.92,0:42:33.16,Default,ushi,0,0,0,,I see...
+Dialogue: 0,0:42:34.65,0:42:35.85,Default,ushi,0,0,0,,You're late.
+Dialogue: 0,0:42:35.85,0:42:38.18,Default,ushi,0,0,0,,I was waiting so long, I fell asleep.
+Dialogue: 0,0:42:38.79,0:42:40.80,Default,kei,0,0,0,,What do you expect?
+Dialogue: 0,0:42:40.80,0:42:43.38,Default,kei,0,0,0,,We had our show post-mortem \Nand preparations for tomorrow...
+Dialogue: 0,0:42:43.38,0:42:44.76,Default,kei,0,0,0,,I was busy, okay?
+Dialogue: 0,0:42:45.89,0:42:49.11,Default,ushi,0,0,0,,It's funny to hear that voice \Ncoming from that face.
+Dialogue: 0,0:42:49.11,0:42:50.02,Default,kei,0,0,0,,Lay off!
+Dialogue: 0,0:42:50.62,0:42:52.40,Default,kei,0,0,0,,When did you realize it?
+Dialogue: 0,0:42:53.23,0:42:54.99,Default,ushi,0,0,0,,"What the hell's wrong with you?!"
+Dialogue: 0,0:42:55.53,0:42:58.78,Default,ushi,0,0,0,,"Pervert! You disgust me! Asshole!"
+Dialogue: 0,0:42:59.29,0:43:00.85,Default,kei,0,0,0,,Throwing that back in my face, huh?
+Dialogue: 0,0:43:00.85,0:43:01.99,Default,ushi,0,0,0,,No.
+Dialogue: 0,0:43:01.99,0:43:04.78,Default,ushi,0,0,0,,Well, I guess I am, a little...
+Dialogue: 0,0:43:05.44,0:43:09.33,Default,ushi,0,0,0,,My mind went blank when\N you slapped me, I think.
+Dialogue: 0,0:43:10.29,0:43:13.28,Default,ushi,0,0,0,,Because of that, I heard your \Nvoice more clearly than usual.
+Dialogue: 0,0:43:14.78,0:43:16.05,Default,ushi,0,0,0,,The nasals.
+Dialogue: 0,0:43:16.66,0:43:19.44,Default,ushi,0,0,0,,The way you said "g" in "wrong" \Nand "disgust" were a little different.
+Dialogue: 0,0:43:19.44,0:43:23.51,Default,ushi,0,0,0,,I finally realized what \NShitara-san was talking about.
+Dialogue: 0,0:43:23.51,0:43:27.77,Default,ushi,0,0,0,,Once the possibility was in \Nmy mind, it all fell into place.
+Dialogue: 0,0:43:28.34,0:43:32.55,Default,ushi,0,0,0,,I had to wonder why I didn't see it earlier.
+Dialogue: 0,0:43:32.55,0:43:34.88,Default,ushi,0,0,0,,It was so obviously you.
+Dialogue: 0,0:43:35.51,0:43:37.03,Default,kei,0,0,0,,You're not mad?
+Dialogue: 0,0:43:37.03,0:43:38.25,Default,ushi,0,0,0,,Why would I be?
+Dialogue: 0,0:43:38.93,0:43:40.81,Default,kei,0,0,0,,I lied to you for so long...
+Dialogue: 0,0:43:40.81,0:43:42.78,Default,ushi,0,0,0,,If I'd asked if you were the same person
+Dialogue: 0,0:43:42.78,0:43:45.24,Default,ushi,0,0,0,,and you'd said no, \Nthat would have been a lie.
+Dialogue: 0,0:43:45.79,0:43:47.73,Default,ushi,0,0,0,,But you just didn't tell me, right?
+Dialogue: 0,0:43:47.73,0:43:49.34,Default,kei,0,0,0,,And you're fine with that?
+Dialogue: 0,0:43:49.34,0:43:51.14,Default,ushi,0,0,0,,Why shouldn't I be?
+Dialogue: 0,0:43:52.07,0:43:54.62,Default,kei,0,0,0,,Because it's wrong... it's mean!
+Dialogue: 0,0:43:55.38,0:43:56.80,Default,kei,0,0,0,,You must be disappointed in me.
+Dialogue: 0,0:43:56.80,0:43:58.59,Default,ushi,0,0,0,,I'm not, though.
+Dialogue: 0,0:43:58.59,0:44:00.05,Default,kei,0,0,0,,Don't lie!
+Dialogue: 0,0:44:00.66,0:44:04.46,Default,ushi,0,0,0,,I'm telling you I don't mind, \Nso why are you mad?
+Dialogue: 0,0:44:04.46,0:44:05.76,Default,kei,0,0,0,,Because...
+Dialogue: 0,0:44:05.76,0:44:08.09,Default,ushi,0,0,0,,It made me happy, actually.
+Dialogue: 0,0:44:10.18,0:44:12.73,Default,ushi,0,0,0,,The prince-like Kunieda-san,
+Dialogue: 0,0:44:12.73,0:44:15.78,Default,ushi,0,0,0,,and the major asshole Owari...
+Dialogue: 0,0:44:16.56,0:44:19.04,Default,ushi,0,0,0,,I was falling for both of them,
+Dialogue: 0,0:44:19.04,0:44:22.16,Default,ushi,0,0,0,,so this really simplifies things.
+Dialogue: 0,0:44:22.16,0:44:24.33,Default,kei,0,0,0,,You can't fall for both!
+Dialogue: 0,0:44:24.33,0:44:26.02,Default,ushi,0,0,0,,But it's interesting.
+Dialogue: 0,0:44:26.02,0:44:28.42,Default,ushi,0,0,0,,I know everyone has a public \Nand private face...
+Dialogue: 0,0:44:28.42,0:44:31.92,Default,ushi,0,0,0,,But I've never seen anyone \Ntake it to such extremes.
+Dialogue: 0,0:44:31.92,0:44:34.24,Default,kei,0,0,0,,Don't treat me like a lab experiment!
+Dialogue: 0,0:44:34.58,0:44:35.54,Default,ushi,0,0,0,,Kei.
+Dialogue: 0,0:44:35.89,0:44:38.82,Default,ushi,0,0,0,,Keep being like that. Even if it's strange...
+Dialogue: 0,0:44:38.82,0:44:42.01,Default,ushi,0,0,0,,And don't show your true face
+Dialogue: 0,0:44:42.01,0:44:44.01,Default,ushi,0,0,0,,to anyone but me.
+Dialogue: 0,0:44:44.98,0:44:48.29,Default,kei,0,0,0,,I never would... I'd be finished!
+Dialogue: 0,0:44:48.29,0:44:51.52,Default,ushi,0,0,0,,Can I take that to mean \Nyou've fallen for me?
+Dialogue: 0,0:44:54.70,0:44:56.52,Default,kei,0,0,0,,Maybe... half.
+Dialogue: 0,0:44:57.31,0:44:58.86,Default,ushi,0,0,0,,Half from each face?
+Dialogue: 0,0:44:58.90,0:45:00.53,Default,ushi,0,0,0,,Does that add up to...
+Dialogue: 0,0:45:01.66,0:45:02.53,Default,ushi,0,0,0,,Entirely?
+Dialogue: 0,0:45:03.36,0:45:05.67,Default,kei,0,0,0,,No, just half!
+Dialogue: 0,0:45:05.67,0:45:09.75,Default,kei,0,0,0,,You were half into both \NKunieda-san and Owari, too...
+Dialogue: 0,0:45:10.26,0:45:11.29,Default,ushi,0,0,0,,You're so silly.
+Dialogue: 0,0:45:15.85,0:45:19.04,Default,ushi,0,0,0,,For me, it adds up to double.
+Dialogue: 0,0:45:29.63,0:45:30.81,Default,kei,0,0,0,,What now?
+Dialogue: 0,0:45:30.81,0:45:33.78,Default,ushi,0,0,0,,I'm glad you have nice teeth.
+Dialogue: 0,0:45:33.78,0:45:35.31,Default,kei,0,0,0,,Of course I do—
+Dialogue: 0,0:45:39.87,0:45:41.03,Default,kei,0,0,0,,Stop!
+Dialogue: 0,0:45:47.12,0:45:49.52,Default,kei,0,0,0,,W-Wait! I don't want to!
+Dialogue: 0,0:45:49.52,0:45:51.47,Default,ushi,0,0,0,,It's a little late for that!
+Dialogue: 0,0:45:51.47,0:45:52.54,Default,kei,0,0,0,,But...
+Dialogue: 0,0:45:52.54,0:45:55.04,Default,kei,0,0,0,,I just... I don't want it inside!
+Dialogue: 0,0:45:55.04,0:45:57.54,Default,ushi,0,0,0,,That's not fair. You already got yours...
+Dialogue: 0,0:45:58.41,0:46:00.48,Default,kei,0,0,0,,T-Tsuzuki-san...
+Dialogue: 0,0:46:01.19,0:46:03.29,Default,kei,0,0,0,,Tsuzuki-san... I don't want this.
+Dialogue: 0,0:46:03.65,0:46:04.80,Default,kei,0,0,0,,I'm scared...
+Dialogue: 0,0:46:06.83,0:46:10.01,Default,ushi,0,0,0,,You really are a nasty little creature...
+Dialogue: 0,0:46:12.33,0:46:13.36,Default,kei,0,0,0,,Ow!
+Dialogue: 0,0:46:14.27,0:46:17.43,Default,ushi,0,0,0,,I'll have to beat that out of you.
+Dialogue: 0,0:46:17.43,0:46:19.42,Default,kei,0,0,0,,You said I was fine the way I was.
+Dialogue: 0,0:46:19.42,0:46:21.67,Default,ushi,0,0,0,,Not literally all the time!
+Dialogue: 0,0:46:21.67,0:46:23.54,Default,ushi,0,0,0,,Do you really delight in tormenting me?
+Dialogue: 0,0:46:23.54,0:46:25.13,Default,kei,0,0,0,,You're the one who—
+Dialogue: 0,0:46:25.54,0:46:26.97,Default,kei,0,0,0,,I said no!
+Dialogue: 0,0:46:26.97,0:46:29.64,Default,ushi,0,0,0,,You've half-convinced me.
+Dialogue: 0,0:46:29.64,0:46:31.30,Default,ushi,0,0,0,,So I'll only put it in halfway.
+Dialogue: 0,0:46:31.30,0:46:33.03,Default,kei,0,0,0,,That's not much of a difference!
+Dialogue: 0,0:46:33.03,0:46:34.63,Default,ushi,0,0,0,,Shut up.
+Dialogue: 0,0:46:34.63,0:46:36.31,Default,ushi,0,0,0,,I love you, so shut your mouth.
+Dialogue: 0,0:46:36.31,0:46:37.73,Default,kei,0,0,0,,I don't want this!
+Dialogue: 0,0:46:37.73,0:46:39.98,Default,kei,0,0,0,,Ow, it hurts! It hurts!
+Dialogue: 0,0:46:41.51,0:46:42.94,Default,ushi,0,0,0,,Sorry.
+Dialogue: 0,0:46:42.94,0:46:44.80,Default,kei,0,0,0,,Oh, well...
+Dialogue: 0,0:46:46.07,0:46:49.10,Default,ushi,0,0,0,,You can't fool me again!
+Dialogue: 0,0:46:49.10,0:46:51.03,Default,kei,0,0,0,,The pain is real, though!
+Dialogue: 0,0:46:51.03,0:46:53.32,Default,ushi,0,0,0,,It'll hurt more if you struggle.
+Dialogue: 0,0:46:53.32,0:46:56.77,Default,ushi,0,0,0,,Breathe... slow and deep...
+Dialogue: 0,0:46:59.05,0:47:01.47,Default,kei,0,0,0,,A-Are you in halfway yet?
+Dialogue: 0,0:47:01.47,0:47:03.04,Default,ushi,0,0,0,,Not yet...
+Dialogue: 0,0:47:05.27,0:47:06.94,Default,kei,0,0,0,,N-No...
+Dialogue: 0,0:47:08.58,0:47:11.20,Default,ushi,0,0,0,,Kei... Kei!
+Dialogue: 0,0:47:12.78,0:47:15.68,Default,ushi,0,0,0,,I'm sorry... I can't stop myself.
+Dialogue: 0,0:47:24.53,0:47:27.97,Default,kei,0,0,0,,L-Liar... You said... only halfway...
+Dialogue: 0,0:47:27.97,0:47:31.01,Default,kei,0,0,0,,But... you put the whole thing in...
+Dialogue: 0,0:47:31.01,0:47:33.47,Default,ushi,0,0,0,,Yeah, you got me...
+Dialogue: 0,0:47:33.47,0:47:36.42,Default,ushi,0,0,0,,I think I'm just swept away \Nby your beauty...
+Dialogue: 0,0:47:36.42,0:47:37.76,Default,kei,0,0,0,,Oh, stow it!
+Dialogue: 0,0:47:38.35,0:47:40.77,Default,ushi,0,0,0,,I'll take it slow.
+Dialogue: 0,0:47:44.71,0:47:47.28,Default,ushi,0,0,0,,Crap. This sucks...
+Dialogue: 0,0:47:48.13,0:47:52.28,Default,ushi,0,0,0,,When I remember this, I won't \Nbe able to go anywhere else...
+Dialogue: 0,0:47:54.38,0:47:55.72,Default,kei,0,0,0,,Stupid...
+Dialogue: 0,0:48:02.29,0:48:05.29,sign_69106_900_Show_Ratings__Th,sign,0,0,0,,Show Ratings\N {\fs22}The News
+Dialogue: 0,0:48:02.29,0:48:05.29,sign_69106_901_Revamp_First_Epi,sign,0,0,0,,Revamp First Episode \NAverage Rating: \N{\fs28\c&H6156D6&}23.5%{\c\fs}\NCelebrate! High ratings!\NWe took our timeslot!
+Dialogue: 0,0:48:06.60,0:48:07.64,Default,shi,0,0,0,,Kunieda!
+Dialogue: 0,0:48:08.97,0:48:10.42,Default,kei,0,0,0,,Good morning.
+Dialogue: 0,0:48:10.74,0:48:12.46,Default,shi,0,0,0,,I've been looking for you.
+Dialogue: 0,0:48:12.46,0:48:14.36,Default,shi,0,0,0,,Sure, putting him on now.
+Dialogue: 0,0:48:18.34,0:48:19.71,Default,kei,0,0,0,,Hello?
+Dialogue: 0,0:48:19.71,0:48:22.61,Italics,asu,0,0,0,,Good morning. Great work last night.
+Dialogue: 0,0:48:22.61,0:48:24.52,Default,kei,0,0,0,,A-Asuo-san?
+Dialogue: 0,0:48:24.52,0:48:26.81,Italics,asu,0,0,0,,I'm sorry to burden you with all that.
+Dialogue: 0,0:48:26.81,0:48:28.02,Default,kei,0,0,0,,No, not at all...
+Dialogue: 0,0:48:28.63,0:48:31.31,Italics,asu,0,0,0,,You kept the show going smoothly.
+Dialogue: 0,0:48:31.65,0:48:34.34,Italics,asu,0,0,0,,I can't wait to see where \Nyou go next, Kunieda.
+Dialogue: 0,0:48:34.75,0:48:36.28,Default,kei,0,0,0,,I appreciate that.
+Dialogue: 0,0:48:36.28,0:48:38.08,Italics,asu,0,0,0,,I've got high hopes.
+Dialogue: 0,0:48:38.08,0:48:40.82,Italics,asu,0,0,0,,Of course, I would've done it better.
+Dialogue: 0,0:48:41.90,0:48:45.60,Default,asu,0,0,0,,I'd planned to take it easy for a while, \Nbut I've changed my mind.
+Dialogue: 0,0:48:46.65,0:48:48.80,Default,asu,0,0,0,,I'm coming back as soon as I can.
+Dialogue: 0,0:48:50.50,0:48:52.96,Default,kei,0,0,0,,I'll be happy to see you then, Asuo-san.
+Dialogue: 0,0:52:28.84,0:52:30.96,Default,kei,0,0,0,,Sports is up next.
+Dialogue: 0,0:52:30.96,0:52:33.08,Default,kei,0,0,0,,Minagawa-san, over to you.
+Dialogue: 0,0:52:33.06,0:52:52.91,sign_75598_921_Locker_Room,sign,0,0,0,,{\fad(1,800)}Locker Room
+Dialogue: 0,0:52:33.08,0:52:34.04,Default,mina,0,0,0,,Right!
+Dialogue: 0,0:52:34.04,0:52:35.95,Default,mina,0,0,0,,Let's talk about baseball!
+Dialogue: 0,0:52:35.95,0:52:40.39,Default,sign,0,0,0,,I, Minagawa Tatsuki, will interview \Nthe player who brought his team to victory
+Dialogue: 0,0:52:37.11,0:52:52.91,sign_75695_924_Minagawa_Tatsuki,sign,0,0,0,,{\fad(250,800)}Minagawa Tatsuki
+Dialogue: 0,0:52:40.39,0:52:44.37,Default,sign,0,0,0,,with a come-from-behind home run!
+Dialogue: 0,0:52:44.85,0:52:47.30,Default,sign,0,0,0,,It's an exclusive interview with {\i1}The News{\i0}!
+Dialogue: 0,0:52:47.95,0:52:50.04,Default,sign,0,0,0,,You won't want to miss it!
+Dialogue: 0,0:52:54.25,0:52:58.09,sign_76106_929_The_End,sign,0,0,0,,{\fad(500,500)\blur1}The End
+
+
