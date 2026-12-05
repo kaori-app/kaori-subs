@@ -1,0 +1,382 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,20,20,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:08.40,0:00:10.47,flashback,Healer,0,0,0,,You're carrying an awful lot of stuff.
+Dialogue: 0,0:00:10.47,0:00:12.93,flashback,Healer,0,0,0,,Want me to carry half?
+Dialogue: 0,0:00:13.59,0:00:16.03,flashback,Healer,0,0,0,,Don't worry. I won't steal any.
+Dialogue: 0,0:00:16.03,0:00:17.42,flashback,Healer,0,0,0,,Here, look at this.
+Dialogue: 0,0:00:17.66,0:00:19.63,flashback,Romelia,0,0,0,,This is… a holy symbol?
+Dialogue: 0,0:00:19.63,0:00:20.49,flashback,Healer,0,0,0,,Yeah.
+Dialogue: 0,0:00:20.49,0:00:23.98,flashback,Healer,0,0,0,,I may not look it, but I'm a healer.
+Dialogue: 0,0:00:36.16,0:00:37.60,Default,Romelia,0,0,0,,I'm coming.
+Dialogue: 0,0:02:15.72,0:02:21.33,Default,Graves,0,0,0,,Lady Romelia, I think it's time \Nyou told us where we're going.
+Dialogue: 0,0:02:21.33,0:02:24.00,Default,Romelia,0,0,0,,Caresa Monastery, in our territory.
+Dialogue: 0,0:02:24.00,0:02:25.67,Default,Graves,0,0,0,,Caresa?
+Dialogue: 0,0:02:28.68,0:02:30.94,flashback,Hyde,0,0,0,,You need healers?
+Dialogue: 0,0:02:30.94,0:02:37.14,flashback,Romelia,0,0,0,,We were supposed to get at least \Ntwo healers from the healer's college.
+Dialogue: 0,0:02:37.14,0:02:40.72,flashback,Romelia,0,0,0,,But Carolus doesn't have any, it seems.
+Dialogue: 0,0:02:40.72,0:02:42.62,flashback,Hyde,0,0,0,,After the demon king's army attacked,
+Dialogue: 0,0:02:42.62,0:02:45.27,flashback,Hyde,0,0,0,,they stopped sending them out\N when you asked…
+Dialogue: 0,0:02:45.69,0:02:48.41,flashback,Romelia,0,0,0,,How do you deal with injured individuals?
+Dialogue: 0,0:02:48.41,0:02:52.17,flashback,Mary,0,0,0,,We're told to request help \Nvia the Salvation Church.
+Dialogue: 0,0:02:52.47,0:02:55.95,flashback,Mary,0,0,0,,But… it's costly.
+Dialogue: 0,0:02:55.95,0:03:00.50,flashback,Dars,0,0,0,,We could get them from \Nanother territory, but it isn't cheap…
+Dialogue: 0,0:03:00.87,0:03:05.00,Default,Graves,0,0,0,,But I don't hear good things\N about that place.
+Dialogue: 0,0:03:05.00,0:03:05.89,Default,Romelia,0,0,0,,What do you mean?
+Dialogue: 0,0:03:06.18,0:03:10.30,Default,Graves,0,0,0,,I've heard the priest that does \Nthe healing there isn't very good.
+Dialogue: 0,0:03:10.30,0:03:13.96,Default,Romelia,0,0,0,,Someone I knew once \Nworked there, actually.
+Dialogue: 0,0:03:14.36,0:03:15.84,Default,Graves,0,0,0,,I apologize.
+Dialogue: 0,0:03:15.84,0:03:17.20,Default,Romelia,0,0,0,,It's fine.
+Dialogue: 0,0:03:17.57,0:03:22.81,Default,Romelia,0,0,0,,We've come this far. Will you \Ncome with me for another day?
+Dialogue: 0,0:03:22.81,0:03:23.87,Default,Graves,0,0,0,,Y-Yes, ma'am.
+Dialogue: 0,0:03:30.42,0:03:33.79,Default,Elisabeth,0,0,0,,How long does it take to go shopping?
+Dialogue: 0,0:03:34.70,0:03:35.95,flashback,Healer,0,0,0,,You know her?
+Dialogue: 0,0:03:35.95,0:03:36.86,flashback,Romelia,0,0,0,,Yes.
+Dialogue: 0,0:03:39.98,0:03:41.47,flashback,Romelia,0,0,0,,Thank you.
+Dialogue: 0,0:03:41.47,0:03:42.54,flashback,Romelia,0,0,0,,You were a huge help.
+Dialogue: 0,0:03:42.54,0:03:43.50,flashback,Healer,0,0,0,,Not at all.
+Dialogue: 0,0:03:44.37,0:03:46.03,flashback,Elisabeth,0,0,0,,Who's this guy?
+Dialogue: 0,0:03:46.03,0:03:48.22,flashback,Romelia,0,0,0,,He says he's a healer.
+Dialogue: 0,0:03:48.45,0:03:50.69,flashback,Romelia,0,0,0,,This is the holy symbol he gave me.
+Dialogue: 0,0:03:51.99,0:03:53.31,flashback,Romelia,0,0,0,,I'll return it.
+Dialogue: 0,0:03:53.31,0:03:54.51,flashback,Healer,0,0,0,,Thank you.
+Dialogue: 0,0:03:54.73,0:03:56.56,flashback,Elisabeth,0,0,0,,That's a holy symbol?
+Dialogue: 0,0:03:56.56,0:03:57.59,flashback,Elisabeth,0,0,0,,Don't be stupid.
+Dialogue: 0,0:03:57.59,0:03:59.81,flashback,Elisabeth,0,0,0,,I've never seen one so filthy.
+Dialogue: 0,0:04:00.06,0:04:03.98,flashback,Elisabeth,0,0,0,,Don't tell me you're going around with \Nthat and charging people for healing.
+Dialogue: 0,0:04:04.78,0:04:06.79,flashback,Healer,0,0,0,,It's old, but it's real.
+Dialogue: 0,0:04:07.23,0:04:10.24,flashback,Healer,0,0,0,,It was given to me \Nby someone important to me.
+Dialogue: 0,0:04:11.71,0:04:13.78,flashback,Romelia,0,0,0,,H-Hey! Elisabeth!
+Dialogue: 0,0:04:13.78,0:04:15.64,flashback,Elisabeth,0,0,0,,That's what con men say!
+Dialogue: 0,0:04:15.64,0:04:18.35,flashback,Elisabeth,0,0,0,,Don't get tricked by someone like that!
+Dialogue: 0,0:04:19.32,0:04:21.33,flashback,Elisabeth,0,0,0,,Why are you coming over here?
+Dialogue: 0,0:04:21.33,0:04:22.68,flashback,Healer,0,0,0,,Why?
+Dialogue: 0,0:04:22.68,0:04:24.91,flashback,Healer,0,0,0,,Because I'm staying in this inn.
+Dialogue: 0,0:04:32.19,0:04:35.56,Default,Graves,0,0,0,,So this is Caresa Monastery…
+Dialogue: 0,0:04:38.91,0:04:41.35,Default,Graves,0,0,0,,Look at all those patients…
+Dialogue: 0,0:04:44.91,0:04:46.99,Default,Child,0,0,0,,Mom! Hurry!
+Dialogue: 0,0:04:46.99,0:04:49.42,Default,Mom,0,0,0,,Come on, you were sick just a bit ago.
+Dialogue: 0,0:04:49.42,0:04:52.40,Default,Child,0,0,0,,The priest said I'm okay now!
+Dialogue: 0,0:04:53.36,0:04:55.45,Default,Romelia,0,0,0,,The priest isn't very good, huh?
+Dialogue: 0,0:04:55.45,0:04:59.04,Default,Graves,0,0,0,,But this isn't a licensed \Nplace of healing…
+Dialogue: 0,0:04:59.64,0:05:01.97,Default,Graves,0,0,0,,Did you know that?
+Dialogue: 0,0:05:01.97,0:05:03.13,Default,Romelia,0,0,0,,No.
+Dialogue: 0,0:05:03.13,0:05:07.64,Default,Romelia,0,0,0,,But if you have to pay the huge fees \Nto the Salvation Church every year,
+Dialogue: 0,0:05:08.02,0:05:10.16,Default,Romelia,0,0,0,,it puts a big burden on the patients.
+Dialogue: 0,0:05:10.95,0:05:14.76,Default,Romelia,0,0,0,,He's probably the one spreading rumors \Nabout his own lack of talent.
+Dialogue: 0,0:05:17.26,0:05:20.09,Default,Mia,0,0,0,,Um, are you nobles?
+Dialogue: 0,0:05:21.53,0:05:23.06,Default,Mia,0,0,0,,What can I do for you?
+Dialogue: 0,0:05:23.06,0:05:27.02,Default,Romelia,0,0,0,,Hello. I am Romelia, \Ndaughter of Count Graham.
+Dialogue: 0,0:05:27.46,0:05:29.95,Default,Romelia,0,0,0,,I've come to speak to Father Note.
+Dialogue: 0,0:05:30.34,0:05:32.56,Default,Mia,0,0,0,,Th-The Count?
+Dialogue: 0,0:05:32.56,0:05:34.89,Default,Mia,0,0,0,,P-Please give me a moment!
+Dialogue: 0,0:05:35.69,0:05:37.54,Default,Graves,0,0,0,,She's worried.
+Dialogue: 0,0:05:38.02,0:05:42.14,Default,Romelia,0,0,0,,If someone told the church, \Nthis monastery wouldn't stand a chance.
+Dialogue: 0,0:05:44.44,0:05:47.85,flashback,Healer,0,0,0,,That village should have a big inn.
+Dialogue: 0,0:05:47.85,0:05:50.02,flashback,Romelia,0,0,0,,Is it expensive?
+Dialogue: 0,0:05:50.02,0:05:53.14,flashback,Healer,0,0,0,,Everything's expensive right now…
+Dialogue: 0,0:05:52.00,0:05:53.68,flashbacktop,Elisabeth,0,0,0,,Why would she listen to a guy like that?
+Dialogue: 0,0:05:53.68,0:05:56.22,flashback,Ryoki,0,0,0,,Elisabeth, what's gotten into you?
+Dialogue: 0,0:05:56.22,0:05:58.60,flashback,Ekaterina,0,0,0,,Weren't you packing our things?
+Dialogue: 0,0:05:58.60,0:05:59.68,flashback,Elisabeth,0,0,0,,Hey…
+Dialogue: 0,0:06:00.48,0:06:03.38,flashback,Elisabeth,0,0,0,,I just had a good idea.
+Dialogue: 0,0:06:07.12,0:06:10.45,flashback,Elisabeth,0,0,0,,Romelia, I need your help.
+Dialogue: 0,0:06:10.45,0:06:11.86,flashback,Romelia,0,0,0,,What is it?
+Dialogue: 0,0:06:11.86,0:06:13.33,flashback,Elisabeth,0,0,0,,I'm out of perfume.
+Dialogue: 0,0:06:13.33,0:06:14.71,flashback,Elisabeth,0,0,0,,Can you buy me some?
+Dialogue: 0,0:06:15.32,0:06:17.04,flashback,Romelia,0,0,0,,Why me?
+Dialogue: 0,0:06:17.04,0:06:20.42,flashback,Elisabeth,0,0,0,,If I pick, you'll tell me\N it's too expensive.
+Dialogue: 0,0:06:20.42,0:06:23.52,flashback,Romelia,0,0,0,,Prince Henri says we're leaving now.
+Dialogue: 0,0:06:23.52,0:06:25.63,flashback,Romelia,0,0,0,,Can you get it in the next town?
+Dialogue: 0,0:06:25.63,0:06:29.15,flashback,Elisabeth,0,0,0,,He said he was tired \Nand went to sleep in his room.
+Dialogue: 0,0:06:29.51,0:06:31.59,flashback,Romelia,0,0,0,,There he goes again, \Nwithout talking to me.
+Dialogue: 0,0:06:32.04,0:06:33.44,flashback,Romelia,0,0,0,,All right.
+Dialogue: 0,0:06:33.44,0:06:35.73,flashback,Romelia,0,0,0,,Take care of our things, then.
+Dialogue: 0,0:06:35.73,0:06:37.03,flashback,Elisabeth,0,0,0,,Of course.
+Dialogue: 0,0:06:49.86,0:06:51.54,Default,Mia,0,0,0,,My apologies for the wait!
+Dialogue: 0,0:06:51.75,0:06:57.27,Default,Mia,0,0,0,,He says he's busy with a patient \Nand you'll have to wait a while…
+Dialogue: 0,0:06:57.27,0:06:59.26,Default,Romelia,0,0,0,,Very well. We'll wait.
+Dialogue: 0,0:06:59.26,0:07:03.53,Default,Mia,0,0,0,,But… you'll be waiting a long time!
+Dialogue: 0,0:07:03.53,0:07:04.88,Default,Romelia,0,0,0,,That's fine.
+Dialogue: 0,0:07:04.88,0:07:06.84,Default,Romelia,0,0,0,,Call me when it's our turn.
+Dialogue: 0,0:07:06.84,0:07:08.59,Default,Mia,0,0,0,,A-All right.
+Dialogue: 0,0:07:08.59,0:07:10.76,Default,Mia,0,0,0,,I'll tell the priest.
+Dialogue: 0,0:07:11.73,0:07:17.24,Default,Graves,0,0,0,,But Lady Romelia, won't it be a problem \Nlater if we get a healer from Caresa?
+Dialogue: 0,0:07:17.24,0:07:19.71,Default,Romelia,0,0,0,,If they're good,
+Dialogue: 0,0:07:19.71,0:07:22.25,Default,Romelia,0,0,0,,we can get the authorization \N any number of ways.
+Dialogue: 0,0:07:23.34,0:07:25.43,Default,Romelia,0,0,0,,I'm going to take a walk.
+Dialogue: 0,0:07:25.81,0:07:27.43,Default,Graves,0,0,0,,Let me escort you…
+Dialogue: 0,0:07:27.43,0:07:28.72,Default,Romelia,0,0,0,,It's fine.
+Dialogue: 0,0:07:28.72,0:07:31.32,Default,Romelia,0,0,0,,I won't be going far.
+Dialogue: 0,0:07:35.81,0:07:37.46,flashback,Cleaner,0,0,0,,Your things?
+Dialogue: 0,0:07:37.72,0:07:40.98,flashback,Cleaner,0,0,0,,Your companions took them.
+Dialogue: 0,0:07:50.35,0:07:52.02,flashback,Healer,0,0,0,,Eww, it stinks!
+Dialogue: 0,0:07:52.02,0:07:53.69,flashback,Romelia,0,0,0,,S-Sorry.
+Dialogue: 0,0:07:53.69,0:07:55.15,flashback,Healer,0,0,0,,What are you doing?
+Dialogue: 0,0:07:55.15,0:07:56.87,flashback,Romelia,0,0,0,,Taking my anger out.
+Dialogue: 0,0:07:56.87,0:07:59.04,flashback,Romelia,0,0,0,,The prince and the others left me behind.
+Dialogue: 0,0:07:59.51,0:08:01.96,flashback,Healer,0,0,0,,Is that my fault?
+Dialogue: 0,0:08:01.96,0:08:02.92,flashback,Romelia,0,0,0,,No idea.
+Dialogue: 0,0:08:02.92,0:08:04.47,flashback,Healer,0,0,0,,Sorry about that.
+Dialogue: 0,0:08:05.59,0:08:09.17,flashback,Healer,0,0,0,,But… Oh well. Let's try \Ngoing to the next town.
+Dialogue: 0,0:08:09.17,0:08:10.84,flashback,Romelia,0,0,0,,You don't need to go with me—
+Dialogue: 0,0:08:10.84,0:08:12.94,flashback,Healer,0,0,0,,We're going the same way.
+Dialogue: 0,0:08:13.36,0:08:16.57,flashback,Healer,0,0,0,,And it's dangerous for a girl\N to go alone, right?
+Dialogue: 0,0:08:16.57,0:08:17.95,flashback,Romelia,0,0,0,,It's fine.
+Dialogue: 0,0:08:17.95,0:08:19.78,flashback,Romelia,0,0,0,,I'll go on my own.
+Dialogue: 0,0:08:22.65,0:08:24.89,flashback,Romelia,0,0,0,,I told you I'd go on my own.
+Dialogue: 0,0:08:24.89,0:08:26.96,flashback,Healer,0,0,0,,I know.
+Dialogue: 0,0:08:26.96,0:08:29.42,flashback,Healer,0,0,0,,But we just happen to be \Ngoing to the same place,
+Dialogue: 0,0:08:29.42,0:08:33.90,flashback,Healer,0,0,0,,and by chance, I'm taking \Nthe same road, right behind you.
+Dialogue: 0,0:08:34.84,0:08:38.42,flashback,Healer,0,0,0,,Or can you fight the lesser demons in the \Nforest with just a bottle of perfume?
+Dialogue: 0,0:08:39.22,0:08:43.35,flashback,Healer,0,0,0,,It's just one town over, but traveling \Nthrough the forest alone is dangerous.
+Dialogue: 0,0:08:43.35,0:08:46.39,flashback,Healer,0,0,0,,And you only have the leftover \Nchange to buy food, right?
+Dialogue: 0,0:08:46.39,0:08:47.23,flashback,Healer,0,0,0,,And…
+Dialogue: 0,0:08:48.11,0:08:50.46,flashback,Romelia,0,0,0,,I was being stubborn. I'm sorry.
+Dialogue: 0,0:08:50.46,0:08:52.34,flashback,Romelia,0,0,0,,Thank you for your help.
+Dialogue: 0,0:09:01.80,0:09:03.89,flashback,Healer,0,0,0,,There it is.
+Dialogue: 0,0:09:03.89,0:09:06.38,flashback,Healer,0,0,0,,This herb is good for injuries.
+Dialogue: 0,0:09:06.38,0:09:09.49,flashback,Healer,0,0,0,,It's good enough that you can be up\N and moving the next day.
+Dialogue: 0,0:09:09.49,0:09:12.05,flashback,Healer,0,0,0,,But it's so bitter when \Nyou put it in your mouth.
+Dialogue: 0,0:09:12.05,0:09:14.51,flashback,Healer,0,0,0,,Your face gets all swollen.
+Dialogue: 0,0:09:15.47,0:09:18.75,flashback,Romelia,0,0,0,,Do healers often use herbs, too?
+Dialogue: 0,0:09:19.02,0:09:21.73,flashback,Healer,0,0,0,,You need to match \Nthe treatment to the patient.
+Dialogue: 0,0:09:21.73,0:09:23.25,flashback,Healer,0,0,0,,I'm still learning every day.
+Dialogue: 0,0:09:38.06,0:09:40.78,flashback,Romelia,0,0,0,,Actually, why are you on a journey?
+Dialogue: 0,0:09:41.04,0:09:44.74,flashback,Healer,0,0,0,,I can't be selfish \Nif I stay with the church.
+Dialogue: 0,0:09:44.74,0:09:46.03,flashback,Romelia,0,0,0,,Selfish?
+Dialogue: 0,0:09:46.42,0:09:51.31,flashback,Healer,0,0,0,,I don't think that your status or \Nnationality matters if you need help.
+Dialogue: 0,0:09:51.31,0:09:53.14,flashback,Healer,0,0,0,,I don't think it should be allowed to.
+Dialogue: 0,0:09:53.85,0:09:57.93,flashback,Healer,0,0,0,,But the reality is, even with \Nthe demon king threatening us,
+Dialogue: 0,0:09:57.93,0:10:00.05,flashback,Healer,0,0,0,,those walls are still there.
+Dialogue: 0,0:10:00.83,0:10:04.55,flashback,Healer,0,0,0,,If I want to save people \Nof all races and social statuses…
+Dialogue: 0,0:10:04.90,0:10:09.12,flashback,Healer,0,0,0,,The way we do things right now\N isn't good enough.
+Dialogue: 0,0:10:14.96,0:10:18.61,flashback,Healer,0,0,0,,I think that there must be some way
+Dialogue: 0,0:10:18.61,0:10:22.75,flashback,Healer,0,0,0,,for all of us to work together…
+Dialogue: 0,0:10:34.76,0:10:36.67,Default,Romelia,0,0,0,,I finally made it.
+Dialogue: 0,0:10:54.64,0:10:56.03,Default,Mia,0,0,0,,I apologize for the wait.
+Dialogue: 0,0:10:56.03,0:10:58.39,Default,Mia,0,0,0,,Father Note will see you now.
+Dialogue: 0,0:10:59.45,0:11:02.52,Default,Romelia,0,0,0,,You know, I didn't get your name.
+Dialogue: 0,0:11:02.52,0:11:05.12,Default,Mia,0,0,0,,I-I'm Mia!
+Dialogue: 0,0:11:05.12,0:11:07.69,Default,Romelia,0,0,0,,Mia, thank you for the healing you do.
+Dialogue: 0,0:11:07.69,0:11:10.84,Default,Mia,0,0,0,,I-I just do odd jobs.
+Dialogue: 0,0:11:10.84,0:11:14.12,Default,Romelia,0,0,0,,How long have you been working here?
+Dialogue: 0,0:11:14.12,0:11:18.74,Default,Mia,0,0,0,,A year… But I'm not that helpful.
+Dialogue: 0,0:11:18.74,0:11:22.94,Default,Romelia,0,0,0,,I think being able to heal \Nafter only a year is amazing.
+Dialogue: 0,0:11:22.94,0:11:25.09,Default,Mia,0,0,0,,Y-You honor me!
+Dialogue: 0,0:11:25.09,0:11:27.15,Default,Mia,0,0,0,,Uh, wait, no!
+Dialogue: 0,0:11:27.15,0:11:29.39,Default,Mia,0,0,0,,I don't do healing…
+Dialogue: 0,0:11:29.39,0:11:32.44,Default,Mia,0,0,0,,I mean, I'm just really clumsy…
+Dialogue: 0,0:11:33.15,0:11:35.18,Default,Romelia,0,0,0,,Someday, you'll be rewarded for it.
+Dialogue: 0,0:11:35.18,0:11:38.79,Default,Mia,0,0,0,,Th-Thank you!
+Dialogue: 0,0:11:40.21,0:11:44.37,Default,Mia,0,0,0,,Um… I was told to bring you here.
+Dialogue: 0,0:11:46.57,0:11:49.45,Default,Mia,0,0,0,,This is Father Note's room.
+Dialogue: 0,0:11:49.45,0:11:51.62,Default,Mia,0,0,0,,You don't like it, do you?
+Dialogue: 0,0:11:51.62,0:11:54.04,Default,Romelia,0,0,0,,No, this is fine.
+Dialogue: 0,0:11:54.04,0:11:56.54,Default,Romelia,0,0,0,,The priest has good taste, I see.
+Dialogue: 0,0:11:56.54,0:11:58.75,Default,Mia,0,0,0,,D-Does he?
+Dialogue: 0,0:11:58.75,0:12:01.96,Default,Mia,0,0,0,,Just looking at it all makes me, um…
+Dialogue: 0,0:12:01.96,0:12:03.59,Default,Romelia,0,0,0,,You don't like it, huh?
+Dialogue: 0,0:12:03.59,0:12:05.96,Default,Romelia,0,0,0,,It's okay. You can go.
+Dialogue: 0,0:12:05.96,0:12:08.44,Default,Mia,0,0,0,,Th-Thank you!
+Dialogue: 0,0:12:26.30,0:12:30.83,flashback,Owner,0,0,0,,The prince said he'd pay \Nfor everybody's drinks!
+Dialogue: 0,0:12:30.83,0:12:33.03,flashback,Owner,0,0,0,,He bought a round for all of us!
+Dialogue: 0,0:12:33.03,0:12:35.62,flashback,Owner,0,0,0,,Nobody's drunk booze for so long…
+Dialogue: 0,0:12:35.62,0:12:39.13,flashback,Owner,0,0,0,,I owe him so much!
+Dialogue: 0,0:12:42.81,0:12:45.88,flashback,Healer,0,0,0,,The girls were drunk upstairs, too.
+Dialogue: 0,0:12:46.08,0:12:49.72,flashback,Henri,0,0,0,,You're late, Romey!
+Dialogue: 0,0:12:49.72,0:12:52.44,flashback,Henri,0,0,0,,You said you'd catch up with us!
+Dialogue: 0,0:12:52.44,0:12:54.48,flashback,Henri,0,0,0,,How many days did you expect us to wait?!
+Dialogue: 0,0:12:54.98,0:12:56.81,flashback,Romelia,0,0,0,,I never said that.
+Dialogue: 0,0:12:56.81,0:12:58.07,flashback,Henri,0,0,0,,Don't lie to me!
+Dialogue: 0,0:12:58.30,0:13:00.32,flashback,Henri,0,0,0,,The other three said you did!
+Dialogue: 0,0:13:00.32,0:13:02.78,flashback,Henri,0,0,0,,Thanks to you, we've been stuck here!
+Dialogue: 0,0:13:02.78,0:13:06.27,flashback,Henri,0,0,0,,You're always so damn bossy, \Nlooking down on us.
+Dialogue: 0,0:13:06.27,0:13:09.28,flashback,Henri,0,0,0,,The other girls are the ones\N doing the fighting!
+Dialogue: 0,0:13:09.28,0:13:11.70,flashback,Henri,0,0,0,,You need to be more grateful!
+Dialogue: 0,0:13:26.37,0:13:28.02,flashback,Healer,0,0,0,,Yes? Who's there?
+Dialogue: 0,0:13:29.31,0:13:30.54,flashback,Healer,0,0,0,,Romelia…
+Dialogue: 0,0:13:30.93,0:13:34.05,flashback,Romelia,0,0,0,,They gave me some booze, too!
+Dialogue: 0,0:13:34.05,0:13:35.27,flashback,Healer,0,0,0,,R-Romelia!
+Dialogue: 0,0:13:35.27,0:13:37.89,flashback,Romelia,0,0,0,,The moon's so big!
+Dialogue: 0,0:13:37.89,0:13:42.01,flashback,Romelia,0,0,0,,My room's on the other side, \Nso I couldn't see it!
+Dialogue: 0,0:13:43.02,0:13:44.30,flashback,Healer,0,0,0,,You've had over half the bottle.
+Dialogue: 0,0:13:44.30,0:13:46.66,flashback,Romelia,0,0,0,,Come on! Sit down!
+Dialogue: 0,0:13:47.53,0:13:49.04,flashback,Healer,0,0,0,,Where are the others?
+Dialogue: 0,0:13:49.04,0:13:51.10,flashback,Romelia,0,0,0,,Still snoring.
+Dialogue: 0,0:13:51.10,0:13:54.53,flashback,Romelia,0,0,0,,They're gonna have a miserable \Nhangover tomorrow!
+Dialogue: 0,0:13:59.57,0:14:00.82,flashback,Healer,0,0,0,,Go ahead and speak.
+Dialogue: 0,0:14:01.56,0:14:03.35,flashback,Romelia,0,0,0,,Are you leaving tomorrow?
+Dialogue: 0,0:14:03.68,0:14:05.24,flashback,Healer,0,0,0,,That's the plan.
+Dialogue: 0,0:14:05.24,0:14:08.24,flashback,Romelia,0,0,0,,Can I go with you?
+Dialogue: 0,0:14:09.78,0:14:12.15,flashback,Romelia,0,0,0,,I'm not doing it to get back at them.
+Dialogue: 0,0:14:12.15,0:14:14.86,flashback,Romelia,0,0,0,,I'm just so tired…
+Dialogue: 0,0:14:15.42,0:14:18.75,flashback,Romelia,0,0,0,,They refuse help from \Nthe government 'cause it's "lame."
+Dialogue: 0,0:14:18.75,0:14:21.03,flashback,Romelia,0,0,0,,They say a prince can't stay\N in a cheap hotel.
+Dialogue: 0,0:14:21.03,0:14:24.69,flashback,Romelia,0,0,0,,They want to bathe every single day. \NThey don't want dirty clothes…
+Dialogue: 0,0:14:25.15,0:14:27.45,flashback,Romelia,0,0,0,,I'm so sick of it!
+Dialogue: 0,0:14:28.27,0:14:30.14,flashback,Romelia,0,0,0,,I was so surprised…
+Dialogue: 0,0:14:30.14,0:14:33.11,flashback,Romelia,0,0,0,,My eyes felt so warm \Nwhen I saw the empty coin purse…
+Dialogue: 0,0:14:34.10,0:14:39.53,flashback,Romelia,0,0,0,,This isn't some prince's pleasure tour!
+Dialogue: 0,0:14:39.94,0:14:41.92,flashback,Romelia,0,0,0,,We're trying to defeat the demon king
+Dialogue: 0,0:14:41.92,0:14:46.04,flashback,Romelia,0,0,0,,and make a world where people \Ncan live their lives…
+Dialogue: 0,0:14:46.83,0:14:50.82,flashback,Healer,0,0,0,,I'm not ever gonna be able \Nto defeat the demon king.
+Dialogue: 0,0:14:50.82,0:14:52.17,flashback,Romelia,0,0,0,,I know.
+Dialogue: 0,0:14:52.17,0:14:55.54,flashback,Healer,0,0,0,,So you're saying you'll give up \Non defeating the demon king, huh?
+Dialogue: 0,0:14:56.83,0:15:00.18,flashback,Healer,0,0,0,,Even I can't help but sigh \Nseeing their behavior.
+Dialogue: 0,0:15:00.69,0:15:04.18,flashback,Healer,0,0,0,,But they're very strong in battle.
+Dialogue: 0,0:15:04.43,0:15:06.86,flashback,Healer,0,0,0,,It's the same with \Nthat saint's healing power.
+Dialogue: 0,0:15:07.20,0:15:12.66,flashback,Healer,0,0,0,,The mage and the girl with the sword \Nare stronger than you imagine, I think.
+Dialogue: 0,0:15:12.66,0:15:15.84,flashback,Healer,0,0,0,,I'm sure they're strong enough \Nto kill the demon king.
+Dialogue: 0,0:15:15.84,0:15:20.25,flashback,Romelia,0,0,0,,Even if we defeat the demon king, there\Nare as many demons as there are humans!
+Dialogue: 0,0:15:20.25,0:15:23.43,flashback,Romelia,0,0,0,,After that, there'll be \Nan all-out war with the demons!
+Dialogue: 0,0:15:24.32,0:15:27.79,flashback,Healer,0,0,0,,But you can deal with all that, right?
+Dialogue: 0,0:15:29.16,0:15:32.11,flashback,Healer,0,0,0,,You deal with the people's pain\N more than anyone.
+Dialogue: 0,0:15:32.11,0:15:34.56,flashback,Healer,0,0,0,,Their sorrow makes you angry.
+Dialogue: 0,0:15:35.48,0:15:36.91,flashback,Healer,0,0,0,,Have some confidence.
+Dialogue: 0,0:15:37.60,0:15:39.16,flashback,Healer,0,0,0,,I guarantee you deserve it!
+Dialogue: 0,0:15:41.13,0:15:42.81,flashback,Romelia,0,0,0,,You're really harsh…
+Dialogue: 0,0:15:43.26,0:15:46.69,flashback,Romelia,0,0,0,,I knew you wouldn't spoil me.
+Dialogue: 0,0:15:46.69,0:15:48.24,flashback,Healer,0,0,0,,Of course not.
+Dialogue: 0,0:15:48.24,0:15:51.45,flashback,Healer,0,0,0,,You're the future queen, after all.
+Dialogue: 0,0:15:51.45,0:15:53.30,flashback,Romelia,0,0,0,,I have no confidence.
+Dialogue: 0,0:15:54.74,0:16:00.45,flashback,Healer,0,0,0,,Then maybe you can leave the paperwork\Nand the nobles to the future king,
+Dialogue: 0,0:16:00.71,0:16:04.28,flashback,Healer,0,0,0,,while you run around the battlefield \Nand whip the men into shape?
+Dialogue: 0,0:16:04.78,0:16:06.37,flashback,Healer,0,0,0,,You do it all the time, right?
+Dialogue: 0,0:16:08.44,0:16:09.87,flashback,Romelia,0,0,0,,I used to.
+Dialogue: 0,0:16:10.10,0:16:11.86,flashback,Healer,0,0,0,,You can lead men in battle…
+Dialogue: 0,0:16:11.86,0:16:16.35,flashback,Healer,0,0,0,,And if you need a healer, \Ngo visit my teacher.
+Dialogue: 0,0:16:16.57,0:16:18.72,flashback,Romelia,0,0,0,,The weird one you mentioned?
+Dialogue: 0,0:16:18.72,0:16:21.30,flashback,Healer,0,0,0,,Yeah. We're not as good as the saint,
+Dialogue: 0,0:16:21.30,0:16:23.96,flashback,Healer,0,0,0,,but there are plenty of \Ngood healers out there.
+Dialogue: 0,0:16:24.26,0:16:25.99,flashback,Healer,0,0,0,,Like me.
+Dialogue: 0,0:16:27.03,0:16:30.97,flashback,Romelia,0,0,0,,Yeah, when the time comes, I will.
+Dialogue: 0,0:16:50.52,0:16:53.79,Default,Note,0,0,0,,I apologize for the long wait.
+Dialogue: 0,0:16:54.06,0:16:56.38,Default,Note,0,0,0,,A patient needed sudden treatment.
+Dialogue: 0,0:16:56.94,0:17:01.17,Default,Note,0,0,0,,I'm Note. I run this monastery.
+Dialogue: 0,0:17:03.37,0:17:06.52,Default,Romelia,0,0,0,,No, I should apologize \Nfor insisting on coming.
+Dialogue: 0,0:17:06.52,0:17:11.01,Default,Note,0,0,0,,What brings you to a little \Nmonastery like this one?
+Dialogue: 0,0:17:11.01,0:17:15.08,Default,Romelia,0,0,0,,First, I wanted to thank you \Nfor treating my people.
+Dialogue: 0,0:17:16.10,0:17:18.78,Default,Romelia,0,0,0,,It's not much, but take this.
+Dialogue: 0,0:17:18.78,0:17:21.68,Default,Note,0,0,0,,I accept it with thanks.
+Dialogue: 0,0:17:21.68,0:17:24.92,Default,Romelia,0,0,0,,This monastery is amazing…
+Dialogue: 0,0:17:24.92,0:17:31.00,Default,Romelia,0,0,0,,But I have doubts about the way\N the Salvation Church treats its healers.
+Dialogue: 0,0:17:31.42,0:17:33.48,Default,Romelia,0,0,0,,It seems to me that the healing techniques
+Dialogue: 0,0:17:33.48,0:17:35.91,Default,Romelia,0,0,0,,are nothing but a way \Nfor them to make money.
+Dialogue: 0,0:17:36.26,0:17:39.16,Default,Romelia,0,0,0,,Expensive fees. Required donations.
+Dialogue: 0,0:17:39.16,0:17:43.59,Default,Romelia,0,0,0,,I'm so grateful for the treatment \Nthis monastery provides.
+Dialogue: 0,0:17:43.59,0:17:46.37,Default,Note,0,0,0,,You seem to be laboring \Nunder a misapprehension.
+Dialogue: 0,0:17:46.37,0:17:50.56,Default,Note,0,0,0,,All we do here is give out \Nmedicine and bandage wounds.
+Dialogue: 0,0:17:51.34,0:17:53.49,Default,Romelia,0,0,0,,I'll let the subject drop, then.
+Dialogue: 0,0:17:53.84,0:17:56.68,Default,Romelia,0,0,0,,Your collection is wonderful.
+Dialogue: 0,0:17:56.68,0:17:59.08,Default,Note,0,0,0,,It doesn't upset you, ma'am?
+Dialogue: 0,0:17:59.08,0:18:01.38,Default,Romelia,0,0,0,,No, it's fascinating.
+Dialogue: 0,0:18:01.79,0:18:04.99,Default,Romelia,0,0,0,,So, you don't have any human specimens?
+Dialogue: 0,0:18:04.99,0:18:06.49,Default,Note,0,0,0,,Of course not.
+Dialogue: 0,0:18:06.49,0:18:10.98,Default,Note,0,0,0,,The Salvation Church \Nforbids human dissection.
+Dialogue: 0,0:18:10.98,0:18:12.88,Default,Romelia,0,0,0,,I'm aware…
+Dialogue: 0,0:18:13.17,0:18:14.35,Default,Romelia,0,0,0,,But…
+Dialogue: 0,0:18:16.13,0:18:18.44,flashback,Romelia,0,0,0,,They reattached a severed limb?
+Dialogue: 0,0:18:18.44,0:18:19.30,flashback,Healer,0,0,0,,Yes.
+Dialogue: 0,0:18:19.62,0:18:22.42,flashback,Healer,0,0,0,,It's a story from about 500 years ago.
+Dialogue: 0,0:18:22.99,0:18:27.00,flashback,Healer,0,0,0,,A blessed child of the divine opened up\N the corpse of a student who'd died,
+Dialogue: 0,0:18:27.00,0:18:29.59,flashback,Healer,0,0,0,,and used what he learned \Nto inform his treatments.
+Dialogue: 0,0:18:29.88,0:18:33.35,flashback,Healer,0,0,0,,So it's written in the \NBook of Bebel 13:15.
+Dialogue: 0,0:18:33.35,0:18:36.54,flashback,Romelia,0,0,0,,The Book of Bebel? \NI've never heard of it.
+Dialogue: 0,0:18:36.54,0:18:40.83,flashback,Healer,0,0,0,,The Salvation Church says human \Ndissection is desecration of the dead.
+Dialogue: 0,0:18:40.83,0:18:43.05,flashback,Healer,0,0,0,,So they refuse to accept that teaching.
+Dialogue: 0,0:18:43.39,0:18:45.45,flashback,Healer,0,0,0,,But my master said…
+Dialogue: 0,0:18:45.90,0:18:49.92,flashback,Healer,0,0,0,,If you could research the human body, \Nand nature, and all kinds of things…
+Dialogue: 0,0:18:50.37,0:18:53.66,flashback,Healer,0,0,0,,it could mean saving even more lives.
+Dialogue: 0,0:18:54.20,0:18:56.86,Default,Romelia,0,0,0,,The reason healing techniques \Nare declining in strength
+Dialogue: 0,0:18:56.86,0:19:00.17,Default,Romelia,0,0,0,,is because of a lack of knowledge \Nof the human body, yes?
+Dialogue: 0,0:19:00.73,0:19:03.42,Default,Romelia,0,0,0,,Don't you think that \Nthe Salvation Church might've banned
+Dialogue: 0,0:19:03.42,0:19:05.80,Default,Romelia,0,0,0,,the practice of dissection \Nfor their own benefit?
+Dialogue: 0,0:19:06.45,0:19:09.52,Default,Romelia,0,0,0,,And as a result, they fail to \Nsave lives that could be saved.
+Dialogue: 0,0:19:09.83,0:19:12.39,Default,Healer,0,0,0,,They maintain a monopoly \Non healing techniques and knowledge,
+Dialogue: 0,0:19:12.39,0:19:14.98,Default,Healer,0,0,0,,and only save those who can pay for it.
+Dialogue: 0,0:19:15.36,0:19:16.93,Default,Healer,0,0,0,,The modern church,
+Dialogue: 0,0:19:16.93,0:19:20.55,Default,Healer,0,0,0,,which stops the advancement \Nof medicine out of love of money,
+Dialogue: 0,0:19:20.55,0:19:22.56,Default,Healer,0,0,0,,is in some ways, nothing but evil.
+Dialogue: 0,0:19:22.56,0:19:24.41,Default,Note,0,0,0,,That's going too far.
+Dialogue: 0,0:19:25.53,0:19:27.79,Default,Romelia,0,0,0,,Is that really what you think?
+Dialogue: 0,0:19:28.39,0:19:31.23,Default,Romelia,0,0,0,,Even after losing power \Nin the church's reforms,
+Dialogue: 0,0:19:31.23,0:19:34.55,Default,Romelia,0,0,0,,you continue to secretly train healers \Nknowing it could get you excommunicated…
+Dialogue: 0,0:19:35.09,0:19:37.09,Default,Romelia,0,0,0,,former Cardinal Note.
+Dialogue: 0,0:19:37.55,0:19:39.76,Default,Note,0,0,0,,You really are well-informed.
+Dialogue: 0,0:19:40.05,0:19:42.85,Default,Note,0,0,0,,You young people are fearless.
+Dialogue: 0,0:19:42.85,0:19:45.37,Default,Note,0,0,0,,I believe in God.
+Dialogue: 0,0:19:45.37,0:19:48.17,Default,Note,0,0,0,,Why would I deny the church?
+Dialogue: 0,0:19:48.17,0:19:51.05,Default,Note,0,0,0,,I'll pretend I heard nothing today.
+Dialogue: 0,0:19:51.05,0:19:53.27,Default,Note,0,0,0,,Please, leave.
+Dialogue: 0,0:19:53.27,0:19:54.77,Default,Romelia,0,0,0,,All right.
+Dialogue: 0,0:19:55.21,0:19:59.12,Default,Romelia,0,0,0,,One last thing, Father.
+Dialogue: 0,0:20:00.00,0:20:02.53,Default,Romelia,0,0,0,,There's something I want to give you.
+Dialogue: 0,0:20:03.37,0:20:04.41,Default,Note,0,0,0,,This is…
+Dialogue: 0,0:20:04.41,0:20:07.21,Default,Note,0,0,0,,How do you have this?
+Dialogue: 0,0:20:07.21,0:20:11.08,Default,Romelia,0,0,0,,The child of healing shared his techniques\Nwith his disciples in the wilderness.
+Dialogue: 0,0:20:11.68,0:20:15.08,Default,Romelia,0,0,0,,He had no need for a school building \Ncovered in gaudy decorations,
+Dialogue: 0,0:20:15.08,0:20:17.42,Default,Romelia,0,0,0,,or uniforms embroidered with gold.
+Dialogue: 0,0:20:18.21,0:20:19.80,Default,Romelia,0,0,0,,If you learned from him,
+Dialogue: 0,0:20:19.80,0:20:23.24,Default,Romelia,0,0,0,,all you needed was a little bit\N of talent and passion…
+Dialogue: 0,0:20:23.63,0:20:26.19,Default,Romelia,0,0,0,,And an excellent teacher.
+Dialogue: 0,0:20:29.11,0:20:31.60,Default,Note,0,0,0,,Where is he now?
+Dialogue: 0,0:20:35.44,0:20:37.20,flashback,Soldier,0,0,0,,Message! I have a message!
+Dialogue: 0,0:20:37.71,0:20:39.25,flashback,Henri,0,0,0,,You're a soldier from nearby?
+Dialogue: 0,0:20:39.25,0:20:40.07,flashback,Henri,0,0,0,,What is it?
+Dialogue: 0,0:20:40.07,0:20:42.11,flashback,Soldier,0,0,0,,P-Prince Henri!
+Dialogue: 0,0:20:42.11,0:20:44.99,flashback,Soldier,0,0,0,,The demon king's army is \Nattacking a village up ahead!
+Dialogue: 0,0:20:44.99,0:20:48.80,flashback,Soldier,0,0,0,,Please, lend us the power \Nof the prince and the saint!
+Dialogue: 0,0:20:53.95,0:20:57.07,flashback,Henri,0,0,0,,Damn it! We didn't make it in time…
+Dialogue: 0,0:20:57.07,0:20:58.54,flashback,Henri,0,0,0,,Which way did they go?
+Dialogue: 0,0:21:01.66,0:21:04.01,flashback,Henri,0,0,0,,Okay, let's follow them.
+Dialogue: 0,0:21:04.01,0:21:05.17,flashback,All,0,0,0,,Right!
+Dialogue: 0,0:21:06.66,0:21:07.81,flashback,Elisabeth,0,0,0,,Romelia?
+Dialogue: 0,0:21:10.42,0:21:12.91,flashback italics,Romelia,0,0,0,,No, no, no.
+Dialogue: 0,0:21:12.91,0:21:14.97,flashback italics,Romelia,0,0,0,,No, it can't be him!
+Dialogue: 0,0:21:14.97,0:21:16.46,flashback italics,Romelia,0,0,0,,No!
+Dialogue: 0,0:21:19.18,0:21:20.41,flashback italics,Romelia,0,0,0,,It can't be him…
+Dialogue: 0,0:21:26.82,0:21:30.60,flashback,Healer,0,0,0,,Oh… you came?
+Dialogue: 0,0:21:31.16,0:21:36.52,flashback,Healer,0,0,0,,I'm sorry I couldn't keep our promise.
+Dialogue: 0,0:21:40.90,0:21:42.87,Default,Note,0,0,0,,How awful… No…
+Dialogue: 0,0:21:42.87,0:21:46.17,Default,Note,0,0,0,,An old man like me survives,
+Dialogue: 0,0:21:46.17,0:21:49.09,Default,Note,0,0,0,,while the young die?
+Dialogue: 0,0:21:49.45,0:21:51.12,Default,Note,0,0,0,,No!
+Dialogue: 0,0:21:53.04,0:21:56.18,Default,Romelia,0,0,0,,I intend to carry on what he started.
+Dialogue: 0,0:21:56.50,0:22:00.70,Default,Romelia,0,0,0,,Please, lend me your aid, Father Note.
+Dialogue: 0,0:22:01.04,0:22:06.31,Default,Note,0,0,0,,Thank you… for bringing him here…
+Dialogue: 0,0:22:07.84,0:22:13.92,Default,Romelia,0,0,0,,Will you tell me \Nhow he spent his days here?
+Dialogue: 0,0:22:13.92,0:22:16.61,Default,Note,0,0,0,,Of course.
+Dialogue: 0,0:22:16.61,0:22:20.31,Default,Note,0,0,0,,But in exchange,\N tell me about his journeys…
+Dialogue: 0,0:22:24.00,0:22:26.48,Default,Note,0,0,0,,If he trusted you,
+Dialogue: 0,0:22:26.48,0:22:29.82,Default,Note,0,0,0,,I will offer you all the help I can.
+Dialogue: 0,0:22:29.82,0:22:34.44,Default,Note,0,0,0,,But as you know, \Nwe have many patients to treat here…
+Dialogue: 0,0:22:34.44,0:22:36.44,Default,Romelia,0,0,0,,Of course. I know.
+Dialogue: 0,0:22:36.77,0:22:40.72,Default,Romelia,0,0,0,,But we're going to need \Nmany healers in the future.
+Dialogue: 0,0:22:40.72,0:22:43.48,Default,Romelia,0,0,0,,We'll give you all the help we can.
+Dialogue: 0,0:22:43.48,0:22:44.73,Default,Note,0,0,0,,All right.
+Dialogue: 0,0:22:44.73,0:22:47.97,Default,Note,0,0,0,,We promise to help you.
+Dialogue: 0,0:23:09.97,0:23:13.98,flashback,Romelia,0,0,0,,Please… Please help him!
+Dialogue: 0,0:23:14.72,0:23:16.32,flashback,Romelia,0,0,0,,Elisabeth!
+Dialogue: 0,0:23:17.94,0:23:19.72,flashback,Romelia,0,0,0,,With your power…
+Dialogue: 0,0:23:20.46,0:23:22.06,flashback,Romelia,0,0,0,,Please.
+Dialogue: 0,0:23:22.06,0:23:27.32,flashback,Elisabeth,0,0,0,,I can't save him with my power.
+Dialogue: 0,0:23:28.28,0:23:29.37,flashback,Elisabeth,0,0,0,,We have to go.
+Dialogue: 0,0:23:29.91,0:23:31.49,flashback,Elisabeth,0,0,0,,The prince is waiting.
+
