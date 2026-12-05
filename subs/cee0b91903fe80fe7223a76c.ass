@@ -1,0 +1,1473 @@
+[Script Info]
+Title: Looking for Magical Doremi
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+Original Script: Doremi-fansubs
+Original Translation: Ladholyman
+Original Editing: Maceart / rctgamer3
+Original Timing: Maceart
+
+[Aegisub Project Garbage]
+Last Style Storage: Default
+Audio File: DoremiMovie1080.mkv
+Video File: DoremiMovie1080.mkv
+Video AR Mode: 4
+Video AR Value: 1.777778
+Video Zoom Percent: 0.625000
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,66,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.4,1.1,2,99,99,88,1
+Style: Opening,Trebuchet MS,48,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2.4,1.1,8,10,99,88,1
+Style: Typeset,Trebuchet MS,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.4,1.1,2,10,10,10,1
+Style: Ending,Trebuchet MS,42,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,-1,0,0,100,100,0,0,1,2.4,1.1,8,10,99,50,1
+Style: ClassBoard,EraserDust,45,&H00FFFFFF,&H0000FFFF,&H00000008,&H80000008,0,0,0,0,100,100,0,0,1,0,0,4,0,0,0,0
+Style: IntroSora,Indie Flower,55,&H005A5A5A,&H00000000,&H00000008,&H80000008,0,0,0,0,100,100,0,0,1,0,0,4,0,0,0,0
+Style: IntroMire,Architects Daughter,55,&H00000000,&H00000000,&H00000008,&H80000008,0,0,0,0,100,100,0,0,1,0,0,4,0,0,0,0
+Style: DoremiDefault,Tempus Sans ITC,30,&H00FFFFFF,&H0000FFFF,&H00000008,&H80000008,-1,0,0,0,100,100,0,0,1,3,0,2,18,18,30,0
+Style: DoremiUnvoicedThought,Tempus Sans ITC,30,&H00FFFFFF,&H0000FFFF,&H00000008,&H80000008,-1,-1,0,0,100,100,0,0,1,3,1,2,20,20,30,0
+Style: Letter,Nothing You Could Do,55,&H005A5A5A,&H00000000,&H00000008,&H80000008,0,0,0,0,100,100,0,0,1,0,0,4,0,0,0,0
+Style: BusLCD,LED Dot-Matrix,66,&H0035D9EF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+Style: HospitalSign,Newsreader,66,&H008A8586,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.62,0:00:13.41,Default,,0,0,0,,I'll open a steakhouse!
+Dialogue: 0,0:00:13.41,0:00:14.94,Default,,0,0,0,,That's so like you, Doremi-chan.
+Dialogue: 0,0:00:14.94,0:00:16.17,Default,,0,0,0,,Yep!
+Dialogue: 0,0:00:16.17,0:00:18.97,Default,,0,0,0,,What will we do when we grow up, huh?
+Dialogue: 0,0:00:18.97,0:00:22.21,Default,,0,0,0,,That's still a long way off.
+Dialogue: 0,0:00:26.67,0:00:31.09,Default,,0,0,0,,Hey, what do you want to do when you grow up?
+Dialogue: 0,0:00:54.42,0:00:57.52,Default,,0,0,0,,Looking at the sales data, our profit is a bit low.
+Dialogue: 0,0:00:57.52,0:00:59.14,Default,,0,0,0,,Chief Miyao.
+Dialogue: 0,0:00:59.14,0:01:01.82,Default,,0,0,0,,Yes, that's correct, President.
+Dialogue: 0,0:01:01.82,0:01:05.09,Default,,0,0,0,,I'll work hard in dealing with our international partners to bring our costs down.
+Dialogue: 0,0:01:05.09,0:01:07.98,Default,,0,0,0,,That goes against the spirit of fair trade.
+Dialogue: 0,0:01:07.98,0:01:12.65,Default,,0,0,0,,If you do that, the goodwill we worked so hard to build up will be destroyed.
+Dialogue: 0,0:01:12.65,0:01:14.18,Default,,0,0,0,,Yoshizuki-kun, please be quiet.
+Dialogue: 0,0:01:14.18,0:01:17.71,Default,,0,0,0,,I think we should look past our profit margin and try to help stabilize-
+Dialogue: 0,0:01:17.71,0:01:20.56,Default,,0,0,0,,I told you to be quiet!
+Dialogue: 0,0:01:21.24,0:01:22.73,Default,,0,0,0,,Please excuse us.
+Dialogue: 0,0:01:22.73,0:01:25.15,Default,,0,0,0,,Yoshizuki-kun is still a rookie.
+Dialogue: 0,0:01:25.15,0:01:27.70,Default,,0,0,0,,She is not well versed in our business.
+Dialogue: 0,0:01:27.70,0:01:30.97,Default,,0,0,0,,I will do my best to propel our goals forward...
+Dialogue: 0,0:01:32.37,0:01:38.03,Default,,0,0,0,,Yoshizuki-kun, you will be stepping down from the fair trade project.
+Dialogue: 0,0:01:39.09,0:01:43.08,Default,,0,0,0,,I cannot leave this project with the chief who has not done his due diligence.
+Dialogue: 0,0:01:43.08,0:01:46.23,Default,,0,0,0,,Seem like you need to get a clue, miss returnee.
+Dialogue: 0,0:01:46.23,0:01:48.35,Default,,0,0,0,,You're absolutely correct, Chief.
+Dialogue: 0,0:01:48.35,0:01:51.84,Default,,0,0,0,,Miyao will be leading the project.
+Dialogue: 0,0:01:51.84,0:01:53.54,Default,,0,0,0,,I understand.
+Dialogue: 0,0:01:53.54,0:01:58.13,Default,,0,0,0,,This fool was singing a different tune when I first joined the company.
+Dialogue: 0,0:02:01.53,0:02:06.84,Default,,0,0,0,,And that is when we switched to a policy towards special education.
+Dialogue: 0,0:02:06.84,0:02:10.75,Default,,0,0,0,,No child left behind, with every child's needs met.
+Dialogue: 0,0:02:10.75,0:02:13.21,Default,,0,0,0,,That is all for today.
+Dialogue: 0,0:02:21.37,0:02:23.63,Default,,0,0,0,,Is this for me?
+Dialogue: 0,0:02:23.63,0:02:25.11,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:02:25.11,0:02:28.09,Default,,0,0,0,,You're really good at drawing, Makita-kun.
+Dialogue: 0,0:02:29.28,0:02:32.38,Default,,0,0,0,,But now is essay-writing time.
+Dialogue: 0,0:02:32.38,0:02:34.25,Default,,0,0,0,,Why don't you try and write something?
+Dialogue: 0,0:02:34.25,0:02:36.72,Default,,0,0,0,,You should write your name in kanji.
+Dialogue: 0,0:02:37.61,0:02:38.76,Default,,0,0,0,,Hey-
+Dialogue: 0,0:02:40.41,0:02:43.09,Default,,0,0,0,,Where are you going, Makita-kun?
+Dialogue: 0,0:02:44.62,0:02:49.94,Default,,0,0,0,,I heard that Makita-kun has a learning disability...
+Dialogue: 0,0:02:49.94,0:02:51.42,Default,,0,0,0,,Nagase-san.
+Dialogue: 0,0:02:51.42,0:02:52.02,Default,,0,0,0,,Yes?
+Dialogue: 0,0:02:52.02,0:02:54.48,Default,,0,0,0,,I feel that you are always focused on Makita-kun.
+Dialogue: 0,0:02:54.48,0:02:57.76,Default,,0,0,0,,What about the other students?
+Dialogue: 0,0:02:57.76,0:02:59.20,Default,,0,0,0,,Well...
+Dialogue: 0,0:03:07.49,0:03:10.21,Default,,0,0,0,,{\i1}Maybe I'm not fit to be a teacher?{\i0}
+Dialogue: 0,0:03:21.47,0:03:23.89,Default,,0,0,0,,Here's your onomichiyaki.
+Dialogue: 0,0:03:23.89,0:03:27.93,Default,,0,0,0,,Reika-chan's onomichiyaki always looks delicious!
+Dialogue: 0,0:03:27.93,0:03:31.54,Default,,0,0,0,,I made it with all of my heart to make up for my lack of skill.
+Dialogue: 0,0:03:31.54,0:03:34.69,Default,,0,0,0,,Iwata-san only eats the ones made by Reika-chan.
+Dialogue: 0,0:03:34.69,0:03:36.52,Default,,0,0,0,,I live just to eat this.
+Dialogue: 0,0:03:37.07,0:03:38.85,Default,,0,0,0,,Thank you very much!
+Dialogue: 0,0:03:38.85,0:03:42.00,Default,,0,0,0,,Reika-chan, aren't you supposed to be off early today?
+Dialogue: 0,0:03:42.00,0:03:43.32,Default,,0,0,0,,Oh yeah!
+Dialogue: 0,0:03:43.32,0:03:45.19,Default,,0,0,0,,You're going to draw, right?
+Dialogue: 0,0:03:45.19,0:03:47.57,Default,,0,0,0,,Yes, I'll go after I wash the dishes.
+Dialogue: 0,0:03:47.57,0:03:50.20,Default,,0,0,0,,Forget about them! Just go!
+Dialogue: 0,0:03:50.20,0:03:51.90,Default,,0,0,0,,What a nice kid.
+Dialogue: 0,0:03:51.90,0:03:54.88,Default,,0,0,0,,But her boyfriend, on the other hand...
+Dialogue: 0,0:03:56.58,0:03:58.53,Default,,0,0,0,,What's this about Seiya?
+Dialogue: 0,0:03:58.53,0:04:01.29,Default,,0,0,0,,He hasn't been singing in front of the station for a while now, right?
+Dialogue: 0,0:04:01.29,0:04:03.67,Default,,0,0,0,,He's not even trying to find a job either.
+Dialogue: 0,0:04:03.67,0:04:05.88,Default,,0,0,0,,He was at the pachinko parlor all day yesterday.
+Dialogue: 0,0:04:16.34,0:04:20.67,Default,,0,0,0,,I know I should break up with him...
+Dialogue: 0,0:05:34.92,0:05:38.96,Default,,0,0,0,,When I was little, I really believed that magic was real.
+Dialogue: 0,0:05:38.96,0:05:41.72,Default,,0,0,0,,I believed that I could fly in the sky.
+Dialogue: 0,0:05:41.72,0:05:44.78,Default,,0,0,0,,How was I able to dream so freely?
+Dialogue: 0,0:06:26.94,0:06:28.43,Default,,0,0,0,,This place...
+Dialogue: 0,0:06:28.43,0:06:32.17,Default,,0,0,0,,It's modeled after the house in Ojamajo Doremi.
+Dialogue: 0,0:06:32.17,0:06:34.34,Default,,0,0,0,,There's no doubt about it!
+Dialogue: 0,0:06:35.27,0:06:37.14,Default,,0,0,0,,I wonder what's inside?
+Dialogue: 0,0:06:37.14,0:06:40.80,Default,,0,0,0,,If only I could get a bit closer...
+Dialogue: 0,0:06:45.60,0:06:49.34,Default,,0,0,0,,E-Excuse me...
+Dialogue: 0,0:07:04.81,0:07:08.08,Default,,0,0,0,,A... A th...
+Dialogue: 0,0:07:08.08,0:07:09.87,Default,,0,0,0,,A thief!
+Dialogue: 0,0:07:09.87,0:07:12.25,Default,,0,0,0,,Ehhh? N-N-No, you're mistaken!
+Dialogue: 0,0:07:12.25,0:07:15.14,Default,,0,0,0,,I just saw that the gate was open!
+Dialogue: 0,0:07:15.14,0:07:17.90,Default,,0,0,0,,I think you're a bit more suspicious!
+Dialogue: 0,0:07:17.90,0:07:21.17,Default,,0,0,0,,No, no! I just wanted to get closer to the Maho-dou to take a look!
+Dialogue: 0,0:07:21.17,0:07:22.40,Default,,0,0,0,,I'm not suspicious at all!
+Dialogue: 0,0:07:22.40,0:07:24.70,Default,,0,0,0,,But the door handle's broken!
+Dialogue: 0,0:07:24.70,0:07:26.99,Default,,0,0,0,,I guess I'm quite suspicious!
+Dialogue: 0,0:07:26.99,0:07:30.48,Default,,0,0,0,,Eh? Did you say Maho-dou?
+Dialogue: 0,0:07:31.58,0:07:33.71,Default,,0,0,0,,Maho-dou, you say?
+Dialogue: 0,0:07:35.58,0:07:37.83,Default,,0,0,0,,N-No...
+Dialogue: 0,0:07:37.83,0:07:39.70,Default,,0,0,0,,I didn't mean to do anything bad...
+Dialogue: 0,0:07:39.70,0:07:41.27,Default,,0,0,0,,Just a coincidence.
+Dialogue: 0,0:07:41.27,0:07:43.95,Default,,0,0,0,,You girls saw Ojamajo, right?
+Dialogue: 0,0:07:47.61,0:07:49.82,Default,,0,0,0,,Welcome to the Maho-dou.
+Dialogue: 0,0:07:49.82,0:07:51.09,Default,,0,0,0,,Just kidding.
+Dialogue: 0,0:07:56.45,0:08:01.04,Default,,0,0,0,,I asked the owner if I could check the place out.
+Dialogue: 0,0:08:01.04,0:08:02.91,Default,,0,0,0,,He lent me the key and told me to go ahead.
+Dialogue: 0,0:08:09.62,0:08:11.28,Default,,0,0,0,,So pretty...
+Dialogue: 0,0:08:12.38,0:08:15.83,Default,,0,0,0,,I never thought I'd find fans of Doremi here!
+Dialogue: 0,0:08:15.83,0:08:17.14,Default,,0,0,0,,I'm so happy!
+Dialogue: 0,0:08:17.14,0:08:19.82,Default,,0,0,0,,I only saw the last season as it was airing.
+Dialogue: 0,0:08:19.82,0:08:22.80,Default,,0,0,0,,I finished watching the other seasons on DVD.
+Dialogue: 0,0:08:22.80,0:08:26.32,Default,,0,0,0,,I streamed the entire series when it re-aired!
+Dialogue: 0,0:08:26.32,0:08:29.51,Default,,0,0,0,,So I was the only one who saw it in real time?
+Dialogue: 0,0:08:29.51,0:08:32.78,Default,,0,0,0,,It's been 20 years already.
+Dialogue: 0,0:08:32.78,0:08:36.35,Default,,0,0,0,,I didn't expect all three of us to be here at the same time.
+Dialogue: 0,0:08:36.35,0:08:38.69,Default,,0,0,0,,Maybe it's fate?
+Dialogue: 0,0:08:44.64,0:08:46.64,Default,,0,0,0,,Wow!
+Dialogue: 0,0:08:46.64,0:08:48.59,Default,,0,0,0,,It feels so nice.
+Dialogue: 0,0:08:49.31,0:08:51.74,Default,,0,0,0,,Uh...
+Dialogue: 0,0:08:52.71,0:08:54.88,Default,,0,0,0,,I'm Yoshizuki Mire.
+Dialogue: 0,0:08:54.88,0:08:57.22,Default,,0,0,0,,I work as an office lady in Tokyo.
+Dialogue: 0,0:08:57.77,0:08:59.34,Default,,0,0,0,,I'm Kawatani Reika.
+Dialogue: 0,0:08:59.34,0:09:02.45,Default,,0,0,0,,I grew up in Onomichi and I'm currently freelancing there.
+Dialogue: 0,0:09:02.45,0:09:06.36,Default,,0,0,0,,Um... I'm Nagase Sora.
+Dialogue: 0,0:09:06.36,0:09:08.82,Default,,0,0,0,,I'm a 4th year at Aichi University.
+Dialogue: 0,0:09:10.44,0:09:12.05,Default,,0,0,0,,I guess this could be fate.
+Dialogue: 0,0:09:14.90,0:09:17.24,Default,,0,0,0,,How we all met right here.
+Dialogue: 0,0:09:25.86,0:09:31.05,Default,,0,0,0,,So you came all the way to Kamakura from Onomichi because you wanted to see the Maho-dou?
+Dialogue: 0,0:09:31.05,0:09:33.05,Default,,0,0,0,,Must have been tough. It's so far.
+Dialogue: 0,0:09:34.07,0:09:37.76,Default,,0,0,0,,My mother passed away two years ago and her grave is nearby.
+Dialogue: 0,0:09:37.76,0:09:39.89,Default,,0,0,0,,I stopped here since it was on the way.
+Dialogue: 0,0:09:39.89,0:09:41.80,Default,,0,0,0,,I wanted to see the Maho-dou,
+Dialogue: 0,0:09:41.80,0:09:45.84,Default,,0,0,0,,And maybe seeing something from Ojamajo would cheer me up, like Doremi-chan.
+Dialogue: 0,0:09:49.79,0:09:51.62,Default,,0,0,0,,Uh...
+Dialogue: 0,0:09:53.06,0:09:56.25,Default,,0,0,0,,I just couldn't break up with my good-for-nothing boyfriend.
+Dialogue: 0,0:09:56.93,0:10:00.59,Default,,0,0,0,,My luck with men is truly horrible.
+Dialogue: 0,0:10:01.73,0:10:03.43,Default,,0,0,0,,Me too.
+Dialogue: 0,0:10:04.45,0:10:06.71,Default,,0,0,0,,Work sucks big time.
+Dialogue: 0,0:10:06.71,0:10:08.79,Default,,0,0,0,,I wanted to cheer myself up, so I came here.
+Dialogue: 0,0:10:08.79,0:10:09.85,Default,,0,0,0,,How about you, Sora-san?
+Dialogue: 0,0:10:10.91,0:10:12.36,Default,,0,0,0,,Me too.
+Dialogue: 0,0:10:12.36,0:10:15.93,Default,,0,0,0,,I lost my confidence during my teacher training.
+Dialogue: 0,0:10:16.52,0:10:19.03,Default,,0,0,0,,Seems like we've got to drink.
+Dialogue: 0,0:10:19.03,0:10:20.56,Default,,0,0,0,,I'm still a minor though.
+Dialogue: 0,0:10:19.03,0:10:20.56,Default,,0,0,0,,{\an8}(Drinking age is 20 in Japan)
+Dialogue: 0,0:10:20.56,0:10:21.96,Default,,0,0,0,,Huh?
+Dialogue: 0,0:10:22.98,0:10:24.39,Default,,0,0,0,,Welcome!
+Dialogue: 0,0:10:28.68,0:10:31.70,Default,,0,0,0,,Thank God I'm an adult!
+Dialogue: 0,0:10:31.70,0:10:34.37,Default,,0,0,0,,You're conducting business with Africa, amazing!
+Dialogue: 0,0:10:34.37,0:10:37.99,Default,,0,0,0,,All because I came back from abroad.
+Dialogue: 0,0:10:39.01,0:10:42.96,Default,,0,0,0,,I came from the USA, you know!
+Dialogue: 0,0:10:42.96,0:10:46.78,Default,,0,0,0,,The language, the culture, everything was different!
+Dialogue: 0,0:10:46.78,0:10:49.67,Default,,0,0,0,,Those fools don't understand anything!
+Dialogue: 0,0:10:50.27,0:10:52.52,Default,,0,0,0,,You're a returnee, huh?
+Dialogue: 0,0:10:52.52,0:10:54.56,Default,,0,0,0,,That's so cool!
+Dialogue: 0,0:10:55.67,0:10:59.71,Default,,0,0,0,,No, no, it's no big deal.
+Dialogue: 0,0:10:59.71,0:11:03.70,Default,,0,0,0,,In the beginning I had to work so hard just to learn English.
+Dialogue: 0,0:11:03.70,0:11:06.00,Default,,0,0,0,,There are so many languages in Africa.
+Dialogue: 0,0:11:06.00,0:11:07.70,Default,,0,0,0,,Nothing I can do about that.
+Dialogue: 0,0:11:07.70,0:11:12.16,Default,,0,0,0,,"Oh, it'll be so easy as a returnee!" My butt!
+Dialogue: 0,0:11:12.16,0:11:14.45,Default,,0,0,0,,I had to put in so much work!
+Dialogue: 0,0:11:14.45,0:11:17.26,Default,,0,0,0,,My superiors took all the credit!
+Dialogue: 0,0:11:18.11,0:11:22.44,Default,,0,0,0,,I thought by joining the company I could do something worthwhile.
+Dialogue: 0,0:11:24.44,0:11:29.29,Default,,0,0,0,,I'm not connecting well with kids with learning disabilities.
+Dialogue: 0,0:11:29.29,0:11:32.13,Default,,0,0,0,,I got scolded by the teacher.
+Dialogue: 0,0:11:32.13,0:11:36.13,Default,,0,0,0,,It's not enough to just have the heart to help.
+Dialogue: 0,0:11:36.13,0:11:39.70,Default,,0,0,0,,I'm so frustrated at the vast difference between my ideals and reality.
+Dialogue: 0,0:11:42.25,0:11:45.65,Default,,0,0,0,,Seems like liking the Ojamajos aren't our only connection.
+Dialogue: 0,0:11:45.65,0:11:49.30,Default,,0,0,0,,We're all girls who met some sort of roadblock in our lives.
+Dialogue: 0,0:11:49.30,0:11:53.04,Default,,0,0,0,,Roadblock... Failures...
+Dialogue: 0,0:11:54.11,0:11:55.59,Default,,0,0,0,,S-Sorry!
+Dialogue: 0,0:11:55.59,0:11:59.25,Default,,0,0,0,,I guess it's because I'm from America, but I blurt out what I think!
+Dialogue: 0,0:11:59.25,0:12:01.76,Default,,0,0,0,,I don't feel any better, you know.
+Dialogue: 0,0:12:04.43,0:12:06.52,Default,,0,0,0,,You're just like Onpu-chan.
+Dialogue: 0,0:12:07.66,0:12:10.34,Default,,0,0,0,,Wouldn't she be more like Momo-chan?
+Dialogue: 0,0:12:10.34,0:12:11.53,Default,,0,0,0,,Hello!
+Dialogue: 0,0:12:11.53,0:12:14.72,Default,,0,0,0,,Who did you two like the most?
+Dialogue: 0,0:12:14.72,0:12:17.14,Default,,0,0,0,,I liked Hazuki-chan.
+Dialogue: 0,0:12:17.14,0:12:19.22,Default,,0,0,0,,Jeez, Doremi-chan.
+Dialogue: 0,0:12:19.22,0:12:21.01,Default,,0,0,0,,I loved Doremi-chan.
+Dialogue: 0,0:12:21.01,0:12:23.90,Default,,0,0,0,,Happy! Lucky! For all of you!
+Dialogue: 0,0:12:23.90,0:12:25.22,Default,,0,0,0,,How about Reika-chan?
+Dialogue: 0,0:12:26.58,0:12:27.89,Default,,0,0,0,,Look!
+Dialogue: 0,0:12:29.21,0:12:30.53,Default,,0,0,0,,That's...
+Dialogue: 0,0:12:30.53,0:12:31.80,Default,,0,0,0,,A magic sphere!
+Dialogue: 0,0:12:31.93,0:12:34.74,Default,,0,0,0,,Blue means...
+Dialogue: 0,0:12:34.74,0:12:36.10,Default,,0,0,0,,Yep!
+Dialogue: 0,0:12:36.10,0:12:37.16,Default,,0,0,0,,Ai-chan!
+Dialogue: 0,0:12:37.16,0:12:38.39,Default,,0,0,0,,That's right!
+Dialogue: 0,0:12:38.39,0:12:42.13,Default,,0,0,0,,Her parents were divorced, too.
+Dialogue: 0,0:12:42.13,0:12:44.47,Default,,0,0,0,,That's why I rooted for her.
+Dialogue: 0,0:12:44.47,0:12:45.79,Default,,0,0,0,,Sora-san?
+Dialogue: 0,0:12:45.79,0:12:47.32,Default,,0,0,0,,Look!
+Dialogue: 0,0:12:47.32,0:12:50.25,Default,,0,0,0,,You have one, too?
+Dialogue: 0,0:12:50.25,0:12:52.42,Default,,0,0,0,,I guess we all like to carry one.
+Dialogue: 0,0:12:52.42,0:12:53.65,Default,,0,0,0,,Yep, yep.
+Dialogue: 0,0:12:53.65,0:12:55.14,Default,,0,0,0,,Look!
+Dialogue: 0,0:12:58.07,0:13:00.15,Default,,0,0,0,,No way!
+Dialogue: 0,0:13:00.75,0:13:02.74,Default,,0,0,0,,I have one, too.
+Dialogue: 0,0:13:03.38,0:13:06.23,Default,,0,0,0,,This is too amazing.
+Dialogue: 0,0:13:06.23,0:13:08.06,Default,,0,0,0,,It must be fate!
+Dialogue: 0,0:13:08.06,0:13:09.42,Default,,0,0,0,,Right?
+Dialogue: 0,0:13:09.42,0:13:12.35,Default,,0,0,0,,Then...
+Dialogue: 0,0:13:12.35,0:13:15.62,Default,,0,0,0,,Do you all want to meet up again sometime?
+Dialogue: 0,0:13:15.62,0:13:16.94,Default,,0,0,0,,Of course!
+Dialogue: 0,0:13:17.24,0:13:19.32,Default,,0,0,0,,We've got to share contact info!
+Dialogue: 0,0:13:26.42,0:13:28.71,Default,,0,0,0,,Thank you so much!
+Dialogue: 0,0:13:36.40,0:13:39.72,Default,,0,0,0,,I knew they were taking me off my current position,
+Dialogue: 0,0:13:39.72,0:13:43.12,Default,,0,0,0,,but I didn't expect them to transfer me.
+Dialogue: 0,0:13:43.12,0:13:45.20,Default,,0,0,0,,I'll go talk to the boss!
+Dialogue: 0,0:13:45.20,0:13:46.73,Default,,0,0,0,,No need.
+Dialogue: 0,0:13:46.73,0:13:50.17,Default,,0,0,0,,You received that e-mail from Ezekiel-san, right?
+Dialogue: 0,0:13:50.17,0:13:52.89,Default,,0,0,0,,Mihao is lowballing them!
+Dialogue: 0,0:13:52.89,0:13:54.08,Default,,0,0,0,,Yes, I did.
+Dialogue: 0,0:13:54.08,0:13:57.82,Default,,0,0,0,,He doesn't understand anything about fair trade.
+Dialogue: 0,0:13:57.82,0:13:58.46,Default,,0,0,0,,Then!
+Dialogue: 0,0:14:01.90,0:14:04.11,Default,,0,0,0,,You're still here.
+Dialogue: 0,0:14:06.28,0:14:08.41,Default,,0,0,0,,So don't lose to him.
+Dialogue: 0,0:14:11.72,0:14:14.61,Default,,0,0,0,,Mire-san! You aren't quitting, right?
+Dialogue: 0,0:14:16.65,0:14:18.73,Default,,0,0,0,,No.
+Dialogue: 0,0:14:18.73,0:14:20.05,Default,,0,0,0,,Not yet.
+Dialogue: 0,0:14:23.62,0:14:26.81,Default,,0,0,0,,You're still thinking about teacher training?
+Dialogue: 0,0:14:26.81,0:14:30.29,Default,,0,0,0,,You'll have a tough time when you become a teacher for real.
+Dialogue: 0,0:14:32.93,0:14:36.58,Default,,0,0,0,,Hey, wanna go on a group date to liven things up?
+Dialogue: 0,0:14:37.77,0:14:40.88,Default,,0,0,0,,I'm not in the mood.
+Dialogue: 0,0:14:40.88,0:14:42.32,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:14:42.32,0:14:43.13,Default,,0,0,0,,Nagase-san.
+Dialogue: 0,0:14:44.28,0:14:46.23,Default,,0,0,0,,There's a letter for you.
+Dialogue: 0,0:14:47.42,0:14:49.38,Default,,0,0,0,,Oh? What's that?
+Dialogue: 0,0:15:03.44,0:15:04.63,Default,,0,0,0,,Seiya?
+Dialogue: 0,0:15:05.02,0:15:06.50,Default,,0,0,0,,Oh no.
+Dialogue: 0,0:15:07.44,0:15:08.63,Default,,0,0,0,,What are you doing!?
+Dialogue: 0,0:15:08.63,0:15:10.46,Default,,0,0,0,,Here we go.
+Dialogue: 0,0:15:10.46,0:15:11.22,Default,,0,0,0,,Hey!
+Dialogue: 0,0:15:12.84,0:15:14.15,Default,,0,0,0,,Why you!
+Dialogue: 0,0:15:14.15,0:15:15.51,Default,,0,0,0,,Jeez!
+Dialogue: 0,0:15:20.49,0:15:22.02,Default,,0,0,0,,You meanie.
+Dialogue: 0,0:15:22.02,0:15:25.76,Default,,0,0,0,,Hey, Reika-chan!
+Dialogue: 0,0:15:25.76,0:15:29.79,Default,,0,0,0,,I can't survive without your help.
+Dialogue: 0,0:15:29.79,0:15:33.53,Default,,0,0,0,,You said you'll support my dream, right?
+Dialogue: 0,0:15:33.53,0:15:35.79,Default,,0,0,0,,I'll go out and sing again.
+Dialogue: 0,0:15:35.79,0:15:38.00,Default,,0,0,0,,So please?
+Dialogue: 0,0:15:38.00,0:15:41.01,Default,,0,0,0,,I won't go unless you give me some.
+Dialogue: 0,0:15:43.61,0:15:45.14,Default,,0,0,0,,Here.
+Dialogue: 0,0:15:45.60,0:15:47.22,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:15:47.22,0:15:50.28,Default,,0,0,0,,I'll find a better part time job for you.
+Dialogue: 0,0:15:50.28,0:15:51.13,Default,,0,0,0,,No need!
+Dialogue: 0,0:15:52.28,0:15:54.87,Default,,0,0,0,,I'll be back later!
+Dialogue: 0,0:15:57.50,0:16:00.22,Default,,0,0,0,,Jeez!
+Dialogue: 0,0:16:00.22,0:16:03.16,Default,,0,0,0,,I'm such an idiot.
+Dialogue: 0,0:16:05.92,0:16:07.36,Default,,0,0,0,,{\an8}Dear Mr. Ezekiel.
+Dialogue: 0,0:16:07.36,0:16:09.53,Default,,0,0,0,,{\an8}I appreciate your concern.
+Dialogue: 0,0:16:09.53,0:16:13.82,Default,,0,0,0,,{\an8}Mr. Yabe will take over my job as my successor.
+Dialogue: 0,0:16:13.82,0:16:16.25,Default,,0,0,0,,And send.
+Dialogue: 0,0:16:16.25,0:16:21.86,Default,,0,0,0,,He says he's going to start his own business after his stint at General Affairs and Finance.
+Dialogue: 0,0:16:21.86,0:16:25.26,Default,,0,0,0,,Those who can't get a clue can't get good results.
+Dialogue: 0,0:16:25.26,0:16:27.93,Default,,0,0,0,,Hey, she can hear you.
+Dialogue: 0,0:16:27.93,0:16:30.78,Default,,0,0,0,,She doesn't understand Japanese anyway. We're fine.
+Dialogue: 0,0:16:30.78,0:16:34.52,Default,,0,0,0,,Jeez!
+Dialogue: 0,0:16:38.26,0:16:41.15,Default,,0,0,0,,The high speed train to Takao is arriving at platform six.
+Dialogue: 0,0:16:41.15,0:16:44.13,Default,,0,0,0,,Please stand behind the yellow line.
+Dialogue: 0,0:16:55.22,0:16:56.54,Default,,0,0,0,,Sora-san?
+Dialogue: 0,0:17:04.48,0:17:06.82,Default,,0,0,0,,Sora-san, thank you for your photo!
+Dialogue: 0,0:17:06.82,0:17:09.37,Default,,0,0,0,,I'll send some from my digital camera later.
+Dialogue: 0,0:17:10.35,0:17:11.88,Default,,0,0,0,,But first...
+Dialogue: 0,0:17:24.67,0:17:27.43,Default,,0,0,0,,He's not out singing at all.
+Dialogue: 0,0:17:57.05,0:18:01.43,Default,,0,0,0,,Do you want to check out Doremi-chan's Grandpa's house in Gifu during Golden Week?
+Dialogue: 0,0:18:02.11,0:18:03.47,Default,,0,0,0,,Sora-san.
+Dialogue: 0,0:18:04.07,0:18:05.68,Default,,0,0,0,,I'm broke...
+Dialogue: 0,0:18:06.15,0:18:08.70,Default,,0,0,0,,Let me teach you a way to easily earn money!
+Dialogue: 0,0:18:09.21,0:18:10.44,Default,,0,0,0,,Please?
+Dialogue: 0,0:18:12.48,0:18:13.93,Default,,0,0,0,,Got it!
+Dialogue: 0,0:18:13.93,0:18:14.90,Default,,0,0,0,,I'll go!
+Dialogue: 0,0:18:21.62,0:18:24.25,Default,,0,0,0,,The doors are closing. Please watch your step.
+Dialogue: 0,0:18:24.25,0:18:25.91,Default,,0,0,0,,All good.
+Dialogue: 0,0:18:30.08,0:18:31.39,Default,,0,0,0,,It's huge!
+Dialogue: 0,0:18:36.49,0:18:38.02,Default,,0,0,0,,How about this!
+Dialogue: 0,0:18:38.70,0:18:39.98,Default,,0,0,0,,Sorry for the wait!
+Dialogue: 0,0:18:40.40,0:18:41.64,Default,,0,0,0,,Mire-san!
+Dialogue: 0,0:18:42.15,0:18:45.38,Default,,0,0,0,,How did you book a motel at Shirakawa-go?
+Dialogue: 0,0:18:45.38,0:18:48.14,Default,,0,0,0,,I guess it's one of the perks of working at my company.
+Dialogue: 0,0:18:48.14,0:18:50.99,Default,,0,0,0,,The power of the famous Hishitomo Corporation!
+Dialogue: 0,0:18:50.99,0:18:54.98,Default,,0,0,0,,It may be famous, but there are a lot of garbage people, too.
+Dialogue: 0,0:18:54.98,0:18:56.72,Default,,0,0,0,,Really?
+Dialogue: 0,0:18:56.72,0:19:00.29,Default,,0,0,0,,This may be the last perk they give me, though.
+Dialogue: 0,0:19:01.14,0:19:02.33,Default,,0,0,0,,No way!
+Dialogue: 0,0:19:02.33,0:19:04.25,Default,,0,0,0,,You're quitting!?
+Dialogue: 0,0:19:04.93,0:19:06.75,Default,,0,0,0,,Big Four graduate, age 27.
+Dialogue: 0,0:19:06.75,0:19:10.11,Default,,0,0,0,,A yearly salary at Hishitomo of 7,500,000 yen.\N(About $69,000 / €57.500){2021-04-13}
+Dialogue: 0,0:19:10.11,0:19:12.45,Default,,0,0,0,,A returnee! A career woman!
+Dialogue: 0,0:19:12.45,0:19:15.68,Default,,0,0,0,,I would definitely work until retirement!
+Dialogue: 0,0:19:15.68,0:19:19.93,Default,,0,0,0,,But you're willing to throw all that away for your own way of life!
+Dialogue: 0,0:19:20.91,0:19:22.48,Default,,0,0,0,,Amazing!
+Dialogue: 0,0:19:23.71,0:19:26.98,Default,,0,0,0,,No, I haven't decided to quit yet.
+Dialogue: 0,0:19:35.19,0:19:38.08,Default,,0,0,0,,I fell when I tried to ride a broom!
+Dialogue: 0,0:19:38.08,0:19:39.65,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:19:39.65,0:19:43.77,Default,,0,0,0,,I always thought I could fly with magic when I was little.
+Dialogue: 0,0:19:43.77,0:19:47.55,Default,,0,0,0,,I thought I could make friends with magic.
+Dialogue: 0,0:19:48.45,0:19:50.78,Default,,0,0,0,,Make friends with magic?
+Dialogue: 0,0:19:50.78,0:19:54.27,Default,,0,0,0,,When I first arrived in America, I couldn't understand a thing.
+Dialogue: 0,0:19:54.27,0:19:57.24,Default,,0,0,0,,I stayed at home the entire time watching Doremi on DVD.
+Dialogue: 0,0:19:57.24,0:19:58.14,Default,,0,0,0,,No way.
+Dialogue: 0,0:19:58.14,0:20:00.52,Default,,0,0,0,,You seemed like the kind who can make friends easily.
+Dialogue: 0,0:20:01.24,0:20:04.47,Default,,0,0,0,,Well, after I got better at English,
+Dialogue: 0,0:20:04.47,0:20:08.17,Default,,0,0,0,,I gathered all the kids in the neighborhood and showed them Doremi.
+Dialogue: 0,0:20:08.17,0:20:10.93,Default,,0,0,0,,So you were the leader even when you were little.
+Dialogue: 0,0:20:10.93,0:20:11.74,Default,,0,0,0,,Yep, yep.
+Dialogue: 0,0:20:11.74,0:20:14.92,Default,,0,0,0,,They told me to mind my own business when I got back to Japan, though.
+Dialogue: 0,0:20:16.07,0:20:19.22,Default,,0,0,0,,H-H-H-H-How about you, Sora-san?
+Dialogue: 0,0:20:20.83,0:20:24.23,Default,,0,0,0,,I was different from Mire-san.
+Dialogue: 0,0:20:24.23,0:20:26.70,Default,,0,0,0,,I was more of a follower.
+Dialogue: 0,0:20:26.70,0:20:32.35,Default,,0,0,0,,I followed what my parents wanted me to do.
+Dialogue: 0,0:20:32.35,0:20:35.11,Default,,0,0,0,,You didn't want to become a teacher?
+Dialogue: 0,0:20:35.11,0:20:38.85,Default,,0,0,0,,I didn't choose this career path myself.
+Dialogue: 0,0:20:38.85,0:20:40.42,Default,,0,0,0,,So I'm kinda lost.
+Dialogue: 0,0:20:44.08,0:20:47.35,Default,,0,0,0,,I'm so tired.
+Dialogue: 0,0:20:47.35,0:20:49.05,Default,,0,0,0,,If you're tired just from the ride,
+Dialogue: 0,0:20:49.05,0:20:51.26,Default,,0,0,0,,you won't last through the long weekend!
+Dialogue: 0,0:20:51.56,0:20:53.68,Default,,0,0,0,,You're only in your teens.
+Dialogue: 0,0:20:53.68,0:20:57.21,Default,,0,0,0,,Nope! I turned 20 two days ago!
+Dialogue: 0,0:20:57.21,0:21:01.25,Default,,0,0,0,,Really? Then we can drink all we want!
+Dialogue: 0,0:21:01.25,0:21:03.08,Default,,0,0,0,,That's what you're concerned about?
+Dialogue: 0,0:21:03.08,0:21:07.41,Default,,0,0,0,,Sora-san made me a a cake to celebrate...
+Dialogue: 0,0:21:07.41,0:21:09.71,Default,,0,0,0,,Then what about a birthday lunch?
+Dialogue: 0,0:21:09.71,0:21:10.98,Default,,0,0,0,,Yes!
+Dialogue: 0,0:21:10.98,0:21:12.68,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:21:12.68,0:21:14.72,Default,,0,0,0,,Takayama is all about...
+Dialogue: 0,0:21:14.72,0:21:16.04,Default,,0,0,0,,Hida beef!
+Dialogue: 0,0:21:16.04,0:21:17.78,Default,,0,0,0,,Steak!
+Dialogue: 0,0:21:17.78,0:21:19.65,Default,,0,0,0,,Yakiniku lunch!
+Dialogue: 0,0:21:19.65,0:21:22.16,Default,,0,0,0,,And... beef bowl?
+Dialogue: 0,0:21:22.16,0:21:29.81,Default,,0,0,0,,Ah... I love Hida beef!
+Dialogue: 0,0:21:29.81,0:21:31.47,Default,,0,0,0,,Here you go.
+Dialogue: 0,0:21:31.47,0:21:33.63,Default,,0,0,0,,Your BBQ pork fried rice.
+Dialogue: 0,0:21:34.27,0:21:37.42,Default,,0,0,0,,Takayama is all about Takayama ramen.
+Dialogue: 0,0:21:38.73,0:21:40.26,Default,,0,0,0,,I wanna drink beer.
+Dialogue: 0,0:21:40.94,0:21:42.69,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:21:43.83,0:21:45.02,Default,,0,0,0,,How about my Hida beef!?
+Dialogue: 0,0:21:45.02,0:21:47.11,Default,,0,0,0,,Thank you so much!
+Dialogue: 0,0:21:47.11,0:21:49.06,Default,,0,0,0,,It's almost time for us to check in.
+Dialogue: 0,0:21:49.06,0:21:50.17,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:21:50.17,0:21:53.70,Default,,0,0,0,,Then did you girls trick me!?
+Dialogue: 0,0:21:58.54,0:22:00.75,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:22:05.30,0:22:08.36,Default,,0,0,0,,It's Shirakawa-go!
+Dialogue: 0,0:22:23.66,0:22:25.74,Default,,0,0,0,,Sora-san!
+Dialogue: 0,0:22:40.32,0:22:43.00,Default,,0,0,0,,Hey, you better delete that photo!
+Dialogue: 0,0:22:43.00,0:22:45.80,Default,,0,0,0,,Hey! Come on!
+Dialogue: 0,0:23:06.75,0:23:08.92,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:23:12.19,0:23:14.87,Default,,0,0,0,,We should go to the hot springs.
+Dialogue: 0,0:23:14.87,0:23:16.78,Default,,0,0,0,,Okay.
+Dialogue: 0,0:23:26.69,0:23:28.60,Default,,0,0,0,,That's a beautiful wallpaper.
+Dialogue: 0,0:23:29.87,0:23:35.14,Default,,0,0,0,,That student from my teacher training days sent it to me.
+Dialogue: 0,0:23:35.14,0:23:37.27,Default,,0,0,0,,The one you were worried about?
+Dialogue: 0,0:23:37.27,0:23:39.39,Default,,0,0,0,,Is he doing well?
+Dialogue: 0,0:23:40.41,0:23:43.77,Default,,0,0,0,,I was worried, so I went to see him.
+Dialogue: 0,0:24:09.36,0:24:10.89,Default,,0,0,0,,Sora-sensei!
+Dialogue: 0,0:24:20.58,0:24:24.87,Default,,0,0,0,,He started going to a special boarding school.
+Dialogue: 0,0:24:24.87,0:24:28.99,Default,,0,0,0,,He seemed like he was getting along well with the other kids.
+Dialogue: 0,0:24:29.93,0:24:35.37,Default,,0,0,0,,So one can thrive in a suitable environment, I guess?
+Dialogue: 0,0:24:35.37,0:24:37.62,Default,,0,0,0,,But I...
+Dialogue: 0,0:24:37.62,0:24:40.93,Default,,0,0,0,,When I failed during my training,
+Dialogue: 0,0:24:40.93,0:24:44.55,Default,,0,0,0,,I had no idea how to handle the students.
+Dialogue: 0,0:24:50.50,0:24:55.04,Default,,0,0,0,,Then where's my suitable environment, huh?
+Dialogue: 0,0:24:55.04,0:24:56.57,Default,,0,0,0,,What are you saying?
+Dialogue: 0,0:24:56.57,0:24:59.46,Default,,0,0,0,,My parents divorced and growing up was tough.
+Dialogue: 0,0:24:59.46,0:25:02.69,Default,,0,0,0,,My mom worked her hardest but I was always rebellious.
+Dialogue: 0,0:25:02.69,0:25:05.75,Default,,0,0,0,,She got sick and left me all alone.
+Dialogue: 0,0:25:05.75,0:25:08.94,Default,,0,0,0,,I met my boyfriend and I thought I would finally be happy.
+Dialogue: 0,0:25:08.94,0:25:11.96,Default,,0,0,0,,But it turned out he's just a money moocher...
+Dialogue: 0,0:25:11.96,0:25:13.32,Default,,0,0,0,,So heavy.
+Dialogue: 0,0:25:13.32,0:25:14.68,Default,,0,0,0,,Mire-san!
+Dialogue: 0,0:25:14.68,0:25:17.61,Default,,0,0,0,,You haven't broken up with him?
+Dialogue: 0,0:25:19.40,0:25:22.12,Default,,0,0,0,,He's actually quite handsome.
+Dialogue: 0,0:25:22.12,0:25:22.84,Default,,0,0,0,,Eh?
+Dialogue: 0,0:25:22.84,0:25:24.75,Default,,0,0,0,,Not my type though.
+Dialogue: 0,0:25:24.75,0:25:28.62,Default,,0,0,0,,He said he wants to become a pro musician, but he's been jobless.
+Dialogue: 0,0:25:28.62,0:25:33.12,Default,,0,0,0,,He just goes to my room and takes my money.
+Dialogue: 0,0:25:34.44,0:25:37.29,Default,,0,0,0,,A truly useless guy, huh?
+Dialogue: 0,0:25:37.29,0:25:43.37,Default,,0,0,0,,I only attract such useless guys!
+Dialogue: 0,0:25:46.34,0:25:51.19,Default,,0,0,0,,Maybe I'm the world's unluckiest pretty girl!
+Dialogue: 0,0:25:51.95,0:25:54.80,Default,,0,0,0,,No, this isn't time to joke around.
+Dialogue: 0,0:25:54.80,0:25:57.86,Default,,0,0,0,,You gave him your key? Isn't that bad?
+Dialogue: 0,0:25:57.86,0:26:00.15,Default,,0,0,0,,I stashed away all of the expensive stuff!
+Dialogue: 0,0:26:00.15,0:26:02.28,Default,,0,0,0,,If I had such a boyfriend,
+Dialogue: 0,0:26:02.28,0:26:05.13,Default,,0,0,0,,I would beat him up and kick him out.
+Dialogue: 0,0:26:06.27,0:26:08.78,Default,,0,0,0,,If only I could do that.
+Dialogue: 0,0:26:08.78,0:26:12.73,Default,,0,0,0,,His smile is my weakness.
+Dialogue: 0,0:26:14.48,0:26:17.11,Default,,0,0,0,,He looks a bit like my father.
+Dialogue: 0,0:26:18.90,0:26:20.68,Default,,0,0,0,,Was your father useless, too?
+Dialogue: 0,0:26:21.53,0:26:22.47,Default,,0,0,0,,No.
+Dialogue: 0,0:26:22.47,0:26:23.36,Default,,0,0,0,,Mire-san!
+Dialogue: 0,0:26:24.59,0:26:27.23,Default,,0,0,0,,He smiles like him, that's all.
+Dialogue: 0,0:26:27.74,0:26:30.46,Default,,0,0,0,,I loved my father.
+Dialogue: 0,0:26:31.82,0:26:38.57,Default,,0,0,0,,I just didn't understand why we had to separate when I was little.
+Dialogue: 0,0:26:44.44,0:26:46.86,Default,,0,0,0,,Where is your father now?
+Dialogue: 0,0:26:50.01,0:26:53.75,Default,,0,0,0,,I don't know where he is anymore.
+Dialogue: 0,0:26:54.17,0:26:56.13,Default,,0,0,0,,But if he's still in Onomichi,
+Dialogue: 0,0:26:56.13,0:26:59.27,Default,,0,0,0,,I'm sure we will meet someday, I think.
+Dialogue: 0,0:27:00.72,0:27:03.52,Default,,0,0,0,,I'm such a sentimental person.
+Dialogue: 0,0:27:05.99,0:27:08.03,Default,,0,0,0,,It's been a long day.
+Dialogue: 0,0:27:08.03,0:27:10.66,Default,,0,0,0,,I need to get ready for bed.
+Dialogue: 0,0:27:28.77,0:27:31.70,Default,,0,0,0,,Today we'll be eating Hida beef!
+Dialogue: 0,0:27:31.70,0:27:34.16,Default,,0,0,0,,Didn't you just eat breakfast?
+Dialogue: 0,0:27:34.16,0:27:36.37,Default,,0,0,0,,I'm still young, unlike you two.
+Dialogue: 0,0:27:36.37,0:27:39.43,Default,,0,0,0,,I'll be hungry after all that sightseeing!
+Dialogue: 0,0:27:41.01,0:27:44.45,Default,,0,0,0,,Where are we going first?
+Dialogue: 0,0:27:51.97,0:27:56.73,Default,,0,0,0,,The Takayama Festival occurs on 4/14 and 4/15,
+Dialogue: 0,0:27:56.73,0:27:59.03,Default,,0,0,0,,celebrating the God of Mount Hie at Hie Shrine.
+Dialogue: 0,0:27:59.03,0:28:04.00,Default,,0,0,0,,Along with the Hachimangu Festival at Hachimangu Shrine on 10/9 and 10/10.
+Dialogue: 0,0:28:04.00,0:28:08.84,Default,,0,0,0,,Those two festivals make up the Takayama Festival.
+Dialogue: 0,0:28:12.71,0:28:16.28,Default,,0,0,0,,H-Hida beef sushi!
+Dialogue: 0,0:28:21.64,0:28:24.44,Default,,0,0,0,,Delicious!
+Dialogue: 0,0:28:56.06,0:28:58.10,Default,,0,0,0,,You're praying too long, Mire-san.
+Dialogue: 0,0:29:02.69,0:29:06.26,Default,,0,0,0,,The gods must be busy, hearing all of our wishes.
+Dialogue: 0,0:29:06.26,0:29:09.62,Default,,0,0,0,,You looked so serious, Reika-chan.
+Dialogue: 0,0:29:09.62,0:29:13.02,Default,,0,0,0,,I have lots of wishes, that's why.
+Dialogue: 0,0:29:13.02,0:29:16.90,Default,,0,0,0,,Hey, do you want to try and believe in magic once again?
+Dialogue: 0,0:29:16.90,0:29:19.68,Default,,0,0,0,,Eh? What's this all of a sudden?
+Dialogue: 0,0:29:19.68,0:29:21.60,Default,,0,0,0,,You want to meet your father, right?
+Dialogue: 0,0:29:21.60,0:29:24.37,Default,,0,0,0,,Then, we can use our magic spheres...
+Dialogue: 0,0:29:25.34,0:29:28.36,Default,,0,0,0,,I don't think it'll work out that easily,
+Dialogue: 0,0:29:28.36,0:29:31.25,Default,,0,0,0,,but we can at least give it a shot...
+Dialogue: 0,0:29:31.25,0:29:32.40,Default,,0,0,0,,M-Mire-san!
+Dialogue: 0,0:29:32.40,0:29:33.08,Default,,0,0,0,,I'll do it!
+Dialogue: 0,0:29:42.30,0:29:44.64,Default,,0,0,0,,Pameruku Laruku
+Dialogue: 0,0:29:44.64,0:29:46.81,Default,,0,0,0,,Larilori Poppun.
+Dialogue: 0,0:29:48.04,0:29:52.93,Default,,0,0,0,,I want to meet my father again!
+Dialogue: 0,0:29:58.58,0:29:59.81,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:30:01.81,0:30:03.55,Default,,0,0,0,,Are you okay, Reika-chan?
+Dialogue: 0,0:30:03.55,0:30:05.46,Default,,0,0,0,,That was dangerous.
+Dialogue: 0,0:30:05.46,0:30:07.25,Default,,0,0,0,,Where's the magic sphere?
+Dialogue: 0,0:30:11.58,0:30:13.67,Default,,0,0,0,,My magic sphere!
+Dialogue: 0,0:30:16.43,0:30:18.17,Default,,0,0,0,,Wait!
+Dialogue: 0,0:30:33.98,0:30:35.68,Default,,0,0,0,,Jeez!
+Dialogue: 0,0:30:40.10,0:30:42.10,Default,,0,0,0,,Wait!
+Dialogue: 0,0:30:42.10,0:30:43.76,Default,,0,0,0,,Wait!
+Dialogue: 0,0:30:50.39,0:30:52.47,Default,,0,0,0,,We'll be late for club again.
+Dialogue: 0,0:30:52.47,0:30:55.27,Default,,0,0,0,,Sorry! Come on, let's go!
+Dialogue: 0,0:30:55.27,0:30:57.19,Default,,0,0,0,,Hey! Big Sis!
+Dialogue: 0,0:31:24.05,0:31:26.30,Default,,0,0,0,,Nice shot.
+Dialogue: 0,0:31:26.64,0:31:28.76,Default,,0,0,0,,We'll be late!
+Dialogue: 0,0:31:34.63,0:31:35.99,Default,,0,0,0,,U-Um...
+Dialogue: 0,0:31:39.39,0:31:43.64,Default,,0,0,0,,My magic sphere fell into your bag...
+Dialogue: 0,0:31:46.19,0:31:49.50,Default,,0,0,0,,This?
+Dialogue: 0,0:31:53.33,0:31:54.60,Default,,0,0,0,,Thank you!
+Dialogue: 0,0:32:05.06,0:32:06.16,Default,,0,0,0,,Tamaki-san?
+Dialogue: 0,0:32:06.16,0:32:09.05,Default,,0,0,0,,You're the family of Tamaki Tetsuji, right?
+Dialogue: 0,0:32:09.05,0:32:10.88,Default,,0,0,0,,Yes, that's right.
+Dialogue: 0,0:32:10.88,0:32:18.53,Default,,0,0,0,,Dr. Nakahara would like to speak with you in a bit about your husband's surgery.
+Dialogue: 0,0:32:18.53,0:32:21.34,Default,,0,0,0,,Okay. I'll go see him in a bit.
+Dialogue: 0,0:32:22.61,0:32:24.74,Default,,0,0,0,,Reika-chan?
+Dialogue: 0,0:32:41.82,0:32:43.61,Default,,0,0,0,,Reika-chan?
+Dialogue: 0,0:32:52.45,0:32:53.81,Default,,0,0,0,,What's the matter?
+Dialogue: 0,0:32:56.27,0:32:58.61,Default,,0,0,0,,Tamaki Tetsuji...
+Dialogue: 0,0:33:00.69,0:33:03.71,Default,,0,0,0,,That's my father's name.
+Dialogue: 0,0:33:04.98,0:33:08.04,Default,,0,0,0,,Eh!?
+Dialogue: 0,0:33:12.76,0:33:15.52,Default,,0,0,0,,Dad's always talking about that.
+Dialogue: 0,0:33:15.52,0:33:18.54,Default,,0,0,0,,I'll show you next time, Dad!
+Dialogue: 0,0:33:18.54,0:33:20.92,Default,,0,0,0,,Really? I'm looking forward to it.
+Dialogue: 0,0:33:20.92,0:33:23.47,Default,,0,0,0,,We'll see who is better!
+Dialogue: 0,0:33:40.60,0:33:42.34,Default,,0,0,0,,No!
+Dialogue: 0,0:34:28.54,0:34:29.77,Default,,0,0,0,,Oh?
+Dialogue: 0,0:34:29.77,0:34:30.96,Default,,0,0,0,,You're...
+Dialogue: 0,0:34:31.85,0:34:33.93,Default,,0,0,0,,What's the matter?
+Dialogue: 0,0:34:48.17,0:34:50.76,Default,,0,0,0,,My name is Reika.
+Dialogue: 0,0:34:53.02,0:34:55.27,Default,,0,0,0,,Kawatani Reika.
+Dialogue: 0,0:35:06.62,0:35:08.87,Default,,0,0,0,,Papa! Is that your friend?
+Dialogue: 0,0:35:14.27,0:35:15.63,Default,,0,0,0,,No.
+Dialogue: 0,0:35:15.63,0:35:16.72,Default,,0,0,0,,Perhaps you're mistaken...
+Dialogue: 0,0:35:18.90,0:35:21.75,Default,,0,0,0,,Young lady?
+Dialogue: 0,0:35:31.86,0:35:38.45,Default,,0,0,0,,Perhaps I am mistaken.
+Dialogue: 0,0:35:38.70,0:35:40.06,Default,,0,0,0,,Sorry!
+Dialogue: 0,0:35:41.98,0:35:43.55,Default,,0,0,0,,Reika-chan!
+Dialogue: 0,0:35:59.23,0:36:01.02,Default,,0,0,0,,Was that your father?
+Dialogue: 0,0:36:01.91,0:36:04.16,Default,,0,0,0,,It's all your fault, Mire-san.
+Dialogue: 0,0:36:05.27,0:36:08.92,Default,,0,0,0,,All this about believing in magic once again!
+Dialogue: 0,0:36:09.69,0:36:15.34,Default,,0,0,0,,I already knew that magic wouldn't bring Father's heart back!
+Dialogue: 0,0:36:16.27,0:36:19.72,Default,,0,0,0,,You two already got what you wanted.
+Dialogue: 0,0:36:19.72,0:36:24.01,Default,,0,0,0,,That's why I stupidly believed in magic!
+Dialogue: 0,0:36:24.01,0:36:24.90,Default,,0,0,0,,Huh?
+Dialogue: 0,0:36:24.90,0:36:27.20,Default,,0,0,0,,But I was wrong.
+Dialogue: 0,0:36:28.00,0:36:30.94,Default,,0,0,0,,No matter how hard I worked, I get nothing!
+Dialogue: 0,0:36:33.61,0:36:35.61,Default,,0,0,0,,You're telling me this now,
+Dialogue: 0,0:36:35.61,0:36:38.93,Default,,0,0,0,,but why didn't you be more firm and tell him you are his daughter!?
+Dialogue: 0,0:36:38.93,0:36:41.18,Default,,0,0,0,,You backed off yourself!
+Dialogue: 0,0:36:51.68,0:36:54.10,Default,,0,0,0,,I shouldn't have come.
+Dialogue: 0,0:36:56.56,0:36:59.28,Default,,0,0,0,,I thought we could be friends!
+Dialogue: 0,0:36:59.28,0:37:01.11,Default,,0,0,0,,I guess I was wrong!
+Dialogue: 0,0:37:04.38,0:37:06.34,Default,,0,0,0,,Wait, Reika-chan!
+Dialogue: 0,0:37:06.34,0:37:07.95,Default,,0,0,0,,Mire-san.
+Dialogue: 0,0:37:28.65,0:37:33.67,Default,,0,0,0,,The number you are calling cannot be reached right now...
+Dialogue: 0,0:37:34.09,0:37:36.00,Default,,0,0,0,,She's not picking up.
+Dialogue: 0,0:37:36.98,0:37:39.53,Default,,0,0,0,,Seems like our fun trip got all messed up.
+Dialogue: 0,0:37:40.21,0:37:42.55,Default,,0,0,0,,It's your fault, Mire-san.
+Dialogue: 0,0:37:42.55,0:37:44.29,Default,,0,0,0,,My fault?
+Dialogue: 0,0:37:44.93,0:37:49.31,Default,,0,0,0,,Because of that imaginary magic I cast on Reika-chan?
+Dialogue: 0,0:37:49.31,0:37:50.50,Default,,0,0,0,,No!
+Dialogue: 0,0:37:51.39,0:37:56.45,Default,,0,0,0,,You always blurt out what you think.
+Dialogue: 0,0:37:58.27,0:37:59.51,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:38:21.82,0:38:22.88,Default,,0,0,0,,Hey.
+Dialogue: 0,0:38:24.45,0:38:29.68,Default,,0,0,0,,When Doremi-chan fought with her friends, how did they make up?
+Dialogue: 0,0:38:31.98,0:38:33.85,Default,,0,0,0,,Want to come over to my place?
+Dialogue: 0,0:38:33.85,0:38:35.72,Default,,0,0,0,,I have all of the Blu-rays.
+Dialogue: 0,0:38:38.82,0:38:40.52,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:38:44.39,0:38:46.68,Default,,0,0,0,,You idiot!
+Dialogue: 0,0:38:46.68,0:38:50.72,Default,,0,0,0,,I don't care what you were fighting about, but what you said was too much!
+Dialogue: 0,0:38:50.72,0:38:53.99,Default,,0,0,0,,Yeah! You scolded her on the thing she was most worried about.
+Dialogue: 0,0:38:53.99,0:38:56.07,Default,,0,0,0,,It was definitely your fault.
+Dialogue: 0,0:38:56.07,0:38:57.94,Default,,0,0,0,,It was an accident...
+Dialogue: 0,0:38:57.94,0:39:00.62,Default,,0,0,0,,I'm with Majo Rika and Lala here.
+Dialogue: 0,0:39:03.21,0:39:07.42,Default,,0,0,0,,No matter how close ya are, some things just can't be said.
+Dialogue: 0,0:39:07.42,0:39:09.02,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:39:09.02,0:39:13.07,Default,,0,0,0,,Ya should go apologize before everything falls apart.
+Dialogue: 0,0:39:13.07,0:39:17.03,Default,,0,0,0,,Okay! I'll go apologize to Hazuki-chan right now!
+Dialogue: 0,0:39:27.10,0:39:28.54,Default,,0,0,0,,Hazuki-chan...
+Dialogue: 0,0:39:29.52,0:39:33.26,Default,,0,0,0,,Doremi-chan, I'm sorry.
+Dialogue: 0,0:39:33.26,0:39:37.34,Default,,0,0,0,,I should be the one apologizing. Sorry.
+Dialogue: 0,0:39:39.30,0:39:41.55,Default,,0,0,0,,What's going on? There's no one here.
+Dialogue: 0,0:39:41.55,0:39:43.38,Default,,0,0,0,,Could it be magic?
+Dialogue: 0,0:39:44.06,0:39:46.65,Default,,0,0,0,,Oh yeah! It's Ai-chan and the others.
+Dialogue: 0,0:39:46.65,0:39:48.69,Default,,0,0,0,,Hazuki-chan, let's go to the Maho-dou!
+Dialogue: 0,0:39:48.69,0:39:50.18,Default,,0,0,0,,Okay!
+Dialogue: 0,0:39:51.37,0:39:53.19,Default,,0,0,0,,Hana-chan!
+Dialogue: 0,0:39:53.79,0:39:55.91,Default,,0,0,0,,Girls!
+Dialogue: 0,0:40:00.90,0:40:04.03,Default,,0,0,0,,I suppose... I should go meet her directly.
+Dialogue: 0,0:40:05.31,0:40:06.92,Default,,0,0,0,,I'm going to Onomichi.
+Dialogue: 0,0:40:07.39,0:40:08.66,Default,,0,0,0,,Right now?
+Dialogue: 0,0:40:08.66,0:40:11.17,Default,,0,0,0,,The Shinkansen aren't running now.
+Dialogue: 0,0:40:11.51,0:40:13.30,Default,,0,0,0,,I'll take a taxi...
+Dialogue: 0,0:40:13.81,0:40:16.36,Default,,0,0,0,,It'll cost a fortune!
+Dialogue: 0,0:40:16.70,0:40:18.40,Default,,0,0,0,,But I must go!
+Dialogue: 0,0:40:21.58,0:40:23.41,Default,,0,0,0,,The late night bus.
+Dialogue: 0,0:40:26.68,0:40:29.23,Default,,0,0,0,,I'll look it up for you.
+Dialogue: 0,0:40:36.88,0:40:40.62,Default,,0,0,0,,The bus just got here. Thank you very much.
+Dialogue: 0,0:40:40.62,0:40:42.11,Default,,0,0,0,,Mire-san.
+Dialogue: 0,0:40:44.02,0:40:46.79,Default,,0,0,0,,You'll be fine.
+Dialogue: 0,0:40:58.43,0:41:01.32,Default,,0,0,0,,{\i1}I thought we could be friends!
+Dialogue: 0,0:41:01.32,0:41:03.19,Default,,0,0,0,,{\i1}I guess I was wrong!
+Dialogue: 0,0:41:28.14,0:41:30.35,Default,,0,0,0,,Thank you for riding with us.
+Dialogue: 0,0:41:34.34,0:41:38.55,Default,,0,0,0,,Please stand behind the yellow line.
+Dialogue: 0,0:41:40.25,0:41:43.06,Default,,0,0,0,,The doors are closing. Please be careful.
+Dialogue: 0,0:41:47.14,0:41:49.39,Default,,0,0,0,,Onomichi. Onomichi.
+Dialogue: 0,0:41:49.39,0:41:52.24,Default,,0,0,0,,Please do not forget your belongings.
+Dialogue: 0,0:41:53.04,0:41:54.96,Default,,0,0,0,,Shoot!
+Dialogue: 0,0:41:54.96,0:41:57.97,Default,,0,0,0,,I forgot to ask where she lived.
+Dialogue: 0,0:43:21.02,0:43:22.42,Default,,0,0,0,,Coming.
+Dialogue: 0,0:43:27.65,0:43:29.52,Default,,0,0,0,,Mire-san.
+Dialogue: 0,0:43:31.73,0:43:33.73,Default,,0,0,0,,I'm here.
+Dialogue: 0,0:43:34.58,0:43:36.57,Default,,0,0,0,,I'm really sorry.
+Dialogue: 0,0:43:37.34,0:43:39.97,Default,,0,0,0,,Whoops.
+Dialogue: 0,0:43:39.97,0:43:41.80,Default,,0,0,0,,Stop that.
+Dialogue: 0,0:43:43.59,0:43:45.03,Default,,0,0,0,,Me too.
+Dialogue: 0,0:43:45.03,0:43:47.63,Default,,0,0,0,,I took out my anger on you.
+Dialogue: 0,0:43:47.63,0:43:49.07,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:43:49.75,0:43:52.60,Default,,0,0,0,,Will you forgive me?
+Dialogue: 0,0:43:54.85,0:43:55.96,Default,,0,0,0,,Jeez!
+Dialogue: 0,0:43:55.96,0:44:01.06,Default,,0,0,0,,You came all the way here to Onomichi. I'm not gonna kick you out.
+Dialogue: 0,0:44:03.61,0:44:04.71,Default,,0,0,0,,I...
+Dialogue: 0,0:44:04.71,0:44:07.43,Default,,0,0,0,,I do think of you as my friend!
+Dialogue: 0,0:44:09.81,0:44:14.40,Default,,0,0,0,,M-M-M-M-Me too! I think so too!
+Dialogue: 0,0:44:18.35,0:44:19.71,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:44:19.71,0:44:24.52,Default,,0,0,0,,Jeez, I can't handle you returnees...
+Dialogue: 0,0:44:25.45,0:44:26.51,Default,,0,0,0,,Here.
+Dialogue: 0,0:44:26.51,0:44:28.81,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:44:29.83,0:44:36.50,Default,,0,0,0,,This magic sphere was inside a Poron that my father found when he was on a trip to Tohoku.
+Dialogue: 0,0:44:36.50,0:44:39.18,Default,,0,0,0,,You didn't watch Doremi when it was airing.
+Dialogue: 0,0:44:39.18,0:44:41.60,Default,,0,0,0,,Must have taken him a long time to find a Poron.
+Dialogue: 0,0:44:44.24,0:44:47.42,Default,,0,0,0,,He would go to the local toy stores when on business trips.
+Dialogue: 0,0:44:47.42,0:44:50.40,Default,,0,0,0,,He was happier than me when he finally found one.
+Dialogue: 0,0:44:52.99,0:44:55.92,Default,,0,0,0,,You really love your father, don't you?
+Dialogue: 0,0:44:57.07,0:45:00.26,Default,,0,0,0,,My father painted that.
+Dialogue: 0,0:45:00.26,0:45:05.61,Default,,0,0,0,,He loved painting and frequently took me along with him.
+Dialogue: 0,0:45:06.25,0:45:07.61,Default,,0,0,0,,Papa!
+Dialogue: 0,0:45:11.31,0:45:12.54,Default,,0,0,0,,Reika!
+Dialogue: 0,0:45:13.65,0:45:17.56,Default,,0,0,0,,Look! This is for you!
+Dialogue: 0,0:45:18.24,0:45:21.38,Default,,0,0,0,,Then I'll give my painting to you, too.
+Dialogue: 0,0:45:24.91,0:45:26.23,Default,,0,0,0,,Really?
+Dialogue: 0,0:45:26.91,0:45:27.67,Default,,0,0,0,,Really!
+Dialogue: 0,0:45:27.67,0:45:29.50,Default,,0,0,0,,Yay!
+Dialogue: 0,0:45:31.24,0:45:37.15,Default,,0,0,0,,I thought if I treasured his painting, then he'd come back one day.
+Dialogue: 0,0:45:37.15,0:45:41.14,Default,,0,0,0,,But the painting gradually started to fade.
+Dialogue: 0,0:45:41.82,0:45:44.46,Default,,0,0,0,,Like my memories of him.
+Dialogue: 0,0:45:45.61,0:45:49.05,Default,,0,0,0,,I want to become an art restorer.
+Dialogue: 0,0:45:49.05,0:45:55.00,Default,,0,0,0,,But I guess in the end, I always wanted my father to come back.
+Dialogue: 0,0:45:55.76,0:45:57.76,Default,,0,0,0,,I'm such an idiot.
+Dialogue: 0,0:45:57.76,0:46:01.33,Default,,0,0,0,,The painting may have been this color originally.
+Dialogue: 0,0:46:02.10,0:46:07.45,Default,,0,0,0,,It's laughable how I restored it to how it is in my dreams.
+Dialogue: 0,0:46:09.83,0:46:12.93,Default,,0,0,0,,I think that's a wonderful dream.
+Dialogue: 0,0:46:18.08,0:46:22.58,Default,,0,0,0,,Hey, let's go eat my amazing onomichiyaki.
+Dialogue: 0,0:46:23.60,0:46:25.05,Default,,0,0,0,,Hi!
+Dialogue: 0,0:46:32.53,0:46:33.55,Default,,0,0,0,,Wait.
+Dialogue: 0,0:46:33.55,0:46:34.61,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:46:34.61,0:46:36.10,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:46:36.10,0:46:38.43,Default,,0,0,0,,I found a pretty good part time job for you.
+Dialogue: 0,0:46:38.43,0:46:40.69,Default,,0,0,0,,Don't be so cold to me.
+Dialogue: 0,0:46:40.69,0:46:42.13,Default,,0,0,0,,Please?
+Dialogue: 0,0:46:45.32,0:46:48.29,Default,,0,0,0,,Our ace is going to General Affairs.
+Dialogue: 0,0:46:48.29,0:46:50.12,Default,,0,0,0,,What a shame.
+Dialogue: 0,0:46:51.44,0:46:55.69,Default,,0,0,0,,But you are the first one to get such a promotion.
+Dialogue: 0,0:46:56.75,0:46:59.73,Default,,0,0,0,,I guess the results are pretty good.
+Dialogue: 0,0:47:01.55,0:47:03.04,Default,,0,0,0,,Wouldn't you say?
+Dialogue: 0,0:47:06.74,0:47:08.99,Default,,0,0,0,,I wanna punch him.
+Dialogue: 0,0:47:08.99,0:47:11.46,Default,,0,0,0,,Hey! Let me go!
+Dialogue: 0,0:47:11.46,0:47:14.26,Default,,0,0,0,,I'll let you go after you give me some money.
+Dialogue: 0,0:47:14.26,0:47:16.00,Default,,0,0,0,,Let go of her.
+Dialogue: 0,0:47:18.09,0:47:22.76,Default,,0,0,0,,I'm telling you to let her go!
+Dialogue: 0,0:47:22.76,0:47:24.93,Default,,0,0,0,,O-Okay.
+Dialogue: 0,0:47:27.22,0:47:30.16,Default,,0,0,0,,You ignore your own shortcomings...
+Dialogue: 0,0:47:32.07,0:47:36.32,Default,,0,0,0,,Don't you dare underestimate women!
+Dialogue: 0,0:47:44.27,0:47:46.52,Default,,0,0,0,,Mire-san, you're amazing!
+Dialogue: 0,0:47:46.52,0:47:48.26,Default,,0,0,0,,All thanks to my image training.
+Dialogue: 0,0:47:49.88,0:47:54.08,Default,,0,0,0,,You were talking a bit in a Tosa accent.
+Dialogue: 0,0:47:54.08,0:47:55.40,Default,,0,0,0,,Oh? Really?
+Dialogue: 0,0:47:59.57,0:48:01.69,Default,,0,0,0,,Reika-chan.
+Dialogue: 0,0:48:01.69,0:48:04.54,Default,,0,0,0,,Nothing will change if you stay here.
+Dialogue: 0,0:48:07.51,0:48:10.32,Default,,0,0,0,,Come with me to Tokyo.
+Dialogue: 0,0:48:10.32,0:48:13.04,Default,,0,0,0,,You can stay at my place for a while.
+Dialogue: 0,0:48:13.04,0:48:15.12,Default,,0,0,0,,Okay? That's that.
+Dialogue: 0,0:48:17.84,0:48:20.18,Default,,0,0,0,,You're so forceful.
+Dialogue: 0,0:48:20.18,0:48:23.41,Default,,0,0,0,,Then I gotta pack before he comes knocking again.
+Dialogue: 0,0:48:32.04,0:48:34.33,Default,,0,0,0,,Don't you ever come back again.
+Dialogue: 0,0:48:37.31,0:48:39.35,Default,,0,0,0,,Please wait for me!
+Dialogue: 0,0:48:46.23,0:48:47.04,Default,,0,0,0,,Okay!
+Dialogue: 0,0:48:48.70,0:48:50.78,Default,,0,0,0,,You're cutting off the deal!?
+Dialogue: 0,0:48:50.78,0:48:54.56,Default,,0,0,0,,Even without Yoshizuki, we can still conduct fair trade...
+Dialogue: 0,0:48:54.56,0:48:57.49,Default,,0,0,0,,No way! Ezekiel-san!
+Dialogue: 0,0:49:04.97,0:49:06.38,Default,,0,0,0,,It's over.
+Dialogue: 0,0:49:10.46,0:49:11.22,Default,,0,0,0,,Hey!
+Dialogue: 0,0:49:11.22,0:49:12.28,Default,,0,0,0,,I told you to let nobody in!
+Dialogue: 0,0:49:19.25,0:49:22.44,Default,,0,0,0,,I tried to refuse her.
+Dialogue: 0,0:49:22.44,0:49:24.10,Default,,0,0,0,,Yoshizuki!
+Dialogue: 0,0:49:24.10,0:49:25.67,Default,,0,0,0,,Excuse me.
+Dialogue: 0,0:49:25.67,0:49:30.90,Default,,0,0,0,,There's something that I must give you, Chief Miyao.
+Dialogue: 0,0:49:30.90,0:49:32.09,Default,,0,0,0,,What is it!?
+Dialogue: 0,0:49:36.08,0:49:37.70,Default,,0,0,0,,Your resignation?
+Dialogue: 0,0:49:40.38,0:49:43.78,Default,,0,0,0,,You really think that after quitting such a prestigious company,
+Dialogue: 0,0:49:43.78,0:49:46.37,Default,,0,0,0,,you can make a name for yourself!?
+Dialogue: 0,0:49:52.36,0:49:56.14,Default,,0,0,0,,Instead of learning how to "get a clue", I found something I want to do.
+Dialogue: 0,0:49:56.14,0:49:58.91,Default,,0,0,0,,Well then, excuse me.
+Dialogue: 0,0:50:05.54,0:50:07.53,Default,,0,0,0,,It's over...
+Dialogue: 0,0:50:07.53,0:50:10.93,Default,,0,0,0,,Just find somewhere to rest.
+Dialogue: 0,0:50:10.93,0:50:14.59,Default,,0,0,0,,Well, can I help you clean a bit?
+Dialogue: 0,0:50:14.59,0:50:17.99,Default,,0,0,0,,Sure, go ahead.
+Dialogue: 0,0:50:17.99,0:50:21.77,Default,,0,0,0,,I'm all fired up now that I can't do anything.
+Dialogue: 0,0:50:27.25,0:50:29.21,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:50:30.10,0:50:32.01,Default,,0,0,0,,Are you awake?
+Dialogue: 0,0:50:35.37,0:50:36.73,Default,,0,0,0,,What?
+Dialogue: 0,0:50:36.73,0:50:38.64,Default,,0,0,0,,I'm a bit more relieved.
+Dialogue: 0,0:50:38.64,0:50:42.68,Default,,0,0,0,,I thought you were the perfect woman, Mire-san.
+Dialogue: 0,0:50:44.34,0:50:46.63,Default,,0,0,0,,You should know that's not true.
+Dialogue: 0,0:50:47.78,0:50:51.31,Default,,0,0,0,,You really do work hard.
+Dialogue: 0,0:50:58.70,0:51:01.51,Default,,0,0,0,,I told you not to quit!
+Dialogue: 0,0:51:01.51,0:51:04.82,Default,,0,0,0,,Couldn't even find the time to give me the heads up?!
+Dialogue: 0,0:51:06.18,0:51:07.59,Default,,0,0,0,,Are you listening!?
+Dialogue: 0,0:51:07.59,0:51:08.31,Default,,0,0,0,,No...
+Dialogue: 0,0:51:08.69,0:51:10.86,Default,,0,0,0,,Oh, you have a guest?
+Dialogue: 0,0:51:11.67,0:51:14.77,Default,,0,0,0,,I'm Mire-san's friend, Kawatani Reika.
+Dialogue: 0,0:51:14.77,0:51:16.09,Default,,0,0,0,,Hello.
+Dialogue: 0,0:51:16.09,0:51:18.51,Default,,0,0,0,,Mire-san has a friend, huh?
+Dialogue: 0,0:51:18.51,0:51:20.00,Default,,0,0,0,,Huh!?
+Dialogue: 0,0:51:20.00,0:51:21.06,Default,,0,0,0,,Jeez.
+Dialogue: 0,0:51:21.06,0:51:22.16,Default,,0,0,0,,Reika-chan.
+Dialogue: 0,0:51:22.16,0:51:25.18,Default,,0,0,0,,Let's go drink to celebrate.
+Dialogue: 0,0:51:29.56,0:51:31.39,Default,,0,0,0,,Yokohama Art University?
+Dialogue: 0,0:51:31.39,0:51:36.53,Default,,0,0,0,,I think they are cooperating with an art restoration program in Italy.
+Dialogue: 0,0:51:36.53,0:51:37.59,Default,,0,0,0,,That's right!
+Dialogue: 0,0:51:37.59,0:51:40.99,Default,,0,0,0,,But me, studying abroad?
+Dialogue: 0,0:51:40.99,0:51:44.31,Default,,0,0,0,,I'm trying my best just to earn my tuition.
+Dialogue: 0,0:51:44.82,0:51:46.05,Default,,0,0,0,,No!
+Dialogue: 0,0:51:46.05,0:51:49.15,Default,,0,0,0,,When you dream, you dream big!
+Dialogue: 0,0:51:49.15,0:51:53.70,Default,,0,0,0,,I think that university gives out full rides via scholarship.
+Dialogue: 0,0:51:53.70,0:51:55.48,Default,,0,0,0,,Why don't you look into it?
+Dialogue: 0,0:51:57.14,0:51:58.16,Default,,0,0,0,,Okay.
+Dialogue: 0,0:51:58.16,0:52:01.86,Default,,0,0,0,,I took a trip to Italy during my school days.
+Dialogue: 0,0:52:01.86,0:52:03.98,Default,,0,0,0,,Just ask me if you have any questions.
+Dialogue: 0,0:52:03.98,0:52:06.41,Default,,0,0,0,,That's the first time I heard about that.
+Dialogue: 0,0:52:06.41,0:52:08.36,Default,,0,0,0,,I told you before!
+Dialogue: 0,0:52:08.66,0:52:12.31,Default,,0,0,0,,I'm only a year younger than you, and yet you treat me like your underling.
+Dialogue: 0,0:52:12.31,0:52:15.76,Default,,0,0,0,,You never listen to me at all.
+Dialogue: 0,0:52:15.76,0:52:17.92,Default,,0,0,0,,You joined two years after me.
+Dialogue: 0,0:52:17.92,0:52:19.45,Default,,0,0,0,,Can't be helped.
+Dialogue: 0,0:52:19.45,0:52:22.26,Default,,0,0,0,,See? Isn't she so mean, Reika-san?
+Dialogue: 0,0:52:22.26,0:52:23.79,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:52:23.79,0:52:25.32,Default,,0,0,0,,Well...
+Dialogue: 0,0:52:25.32,0:52:27.40,Default,,0,0,0,,Well then, o smart one Yabe-kun.
+Dialogue: 0,0:52:27.40,0:52:30.63,Default,,0,0,0,,Can you introduce Reika-chan to a well-paying job?
+Dialogue: 0,0:52:30.63,0:52:32.59,Default,,0,0,0,,I can do anything! Anything!
+Dialogue: 0,0:52:32.59,0:52:33.61,Default,,0,0,0,,Oh yeah...
+Dialogue: 0,0:52:33.61,0:52:35.82,Default,,0,0,0,,Uh... That's it!
+Dialogue: 0,0:52:35.82,0:52:40.11,Default,,0,0,0,,Reika-san is very cute, so why don't you try and find a job at the Girls' Bar I frequent...
+Dialogue: 0,0:52:45.29,0:52:47.29,Default,,0,0,0,,Girls' Bar, huh?
+Dialogue: 0,0:52:48.65,0:52:51.33,Default,,0,0,0,,What's with that expression?
+Dialogue: 0,0:52:51.33,0:52:54.22,Default,,0,0,0,,It's a completely safe restaurant that my cousin owns.
+Dialogue: 0,0:52:54.22,0:52:55.88,Default,,0,0,0,,Mire-san?
+Dialogue: 0,0:52:58.38,0:53:00.85,Default,,0,0,0,,I'll contact you later.
+Dialogue: 0,0:53:00.85,0:53:02.85,Default,,0,0,0,,Yeah, yeah. Good night.
+Dialogue: 0,0:53:06.25,0:53:09.22,Default,,0,0,0,,I feel a bit bad having him treat us.
+Dialogue: 0,0:53:09.22,0:53:12.07,Default,,0,0,0,,Yabe-san looked so happy!
+Dialogue: 0,0:53:12.07,0:53:14.83,Default,,0,0,0,,I'm sure he likes you, Mire-san.
+Dialogue: 0,0:53:14.83,0:53:16.66,Default,,0,0,0,,That's impossible.
+Dialogue: 0,0:53:16.66,0:53:18.02,Default,,0,0,0,,Eh?
+Dialogue: 0,0:53:18.02,0:53:21.08,Default,,0,0,0,,Mire-san! He's planted so many flags already.
+Dialogue: 0,0:53:21.08,0:53:23.03,Default,,0,0,0,,You're so slow on the uptake.
+Dialogue: 0,0:53:23.97,0:53:27.37,Default,,0,0,0,,I don't want someone with such a useless boyfriend lecturing me!
+Dialogue: 0,0:53:30.56,0:53:32.94,Default,,0,0,0,,Flags, you say?
+Dialogue: 0,0:53:33.91,0:53:37.31,Default,,0,0,0,,I have experience in love. I can't be wrong.
+Dialogue: 0,0:53:37.31,0:53:39.27,Default,,0,0,0,,What are you saying?
+Dialogue: 0,0:53:40.33,0:53:41.69,Default,,0,0,0,,Jeez.
+Dialogue: 0,0:53:44.58,0:53:46.88,Default,,0,0,0,,You two are amazing!
+Dialogue: 0,0:53:52.78,0:53:58.78,Default,,0,0,0,,Maybe I should go see Makita-kun again?
+Dialogue: 0,0:53:58.78,0:54:00.77,Default,,0,0,0,,That's a great idea!
+Dialogue: 0,0:54:00.77,0:54:03.32,Default,,0,0,0,,You're interested in that boarding school, right?
+Dialogue: 0,0:54:07.32,0:54:09.27,Default,,0,0,0,,I'll rent a car.
+Dialogue: 0,0:54:09.27,0:54:11.06,Default,,0,0,0,,Let's go at the end of the month.
+Dialogue: 0,0:54:11.06,0:54:13.61,Default,,0,0,0,,Of course, all three of us.
+Dialogue: 0,0:54:14.59,0:54:15.90,Default,,0,0,0,,Yes!
+Dialogue: 0,0:54:15.90,0:54:18.88,Default,,0,0,0,,Jeez, stop that.
+Dialogue: 0,0:54:22.70,0:54:24.19,Default,,0,0,0,,Okay.
+Dialogue: 0,0:54:27.59,0:54:31.88,Default,,0,0,0,,We tailor our curriculum to each student's individual needs.
+Dialogue: 0,0:54:31.88,0:54:35.96,Default,,0,0,0,,It's for our students to fully enjoy their lives and their education.
+Dialogue: 0,0:54:35.96,0:54:40.98,Default,,0,0,0,,Since there may be external and internal factors affecting their growth,
+Dialogue: 0,0:54:40.98,0:54:43.40,Default,,0,0,0,,we have regular meetings with the students.
+Dialogue: 0,0:54:43.40,0:54:46.50,Default,,0,0,0,,We then ask about their current issues and how they are doing.
+Dialogue: 0,0:54:46.50,0:54:52.67,Default,,0,0,0,,The goal is for us to provide long-term support that can help them for their entire lives.
+Dialogue: 0,0:54:53.73,0:54:55.85,Default,,0,0,0,,Long-term support...
+Dialogue: 0,0:54:55.85,0:54:56.92,Default,,0,0,0,,That's correct.
+Dialogue: 0,0:54:56.92,0:54:59.68,Default,,0,0,0,,The boarding school does not differentiate by grade or school.
+Dialogue: 0,0:54:59.68,0:55:03.04,Default,,0,0,0,,We help support them long-term to help them mature.
+Dialogue: 0,0:55:04.14,0:55:08.14,Default,,0,0,0,,For their entire lives...
+Dialogue: 0,0:55:16.55,0:55:18.21,Default,,0,0,0,,Ms. Sora!
+Dialogue: 0,0:55:20.59,0:55:22.59,Default,,0,0,0,,Look, look!
+Dialogue: 0,0:55:22.59,0:55:25.26,Default,,0,0,0,,Do you know what this is?
+Dialogue: 0,0:55:26.16,0:55:28.07,Default,,0,0,0,,This one.
+Dialogue: 0,0:55:28.79,0:55:29.64,Default,,0,0,0,,A turtle?
+Dialogue: 0,0:55:29.64,0:55:32.36,Default,,0,0,0,,That's right! How did you know?
+Dialogue: 0,0:55:32.36,0:55:33.55,Default,,0,0,0,,Uh...
+Dialogue: 0,0:55:33.55,0:55:36.78,Default,,0,0,0,,It's similar to how you write turtle in kanji.
+Dialogue: 0,0:55:37.93,0:55:39.25,Default,,0,0,0,,Kanji?
+Dialogue: 0,0:55:41.46,0:55:42.65,Default,,0,0,0,,Look.
+Dialogue: 0,0:55:43.41,0:55:47.83,Default,,0,0,0,,This is the head, this is the shell, and this is the tail.
+Dialogue: 0,0:55:47.83,0:55:51.74,Default,,0,0,0,,Look, doesn't that look like your drawing?
+Dialogue: 0,0:55:52.51,0:55:55.69,Default,,0,0,0,,You're right! It's the same!
+Dialogue: 0,0:56:00.37,0:56:03.73,Default,,0,0,0,,Hey, Sora-sensei, are you going to come visit again?
+Dialogue: 0,0:56:04.79,0:56:08.72,Default,,0,0,0,,I want to learn how to write more kanji.
+Dialogue: 0,0:56:13.84,0:56:15.33,Default,,0,0,0,,I'll be sure to come back.
+Dialogue: 0,0:56:15.33,0:56:18.94,Default,,0,0,0,,Let's learn how to write more kanji and draw even more.
+Dialogue: 0,0:56:18.94,0:56:23.23,Default,,0,0,0,,I want to see more of your pictures, Makita-kun.
+Dialogue: 0,0:56:26.72,0:56:28.16,Default,,0,0,0,,Sure.
+Dialogue: 0,0:56:28.76,0:56:32.03,Default,,0,0,0,,I'll show you when I draw something new.
+Dialogue: 0,0:56:36.66,0:56:37.94,Default,,0,0,0,,Yes!
+Dialogue: 0,0:56:38.87,0:56:43.76,Default,,0,0,0,,Then you need to keep on drawing so that Sora-sensei can come back sooner.
+Dialogue: 0,0:56:43.76,0:56:45.42,Default,,0,0,0,,You girls, too.
+Dialogue: 0,0:56:45.42,0:56:48.27,Default,,0,0,0,,If you are interested in helping out, please come again.
+Dialogue: 0,0:56:49.84,0:56:51.03,Default,,0,0,0,,Sure.
+Dialogue: 0,0:56:51.03,0:56:52.86,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:57:03.14,0:57:05.31,Default,,0,0,0,,Sora-san is studying hard!
+Dialogue: 0,0:57:05.31,0:57:07.77,Default,,0,0,0,,I booked the hotel for our trip after your exam!
+Dialogue: 0,0:57:07.77,0:57:08.88,Default,,0,0,0,,Hehe!
+Dialogue: 0,0:57:08.88,0:57:10.11,Default,,0,0,0,,Haha!
+Dialogue: 0,0:57:10.11,0:57:11.85,Default,,0,0,0,,As expected of Mire-san!
+Dialogue: 0,0:57:11.85,0:57:13.51,Default,,0,0,0,,Thank you very much!
+Dialogue: 0,0:57:13.51,0:57:16.61,Default,,0,0,0,,Sora-san, please do your best in studying!
+Dialogue: 0,0:57:16.61,0:57:18.36,Default,,0,0,0,,Leave it to me!
+Dialogue: 0,0:57:24.65,0:57:26.77,Default,,0,0,0,,Thank you so much, Mire-san.
+Dialogue: 0,0:57:26.77,0:57:29.49,Default,,0,0,0,,We will stand by you no matter what happens.
+Dialogue: 0,0:57:29.49,0:57:31.53,Default,,0,0,0,,Yes, you are always welcome.
+Dialogue: 0,0:57:31.53,0:57:33.27,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:57:39.90,0:57:42.75,Default,,0,0,0,,Yabe-kun, thank you for arranging this meeting.
+Dialogue: 0,0:57:42.75,0:57:45.60,Default,,0,0,0,,Nah, it's all for you.
+Dialogue: 0,0:57:45.60,0:57:47.43,Default,,0,0,0,,But won't you be in a pickle if the company finds out?
+Dialogue: 0,0:57:47.43,0:57:51.08,Default,,0,0,0,,I'm not working for Hishitomo anymore.
+Dialogue: 0,0:57:56.27,0:58:02.73,Default,,0,0,0,,Didn't you tell me how proud your parents were when you joined Hishitomo?
+Dialogue: 0,0:58:06.38,0:58:11.78,Default,,0,0,0,,Mire-san, I've decided that I'll be your partner from now on.
+Dialogue: 0,0:58:14.50,0:58:16.88,Default,,0,0,0,,He set so many flags already.
+Dialogue: 0,0:58:16.88,0:58:19.56,Default,,0,0,0,,How dense can you be?
+Dialogue: 0,0:58:19.56,0:58:24.23,Default,,0,0,0,,Dense! Dense! Dense!
+Dialogue: 0,0:58:27.76,0:58:30.52,Default,,0,0,0,,So dense!
+Dialogue: 0,0:58:32.90,0:58:37.07,Default,,0,0,0,,Perhaps I'm a bother?
+Dialogue: 0,0:58:39.53,0:58:42.46,Default,,0,0,0,,Let's go to where Reika-san is working.
+Dialogue: 0,0:58:44.33,0:58:46.63,Default,,0,0,0,,Welcome!
+Dialogue: 0,0:58:46.63,0:58:48.58,Default,,0,0,0,,I'm Reika!
+Dialogue: 0,0:58:50.24,0:58:51.64,Default,,0,0,0,,Oh, Hayato.
+Dialogue: 0,0:58:51.64,0:58:53.09,Default,,0,0,0,,Mire-san!
+Dialogue: 0,0:58:54.19,0:58:56.19,Default,,0,0,0,,You seem to be having fun. I'm relieved.
+Dialogue: 0,0:58:56.70,0:59:00.10,Default,,0,0,0,,I got summer break off because I'm working so hard!
+Dialogue: 0,0:59:00.10,0:59:02.74,Default,,0,0,0,,Do you have something planned?
+Dialogue: 0,0:59:04.31,0:59:06.69,Default,,0,0,0,,Sora-san studied hard for her exam.
+Dialogue: 0,0:59:06.69,0:59:09.03,Default,,0,0,0,,We're doing a Doremi-chan memorial tour.
+Dialogue: 0,0:59:09.03,0:59:10.34,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:59:10.34,0:59:12.04,Default,,0,0,0,,Field trip!
+Dialogue: 0,0:59:25.01,0:59:27.68,Default,,0,0,0,,Mire-san! Sora-san! Let's hurry!
+Dialogue: 0,0:59:27.68,0:59:29.17,Default,,0,0,0,,She's full of energy.
+Dialogue: 0,0:59:29.17,0:59:30.57,Default,,0,0,0,,That's youth for you.
+Dialogue: 0,0:59:58.28,1:00:02.37,Default,,0,0,0,,Let's have our most senior one, Mire-san, give a toast.
+Dialogue: 0,1:00:02.37,1:00:05.34,Default,,0,0,0,,That's a weird way to introduce me.
+Dialogue: 0,1:00:05.34,1:00:06.23,Default,,0,0,0,,Sorry.
+Dialogue: 0,1:00:06.83,1:00:07.51,Default,,0,0,0,,Oh well.
+Dialogue: 0,1:00:07.51,1:00:10.52,Default,,0,0,0,,Let's celebrate our second trip together!
+Dialogue: 0,1:00:10.52,1:00:12.52,Default,,0,0,0,,Cheers!
+Dialogue: 0,1:00:17.96,1:00:19.96,Default,,0,0,0,,You must have studied hard.
+Dialogue: 0,1:00:19.96,1:00:21.06,Default,,0,0,0,,Thank you.
+Dialogue: 0,1:00:21.06,1:00:22.89,Default,,0,0,0,,Come on, eat up, drink up.
+Dialogue: 0,1:00:22.89,1:00:24.93,Default,,0,0,0,,Just let ourselves go!
+Dialogue: 0,1:00:24.93,1:00:25.61,Default,,0,0,0,,Roger!
+Dialogue: 0,1:00:25.61,1:00:27.18,Default,,0,0,0,,That's what I'll do!
+Dialogue: 0,1:00:27.18,1:00:30.63,Default,,0,0,0,,What we need now is some healing.
+Dialogue: 0,1:00:30.63,1:00:33.35,Default,,0,0,0,,Yep! You're right!
+Dialogue: 0,1:00:37.17,1:00:39.30,Default,,0,0,0,,In that case...
+Dialogue: 0,1:00:39.30,1:00:41.04,Default,,0,0,0,,This is it!
+Dialogue: 0,1:00:41.04,1:00:42.53,Default,,0,0,0,,So much healing!
+Dialogue: 0,1:00:42.53,1:00:44.91,Default,,0,0,0,,Sora-san, the miso katsu looks so good.
+Dialogue: 0,1:00:44.91,1:00:46.10,Default,,0,0,0,,Yep!
+Dialogue: 0,1:00:46.31,1:00:49.92,Default,,0,0,0,,And these are for you.
+Dialogue: 0,1:00:50.69,1:00:55.32,Default,,0,0,0,,I made some cookies based off Momo-chan's recipe.
+Dialogue: 0,1:00:55.32,1:00:57.36,Default,,0,0,0,,So cute!
+Dialogue: 0,1:00:57.36,1:00:58.85,Default,,0,0,0,,Can I really have this?
+Dialogue: 0,1:00:58.85,1:01:03.14,Default,,0,0,0,,I've always wanted to try and make these.
+Dialogue: 0,1:01:04.20,1:01:06.07,Default,,0,0,0,,So good!
+Dialogue: 0,1:01:06.07,1:01:06.96,Default,,0,0,0,,Thank goodness.
+Dialogue: 0,1:01:09.17,1:01:10.28,Default,,0,0,0,,Um...
+Dialogue: 0,1:01:10.28,1:01:11.89,Default,,0,0,0,,What's the matter?
+Dialogue: 0,1:01:17.42,1:01:20.35,Default,,0,0,0,,Don't tell me...
+Dialogue: 0,1:01:20.95,1:01:23.75,Default,,0,0,0,,That seat is yours?
+Dialogue: 0,1:01:23.75,1:01:27.53,Default,,0,0,0,,Yes, that seems to be the case.
+Dialogue: 0,1:01:30.72,1:01:33.19,Default,,0,0,0,,Sorry about that!
+Dialogue: 0,1:01:33.19,1:01:34.93,Default,,0,0,0,,Should we clean up your seat?
+Dialogue: 0,1:01:34.93,1:01:37.27,Default,,0,0,0,,That's fine.
+Dialogue: 0,1:01:37.56,1:01:39.99,Default,,0,0,0,,I'm just going on a trip by myself.
+Dialogue: 0,1:01:40.58,1:01:41.77,Default,,0,0,0,,No need to worry about me.
+Dialogue: 0,1:01:44.07,1:01:46.23,Default,,0,0,0,,Well then, excuse me.
+Dialogue: 0,1:01:46.23,1:01:47.34,Default,,0,0,0,,Look.
+Dialogue: 0,1:01:47.34,1:01:51.59,Default,,0,0,0,,But wouldn't I be in the way here?
+Dialogue: 0,1:01:51.59,1:01:54.31,Default,,0,0,0,,I feel that I'm quite lucky actually.
+Dialogue: 0,1:01:54.31,1:01:55.84,Default,,0,0,0,,Please have one, if you want.
+Dialogue: 0,1:01:55.84,1:01:57.16,Default,,0,0,0,,Really?
+Dialogue: 0,1:01:59.49,1:02:01.32,Default,,0,0,0,,Then I'll take it.
+Dialogue: 0,1:02:01.32,1:02:03.79,Default,,0,0,0,,Um, thank you very much.
+Dialogue: 0,1:02:03.79,1:02:07.57,Default,,0,0,0,,I'm Oomiya, a 4th year in college.
+Dialogue: 0,1:02:07.57,1:02:09.27,Default,,0,0,0,,Me too.
+Dialogue: 0,1:02:09.27,1:02:12.75,Default,,0,0,0,,Then let's have our cheers again.
+Dialogue: 0,1:02:12.75,1:02:14.37,Default,,0,0,0,,I'm a bit nervous.
+Dialogue: 0,1:02:14.37,1:02:16.24,Default,,0,0,0,,Cheers!
+Dialogue: 0,1:02:21.17,1:02:22.66,Default,,0,0,0,,I'm a bit more calm now.
+Dialogue: 0,1:02:22.66,1:02:25.25,Default,,0,0,0,,Do you like Onpu-chan?
+Dialogue: 0,1:02:26.10,1:02:28.82,Default,,0,0,0,,Onpu-chan, right?
+Dialogue: 0,1:02:30.48,1:02:33.62,Default,,0,0,0,,You're a fan of Onpu-chan!?
+Dialogue: 0,1:02:33.62,1:02:34.90,Default,,0,0,0,,Sora-san.
+Dialogue: 0,1:02:36.43,1:02:37.74,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:02:38.68,1:02:40.72,Default,,0,0,0,,How did you know?
+Dialogue: 0,1:02:41.27,1:02:42.93,Default,,0,0,0,,Because of that.
+Dialogue: 0,1:02:45.73,1:02:47.35,Default,,0,0,0,,I see.
+Dialogue: 0,1:02:47.35,1:02:50.15,Default,,0,0,0,,You saw Doremi?
+Dialogue: 0,1:02:50.15,1:02:52.75,Default,,0,0,0,,Us three, too!
+Dialogue: 0,1:02:55.34,1:02:57.42,Default,,0,0,0,,Are those magic spheres?
+Dialogue: 0,1:02:57.42,1:02:59.33,Default,,0,0,0,,The real ones!?
+Dialogue: 0,1:02:59.33,1:03:01.50,Default,,0,0,0,,You still have them!?
+Dialogue: 0,1:03:01.97,1:03:04.39,Default,,0,0,0,,Seems like you're getting too hyped up here.
+Dialogue: 0,1:03:04.39,1:03:07.58,Default,,0,0,0,,There are lots of male Doremi fans, too.
+Dialogue: 0,1:03:07.58,1:03:10.60,Default,,0,0,0,,I'm just so happy that you girls started chatting about it.
+Dialogue: 0,1:03:10.94,1:03:14.04,Default,,0,0,0,,So men like Onpu-chan.
+Dialogue: 0,1:03:14.04,1:03:15.91,Default,,0,0,0,,But I liked Doremi.
+Dialogue: 0,1:03:15.91,1:03:17.74,Default,,0,0,0,,Yes, yes!
+Dialogue: 0,1:03:17.74,1:03:20.97,Default,,0,0,0,,But I love Onpu-chan now.
+Dialogue: 0,1:03:20.97,1:03:23.81,Default,,0,0,0,,Don't worry about it! Fight!
+Dialogue: 0,1:03:25.09,1:03:27.64,Default,,0,0,0,,Your hometown is Nara?
+Dialogue: 0,1:03:27.64,1:03:32.57,Default,,0,0,0,,If you don't mind, I can take you where Doremi and her friends went on their school trip.
+Dialogue: 0,1:03:32.57,1:03:34.40,Default,,0,0,0,,No, that's okay...
+Dialogue: 0,1:03:34.40,1:03:35.84,Default,,0,0,0,,Why not?
+Dialogue: 0,1:03:35.84,1:03:37.46,Default,,0,0,0,,Let's ask him to help us.
+Dialogue: 0,1:03:37.46,1:03:38.94,Default,,0,0,0,,But...
+Dialogue: 0,1:03:38.94,1:03:40.39,Default,,0,0,0,,Right, Mire-san?
+Dialogue: 0,1:03:40.39,1:03:42.22,Default,,0,0,0,,I don't mind either way.
+Dialogue: 0,1:03:42.56,1:03:44.38,Default,,0,0,0,,Okay, that's that.
+Dialogue: 0,1:03:44.38,1:03:48.08,Default,,0,0,0,,Since you treated me to beer, I'll take you to somewhere delicious.
+Dialogue: 0,1:03:48.51,1:03:50.72,Default,,0,0,0,,Where are you girls staying tonight?
+Dialogue: 0,1:03:50.72,1:03:52.93,Default,,0,0,0,,A motel near Sarusawa Pond.
+Dialogue: 0,1:03:52.93,1:03:56.07,Default,,0,0,0,,That's super close to my place. It's like my backyard.
+Dialogue: 0,1:03:56.07,1:03:58.75,Default,,0,0,0,,Are you okay?
+Dialogue: 0,1:03:58.75,1:04:00.79,Default,,0,0,0,,The beer is doing a number on me.
+Dialogue: 0,1:04:00.79,1:04:02.83,Default,,0,0,0,,Excuse me.
+Dialogue: 0,1:04:04.95,1:04:07.38,Default,,0,0,0,,What a cool-looking guy.
+Dialogue: 0,1:04:07.38,1:04:09.29,Default,,0,0,0,,He's your type, right?
+Dialogue: 0,1:04:09.29,1:04:12.69,Default,,0,0,0,,I saw the stack right beside your Doremi DVDs.
+Dialogue: 0,1:04:12.69,1:04:15.71,Default,,0,0,0,,Those pretty boy idol group DVDs.
+Dialogue: 0,1:04:15.71,1:04:17.87,Default,,0,0,0,,I can help you out, if he's your type.
+Dialogue: 0,1:04:18.47,1:04:21.36,Default,,0,0,0,,Why do you care who I'm a fan of?
+Dialogue: 0,1:04:21.36,1:04:25.61,Default,,0,0,0,,In any case, I have no time for love right now!
+Dialogue: 0,1:04:25.61,1:04:27.56,Default,,0,0,0,,Oh, he's back.
+Dialogue: 0,1:04:27.56,1:04:30.07,Default,,0,0,0,,Now you're making me all nervous.
+Dialogue: 0,1:04:30.07,1:04:34.36,Default,,0,0,0,,Um, if you don't mind...
+Dialogue: 0,1:04:38.06,1:04:40.48,Default,,0,0,0,,Can we all take a selfie together?
+Dialogue: 0,1:04:40.48,1:04:43.03,Default,,0,0,0,,You're quite prepared.
+Dialogue: 0,1:04:43.03,1:04:45.41,Default,,0,0,0,,Sora-san, here we go.
+Dialogue: 0,1:04:45.41,1:04:47.71,Default,,0,0,0,,Okay, say cheese!
+Dialogue: 0,1:05:07.34,1:05:10.45,Default,,0,0,0,,So big!
+Dialogue: 0,1:05:14.31,1:05:16.06,Default,,0,0,0,,I screwed up.
+Dialogue: 0,1:05:16.06,1:05:20.52,Default,,0,0,0,,Sora-san is from Aichi, so the triple eel combo set isn't something amazing.
+Dialogue: 0,1:05:20.52,1:05:22.47,Default,,0,0,0,,No, that's not true.
+Dialogue: 0,1:05:22.47,1:05:24.30,Default,,0,0,0,,I love eel.
+Dialogue: 0,1:05:24.30,1:05:28.55,Default,,0,0,0,,But I guarantee you that this is delicious.
+Dialogue: 0,1:05:29.40,1:05:30.76,Default,,0,0,0,,It's good.
+Dialogue: 0,1:05:30.76,1:05:32.25,Default,,0,0,0,,Thank goodness.
+Dialogue: 0,1:05:32.25,1:05:34.33,Default,,0,0,0,,You're much too kind, Sora-san.
+Dialogue: 0,1:05:34.33,1:05:37.52,Default,,0,0,0,,It's really good, actually.
+Dialogue: 0,1:05:38.88,1:05:40.62,Default,,0,0,0,,Look at Sora-san.
+Dialogue: 0,1:05:40.62,1:05:43.04,Default,,0,0,0,,Seems like happiness and luck are both coming to her.
+Dialogue: 0,1:05:43.04,1:05:47.80,Default,,0,0,0,,If that's the case, we should give her a good push on the back!
+Dialogue: 0,1:05:47.80,1:05:49.50,Default,,0,0,0,,Of course.
+Dialogue: 0,1:05:59.75,1:06:02.51,Default,,0,0,0,,Sora-san.
+Dialogue: 0,1:06:04.04,1:06:05.91,Default,,0,0,0,,Sora-san.
+Dialogue: 0,1:06:05.91,1:06:09.39,Default,,0,0,0,,I'm sorry. I zoned out there.
+Dialogue: 0,1:06:09.39,1:06:11.90,Default,,0,0,0,,You've completely fallen in love.
+Dialogue: 0,1:06:12.41,1:06:14.71,Default,,0,0,0,,The bath was great.
+Dialogue: 0,1:06:14.71,1:06:17.51,Default,,0,0,0,,I'm not talking about the bath.
+Dialogue: 0,1:06:17.51,1:06:19.64,Default,,0,0,0,,Oomiya-san.
+Dialogue: 0,1:06:19.74,1:06:22.14,Default,,0,0,0,,Oomiya-san.
+Dialogue: 0,1:06:23.38,1:06:26.27,Default,,0,0,0,,T-That's not true!
+Dialogue: 0,1:06:26.27,1:06:29.20,Default,,0,0,0,,I don't even know anything about him!
+Dialogue: 0,1:06:29.20,1:06:31.41,Default,,0,0,0,,Why don't we look him up?
+Dialogue: 0,1:06:32.05,1:06:33.83,Default,,0,0,0,,How?
+Dialogue: 0,1:06:33.83,1:06:36.85,Default,,0,0,0,,You can find out a lot with your smartphone.
+Dialogue: 0,1:06:36.85,1:06:38.42,Default,,0,0,0,,Oomiya Yuuichi.
+Dialogue: 0,1:06:38.42,1:06:39.57,Default,,0,0,0,,Loves Onpu-chan.
+Dialogue: 0,1:06:39.57,1:06:41.69,Default,,0,0,0,,4th year in college.
+Dialogue: 0,1:06:41.69,1:06:43.90,Default,,0,0,0,,You can search like that?
+Dialogue: 0,1:06:43.90,1:06:45.26,Default,,0,0,0,,Here we go.
+Dialogue: 0,1:06:48.49,1:06:49.73,Default,,0,0,0,,Eh?
+Dialogue: 0,1:06:49.73,1:06:51.47,Default,,0,0,0,,What's the matter?
+Dialogue: 0,1:06:56.57,1:06:59.29,Default,,0,0,0,,What's this all about?
+Dialogue: 0,1:06:59.29,1:07:01.97,Default,,0,0,0,,I think he did that to keep our identities secret.
+Dialogue: 0,1:07:01.97,1:07:04.09,Default,,0,0,0,,I don't think we need to worry too much.
+Dialogue: 0,1:07:04.09,1:07:06.26,Default,,0,0,0,,And isn't that his hobby?
+Dialogue: 0,1:07:06.26,1:07:07.66,Default,,0,0,0,,Well, I don't mind.
+Dialogue: 0,1:07:07.66,1:07:10.13,Default,,0,0,0,,But he should have let us know beforehand.
+Dialogue: 0,1:07:10.13,1:07:12.42,Default,,0,0,0,,I guess that's true.
+Dialogue: 0,1:07:12.42,1:07:13.95,Default,,0,0,0,,Oh my.
+Dialogue: 0,1:07:13.95,1:07:18.75,Default,,0,0,0,,There are lots of people getting mad at him on social media.
+Dialogue: 0,1:07:18.75,1:07:20.11,Default,,0,0,0,,You're right.
+Dialogue: 0,1:07:20.11,1:07:22.62,Default,,0,0,0,,I guess that's that.
+Dialogue: 0,1:07:22.62,1:07:25.00,Default,,0,0,0,,That's not good.
+Dialogue: 0,1:07:25.72,1:07:29.17,Default,,0,0,0,,Even if everything on social media turns out to be correct,
+Dialogue: 0,1:07:29.17,1:07:32.95,Default,,0,0,0,,the Oomiya-san that showed us around Nara all day today,
+Dialogue: 0,1:07:32.95,1:07:37.37,Default,,0,0,0,,is someone who is very kind and true to himself.
+Dialogue: 0,1:07:38.18,1:07:39.54,Default,,0,0,0,,You're right.
+Dialogue: 0,1:07:40.05,1:07:41.41,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:07:41.41,1:07:43.96,Default,,0,0,0,,We may have gone too far.
+Dialogue: 0,1:07:43.96,1:07:46.68,Default,,0,0,0,,Reika-chan didn't mean any harm.
+Dialogue: 0,1:07:46.68,1:07:48.38,Default,,0,0,0,,I know.
+Dialogue: 0,1:07:48.38,1:07:51.44,Default,,0,0,0,,But I don't want to be influenced by social media.
+Dialogue: 0,1:07:51.44,1:07:54.07,Default,,0,0,0,,I want to see for myself.
+Dialogue: 0,1:07:54.54,1:07:57.39,Default,,0,0,0,,I guess you weren't going head over heels after all.
+Dialogue: 0,1:07:57.39,1:08:00.19,Default,,0,0,0,,If you do decide to go for it, I'm supporting you.
+Dialogue: 0,1:08:00.19,1:08:03.59,Default,,0,0,0,,Jeez, that's not what I mean.
+Dialogue: 0,1:08:08.31,1:08:13.03,Default,,0,0,0,,We're going all out again today!
+Dialogue: 0,1:08:13.83,1:08:15.70,Default,,0,0,0,,First is Sannenzaka.
+Dialogue: 0,1:08:17.32,1:08:20.29,Default,,0,0,0,,Also called Sannen-zaka.
+Dialogue: 0,1:08:21.65,1:08:27.90,Default,,0,0,0,,If you fall on these steep steps, something unbelievable will happen within three years, right?
+Dialogue: 0,1:08:27.90,1:08:29.64,Default,,0,0,0,,Right around here, yes.
+Dialogue: 0,1:08:29.64,1:08:33.21,Default,,0,0,0,,Doremi-chan tripped on Kotake's banana.
+Dialogue: 0,1:08:33.55,1:08:35.21,Default,,0,0,0,,That's right.
+Dialogue: 0,1:08:36.40,1:08:37.97,Default,,0,0,0,,I should be careful.
+Dialogue: 0,1:08:37.97,1:08:39.33,Default,,0,0,0,,Look! A banana peel!
+Dialogue: 0,1:08:56.12,1:08:57.65,Default,,0,0,0,,Oomiya-san!
+Dialogue: 0,1:08:57.65,1:08:59.01,Default,,0,0,0,,Are you okay?
+Dialogue: 0,1:08:59.01,1:09:00.07,Default,,0,0,0,,Yes.
+Dialogue: 0,1:09:00.96,1:09:02.54,Default,,0,0,0,,That's great.
+Dialogue: 0,1:09:02.54,1:09:05.26,Default,,0,0,0,,Thank you very much...
+Dialogue: 0,1:09:12.57,1:09:15.33,Default,,0,0,0,,Oomiya-san, good job!
+Dialogue: 0,1:09:37.17,1:09:40.53,Default,,0,0,0,,Those two just look great together.
+Dialogue: 0,1:09:41.19,1:09:45.25,Default,,0,0,0,,Will Sora-san be okay just letting things be like this?
+Dialogue: 0,1:09:48.82,1:09:54.34,Default,,0,0,0,,Doremi-chan and the others walked here from Hourinji.
+Dialogue: 0,1:09:54.34,1:10:00.29,Default,,0,0,0,,Akatsuki-kun from FLAT 4 fought with Kotake and Doremi-chan somewhere over there.
+Dialogue: 0,1:10:01.36,1:10:02.84,Default,,0,0,0,,Let's go down and take a look.
+Dialogue: 0,1:10:02.84,1:10:03.65,Default,,0,0,0,,Okay.
+Dialogue: 0,1:10:03.65,1:10:04.97,Default,,0,0,0,,Sora-san.
+Dialogue: 0,1:10:05.78,1:10:08.45,Default,,0,0,0,,We'll let you two be.
+Dialogue: 0,1:10:08.45,1:10:11.22,Default,,0,0,0,,You understand, right?
+Dialogue: 0,1:10:14.91,1:10:20.78,Default,,0,0,0,,I... I-I I told you! That's not how it is!
+Dialogue: 0,1:10:20.78,1:10:24.39,Default,,0,0,0,,It really isn't...
+Dialogue: 0,1:10:24.39,1:10:26.77,Default,,0,0,0,,It's all up to you.
+Dialogue: 0,1:10:26.77,1:10:29.49,Default,,0,0,0,,But are you really okay with leaving things like this?
+Dialogue: 0,1:10:29.49,1:10:33.95,Default,,0,0,0,,You seem like you're having tons of fun when you're with him.
+Dialogue: 0,1:10:35.31,1:10:39.05,Default,,0,0,0,,Maybe this will help you.
+Dialogue: 0,1:10:40.03,1:10:42.84,Default,,0,0,0,,Just listen to the voice inside your heart.
+Dialogue: 0,1:10:42.84,1:10:46.58,Default,,0,0,0,,You decide by yourself, Sora-san.
+Dialogue: 0,1:10:48.40,1:10:51.63,Default,,0,0,0,,You're right...
+Dialogue: 0,1:10:57.16,1:10:59.75,Default,,0,0,0,,Oh? Where's everyone else?
+Dialogue: 0,1:10:59.75,1:11:02.00,Default,,0,0,0,,They went to buy souvenirs.
+Dialogue: 0,1:11:02.00,1:11:03.49,Default,,0,0,0,,I see.
+Dialogue: 0,1:11:03.49,1:11:05.66,Default,,0,0,0,,And you're fine, Sora-san?
+Dialogue: 0,1:11:05.66,1:11:06.93,Default,,0,0,0,,Yes!
+Dialogue: 0,1:11:18.88,1:11:21.17,Default,,0,0,0,,{\i1}Pirika Pirilala.{\i0}
+Dialogue: 0,1:11:21.17,1:11:23.47,Default,,0,0,0,,{\i1}Grant me courage.{\i0}
+Dialogue: 0,1:11:29.08,1:11:32.18,Default,,0,0,0,,Thank you for the last two days.
+Dialogue: 0,1:11:32.18,1:11:35.88,Default,,0,0,0,,We had a lot of fun, Oomiya-san.
+Dialogue: 0,1:11:35.88,1:11:38.55,Default,,0,0,0,,Really? Thank goodness.
+Dialogue: 0,1:11:39.87,1:11:41.36,Default,,0,0,0,,What's the matter?
+Dialogue: 0,1:11:41.70,1:11:42.97,Default,,0,0,0,,Sora-san?
+Dialogue: 0,1:11:43.48,1:11:46.76,Default,,0,0,0,,U-Um...
+Dialogue: 0,1:11:46.76,1:11:49.94,Default,,0,0,0,,I have something important to say.
+Dialogue: 0,1:11:49.94,1:11:53.56,Default,,0,0,0,,Well, probably not that important...
+Dialogue: 0,1:11:53.56,1:11:55.47,Default,,0,0,0,,But it is important...
+Dialogue: 0,1:11:55.47,1:11:58.61,Default,,0,0,0,,Maybe just for me, I guess...
+Dialogue: 0,1:11:58.61,1:12:00.36,Default,,0,0,0,,Uh...
+Dialogue: 0,1:12:00.36,1:12:02.57,Default,,0,0,0,,U-Um!
+Dialogue: 0,1:12:04.27,1:12:06.82,Default,,0,0,0,,If you're okay with it...
+Dialogue: 0,1:12:06.82,1:12:08.64,Default,,0,0,0,,Um...
+Dialogue: 0,1:12:09.79,1:12:14.00,Default,,0,0,0,,Can we first start going out as friends?
+Dialogue: 0,1:12:25.35,1:12:29.55,Default,,0,0,0,,I'm not the kind of person you think I am.
+Dialogue: 0,1:12:30.74,1:12:35.04,Default,,0,0,0,,You're talking about uploading our photo as Onpu-chans?
+Dialogue: 0,1:12:35.59,1:12:38.01,Default,,0,0,0,,You knew about it.
+Dialogue: 0,1:12:38.01,1:12:42.43,Default,,0,0,0,,Reika-chan did some research because she was worried about me.
+Dialogue: 0,1:12:42.69,1:12:45.75,Default,,0,0,0,,Then you know about those social media posts?
+Dialogue: 0,1:12:46.68,1:12:48.17,Default,,0,0,0,,Yes.
+Dialogue: 0,1:12:48.17,1:12:50.25,Default,,0,0,0,,I see.
+Dialogue: 0,1:12:50.25,1:12:51.99,Default,,0,0,0,,Then why...
+Dialogue: 0,1:12:51.99,1:12:54.33,Default,,0,0,0,,I don't understand all those posts on social media,
+Dialogue: 0,1:12:54.33,1:12:59.56,Default,,0,0,0,,but the Oomiya I see in real life is kind and wonderful.
+Dialogue: 0,1:13:00.24,1:13:04.06,Default,,0,0,0,,I think you are much more wonderful than me.
+Dialogue: 0,1:13:04.06,1:13:06.02,Default,,0,0,0,,Maybe your intuition isn't that good?
+Dialogue: 0,1:13:10.18,1:13:11.54,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:13:11.54,1:13:15.03,Default,,0,0,0,,Well, we just met.
+Dialogue: 0,1:13:15.03,1:13:17.66,Default,,0,0,0,,I guess it's a bit awkward...
+Dialogue: 0,1:13:18.81,1:13:21.45,Default,,0,0,0,,I'm really terrible.
+Dialogue: 0,1:13:21.45,1:13:24.04,Default,,0,0,0,,Nothing works out, no matter who I go out with.
+Dialogue: 0,1:13:24.04,1:13:25.48,Default,,0,0,0,,No way!
+Dialogue: 0,1:13:25.48,1:13:30.37,Default,,0,0,0,,But didn't we get along just fine these last two days?
+Dialogue: 0,1:13:31.56,1:13:34.45,Default,,0,0,0,,That's because it's only been two days.
+Dialogue: 0,1:13:34.45,1:13:41.59,Default,,0,0,0,,The longer we stay together, the more we hurt each other.
+Dialogue: 0,1:13:41.59,1:13:44.82,Default,,0,0,0,,And one day, I just couldn't take it anymore.
+Dialogue: 0,1:13:46.05,1:13:48.69,Default,,0,0,0,,I thought maybe social media would be better.
+Dialogue: 0,1:13:48.69,1:13:50.86,Default,,0,0,0,,But I even failed online.
+Dialogue: 0,1:13:50.86,1:13:53.53,Default,,0,0,0,,Now I just feel all alone.
+Dialogue: 0,1:13:54.55,1:13:56.08,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:13:56.08,1:13:59.99,Default,,0,0,0,,I'm really a useless man.
+Dialogue: 0,1:14:00.97,1:14:05.60,Default,,0,0,0,,I'm kind of like that, and I don't have many friends either.
+Dialogue: 0,1:14:06.03,1:14:08.92,Default,,0,0,0,,But I still met them.
+Dialogue: 0,1:14:09.47,1:14:14.53,Default,,0,0,0,,We may eventually hurt each other, but I can still call them my friends.
+Dialogue: 0,1:14:15.68,1:14:18.65,Default,,0,0,0,,Doremi-chan brought us together.
+Dialogue: 0,1:14:19.37,1:14:21.63,Default,,0,0,0,,You mean those two?
+Dialogue: 0,1:14:21.63,1:14:25.11,Default,,0,0,0,,I was able to change because of them.
+Dialogue: 0,1:14:25.11,1:14:29.06,Default,,0,0,0,,I never would have been able to confess in the past.
+Dialogue: 0,1:14:30.38,1:14:31.57,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:14:31.57,1:14:33.74,Default,,0,0,0,,You should stop apologizing.
+Dialogue: 0,1:14:33.74,1:14:36.76,Default,,0,0,0,,It somehow hurts, strangely enough.
+Dialogue: 0,1:14:36.76,1:14:37.56,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:14:42.71,1:14:44.70,Default,,0,0,0,,Maybe I can change, too?
+Dialogue: 0,1:14:45.98,1:14:48.23,Default,,0,0,0,,You sure can.
+Dialogue: 0,1:14:48.23,1:14:55.71,Default,,0,0,0,,Someday you will find someone you want to be with, even if you are afraid of hurting them.
+Dialogue: 0,1:14:55.71,1:14:59.58,Default,,0,0,0,,That sounds like Onpu-chan, actually.
+Dialogue: 0,1:14:59.58,1:15:00.60,Default,,0,0,0,,What you just said.
+Dialogue: 0,1:15:01.62,1:15:03.79,Default,,0,0,0,,You hurt me a bit, too.
+Dialogue: 0,1:15:03.79,1:15:05.32,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:15:10.20,1:15:11.65,Default,,0,0,0,,Huh!?
+Dialogue: 0,1:15:11.65,1:15:13.60,Default,,0,0,0,,You were rejected!?
+Dialogue: 0,1:15:13.60,1:15:16.11,Default,,0,0,0,,How dare he reject you, Sora-san!
+Dialogue: 0,1:15:16.11,1:15:17.51,Default,,0,0,0,,I'll go beat him up!
+Dialogue: 0,1:15:17.51,1:15:18.58,Default,,0,0,0,,It's okay!
+Dialogue: 0,1:15:18.58,1:15:21.13,Default,,0,0,0,,I'm not that hurt by it!
+Dialogue: 0,1:15:21.13,1:15:23.00,Default,,0,0,0,,We'll drink a lot!
+Dialogue: 0,1:15:23.00,1:15:24.82,Default,,0,0,0,,We'll be with you all night!
+Dialogue: 0,1:15:24.82,1:15:27.29,Default,,0,0,0,,O-Okay.
+Dialogue: 0,1:15:30.09,1:15:34.00,Default,,0,0,0,,Yeah, you will find someone even more wonderful.
+Dialogue: 0,1:15:34.00,1:15:36.60,Default,,0,0,0,,I'm not talking about that!
+Dialogue: 0,1:15:36.60,1:15:37.87,Default,,0,0,0,,Really?
+Dialogue: 0,1:15:39.57,1:15:43.18,Default,,0,0,0,,I'm just a useless woman.
+Dialogue: 0,1:15:43.18,1:15:45.10,Default,,0,0,0,,Just because my parents were teachers,
+Dialogue: 0,1:15:45.10,1:15:49.81,Default,,0,0,0,,I thought I needed to follow them and applied to college.
+Dialogue: 0,1:15:49.81,1:15:54.74,Default,,0,0,0,,I'm not sure if I ever really wanted to become a teacher.
+Dialogue: 0,1:15:54.74,1:15:58.36,Default,,0,0,0,,I'm a woman who refuses to change.
+Dialogue: 0,1:15:58.36,1:16:02.69,Default,,0,0,0,,And I told him that he can change, for sure.
+Dialogue: 0,1:16:02.69,1:16:05.75,Default,,0,0,0,,How can I say that with such a straight face!?
+Dialogue: 0,1:16:05.75,1:16:08.05,Default,,0,0,0,,Boo boo boo!
+Dialogue: 0,1:16:08.05,1:16:12.98,Default,,0,0,0,,I may be the world's unluckiest pretty girl.
+Dialogue: 0,1:16:12.98,1:16:16.97,Default,,0,0,0,,Pretty girl, my butt. Look at the state I'm in.
+Dialogue: 0,1:16:16.97,1:16:19.31,Default,,0,0,0,,There now, forget about pretty girls.
+Dialogue: 0,1:16:19.31,1:16:20.54,Default,,0,0,0,,Drink up, drink up.
+Dialogue: 0,1:16:20.54,1:16:24.71,Default,,0,0,0,,Yes, just drink your sorrows away.
+Dialogue: 0,1:16:25.81,1:16:27.64,Default,,0,0,0,,Excuse me.
+Dialogue: 0,1:16:31.04,1:16:32.40,Default,,0,0,0,,Oh.
+Dialogue: 0,1:16:32.40,1:16:34.35,Default,,0,0,0,,This photo...
+Dialogue: 0,1:16:34.35,1:16:38.77,Default,,0,0,0,,I told him to send it to me when we separated.
+Dialogue: 0,1:16:39.50,1:16:44.00,Default,,0,0,0,,He said that he already deleted it from his social media account.
+Dialogue: 0,1:16:44.00,1:16:47.27,Default,,0,0,0,,It's the first photo he took of the four of us...
+Dialogue: 0,1:16:47.27,1:16:52.71,Default,,0,0,0,,Why am I making such a face... Jeez.
+Dialogue: 0,1:16:53.61,1:16:56.20,Default,,0,0,0,,It's a great photo.
+Dialogue: 0,1:16:56.20,1:16:57.47,Default,,0,0,0,,Yes.
+Dialogue: 0,1:17:05.08,1:17:06.40,Default,,0,0,0,,Are you okay?
+Dialogue: 0,1:17:06.40,1:17:09.25,Default,,0,0,0,,Huh? That's weird.
+Dialogue: 0,1:17:10.31,1:17:15.11,Default,,0,0,0,,Maybe I really liked him.
+Dialogue: 0,1:17:26.50,1:17:27.82,Default,,0,0,0,,Thank you.
+Dialogue: 0,1:17:53.45,1:17:56.17,Default,,0,0,0,,We're not finished yet!
+Dialogue: 0,1:17:56.17,1:17:59.31,Default,,0,0,0,,Let's go drink more!
+Dialogue: 0,1:17:59.31,1:18:02.97,Default,,0,0,0,,No more restaurants are open at this time.
+Dialogue: 0,1:18:02.97,1:18:06.79,Default,,0,0,0,,We should have bought some beer at that convenience store!
+Dialogue: 0,1:18:06.79,1:18:09.09,Default,,0,0,0,,Do you want me to go back and buy some?
+Dialogue: 0,1:18:09.09,1:18:11.81,Default,,0,0,0,,We can't go back now!
+Dialogue: 0,1:18:11.81,1:18:13.55,Default,,0,0,0,,Hey! That's dangerous!
+Dialogue: 0,1:18:16.14,1:18:18.01,Default,,0,0,0,,Are you two okay?
+Dialogue: 0,1:18:19.71,1:18:23.62,Default,,0,0,0,,Jeez, what are you two doing?
+Dialogue: 0,1:18:26.77,1:18:29.87,Default,,0,0,0,,Ow...
+Dialogue: 0,1:18:29.87,1:18:33.48,Default,,0,0,0,,Hey, that's why I hate getting drunk.
+Dialogue: 0,1:18:33.48,1:18:34.88,Default,,0,0,0,,Reika-chan, look.
+Dialogue: 0,1:18:36.58,1:18:37.94,Default,,0,0,0,,Wow.
+Dialogue: 0,1:18:48.65,1:18:51.63,Default,,0,0,0,,If only magic really existed.
+Dialogue: 0,1:18:52.99,1:18:55.20,Default,,0,0,0,,Then maybe we could meet Doremi-chan.
+Dialogue: 0,1:18:55.20,1:18:57.83,Default,,0,0,0,,Sora-san, you're so childish.
+Dialogue: 0,1:18:58.34,1:19:03.10,Default,,0,0,0,,But it's all thanks to Doremi-chan that we became friends.
+Dialogue: 0,1:19:03.10,1:19:06.21,Default,,0,0,0,,I want to say thanks to her.
+Dialogue: 0,1:19:06.89,1:19:10.75,Default,,0,0,0,,I'm sure our feelings will reach her, underneath such a beautiful moonlight.
+Dialogue: 0,1:19:12.20,1:19:16.66,Default,,0,0,0,,Then let's put our powers together and perform a Magical Stage.
+Dialogue: 0,1:19:18.49,1:19:21.80,Default,,0,0,0,,Pirika Pirilala Carefreely!
+Dialogue: 0,1:19:22.31,1:19:25.37,Default,,0,0,0,,Paipai Ponpoi Flexibly!
+Dialogue: 0,1:19:25.37,1:19:29.03,Default,,0,0,0,,Pameruku Laruku Loudly!
+Dialogue: 0,1:19:30.18,1:19:32.13,Default,,0,0,0,,Magical Stage.
+Dialogue: 0,1:19:32.85,1:19:35.57,Default,,0,0,0,,We want to give our thanks to Doremi-chan.
+Dialogue: 0,1:19:51.85,1:19:54.32,Default,,0,0,0,,You can't just go in there!
+Dialogue: 0,1:19:54.32,1:19:55.89,Default,,0,0,0,,Doremi-chan!?
+Dialogue: 0,1:19:55.89,1:19:58.95,Default,,0,0,0,,They're adults, and they don't know that?
+Dialogue: 0,1:19:58.95,1:20:00.52,Default,,0,0,0,,They're just drunk.
+Dialogue: 0,1:20:00.52,1:20:01.92,Default,,0,0,0,,Stop staring at them.
+Dialogue: 0,1:20:01.92,1:20:02.65,Default,,0,0,0,,Let's go.
+Dialogue: 0,1:20:07.32,1:20:09.15,Default,,0,0,0,,No way.
+Dialogue: 0,1:20:09.15,1:20:10.17,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:20:10.17,1:20:12.34,Default,,0,0,0,,That scared me.
+Dialogue: 0,1:20:13.19,1:20:18.03,Default,,0,0,0,,Doremi-chan and the others never became witches in the end, right?
+Dialogue: 0,1:20:18.63,1:20:21.13,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,1:20:21.56,1:20:23.43,Default,,0,0,0,,That's right.
+Dialogue: 0,1:20:23.43,1:20:27.25,Default,,0,0,0,,But everyone achieved their own wishes without using magic.
+Dialogue: 0,1:20:28.53,1:20:30.02,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:20:30.02,1:20:35.71,Default,,0,0,0,,In other words, we need to throw away our magic someday and become adults.
+Dialogue: 0,1:20:35.71,1:20:37.28,Default,,0,0,0,,I don't want that!
+Dialogue: 0,1:20:37.28,1:20:39.45,Default,,0,0,0,,That girl from before?
+Dialogue: 0,1:20:39.45,1:20:42.34,Default,,0,0,0,,But when you become an adult, then all of a sudden...
+Dialogue: 0,1:20:42.34,1:20:43.83,Default,,0,0,0,,I will not forget!
+Dialogue: 0,1:20:43.83,1:20:45.74,Default,,0,0,0,,Never, ever! Even after I become an adult!
+Dialogue: 0,1:20:45.74,1:20:46.93,Default,,0,0,0,,Me, too!
+Dialogue: 0,1:20:46.93,1:20:49.48,Default,,0,0,0,,It was so much fun! I will never forget!
+Dialogue: 0,1:20:49.48,1:20:52.97,Default,,0,0,0,,Hmph! Hmph! Daddy's an idiot!
+Dialogue: 0,1:20:52.97,1:20:55.01,Default,,0,0,0,,W-Wait! I'm sorry!
+Dialogue: 0,1:20:57.68,1:20:58.92,Default,,0,0,0,,What's wrong?
+Dialogue: 0,1:21:01.85,1:21:03.34,Default,,0,0,0,,Hey, what's wrong with you?
+Dialogue: 0,1:21:03.34,1:21:04.87,Default,,0,0,0,,That's how it is.
+Dialogue: 0,1:21:04.87,1:21:06.18,Default,,0,0,0,,Huh?
+Dialogue: 0,1:21:06.18,1:21:10.35,Default,,0,0,0,,We thought that Doremi-chan was amazing.
+Dialogue: 0,1:21:10.35,1:21:15.66,Default,,0,0,0,,She made lots and lots of friends, and on the day of her graduation, everyone came to see her.
+Dialogue: 0,1:21:15.66,1:21:18.25,Default,,0,0,0,,Completely different from my graduation.
+Dialogue: 0,1:21:18.25,1:21:21.82,Default,,0,0,0,,When I saw that episode, I realized.
+Dialogue: 0,1:21:22.25,1:21:27.18,Default,,0,0,0,,She didn't use magic, but it was like magic.
+Dialogue: 0,1:21:28.62,1:21:35.13,Default,,0,0,0,,Maybe Doremi-chan already had magic within her from the very beginning?
+Dialogue: 0,1:21:37.42,1:21:39.80,Default,,0,0,0,,Magic within her?
+Dialogue: 0,1:21:40.65,1:21:42.18,Default,,0,0,0,,From how I see it,
+Dialogue: 0,1:21:42.18,1:21:48.47,Default,,0,0,0,,the successful Mire-san and the talented artist Reika-chan are both magic users.
+Dialogue: 0,1:21:48.47,1:21:53.40,Default,,0,0,0,,Then Sora-san, the one who thinks things through, is also a magic user.
+Dialogue: 0,1:21:53.40,1:21:54.21,Default,,0,0,0,,That's right.
+Dialogue: 0,1:21:54.21,1:21:57.06,Default,,0,0,0,,We both may have been rash at times.
+Dialogue: 0,1:21:57.52,1:22:00.50,Default,,0,0,0,,I'm just indecisive, that's all.
+Dialogue: 0,1:22:00.50,1:22:06.70,Default,,0,0,0,,No, you think about others as well as yourself.
+Dialogue: 0,1:22:06.70,1:22:08.79,Default,,0,0,0,,That's your magic, Sora-san.
+Dialogue: 0,1:22:09.25,1:22:11.80,Default,,0,0,0,,Sora-san, thank you!
+Dialogue: 0,1:22:11.80,1:22:16.86,Default,,0,0,0,,Thanks to you, I grew to love drawing even more.
+Dialogue: 0,1:22:16.86,1:22:18.14,Default,,0,0,0,,Reika-chan.
+Dialogue: 0,1:22:18.14,1:22:22.43,Default,,0,0,0,,Because this is my magic!
+Dialogue: 0,1:22:23.59,1:22:25.82,Default,,0,0,0,,I'm getting excited!
+Dialogue: 0,1:22:26.55,1:22:34.16,Default,,0,0,0,,I think I stuck with my art because I wanted to go back to those times with my father.
+Dialogue: 0,1:22:34.16,1:22:39.51,Default,,0,0,0,,But I realize now that's kinda like looking backwards.
+Dialogue: 0,1:22:39.51,1:22:41.98,Default,,0,0,0,,You thought things through regarding your father?
+Dialogue: 0,1:22:41.98,1:22:44.27,Default,,0,0,0,,I wonder.
+Dialogue: 0,1:22:44.27,1:22:50.82,Default,,0,0,0,,But that weird feeling of indecisiveness and frustration seem to have gone away.
+Dialogue: 0,1:22:51.50,1:22:55.24,Default,,0,0,0,,Now I just want to study art for myself.
+Dialogue: 0,1:22:55.24,1:23:00.85,Default,,0,0,0,,I hope I can be like the two of you and search for my own future by myself.
+Dialogue: 0,1:23:01.44,1:23:08.03,Default,,0,0,0,,Jeez, jeez, jeez, that sounded so embarrassing!
+Dialogue: 0,1:23:08.97,1:23:10.71,Default,,0,0,0,,Really?
+Dialogue: 0,1:23:10.71,1:23:14.07,Default,,0,0,0,,Seems like we all found something we want to do.
+Dialogue: 0,1:23:16.40,1:23:19.59,Default,,0,0,0,,I want to open a store.
+Dialogue: 0,1:23:19.59,1:23:23.84,Default,,0,0,0,,A store where I can import items obtained via fair trade.
+Dialogue: 0,1:23:23.84,1:23:25.50,Default,,0,0,0,,Perhaps a cafe?
+Dialogue: 0,1:23:25.50,1:23:28.86,Default,,0,0,0,,I want to draw something that can bring joy to someone.
+Dialogue: 0,1:23:28.86,1:23:32.85,Default,,0,0,0,,I need to earn lots of money so I can study abroad.
+Dialogue: 0,1:23:33.49,1:23:40.03,Default,,0,0,0,,I want to start a boarding school that can help children like Makita-kun.
+Dialogue: 0,1:23:41.56,1:23:44.24,Default,,0,0,0,,I'm thinking of buying a store.
+Dialogue: 0,1:23:44.24,1:23:48.07,Default,,0,0,0,,Then perhaps we can start our dreams there together?
+Dialogue: 0,1:23:48.07,1:23:50.62,Default,,0,0,0,,The three of us, our dreams together.
+Dialogue: 0,1:23:50.62,1:23:53.12,Default,,0,0,0,,Our magic...
+Dialogue: 0,1:23:53.12,1:23:55.89,Default,,0,0,0,,Just like Magical Stage.
+Dialogue: 0,1:23:56.14,1:23:59.50,Default,,0,0,0,,I already have the store's location and name in mind.
+Dialogue: 0,1:24:00.43,1:24:01.71,Default,,0,0,0,,I know!
+Dialogue: 0,1:24:02.47,1:24:04.47,Default,,0,0,0,,Maho-dou!
+Dialogue: 0,1:24:04.47,1:24:05.87,Default,,0,0,0,,How does that look?
+Dialogue: 0,1:24:05.87,1:24:07.02,Default,,0,0,0,,Okay!
+Dialogue: 0,1:24:07.02,1:24:08.38,Default,,0,0,0,,Looks good!
+Dialogue: 0,1:24:08.38,1:24:09.32,Default,,0,0,0,,Wow!
+Dialogue: 0,1:24:12.67,1:24:14.71,Default,,0,0,0,,Mire-san, what about this?
+Dialogue: 0,1:24:14.71,1:24:16.80,Default,,0,0,0,,Yes, right over there.
+Dialogue: 0,1:24:37.03,1:24:38.90,Default,,0,0,0,,It looks pretty good.
+Dialogue: 0,1:24:38.90,1:24:42.04,Default,,0,0,0,,It's the starting point for our new dreams.
+Dialogue: 0,1:24:42.04,1:24:43.02,Default,,0,0,0,,Yes!
+Dialogue: 0,1:24:46.89,1:24:48.63,Default,,0,0,0,,Dandelions?
+Dialogue: 0,1:24:49.05,1:24:51.05,Default,,0,0,0,,It's autumn, though.
+Dialogue: 0,1:25:21.14,1:25:22.71,Default,,0,0,0,,Hi!
+Dialogue: 0,1:25:26.45,1:25:28.03,Default,,0,0,0,,Welcome!
+Dialogue: 0,1:25:28.03,1:25:30.02,Default,,0,0,0,,You're making goods?
+Dialogue: 0,1:25:30.02,1:25:31.17,Default,,0,0,0,,Yep!
+Dialogue: 0,1:25:31.17,1:25:32.91,Default,,0,0,0,,So many!
+Dialogue: 0,1:25:32.91,1:25:35.38,Default,,0,0,0,,We have to sell a lot today!
+Dialogue: 0,1:25:35.89,1:25:37.55,Default,,0,0,0,,That's...
+Dialogue: 0,1:25:37.55,1:25:39.59,Default,,0,0,0,,Me when I was a child?
+Dialogue: 0,1:25:39.59,1:25:41.50,Default,,0,0,0,,Us?
+Dialogue: 0,1:25:41.50,1:25:44.09,Default,,0,0,0,,Have you decided what you want to do?
+Dialogue: 0,1:25:45.24,1:25:50.08,Default,,0,0,0,,I want to open a flower shop! A clothing store! And...
+Dialogue: 0,1:25:50.08,1:25:52.34,Default,,0,0,0,,I want to open a cake shop.
+Dialogue: 0,1:25:52.63,1:25:55.82,Default,,0,0,0,,I... I want to be a cat!
+Dialogue: 0,1:25:55.82,1:25:57.65,Default,,0,0,0,,A cat?
+Dialogue: 0,1:25:57.65,1:26:00.07,Default,,0,0,0,,Seems like you'll be quite a handful when you grow up.
+Dialogue: 0,1:26:02.32,1:26:05.94,Default,,0,0,0,,At the time, I could become anything I wished for.
+Dialogue: 0,1:26:05.94,1:26:09.46,Default,,0,0,0,,I believed that one day, I could use magic.
+Dialogue: 0,1:26:10.87,1:26:12.27,Default,,0,0,0,,Don't worry.
+Dialogue: 0,1:26:13.12,1:26:17.03,Default,,0,0,0,,Magic exists inside your hearts.
+Dialogue: 0,1:26:17.67,1:26:21.58,Default,,0,0,0,,With your own magic, you can go anywhere.
+Dialogue: 0,1:26:21.92,1:26:24.13,Default,,0,0,0,,Hey! Ojamajos!
+Dialogue: 0,1:26:24.13,1:26:26.89,Default,,0,0,0,,It's Majo Rika! Let's go!
+Dialogue: 0,1:26:52.81,1:26:55.49,Default,,0,0,0,,Hey! Let's go already!
+Dialogue: 0,1:27:09.01,1:27:10.54,Default,,0,0,0,,Ouch...
+Dialogue: 0,1:27:12.24,1:27:14.62,Default,,0,0,0,,Go!
+Dialogue: 0,1:27:41.27,1:27:42.37,Default,,0,0,0,,Let's go!
+Dialogue: 0,1:27:42.37,1:27:45.22,Default,,0,0,0,,Towards the me that I want to become now!
+Dialogue: 0,1:31:33.09,1:31:37.02,Default,,0,0,0,,Happy, lucky! For all of you!
+Dialogue: 0,1:31:33.09,1:31:37.02,Default,,0,0,0,,{\an8}See you soon!
+Dialogue: 0,0:04:35.12,0:04:36.99,Opening,,0,0,0,,{\an2}Shock shock DON DON!!
+Dialogue: 0,0:04:35.12,0:04:36.99,Opening,,0,0,0,,{\an8}Dokkiri dokkiri DON DON!!
+Dialogue: 0,0:04:36.99,0:04:42.30,Opening,,0,0,0,,{\an2}What'd you do if you had a strange power? (What to do?)
+Dialogue: 0,0:04:36.99,0:04:42.30,Opening,,0,0,0,,{\an8}Fushigi na chikara ga waitara doushiyo? (Dousuru?)
+Dialogue: 0,0:04:42.30,0:04:44.43,Opening,,0,0,0,,{\an2}Surprise, surprise BINBIN!!
+Dialogue: 0,0:04:42.30,0:04:44.43,Opening,,0,0,0,,{\an8}Bikkuri bikkuri BINBIN!!
+Dialogue: 0,0:04:44.43,0:04:49.15,Opening,,0,0,0,,{\an2}Everything'd be so wonderful, right? (Sure it would!)
+Dialogue: 0,0:04:44.43,0:04:49.15,Opening,,0,0,0,,{\an8}Nandaka tottemo suteki ne ii desho! (Ii yo ne!)
+Dialogue: 0,0:04:49.15,0:04:52.97,Opening,,0,0,0,,{\an2}Surely everyday would be like Sunday.
+Dialogue: 0,0:04:49.15,0:04:52.97,Opening,,0,0,0,,{\an8}Kitto mainichi ga nichiyoubi
+Dialogue: 0,0:04:52.97,0:04:56.41,Opening,,0,0,0,,{\an2}School would be like an amusement park.
+Dialogue: 0,0:04:52.97,0:04:56.41,Opening,,0,0,0,,{\an8}Gakkou no naka ni yuuenchi
+Dialogue: 0,0:04:56.41,0:05:02.70,Opening,,0,0,0,,{\an2}Just throw all the annoying homework in the trash.
+Dialogue: 0,0:04:56.41,0:05:02.70,Opening,,0,0,0,,{\an8}Yana shukudai wa zenbu gomi bako ni sutechae
+Dialogue: 0,0:05:03.72,0:05:07.63,Opening,,0,0,0,,{\an2}Even when you have to read.
+Dialogue: 0,0:05:03.72,0:05:07.63,Opening,,0,0,0,,{\an8}Kyoukasho mite mo
+Dialogue: 0,0:05:07.63,0:05:11.12,Opening,,0,0,0,,{\an2}You don't have to write.
+Dialogue: 0,0:05:07.63,0:05:11.12,Opening,,0,0,0,,{\an8}Kaitenaikedo
+Dialogue: 0,0:05:11.12,0:05:18.61,Opening,,0,0,0,,{\an2}Even if you ask the kittens, they look the other way.
+Dialogue: 0,0:05:11.12,0:05:18.61,Opening,,0,0,0,,{\an8}Koneko ni kiite mo soppo mukukedo
+Dialogue: 0,0:05:18.99,0:05:21.40,Opening,,0,0,0,,{\an2}But is it really possible?
+Dialogue: 0,0:05:18.99,0:05:21.40,Opening,,0,0,0,,{\an8}Demone moshikashite hontou ni
+Dialogue: 0,0:05:21.60,0:05:25.61,Opening,,0,0,0,,{\an2}To do all that, do you know!?
+Dialogue: 0,0:05:21.60,0:05:25.61,Opening,,0,0,0,,{\an8}Dekichau kamo shirenai yo!?
+Dialogue: 0,0:05:26.63,0:05:30.42,Opening,,0,0,0,,{\an2}With a loud voice, say Pirikapiri Lala.
+Dialogue: 0,0:05:26.63,0:05:30.42,Opening,,0,0,0,,{\an8}Ooki na koe de Pirikapiri Lala
+Dialogue: 0,0:05:30.42,0:05:34.45,Opening,,0,0,0,,{\an2}Sing with all your heart and have fun.
+Dialogue: 0,0:05:30.42,0:05:34.45,Opening,,0,0,0,,{\an8}Hashai de sawai de utachae
+Dialogue: 0,0:05:34.45,0:05:35.01,Opening,,0,0,0,,{\an2}Papa,
+Dialogue: 0,0:05:34.45,0:05:35.01,Opening,,0,0,0,,{\an8}Papa
+Dialogue: 0,0:05:35.01,0:05:35.35,Opening,,0,0,0,,{\an2}Mama,
+Dialogue: 0,0:05:35.01,0:05:35.35,Opening,,0,0,0,,{\an8}Mama
+Dialogue: 0,0:05:35.35,0:05:36.11,Opening,,0,0,0,,{\an2}Teachers,
+Dialogue: 0,0:05:35.35,0:05:36.11,Opening,,0,0,0,,{\an8}Sensei,
+Dialogue: 0,0:05:36.11,0:05:37.43,Opening,,0,0,0,,{\an2}Nagging old men,
+Dialogue: 0,0:05:36.11,0:05:37.43,Opening,,0,0,0,,{\an8}Gamigami ojisan
+Dialogue: 0,0:05:37.43,0:05:41.76,Opening,,0,0,0,,{\an2}[Shut up!] They erupted like a volcano.
+Dialogue: 0,0:05:37.43,0:05:41.76,Opening,,0,0,0,,{\an8}[Urusaai] nantene kazan ga daifunka
+Dialogue: 0,0:05:41.76,0:05:44.82,Opening,,0,0,0,,{\an2}Sound it to the skies Pirikapiri Lala.
+Dialogue: 0,0:05:41.76,0:05:44.82,Opening,,0,0,0,,{\an8}Osora ni hibike Pirikapiri Lala
+Dialogue: 0,0:05:44.82,0:05:48.95,Opening,,0,0,0,,{\an2}Let's fly around without a care.
+Dialogue: 0,0:05:44.82,0:05:48.95,Opening,,0,0,0,,{\an8}Tonde hashitte mawacchae
+Dialogue: 0,0:05:48.95,0:05:52.52,Opening,,0,0,0,,{\an2}Got 3 points for my test, but full points for my smile.
+Dialogue: 0,0:05:48.95,0:05:52.52,Opening,,0,0,0,,{\an8}TEST de 3 ten egao wa manten
+Dialogue: 0,0:05:52.52,0:05:54.64,Opening,,0,0,0,,{\an2}My heart trembles,
+Dialogue: 0,0:05:52.52,0:05:54.64,Opening,,0,0,0,,{\an8}Dokidoki wakuwaku wa
+Dialogue: 0,0:05:54.64,0:05:59.49,Opening,,0,0,0,,{\an2}On and on, forever and ever, on and on.
+Dialogue: 0,0:05:54.64,0:05:59.49,Opening,,0,0,0,,{\an8}Nenjuumukyuu zutto zutto ne nenjuu mukyuu
+Dialogue: 0,0:01:58.49,0:02:01.95,IntroMire,,0,0,0,,{\an4\pos(50,150)}Yoshizuki Mire (27)\NWorks for a\N large trading\Ncompany
+Dialogue: 0,0:02:01.95,0:02:05.36,Typeset,,0,0,99,,{\an8\fs60)}Aichi University of Education and Culture
+Dialogue: 0,0:02:20.85,0:02:23.25,ClassBoard,,99,99,50,,{\an5\pos(1060,200)\fad(520,0)\fry20\fax-0.05\blur1.2\fay-0.05\c&HD9D4D6&\frz9}Essay\N"Your Favorite Thing"
+Dialogue: 0,0:03:10.72,0:03:14.07,IntroSora,,0,0,0,,{\an4\pos(50,225)\blur1}Nagase Sora\N(22)\N College Student
+Dialogue: 0,0:04:07.60,0:04:11.70,Typeset,,0,0,50,,{\an8\fs60)}Onomichi Okonomiyaki Restaurant - Poppo House
+Dialogue: 0,0:04:21.52,0:04:24.87,ClassBoard,,0,0,0,,{\an5\pos(250,150)\c&H646464&\fs75\blur1}Kawatani Reika (19)\NFreelancer
+Dialogue: 0,0:05:51.03,0:06:00.90,Typeset,,0,0,50,,{\an5\pos(930,240)\fad(3400,920)\fs66}Looking for Magical Doremi
+Dialogue: 0,0:05:52.73,0:06:00.90,Typeset,,50,50,50,,{\an3\pos(1890,1040)\fad(3400,920)\fs35}Translator: Ladholyman\NTimer: Maceart\NEncoder: Puto\NQC: PsychicKid, rctgamer3
+Dialogue: 0,0:05:52.73,0:06:00.90,Typeset,,50,50,50,,{\an1\pos(30,1040)\fad(3400,920)\fs35}Presented by Doremi-fansubs\Nwww.doremi-fansubs.com\N#doremi@irc.rizon.net\Nhttps://discord.gg/ESh37yv
+Dialogue: 0,0:06:26.07,0:06:29.11,Typeset,,0,0,99,,{\an8\fs55)}Ojamajo's Real Location Discovered?\NMaho-dou here in Kamakura!?
+Dialogue: 0,0:10:22.35,0:10:24.23,Typeset,,0,0,99,,{\an8\fs60)}Izakaya - Gyoza is a Drink - Home Store
+Dialogue: 0,0:13:33.70,0:13:39.23,Typeset,,0,0,99,,{\an8\fs60)}Notification of Title Change\NYoshizuki Mire - New Title - General Affairs Section Chief
+Dialogue: 0,0:14:48.78,0:14:51.06,Letter,,0,0,0,,{\an5\pos(970,425)\fs60)\blur1.1}To Nagase Sora-sensei
+Dialogue: 0,0:14:48.78,0:14:51.06,Letter,,0,0,0,,{\an5\pos(800,776)\fs60)\blur1.1}From Makita Yuuji
+Dialogue: 0,0:15:15.47,0:15:16.42,Typeset,,0,0,99,,{\an8\fs60)}Studying Abroad in Italy
+Dialogue: 0,0:15:59.56,0:16:03.00,Typeset,,0,0,99,,{\an8\fs60)}Studying Abroad in Italy
+Dialogue: 0,0:16:57.74,0:16:59.96,Letter,,0,0,0,,{\an4\pos(30,165)\fs44}Ms. Nagase Sora\NHow are you? Thank you so much for complimenting me on my artwork.\NI'm really proud of my drawings so I was very grateful.\NI'm going to a boarding school now and\NI am starting to understand and write more and more kanji.\NI'm also trying to write more in kanji characters, like you told me.\NMakita Yuuji
+Dialogue: 0,0:17:00.22,0:17:01.87,Typeset,,0,0,50,,{\an8\fs60)}Boarding School for Children with Learning Disabilities
+Dialogue: 0,0:20:44.01,0:20:49.62,Typeset,,0,0,50,,{\an8\fs60)}Takayama Station
+Dialogue: 0,0:22:09.43,0:22:10.91,Typeset,,0,0,50,,{\an8\fs60)}Important Cultural Asset\NWada House
+Dialogue: 0,0:23:03.15,0:23:04.63,Typeset,,0,0,50,,{\an8\fs60)}Japanese Bed and Breakfast\NZenjuro
+Dialogue: 0,0:27:48.85,0:27:51.79,Typeset,,0,0,50,,{\an8\fs60)}Takayama Festival Floats Exhibition Hall
+Dialogue: 0,0:31:30.28,0:31:32.27,Typeset,,0,0,99,,{\an8\fs60)}Takayama General Hospital
+Dialogue: 0,0:32:45.65,0:32:48.80,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75}Tamaki Tetsuji
+Dialogue: 0,0:32:48.80,0:32:49.05,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\iclip(m 857 504 l 832 472 824 446 819 427 822 410 826 398 837 395 848 397 862 400 881 415 918 436 931 445 m 985 408 l 965 382 949 364 941 345 936 321 935 303 938 285 945 270 959 265 980 278 1005 300 1035 320 1063 350)}Tamaki Tetsuji
+Dialogue: 0,0:32:48.80,0:32:49.05,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 688 626 l 724 555 737 532 743 524 751 516 755 510 761 505 766 501 777 499 782 501 786 504 788 507 790 513 788 532 797 526 809 492 813 480 816 470 828 455 829 459 835 471 848 490 857 502)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.05,0:32:49.13,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\iclip(m 717 553 l 733 520 750 495 761 483 769 475 775 471 783 470 789 470 795 472 797 475 797 479 794 487 803 478 821 449 817 435 813 420 813 404 813 399 816 394 819 383 823 379 829 377 833 378 843 379 859 389 873 402 900 420 934 444 857 502 740 586 m 968 415 l 951 398 933 375 926 358 921 341 918 329 916 322 915 306 916 296 921 289 921 278 928 270 933 268 942 268 952 276 972 294 988 311 1000 314 1012 324)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.05,0:32:49.13,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\iclip(m 857 503 l 840 482 820 448 817 435 813 420 813 404 813 399 816 394 819 383 823 379 829 377 970 270 1048 359 m 717 553 l 733 520 750 495 761 483 769 475 775 471 783 470 789 470 795 472 424 375 572 710 678 634)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.13,0:32:49.22,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\clip(m 672 636 l 708 553 732 507 748 482 761 466 772 452 746 390 602 475 m 910 377 l 917 388 928 401 939 413 954 428 934 443 913 425 895 410 884 402)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.13,0:32:49.22,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 672 636 l 708 553 732 507 748 482 761 466 772 452 778 444 784 442 792 443 796 445 798 459 814 437 819 453 832 474 847 489 858 505)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.22,0:32:49.30,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\clip(m 938 440 l 913 415 902 402 898 394 887 401 909 423 930 446)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.22,0:32:49.30,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 678 630 l 731 501 752 461 765 443 773 432 782 423 787 420 794 418 802 416 804 416 810 432 818 451 829 473 842 490 851 504 781 557 766 546 756 546 751 550 747 557 748 568 747 583)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.30,0:32:49.38,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 674 630 l 777 389 798 362 797 383 799 409 806 435 817 457 822 466 827 476 833 483 841 494 850 506 786 551 775 544 770 542 764 540 758 538 749 542 746 549 745 561 743 574 744 584)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.38,0:32:49.47,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\clip(m 691 619 l 726 530 746 485 782 400 796 377 730 230 567 309)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.38,0:32:49.47,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 691 619 l 726 530 746 485 783 401 796 377 801 386 798 399 798 417 802 437 810 461 822 481 845 508 780 555 770 549 760 546 755 545 748 548 745 562 744 569 741 586)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.47,0:32:49.55,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\clip(m 704 612 l 736 528 761 472 774 438 789 410 797 400 721 234 560 314 m 879 315 l 895 328 908 341 918 352 924 364 943 380 947 384 944 371 947 364 948 357 949 351 953 349 954 339 957 335 960 331 964 330 939 283)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.47,0:32:49.55,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\c&H363434&\blur0.75\clip(m 704 612 l 736 528 761 472 774 438 789 410 797 400 798 417 799 436 803 453 809 465 822 492 829 505 838 515 776 562 764 555 760 552 752 553 746 560 745 574 742 583)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.55,0:32:49.63,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\clip(m 729 589 l 771 475 793 422 711 238 602 293 m 879 332 l 892 344 906 361 916 377 921 381 937 399 936 383 936 374 938 369 943 364 942 356 943 348 924 307)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.55,0:32:49.63,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 729 589 l 771 475 793 422 796 448 798 460 802 473 811 492 816 505 821 513 825 522 770 564 761 562 754 561 749 563 744 570 741 580)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.63,0:32:49.72,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\clip(m 751 570 l 782 455 756 366 667 415 m 874 343 l 884 352 894 364 905 382 912 396 920 398 931 410 927 394 929 382 929 378 932 374 936 369 937 364 939 359 941 354 924 312)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.63,0:32:49.72,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 751 570 l 782 455 789 439 792 454 794 466 798 480 811 508 822 526 762 570)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.72,0:32:51.09,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\clip(m 763 567 l 770 528 779 483 785 454 795 431 718 235 548 318 698 616 m 936 360 l 932 372 926 385 915 410 910 404 902 389 897 380 876 360 866 350 918 324)}Tamaki Tetsuji
+Dialogue: 0,0:32:49.72,0:32:51.09,HospitalSign,,0,0,0,Shadow,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75\c&H363434&\clip(m 763 567 l 770 528 779 483 785 454 795 431 791 447 791 460 792 473 795 478 799 492 810 516 816 528 m 828 417 l 843 381 844 397 846 412 846 421 848 427 851 439 855 451 839 429 833 421 m 928 414 l 927 405 926 385 915 410 931 426)}Tamaki Tetsuji
+Dialogue: 0,0:41:27.63,0:41:29.82,BusLCD,,0,0,99,,{\an8\pos(960,540)\fs50)\blur1}Hiroshima Station Shinkansen Exit
+Dialogue: 0,0:42:00.21,0:42:02.68,Typeset,,0,0,99,,{\an8\fs50)}Sora: I've sent over a list of okonomiyaki restaurants hiring part time in the area!
+Dialogue: 0,0:42:23.93,0:42:25.52,Typeset,,0,0,99,,{\an8\fs60)}Okonomiyaki Restaurant List
+Dialogue: 0,1:06:55.11,1:06:56.99,Typeset,,0,0,99,,{\an8\fs60)}On a trip with 3 Onpu-chans!\NYay! #OjamajoDoremi\NNice! - 24 comments
+Dialogue: 0,1:24:05.59,1:24:08.89,Typeset,,0,0,99,,{\an8\fad(0,500)\fs60)}Three Months Later...
+Dialogue: 0,1:26:45.18,1:26:46.43,Ending,,0,0,0,,{\a7}Shock shock DON DON!!
+Dialogue: 0,1:26:45.18,1:26:46.43,Ending,,0,0,0,,{\a7}Dokkiri dokkiri DON DON!!
+Dialogue: 0,1:26:46.89,1:26:51.69,Ending,,0,0,0,,{\a7}What'd you do if you had a strange power? (What to do?)
+Dialogue: 0,1:26:46.89,1:26:51.69,Ending,,0,0,0,,{\a7}Fushigi na chikara ga waitara doushiyo? (Dousuru?)
+Dialogue: 0,1:26:51.69,1:26:53.19,Ending,,0,0,0,,{\a7}Surprise, surprise BINBIN!!
+Dialogue: 0,1:26:51.69,1:26:53.19,Ending,,0,0,0,,{\a7}Bikkuri bikkuri BINBIN!!
+Dialogue: 0,1:26:53.19,1:26:57.57,Ending,,0,0,0,,{\a7}Everything'd be so wonderful, right? (Sure it would!)
+Dialogue: 0,1:26:53.19,1:26:57.57,Ending,,0,0,0,,{\a7}Nandaka tottemo suteki ne ii desho! (Ii yo ne!)
+Dialogue: 0,1:26:57.57,1:27:00.82,Ending,,0,0,0,,{\a7}Surely everyday would be like Sunday.
+Dialogue: 0,1:26:57.57,1:27:00.82,Ending,,0,0,0,,{\a7}Kitto mainichi ga nichiyoubi
+Dialogue: 0,1:27:00.82,1:27:04.03,Ending,,0,0,0,,{\a7}School would be like an amusement park.
+Dialogue: 0,1:27:00.82,1:27:04.03,Ending,,0,0,0,,{\a7}Gakkou no naka ni yuuenchi
+Dialogue: 0,1:27:04.03,1:27:09.28,Ending,,0,0,0,,{\a7}Just throw all the annoying homework in the trash.
+Dialogue: 0,1:27:04.03,1:27:09.28,Ending,,0,0,0,,{\a7}Yana shukudai wa zenbu gomi bako ni sutechae
+Dialogue: 0,1:27:10.25,1:27:13.50,Ending,,0,0,0,,{\a7}Even when you have to read.
+Dialogue: 0,1:27:10.25,1:27:13.50,Ending,,0,0,0,,{\a7}Kyoukasho mite mo
+Dialogue: 0,1:27:13.50,1:27:16.64,Ending,,0,0,0,,{\a7}You don't have to write.
+Dialogue: 0,1:27:13.50,1:27:16.64,Ending,,0,0,0,,{\a7}Kaitenaikedo
+Dialogue: 0,1:27:16.96,1:27:23.35,Ending,,0,0,0,,{\a7}Even if you ask the kittens, they look the other way.
+Dialogue: 0,1:27:16.96,1:27:23.35,Ending,,0,0,0,,{\a7}Koneko ni kiite mo soppo mukukedo
+Dialogue: 0,1:27:23.35,1:27:25.56,Ending,,0,0,0,,{\a7}But is it really possible?
+Dialogue: 0,1:27:23.35,1:27:25.56,Ending,,0,0,0,,{\a7}Demone moshikashite hontou ni
+Dialogue: 0,1:27:25.80,1:27:28.85,Ending,,0,0,0,,{\a7}To do all that, do you know!?
+Dialogue: 0,1:27:25.80,1:27:28.85,Ending,,0,0,0,,{\a7}Dekichau kamo shirenai yo!?
+Dialogue: 0,1:27:30.85,1:27:33.77,Ending,,0,0,0,,{\a7}With a loud voice, say Pirikapiri Lala.
+Dialogue: 0,1:27:30.85,1:27:33.77,Ending,,0,0,0,,{\a7}Ooki na koe de Pirikapiri Lala
+Dialogue: 0,1:27:33.77,1:27:37.15,Ending,,0,0,0,,{\a7}Sing with all your heart and have fun.
+Dialogue: 0,1:27:33.77,1:27:37.15,Ending,,0,0,0,,{\a7}Hashai de sawai de utachae
+Dialogue: 0,1:27:37.15,1:27:37.57,Ending,,0,0,0,,{\a7}Papa,
+Dialogue: 0,1:27:37.15,1:27:37.57,Ending,,0,0,0,,{\a7}Papa
+Dialogue: 0,1:27:37.57,1:27:38.07,Ending,,0,0,0,,{\a7}Mama,
+Dialogue: 0,1:27:37.57,1:27:38.07,Ending,,0,0,0,,{\a7}Mama
+Dialogue: 0,1:27:38.07,1:27:38.90,Ending,,0,0,0,,{\a7}Teachers,
+Dialogue: 0,1:27:38.07,1:27:38.90,Ending,,0,0,0,,{\a7}Sensei,
+Dialogue: 0,1:27:38.90,1:27:40.23,Ending,,0,0,0,,{\a7}Nagging old men,
+Dialogue: 0,1:27:38.90,1:27:40.23,Ending,,0,0,0,,{\a7}Gamigami ojisan
+Dialogue: 0,1:27:40.23,1:27:43.49,Ending,,0,0,0,,{\a7}[Shut up!] They erupted like a volcano.
+Dialogue: 0,1:27:40.23,1:27:43.49,Ending,,0,0,0,,{\a7}[Urusaai] nantene kazan ga daifunka
+Dialogue: 0,1:27:43.49,1:27:46.87,Ending,,0,0,0,,{\a7}Sound it to the skies Pirikapiri Lala.
+Dialogue: 0,1:27:43.49,1:27:46.87,Ending,,0,0,0,,{\a7}Osora ni hibike Pirikapiri Lala
+Dialogue: 0,1:27:46.87,1:27:50.16,Ending,,0,0,0,,{\a7}Let's fly around without a care.
+Dialogue: 0,1:27:46.87,1:27:50.16,Ending,,0,0,0,,{\a7}Tonde hashitte mawacchae
+Dialogue: 0,1:27:50.16,1:27:53.33,Ending,,0,0,0,,{\a7}Got 3 points for my test, but full points for my smile.
+Dialogue: 0,1:27:50.16,1:27:53.33,Ending,,0,0,0,,{\a7}TEST de 3 ten egao wa manten
+Dialogue: 0,1:27:53.33,1:27:55.08,Ending,,0,0,0,,{\a7}My heart trembles,
+Dialogue: 0,1:27:53.33,1:27:55.08,Ending,,0,0,0,,{\a7}Dokidoki wakuwaku wa
+Dialogue: 0,1:27:55.08,1:28:00.22,Ending,,0,0,0,,{\a7}On and on, forever and ever, on and on.
+Dialogue: 0,1:27:55.08,1:28:00.22,Ending,,0,0,0,,{\a7}Nenjuumukyuu zutto zutto ne nenjuu mukyuu
+Dialogue: 0,1:28:28.61,1:28:34.82,Default,,0,0,0,,{\an3\fs50\i1}Surrounded by dazzling light
+Dialogue: 0,1:28:28.61,1:28:34.82,Default,,0,0,0,,{\an9\fs50\i1}mabushii hikari ni tsutsumare
+Dialogue: 0,1:28:34.82,1:28:40.68,Default,,0,0,0,,{\an3\fs50\i1}A single smiling flower
+Dialogue: 0,1:28:34.82,1:28:40.68,Default,,0,0,0,,{\an9\fs50\i1}egao no hana ga hitotsu
+Dialogue: 0,1:28:40.68,1:28:47.82,Default,,0,0,0,,{\an3\fs50\i1}And that girl crying in the distance
+Dialogue: 0,1:28:40.68,1:28:47.82,Default,,0,0,0,,{\an9\fs50\i1}tooku de nai teru ano ko mo
+Dialogue: 0,1:28:47.82,1:28:53.64,Default,,0,0,0,,{\an3\fs50\i1}I gently take her hand
+Dialogue: 0,1:28:47.82,1:28:53.64,Default,,0,0,0,,{\an9\fs50\i1}yasashiku te o hiite
+Dialogue: 0,1:28:53.64,1:28:57.17,Default,,0,0,0,,{\an3\fs50\i1}I'm sorry (honestly)
+Dialogue: 0,1:28:53.64,1:28:57.17,Default,,0,0,0,,{\an9\fs50\i1}gomen ne (sunao ni)
+Dialogue: 0,1:28:57.17,1:29:00.36,Default,,0,0,0,,{\an3\fs50\i1}Thank you (if I can say it)
+Dialogue: 0,1:28:57.17,1:29:00.36,Default,,0,0,0,,{\an9\fs50\i1}arigatou (ietara)
+Dialogue: 0,1:29:00.36,1:29:05.46,Default,,0,0,0,,{\an3\fs50\i1}My heart will be warmed
+Dialogue: 0,1:29:00.36,1:29:05.46,Default,,0,0,0,,{\an9\fs50\i1}kokoro ga attakaku naru
+Dialogue: 0,1:29:05.46,1:29:09.62,Default,,0,0,0,,{\an3\fs50\i1}After school (together)
+Dialogue: 0,1:29:05.46,1:29:09.62,Default,,0,0,0,,{\an9\fs50\i1}houkago (issho ni)
+Dialogue: 0,1:29:09.62,1:29:12.68,Default,,0,0,0,,{\an3\fs50\i1}Let's play (it's a promise)
+Dialogue: 0,1:29:09.62,1:29:12.68,Default,,0,0,0,,{\an9\fs50\i1}asobou (yakusoku)
+Dialogue: 0,1:29:12.68,1:29:18.46,Default,,0,0,0,,{\an3\fs50\i1}Pinky swear to my heart
+Dialogue: 0,1:29:12.68,1:29:18.46,Default,,0,0,0,,{\an9\fs50\i1}haato ni yubi kiri shita
+Dialogue: 0,1:29:21.99,1:29:30.83,Default,,0,0,0,,{\an3\fs50\i1}Unraveling the tangled thread
+Dialogue: 0,1:29:21.99,1:29:30.83,Default,,0,0,0,,{\an9\fs50\i1}karanda ito o hodoite
+Dialogue: 0,1:29:30.83,1:29:34.49,Default,,0,0,0,,{\an3\fs50\i1}"I love all of you."
+Dialogue: 0,1:29:30.83,1:29:34.49,Default,,0,0,0,,{\an9\fs50\i1}minna daisuki
+Dialogue: 0,1:29:34.49,1:29:40.05,Default,,0,0,0,,{\an3\fs50\i1}It's a story that will never end
+Dialogue: 0,1:29:34.49,1:29:40.05,Default,,0,0,0,,{\an9\fs50\i1}kono mama itsu itsu made mo
+Dialogue: 0,1:29:40.05,1:29:46.05,Default,,0,0,0,,{\an3\fs50\i1}A never-ending story
+Dialogue: 0,1:29:40.05,1:29:46.05,Default,,0,0,0,,{\an9\fs50\i1}owaranai monogatari
+Dialogue: 0,1:29:57.48,1:30:04.45,Default,,0,0,0,,{\an3\fs50\i1}Even the clouds in the sky
+Dialogue: 0,1:29:57.48,1:30:04.45,Default,,0,0,0,,{\an9\fs50\i1}pokkari ukanda kumo sae
+Dialogue: 0,1:30:04.45,1:30:10.31,Default,,0,0,0,,{\an3\fs50\i1}I don't know why they look so funny
+Dialogue: 0,1:30:04.45,1:30:10.31,Default,,0,0,0,,{\an9\fs50\i1}naze ka okashiku mieru
+Dialogue: 0,1:30:10.31,1:30:16.56,Default,,0,0,0,,{\an3\fs50\i1}That road where we lined up to go home
+Dialogue: 0,1:30:10.31,1:30:16.56,Default,,0,0,0,,{\an9\fs50\i1}narande kaetta ano michi
+Dialogue: 0,1:30:16.56,1:30:22.72,Default,,0,0,0,,{\an3\fs50\i1}A little bit of a detour
+Dialogue: 0,1:30:16.56,1:30:22.72,Default,,0,0,0,,{\an9\fs50\i1}choppiri toumawari
+Dialogue: 0,1:30:22.72,1:30:26.51,Default,,0,0,0,,{\an3\fs50\i1}Two (smiles)
+Dialogue: 0,1:30:22.72,1:30:26.51,Default,,0,0,0,,{\an9\fs50\i1}futatsu no (egao ga)
+Dialogue: 0,1:30:26.51,1:30:29.61,Default,,0,0,0,,{\an3\fs50\i1}A lot (more)
+Dialogue: 0,1:30:26.51,1:30:29.61,Default,,0,0,0,,{\an9\fs50\i1}ippai (fuete ku)
+Dialogue: 0,1:30:29.61,1:30:35.13,Default,,0,0,0,,{\an3\fs50\i1}And they become a bouquet of flowers
+Dialogue: 0,1:30:29.61,1:30:35.13,Default,,0,0,0,,{\an9\fs50\i1}soshite hanataba ni naru
+Dialogue: 0,1:30:35.13,1:30:38.58,Default,,0,0,0,,{\an3\fs50\i1}Small (And big)
+Dialogue: 0,1:30:35.13,1:30:38.58,Default,,0,0,0,,{\an9\fs50\i1}chiisana (ookina)
+Dialogue: 0,1:30:38.58,1:30:41.68,Default,,0,0,0,,{\an3\fs50\i1}And courage (becomes whole)
+Dialogue: 0,1:30:38.58,1:30:41.68,Default,,0,0,0,,{\an9\fs50\i1}yuuki ga (wa ni nari)
+Dialogue: 0,1:30:41.68,1:30:47.46,Default,,0,0,0,,{\an3\fs50\i1}Melting into the sky
+Dialogue: 0,1:30:41.68,1:30:47.46,Default,,0,0,0,,{\an9\fs50\i1}aozora ni tokete iku
+Dialogue: 0,1:30:53.71,1:31:03.48,Default,,0,0,0,,{\an3\fs50\i1}Not letting go of the hands that hold us together
+Dialogue: 0,1:30:53.71,1:31:03.48,Default,,0,0,0,,{\an9\fs50\i1}tsunaidate o hanasazu ni
+Dialogue: 0,1:31:03.48,1:31:05.27,Default,,0,0,0,,{\an3\fs50\i1}"Everyone is my friend"
+Dialogue: 0,1:31:03.48,1:31:05.27,Default,,0,0,0,,{\an9\fs50\i1}"minna tomodachi"
+Dialogue: 0,1:31:06.63,1:31:12.58,Default,,0,0,0,,{\an3\fs50\i1}Just like this, forever and ever
+Dialogue: 0,1:31:06.63,1:31:12.58,Default,,0,0,0,,{\an9\fs50\i1}kono mama itsu itsu made mo
+Dialogue: 0,1:31:12.58,1:31:18.19,Default,,0,0,0,,{\an3\fs50\i1}A never-ending story
+Dialogue: 0,1:31:12.58,1:31:18.19,Default,,0,0,0,,{\an9\fs50\i1}owaranai monogatari
+Dialogue: 0,1:31:18.19,1:31:23.88,Default,,0,0,0,,{\an3\fs50\i1}A never-ending story
+Dialogue: 0,1:31:18.19,1:31:23.88,Default,,0,0,0,,{\an9\fs50\i1}owaranai monogatari
+
+
+Comment: 0,0:05:10.04,0:05:11.71,DoremiUnvoicedThought,Doremi,0,0,0,,{\fs40}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.04,0:05:10.08,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(628,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."{7434/7473}
+Comment: 0,0:05:10.08,0:05:10.12,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(626.5,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.12,0:05:10.16,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(625,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.16,0:05:10.21,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(623.5,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.21,0:05:10.25,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(621,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.25,0:05:10.29,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(619.5,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.29,0:05:10.33,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(617,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.33,0:05:10.37,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(621,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.37,0:05:10.41,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(620,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.41,0:05:10.46,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(619,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.46,0:05:10.50,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(618,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.50,0:05:10.54,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(617,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.54,0:05:10.58,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(616,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:10.58,0:05:10.62,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(615,650)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65}"Witches will look at you with red eyes."
+Comment: 0,0:05:14.17,0:05:16.80,DoremiUnvoicedThought,Doremi,0,0,0,,{\pos(490,642)\fs25\frx0\fry50\i0\bord0.1\frz62\fax-0.65\blur0.5}"Witches hate children and they\Ncan smell children..."{"...with their big noses."}
+Comment: 0,0:32:49.28,0:32:49.36,HospitalSign,,0,0,0,,{\pos(876,430)\fs60)\fay0.2\frx0\fry28\fax-0.4\frz42\blur0.75}Tamaki Tetsuji
+
+

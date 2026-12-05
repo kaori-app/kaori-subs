@@ -1,0 +1,391 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+
+ScriptType: v4.00+
+ScaledBorderAndShadow: yes
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Show_Title,Times New Roman,30,&H00FFFFFF,&H000000FF,&H0004005F,&H00076B82,-1,0,0,0,100,100,0,0,1,4,2,2,0010,0010,0020,1
+Style: Show_Title_Small,Times New Roman,20,&H00FFFFFF,&H000000FF,&H00255579,&H00000000,-1,0,0,0,100,100,0,9.75,1,2,2,8,0235,0343,0030,1
+Style: Ep_Number,Times New Roman,14,&H0008002C,&H000000FF,&H00FFFFFF,&H00A5BFC4,-1,0,0,0,100,100,0,0,1,0,0,5,0287,0287,0000,1
+Style: Ep_Title,Times New Roman,30,&H0004042E,&H000000FF,&H00FFFFFF,&H00A5BFC4,-1,0,0,0,100,100,0,0,1,0,0,2,0010,0010,0018,1
+Style: Char_Left,Times New Roman,24,&H00FFFFFF,&H000000FF,&H0022143D,&H00076B82,-1,0,0,0,100,100,0,0,1,4,2,7,0060,0320,0010,1
+Style: Char_Right,Times New Roman,24,&H00FFFFFF,&H000000FF,&H0022143D,&H00076B82,-1,0,0,0,100,100,0,0,1,4,2,9,0320,0060,0010,1
+Style: sign_2196_19_Kettle,Times New Roman,24,&H00FFFFFF,&H000000FF,&H00504070,&H0048B5B8,-1,0,0,0,100,100,0,0,1,4,2,7,0206,0362,0027,1
+Style: Next_Ep_Preview,Times New Roman,16,&H00000000,&H000000FF,&H00F5F7F7,&H00687380,-1,0,0,0,100,100,0,0,1,2,0,9,0320,0037,0060,1
+Style: Next_Ep_Title,Times New Roman,26,&H00000000,&H000000FF,&H00F5F7F7,&H00687380,-1,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0080,1
+Style: Scroll,Times New Roman,12,&H00263740,&H000000FF,&H00B6CBD1,&H00264F46,0,0,0,0,100,100,0,0,3,4,2,1,0433,0010,0124,1
+Style: Scroll Text,Times New Roman,12,&H00263740,&H000000FF,&H00B6CBD1,&H00264F46,0,0,0,0,100,100,0,0,1,4,2,1,0433,0010,0124,1
+Style: sign_948_7_Tsukumogami_,Times New Roman,24,&H000B1322,&H000000FF,&H00B8D4D9,&H00768065,-1,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_13294_123_Spiral_Pattern,Times New Roman,26,&H00000000,&H000000FF,&H00FFFFFF,&H00E1E27D,-1,0,0,0,100,100,0,0,1,2,3,7,0248,0010,0018,1
+Style: sign_25636_276_Response_1,Times New Roman,16,&H00000000,&H000000FF,&H00D3DFE4,&H00616E7C,-1,0,0,0,100,100,0,0,1,4,0,2,0468,0085,0098,1
+Style: sign_33873_376_Don_t_miss_it_,Times New Roman,24,&H00000000,&H000000FF,&H00F5F7F7,&H00687380,-1,0,0,0,100,100,0,0,1,2,0,8,0242,0242,0020,1
+Style: sign_33927_378_Art_by_Nishijima,Times New Roman,12,&H00FFFFFF,&H000000FF,&H00404040,&H00303030,0,0,0,0,100,100,0,0,1,1,1,3,0462,0038,0045,1
+Style: sign_4365_31_Chikaishi_Chisat,Times New Roman,16,&H0015131B,&H000000FF,&H00D4DEDC,&H00687380,0,0,0,0,100,100,0,0,1,4,0,2,0420,0090,0085,1
+Style: sign_31283_336_Hands_Weave__Wat,Times New Roman,26,&H00000000,&H000000FF,&H00FFFFFF,&H00E1E27D,-1,0,0,0,100,100,0,0,1,2,3,7,0189,0010,0020,1
+Style: sign_33926_405_Illustration_by_,Times New Roman,16,&H00000000,&H000000FF,&H00F5F7F7,&H00687380,-1,0,0,0,100,100,0,0,1,1,0,3,0363,0040,0040,1
+Style: Segment_Title,Times New Roman,24,&H00000000,&H000000FF,&H00FFFFFF,&H00A5BFC4,-1,0,0,0,100,100,0,0,1,1,0,1,0042,0321,0060,1
+Style: sign_27969_323_manga_cover,Times New Roman,12,&H00624461,&H000000FF,&H00D8B4DC,&H00000000,-1,0,0,0,100,100,0,-16,1,2,0,2,0134,0030,0062,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.04,0:00:03.50,Segment_Title,Segment title sign,0000,0000,0000,,{\fad(981,1)\blur2}My Dear Tsukumogami
+Dialogue: 0,0:00:08.52,0:00:13.18,Italics,Kazuya,0000,0000,0000,,My name is Kagami Kazuya, \Nand I live with a particular girl.
+Dialogue: 0,0:00:13.18,0:00:16.00,Main,Kazuya,0000,0000,0000,,Kiriha-san, it's morning.
+Dialogue: 0,0:00:17.07,0:00:20.47,Italics,Kazuya,0000,0000,0000,,Her name is Kiriha-san, and \Nshe's an obi sash tsukumogami.
+Dialogue: 0,0:00:21.77,0:00:24.05,Main,Kazuya,0000,0000,0000,,Wake up, Kiriha-san.
+Dialogue: 0,0:00:24.62,0:00:25.77,Main,Kazuya,0000,0000,0000,,Come on!
+Dialogue: 0,0:00:29.01,0:00:30.44,Main,Kazuya,0000,0000,0000,,You're naked again?!
+Dialogue: 0,0:00:31.19,0:00:35.79,Italics,Kazuya,0000,0000,0000,,Two out of three times, \NKiriha-san will be naked in the morning.
+Dialogue: 0,0:00:36.51,0:00:38.20,Main,Kazuya,0000,0000,0000,,Get dressed already!
+Dialogue: 0,0:00:39.19,0:00:40.72,Main,Kiriha,0000,0000,0000,,Kazuya...
+Dialogue: 0,0:00:44.49,0:00:46.04,Main,Kiriha,0000,0000,0000,,Put my underwear on me!
+Dialogue: 0,0:00:47.12,0:00:48.54,Main,Kazuya,0000,0000,0000,,Again?!
+Dialogue: 0,0:00:52.27,0:00:54.30,Main,Kazuya,0000,0000,0000,,Come on, raise your hips.
+Dialogue: 0,0:00:59.40,0:01:00.67,Main,Kazuya,0000,0000,0000,,Okay, sit up.
+Dialogue: 0,0:01:06.67,0:01:08.04,Main,Kazuya,0000,0000,0000,,Good grief...
+Dialogue: 0,0:01:11.40,0:01:14.49,Main,Kazuya,0000,0000,0000,,Hey, Kiriha-san! Wake up already!
+Dialogue: 0,0:01:16.23,0:01:18.71,Main,Kazuya,0000,0000,0000,,And you buttoned your shirt wrong again!
+Dialogue: 0,0:01:21.20,0:01:22.80,Main,Kiriha,0000,0000,0000,,Fix it for me.
+Dialogue: 0,0:01:23.35,0:01:25.35,Main,Kazuya,0000,0000,0000,,You need to get your act together.
+Dialogue: 0,0:01:25.35,0:01:26.88,Italics,Kazuya,0000,0000,0000,,It takes a lot of effort
+Dialogue: 0,0:01:26.88,0:01:30.68,Italics,Kazuya,0000,0000,0000,,to combat my baser instincts while \Ngetting her dressed every morning.
+Dialogue: 0,0:01:31.82,0:01:33.93,Italics,Kazuya,0000,0000,0000,,That is quite the view...
+Dialogue: 0,0:01:33.93,0:01:35.84,Italics,Kazuya,0000,0000,0000,,No, no, I can't!
+Dialogue: 0,0:01:41.08,0:01:44.10,Main,Students,0000,0000,0000,,{\an8}Huh? Is she a transfer student?
+Dialogue: 0,0:01:41.88,0:01:45.85,Italics,Kiriha,0000,0000,0000,,At school, she does manage \Nto look pretty sharp.
+Dialogue: 0,0:01:46.88,0:01:47.85,Main,Teacher,0000,0000,0000,,Therefore,
+Dialogue: 0,0:01:47.85,0:01:50.66,Main,Teacher,0000,0000,0000,,the area of this parallelogram
+Dialogue: 0,0:01:50.66,0:01:54.01,Main,Teacher,0000,0000,0000,,would be two times that of this triangle,
+Dialogue: 0,0:01:54.01,0:01:56.10,Main,Teacher,0000,0000,0000,,and by multiplying base by height...
+Dialogue: 0,0:01:56.95,0:01:58.58,Main,Teacher,0000,0000,0000,,And based on that,
+Dialogue: 0,0:01:58.58,0:02:02.62,Main,Teacher,0000,0000,0000,,we refer to the intersection of \Nthese two lines on the graph as "a."
+Dialogue: 0,0:02:09.80,0:02:11.63,Main,Kiriha,0000,0000,0000,,Kazuya! You're not eating?
+Dialogue: 0,0:02:11.94,0:02:13.43,Main,Kiriha,0000,0000,0000,,Give me yours, then!
+Dialogue: 0,0:02:14.63,0:02:16.15,Main,Kazuya,0000,0000,0000,,Honestly...
+Dialogue: 0,0:02:16.75,0:02:17.90,Main,Kiriha,0000,0000,0000,,The rolled omelet, too!
+Dialogue: 0,0:02:17.90,0:02:20.37,Main,Kazuya,0000,0000,0000,,Really? You're not shy, are you?
+Dialogue: 0,0:02:20.37,0:02:21.54,Main,Kiriha,0000,0000,0000,,Quickly, now!
+Dialogue: 0,0:02:21.54,0:02:24.64,Italics,Kazuya,0000,0000,0000,,Avoiding attention is... difficult.
+Dialogue: 0,0:02:22.99,0:02:24.89,Main,Kazuya,0000,0000,0000,,{\an8}Then there won't be any for me.
+Dialogue: 0,0:02:25.43,0:02:27.39,Scroll,Sign,0000,0000,0000,,{\fad(193,1)\fs28\an2\pos(517,260)}After School
+Dialogue: 0,0:02:25.43,0:02:27.39,Scroll Text,Sign,0000,0000,0000,,{\fad(193,1)\fs28\an2\pos(517,260)\c&HE6ECED&\bord1.5\shad0\3c&H2C3135&}After School
+Dialogue: 0,0:02:27.39,0:02:31.76,Main,Kiriha,0000,0000,0000,,Sugary, sugary! Oh, how sweet it is!
+Dialogue: 0,0:02:33.87,0:02:37.08,Italics,Kazuya,0000,0000,0000,,I can't lower my guard on the \Nway back from school, either.
+Dialogue: 0,0:02:38.15,0:02:40.03,Main,Sign,0000,0000,0000,,{\fad(1,351)\pos(118,75)\an8\fnTimes New Roman\b1\c&H585D6A&\bord0\shad0\fs19}Sweets Shop\h\h\h\h\h\h\h{\fs24}Kanmi\h\h\h\h\h
+Dialogue: 0,0:02:38.15,0:02:40.65,Main,Sign,0000,0000,0000,,{\3c&H597D3F&\fs12\shad0\bord4\an4\move(288,206,35,206,1530,1988)}Today's \Nspecial:\N{\c&H7CC19F&}pudding{\c&HFFFFFF&}!
+Dialogue: 0,0:02:39.68,0:02:40.65,Main,Kiriha,0000,0000,0000,,Pudding!
+Dialogue: 0,0:02:40.91,0:02:44.10,Italics,Kazuya,0000,0000,0000,,I'm managing our allowances, and...
+Dialogue: 0,0:02:44.10,0:02:47.55,Main,Kiriha,0000,0000,0000,,Come on, Kazuya! It's apparently Pudding Day!
+Dialogue: 0,0:02:47.55,0:02:50.19,Main,Kiriha,0000,0000,0000,,It's the perfect occasion to indulge, isn't it?
+Dialogue: 0,0:02:50.19,0:02:53.29,Main,Kazuya,0000,0000,0000,,It isn't at all! You've already \Nspent too much this month.
+Dialogue: 0,0:02:53.29,0:02:57.47,Italics,Kazuya,0000,0000,0000,,I need to act like a proper tsukumogami \Nmaster sometimes and be firm!
+Dialogue: 0,0:02:59.57,0:03:02.05,Main,Kazuya,0000,0000,0000,,Okay, okay, fine!
+Dialogue: 0,0:03:02.05,0:03:03.55,Main,Crowd,0000,0000,0000,,What's up with that?
+Dialogue: 0,0:03:03.55,0:03:04.70,Main,Crowd,0000,0000,0000,,Good question.
+Dialogue: 0,0:03:04.70,0:03:06.68,Italics,Kazuya,0000,0000,0000,,Or at least... I try to.
+Dialogue: 0,0:03:14.56,0:03:17.32,Italics,Kazuya,0000,0000,0000,,In the end, I usually end up paying anyway.
+Dialogue: 0,0:03:17.32,0:03:21.78,Italics,Kazuya,0000,0000,0000,,This means I have to refrain from \Nbuying the things I want instead.
+Dialogue: 0,0:03:22.73,0:03:23.90,Main,Kiriha,0000,0000,0000,,Kazuya!
+Dialogue: 0,0:03:23.90,0:03:24.45,Italics,Kazuya,0000,0000,0000,,But...
+Dialogue: 0,0:03:25.21,0:03:26.99,Main,Kiriha,0000,0000,0000,,Go on! It's good.
+Dialogue: 0,0:03:34.16,0:03:35.11,Main,Kiriha,0000,0000,0000,,Well?
+Dialogue: 0,0:03:35.11,0:03:36.80,Main,Kazuya,0000,0000,0000,,Yeah, it really is good.
+Dialogue: 0,0:03:36.80,0:03:38.03,Main,Kiriha,0000,0000,0000,,As I said!
+Dialogue: 0,0:03:38.86,0:03:42.63,Italics,Kazuya,0000,0000,0000,,I do like seeing Kiriha-san \Nin a good mood, though.
+Dialogue: 0,0:03:46.90,0:03:51.23,Italics,Kazuya,0000,0000,0000,,Once I'm back in my room, \NI can finally relax. Or so I think...
+Dialogue: 0,0:03:56.68,0:03:59.86,Italics,Kazuya,0000,0000,0000,,Kiriha-san's casual wear is... very casual.
+Dialogue: 0,0:04:01.04,0:04:04.20,Italics,Kazuya,0000,0000,0000,,You might say it's better than her \Nbeing nude, but I'm not so sure...
+Dialogue: 0,0:04:05.03,0:04:09.24,Italics,Kazuya,0000,0000,0000,,given the way it casually \Nrouses my inner beast.
+Dialogue: 0,0:04:10.33,0:04:11.46,Italics,Kazuya,0000,0000,0000,,And then...
+Dialogue: 0,0:04:12.80,0:04:16.25,Italics,Kazuya,0000,0000,0000,,Once a day, my greatest trial awaits.
+Dialogue: 0,0:04:17.77,0:04:18.75,Italics,Kazuya,0000,0000,0000,,Bath time...
+Dialogue: 0,0:04:20.03,0:04:24.26,Italics,Kazuya,0000,0000,0000,,When Kiriha-san takes her bath, \Nshe always drags me along with her.
+Dialogue: 0,0:04:26.79,0:04:28.12,Italics,Kazuya,0000,0000,0000,,Why start with the bottom?!
+Dialogue: 0,0:04:30.67,0:04:31.55,Italics,Kazuya,0000,0000,0000,,So good!
+Dialogue: 0,0:04:32.74,0:04:34.77,Main,Kazuya,0000,0000,0000,,You're leaving them on the floor again?
+Dialogue: 0,0:04:35.74,0:04:37.90,Italics,Kazuya,0000,0000,0000,,There's something visceral about \Nthe lingering body heat...
+Dialogue: 0,0:04:38.34,0:04:39.43,Main,Kiriha,0000,0000,0000,,What's keeping you?
+Dialogue: 0,0:04:40.22,0:04:41.50,Main,Kiriha,0000,0000,0000,,Get in here already.
+Dialogue: 0,0:04:42.54,0:04:44.47,Italics,Kiriha,0000,0000,0000,,And she never even tries to cover up!
+Dialogue: 0,0:04:46.01,0:04:47.28,Main,Kiriha,0000,0000,0000,,What's that?
+Dialogue: 0,0:04:47.54,0:04:50.01,Main,Kiriha,0000,0000,0000,,Already standing at attention?
+Dialogue: 0,0:04:50.80,0:04:52.58,Main,Kazuya,0000,0000,0000,,S-Stop it!
+Dialogue: 0,0:04:52.58,0:04:55.37,Main,Kiriha,0000,0000,0000,,There, there, there, there!
+Dialogue: 0,0:05:00.85,0:05:02.42,Main,Kiriha,0000,0000,0000,,That was no small amount.
+Dialogue: 0,0:05:03.57,0:05:06.64,Italics,Kazuya,0000,0000,0000,,Lately, I feel like I'm not \Nlasting as long as I used to....
+Dialogue: 0,0:05:07.36,0:05:08.07,Main,Kazuya,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:08.85,0:05:09.74,Main,Kiriha,0000,0000,0000,,What is it?
+Dialogue: 0,0:05:09.74,0:05:12.23,Main,Kazuya,0000,0000,0000,,I just realized the sponge isn't there...
+Dialogue: 0,0:05:12.23,0:05:13.72,Main,Kazuya,0000,0000,0000,,I'll go grab a towel.
+Dialogue: 0,0:05:14.95,0:05:17.56,Main,Kiriha,0000,0000,0000,,Why not just use your hands?
+Dialogue: 0,0:05:18.83,0:05:19.87,Italics,Kiriha,0000,0000,0000,,My bare hands?!
+Dialogue: 0,0:05:22.81,0:05:24.97,Main,Kiriha,0000,0000,0000,,O-Okay... here I come.
+Dialogue: 0,0:05:29.63,0:05:30.82,Italics,Kiriha,0000,0000,0000,,Rubbing her body like this
+Dialogue: 0,0:05:32.02,0:05:36.83,Italics,Kiriha,0000,0000,0000,,makes me all the more conscious of \NKiriha-san's petite, supple body,
+Dialogue: 0,0:05:37.64,0:05:40.11,Italics,Kiriha,0000,0000,0000,,whether I want to be or not.
+Dialogue: 0,0:05:44.41,0:05:46.58,Main,Kiriha,0000,0000,0000,,I-I don't know if I should...
+Dialogue: 0,0:05:46.58,0:05:48.95,Main,Kiriha,0000,0000,0000,,What's the issue? Get a move on.
+Dialogue: 0,0:05:50.63,0:05:51.76,Main,Kazuya,0000,0000,0000,,O-Okay!
+Dialogue: 0,0:05:55.67,0:05:57.93,Italics,Kazuya,0000,0000,0000,,S-So soft!
+Dialogue: 0,0:05:58.63,0:06:01.63,Italics,Kazuya,0000,0000,0000,,They're not massive, \Nbut they're so squishy...
+Dialogue: 0,0:06:01.63,0:06:03.94,Italics,Kazuya,0000,0000,0000,,Like marshmallows!
+Dialogue: 0,0:06:05.81,0:06:07.99,Main,Kiriha,0000,0000,0000,,That's enough with the chest.
+Dialogue: 0,0:06:07.99,0:06:09.84,Main,Kazuya,0000,0000,0000,,Sorry! I spaced out.
+Dialogue: 0,0:06:09.84,0:06:11.31,Main,Kazuya,0000,0000,0000,,I'll rinse you off now.
+Dialogue: 0,0:06:12.54,0:06:15.48,Main,Kazuya,0000,0000,0000,,Why? You're not finished yet.
+Dialogue: 0,0:06:16.88,0:06:18.37,Italics,Kazuya,0000,0000,0000,,There, too?!
+Dialogue: 0,0:06:18.84,0:06:19.63,Main,Kazuya,0000,0000,0000,,Here I go...
+Dialogue: 0,0:06:37.87,0:06:39.39,Italics,Kazuya,0000,0000,0000,,Did she just—
+Dialogue: 0,0:06:45.34,0:06:48.48,Italics,Kazuya,0000,0000,0000,,For the first time, I feel like \NI've gotten some retaliation.
+Dialogue: 0,0:06:51.27,0:06:52.78,Main,Kiriha,0000,0000,0000,,Don't get full of yourself.
+Dialogue: 0,0:06:52.78,0:06:54.15,Main,Kazuya,0000,0000,0000,,Whatever do you mean?
+Dialogue: 0,0:06:59.12,0:07:01.92,Italics,Kazuya,0000,0000,0000,,This is my second defeat in \Nthe course of five minutes...
+Dialogue: 0,0:07:04.37,0:07:05.42,Main,Kiriha,0000,0000,0000,,Kazuya!
+Dialogue: 0,0:07:07.49,0:07:08.67,Main,Kiriha,0000,0000,0000,,Let's get to sleep.
+Dialogue: 0,0:07:09.35,0:07:10.28,Main,Kazuya,0000,0000,0000,,Right...
+Dialogue: 0,0:07:14.81,0:07:17.35,Italics,Kazuya,0000,0000,0000,,I managed to make it through \Nanother day, somehow.
+Dialogue: 0,0:07:18.85,0:07:21.85,Italics,Kazuya,0000,0000,0000,,Totally audacious, without a shred of shame...
+Dialogue: 0,0:07:21.85,0:07:24.75,Italics,Kazuya,0000,0000,0000,,Completely free-spirited, and one of a kind.
+Dialogue: 0,0:07:25.81,0:07:30.45,Italics,Kazuya,0000,0000,0000,,Every day with Kiriha-san is full of trouble.
+Dialogue: 0,0:07:31.56,0:07:34.08,Italics,Kazuya,0000,0000,0000,,It's hard to restrain myself, but still...
+Dialogue: 0,0:07:34.73,0:07:38.74,Italics,Kazuya,0000,0000,0000,,I don't want to ruin the way \Nour relationship is now.
+Dialogue: 0,0:07:41.23,0:07:42.96,Italics,Kazuya,0000,0000,0000,,I hope things stay this way forever.
+Dialogue: 0,0:07:43.32,0:07:45.97,Main,Kiriha,0000,0000,0000,,Stop that, Kazuya...
+Dialogue: 0,0:07:46.46,0:07:48.31,Main,Kiriha,0000,0000,0000,,That's not going to fit in there.
+Dialogue: 0,0:07:48.31,0:07:49.55,Main,Kazuya,0000,0000,0000,,What're you dreaming about?!
+Dialogue: 0,0:07:51.15,0:07:55.15,Italics,Kazuya,0000,0000,0000,,I honestly wish these days would never end.
+Dialogue: 0,0:07:55.47,0:08:00.47,Show_Title_Small,Sign,0000,0000,0000,,{\frz0\pos(101,175)\3c&H040044&}Tsugumomo
+Dialogue: 0,0:07:58.08,0:07:59.20,Main,Kiriha,0000,0000,0000,,{\i1}Tsugumomo{\i0}!
+Dialogue: 0,0:08:02.09,0:08:03.73,Italics,Kazuya,0000,0000,0000,,Through a series of events,
+Dialogue: 0,0:08:04.11,0:08:09.87,Italics,Kazuya,0000,0000,0000,,the Kagami household is now hosting \Nour local goddess and her priestess.
+Dialogue: 0,0:08:09.87,0:08:10.73,Main,Kukuri,0000,0000,0000,,Ow, hot!
+Dialogue: 0,0:08:16.31,0:08:17.79,Main,Kiriha,0000,0000,0000,,Hey, Kazuya!
+Dialogue: 0,0:08:19.85,0:08:23.50,Scroll,Sign,0000,0000,0000,,{\an7\pos(86,132)\fs16}Kiriha, who has shrunk\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\h\N\h\h\h\h\h\h\hafter said series of events\h\h\h\h\h\h
+Dialogue: 0,0:08:19.85,0:08:23.50,Scroll Text,Sign,0000,0000,0000,,{\an7\pos(86,132)\fs16\c&HE1E1DF&\3c&H0C1212&\bord1.25\shad0}Kiriha, who has shrunk\N\h\h\h\h\h\h\hafter said series of events
+Dialogue: 0,0:08:20.49,0:08:21.71,Main,,0000,0000,0000,,Let's go to the bathhouse.
+Dialogue: 0,0:08:21.71,0:08:23.50,Main,Kazuya,0000,0000,0000,,Huh? Uh, okay.
+Dialogue: 0,0:08:23.50,0:08:26.00,Segment_Title,Sign,0000,0000,0000,,At the Bathhouse
+Dialogue: 0,0:08:23.50,0:08:26.00,Main,Bathhouse sign,0000,0000,0000,,{\pos(342,200)\fs16\fnTimes New Roman\b1\bord0\shad0\c&H3E3638&\an5\fay.04}Capybara Bathhouse
+Dialogue: 0,0:08:26.98,0:08:30.91,Main,Kiriha,0000,0000,0000,,Nyah! No underpants for you!
+Dialogue: 0,0:08:30.91,0:08:32.83,Main,Kukuri,0000,0000,0000,,Cut that out, Kiriha!
+Dialogue: 0,0:08:35.30,0:08:37.93,Main,Chisato,0000,0000,0000,,Hey! You could hurt yourself running around.
+Dialogue: 0,0:08:38.89,0:08:41.71,Main,Kiriha,0000,0000,0000,,Oh, Chisato! You're here, too?
+Dialogue: 0,0:08:41.71,0:08:44.77,Main,Chisato,0000,0000,0000,,Kiriha-san? What a coincidence.
+Dialogue: 0,0:08:45.68,0:08:47.77,Main,Kukuri,0000,0000,0000,,Hey, if it ain't Chisato!
+Dialogue: 0,0:08:53.21,0:08:54.40,Main,Kukuri,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:08:54.40,0:08:56.28,Main,Chisato,0000,0000,0000,,Uh, nothing...
+Dialogue: 0,0:08:59.68,0:09:01.29,Main,Kiriha,0000,0000,0000,,Last one in's a rotten egg!
+Dialogue: 0,0:09:08.03,0:09:10.30,Main,Chisato,0000,0000,0000,,See? I tried to warn you.
+Dialogue: 0,0:09:11.24,0:09:12.40,Main,Kiriha,0000,0000,0000,,Damn you!
+Dialogue: 0,0:09:21.93,0:09:23.21,Main,Kukuri,0000,0000,0000,,What was that for?!
+Dialogue: 0,0:09:24.19,0:09:25.26,Main,Kukuri,0000,0000,0000,,Cut it out!
+Dialogue: 0,0:09:25.26,0:09:26.32,Main,Chisato,0000,0000,0000,,Honestly...
+Dialogue: 0,0:09:29.22,0:09:31.94,Main,Chisato,0000,0000,0000,,If Kiriha-san and the others are here...
+Dialogue: 0,0:09:33.41,0:09:34.84,Main,Chisato,0000,0000,0000,,Is Kazuya-kun with them?
+Dialogue: 0,0:09:42.23,0:09:45.08,Main,Kukuri,0000,0000,0000,,Yeah! I'm first in!
+Dialogue: 0,0:09:46.96,0:09:49.96,Main,Kiriha,0000,0000,0000,,I have you now!
+Dialogue: 0,0:09:52.23,0:09:55.21,sign_13294_123_Spiral_Pattern,Sign/Kiriha,0000,0000,0000,,{\an8\pos(320,20)\shad2\4c&HF5B359&\bord1\3c&HFCFACB&\blur2}One Thousand Years of Death
+Dialogue: 0,0:09:52.92,0:09:55.21,Main,Sign/Kiriha,0000,0000,0000,,One Thousand Years of Death!
+Dialogue: 0,0:09:57.28,0:09:58.97,Main,Chisato,0000,0000,0000,,What happened?!
+Dialogue: 0,0:09:59.54,0:10:02.97,Main,Kiriha,0000,0000,0000,,Oh, nothing! She just took a bit of a spill.
+Dialogue: 0,0:10:04.19,0:10:05.80,Main,Kukuri,0000,0000,0000,,Chew on that!
+Dialogue: 0,0:10:04.74,0:10:06.98,sign_13294_123_Spiral_Pattern,Sign,0000,0000,0000,,{\an8\pos(320,20)\shad2\4c&HF5B359&\bord1\3c&HFCFACB&\blur2\fs18}Fist of the Water God Secret Technique:\N{\fs24}Watery Grave
+Dialogue: 0,0:10:07.24,0:10:08.96,Main,Kiriha,0000,0000,0000,,What was that for, you poverty goddess?!
+Dialogue: 0,0:10:08.96,0:10:11.88,Main,Kukuri,0000,0000,0000,,Shut yer yap, you rag youkai!
+Dialogue: 0,0:10:17.72,0:10:20.11,Main,Chisato,0000,0000,0000,,Will you two start behaving now?
+Dialogue: 0,0:10:33.74,0:10:36.00,Main,Chisato,0000,0000,0000,,Put some clothes on!
+Dialogue: 0,0:10:40.01,0:10:42.76,Main,Sign,0000,0000,0000,,{\fs10\bord1\shad0\fay-.12\fax.5\b1\an5\3c&HA95038&\fry-7\frx40\pos(374,177)}Porakitan Hemorrhoid Cream
+Dialogue: 0,0:10:44.29,0:10:48.89,Main,Kiriha,0000,0000,0000,,Damn you, Kukuri! This calls for \Nfour-fingered impalement next time!
+Dialogue: 0,0:10:49.77,0:10:54.77,Show_Title_Small,Sign,0000,0000,0000,,{\frz0\pos(539,175)\3c&H040044&}Tsugumomo
+Dialogue: 0,0:10:53.20,0:10:54.46,Main,Chisato,0000,0000,0000,,{\i1}Tsugumomo{\i0}!
+Dialogue: 0,0:10:55.29,0:10:58.28,Segment_Title,Segment Sign,0000,0000,0000,,{\fad(510,1)\blur1}My Dear Master
+Dialogue: 0,0:10:56.83,0:10:59.19,Main,Sunao,0000,0000,0000,,{\an8}Hey! What are you standing around for?
+Dialogue: 0,0:10:59.19,0:11:02.12,Main,Sunao,0000,0000,0000,,You're my property, aren't you?
+Dialogue: 0,0:11:02.12,0:11:04.78,Main,Sunao,0000,0000,0000,,So you should wash my back!
+Dialogue: 0,0:11:04.78,0:11:07.02,Main,Kotetsu,0000,0000,0000,,B-But...
+Dialogue: 0,0:11:07.02,0:11:08.29,Main,Sunao,0000,0000,0000,,But what?
+Dialogue: 0,0:11:08.29,0:11:11.31,Main,Kotetsu,0000,0000,0000,,Tsukumogami or not, I am a boy...
+Dialogue: 0,0:11:11.31,0:11:14.21,Main,Kotetsu,0000,0000,0000,,And... bathing with a girl seems like...
+Dialogue: 0,0:11:14.21,0:11:16.29,Main,Sunao,0000,0000,0000,,Would you quit yapping?
+Dialogue: 0,0:11:16.72,0:11:18.79,Main,Sunao,0000,0000,0000,,Act like a man!
+Dialogue: 0,0:11:20.41,0:11:24.35,Main,Sunao,0000,0000,0000,,Pathetic. You need to get your \Nact together, like my brother.
+Dialogue: 0,0:11:26.21,0:11:27.32,Main,Sunao,0000,0000,0000,,Hey...
+Dialogue: 0,0:11:27.32,0:11:30.01,Main,Sunao,0000,0000,0000,,Yours seems kind of weird.
+Dialogue: 0,0:11:30.42,0:11:32.66,Main,Sunao,0000,0000,0000,,If I remember right, my brother's was more...
+Dialogue: 0,0:11:33.47,0:11:33.81,Main,Kotetsu,0000,0000,0000,,Wait—
+Dialogue: 0,0:11:34.10,0:11:34.89,Main,Sunao,0000,0000,0000,,Like this!
+Dialogue: 0,0:11:36.45,0:11:38.77,Italics,Kotetsu,0000,0000,0000,,And Sunao-sama didn't stop there...
+Dialogue: 0,0:11:38.77,0:11:40.97,Main,Sunao,0000,0000,0000,,Kotetsu, do my homework.
+Dialogue: 0,0:11:41.32,0:11:44.22,Italics,Kotetsu,0000,0000,0000,,She never stops issuing crazy demands...
+Dialogue: 0,0:11:41.32,0:11:44.54,Main,Sunao,0000,0000,0000,,{\an8}Kotetsu, give me your dorayaki.
+Dialogue: 0,0:11:45.35,0:11:48.45,Main,Sunao,0000,0000,0000,,Kotetsu, you're the one who broke that vase.
+Dialogue: 0,0:11:53.05,0:11:54.91,Main,Kotetsu,0000,0000,0000,,I surrender!
+Dialogue: 0,0:11:54.91,0:11:58.09,Main,Sunao,0000,0000,0000,,Kotetsu, you are such a wimp.
+Dialogue: 0,0:12:01.91,0:12:03.34,Main,Kotetsu,0000,0000,0000,,Sunao-sama?
+Dialogue: 0,0:12:09.71,0:12:11.06,Main,Kotetsu,0000,0000,0000,,Sunao-sama...
+Dialogue: 0,0:12:11.06,0:12:15.26,Main,Kotetsu,0000,0000,0000,,Your uniform is going to get all \Nwrinkled if you sleep like that.
+Dialogue: 0,0:12:17.16,0:12:18.93,Main,Sunao,0000,0000,0000,,Shut up.
+Dialogue: 0,0:12:19.40,0:12:21.11,Main,Sunao,0000,0000,0000,,Take it off of me, then.
+Dialogue: 0,0:12:22.60,0:12:23.29,Main,Kotetsu,0000,0000,0000,,But...
+Dialogue: 0,0:12:23.29,0:12:26.12,Main,Sunao,0000,0000,0000,,I'm tired, okay? Hurry up.
+Dialogue: 0,0:12:26.12,0:12:28.77,Main,Kotetsu,0000,0000,0000,,O-Okay. Then...
+Dialogue: 0,0:12:35.26,0:12:38.40,Main,Kotetsu,0000,0000,0000,,Um, what should I do next?
+Dialogue: 0,0:12:38.40,0:12:39.46,Main,Sunao,0000,0000,0000,,It's tight.
+Dialogue: 0,0:12:40.40,0:12:41.13,Main,Sunao,0000,0000,0000,,Around my chest.
+Dialogue: 0,0:12:41.70,0:12:43.36,Main,Koetsu,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:12:46.30,0:12:47.41,Main,Koetsu,0000,0000,0000,,Um...
+Dialogue: 0,0:12:58.59,0:13:00.87,Main,Koetsu,0000,0000,0000,,P-Pardon me.
+Dialogue: 0,0:13:11.22,0:13:15.19,Main,Koetsu,0000,0000,0000,,Um, Sunao-sama, you'll have \Nto raise your rear end...
+Dialogue: 0,0:13:28.15,0:13:29.68,Main,Koetsu,0000,0000,0000,,Sunao-sama!
+Dialogue: 0,0:13:36.19,0:13:37.71,Main,Sunao,0000,0000,0000,,Brother...
+Dialogue: 0,0:13:46.43,0:13:47.79,Main,Kotetsu,0000,0000,0000,,Sleep well.
+Dialogue: 0,0:13:53.20,0:13:58.21,Show_Title_Small,Sign,0000,0000,0000,,{\frz0\pos(539,175)\3c&H040044&}Tsugumomo
+Dialogue: 0,0:13:55.87,0:13:57.11,Main,Sunao,0000,0000,0000,,{\i1}Tsugumomo{\i0}.
+Dialogue: 0,0:13:58.48,0:14:01.21,Segment_Title,Segtitle sign,0000,0000,0000,,{\fad(503,1)\blur1}Kokuyou's Gratitude
+Dialogue: 0,0:14:02.16,0:14:05.11,Italics,Kazuya,0000,0000,0000,,I don't often find myself \Nalone with Kokuyou-san.
+Dialogue: 0,0:14:06.52,0:14:09.13,Italics,Kazuya,0000,0000,0000,,I wonder if I should say something...
+Dialogue: 0,0:14:09.79,0:14:12.03,Italics,Kazuya,0000,0000,0000,,But what should we talk about?
+Dialogue: 0,0:14:12.03,0:14:12.91,Main,Kokuyou,0000,0000,0000,,Kazuya.
+Dialogue: 0,0:14:14.30,0:14:16.73,Main,Kokuyou,0000,0000,0000,,Shall I give you a "boob job"?
+Dialogue: 0,0:14:17.04,0:14:19.66,Main,Kazuya,0000,0000,0000,,A wh-wh-wh-what?!
+Dialogue: 0,0:14:18.83,0:14:20.92,Main,Floating sign,0000,0000,0000,,{\an8\fnTimes New Roman\c&H000000&\3c&HFFFFFF&\shad0\bord3}Boob Job
+Dialogue: 0,0:14:19.66,0:14:21.23,Main,Kokuyou,0000,0000,0000,,Boob job.
+Dialogue: 0,0:14:22.27,0:14:26.99,Main,Floating sign,0000,0000,0000,,I am grateful to you. \NYou've been quite kind to Kukuri-sama.
+Dialogue: 0,0:14:27.30,0:14:31.01,Main,Floating sign,0000,0000,0000,,I've been thinking of a way \Nto show you my gratitude...
+Dialogue: 0,0:14:31.01,0:14:36.75,Main,Floating sign,0000,0000,0000,,However, I'm a crow that has transformed, \Nso I have no idea what you might like.
+Dialogue: 0,0:14:37.26,0:14:41.50,Main,Floating sign,0000,0000,0000,,If I were as adorable as Kukuri-sama,
+Dialogue: 0,0:14:41.50,0:14:45.00,Main,Floating sign,0000,0000,0000,,I'm sure you would enjoy my company more...
+Dialogue: 0,0:14:45.26,0:14:49.26,Main,Floating sign,0000,0000,0000,,But all I have to offer are \Nthese slovenly breasts.
+Dialogue: 0,0:14:49.26,0:14:51.01,Main,Kazuya,0000,0000,0000,,That's not true!
+Dialogue: 0,0:14:51.39,0:14:54.37,Main,Kazuya,0000,0000,0000,,You're pretty, with statuesque features,
+Dialogue: 0,0:14:54.37,0:14:56.87,Main,Kazuya,0000,0000,0000,,and you're tall, like a model!
+Dialogue: 0,0:14:56.87,0:14:59.52,Main,Kazuya,0000,0000,0000,,And having big boobs is a very good thing!
+Dialogue: 0,0:14:59.78,0:15:02.83,Main,Kazuya,0000,0000,0000,,You're a very attractive lady, Kokuyou-san!
+Dialogue: 0,0:15:03.68,0:15:07.52,Main,Kazuya,0000,0000,0000,,Although, it's kind of embarrassing \Nto say all that to your face...
+Dialogue: 0,0:15:08.31,0:15:11.28,Main,Kokuyou,0000,0000,0000,,I've never really been concerned \Nabout my appearance...
+Dialogue: 0,0:15:11.58,0:15:13.88,Main,Kokuyou,0000,0000,0000,,But being praised for it isn't a bad feeling.
+Dialogue: 0,0:15:16.19,0:15:17.29,Main,Kokuyou,0000,0000,0000,,Thank you.
+Dialogue: 0,0:15:19.57,0:15:21.19,Main,Kazuya,0000,0000,0000,,It's no big deal...
+Dialogue: 0,0:15:21.19,0:15:22.29,Main,Kokuyou,0000,0000,0000,,Now, then,
+Dialogue: 0,0:15:22.64,0:15:25.14,Main,Kokuyou,0000,0000,0000,,since you find my appearance suitable...
+Dialogue: 0,0:15:26.52,0:15:28.05,Main,Kokuyou,0000,0000,0000,,Let us begin.
+Dialogue: 0,0:15:33.28,0:15:34.35,Main,Kiriha,0000,0000,0000,,Hey! We're back.
+Dialogue: 0,0:15:34.35,0:15:36.05,Main,Kukuri,0000,0000,0000,,We're ho—
+Dialogue: 0,0:15:37.56,0:15:44.06,Main,Floating sign,0000,0000,0000,,{\an8\fnTimes New Roman\c&H000000&\3c&HFFFFFF&\shad0\bord3\fs10\pos(512.667,142.667)}Boob Job
+Dialogue: 0,0:15:37.87,0:15:40.32,Main,Kukuri,0000,0000,0000,,B-B-B-Boob job?!
+Dialogue: 0,0:15:38.96,0:15:40.62,Main,Kazuya,0000,0000,0000,,No! Not yet!
+Dialogue: 0,0:15:40.62,0:15:43.13,Main,Kokuyou,0000,0000,0000,,Would you care to join us, Kukuri-sama?
+Dialogue: 0,0:15:44.06,0:15:47.57,Main,Kukuri,0000,0000,0000,,You know dang well that I can't!
+Dialogue: 0,0:15:47.57,0:15:49.55,Main,Kokuyou,0000,0000,0000,,My apologies, then.
+Dialogue: 0,0:15:51.21,0:15:52.57,Main,Kukuri,0000,0000,0000,,Quit laughing!
+Dialogue: 0,0:15:52.57,0:15:57.58,Show_Title_Small,Sign,0000,0000,0000,,{\frz0\pos(102,175)\3c&H040044&}Tsugumomo
+Dialogue: 0,0:15:55.82,0:15:57.03,Main,Kokyou,0000,0000,0000,,{\i1}Tsugumomo{\i0}.
+Dialogue: 0,0:15:58.60,0:16:03.62,Segment_Title,Segtitle sign,0000,0000,0000,,{\fad(503,555)\an3\pos(596,300)\blur2}The Last Stand
+Dialogue: 0,0:16:00.99,0:16:03.83,Main,Kiriha,0000,0000,0000,,All right, out with it, Kazuya.
+Dialogue: 0,0:16:03.83,0:16:07.59,Main,Kukuri,0000,0000,0000,,Yeah, Kazuyan. Let's empty that tank.
+Dialogue: 0,0:16:08.26,0:16:11.08,Main,Kiriha,0000,0000,0000,,You need a better grip, \Nor he'll miss his mark.
+Dialogue: 0,0:16:11.62,0:16:13.34,Main,Kukuri,0000,0000,0000,,It's all squishy...
+Dialogue: 0,0:16:13.34,0:16:15.81,Main,Kiriha,0000,0000,0000,,Come, now! Try a bit harder.
+Dialogue: 0,0:16:15.81,0:16:18.36,Main,Kukuri,0000,0000,0000,,Ya gotta have a delicate touch, though.
+Dialogue: 0,0:16:18.36,0:16:20.57,Main,Kazuya,0000,0000,0000,,Why is this happening to me?
+Dialogue: 0,0:16:22.66,0:16:27.86,Scroll,Sign,0000,0000,0000,,{\an1\pos(404,245)\fs18\q2}After the Battle Against Sunao
+Dialogue: 0,0:16:22.66,0:16:27.86,Scroll Text,Sign,0000,0000,0000,,{\fad(175,1)\an1\pos(404,245)\fs18\q2\c&HD8DBDA&\3c&H202222&\bord1.25\shad0}After the Battle Against Sunao
+Dialogue: 0,0:16:22.88,0:16:25.33,Main,Kiriha,0000,0000,0000,,A side effect of Divine Possession...
+Dialogue: 0,0:16:25.33,0:16:27.86,Main,Kiriha,0000,0000,0000,,I didn't think he'd be this \Nexhausted for so long.
+Dialogue: 0,0:16:28.54,0:16:31.74,Main,Kukuri,0000,0000,0000,,You okay, Kazuyan? Does it hurt anywhere?
+Dialogue: 0,0:16:31.74,0:16:34.36,Main,Kazuya,0000,0000,0000,,No, I'm okay. But...
+Dialogue: 0,0:16:34.36,0:16:35.32,Main,Kiriha,0000,0000,0000,,What is it?
+Dialogue: 0,0:16:35.32,0:16:37.63,Main,Kukuri,0000,0000,0000,,What's up? You can tell us anything!
+Dialogue: 0,0:16:38.50,0:16:42.12,Main,Kazuya,0000,0000,0000,,I kinda... need to use the bathroom.
+Dialogue: 0,0:16:42.44,0:16:45.02,Main,Kukuri,0000,0000,0000,,Come on, let's get that outta there.
+Dialogue: 0,0:16:45.02,0:16:48.08,Main,Kazuya,0000,0000,0000,,This really isn't what I was asking for!
+Dialogue: 0,0:16:48.08,0:16:49.88,Main,Kiriha,0000,0000,0000,,It doesn't usually take so long.
+Dialogue: 0,0:16:50.84,0:16:53.62,Main,Kiriha,0000,0000,0000,,This is getting tiresome. \NI'll just wring it out of him.
+Dialogue: 0,0:16:53.62,0:16:54.38,Main,Kazuya,0000,0000,0000,,Wait—
+Dialogue: 0,0:16:54.38,0:16:55.47,Main,Kazuya,0000,0000,0000,,Hang on!
+Dialogue: 0,0:16:56.27,0:16:57.53,Main,Kukuri,0000,0000,0000,,Battle mode!
+Dialogue: 0,0:16:57.53,0:17:01.02,Main,Kazuya,0000,0000,0000,,No! That's not what I was trying to—
+Dialogue: 0,0:17:03.03,0:17:05.35,Main,Kukuri,0000,0000,0000,,It almost got in my eyes!
+Dialogue: 0,0:17:08.09,0:17:09.17,Main,Kukuri,0000,0000,0000,,We're out of options.
+Dialogue: 0,0:17:09.88,0:17:11.88,Main,Kukuri,0000,0000,0000,,This calls for the last resort.
+Dialogue: 0,0:17:12.99,0:17:15.15,Main,Kazuya,0000,0000,0000,,No! Anything but that!
+Dialogue: 0,0:17:16.13,0:17:18.07,Main,Kukuri,0000,0000,0000,,Give it up, Kazuyan!
+Dialogue: 0,0:17:18.66,0:17:20.91,Main,Kukuri,0000,0000,0000,,We ain't got any other choice!
+Dialogue: 0,0:17:22.57,0:17:23.62,Main,Kukuri,0000,0000,0000,,That oughta do!
+Dialogue: 0,0:17:23.62,0:17:25.99,Main,Kiriha,0000,0000,0000,,It suits you, Kazuya.
+Dialogue: 0,0:17:27.23,0:17:33.17,Italics,Kazuya,0000,0000,0000,,And so, yet again, I lost something \Nthat can never be recovered.
+Dialogue: 0,0:17:33.17,0:17:38.18,Show_Title_Small,Sign,0000,0000,0000,,{\frz0\pos(539,175)\3c&H040044&}Tsugumomo
+Dialogue: 0,0:17:35.71,0:17:37.29,Main,Kukuri,0000,0000,0000,,{\i1}Tsugumomo{\i0}...
+Dialogue: 0,0:17:40.91,0:17:45.68,Main,,0000,0000,0000,,{\an8}"Romeo, Romeo, wherefore art thou naked?\NPlease put on some clothes."
+Dialogue: 0,0:17:41.31,0:17:45.35,Italics,Kazuya,0000,0000,0000,,Kiriha-san likes to read with me.
+Dialogue: 0,0:17:47.12,0:17:48.44,Main,Kiriha,0000,0000,0000,,This one's next!
+Dialogue: 0,0:17:48.75,0:17:50.10,Main,Kazuya,0000,0000,0000,,Yeah, okay.
+Dialogue: 0,0:17:50.10,0:17:52.13,Main,Kazuya,0000,0000,0000,,"You're quite the little masochist."
+Dialogue: 0,0:17:52.13,0:17:55.50,Main,Kazuya,0000,0000,0000,,"You'll make a delicious meal for us."
+Dialogue: 0,0:17:55.50,0:17:57.82,Main,Kazuya,0000,0000,0000,,"No, don't say that!"
+Dialogue: 0,0:18:00.05,0:18:01.38,Main,Kazuya,0000,0000,0000,,Where'd you get this?
+Dialogue: 0,0:18:02.45,0:18:05.62,Main,Sign,0000,0000,0000,,{\fad(1,1100)\c&H5A6772&\3c&HE4EEF4&\shad0\bord1\fs18\frz338\pos(408,174)}Succubus Spa
+Dialogue: 0,0:18:03.79,0:18:06.12,Main,Kazuya,0000,0000,0000,,That's one less hiding spot for me, I guess!
+Dialogue: 0,0:18:04.49,0:18:07.54,Main,Sign,0000,0000,0000,,{\fad(1406,560)\c&H93ACE9&\3c&HE4EEF4&\an9\shad0\bord1\fs14\fnTimes New Roman\b1\frz345\pos(605.333,41.333)}Special Edition\N{\fs18\c&HD26DF6&}Carnivorous Busty Beauties!
+Dialogue: 0,0:18:06.12,0:18:09.86,Main,Kiriha,0000,0000,0000,,Come on, Kazuya, it's nothing \Nto be embarrassed about.
+Dialogue: 0,0:18:07.54,0:18:09.46,Main,Sign,0000,0000,0000,,{\fad(817,1)\c&H9665EF&\3c&HE4EEF4&\an9\shad0\bord1\fs14\fnTimes New Roman\b1\pos(600,40)}These \NTitties\NPack a\NPunch!
+Dialogue: 0,0:18:09.86,0:18:12.54,Main,Kiriha,0000,0000,0000,,Now, tell me, which is your favorite?
+Dialogue: 0,0:18:12.54,0:18:14.21,Main,Kazuya,0000,0000,0000,,I can't tell you that!
+Dialogue: 0,0:18:14.72,0:18:17.22,Main,Kiriha,0000,0000,0000,,Then let's run a few trials.
+Dialogue: 0,0:18:20.24,0:18:21.43,Main,Kazuya,0000,0000,0000,,But why?
+Dialogue: 0,0:18:22.83,0:18:25.04,Main,Kazuya,0000,0000,0000,,And why is the whole gang here?
+Dialogue: 0,0:18:25.57,0:18:27.81,Main,Kiriha,0000,0000,0000,,All right, then...
+Dialogue: 0,0:18:27.81,0:18:29.22,Main,Kiriha,0000,0000,0000,,Let's start with this.
+Dialogue: 0,0:18:31.77,0:18:33.73,Scroll,Sign,0000,0000,0000,,{\fad(194,1)\fs24\pos(368,225)\b1\q2}\h\h\h\h\h\hCastle Amasogian\h\h\h\h\h\h
+Dialogue: 0,0:18:31.77,0:18:33.73,Scroll Text,Sign,0000,0000,0000,,{\fad(194,1)\fs24\pos(368,225)\b1\q2\bord1.5\c&HEAE8E8&\3c&H101A1A&\shad0}\h\h\h\h\h\hCastle Amasogian\h\h\h\h\h\h
+Dialogue: 0,0:18:38.11,0:18:41.70,Main,Kiriha,0000,0000,0000,,And now you are my servant for eternity.
+Dialogue: 0,0:18:52.27,0:18:58.01,Main,Kiriha,0000,0000,0000,,Wh-What's this? I'm impressed you have \Nthe guts to try and pin me down.
+Dialogue: 0,0:19:00.06,0:19:04.27,Main,Kiriha,0000,0000,0000,,Well, now! I didn't know you \Nwere into {\i1}that{\i0} kind of thing.
+Dialogue: 0,0:19:05.33,0:19:07.27,Main,Kazuya,0000,0000,0000,,This is so cruel...
+Dialogue: 0,0:19:08.31,0:19:10.27,Scroll,Sign,0000,0000,0000,,{\fad(190,1)\fs12.5\pos(368,225)\b1\q2}Somewhere in Amasogian Apartment Complex
+Dialogue: 0,0:19:08.31,0:19:10.27,Scroll Text,Sign,0000,0000,0000,,{\fad(190,1)\fs12.5\pos(368,225)\b1\q2\bord1.25\c&HEAE8E8&\3c&H101A1A&\shad0}Somewhere in Amasogian Apartment Complex
+Dialogue: 0,0:19:12.02,0:19:13.56,Main,Kokuyou,0000,0000,0000,,Please, don't...
+Dialogue: 0,0:19:13.56,0:19:16.51,Main,Kokuyou,0000,0000,0000,,My husband... My children...
+Dialogue: 0,0:19:17.84,0:19:20.78,Scroll,Sign,0000,0000,0000,,{\pos(72,244)\fs24}\h\h\hAmasogian Forest\h\h\h
+Dialogue: 0,0:19:17.84,0:19:20.78,Scroll Text,Sign,0000,0000,0000,,{\pos(72,244)\fs24\shad0\3c&H1A1E1E&\c&HE5ECE5&\bord1.5}\h\h\hAmasogian Forest\h\h\h
+Dialogue: 0,0:19:21.41,0:19:24.53,Main,Sunao,0000,0000,0000,,I won't suffer this kind of humiliation!
+Dialogue: 0,0:19:25.16,0:19:26.53,Main,Sunao,0000,0000,0000,,Just kill me!
+Dialogue: 0,0:19:26.53,0:19:34.92,sign_27969_323_manga_cover,Sign,0000,0000,0000,,{\move(372,298,329,298)}That Perfume Returns
+Dialogue: 0,0:19:27.13,0:19:31.28,Main,Kokuyou,0000,0000,0000,,{\an8}It seems these are some \Nrather unrealistic fantasies
+Dialogue: 0,0:19:31.28,0:19:33.73,Main,Kokuyou,0000,0000,0000,,{\an8}intended to provide a degree of self-comfort.
+Dialogue: 0,0:19:33.73,0:19:34.92,Main,Sunao,0000,0000,0000,,{\an8}Disgusting.
+Dialogue: 0,0:19:34.92,0:19:37.31,Main,Kazuya,0000,0000,0000,,Don't! Don't analyze them!
+Dialogue: 0,0:19:34.92,0:19:38.67,Main,Sign,0000,0000,0000,,{\fnTimes New Roman\b1\c&HA96941&\4c&HFBE6DE&\bord0\frz4.97\pos(326,278)}The Return
+Dialogue: 0,0:19:37.31,0:19:38.67,Main,Kiriha,0000,0000,0000,,Let's see, next is...
+Dialogue: 0,0:19:39.09,0:19:41.33,Main,Kukuri,0000,0000,0000,,That's right, Mommy's right here!
+Dialogue: 0,0:19:41.33,0:19:43.56,Main,Kazuya,0000,0000,0000,,Goo-goo, ga-ga...
+Dialogue: 0,0:19:43.56,0:19:44.83,Main,Kiriha,0000,0000,0000,,Well, this is a bit revolting.
+Dialogue: 0,0:19:44.83,0:19:46.85,Main,Chisato,0000,0000,0000,,You want someone to do {\i1}this{\i0} for you?
+Dialogue: 0,0:19:46.85,0:19:48.14,Main,Kazuya,0000,0000,0000,,I asked you to stop!
+Dialogue: 0,0:19:48.82,0:19:51.68,Main,Chisato,0000,0000,0000,,If this will help you, Kazuya-kun...
+Dialogue: 0,0:19:51.90,0:19:53.87,Main,Kazuya,0000,0000,0000,,Please make it stop!
+Dialogue: 0,0:19:53.87,0:19:54.76,Main,Kukuri,0000,0000,0000,,He's actually crying!
+Dialogue: 0,0:19:54.76,0:19:56.69,Main,Kiriha,0000,0000,0000,,No cuckold material, though.
+Dialogue: 0,0:19:57.97,0:20:00.44,Main,Kazuya,0000,0000,0000,,Why would you do this?
+Dialogue: 0,0:20:00.44,0:20:02.46,Main,Kiriha,0000,0000,0000,,Pure curiosity.
+Dialogue: 0,0:20:02.46,0:20:04.60,Main,Kiriha,0000,0000,0000,,Now, then, for the last book...
+Dialogue: 0,0:20:04.60,0:20:07.87,Main,Kukuri,0000,0000,0000,,That's the one that was \Nhidden in the toilet tank.
+Dialogue: 0,0:20:08.57,0:20:10.72,Main,Kokuyou,0000,0000,0000,,Does that mean it's the \Nmost special selection?
+Dialogue: 0,0:20:13.36,0:20:17.71,Main,Kotetsu,0000,0000,0000,,Are you sure? I'm a boy, you know.
+Dialogue: 0,0:20:17.71,0:20:21.67,Main,Sign,0000,0000,0000,,{\fad(1,1932)\fs18\fnTimes New Roman\b1\c&H484346&\3c&HF5F5F5&\bord1\shad0\pos(356,318)}Tsukimono!\N{\fs12}Our Summer of Passion
+Dialogue: 0,0:20:22.33,0:20:24.72,Main,Kiriha,0000,0000,0000,,You swing that way, too, Kazuya?
+Dialogue: 0,0:20:25.07,0:20:27.98,Main,Kazuya,0000,0000,0000,,Uh, that one isn't mine...
+Dialogue: 0,0:20:29.20,0:20:31.06,Main,Kiriha,0000,0000,0000,,Then whose is it?
+
