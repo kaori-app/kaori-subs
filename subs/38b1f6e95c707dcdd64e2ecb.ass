@@ -1,0 +1,432 @@
+[Script Info]
+Title: English (US)
+Original Script: Crunchyroll
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 480
+PlayResY: 360
+LayoutResX: 480
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.45,0:00:03.46,main,Sokurov,0000,0000,0000,,Music, start.
+Dialogue: 0,0:02:07.61,0:02:11.62,italics,Joshua,0000,0000,0000,,On a tiny island in the Atlantic \Nthat's not on any map...
+Dialogue: 0,0:02:12.79,0:02:16.74,italics,Joshua,0000,0000,0000,,You'll find St. Alphonso Academy, \Nan all-boys school,
+Dialogue: 0,0:02:16.74,0:02:18.87,italics,Joshua,0000,0000,0000,,cut off entirely from the outside world.
+Dialogue: 0,0:02:21.03,0:02:26.63,italics,Joshua,0000,0000,0000,,People call the mysterious \Nstudents of this school...
+Dialogue: 0,0:02:27.99,0:02:32.06,italics,Joshua,0000,0000,0000,,the princes at the margin \Nof the world. Marginal Princes.
+Dialogue: 0,0:02:35.17,0:02:38.84,italics,Yuuta,0000,0000,0000,,Right now we're on break, \Nso there's nobody at the academy.
+Dialogue: 0,0:02:38.84,0:02:40.49,italics,Yuuta,0000,0000,0000,,I'm on my way back to Japan, too
+Dialogue: 0,0:02:40.49,0:02:42.08,italics,Yuuta,0000,0000,0000,,See ya!
+Dialogue: 0,0:02:46.96,0:02:51.96,sign_generic,Title,0000,0000,0000,,{\fnGeorgia\b1\c&H79D3E7&\3c&H03162C&\fs25\bord1\pos(247.924,157.547)}Tokyo Merry-Go-Round
+Dialogue: 0,0:02:58.87,0:02:59.78,main,Sis,0000,0000,0000,,All right!
+Dialogue: 0,0:02:59.78,0:03:01.04,main,Sis,0000,0000,0000,,I'm going with these.
+Dialogue: 0,0:03:01.47,0:03:02.93,sign_generic,Sign,0000,0000,0000,,{\an8\b1\c&HF7BD40&\3c&HEAE1D3&\fs25}Shinjuku Station
+Dialogue: 0,0:03:03.24,0:03:07.14,italics,Announcer,0000,0000,0000,,The favorite of competitive \Neaters has arrived!
+Dialogue: 0,0:03:09.48,0:03:15.75,italics,Announcer,0000,0000,0000,,The Big Bang of food, novel \Ncuisine for the competitors!
+Dialogue: 0,0:03:12.48,0:03:13.76,top,Yuuta,0000,0000,0000,,Huh?
+Dialogue: 0,0:03:13.76,0:03:15.75,top,Yuuta,0000,0000,0000,,An eating contest, huh?
+Dialogue: 0,0:03:16.22,0:03:18.55,main,Yuuta,0000,0000,0000,,If Haruya was here, he'd win it for sure.
+Dialogue: 0,0:03:18.55,0:03:22.33,italics,Announcer,0000,0000,0000,,And the champion of our third tournament is!
+Dialogue: 0,0:03:22.33,0:03:25.45,italics,Announcer,0000,0000,0000,,Kobayashi Haruya!
+Dialogue: 0,0:03:24.91,0:03:29.67,sign_generic,Banner,0000,0000,0000,,{\an8\b1\c&H5B5D59&\3c&HF5F6ED&}3rd Competitive Eating Tournament
+Dialogue: 0,0:03:31.95,0:03:33.09,main,Haruya,0000,0000,0000,,Yuuta!
+Dialogue: 0,0:03:36.60,0:03:40.22,main,Haruya,0000,0000,0000,,And then next thing I knew, my brother \Nhad entered me in the tournament.
+Dialogue: 0,0:03:40.62,0:03:43.92,main,Haruya,0000,0000,0000,,I said I didn't want to, since it's a pain.
+Dialogue: 0,0:03:43.92,0:03:47.47,main,Haruya,0000,0000,0000,,I was shocked how little \Nthe others ate though.
+Dialogue: 0,0:03:47.47,0:03:49.23,main,Yuuta,0000,0000,0000,,How... little...
+Dialogue: 0,0:03:49.52,0:03:52.07,main,Haruya,0000,0000,0000,,I'm free until the evening.
+Dialogue: 0,0:03:52.07,0:03:53.69,main,Haruya,0000,0000,0000,,Why don't we go get something to eat,
+Dialogue: 0,0:03:53.69,0:03:55.69,main,Haruya,0000,0000,0000,,since we ran into each other here in Tokyo?
+Dialogue: 0,0:03:54.07,0:03:55.32,top,Alfred,0000,0000,0000,,Out of the way!
+Dialogue: 0,0:03:56.20,0:03:57.19,main,Yuuta,0000,0000,0000,,Red?
+Dialogue: 0,0:03:57.19,0:03:58.82,main,Yuuta,0000,0000,0000,,What's he doing here?
+Dialogue: 0,0:04:01.24,0:04:02.12,main,Yuuta,0000,0000,0000,,Red!
+Dialogue: 0,0:04:14.67,0:04:16.10,main,Yuuta,0000,0000,0000,,This is bad.
+Dialogue: 0,0:04:16.10,0:04:17.54,main,Yuuta,0000,0000,0000,,We have to help him!
+Dialogue: 0,0:04:18.19,0:04:18.76,main,Haruya,0000,0000,0000,,Yuuta!
+Dialogue: 0,0:04:18.76,0:04:20.67,main,Yuuta,0000,0000,0000,,Why, you...!
+Dialogue: 0,0:04:22.33,0:04:24.64,main,Yuuta,0000,0000,0000,,Red, now's your chance to run!
+Dialogue: 0,0:04:25.57,0:04:27.02,main,Alfred,0000,0000,0000,,Yuuta?
+Dialogue: 0,0:04:27.02,0:04:28.50,main,Director,0000,0000,0000,,Cut!
+Dialogue: 0,0:04:28.99,0:04:30.64,main,Director,0000,0000,0000,,What the hell are you doing here?
+Dialogue: 0,0:04:32.38,0:04:34.52,main,Director,0000,0000,0000,,How did a civilian get in here?
+Dialogue: 0,0:04:34.52,0:04:36.52,main,Director,0000,0000,0000,,You're supposed to be keeping people out!
+Dialogue: 0,0:04:36.52,0:04:37.48,main,Guy2,0000,0000,0000,,I'm sorry!
+Dialogue: 0,0:04:37.48,0:04:38.38,main,,0000,0000,0000,,{*}
+Dialogue: 0,0:04:37.48,0:04:39.54,main,Alfred,0000,0000,0000,,Hey! It's good to see you.
+Dialogue: 0,0:04:38.38,0:04:39.54,top,Guy2,0000,0000,0000,,I'm really sorry!
+Dialogue: 0,0:04:39.54,0:04:41.14,main,Yuuta,0000,0000,0000,,Red, is this a...
+Dialogue: 0,0:04:41.14,0:04:42.16,main,Alfred,0000,0000,0000,,That's right.
+Dialogue: 0,0:04:42.16,0:04:43.60,main,Alfred,0000,0000,0000,,We're shooting a film.
+Dialogue: 0,0:04:43.60,0:04:46.65,main,Alfred,0000,0000,0000,,A collaboration between Hollywood and Japan.
+Dialogue: 0,0:04:46.65,0:04:50.02,main,Haruya,0000,0000,0000,,I'm sorry Red. He just charged in here.
+Dialogue: 0,0:04:50.02,0:04:51.77,main,Haruya,0000,0000,0000,,I didn't have time to stop him.
+Dialogue: 0,0:04:51.77,0:04:54.72,main,Yuuta,0000,0000,0000,,Did I do something really terrible?
+Dialogue: 0,0:04:54.72,0:04:56.15,main,Alfred,0000,0000,0000,,Don't worry about it.
+Dialogue: 0,0:04:56.15,0:04:57.67,main,Alfred,0000,0000,0000,,Happens all the time.
+Dialogue: 0,0:04:58.04,0:05:01.72,main,Alfred,0000,0000,0000,,What's more important is that after \Nthis, I'm free until the evening.
+Dialogue: 0,0:05:01.72,0:05:03.24,main,Girl,0000,0000,0000,,What?
+Dialogue: 0,0:05:03.70,0:05:05.68,main,Girl2,0000,0000,0000,,That's Alfred Visconti!
+Dialogue: 0,0:05:07.78,0:05:09.49,main,Alfred,0000,0000,0000,,Crap! Run!
+Dialogue: 0,0:05:09.49,0:05:11.16,main,Yuuta,0000,0000,0000,,H-Hey!
+Dialogue: 0,0:05:11.16,0:05:12.35,main,Haruya,0000,0000,0000,,Such a bother.
+Dialogue: 0,0:05:29.03,0:05:30.55,main,Alfred,0000,0000,0000,,I mean...
+Dialogue: 0,0:05:30.55,0:05:32.12,main,Alfred,0000,0000,0000,,when you say Tokyo...
+Dialogue: 0,0:05:34.79,0:05:36.31,main,Alfred,0000,0000,0000,,It's this right here!
+Dialogue: 0,0:05:36.31,0:05:37.54,main,Alfred,0000,0000,0000,,Tokyo Tower.
+Dialogue: 0,0:05:38.91,0:05:40.42,main,Alfred,0000,0000,0000,,Look, there's a tower viewer.
+Dialogue: 0,0:05:45.61,0:05:47.99,main,Henri,0000,0000,0000,,Bonjour, mon ami.
+Dialogue: 0,0:05:47.99,0:05:49.56,main,All,0000,0000,0000,,Henri?!
+Dialogue: 0,0:05:50.94,0:05:53.19,main,Yuuta,0000,0000,0000,,What are you doing here?
+Dialogue: 0,0:05:53.19,0:05:54.73,main,Henri,0000,0000,0000,,L'Étoile.
+Dialogue: 0,0:05:55.23,0:05:57.90,main,Henri,0000,0000,0000,,The traveler is guided by the star.
+Dialogue: 0,0:05:57.90,0:05:59.57,main,Yuuta,0000,0000,0000,,Huh?
+Dialogue: 0,0:05:59.57,0:06:02.15,main,Alfred,0000,0000,0000,,You think he confused this \Nwith the Eiffel Tower?
+Dialogue: 0,0:06:02.15,0:06:03.45,main,Haruya,0000,0000,0000,,Definitely not.
+Dialogue: 0,0:06:04.92,0:06:07.99,main,Alfred,0000,0000,0000,,Look at how tiny the cars are!
+Dialogue: 0,0:06:07.99,0:06:09.91,main,Alfred,0000,0000,0000,,And the people look like peas!
+Dialogue: 0,0:06:09.91,0:06:12.63,main,Yuuta,0000,0000,0000,,You like high places, huh, Red?
+Dialogue: 0,0:06:12.63,0:06:13.83,main,Alfred,0000,0000,0000,,That's right.
+Dialogue: 0,0:06:13.83,0:06:16.68,main,Henri,0000,0000,0000,,Idiots and smoke climb \Nto the highest places.
+Dialogue: 0,0:06:16.68,0:06:18.31,main,Alfred,0000,0000,0000,,What was that?!
+Dialogue: 0,0:06:18.31,0:06:20.22,main,Henri,0000,0000,0000,,It's a Japanese proverb.
+Dialogue: 0,0:06:21.58,0:06:23.52,main,Henri,0000,0000,0000,,I have some free time today.
+Dialogue: 0,0:06:24.18,0:06:26.68,main,Henri,0000,0000,0000,,Spending it with you guys \Nwouldn't be too bad.
+Dialogue: 0,0:06:26.68,0:06:28.71,main,Alfred,0000,0000,0000,,Who cares about proverbs?!
+Dialogue: 0,0:06:28.71,0:06:30.79,main,Alfred,0000,0000,0000,,You're in this high place, too!
+Dialogue: 0,0:06:30.79,0:06:32.12,main,Haruya,0000,0000,0000,,There, there.
+Dialogue: 0,0:06:40.69,0:06:44.45,italics,Announcer,0000,0000,0000,,Akihabara. Akihabara.
+Dialogue: 0,0:06:50.13,0:06:52.54,main,Joshua,0000,0000,0000,,Welcome back, Master.
+Dialogue: 0,0:07:01.25,0:07:02.67,main,Guy,0000,0000,0000,,Out of the way!
+Dialogue: 0,0:07:09.15,0:07:12.25,main,Joshua,0000,0000,0000,,What are they doing?
+Dialogue: 0,0:07:12.25,0:07:14.10,main,Sylvain,0000,0000,0000,,Oh wow!
+Dialogue: 0,0:07:14.10,0:07:15.69,main,Sylvain,0000,0000,0000,,This is incredible!
+Dialogue: 0,0:07:15.69,0:07:18.55,main,Sylvain,0000,0000,0000,,They've got this... and this is good too...
+Dialogue: 0,0:07:18.55,0:07:20.92,main,Sylvain,0000,0000,0000,,This is the best!
+Dialogue: 0,0:07:21.40,0:07:23.72,main,Sylvain,0000,0000,0000,,So cuddly wuddly...
+Dialogue: 0,0:07:22.04,0:07:23.72,top,Joshua,0000,0000,0000,,Sylvain?
+Dialogue: 0,0:07:25.61,0:07:27.67,main,Sylvain,0000,0000,0000,,Joshua, is that you?
+Dialogue: 0,0:07:27.67,0:07:30.25,main,Joshua,0000,0000,0000,,What a coincidence \Nthat you're in Japan as well.
+Dialogue: 0,0:07:30.25,0:07:31.37,main,Sylvain,0000,0000,0000,,You've got to come look at this.
+Dialogue: 0,0:07:31.37,0:07:32.86,main,Sylvain,0000,0000,0000,,This, this!
+Dialogue: 0,0:07:32.86,0:07:34.47,main,Sylvain,0000,0000,0000,,It's amazing, right?
+Dialogue: 0,0:07:34.47,0:07:36.21,main,Sylvain,0000,0000,0000,,Can you fathom it?
+Dialogue: 0,0:07:37.07,0:07:40.66,main,Sylvain,0000,0000,0000,,I'm so glad I came to Japan again.
+Dialogue: 0,0:07:40.66,0:07:42.74,main,Sylvain,0000,0000,0000,,So Joshua, which one do you like?
+Dialogue: 0,0:07:42.74,0:07:44.82,main,Sylvain,0000,0000,0000,,This one, or this one here?
+Dialogue: 0,0:07:44.82,0:07:47.20,main,Sylvain,0000,0000,0000,,But I like this one too.
+Dialogue: 0,0:07:48.02,0:07:49.31,main,Sylvain,0000,0000,0000,,Are you listening?
+Dialogue: 0,0:07:49.31,0:07:51.43,main,Sylvain,0000,0000,0000,,You need to give me an answer!
+Dialogue: 0,0:08:01.53,0:08:03.66,main,Sis,0000,0000,0000,,Huh? Yenje?
+Dialogue: 0,0:08:04.77,0:08:05.91,main,Yenje,0000,0000,0000,,You are...
+Dialogue: 0,0:08:05.91,0:08:07.37,main,Sis,0000,0000,0000,,Hello!
+Dialogue: 0,0:08:07.37,0:08:08.94,main,Sis,0000,0000,0000,,I'm Yuuta's big sister.
+Dialogue: 0,0:08:09.26,0:08:10.65,main,Sis,0000,0000,0000,,Do you remember me?
+Dialogue: 0,0:08:11.68,0:08:12.74,main,Yenje,0000,0000,0000,,Yes.
+Dialogue: 0,0:08:12.74,0:08:14.92,main,Sis,0000,0000,0000,,Oh, I'm glad!
+Dialogue: 0,0:08:17.27,0:08:18.97,main,Sis,0000,0000,0000,,Is something the matter?
+Dialogue: 0,0:08:19.40,0:08:20.93,main,Yenje,0000,0000,0000,,Have you not heard?
+Dialogue: 0,0:08:20.93,0:08:22.25,main,Sis,0000,0000,0000,,Heard what?
+Dialogue: 0,0:08:26.31,0:08:27.26,main,Sis,0000,0000,0000,,Um...
+Dialogue: 0,0:08:27.65,0:08:29.44,main,Yenje,0000,0000,0000,,I've quit the academy.
+Dialogue: 0,0:08:29.44,0:08:30.59,main,Sis,0000,0000,0000,,What?
+Dialogue: 0,0:08:30.59,0:08:32.35,main,Yenje,0000,0000,0000,,I've got nothing more to do with it.
+Dialogue: 0,0:08:32.35,0:08:35.31,main,Yenje,0000,0000,0000,,Or with Yuuta. Or you.
+Dialogue: 0,0:08:35.31,0:08:37.94,main,Sis,0000,0000,0000,,But even if you switch schools,
+Dialogue: 0,0:08:37.94,0:08:39.82,main,Sis,0000,0000,0000,,your friends are your friends!
+Dialogue: 0,0:08:39.82,0:08:42.71,main,Sis,0000,0000,0000,,Oh! Yuuta is back here now.
+Dialogue: 0,0:08:42.71,0:08:44.16,main,Sis,0000,0000,0000,,Maybe you could spend some time with...
+Dialogue: 0,0:08:44.16,0:08:48.31,main,Yenje,0000,0000,0000,,Thank you... for the cookies.
+Dialogue: 0,0:08:48.95,0:08:50.20,main,Yenje,0000,0000,0000,,They made me happy.
+Dialogue: 0,0:08:50.79,0:08:53.74,main,Sis,0000,0000,0000,,Um... Yenje.
+Dialogue: 0,0:08:56.51,0:08:59.08,main,Sis,0000,0000,0000,,Isn't that the...
+Dialogue: 0,0:09:01.35,0:09:02.47,main,YenjeSis,0000,0000,0000,,Big Brother!
+Dialogue: 0,0:09:02.47,0:09:04.08,main,YenjeSis,0000,0000,0000,,You came today too!
+Dialogue: 0,0:09:07.18,0:09:08.07,main,Yenje,0000,0000,0000,,Here.
+Dialogue: 0,0:09:08.63,0:09:10.52,main,YenjeSis,0000,0000,0000,,These flowers are pretty.
+Dialogue: 0,0:09:10.52,0:09:12.63,main,YenjeSis,0000,0000,0000,,Thank you, big brother.
+Dialogue: 0,0:09:12.63,0:09:15.34,main,YenjeSis,0000,0000,0000,,They did a new test today.
+Dialogue: 0,0:09:15.34,0:09:17.74,main,YenjeSis,0000,0000,0000,,It was hard, but I was brave.
+Dialogue: 0,0:09:18.96,0:09:21.10,main,Alfred,0000,0000,0000,,Hey, what is this?
+Dialogue: 0,0:09:21.67,0:09:24.10,main,Yuuta,0000,0000,0000,,What people think of if you say Asakusa!
+Dialogue: 0,0:09:24.10,0:09:27.34,main,Haruya,0000,0000,0000,,Totally, the giant lantern \Nof the Kaminarimon!
+Dialogue: 0,0:09:27.34,0:09:28.47,main,Alfred,0000,0000,0000,,Lantern?
+Dialogue: 0,0:09:28.47,0:09:30.54,main,Yuuta,0000,0000,0000,,They used them for lighting in the past.
+Dialogue: 0,0:09:30.54,0:09:32.73,main,Yuuta,0000,0000,0000,,They're usually smaller than that.
+Dialogue: 0,0:09:32.73,0:09:34.61,main,Yuuta,0000,0000,0000,,I guess it's a kind of lamp.
+Dialogue: 0,0:09:34.61,0:09:38.14,main,Haruya,0000,0000,0000,,I think stores also used them as signs.
+Dialogue: 0,0:09:38.87,0:09:42.62,main,Alfred,0000,0000,0000,,A sign. So almost like, a neon sign.
+Dialogue: 0,0:09:44.39,0:09:46.75,main,Girls,0000,0000,0000,,Hollywood star Master Red.
+Dialogue: 0,0:09:46.75,0:09:51.97,main,Girls,0000,0000,0000,,Master Red. Master Red. Master Red.
+Dialogue: 0,0:09:49.75,0:09:51.03,top,Alfred,0000,0000,0000,,I'm Red!
+Dialogue: 0,0:09:53.53,0:09:56.11,main,Alfred,0000,0000,0000,,I hope it gets dark soon!
+Dialogue: 0,0:09:56.65,0:09:57.93,main,Sylvain,0000,0000,0000,,Guess who?
+Dialogue: 0,0:09:59.85,0:10:01.06,main,Alfred,0000,0000,0000,,Who the hell?
+Dialogue: 0,0:10:03.19,0:10:05.06,main,Sylvain,0000,0000,0000,,It's me, the Bunny Monster!
+Dialogue: 0,0:10:05.45,0:10:07.27,main,Joshua,0000,0000,0000,,Hi, Red.
+Dialogue: 0,0:10:07.27,0:10:10.32,main,Alfred,0000,0000,0000,,Why are you guys here, too?!
+Dialogue: 0,0:10:15.76,0:10:18.33,main,Alfred,0000,0000,0000,,Looks like the gang's all back together.
+Dialogue: 0,0:10:18.98,0:10:22.25,main,Alfred,0000,0000,0000,,We may as well be back \Nat St. Alphonso Academy.
+Dialogue: 0,0:10:23.52,0:10:25.42,main,Yuuta,0000,0000,0000,,What's up, Sylvain?
+Dialogue: 0,0:10:25.42,0:10:27.88,main,Alfred,0000,0000,0000,,You got a date lined up?
+Dialogue: 0,0:10:28.80,0:10:30.75,main,Alfred,0000,0000,0000,,With that bunny monster?
+Dialogue: 0,0:10:33.00,0:10:35.10,main,Yuuta,0000,0000,0000,,Haruya, why do you look relieved?
+Dialogue: 0,0:10:35.73,0:10:37.93,main,Haruya,0000,0000,0000,,It's nothing.
+Dialogue: 0,0:10:38.54,0:10:40.77,main,Joshua,0000,0000,0000,,Yuuta, what's that?
+Dialogue: 0,0:10:40.77,0:10:41.64,main,Yuuta,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:42.14,0:10:45.14,main,Yuuta,0000,0000,0000,,Oh, that's called kaminari okoshi.
+Dialogue: 0,0:10:45.68,0:10:47.35,main,Yuuta,0000,0000,0000,,Asakusa is famous for it.
+Dialogue: 0,0:10:47.35,0:10:48.79,main,Joshua,0000,0000,0000,,Kami... na...
+Dialogue: 0,0:10:48.79,0:10:50.57,main,Yuuta,0000,0000,0000,,Kaminari okoshi.
+Dialogue: 0,0:10:50.57,0:10:52.52,main,Yuuta,0000,0000,0000,,Um...
+Dialogue: 0,0:10:52.52,0:10:54.36,main,Yuuta,0000,0000,0000,,Thunder Wake-Up!
+Dialogue: 0,0:10:59.75,0:11:00.90,main,Henri,0000,0000,0000,,Meow.
+Dialogue: 0,0:11:04.80,0:11:07.54,main,Sylvain,0000,0000,0000,,You're not too bad.
+Dialogue: 0,0:11:13.05,0:11:14.84,main,Henri,0000,0000,0000,,Meow, meow.
+Dialogue: 0,0:11:14.84,0:11:17.91,main,Henri,0000,0000,0000,,Meow, meow, meow.
+Dialogue: 0,0:11:17.91,0:11:20.55,main,Henri,0000,0000,0000,,Meow, meow.
+Dialogue: 0,0:11:36.81,0:11:38.45,main,Alfred,0000,0000,0000,,It wasn't on purpose!
+Dialogue: 0,0:11:38.45,0:11:39.89,main,Alfred,0000,0000,0000,,It was an accident.
+Dialogue: 0,0:11:39.89,0:11:40.91,main,Sylvain,0000,0000,0000,,That's right!
+Dialogue: 0,0:11:43.43,0:11:44.60,main,Joshua,0000,0000,0000,,That looks pretty good.
+Dialogue: 0,0:11:44.60,0:11:45.41,main,Yuuta,0000,0000,0000,,It does!
+Dialogue: 0,0:11:54.06,0:11:56.60,main,Alfred,0000,0000,0000,,Hot, hot!
+Dialogue: 0,0:12:16.19,0:12:18.30,main,Joshua,0000,0000,0000,,I wonder if this would suit her.
+Dialogue: 0,0:12:18.30,0:12:19.54,main,Yuuta,0000,0000,0000,,Who?
+Dialogue: 0,0:12:19.54,0:12:21.93,main,Joshua,0000,0000,0000,,Oh, nothing!
+Dialogue: 0,0:12:22.66,0:12:25.34,main,Joshua,0000,0000,0000,,Yuuta, don't move.
+Dialogue: 0,0:12:29.85,0:12:31.29,main,Yuuta,0000,0000,0000,,This...
+Dialogue: 0,0:12:32.09,0:12:34.27,main,Yuuta,0000,0000,0000,,is very problematic!
+Dialogue: 0,0:12:34.27,0:12:35.88,main,Yuuta,0000,0000,0000,,My heart...
+Dialogue: 0,0:12:36.21,0:12:37.76,main,Yuuta,0000,0000,0000,,keeps racing.
+Dialogue: 0,0:12:40.05,0:12:42.76,main,Joshua,0000,0000,0000,,It looks just like I thought.
+Dialogue: 0,0:12:43.62,0:12:44.69,main,Joshua,0000,0000,0000,,Yup.
+Dialogue: 0,0:12:44.69,0:12:45.78,main,Henri,0000,0000,0000,,Yuuta?
+Dialogue: 0,0:12:45.78,0:12:47.18,main,Yuuta,0000,0000,0000,,Yes?
+Dialogue: 0,0:12:47.18,0:12:50.73,sign_generic,Shirt,0000,0000,0000,,{\an8\b1\fnGeorgia\fs25\c&H0C0F0C&\3c&HDBDBDB&}Dogeza
+Dialogue: 0,0:12:50.73,0:12:52.66,main,Henri,0000,0000,0000,,I think this color's better.
+Dialogue: 0,0:12:52.66,0:12:53.75,main,Sylvain,0000,0000,0000,,What about something like this?
+Dialogue: 0,0:12:53.75,0:12:54.34,main,Henri,0000,0000,0000,,I can see it.
+Dialogue: 0,0:12:54.34,0:12:55.49,main,Haruya,0000,0000,0000,,Is this too flashy?
+Dialogue: 0,0:12:55.49,0:12:56.09,main,Henri,0000,0000,0000,,But then...
+Dialogue: 0,0:12:56.09,0:12:57.28,main,Sylvain,0000,0000,0000,,Please don't get in the way!
+Dialogue: 0,0:12:57.28,0:12:58.00,main,All,0000,0000,0000,,This one!
+Dialogue: 0,0:12:58.00,0:12:59.39,main,All,0000,0000,0000,,No this one!
+Dialogue: 0,0:12:59.39,0:13:01.74,main,Yuuta,0000,0000,0000,,Hey! Just a sec! Hey!
+Dialogue: 0,0:13:02.28,0:13:03.98,main,Alfred,0000,0000,0000,,All right!
+Dialogue: 0,0:13:03.98,0:13:05.31,main,Alfred,0000,0000,0000,,Wrap this one up, please.
+Dialogue: 0,0:13:12.90,0:13:14.75,main,Yuuta,0000,0000,0000,,Why do I have to wear women's clothing?
+Dialogue: 0,0:13:23.26,0:13:25.75,main,Guys,0000,0000,0000,,How are you going to repay us?
+Dialogue: 0,0:13:25.75,0:13:29.36,main,Guys,0000,0000,0000,,Just crying isn't going to cut it.
+Dialogue: 0,0:13:29.36,0:13:32.27,main,Mikhail,0000,0000,0000,,I'm sorry! I'm sorry!
+Dialogue: 0,0:13:32.27,0:13:34.78,main,Mikhail,0000,0000,0000,,I'm sorry! It's all my fault!
+Dialogue: 0,0:13:34.78,0:13:35.85,main,Yuuta,0000,0000,0000,,Mikhail!
+Dialogue: 0,0:13:36.54,0:13:37.98,main,Mikhail,0000,0000,0000,,Yuuta!
+Dialogue: 0,0:13:39.35,0:13:41.62,main,Mikhail,0000,0000,0000,,I'm sorry! It's my fault!
+Dialogue: 0,0:13:41.62,0:13:43.14,main,Guy,0000,0000,0000,,Who's this kid?
+Dialogue: 0,0:13:44.36,0:13:47.08,main,Guy,0000,0000,0000,,If "sorry" was enough, \Nwe wouldn't need the poli—
+Dialogue: 0,0:13:51.63,0:13:54.38,main,All,0000,0000,0000,,Do you have some business with our friends?
+Dialogue: 0,0:13:56.17,0:13:58.57,main,Guy,0000,0000,0000,,They've got us completely beat \Nin the coolness department.
+Dialogue: 0,0:13:58.57,0:14:01.46,main,Guy2,0000,0000,0000,,W-We're not fighting with our looks!
+Dialogue: 0,0:14:07.25,0:14:09.97,main,Guy,0000,0000,0000,,It looks like these guys are...
+Dialogue: 0,0:14:17.52,0:14:19.48,main,Guy,0000,0000,0000,,in a real gang!
+Dialogue: 0,0:14:19.48,0:14:21.06,main,Guy,0000,0000,0000,,We're so sorry!
+Dialogue: 0,0:14:21.06,0:14:23.00,main,Guy2,0000,0000,0000,,So scary!
+Dialogue: 0,0:14:23.51,0:14:25.83,main,Alfred,0000,0000,0000,,So whaddya think of my acting skills?
+Dialogue: 0,0:14:25.83,0:14:27.98,main,Haruya,0000,0000,0000,,Oh, is that from the shoot earlier?
+Dialogue: 0,0:14:27.98,0:14:29.84,main,Yuuta,0000,0000,0000,,Mikhail, are you okay?
+Dialogue: 0,0:14:32.17,0:14:33.96,main,Mikhail,0000,0000,0000,,I was so scared!
+Dialogue: 0,0:14:33.96,0:14:36.16,main,Yuuta,0000,0000,0000,,Mikhail...
+Dialogue: 0,0:14:36.16,0:14:39.20,main,Mikhail,0000,0000,0000,,I'm sorry. It's all my fault.
+Dialogue: 0,0:14:39.20,0:14:40.76,main,Mikhail,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:14:40.76,0:14:42.46,main,Yuuta,0000,0000,0000,,It's fine.
+Dialogue: 0,0:14:47.90,0:14:48.97,main,Henri,0000,0000,0000,,Close.
+Dialogue: 0,0:14:48.97,0:14:51.72,main,Yuuta,0000,0000,0000,,What's up, Henri?
+Dialogue: 0,0:14:51.72,0:14:53.82,main,Henri,0000,0000,0000,,My ride's here.
+Dialogue: 0,0:14:53.82,0:14:55.24,main,Henri,0000,0000,0000,,Parting is such sweet sorrow.
+Dialogue: 0,0:14:55.24,0:14:56.52,main,Henri,0000,0000,0000,,Goodbye.
+Dialogue: 0,0:14:57.91,0:15:01.32,main,Mikhail,0000,0000,0000,,Take care!
+Dialogue: 0,0:15:01.75,0:15:05.01,main,Mikhail,0000,0000,0000,,Farewell!
+Dialogue: 0,0:15:05.36,0:15:06.60,main,Mikhail,0000,0000,0000,,See you later!
+Dialogue: 0,0:15:07.18,0:15:10.37,main,Mikhail,0000,0000,0000,,I'm sorry. It's my fault!
+Dialogue: 0,0:15:08.15,0:15:09.81,top,Haruya,0000,0000,0000,,Sorry. I've got to go too.
+Dialogue: 0,0:15:10.93,0:15:12.07,main,Haruya,0000,0000,0000,,See you later!
+Dialogue: 0,0:15:15.08,0:15:16.14,main,Alfred,0000,0000,0000,,Later!
+Dialogue: 0,0:15:16.75,0:15:18.36,main,Mikhail,0000,0000,0000,,See you later!
+Dialogue: 0,0:15:23.91,0:15:25.16,main,Mikhail,0000,0000,0000,,Take care.
+Dialogue: 0,0:15:25.16,0:15:26.15,main,Mikhail,0000,0000,0000,,See you later!
+Dialogue: 0,0:15:26.15,0:15:27.26,main,Sylvain,0000,0000,0000,,See you back at the academy.
+Dialogue: 0,0:15:29.67,0:15:30.63,main,Joshua,0000,0000,0000,,See you later.
+Dialogue: 0,0:15:33.14,0:15:35.75,main,Mikhail,0000,0000,0000,,Goodbye!
+Dialogue: 0,0:15:37.49,0:15:39.64,main,Mikhail,0000,0000,0000,,Everyone left.
+Dialogue: 0,0:15:39.64,0:15:40.95,main,Yuuta,0000,0000,0000,,Yeah.
+Dialogue: 0,0:15:40.95,0:15:45.95,main,Yuuta,0000,0000,0000,,Oh right, I'm going to meet my \Nbig sister now to have dinner.
+Dialogue: 0,0:15:45.95,0:15:47.53,main,Yuuta,0000,0000,0000,,Would you like to join us?
+Dialogue: 0,0:16:02.57,0:16:03.96,main,Haruya,0000,0000,0000,,All right.
+Dialogue: 0,0:16:05.41,0:16:06.58,main,Haruya,0000,0000,0000,,Hello.
+Dialogue: 0,0:16:07.97,0:16:09.44,main,Sis,0000,0000,0000,,Haruya!
+Dialogue: 0,0:16:10.59,0:16:12.99,main,Haruya,0000,0000,0000,,We finally meet.
+Dialogue: 0,0:16:13.51,0:16:16.45,main,Haruya,0000,0000,0000,,It doesn't feel like this \Nis our first meeting.
+Dialogue: 0,0:16:16.45,0:16:19.48,main,Haruya,0000,0000,0000,,Maybe because we spoke on the phone.
+Dialogue: 0,0:16:19.96,0:16:23.33,main,Haruya,0000,0000,0000,,But when I'm standing \Nin front of you like this,
+Dialogue: 0,0:16:23.33,0:16:25.48,main,Haruya,0000,0000,0000,,I don't know what to say.
+Dialogue: 0,0:16:25.86,0:16:28.10,main,Haruya,0000,0000,0000,,What should I do?
+Dialogue: 0,0:16:28.57,0:16:30.99,main,Haruya,0000,0000,0000,,Looks like I'm a little nervous.
+Dialogue: 0,0:16:30.99,0:16:32.44,main,Haruya,0000,0000,0000,,I hate this.
+Dialogue: 0,0:16:32.44,0:16:34.61,main,Haruya,0000,0000,0000,,I'm like a child, how embarrassing.
+Dialogue: 0,0:16:35.94,0:16:39.04,main,Haruya,0000,0000,0000,,But if you can accept me as I am...
+Dialogue: 0,0:16:39.67,0:16:41.00,main,Sylvain,0000,0000,0000,,Have you been waiting?
+Dialogue: 0,0:16:41.66,0:16:42.95,main,Sis,0000,0000,0000,,Sylvain?
+Dialogue: 0,0:16:42.95,0:16:44.38,main,Sis,0000,0000,0000,,Is that the Bunny Monster?
+Dialogue: 0,0:16:44.38,0:16:46.46,main,Sylvain,0000,0000,0000,,I bought it in Akiba.
+Dialogue: 0,0:16:46.46,0:16:48.57,main,Sylvain,0000,0000,0000,,I really wanted you to have it.
+Dialogue: 0,0:16:48.57,0:16:49.84,main,Sis,0000,0000,0000,,Me?
+Dialogue: 0,0:16:50.30,0:16:53.70,main,Sylvain,0000,0000,0000,,This is how I feel about you.
+Dialogue: 0,0:16:54.42,0:16:58.13,main,Sylvain,0000,0000,0000,,I've wanted to meet you \Nfor so long, yet I couldn't.
+Dialogue: 0,0:16:58.66,0:17:03.60,main,Sylvain,0000,0000,0000,,Despite knowing where you were, \NI could not close the distance.
+Dialogue: 0,0:17:04.60,0:17:08.88,main,Sylvain,0000,0000,0000,,From the first time I saw you, \Nmy heart was all yours.
+Dialogue: 0,0:17:08.88,0:17:11.41,main,Sylvain,0000,0000,0000,,My precious mascot.
+Dialogue: 0,0:17:12.14,0:17:14.09,main,Sylvain,0000,0000,0000,,I've seen this moment \Nmany times in my dreams,
+Dialogue: 0,0:17:14.09,0:17:16.16,main,Sylvain,0000,0000,0000,,when I can finally embrace you...
+Dialogue: 0,0:17:21.05,0:17:22.73,main,Alfred,0000,0000,0000,,Looks like I kept you waiting.
+Dialogue: 0,0:17:22.73,0:17:23.88,main,Sis,0000,0000,0000,,Red!
+Dialogue: 0,0:17:23.88,0:17:26.68,main,Alfred,0000,0000,0000,,I was thinking that one day \NI could meet you like this.
+Dialogue: 0,0:17:27.11,0:17:31.11,main,Alfred,0000,0000,0000,,How many times did I think \Nabout crossing the sea to come see you.
+Dialogue: 0,0:17:31.62,0:17:34.19,main,Alfred,0000,0000,0000,,I should have done it much sooner.
+Dialogue: 0,0:17:34.63,0:17:39.18,main,Alfred,0000,0000,0000,,Just knowing that you are there \Nhas filled me with such happiness.
+Dialogue: 0,0:17:39.89,0:17:41.30,main,Alfred,0000,0000,0000,,I've got a favor to ask you.
+Dialogue: 0,0:17:41.62,0:17:45.67,main,Alfred,0000,0000,0000,,I want you to see the real me, \Nnot the Hollywood star.
+Dialogue: 0,0:17:46.41,0:17:49.32,main,Alfred,0000,0000,0000,,All this time, I've wanted to...
+Dialogue: 0,0:17:50.40,0:17:53.00,main,Henri,0000,0000,0000,,Sorry to keep you waiting, mademoiselle.
+Dialogue: 0,0:17:53.00,0:17:53.95,main,Sis,0000,0000,0000,,Henri?
+Dialogue: 0,0:17:53.95,0:17:55.45,main,Henri,0000,0000,0000,,This is not good.
+Dialogue: 0,0:17:55.80,0:18:01.01,main,Henri,0000,0000,0000,,Even these resplendent crimson \Nroses pale in your presence.
+Dialogue: 0,0:18:01.77,0:18:04.70,main,Henri,0000,0000,0000,,You're finally here in my reach.
+Dialogue: 0,0:18:05.09,0:18:07.43,main,Henri,0000,0000,0000,,Even through the camera you are beautiful,
+Dialogue: 0,0:18:07.43,0:18:09.38,main,Henri,0000,0000,0000,,but it cannot compare to the real thing.
+Dialogue: 0,0:18:11.03,0:18:13.73,main,Henri,0000,0000,0000,,I will endure that pain though.
+Dialogue: 0,0:18:14.06,0:18:17.50,main,Henri,0000,0000,0000,,I'm sure it will be a sweet \Nand comforting pain.
+Dialogue: 0,0:18:17.50,0:18:21.45,main,Henri,0000,0000,0000,,And if I said that, what would you do?
+Dialogue: 0,0:18:22.34,0:18:24.35,main,Henri,0000,0000,0000,,Would you give me pain?
+Dialogue: 0,0:18:25.92,0:18:30.42,main,Henri,0000,0000,0000,,Or would you give me love?
+Dialogue: 0,0:18:30.91,0:18:34.43,main,Henri,0000,0000,0000,,Like these roses, I wish \Nto live in your heart—
+Dialogue: 0,0:18:35.03,0:18:36.53,main,Alfred,0000,0000,0000,,Stop!
+Dialogue: 0,0:18:36.53,0:18:39.19,main,Alfred,0000,0000,0000,,What the hell do you think you're doing?
+Dialogue: 0,0:18:39.19,0:18:40.06,main,Henri,0000,0000,0000,,Oh, you were here?
+Dialogue: 0,0:18:40.06,0:18:40.94,main,Alfred,0000,0000,0000,,How dare you!
+Dialogue: 0,0:18:40.94,0:18:43.27,main,Sylvain,0000,0000,0000,,Red, you're horrible!
+Dialogue: 0,0:18:43.27,0:18:44.92,main,Haruya,0000,0000,0000,,Ouch, ouch, ouch.
+Dialogue: 0,0:18:45.34,0:18:48.25,main,Sylvain,0000,0000,0000,,Haruya! What are you doing in there?
+Dialogue: 0,0:18:48.25,0:18:50.30,main,Alfred,0000,0000,0000,,Why you...!
+Dialogue: 0,0:18:50.30,0:18:52.44,main,Alfred,0000,0000,0000,,I can't believe you!
+Dialogue: 0,0:18:52.44,0:18:53.77,main,Yuuta,0000,0000,0000,,Sis!
+Dialogue: 0,0:18:54.83,0:18:56.18,main,Sis,0000,0000,0000,,Yuuta!
+Dialogue: 0,0:18:56.18,0:18:58.65,main,Sis,0000,0000,0000,,You are so late!
+Dialogue: 0,0:19:00.79,0:19:02.75,main,Yuuta,0000,0000,0000,,It's fine, it's fine.
+Dialogue: 0,0:19:02.75,0:19:04.80,main,Yuuta,0000,0000,0000,,Sis, this is Mikhail.
+Dialogue: 0,0:19:04.80,0:19:06.29,main,Yuuta,0000,0000,0000,,I ran into him earlier.
+Dialogue: 0,0:19:07.10,0:19:08.38,main,Sis,0000,0000,0000,,Hello!
+Dialogue: 0,0:19:08.38,0:19:11.19,main,Sis,0000,0000,0000,,We spoke on the phone once.
+Dialogue: 0,0:19:11.19,0:19:13.15,main,Mikhail,0000,0000,0000,,Y-Yes.
+Dialogue: 0,0:19:13.15,0:19:16.63,main,Yuuta,0000,0000,0000,,Hey, how come everyone's here?
+Dialogue: 0,0:19:16.63,0:19:18.63,main,Yuuta,0000,0000,0000,,You all said you had somewhere to be!
+Dialogue: 0,0:19:18.63,0:19:20.74,main,Alfred,0000,0000,0000,,Oh, what a coincidence.
+Dialogue: 0,0:19:20.74,0:19:23.19,main,Haruya,0000,0000,0000,,How should I say... It's...
+Dialogue: 0,0:19:23.19,0:19:26.22,main,Sylvain,0000,0000,0000,,I wanted to be alone with your sister...
+Dialogue: 0,0:19:26.22,0:19:27.21,main,Alfred,0000,0000,0000,,For a date.
+Dialogue: 0,0:19:27.21,0:19:28.92,main,Yuuta,0000,0000,0000,,On a {\i1}date{\i0}?
+Dialogue: 0,0:19:30.71,0:19:33.96,sign_generic,Txt,0000,0000,0000,,{\c&H202185&\3c&HEBEBF7&\b1\an8}Friends = Older brother x 4
+Dialogue: 0,0:19:33.96,0:19:36.78,main,Yuuta,0000,0000,0000,,What does this mean?
+Dialogue: 0,0:19:36.78,0:19:38.87,main,Yuuta,0000,0000,0000,,Are you trying to turn your brother's \Nfriends into his older brothers?!
+Dialogue: 0,0:19:38.87,0:19:41.17,main,Yuuta,0000,0000,0000,,Four of them at once, to boot?!
+Dialogue: 0,0:19:41.17,0:19:43.88,main,Sis,0000,0000,0000,,I have no idea what you're trying to say.
+Dialogue: 0,0:19:45.18,0:19:49.56,main,Sis,0000,0000,0000,,Everyone emailed me saying \Nthat they would be here in Japan.
+Dialogue: 0,0:19:49.56,0:19:51.91,main,Sis,0000,0000,0000,,So I thought,  since we're \Nall here together in Tokyo,
+Dialogue: 0,0:19:51.91,0:19:55.89,main,Sis,0000,0000,0000,,we should all go get some food together!
+Dialogue: 0,0:19:58.36,0:19:59.99,main,Yuuta,0000,0000,0000,,That's my sis!
+Dialogue: 0,0:19:59.99,0:20:02.70,main,Yuuta,0000,0000,0000,,Eating together with \Na big group is way better!
+Dialogue: 0,0:20:02.70,0:20:04.07,main,Sis,0000,0000,0000,,Right?
+Dialogue: 0,0:20:05.50,0:20:08.02,main,Alfred,0000,0000,0000,,That's Yuuta and his big sister for you.
+Dialogue: 0,0:20:08.48,0:20:10.73,main,Sylvain,0000,0000,0000,,You can see they have the same blood.
+Dialogue: 0,0:20:11.17,0:20:14.58,main,Haruya,0000,0000,0000,,Like sister, like brother, eh?
+Dialogue: 0,0:20:15.00,0:20:17.35,main,Henri,0000,0000,0000,,They're even similarly dense.
+Dialogue: 0,0:20:18.21,0:20:19.32,main,Sis,0000,0000,0000,,Wait.
+Dialogue: 0,0:20:19.32,0:20:22.00,main,Sis,0000,0000,0000,,Red, Sylvain...
+Dialogue: 0,0:20:22.00,0:20:23.81,main,Yuuta,0000,0000,0000,,What? What's wrong?
+Dialogue: 0,0:20:25.51,0:20:29.76,main,Sis,0000,0000,0000,,Huh? One person is missing.
+Dialogue: 0,0:20:30.30,0:20:32.27,main,Alfred,0000,0000,0000,,Do you mean...
+Dialogue: 0,0:20:32.27,0:20:40.60,italicstop,Song,0000,0000,0000,,I never knew my heart \Ncould be moved this much
+Dialogue: 0,0:20:40.60,0:20:47.59,italicstop,Song,0000,0000,0000,,It is being flooded with my love for you
+Dialogue: 0,0:20:49.43,0:20:57.59,italicstop,Song,0000,0000,0000,,On nights when I'm all alone, unseen tears
+Dialogue: 0,0:20:52.54,0:20:53.71,main,Yuuta,0000,0000,0000,,Joshua?
+Dialogue: 0,0:20:54.05,0:20:55.42,main,,0000,0000,0000,,What?
+Dialogue: 0,0:20:58.07,0:21:05.81,italicstop,Song,0000,0000,0000,,Your smile has saved me
+Dialogue: 0,0:21:06.78,0:21:15.69,italicstop,Song,0000,0000,0000,,No matter how far apart we are, \Nour love is right here
+Dialogue: 0,0:21:07.22,0:21:08.56,main,Joshua,0000,0000,0000,,Get on!
+Dialogue: 0,0:21:13.36,0:21:15.11,main,Alfred,0000,0000,0000,,Hey, you can't do that!
+Dialogue: 0,0:21:15.11,0:21:17.47,main,Sylvain,0000,0000,0000,,It's not fair!
+Dialogue: 0,0:21:15.69,0:21:24.40,italicstop,Song,0000,0000,0000,,From the edge of the world, \NI'll keep singing
+Dialogue: 0,0:21:18.21,0:21:19.71,main,Haruya,0000,0000,0000,,It's no use. We can't catch up.
+Dialogue: 0,0:21:19.71,0:21:21.06,main,Alfred,0000,0000,0000,,Let's grab a taxi.
+Dialogue: 0,0:21:22.61,0:21:25.12,main,Ivy,0000,0000,0000,,Geez, that was so dangerous.
+Dialogue: 0,0:21:24.40,0:21:33.37,italicstop,Song,0000,0000,0000,,With the hope that it will reach you
+Dialogue: 0,0:21:25.12,0:21:26.86,main,Alfred,0000,0000,0000,,Follow them!
+Dialogue: 0,0:21:26.86,0:21:27.83,main,Ivy,0000,0000,0000,,What are you guys doing here?
+Dialogue: 0,0:21:27.83,0:21:29.24,main,Henri,0000,0000,0000,,We'll talk later, hurry up!
+Dialogue: 0,0:21:29.24,0:21:31.31,main,Ivy,0000,0000,0000,,Hold on, I'm on vacation!
+Dialogue: 0,0:21:31.31,0:21:32.18,main,Mikhail,0000,0000,0000,,They're getting away.
+Dialogue: 0,0:21:32.18,0:21:33.37,main,Alfred,0000,0000,0000,,Hi ho silver!
+Dialogue: 0,0:21:33.37,0:21:41.84,italicstop,Song,0000,0000,0000,,I love you, and only you, forever
+Dialogue: 0,0:21:37.25,0:21:38.41,main,Ivy,0000,0000,0000,,Hey!
+Dialogue: 0,0:21:41.84,0:21:53.16,italicstop,Song,0000,0000,0000,,I swear on my heart, \Nmy love is forever, tonight
+Dialogue: 0,0:21:42.39,0:21:43.52,main,Ivy,0000,0000,0000,,This isn't a taxi!
+Dialogue: 0,0:21:43.52,0:21:45.35,main,Yuuta,0000,0000,0000,,Ivy, please step on it!
+Dialogue: 0,0:21:48.42,0:21:50.43,main,Ivy,0000,0000,0000,,These Marginal Princes...
+Dialogue: 0,0:21:54.40,0:21:57.11,main,Joshua,0000,0000,0000,,I'm sorry for scaring you.
+Dialogue: 0,0:21:57.11,0:21:58.33,main,Joshua,0000,0000,0000,,But...
+Dialogue: 0,0:21:59.11,0:22:07.24,italics,Song,0000,0000,0000,,I swear, my love is forever, tonight
+Dialogue: 0,0:22:12.12,0:22:17.11,main,Joshua,0000,0000,0000,,I want to ride with you, \Nuntil the end of the world.
+Dialogue: 0,0:22:19.25,0:22:20.86,main,Joshua,0000,0000,0000,,Will you come with me?
+Dialogue: 0,0:22:26.39,0:22:29.37,main,Alfred,0000,0000,0000,,Just forget about braking!
+Dialogue: 0,0:22:29.37,0:22:30.90,main,Alfred,0000,0000,0000,,Go!
+Dialogue: 0,0:22:33.76,0:22:35.18,main,Yuuta,0000,0000,0000,,Hey, wait up!
+Dialogue: 0,0:22:35.18,0:22:36.55,main,Haruya,0000,0000,0000,,Please hurry up!
+Dialogue: 0,0:22:36.55,0:22:37.77,main,Sylvain,0000,0000,0000,,Quickly!
+Dialogue: 0,0:22:59.22,0:23:00.89,main,Butler,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:23:01.66,0:23:04.92,main,Butler,0000,0000,0000,,Professor Sokurov, I have \Nbeen entrusted to pass on
+Dialogue: 0,0:23:04.92,0:23:09.07,main,Butler,0000,0000,0000,,an important package to you \Nfrom Master Joshua.
+Dialogue: 0,0:23:12.05,0:23:13.47,main,Sokurov,0000,0000,0000,,Thank you.
+Dialogue: 0,0:23:16.36,0:23:18.71,main,Butler,0000,0000,0000,,Then I shall take my leave.
+Dialogue: 0,0:23:28.18,0:23:29.62,main,Butler,0000,0000,0000,,Oh, my.
+Dialogue: 0,0:23:32.51,0:23:34.95,main,Sokurov,0000,0000,0000,,I've been waiting for this, Joshua.
+Dialogue: 0,0:23:34.95,0:23:37.46,main,Sokurov,0000,0000,0000,,With this, I can finally...
+Dialogue: 0,0:23:41.59,0:23:44.41,main,Sokurov,0000,0000,0000,,Music, start!
+
