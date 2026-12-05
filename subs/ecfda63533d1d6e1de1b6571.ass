@@ -1,0 +1,359 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Intro,Lucida Sans,55,&H0054A6CB,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Persevere,Lucida Sans,60,&H001D1DFF,&H000000FF,&H00FCFFF6,&H00FCFFF6,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+Style: Wang,Lucida Sans,70,&H00B9EFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.34,0:00:22.54,Note,,0,0,0,,{\fad(1000,1000)}Welcome to Renegade Immortal, this donghua is an adaptation of the eponymous web novel written by Er Gen. \NIn these subtitles, I will assume the viewer doesn't have any prior knowledge of the genre of cultivation. Please read the attached README and always check for notes at the end of the episodes.\NThank you for watching Bonobosubs, I hope you will enjoy this awesome show !
+Dialogue: 0,0:00:23.02,0:00:33.94,Intro,,0,0,0,,{\fad(1000,500)\pos(960,580)}Thousands of years ago,
+Dialogue: 0,0:00:25.70,0:00:33.94,Intro,,0,0,0,,{\fad(1000,500)\pos(960,630)}the Heaven Defying Bead, an ancient artifact
+Dialogue: 0,0:00:30.82,0:00:33.94,Intro,,0,0,0,,{\fad(1000,500)\pos(960,680)}fell into the cultivation world.
+Dialogue: 0,0:00:34.26,0:00:39.06,Intro,,0,0,0,,{\pos(960,500)\fad(1000,1000)}The strongest individual in the country of Suzaku, Situ Nan, obtained it.
+Dialogue: 0,0:00:39.14,0:00:43.90,Intro,,0,0,0,,{\pos(960,500)\fad(500,500)}The rumor is that
+Dialogue: 0,0:00:40.42,0:00:43.90,Intro,,0,0,0,,{\fad(500,500)\pos(960,550)}the Heaven Defying Bead is the key to the Ancient Celestial Domain.
+Dialogue: 0,0:00:44.22,0:00:50.70,Intro,,0,0,0,,{\pos(960,500)\fad(500,1000)}Since then,
+Dialogue: 0,0:00:45.34,0:00:50.70,Intro,,0,0,0,,{\pos(960,550)\fad(500,1000)}the battle for this artifact never stopped.
+Dialogue: 0,0:00:53.26,0:00:55.70,Card,,0,0,0,,{\pos(1511,482)\fad(300,300)}Four Symbols Mountain\NPlanet Suzaku
+Dialogue: 0,0:00:57.98,0:01:00.30,Card,,0,0,0,,{\pos(428,438)\fad(300,300)}Heaven Defying Bead
+Dialogue: 0,0:00:59.26,0:01:01.30,Sub,,0,0,0,,The bead is mine !
+Dialogue: 0,0:01:21.94,0:01:26.81,Sub,,0,0,0,,Situ, the Heaven Defying Bead is not something you can hold.
+Dialogue: 0,0:01:27.10,0:01:28.21,Sub,,0,0,0,,Shut up.
+Dialogue: 0,0:01:27.10,0:01:30.14,Card,,0,0,0,,{\pos(1491,520)\fad(300,300)}Situ Nan\NSecond generation Suzaku\NPeak Ascendant
+Dialogue: 0,0:01:28.74,0:01:31.77,Sub,,0,0,0,,If you can have it
+Dialogue: 0,0:01:32.06,0:01:34.01,Sub,,0,0,0,,then why can't I ?
+Dialogue: 0,0:01:34.02,0:01:35.45,Sub,,0,0,0,,How presumptuous...
+Dialogue: 0,0:02:13.98,0:02:17.02,Sub,,0,0,0,,To think I, the strongest individual on planet Suzaku,
+Dialogue: 0,0:02:17.02,0:02:19.34,Sub,,0,0,0,,the second generation Suzaku,
+Dialogue: 0,0:02:19.34,0:02:22.90,Sub,,0,0,0,,would be strong enough to need outsiders to join hands in defeating me.
+Dialogue: 0,0:02:23.18,0:02:25.65,Sub,,0,0,0,,This life was worth it !
+Dialogue: 0,0:02:30.62,0:02:34.17,Sub,,0,0,0,,Hand over the Heaven Defying Bead and I'll spare your life.
+Dialogue: 0,0:02:34.78,0:02:38.89,Sub,,0,0,0,,And if I... refuse !?
+Dialogue: 0,0:03:26.78,0:03:28.09,Sub,,0,0,0,,Now die !
+Dialogue: 0,0:03:50.90,0:03:51.93,Sub,,0,0,0,,The Death Finger ?
+Dialogue: 0,0:04:11.94,0:04:14.26,Sub,,0,0,0,,As time goes on,
+Dialogue: 0,0:04:13.62,0:04:14.93,Second,,0,0,0,,The Heaven Defying Bead !
+Dialogue: 0,0:04:14.26,0:04:16.22,Sub,,0,0,0,,fate will turn in my favor.
+Dialogue: 0,0:04:16.54,0:04:19.14,Sub,,0,0,0,,Accept your fate and stay mortal
+Dialogue: 0,0:04:19.14,0:04:21.70,Sub,,0,0,0,,or defy it to become immortal !
+Dialogue: 0,0:04:48.74,0:05:05.74,Second,,0,0,0,,Note: This is an ancient confucian text.
+Dialogue: 0,0:04:48.74,0:04:52.62,Sub,,0,0,0,,When the heavens are about bestow a great responsibility on a man,
+Dialogue: 0,0:04:52.78,0:04:54.66,Sub,,0,0,0,,they first test his resolve,
+Dialogue: 0,0:04:54.66,0:04:56.30,Sub,,0,0,0,,exhaust his body,
+Dialogue: 0,0:04:56.34,0:04:57.82,Sub,,0,0,0,,starve him,
+Dialogue: 0,0:04:57.86,0:04:59.62,Sub,,0,0,0,,empty his being,
+Dialogue: 0,0:04:59.62,0:05:01.54,Sub,,0,0,0,,and thwart all his efforts.
+Dialogue: 0,0:05:00.46,0:05:03.46,Card,,0,0,0,,{\pos(1511,459)\fad(300,000)}Wang Lin\NWang Family
+Dialogue: 0,0:05:01.66,0:05:03.86,Sub,,0,0,0,,Only by cultivating patience and perseverance
+Dialogue: 0,0:05:03.86,0:05:05.74,Sub,,0,0,0,,can one overcome everything.
+Dialogue: 0,0:05:03.74,0:05:06.94,Card,,0,0,0,,{\pos(1647,458)\fad(300,300)}Wang Lin's house\NWang Family Village
+Dialogue: 0,0:05:12.30,0:05:14.26,Card,,0,0,0,,{\pos(322,458)\fad(300,000)}Zhou Yingsu\NWang Lin's mother
+Dialogue: 0,0:05:14.74,0:05:17.86,Card,,0,0,0,,{\pos(1726,462)\fad(300,300)}Wang Tianshui\NWang Lin's father
+Dialogue: 0,0:05:16.30,0:05:19.90,Second,,0,0,0,,Note: Tie Zhu is Wang Lin's nickname.
+Dialogue: 0,0:05:18.62,0:05:19.90,Sub,,0,0,0,,Tie Zhu,
+Dialogue: 0,0:05:19.90,0:05:24.61,Sub,,0,0,0,,the village has to gift wood carvings of Immortals
+Dialogue: 0,0:05:24.62,0:05:27.37,Sub,,0,0,0,,at the Immortal Assembly in 3 days.
+Dialogue: 0,0:05:28.14,0:05:30.98,Sub,,0,0,0,,This is a once-in-three-years opportunity
+Dialogue: 0,0:05:30.98,0:05:34.42,Sub,,0,0,0,,to influence the protection the Immortals provide to our country of Zhao.
+Dialogue: 0,0:05:34.42,0:05:36.10,Sub,,0,0,0,,They must have
+Dialogue: 0,0:05:36.10,0:05:38.26,Sub,,0,0,0,,outstanding form and spirit.
+Dialogue: 0,0:05:40.86,0:05:42.25,Sub,,0,0,0,,Dear, Tie Zhu,
+Dialogue: 0,0:05:42.74,0:05:44.10,Sub,,0,0,0,,lunch is ready.
+Dialogue: 0,0:05:44.10,0:05:46.10,Sub,,0,0,0,,Okay, you can start without me.
+Dialogue: 0,0:05:54.06,0:05:55.46,Card Hard,,0,0,0,,{\pos(1508,409)\fad(300,000)}Wang Family members
+Dialogue: 0,0:05:54.78,0:05:55.90,Sub,,0,0,0,,You again !
+Dialogue: 0,0:05:57.02,0:06:01.26,Sub,,0,0,0,,Second Brother, have you been keeping up with the interest this month ?
+Dialogue: 0,0:06:01.38,0:06:02.49,Sub,,0,0,0,,Let's check over there.
+Dialogue: 0,0:06:03.42,0:06:04.65,Sub,,0,0,0,,What kind of junk is this ?
+Dialogue: 0,0:06:06.30,0:06:07.90,Sub,,0,0,0,,This much is barely acceptable...
+Dialogue: 0,0:06:09.10,0:06:11.22,Sub,,0,0,0,,We will pay back everything we owe.
+Dialogue: 0,0:06:11.34,0:06:13.78,Sub,,0,0,0,,But this money was saved up for Tie Zhu's imperial exam.
+Dialogue: 0,0:06:13.82,0:06:14.85,Second,,0,0,0,,Shut up and move !
+Dialogue: 0,0:06:14.42,0:06:15.65,Sub,,0,0,0,,It's our family's lifeline,
+Dialogue: 0,0:06:15.66,0:06:16.33,Sub,,0,0,0,,you can't take it !
+Dialogue: 0,0:06:16.34,0:06:17.25,Sub,,0,0,0,,Get lost !
+Dialogue: 0,0:06:17.42,0:06:19.17,Sub,,0,0,0,,Debts must be paid.
+Dialogue: 0,0:06:19.62,0:06:21.10,Sub,,0,0,0,,If you can't even repay your family
+Dialogue: 0,0:06:21.10,0:06:22.50,Sub,,0,0,0,,then what future do you have ?
+Dialogue: 0,0:06:23.18,0:06:24.86,Sub,,0,0,0,,You can take whatever you want from us,
+Dialogue: 0,0:06:24.86,0:06:26.81,Sub,,0,0,0,,but this money is my son's future !
+Dialogue: 0,0:06:27.14,0:06:29.65,Sub,,0,0,0,,I'm begging you !
+Dialogue: 0,0:06:30.34,0:06:31.67,Sub,,0,0,0,,Father, Mother,
+Dialogue: 0,0:06:31.74,0:06:32.67,Sub,,0,0,0,,get up !
+Dialogue: 0,0:06:32.90,0:06:35.30,Sub,,0,0,0,,You won't earn your son a future by kneeling !
+Dialogue: 0,0:06:35.42,0:06:36.29,Sub,,0,0,0,,Oh...
+Dialogue: 0,0:06:36.62,0:06:38.49,Sub,,0,0,0,,At least Tie Zhu understands.
+Dialogue: 0,0:06:39.06,0:06:41.73,Sub,,0,0,0,,You'd better get ready for next month.
+Dialogue: 0,0:06:42.14,0:06:42.65,Sub,,0,0,0,,Let's go !
+Dialogue: 0,0:06:52.26,0:06:53.05,Sub,,0,0,0,,Sigh...
+Dialogue: 0,0:06:53.90,0:06:55.78,Sub,,0,0,0,,How could the Wang Family
+Dialogue: 0,0:06:56.14,0:07:00.18,Sub,,0,0,0,,not tolerate me, their second bastard son ?
+Dialogue: 0,0:07:00.18,0:07:02.21,Sub,,0,0,0,,Debts must be paid,
+Dialogue: 0,0:07:02.42,0:07:03.53,Sub,,0,0,0,,they're right...
+Dialogue: 0,0:07:03.90,0:07:06.29,Sub,,0,0,0,,But who should I turn to
+Dialogue: 0,0:07:06.54,0:07:11.85,Sub,,0,0,0,,in order to clear my debts ?
+Dialogue: 0,0:07:13.50,0:07:14.45,Sub,,0,0,0,,Tie Zhu,
+Dialogue: 0,0:07:15.38,0:07:16.89,Sub,,0,0,0,,you can probably take
+Dialogue: 0,0:07:17.78,0:07:19.37,Sub,,0,0,0,,next year's imperial exam.
+Dialogue: 0,0:07:21.30,0:07:23.53,Sub,,0,0,0,,We've failed you...
+Dialogue: 0,0:07:30.62,0:07:32.54,Sub,,0,0,0,,Let's prepare for another year,
+Dialogue: 0,0:07:32.54,0:07:33.46,Sub,,0,0,0,,it's fine.
+Dialogue: 0,0:07:33.50,0:07:34.65,Sub,,0,0,0,,Tie Zhu has grown up !
+Dialogue: 0,0:07:37.10,0:07:38.18,Sub,,0,0,0,,Fourth Uncle !
+Dialogue: 0,0:07:36.94,0:07:39.06,Card Hard,,0,0,0,,{\pos(1516,458)\fad(300,300)}Wang Tiantu\NWang Lin's Fourth Uncle
+Dialogue: 0,0:07:39.06,0:07:41.69,Sub,,0,0,0,,Fourth Brother, you came !
+Dialogue: 0,0:07:39.82,0:07:41.70,Third,,0,0,0,,Brother, sit down.
+Dialogue: 0,0:07:44.86,0:07:46.18,Sub,,0,0,0,,I came as fast as I could,
+Dialogue: 0,0:07:46.22,0:07:47.49,Sub,,0,0,0,,but I was too late !
+Dialogue: 0,0:07:48.02,0:07:50.18,Sub,,0,0,0,,These people are getting more outrageous !
+Dialogue: 0,0:07:53.14,0:07:54.05,Sub,,0,0,0,,I came today
+Dialogue: 0,0:07:54.38,0:07:55.57,Sub,,0,0,0,,for something important.
+Dialogue: 0,0:07:56.90,0:07:59.50,Sub,,0,0,0,,The Heng Yue Sect, a major Immortal sect in Zhao
+Dialogue: 0,0:08:00.02,0:08:01.77,Sub,,0,0,0,,is recruiting disciples.
+Dialogue: 0,0:08:02.86,0:08:03.97,Sub,,0,0,0,,They have given
+Dialogue: 0,0:08:04.10,0:08:06.09,Sub,,0,0,0,,3 spots to our Wang Family.
+Dialogue: 0,0:08:06.58,0:08:07.81,Sub,,0,0,0,,I fought hard
+Dialogue: 0,0:08:07.82,0:08:09.93,Sub,,0,0,0,,to get Tie Zhu a chance to participate.
+Dialogue: 0,0:08:12.34,0:08:14.33,Sub,,0,0,0,,If Tie Zhu joins an Immortal sect,
+Dialogue: 0,0:08:14.90,0:08:17.45,Sub,,0,0,0,,those guys won't dare to bully you again.
+Dialogue: 0,0:08:22.34,0:08:24.69,Sub,,0,0,0,,Immortal cultivation sounds great,
+Dialogue: 0,0:08:24.74,0:08:27.41,Sub,,0,0,0,,but I have heard it's an incredibly dangerous path.
+Dialogue: 0,0:08:28.02,0:08:30.41,Sub,,0,0,0,,We will make more carvings this year
+Dialogue: 0,0:08:30.98,0:08:33.93,Sub,,0,0,0,,so he can focus on next year's imperial exam.
+Dialogue: 0,0:08:34.74,0:08:38.13,Sub,,0,0,0,,As for the debts, even if it takes decades,
+Dialogue: 0,0:08:38.98,0:08:40.37,Sub,,0,0,0,,I will pay them back.
+Dialogue: 0,0:08:40.98,0:08:43.17,Sub,,0,0,0,,Even if it takes 20 years,
+Dialogue: 0,0:08:43.94,0:08:45.09,Sub,,0,0,0,,I accept it.
+Dialogue: 0,0:08:57.42,0:08:58.09,Sub,,0,0,0,,Father,
+Dialogue: 0,0:08:58.82,0:08:59.65,Sub,,0,0,0,,Mother,
+Dialogue: 0,0:09:00.50,0:09:03.25,Sub,,0,0,0,,I've never slacked off all these years
+Dialogue: 0,0:09:03.82,0:09:05.37,Sub,,0,0,0,,but our family still suffers.
+Dialogue: 0,0:09:06.06,0:09:07.73,Sub,,0,0,0,,I won't let you be oppressed anymore.
+Dialogue: 0,0:09:08.14,0:09:09.61,Sub,,0,0,0,,I won't let you work so hard.
+Dialogue: 0,0:09:10.22,0:09:11.45,Sub,,0,0,0,,I've made up my mind.
+Dialogue: 0,0:09:11.66,0:09:12.89,Sub,,0,0,0,,If life is already hard,
+Dialogue: 0,0:09:13.10,0:09:14.49,Sub,,0,0,0,,I might as well risk it all.
+Dialogue: 0,0:09:15.10,0:09:17.33,Sub,,0,0,0,,Our fate isn't set by the heavens !
+Dialogue: 0,0:09:18.46,0:09:19.61,Sub,,0,0,0,,Tie Zhu...
+Dialogue: 0,0:09:20.94,0:09:22.05,Sub,,0,0,0,,Brother, Sister,
+Dialogue: 0,0:09:22.50,0:09:23.97,Sub,,0,0,0,,at least let Tie Zhu try.
+Dialogue: 0,0:09:28.50,0:09:30.13,Sub,,0,0,0,,Father, Mother,
+Dialogue: 0,0:09:31.14,0:09:31.73,Sub,,0,0,0,,Fourth Uncle...
+Dialogue: 0,0:09:32.70,0:09:34.37,Sub,,0,0,0,,Tie Zhu won’t disappoint you.
+Dialogue: 0,0:09:35.54,0:09:37.89,Sub,,0,0,0,,Since I’ve chosen the hardest path,
+Dialogue: 0,0:09:38.38,0:09:39.97,Sub,,0,0,0,,I’ll give it my all !
+Dialogue: 0,0:09:50.42,0:09:53.33,Sub,,0,0,0,,Back then, when we were kicked out of the village,
+Dialogue: 0,0:09:53.66,0:09:56.09,Sub,,0,0,0,,I never thought we’d return one day.
+Dialogue: 0,0:09:58.22,0:09:58.93,Sub,,0,0,0,,Tie Zhu,
+Dialogue: 0,0:09:59.90,0:10:03.93,Sub,,0,0,0,,don’t take their harsh words to heart.
+Dialogue: 0,0:10:04.86,0:10:06.33,Sub,,0,0,0,,Father, don’t worry.
+Dialogue: 0,0:10:06.86,0:10:09.18,Wang,,0,0,0,,{\pos(981,291)}Wang Family Ancestral Hall
+Dialogue: 0,0:10:04.86,0:10:08.06,Card,,0,0,0,,{\pos(1575,456)\fad(300,300)}Wang Family Ancestral Hall\NWang Family Village
+Dialogue: 0,0:10:13.34,0:10:13.81,Sub,,0,0,0,,Oh,
+Dialogue: 0,0:10:14.06,0:10:15.45,Sub,,0,0,0,,it's Second Brother and Tie Zhu.
+Dialogue: 0,0:10:15.62,0:10:17.49,Sub,,0,0,0,,Please forgive us for earlier.
+Dialogue: 0,0:10:23.70,0:10:25.45,Sub,,0,0,0,,Tie Zhu has come !
+Dialogue: 0,0:10:25.70,0:10:28.41,Sub,,0,0,0,,Tie Zhu has been clever since childhood.
+Dialogue: 0,0:10:28.42,0:10:29.13,Sub,,0,0,0,,Exactly !
+Dialogue: 0,0:10:28.98,0:10:32.22,Card,,0,0,0,,{\pos(1501,454)\fad(300,300)}Wang Hao\NWang Lin's cousin
+Dialogue: 0,0:10:30.34,0:10:32.18,Sub,,0,0,0,,Brother Tie Zhu, you’re here !
+Dialogue: 0,0:10:32.50,0:10:32.89,Sub,,0,0,0,,Yes.
+Dialogue: 0,0:10:35.06,0:10:36.45,Sub,,0,0,0,,The Immortals take disciples
+Dialogue: 0,0:10:36.70,0:10:38.29,Sub,,0,0,0,,based on whether they are fated.
+Dialogue: 0,0:10:38.90,0:10:42.06,Card,,0,0,0,,{\pos(1504,456)\fad(300,300)}Wang Zhuo\NWang Lin's cousin
+Dialogue: 0,0:10:38.90,0:10:41.34,Sub,,0,0,0,,Do you think that carving wood Immortals
+Dialogue: 0,0:10:41.34,0:10:43.34,Sub,,0,0,0,,will help you absorb spiritual energy ?
+Dialogue: 0,0:10:45.86,0:10:46.66,Sub,,0,0,0,,I have heard
+Dialogue: 0,0:10:46.66,0:10:50.37,Sub,,0,0,0,,that Immortal Xu of the Heng Yue Sect took a liking to Wang Zhuo.
+Dialogue: 0,0:10:50.78,0:10:53.29,Sub,,0,0,0,,That’s why our Wang Family got 3 spots.
+Dialogue: 0,0:11:02.10,0:11:03.46,Sub,,0,0,0,,Is that an Immortal !?
+Dialogue: 0,0:11:03.58,0:11:05.14,Sub,,0,0,0,,It really is an Immortal !
+Dialogue: 0,0:11:05.66,0:11:07.36,Sub,,0,0,0,,The Immortal has come !
+Dialogue: 0,0:11:12.38,0:11:15.33,Sub,,0,0,0,,Greetings Immortal !
+Dialogue: 0,0:11:19.54,0:11:21.38,Sub,,0,0,0,,So this is an Immortal ?
+Dialogue: 0,0:11:23.70,0:11:24.85,Sub,,0,0,0,,Are you three
+Dialogue: 0,0:11:24.86,0:11:25.73,Sub,,0,0,0,,the candidates ?
+Dialogue: 0,0:11:24.06,0:11:26.30,Card,,0,0,0,,{\pos(1028,521)\fad(300,000)}Zhang Kuang\NHeng Yue Sect disciple\N8th layer of Qi Condensation
+Dialogue: 0,0:11:26.66,0:11:28.01,Sub,,0,0,0,,Greetings Immortal,
+Dialogue: 0,0:11:28.02,0:11:29.37,Sub,,0,0,0,,these are the three.
+Dialogue: 0,0:11:31.38,0:11:32.49,Sub,,0,0,0,,Are you Wang Zhuo ?
+Dialogue: 0,0:11:33.58,0:11:35.34,Sub,,0,0,0,,You are a fine young man.
+Dialogue: 0,0:11:35.34,0:11:37.29,Sub,,0,0,0,,No wonder Uncle Daoxu took a liking to you.
+Dialogue: 0,0:11:38.54,0:11:40.34,Sub,,0,0,0,,You flatter me, Senior Brother.
+Dialogue: 0,0:11:41.22,0:11:42.38,Sub,,0,0,0,,I am Wang Lin.
+Dialogue: 0,0:11:42.54,0:11:43.50,Sub,,0,0,0,,I am Wang Hao.
+Dialogue: 0,0:11:50.02,0:11:51.01,Sub,,0,0,0,,Hop on.
+Dialogue: 0,0:11:53.94,0:11:54.70,Sub,,0,0,0,,Immortal,
+Dialogue: 0,0:11:55.22,0:11:56.93,Sub,,0,0,0,,allow me to bid farewell to my parents.
+Dialogue: 0,0:12:14.14,0:12:14.57,Sub,,0,0,0,,Father,
+Dialogue: 0,0:12:15.46,0:12:15.93,Sub,,0,0,0,,Mother,
+Dialogue: 0,0:12:16.86,0:12:18.54,Sub,,0,0,0,,your son will do his best.
+Dialogue: 0,0:12:19.18,0:12:21.17,Sub,,0,0,0,,Please take care of yourselves.
+Dialogue: 0,0:12:25.38,0:12:28.65,Sub,,0,0,0,,My son, it doesn't matter if you are not chosen.
+Dialogue: 0,0:12:29.26,0:12:32.69,Sub,,0,0,0,,You can always come back, we will always be there for you.
+Dialogue: 0,0:12:33.46,0:12:35.21,Sub,,0,0,0,,Mother, don’t worry.
+Dialogue: 0,0:12:52.46,0:12:53.94,Sub,,0,0,0,,Country bumpkins...
+Dialogue: 0,0:12:54.26,0:12:55.66,Sub,,0,0,0,,Brother Tie Zhu, don’t worry,
+Dialogue: 0,0:12:55.66,0:12:58.06,Sub,,0,0,0,,I’ll look out for you at the Heng Yue Sect.
+Dialogue: 0,0:12:59.90,0:13:00.74,Sub,,0,0,0,,Okay,
+Dialogue: 0,0:13:00.74,0:13:02.18,Sub,,0,0,0,,I’ll count on you then.
+Dialogue: 0,0:12:59.62,0:13:02.82,Card,,0,0,0,,{\pos(1506,462)\fad(300,300)}Heng Yue Sect\NCountry of Zhao
+Dialogue: 0,0:13:36.70,0:13:37.57,Sub,,0,0,0,,Wow...
+Dialogue: 0,0:13:38.42,0:13:39.94,Sub,,0,0,0,,Is this an Immortal sect ?
+Dialogue: 0,0:13:56.06,0:13:58.74,Card,,0,0,0,,{\pos(1504,462)\fad(300,300)}Immortal Platform\NHeng Yue Sect
+Dialogue: 0,0:14:00.46,0:14:01.97,Sub,,0,0,0,,Why is the fog so thick ?
+Dialogue: 0,0:14:02.58,0:14:03.57,Sub,,0,0,0,,Immortal sects
+Dialogue: 0,0:14:03.58,0:14:04.78,Sub,,0,0,0,,really are mysterious.
+Dialogue: 0,0:14:04.98,0:14:05.98,Sub,,0,0,0,,Ignorants.
+Dialogue: 0,0:14:06.18,0:14:07.90,Sub,,0,0,0,,This is the Fog Concealment Formation,
+Dialogue: 0,0:14:07.90,0:14:10.66,Sub,,0,0,0,,did you think mortals can just stumble upon the sect ?
+Dialogue: 0,0:14:24.10,0:14:27.46,Card,,0,0,0,,{\pos(1496,501)\fad(300,300)}Huanglong Zhenren\NHeng Yue Sect Leader\NPeak Late stage Foundation Establishment
+Dialogue: 0,0:14:24.54,0:14:27.61,Sub,,0,0,0,,I am Huanglong Zhenren,
+Dialogue: 0,0:14:27.86,0:14:30.01,Sub,,0,0,0,,the Heng Yue Sect Leader.
+Dialogue: 0,0:14:30.34,0:14:33.97,Sub,,0,0,0,,The Heng Yue Sect’s disciple selection has always been strict.
+Dialogue: 0,0:14:34.10,0:14:35.30,Sub,,0,0,0,,Among all of you,
+Dialogue: 0,0:14:35.30,0:14:37.81,Sub,,0,0,0,,only a few will be chosen
+Dialogue: 0,0:14:38.02,0:14:40.13,Sub,,0,0,0,,to be Heng Yue Sect disciples.
+Dialogue: 0,0:14:42.58,0:14:45.46,Sub,,0,0,0,,Talent is primordial for cultivation.
+Dialogue: 0,0:14:45.62,0:14:48.05,Sub,,0,0,0,,The first test is: Spirit Roots
+Dialogue: 0,0:14:46.46,0:14:48.66,Card,,0,0,0,,{\pos(350,462)\fad(300,300)}Sun Dazhu\NHeng Yue Sect Elder\NEarly stage Foundation Establishment
+Dialogue: 0,0:14:46.46,0:14:48.66,Card,,0,0,0,,{\pos(1561,462)\fad(300,300)}Daoxu Zhenren\NHeng Yue Sect Elder\NEarly stage Foundation Establishment
+Dialogue: 0,0:15:01.26,0:15:03.13,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:15:05.38,0:15:06.85,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:15:08.74,0:15:10.05,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:15:12.38,0:15:13.41,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:15:21.22,0:15:24.38,Sub,,0,0,0,,You must be Wang Zhuo, whom Junior Brother Daoxu mentioned.
+Dialogue: 0,0:15:24.38,0:15:26.18,Sub,,0,0,0,,You indeed have some talent.
+Dialogue: 0,0:15:26.22,0:15:27.37,Sub,,0,0,0,,Stand to the right.
+Dialogue: 0,0:15:28.82,0:15:30.06,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:15:33.06,0:15:34.37,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:15:35.62,0:15:36.65,Sub,,0,0,0,,Look at this guy.
+Dialogue: 0,0:15:38.34,0:15:39.02,Sub,,0,0,0,,It'll soon be my turn...
+Dialogue: 0,0:15:40.26,0:15:43.01,Sub,,0,0,0,,Immortal, I bless you to live a long life.
+Dialogue: 0,0:15:43.38,0:15:46.10,Sub,,0,0,0,,Your humble servant Wang Hao kowtows to you.
+Dialogue: 0,0:15:52.02,0:15:53.57,Sub,,0,0,0,,You might be clever
+Dialogue: 0,0:15:53.70,0:15:54.81,Sub,,0,0,0,,but your talent is...
+Dialogue: 0,0:15:54.82,0:15:55.78,Sub,,0,0,0,,Immortal,
+Dialogue: 0,0:15:55.86,0:15:58.93,Sub,,0,0,0,,this is a 300 years old spirit herb my father found in the mountains.
+Dialogue: 0,0:15:59.34,0:16:01.09,Sub,,0,0,0,,I brought it specially for you
+Dialogue: 0,0:16:01.46,0:16:02.57,Sub,,0,0,0,,as a gift.
+Dialogue: 0,0:16:05.54,0:16:08.62,Sub,,0,0,0,,It happens that I'm in need of a helper for alchemy.
+Dialogue: 0,0:16:08.74,0:16:11.10,Sub,,0,0,0,,Are you willing to be my helper ?
+Dialogue: 0,0:16:11.66,0:16:12.78,Sub,,0,0,0,,Disciple is willing !
+Dialogue: 0,0:16:15.10,0:16:16.17,Sub,,0,0,0,,You can do this ?!
+Dialogue: 0,0:16:19.10,0:16:19.89,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:16:20.46,0:16:21.69,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:16:33.66,0:16:34.89,Sub,,0,0,0,,Not qualified.
+Dialogue: 0,0:16:37.78,0:16:39.97,Sub,,0,0,0,,If you can't even repay your family, then what future do you have ?
+Dialogue: 0,0:16:39.98,0:16:43.37,Sub,,0,0,0,,You can take whatever you want from us, but this money is my son's future !
+Dialogue: 0,0:16:43.38,0:16:44.94,Sub,,0,0,0,,Do you think that carving wood Immortals
+Dialogue: 0,0:16:44.94,0:16:46.13,Sub,,0,0,0,,will help you absorb spiritual energy ?
+Dialogue: 0,0:16:46.14,0:16:47.18,Sub,,0,0,0,,The first test is:
+Dialogue: 0,0:16:47.18,0:16:48.37,Sub,,0,0,0,,Spirit Roots
+Dialogue: 0,0:16:49.62,0:16:51.33,Sub,,0,0,0,,No, it's not over yet.
+Dialogue: 0,0:16:51.86,0:16:53.82,Sub,,0,0,0,,This Zhenren guy said this is was only the first test.
+Dialogue: 0,0:16:54.10,0:16:54.87,Sub,,0,0,0,,It means
+Dialogue: 0,0:16:55.14,0:16:56.37,Sub,,0,0,0,,there must be others tests.
+Dialogue: 0,0:16:56.38,0:16:59.81,Sub,,0,0,0,,Spirit Roots are important for cultivation
+Dialogue: 0,0:17:01.10,0:17:04.93,Sub,,0,0,0,,but those with enough perseverance
+Dialogue: 0,0:17:04.94,0:17:07.45,Sub,,0,0,0,,may also become sect disciples.
+Dialogue: 0,0:17:08.78,0:17:11.33,Sub,,0,0,0,,Whether you can join the Heng Yue Sect
+Dialogue: 0,0:17:11.34,0:17:14.73,Sub,,0,0,0,,will depend on whether you can climb these steps.
+Dialogue: 0,0:17:15.06,0:17:18.34,Card,,0,0,0,,{\pos(331,469)\fad(300,300)}Heavenly Steps\NHeng Yue Sect
+Dialogue: 0,0:17:15.62,0:17:20.29,Sub,,0,0,0,,If you can reach the summit before the sunset.
+Dialogue: 0,0:17:20.30,0:17:21.49,Sub,,0,0,0,,then you will pass.
+Dialogue: 0,0:17:21.74,0:17:24.98,Sub,,0,0,0,,If you can't, then you will fail.
+Dialogue: 0,0:17:25.46,0:17:28.61,Sub,,0,0,0,,If you feel like you can't endure it anymore,
+Dialogue: 0,0:17:28.62,0:17:30.53,Sub,,0,0,0,,then shout “I give up”
+Dialogue: 0,0:17:31.14,0:17:33.97,Sub,,0,0,0,,and someone will retrieve you.
+Dialogue: 0,0:17:37.30,0:17:38.05,Sub,,0,0,0,,I was first !
+Dialogue: 0,0:17:38.06,0:17:38.89,Sub,,0,0,0,,Stop pushing me !
+Dialogue: 0,0:17:40.58,0:17:41.29,Sub,,0,0,0,,Get out of my way !
+Dialogue: 0,0:17:41.30,0:17:42.25,Sub,,0,0,0,,Why are you pushing ?!
+Dialogue: 0,0:17:43.42,0:17:44.85,Sub,,0,0,0,,This is my last chance.
+Dialogue: 0,0:17:56.54,0:17:57.29,Sub,,0,0,0,,Move !
+Dialogue: 0,0:18:19.46,0:18:20.21,Sub,,0,0,0,,What’s happening ?
+Dialogue: 0,0:18:20.22,0:18:21.17,Sub,,0,0,0,,Where’s is this fire coming from ?
+Dialogue: 0,0:18:21.34,0:18:22.77,Sub,,0,0,0,,I give up !
+Dialogue: 0,0:18:23.26,0:18:24.49,Sub,,0,0,0,,I’m burning !
+Dialogue: 0,0:18:25.74,0:18:26.61,Sub,,0,0,0,,I give up !
+Dialogue: 0,0:18:26.62,0:18:27.49,Sub,,0,0,0,,Eliminated.
+Dialogue: 0,0:18:33.14,0:18:34.29,Sub,,0,0,0,,I can’t hold on !
+Dialogue: 0,0:18:35.50,0:18:36.13,Sub,,0,0,0,,Eliminated.
+Dialogue: 0,0:18:40.14,0:18:41.21,Sub,,0,0,0,,I give up !
+Dialogue: 0,0:18:41.98,0:18:42.97,Sub,,0,0,0,,Eliminated.
+Dialogue: 0,0:18:44.62,0:18:45.77,Sub,,0,0,0,,I give up !
+Dialogue: 0,0:18:47.18,0:18:47.73,Sub,,0,0,0,,Eliminated.
+Dialogue: 0,0:18:48.02,0:18:48.65,Sub,,0,0,0,,I give up !
+Dialogue: 0,0:19:09.82,0:19:11.17,Sub,,0,0,0,,This is…
+Dialogue: 0,0:19:11.86,0:19:13.10,Sub,,0,0,0,,an illusion ?
+Dialogue: 0,0:19:15.94,0:19:17.21,Sub,,0,0,0,,It's all in my head.
+Dialogue: 0,0:19:19.62,0:19:20.97,Sub,,0,0,0,,It's all in my head...
+Dialogue: 0,0:19:22.22,0:19:23.73,Sub,,0,0,0,,Even if it were real
+Dialogue: 0,0:19:24.46,0:19:26.09,Sub,,0,0,0,,and I end up crippled,
+Dialogue: 0,0:19:26.58,0:19:28.49,Sub,,0,0,0,,I’ll still climb to the top !
+Dialogue: 0,0:19:48.58,0:19:50.74,Card,,0,0,0,,{\pos(364,501)\fad(300,300)}Immortal Pavilion\Nof the Sacred Mountain\NHeng Yue Sect
+Dialogue: 0,0:20:07.62,0:20:10.78,Persevere,,0,0,0,,{\move(917,392,925,195)}You must persevere
+Dialogue: 0,0:20:13.50,0:20:15.09,Sub,,0,0,0,,I must persevere...
+Dialogue: 0,0:20:16.58,0:20:18.85,Sub,,0,0,0,,I must persevere...
+Dialogue: 0,0:20:22.70,0:20:25.42,Sub,,0,0,0,,I want to become an Immortal !
+Dialogue: 0,0:21:00.30,0:21:01.29,Sub,,0,0,0,,What’s this ?
+Dialogue: 0,0:21:02.66,0:21:04.25,Sub,,0,0,0,,I can see the end of the test.
+Dialogue: 0,0:21:04.82,0:21:06.50,Sub,,0,0,0,,Why are you rejecting me !?
+Dialogue: 0,0:21:09.98,0:21:11.90,Sub,,0,0,0,,Time is up.
+Dialogue: 0,0:21:13.10,0:21:15.01,Sub,,0,0,0,,This boy really is perseverant
+Dialogue: 0,0:21:15.18,0:21:17.18,Sub,,0,0,0,,but the Dao is merciless.
+Dialogue: 0,0:21:18.18,0:21:19.41,Sub,,0,0,0,,It's futile,
+Dialogue: 0,0:21:20.14,0:21:22.85,Sub,,0,0,0,,it really is futile...
+Dialogue: 0,0:21:40.78,0:21:42.73,Sub,,0,0,0,,Finally...
+Dialogue: 0,0:21:43.62,0:21:47.93,Sub,,0,0,0,,This day has arrived !
+Dialogue: 0,0:21:50.42,0:23:52.59,Note,,0,0,0,,{\fad(1000,1000)}Thank you for watching this first episode. I will often put notes at the end of episodes to explain cultivation concepts and to detail things that might not have been adapted correctly.\N\NFirst, what is the Dao ? It's the metaphysical representation of everything in Daoism. Everything is the Dao and the Dao is everything, it's the fundamental force of the world. In a cultivation context the Dao will be used in this meaning but also used with the meaning of a path. "The Dao of alchemy" for example is the path of alchemy, the truth of alchemy, someone's understanding of what the essence of alchemy is. Pursuing the Dao is trying to understand the heavens and the earth.\N\NA common concept is "Tian Dao", the Dao of the heavens. I will be referring to it as "the law of the heavens" for simplicity's sake but you can have the double interpretation of it thanks to the understanding of what Dao means.\N\NSecond, you were introduced to cultivation levels in the character cards of this episode, the concept of what cultivation is will be further explained in the next episode so don't worry about it for now. By the way, don't hesitate to pause to read character cards.\N\NThird, you were introduced to the concept of formations with the "Fog Concealment Formation", think of formations as spells that use something as a proxy. A mountain can be used as a formation to create fog or create a barrier for example. A formation can be engraved in a plate or a stone platform, can be quickly created by planting flags in the ground, a group of people can be used as a formation, etc... You will have the occasion of seeing many formations in this story.
+Dialogue: 0,0:21:56.26,0:22:01.90,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:21:58.91,0:22:01.90,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:22:02.54,0:22:07.50,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:22:04.38,0:22:07.50,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:22:07.66,0:22:13.42,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:22:13.54,0:22:19.14,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:22:19.42,0:22:24.74,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:22:21.30,0:22:24.74,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:22:25.02,0:22:30.34,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:22:26.92,0:22:30.34,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:22:30.38,0:22:36.06,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:22:33.26,0:22:36.06,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:22:36.50,0:22:40.70,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:22:38.66,0:22:40.70,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:22:40.78,0:22:44.02,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:22:44.06,0:22:47.10,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:22:47.23,0:22:52.66,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:22:48.92,0:22:52.66,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:22:52.66,0:22:55.78,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:22:55.78,0:22:58.82,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:22:58.82,0:23:04.18,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:23:00.70,0:23:04.18,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:23:04.18,0:23:07.14,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:23:07.14,0:23:09.94,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:23:09.94,0:23:15.42,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:23:11.98,0:23:15.42,Music,,0,0,0,,{\fad(500,700)}I'll still fight.
+Dialogue: 0,0:23:15.62,0:23:18.78,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:23:18.78,0:23:21.82,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:23:21.82,0:23:27.50,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:23:24.14,0:23:27.50,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

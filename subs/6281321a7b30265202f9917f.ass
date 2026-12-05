@@ -1,0 +1,280 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:54.61,0:01:56.53,Sub,,0,0,0,,These Fire Spirit Beasts are endless !
+Dialogue: 0,0:01:57.17,0:02:01.37,Sub,,0,0,0,,Our top priority is to activate the Country Sealing Formation.
+Dialogue: 0,0:02:01.93,0:02:05.25,Sub,,0,0,0,,Otherwise, even if we flee to Xuanwu,
+Dialogue: 0,0:02:05.49,0:02:07.17,Sub,,0,0,0,,the Fire Spirit Beasts will follow us
+Dialogue: 0,0:02:07.69,0:02:10.69,Sub,,0,0,0,,and the country of Xuanwu will also be burned to the ground.
+Dialogue: 0,0:02:11.41,0:02:12.85,Sub,,0,0,0,,Senior Brother Song is right,
+Dialogue: 0,0:02:12.93,0:02:14.41,Sub,,0,0,0,,we should act fast.
+Dialogue: 0,0:02:16.69,0:02:21.09,Sub,,0,0,0,,Order the army to cross the border at all costs !
+Dialogue: 0,0:02:21.53,0:02:23.73,Sub,,0,0,0,,After we activate the Country Sealing Formation,
+Dialogue: 0,0:02:23.97,0:02:25.73,Sub,,0,0,0,,we will invade Xuanwu together !
+Dialogue: 0,0:02:36.81,0:02:38.53,Sub,,0,0,0,,Hold on ! If we can't cross,
+Dialogue: 0,0:02:38.73,0:02:40.49,Sub,,0,0,0,,then the Burning Fire Alliance will perish here !
+Dialogue: 0,0:02:52.65,0:02:53.45,Sub,,0,0,0,,What is this ?
+Dialogue: 0,0:02:53.49,0:02:54.57,Sub,,0,0,0,,I have a bad feeling about this.
+Dialogue: 0,0:02:54.89,0:02:56.17,Sub,,0,0,0,,Everyone, be careful !
+Dialogue: 0,0:03:03.33,0:03:04.81,Sub,,0,0,0,,What are they doing ?
+Dialogue: 0,0:03:05.61,0:03:06.59,Sub,,0,0,0,,What is this ?
+Dialogue: 0,0:03:06.13,0:03:07.21,Second,,0,0,0,,What the hell is this?
+Dialogue: 0,0:03:23.97,0:03:25.85,Sub,,0,0,0,,Those beasts have... mutated !
+Dialogue: 0,0:03:26.89,0:03:28.25,Sub,,0,0,0,,The Fire Spirit Beasts are growing stronger,
+Dialogue: 0,0:03:28.25,0:03:29.49,Sub,,0,0,0,,we need to cross now !
+Dialogue: 0,0:03:29.53,0:03:30.33,Sub,,0,0,0,,Charge !
+Dialogue: 0,0:03:33.21,0:03:34.01,Sub,,0,0,0,,Follow me!
+Dialogue: 0,0:04:10.33,0:04:11.81,Sub,,0,0,0,,Let's do this !
+Dialogue: 0,0:04:29.53,0:04:30.77,Sub,,0,0,0,,Big brother !
+Dialogue: 0,0:04:41.09,0:04:41.89,Sub,,0,0,0,,Big...
+Dialogue: 0,0:04:42.93,0:04:43.73,Sub,,0,0,0,,brother...
+Dialogue: 0,0:04:50.13,0:04:51.17,Sub,,0,0,0,,Wan'er...
+Dialogue: 0,0:04:53.89,0:04:54.53,Sub,,0,0,0,,No...
+Dialogue: 0,0:05:02.89,0:05:03.57,Sub,,0,0,0,,Brother...
+Dialogue: 0,0:05:07.45,0:05:09.25,Sub,,0,0,0,,Brother !
+Dialogue: 0,0:05:28.77,0:05:30.73,Sub,,0,0,0,,The Fire Spirit Beasts come from here.
+Dialogue: 0,0:05:31.21,0:05:33.49,Sub,,0,0,0,,Sealing this place should restrain these beasts.
+Dialogue: 0,0:05:34.29,0:05:36.77,Sub,,0,0,0,,By using the Country Sealing Formation,
+Dialogue: 0,0:05:37.05,0:05:40.37,Sub,,0,0,0,,we can trap all the Fire Spirit Beasts within the Burning Fire country.
+Dialogue: 0,0:05:40.41,0:05:43.57,Sub,,0,0,0,,Fellow cultivators, let's begin.
+Dialogue: 0,0:06:07.45,0:06:08.89,Sub,,0,0,0,,Fellow rogue cultivators,
+Dialogue: 0,0:06:09.37,0:06:12.21,Sub,,0,0,0,,we cannot operate this formation without you.
+Dialogue: 0,0:06:12.45,0:06:13.93,Sub,,0,0,0,,We need Nascent Soul cultivators
+Dialogue: 0,0:06:13.93,0:06:16.41,Sub,,0,0,0,,to use their Nascent Soul as fuel for the formation.
+Dialogue: 0,0:06:16.69,0:06:19.57,Sub,,0,0,0,,It's the only way we have to seal the country.
+Dialogue: 0,0:06:19.97,0:06:20.85,Sub,,0,0,0,,It's alright,
+Dialogue: 0,0:06:20.89,0:06:22.69,Sub,,0,0,0,,we'll just lose a hundred years of spiritual energy.
+Dialogue: 0,0:06:22.89,0:06:24.93,Sub,,0,0,0,,Since you are offering Spirit Restoration Pills,
+Dialogue: 0,0:06:25.37,0:06:27.41,Sub,,0,0,0,,Then we will do our best for the Burning Fire Alliance !
+Dialogue: 0,0:06:28.89,0:06:30.61,Sub,,0,0,0,,Fellow cultivators, focus on operating the formation.
+Dialogue: 0,0:06:30.73,0:06:31.53,Sub,,0,0,0,,My sect
+Dialogue: 0,0:06:31.53,0:06:33.37,Sub,,0,0,0,,will protect your physical bodies.
+Dialogue: 0,0:06:33.89,0:06:34.85,Sub,,0,0,0,,I guarantee you
+Dialogue: 0,0:06:34.89,0:06:37.49,Sub,,0,0,0,,that we will have established ourselves in Xuanwu in 3 months.
+Dialogue: 0,0:06:37.81,0:06:38.93,Sub,,0,0,0,,When we succeed,
+Dialogue: 0,0:06:39.05,0:06:42.45,Sub,,0,0,0,,I will personally come to welcome you all back.
+Dialogue: 0,0:06:50.81,0:06:53.13,Sub,,0,0,0,,The Country Sealing Formation is activating ! Hurry up !
+Dialogue: 0,0:07:06.49,0:07:07.73,Sub,,0,0,0,,Is this the Country Sealing Formation ?
+Dialogue: 0,0:07:07.89,0:07:08.92,Sub,,0,0,0,,Let's see what they can do now.
+Dialogue: 0,0:07:08.97,0:07:10.49,Sub,,0,0,0,,If the Fire Beasts are already this powerful,
+Dialogue: 0,0:07:10.65,0:07:12.65,Sub,,0,0,0,,then I wonder how terrifying it would've been
+Dialogue: 0,0:07:12.81,0:07:14.37,Sub,,0,0,0,,with the Fire Spirit Beast King.
+Dialogue: 0,0:07:15.93,0:07:18.17,Sub,,0,0,0,,Brother Qiqing, fortune favors the brave.
+Dialogue: 0,0:07:18.37,0:07:19.21,Sub,,0,0,0,,Junior Sister Muwan,
+Dialogue: 0,0:07:19.85,0:07:21.57,Sub,,0,0,0,,we are at the border of Xuanwu,
+Dialogue: 0,0:07:22.01,0:07:23.57,Sub,,0,0,0,,you must stay focused.
+Dialogue: 0,0:07:34.17,0:07:36.13,Card,,0,0,0,,{\pos(1718,423)\fad(300,300)}Country of Xuanwu
+Dialogue: 0,0:07:50.97,0:07:53.65,Card Hard,,0,0,0,,{\fad(300,000)\pos(1571,445)}Clear Heart Sect Ancestor
+Dialogue: 0,0:07:55.97,0:07:56.77,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:07:56.81,0:07:59.33,Sub,,0,0,0,,I heard that the Burning Fire country is in shambles.
+Dialogue: 0,0:07:59.37,0:08:00.25,Sub,,0,0,0,,Isn't it amusing ?
+Dialogue: 0,0:08:01.09,0:08:03.61,Sub,,0,0,0,,Let's just watch the spectacle.
+Dialogue: 0,0:08:04.21,0:08:05.49,Sub,,0,0,0,,When two tigers fight,
+Dialogue: 0,0:08:05.69,0:08:07.81,Sub,,0,0,0,,we can just reap the benefits.
+Dialogue: 0,0:08:11.81,0:08:12.73,Sub,,0,0,0,,What's happening ?
+Dialogue: 0,0:08:21.21,0:08:22.45,Sub,,0,0,0,,Fellow cultivators,
+Dialogue: 0,0:08:22.61,0:08:23.77,Sub,,0,0,0,,what does this mean !?
+Dialogue: 0,0:08:35.37,0:08:36.69,Sub,,0,0,0,,Clear Heart Sect disciples,
+Dialogue: 0,0:08:36.69,0:08:38.33,Sub,,0,0,0,,follow me to retreat and seek reinforcements !
+Dialogue: 0,0:08:38.33,0:08:39.53,Sub,,0,0,0,,Hurry up !
+Dialogue: 0,0:08:39.97,0:08:41.53,Sub,,0,0,0,,You can't escape.
+Dialogue: 0,0:09:00.25,0:09:02.41,Sub,,0,0,0,,You dared to violate the peace between our countries.
+Dialogue: 0,0:09:02.69,0:09:04.93,Sub,,0,0,0,,Xuanwu's 50 major sects won't let that slide !
+Dialogue: 0,0:09:06.21,0:09:09.77,Sub,,0,0,0,,Your Clear Heart Sect also stole that mountain once.
+Dialogue: 0,0:09:09.97,0:09:13.41,Sub,,0,0,0,,It's just changing owners once again today.
+Dialogue: 0,0:09:14.21,0:09:15.09,Sub,,0,0,0,,The Ancestor is dead !
+Dialogue: 0,0:09:15.09,0:09:16.41,Sub,,0,0,0,,Retreat, quickly !
+Dialogue: 0,0:09:16.57,0:09:17.85,Sub,,0,0,0,,Retreat !
+Dialogue: 0,0:09:36.17,0:09:38.13,Sub,,0,0,0,,Unaware of your limits ?
+Dialogue: 0,0:09:38.13,0:09:38.93,Sub,,0,0,0,,Break !
+Dialogue: 0,0:09:40.57,0:09:43.45,Sub,,0,0,0,,You can’t defend Heng Yue Mountain.
+Dialogue: 0,0:09:43.97,0:09:45.85,Sub,,0,0,0,,Instead of letting others claim it,
+Dialogue: 0,0:09:46.25,0:09:48.37,Sub,,0,0,0,,give it to my Xuan Dao Sect.
+Dialogue: 0,0:09:49.33,0:09:51.81,Sub,,0,0,0,,Isn't this just the law of the jungle again ?
+Dialogue: 0,0:09:52.13,0:09:53.13,Sub,,0,0,0,,Listen up.
+Dialogue: 0,0:09:54.13,0:09:55.69,Sub,,0,0,0,,During the Fire Spirit Beast attack,
+Dialogue: 0,0:09:55.69,0:09:58.49,Sub,,0,0,0,,the sects of Xuanwu ignored our pleas for help
+Dialogue: 0,0:09:58.53,0:09:59.97,Sub,,0,0,0,,and watched from the side.
+Dialogue: 0,0:10:00.73,0:10:02.33,Sub,,0,0,0,,They hoped that
+Dialogue: 0,0:10:02.57,0:10:06.17,Sub,,0,0,0,,they would reap benefits from our loss.
+Dialogue: 0,0:10:07.01,0:10:08.49,Sub,,0,0,0,,We have no choice
+Dialogue: 0,0:10:08.81,0:10:10.65,Sub,,0,0,0,,but to fight for our survival !
+Dialogue: 0,0:10:11.37,0:10:12.61,Sub,,0,0,0,,For this war,
+Dialogue: 0,0:10:12.89,0:10:14.81,Sub,,0,0,0,,every cultivator will be given an artifact.
+Dialogue: 0,0:10:15.25,0:10:18.93,Sub,,0,0,0,,Foundation Establishment cultivators will get a Core Formation artifact
+Dialogue: 0,0:10:18.93,0:10:22.81,Sub,,0,0,0,,and Core Formation cultivators will get a Nascent Soul artifact.
+Dialogue: 0,0:10:23.29,0:10:26.97,Sub,,0,0,0,,All the items you steal will be yours.
+Dialogue: 0,0:10:27.61,0:10:30.41,Sub,,0,0,0,,The Alliance won't confiscate anything.
+Dialogue: 0,0:10:30.61,0:10:33.41,Sub,,0,0,0,,Burning Fire Alliance !
+Dialogue: 0,0:10:33.77,0:10:35.73,Sub,,0,0,0,,I should be able to find a way to escape
+Dialogue: 0,0:10:35.73,0:10:37.61,Sub,,0,0,0,,amidst the chaos of this war.
+Dialogue: 0,0:10:37.77,0:10:39.05,Sub,,0,0,0,,All the disciples
+Dialogue: 0,0:10:39.17,0:10:40.53,Sub,,0,0,0,,will also be given
+Dialogue: 0,0:10:40.61,0:10:42.97,Sub,,0,0,0,,a jade slip like this one.
+Dialogue: 0,0:10:43.81,0:10:46.53,Sub,,0,0,0,,This jade records your kill count.
+Dialogue: 0,0:10:47.09,0:10:49.65,Sub,,0,0,0,,For every 100 5th layer of Qi Condensation or above kills,
+Dialogue: 0,0:10:49.97,0:10:51.89,Sub,,0,0,0,,you will get 10 mid-quality spirit stones.
+Dialogue: 0,0:10:52.37,0:10:54.65,Sub,,0,0,0,,For every 20 Foundation Establishment kills,
+Dialogue: 0,0:10:55.13,0:10:57.13,Sub,,0,0,0,,you will get 10 bottles of pills.
+Dialogue: 0,0:10:57.93,0:10:58.85,Sub,,0,0,0,,These are good rules,
+Dialogue: 0,0:10:58.85,0:11:00.69,Sub,,0,0,0,,they're based on your contribution.
+Dialogue: 0,0:11:01.69,0:11:04.04,Sub,,0,0,0,,Watch me slaughter my way through Xuanwu.
+Dialogue: 0,0:11:03.17,0:11:05.09,Second,,0,0,0,,We'll get hundreds of spirit stones !
+Dialogue: 0,0:11:06.29,0:11:08.37,Sub,,0,0,0,,Conflict never ends in this chaotic world...
+Dialogue: 0,0:11:09.01,0:11:12.73,Sub,,0,0,0,,Who knows if we will ever find true peace.
+Dialogue: 0,0:11:12.73,0:11:13.49,Sub,,0,0,0,,Everyone,
+Dialogue: 0,0:11:13.53,0:11:15.41,Sub,,0,0,0,,the Luo River Sect has other rewards.
+Dialogue: 0,0:11:15.77,0:11:19.49,Sub,,0,0,0,,Each month, the person with the most kills will get a Heaven Separating Pill.
+Dialogue: 0,0:11:19.77,0:11:21.97,Sub,,0,0,0,,The Luo River Sect is really going all out !
+Dialogue: 0,0:11:22.13,0:11:23.17,Sub,,0,0,0,,Did I hear correctly ?
+Dialogue: 0,0:11:23.29,0:11:24.49,Sub,,0,0,0,,A Heaven Separating Pill !?
+Dialogue: 0,0:11:24.85,0:11:26.57,Sub,,0,0,0,,With a Heaven Separating Pill
+Dialogue: 0,0:11:26.81,0:11:29.01,Sub,,0,0,0,,and with the Underworld Ascension Method,
+Dialogue: 0,0:11:29.25,0:11:31.37,Sub,,0,0,0,,I'm 80% confident I can reach Core Formation.
+Dialogue: 0,0:11:31.41,0:11:34.73,Sub,,0,0,0,,After that, I'll be the strongest under Nascent Soul...
+Dialogue: 0,0:11:34.73,0:11:37.17,Sub,,0,0,0,,Alright, the war is about to begin.
+Dialogue: 0,0:11:37.17,0:11:39.01,Sub,,0,0,0,,All Burning Fire Alliance disciples
+Dialogue: 0,0:11:39.01,0:11:41.33,Sub,,0,0,0,,will report to their assigned squad leader.
+Dialogue: 0,0:11:41.33,0:11:42.13,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:11:44.21,0:11:47.53,Sub,,0,0,0,,Wang Lin, I have the map Lin Tao copied.
+Dialogue: 0,0:11:47.89,0:11:49.25,Sub,,0,0,0,,I will give you the first piece now.
+Dialogue: 0,0:11:50.09,0:11:52.65,Sub,,0,0,0,,If you kill 50 Foundation Establishment cultivators,
+Dialogue: 0,0:11:52.73,0:11:54.37,Sub,,0,0,0,,I will give you the second piece.
+Dialogue: 0,0:11:54.73,0:11:55.93,Sub,,0,0,0,,If you can kill
+Dialogue: 0,0:11:56.21,0:11:58.46,Sub,,0,0,0,,150 Foundation Establishment cultivators,
+Dialogue: 0,0:11:58.49,0:12:00.69,Sub,,0,0,0,,I will give you the last piece.
+Dialogue: 0,0:12:02.69,0:12:04.93,Sub,,0,0,0,,There is no room for negotiation here...
+Dialogue: 0,0:12:05.53,0:12:07.12,Sub,,0,0,0,,It's either kill for rewards
+Dialogue: 0,0:12:07.37,0:12:08.73,Sub,,0,0,0,,or die on the battlefield.
+Dialogue: 0,0:12:10.09,0:12:12.65,Sub,,0,0,0,,The Ancestor played her cards well.
+Dialogue: 0,0:12:26.81,0:12:29.97,Card,,0,0,0,,{\pos(1287,550)\fad(300,300)}Zhang Zili\NEvil Devil Sect disciple\NEarly stage Core Formation
+Dialogue: 0,0:12:25.85,0:12:28.61,Sub,,0,0,0,,The 10th squad has begun attacking the Spirit Vein
+Dialogue: 0,0:12:28.89,0:12:31.13,Sub,,0,0,0,,so Xuanwu will surely send reinforcements.
+Dialogue: 0,0:12:31.33,0:12:33.17,Sub,,0,0,0,,Our 8th squad's mission
+Dialogue: 0,0:12:33.17,0:12:36.01,Sub,,0,0,0,,is to intercept anyone passing within 500 li.
+Dialogue: 0,0:12:36.89,0:12:38.13,Sub,,0,0,0,,Now spread out.
+Dialogue: 0,0:12:38.49,0:12:39.41,Sub,,0,0,0,,If you spot anyone,
+Dialogue: 0,0:12:39.45,0:12:40.57,Sub,,0,0,0,,notify me immediately.
+Dialogue: 0,0:12:40.57,0:12:42.01,Sub,,0,0,0,,Yes squad leader !
+Dialogue: 0,0:12:43.53,0:12:45.89,Sub,,0,0,0,,With my Early stage Core Formation cultivation,
+Dialogue: 0,0:12:45.89,0:12:48.37,Sub,,0,0,0,,I should be attacking sects in the 1st squad.
+Dialogue: 0,0:12:49.85,0:12:52.09,Sub,,0,0,0,,This mission is too boring...
+Dialogue: 0,0:13:00.73,0:13:01.85,Sub,,0,0,0,,Here, Burning Fire Alliance cultivators !
+Dialogue: 0,0:13:02.01,0:13:03.17,Sub,,0,0,0,,Let's kill them all !
+Dialogue: 0,0:13:09.17,0:13:10.09,Sub,,0,0,0,,Kill them !
+Dialogue: 0,0:13:10.33,0:13:11.57,Sub,,0,0,0,,The reinforcements have arrived,
+Dialogue: 0,0:13:11.61,0:13:14.13,Sub,,0,0,0,,it's too late for you to leave now !
+Dialogue: 0,0:13:17.17,0:13:18.45,Sub,,0,0,0,,You will die here !
+Dialogue: 0,0:13:20.73,0:13:23.37,Sub,,0,0,0,,You were fated to die by the Fire Spirit Beasts,
+Dialogue: 0,0:13:23.57,0:13:25.29,Sub,,0,0,0,,stop clinging to your life !
+Dialogue: 0,0:13:30.37,0:13:31.61,Sub,,0,0,0,,Foundation Establishment brat,
+Dialogue: 0,0:13:31.65,0:13:33.33,Sub,,0,0,0,,the moment I get out of this,
+Dialogue: 0,0:13:33.33,0:13:35.09,Sub,,0,0,0,,I will skin you alive
+Dialogue: 0,0:13:35.33,0:13:36.57,Sub,,0,0,0,,and rip out your heart !
+Dialogue: 0,0:13:36.57,0:13:39.41,Sub,,0,0,0,,It looks like this bloody war is unavoidable.
+Dialogue: 0,0:14:03.53,0:14:05.41,Sub,,0,0,0,,This flying sword is strange. Retreat !
+Dialogue: 0,0:14:16.21,0:14:17.93,Sub,,0,0,0,,Where do you think you're going ?
+Dialogue: 0,0:14:31.21,0:14:33.41,Sub,,0,0,0,,How did this kid kill them ?
+Dialogue: 0,0:14:33.49,0:14:36.29,Sub,,0,0,0,,Even I couldn't have killed 7 of them instantly.
+Dialogue: 0,0:14:36.81,0:14:39.09,Sub,,0,0,0,,But he's just Middle stage Foundation Establishment...
+Dialogue: 0,0:14:39.17,0:14:39.97,Sub,,0,0,0,,No !
+Dialogue: 0,0:14:40.21,0:14:42.01,Sub,,0,0,0,,He must be hiding his cultivation.
+Dialogue: 0,0:14:43.37,0:14:45.61,Sub,,0,0,0,,Over 100 cultivators are approaching from behind.
+Dialogue: 0,0:14:45.61,0:14:47.73,Sub,,0,0,0,,8th squad, retreat to the Spirit Vein !
+Dialogue: 0,0:14:54.81,0:14:57.97,Card,,0,0,0,,{\pos(1498,469)\fad(300,300)}Above the Spirit Vein\NCountry of Xuanwu
+Dialogue: 0,0:15:29.29,0:15:30.09,Sub,,0,0,0,,Attack !
+Dialogue: 0,0:15:34.13,0:15:34.73,Sub,,0,0,0,,Kill them !
+Dialogue: 0,0:15:35.29,0:15:36.73,Sub,,0,0,0,,Burning Fire Alliance, charge !
+Dialogue: 0,0:15:36.77,0:15:38.05,Sub,,0,0,0,,Fight to the death !
+Dialogue: 0,0:15:38.05,0:15:39.45,Sub,,0,0,0,,Drive them out of Xuanwu !
+Dialogue: 0,0:15:54.25,0:15:55.05,Sub,,0,0,0,,Come,
+Dialogue: 0,0:15:55.13,0:15:56.29,Sub,,0,0,0,,bring it on !
+Dialogue: 0,0:16:05.69,0:16:08.17,Sub,,0,0,0,,Ancestor, we are suffering heavy losses.
+Dialogue: 0,0:16:08.97,0:16:10.45,Card,,0,0,0,,{\pos(384,508)\fad(300,000)}Xuan Jia\NShennong Hall disciple\NEarly stage Core Formation
+Dialogue: 0,0:16:12.25,0:16:14.25,Card,,0,0,0,,{\pos(387,461)\fad(300,000)}Hong Tian\NShennong Hall Ancestor
+Dialogue: 0,0:16:14.09,0:16:16.61,Sub,,0,0,0,,Even though he's only Foundation Establishment,
+Dialogue: 0,0:16:16.65,0:16:20.09,Sub,,0,0,0,,he uses strange spells and artifacts.
+Dialogue: 0,0:16:21.09,0:16:23.45,Sub,,0,0,0,,Go, kill him.
+Dialogue: 0,0:16:24.13,0:16:24.81,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:16:37.09,0:16:40.05,Sub,,0,0,0,,Late stage Foundation Establishment ? They can't beat me.
+Dialogue: 0,0:17:02.49,0:17:05.69,Sub,,0,0,0,,Master really is unmatched below Core Formation.
+Dialogue: 0,0:17:06.65,0:17:09.77,Sub,,0,0,0,,But you still need to be careful when operating solo.
+Dialogue: 0,0:17:10.21,0:17:12.17,Sub,,0,0,0,,What if a Core Formation cultivator appears ?
+Dialogue: 0,0:17:24.85,0:17:26.77,Sub,,0,0,0,,Xuan Jia, go !
+Dialogue: 0,0:17:38.37,0:17:40.37,Sub,,0,0,0,,You're just relying on your artifacts.
+Dialogue: 0,0:17:40.41,0:17:42.69,Sub,,0,0,0,,I will put your miserable life to an end !
+Dialogue: 0,0:17:47.57,0:17:51.33,Sub,,0,0,0,,Damn rat ! Do you have any other spell
+Dialogue: 0,0:17:51.37,0:17:53.13,Sub,,0,0,0,,than your Earth Escape Technique !?
+Dialogue: 0,0:18:00.85,0:18:03.29,Sub,,0,0,0,,Invader, I'll take your life !
+Dialogue: 0,0:18:14.80,0:18:20.44,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:18:17.10,0:18:20.44,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:18:21.08,0:18:26.04,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:18:22.92,0:18:26.04,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:18:26.20,0:18:31.96,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:18:32.08,0:18:37.68,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:18:37.96,0:18:43.28,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:18:39.84,0:18:43.28,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:18:43.56,0:18:48.88,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:18:45.46,0:18:48.88,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:18:48.92,0:18:54.60,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:18:51.80,0:18:54.60,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:18:55.04,0:18:59.24,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:18:57.20,0:18:59.24,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:18:59.32,0:19:02.56,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:19:02.60,0:19:05.64,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:19:05.77,0:19:11.20,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:19:07.46,0:19:11.20,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:19:11.20,0:19:14.32,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:19:14.32,0:19:17.36,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:19:17.36,0:19:22.72,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:19:19.24,0:19:22.72,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:19:22.72,0:19:25.68,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:19:25.68,0:19:28.48,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:19:28.48,0:19:33.96,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:19:30.52,0:19:33.96,Music,,0,0,0,,{\fad(500,700)}I'll still fight.
+Dialogue: 0,0:19:34.16,0:19:37.32,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:19:37.32,0:19:40.36,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:19:40.36,0:19:46.04,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:19:42.68,0:19:46.04,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

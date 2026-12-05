@@ -1,0 +1,309 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,4,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:04.85,0:02:05.93,Sub,,0,0,0,,I'm here.
+Dialogue: 0,0:02:15.33,0:02:16.69,Sub,,0,0,0,,What's on your mind ?
+Dialogue: 0,0:02:17.65,0:02:21.97,Sub,,0,0,0,,A grade 6 pill is unheard of in a rank 3 country,
+Dialogue: 0,0:02:23.33,0:02:25.81,Sub,,0,0,0,,not to mention a Return to Origin pill.
+Dialogue: 0,0:02:27.57,0:02:29.49,Sub,,0,0,0,,I'm afraid even Senior Ouyang Zi
+Dialogue: 0,0:02:30.25,0:02:31.93,Sub,,0,0,0,,won't be able to make it.
+Dialogue: 0,0:02:33.85,0:02:34.69,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:02:35.21,0:02:36.81,Sub,,0,0,0,,in the whole Cloud Sky Sect,
+Dialogue: 0,0:02:37.09,0:02:39.65,Sub,,0,0,0,,the person that is most likely to reach Soul Formation
+Dialogue: 0,0:02:40.37,0:02:41.49,Sub,,0,0,0,,is Ouyang Zi.
+Dialogue: 0,0:02:42.09,0:02:43.93,Sub,,0,0,0,,He's obsessed with the Dao of alchemy.
+Dialogue: 0,0:02:44.69,0:02:46.33,Sub,,0,0,0,,That obsession to understand the heavens
+Dialogue: 0,0:02:46.69,0:02:48.93,Sub,,0,0,0,,will lead him to Soul Formation in the future...
+Dialogue: 0,0:02:48.97,0:02:50.17,Sub,,0,0,0,,I'm sure of it.
+Dialogue: 0,0:02:50.77,0:02:51.57,Sub,,0,0,0,,Don't worry,
+Dialogue: 0,0:02:52.17,0:02:54.37,Sub,,0,0,0,,Ouyang Zi will definitely make the pill.
+Dialogue: 0,0:03:00.29,0:03:00.89,Sub,,0,0,0,,Wrong...
+Dialogue: 0,0:03:01.13,0:03:01.81,Sub,,0,0,0,,Wrong !
+Dialogue: 0,0:03:06.25,0:03:07.05,Sub,,0,0,0,,It's wrong...
+Dialogue: 0,0:03:08.13,0:03:09.17,Sub,,0,0,0,,Even that is wrong...
+Dialogue: 0,0:03:10.33,0:03:11.13,Sub,,0,0,0,,Ancestor.
+Dialogue: 0,0:03:11.73,0:03:12.53,Sub,,0,0,0,,It's wrong !
+Dialogue: 0,0:03:21.73,0:03:22.93,Sub,,0,0,0,,It's all wrong !
+Dialogue: 0,0:03:23.13,0:03:24.49,Sub,,0,0,0,,Peak grade 5...
+Dialogue: 0,0:03:25.17,0:03:26.05,Sub,,0,0,0,,That's not enough.
+Dialogue: 0,0:03:26.65,0:03:28.49,Sub,,0,0,0,,If it takes too long to make the pill,
+Dialogue: 0,0:03:28.85,0:03:31.05,Sub,,0,0,0,,Wan'er's body might not hold on for long enough.
+Dialogue: 0,0:03:31.61,0:03:33.10,Sub,,0,0,0,,Don't disturb me
+Dialogue: 0,0:03:33.13,0:03:34.73,Sub,,0,0,0,,unless it's absolutely necessary.
+Dialogue: 0,0:03:38.37,0:03:39.17,Second,,0,0,0,,Is it this one ?
+Dialogue: 0,0:03:39.57,0:03:41.25,Sub,,0,0,0,,If you need anything else,
+Dialogue: 0,0:03:40.45,0:03:41.25,Second,,0,0,0,,Or this one ?
+Dialogue: 0,0:03:41.33,0:03:42.73,Sub,,0,0,0,,you know where to find me.
+Dialogue: 0,0:03:42.73,0:03:43.74,Sub,,0,0,0,,It's wrong !
+Dialogue: 0,0:03:48.97,0:03:51.09,Sub,,0,0,0,,Wan'er is reaching the end of her lifespan.
+Dialogue: 0,0:03:51.17,0:03:52.97,Sub,,0,0,0,,She's been relying on pills for years
+Dialogue: 0,0:03:54.17,0:03:56.21,Sub,,0,0,0,,so reaching Nascent Soul is the only way.
+Dialogue: 0,0:03:57.37,0:03:59.98,Sub,,0,0,0,,But it's against the law of the heavens...
+Dialogue: 0,0:04:00.25,0:04:02.29,Sub,,0,0,0,,It's incompatible...
+Dialogue: 0,0:04:05.57,0:04:06.49,Sub,,0,0,0,,The law of the heavens
+Dialogue: 0,0:04:07.13,0:04:08.33,Sub,,0,0,0,,is not invisible.
+Dialogue: 0,0:04:09.13,0:04:11.04,Sub,,0,0,0,,It exists somewhere between heaven and earth
+Dialogue: 0,0:04:11.09,0:04:12.60,Sub,,0,0,0,,and interferes with our world.
+Dialogue: 0,0:04:16.61,0:04:17.89,Sub,,0,0,0,,Dragon restriction !
+Dialogue: 0,0:04:30.09,0:04:32.01,Sub,,0,0,0,,When Wan'er reaches Nascent Soul,
+Dialogue: 0,0:04:32.21,0:04:34.45,Sub,,0,0,0,,if it really comes for her with a tribulation,
+Dialogue: 0,0:04:34.57,0:04:36.17,Sub,,0,0,0,,this restriction will hold it back.
+Dialogue: 0,0:04:38.05,0:04:40.81,Sub,,0,0,0,,{\fad(500,300)\pos(970,456)}3 years later
+Dialogue: 0,0:04:47.81,0:04:49.85,Sub,,0,0,0,,With the Ancestor's restrictions,
+Dialogue: 0,0:04:50.41,0:04:53.93,Sub,,0,0,0,,this valley has become the most impregnable place in Chu.
+Dialogue: 0,0:04:54.85,0:04:58.29,Sub,,0,0,0,,But what is the Ancestor guarding us against ?
+Dialogue: 0,0:05:14.45,0:05:15.25,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:05:16.41,0:05:19.39,Sub,,0,0,0,,You said that the Celestial Realm was shattered countless years ago
+Dialogue: 0,0:05:19.45,0:05:20.89,Sub,,0,0,0,,but that it's still magnificent.
+Dialogue: 0,0:05:22.29,0:05:24.17,Sub,,0,0,0,,Can I see it ?
+Dialogue: 0,0:05:26.33,0:05:28.21,Sub,,0,0,0,,We'll travel on the star compass
+Dialogue: 0,0:05:28.77,0:05:31.49,Sub,,0,0,0,,so you can see mountains, rivers, pavilions and palaces
+Dialogue: 0,0:05:31.57,0:05:33.13,Sub,,0,0,0,,of the Celestial Realm.
+Dialogue: 0,0:05:34.77,0:05:35.57,Sub,,0,0,0,,Maybe
+Dialogue: 0,0:05:36.81,0:05:39.41,Sub,,0,0,0,,there are still remnants of Celestial Beasts to be found.
+Dialogue: 0,0:05:39.49,0:05:40.53,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:05:41.53,0:05:43.45,Sub,,0,0,0,,I'd like to go to the Four Sect Alliance
+Dialogue: 0,0:05:44.81,0:05:46.57,Sub,,0,0,0,,to see the mortal's capital
+Dialogue: 0,0:05:47.37,0:05:48.25,Sub,,0,0,0,,and also
+Dialogue: 0,0:05:49.33,0:05:51.53,Sub,,0,0,0,,that old street you lived in.
+Dialogue: 0,0:05:52.29,0:05:53.21,Sub,,0,0,0,,Sure.
+Dialogue: 0,0:06:11.37,0:06:12.01,Sub,,0,0,0,,Wan'er
+Dialogue: 0,0:06:13.41,0:06:15.09,Sub,,0,0,0,,When you're better,
+Dialogue: 0,0:06:15.29,0:06:17.01,Sub,,0,0,0,,come back to Zhao with me,
+Dialogue: 0,0:06:17.77,0:06:19.33,Sub,,0,0,0,,to the Wang Family Village.
+Dialogue: 0,0:06:19.81,0:06:21.01,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:07:03.41,0:07:05.21,Sub,,0,0,0,,The law of the heavens is unpredictable.
+Dialogue: 0,0:07:06.09,0:07:09.29,Sub,,0,0,0,,I don't know if it can manifest in other ways than a tribulation.
+Dialogue: 0,0:07:20.37,0:07:21.17,Sub,,0,0,0,,Wan'er !
+Dialogue: 0,0:07:37.25,0:07:39.73,Sub,,0,0,0,,The Life and Death Domain can no longer suppress the death aura !
+Dialogue: 0,0:07:43.05,0:07:44.25,Sub,,0,0,0,,A Grade 6 pill !
+Dialogue: 0,0:07:44.25,0:07:46.41,Sub,,0,0,0,,I, Ouyang Zi, completed it !
+Dialogue: 0,0:07:48.29,0:07:50.05,Sub,,0,0,0,,The Return to Origin pill is extremely potent,
+Dialogue: 0,0:07:50.13,0:07:52.05,Sub,,0,0,0,,enough for it to be harmful to her body.
+Dialogue: 0,0:07:52.49,0:07:54.61,Sub,,0,0,0,,It should be able suppress the death aura enough
+Dialogue: 0,0:07:54.65,0:07:56.25,Sub,,0,0,0,,for it to be expelled.
+Dialogue: 0,0:07:56.57,0:07:58.25,Sub,,0,0,0,,When Wan'er reaches Nascent Soul,
+Dialogue: 0,0:07:58.29,0:08:00.01,Sub,,0,0,0,,I will use the strength of the Life and Death Domain,
+Dialogue: 0,0:08:00.05,0:08:01.65,Sub,,0,0,0,,plus the power of the pagoda.
+Dialogue: 0,0:08:01.85,0:08:05.09,Sub,,0,0,0,,I'm sure it will give her enough time to form her Nascent Soul.
+Dialogue: 0,0:08:14.65,0:08:15.57,Sub,,0,0,0,,It's working.
+Dialogue: 0,0:08:53.21,0:08:54.41,Sub,,0,0,0,,Condense !
+Dialogue: 0,0:09:00.13,0:09:00.93,Sub,,0,0,0,,It's coming...
+Dialogue: 0,0:09:21.81,0:09:23.57,Sub,,0,0,0,,This tribulation is really strong.
+Dialogue: 0,0:09:24.01,0:09:26.41,Card,,0,0,0,,{\pos(1582,458)\fad(300,000)}Li Muwan's\NNascent Soul
+Dialogue: 0,0:09:42.41,0:09:43.53,Sub,,0,0,0,,Break !
+Dialogue: 0,0:09:48.05,0:09:50.25,Sub,,0,0,0,,These dozens of restrictions I placed over the past 3 years
+Dialogue: 0,0:09:50.97,0:09:54.01,Sub,,0,0,0,,were barely able to block a single attack from the tribulation...
+Dialogue: 0,0:09:54.73,0:09:56.57,Sub,,0,0,0,,The power of the law of the heavens
+Dialogue: 0,0:09:56.65,0:09:57.97,Sub,,0,0,0,,is terrifying.
+Dialogue: 0,0:10:09.09,0:10:09.89,Sub,,0,0,0,,I did it !
+Dialogue: 0,0:10:15.77,0:10:16.57,Sub,,0,0,0,,This is...
+Dialogue: 0,0:10:17.77,0:10:19.21,Sub,,0,0,0,,the death aura ?!
+Dialogue: 0,0:10:19.69,0:10:20.49,Sub,,0,0,0,,Impossible...
+Dialogue: 0,0:10:21.37,0:10:22.57,Sub,,0,0,0,,Wan'er reached Nascent Soul.
+Dialogue: 0,0:10:22.61,0:10:24.33,Sub,,0,0,0,,Her lifespan should've extended.
+Dialogue: 0,0:10:24.53,0:10:26.45,Sub,,0,0,0,,Why is there so much death aura ?
+Dialogue: 0,0:10:38.25,0:10:39.77,Sub,,0,0,0,,The law of the heavens...
+Dialogue: 0,0:10:40.65,0:10:42.17,Sub,,0,0,0,,came in person...
+Dialogue: 0,0:10:42.85,0:10:45.77,Card,,0,0,0,,{\fad(300,000)\pos(1597,446)}Hand of the law of the heavens
+Dialogue: 0,0:10:58.05,0:10:58.85,Sub,,0,0,0,,Wan'er !
+Dialogue: 0,0:11:02.41,0:11:03.49,Sub,,0,0,0,,Senior...
+Dialogue: 0,0:11:05.09,0:11:07.33,Sub,,0,0,0,,I'm willing to give up everything.
+Dialogue: 0,0:11:09.37,0:11:11.69,Sub,,0,0,0,,Even if all my past lives are destroyed.
+Dialogue: 0,0:11:13.53,0:11:14.81,Sub,,0,0,0,,But this is
+Dialogue: 0,0:11:15.61,0:11:18.37,Sub,,0,0,0,,the karma between us.
+Dialogue: 0,0:11:19.29,0:11:21.45,Sub,,0,0,0,,This is the choice of the heavens.
+Dialogue: 0,0:11:22.89,0:11:23.73,Sub,,0,0,0,,We...
+Dialogue: 0,0:11:26.13,0:11:29.49,Sub,,0,0,0,,After all, we are like ink and water
+Dialogue: 0,0:11:30.17,0:11:33.13,Sub,,0,0,0,,struggling under the heavens.
+Dialogue: 0,0:11:35.65,0:11:36.57,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:11:38.49,0:11:40.93,Sub,,0,0,0,,even if time goes by,
+Dialogue: 0,0:11:41.81,0:11:44.05,Sub,,0,0,0,,the law of the heavens won't allow
+Dialogue: 0,0:11:44.93,0:11:46.61,Sub,,0,0,0,,Wan'er to live.
+Dialogue: 0,0:11:48.29,0:11:49.53,Sub,,0,0,0,,Since you're here...
+Dialogue: 0,0:11:51.77,0:11:53.10,Second,,0,0,0,,No...
+Dialogue: 0,0:11:52.21,0:11:53.89,Sub,,0,0,0,,I have no regrets...
+Dialogue: 0,0:11:59.37,0:12:00.17,Sub,,0,0,0,,No...
+Dialogue: 0,0:12:01.13,0:12:02.57,Sub,,0,0,0,,NOOOO !!!
+Dialogue: 0,0:12:09.61,0:12:10.49,Sub,,0,0,0,,Wan'er !
+Dialogue: 0,0:12:17.45,0:12:20.57,Music,,0,0,0,,{\fad(300,300}To let go of the consequences of my actions
+Dialogue: 0,0:12:20.57,0:12:22.17,Music,,0,0,0,,{\fad(300,300}is to ignore the law of cause and effect
+Dialogue: 0,0:12:22.17,0:12:24.41,Music,,0,0,0,,{\fad(300,300}like scattered ink.
+Dialogue: 0,0:12:25.29,0:12:31.89,Music,,0,0,0,,{\fad(300,300}As destiny falls
+Dialogue: 0,0:12:28.13,0:12:31.89,Music,,0,0,0,,{\fad(300,300}in exchange for this moment of tainted dreams.
+Dialogue: 0,0:12:31.89,0:12:39.49,Music,,0,0,0,,{\fad(300,300}It makes the mountains lose their colors,
+Dialogue: 0,0:12:35.13,0:12:39.49,Music,,0,0,0,,{\fad(300,300}wither and melt into rivers.
+Dialogue: 0,0:12:39.93,0:12:47.05,Music,,0,0,0,,{\fad(300,300}Who can deceive
+Dialogue: 0,0:12:40.13,0:12:43.09,Sub,,0,0,0,,So what if it's the law of the heavens ?
+Dialogue: 0,0:12:44.97,0:12:46.33,Sub,,0,0,0,,I will fight back !
+Dialogue: 0,0:12:42.69,0:12:47.05,Music,,0,0,0,,{\fad(300,300}the law of the heavens ?
+Dialogue: 0,0:12:47.37,0:12:50.37,Music,,0,0,0,,{\fad(300,300}Countless generations
+Dialogue: 0,0:12:48.65,0:12:50.37,Music,,0,0,0,,{\fad(300,300}have tried before me.
+Dialogue: 0,0:12:50.66,0:12:54.09,Music,,0,0,0,,{\fad(300,300}But how could I not catch my dreams
+Dialogue: 0,0:12:52.05,0:12:54.25,Sub,,0,0,0,,Even if the heavens want you to die,
+Dialogue: 0,0:12:54.29,0:12:56.57,Sub,,0,0,0,,I will steal you back !
+Dialogue: 0,0:12:52.49,0:12:54.09,Music,,0,0,0,,{\fad(300,300}within my warm fingers ?
+Dialogue: 0,0:12:54.65,0:12:57.77,Music,,0,0,0,,{\fad(300,300}You're at my side when I'm alone
+Dialogue: 0,0:12:57.77,0:13:01.01,Music,,0,0,0,,{\fad(300,300}giving me the strength to fight the will of the heavens.
+Dialogue: 0,0:13:02.25,0:13:05.45,Music,,0,0,0,,{\fad(300,300}Fortunately, my mind was open and honest.
+Dialogue: 0,0:13:05.81,0:13:09.65,Music,,0,0,0,,{\fad(300,300}I'm sorry we never got to see the fireworks
+Dialogue: 0,0:13:07.65,0:13:09.65,Music,,0,0,0,,{\fad(300,300}in the streets.
+Dialogue: 0,0:13:09.81,0:13:14.61,Music,,0,0,0,,{\fad(300,300}Can I break the vortex of our destiny ?
+Dialogue: 0,0:13:11.37,0:13:14.61,Music,,0,0,0,,{\fad(300,300}Can I break the rules ?
+Dialogue: 0,0:13:14.62,0:13:17.33,Music,,0,0,0,,{\fad(300,300}To run towards you !
+Dialogue: 0,0:13:15.45,0:13:16.81,Sub,,0,0,0,,Original body !
+Dialogue: 0,0:13:17.37,0:13:20.65,Music,,0,0,0,,{\fad(300,300}I will fight the law of the heavens and the law of cause and effect
+Dialogue: 0,0:13:20.65,0:13:25.29,Music,,0,0,0,,{\fad(300,300}to cut down this tribulation with my own hands
+Dialogue: 0,0:13:25.29,0:13:28.69,Music,,0,0,0,,{\fad(300,300}and break through the reincarnation cycle.
+Dialogue: 0,0:13:28.73,0:13:33.37,Music,,0,0,0,,{\fad(300,300}All of that for the stars in your eyes.
+Dialogue: 0,0:13:33.82,0:13:39.05,Music,,0,0,0,,{\fad(300,300}I wish to bend this dream for the fire in my heart.
+Dialogue: 0,0:13:39.17,0:13:42.97,Music,,0,0,0,,{\fad(300,300}If your soul is willing to wander,
+Dialogue: 0,0:13:42.97,0:13:47.61,Music,,0,0,0,,{\fad(300,300}can I still take your hands
+Dialogue: 0,0:13:44.65,0:13:47.61,Music,,0,0,0,,{\fad(300,300}and hold them tight ?
+Dialogue: 0,0:13:47.77,0:13:50.69,Music,,0,0,0,,{\fad(300,300}I will defy the heavens and prevent the stars from falling.
+Dialogue: 0,0:13:50.69,0:13:55.41,Music,,0,0,0,,{\fad(300,300}I will overthrow the Immortals and the Demons in my heart.
+Dialogue: 0,0:13:55.53,0:13:58.85,Music,,0,0,0,,{\fad(300,300}I dream of destroying
+Dialogue: 0,0:13:56.73,0:13:58.25,Sub,,0,0,0,,Wan'er's body dissipated
+Dialogue: 0,0:13:59.25,0:14:01.17,Sub,,0,0,0,,but her Nascent Soul has been formed.
+Dialogue: 0,0:13:59.01,0:14:03.57,Music,,0,0,0,,{\fad(300,300}the shackles of our fate.
+Dialogue: 0,0:14:03.57,0:14:07.53,Music,,0,0,0,,{\fad(300,300}You're the only one that can ignore the law of cause and effect.
+Dialogue: 0,0:14:07.53,0:14:10.33,Music,,0,0,0,,{\fad(300,300}You're the hardest to let go of.
+Dialogue: 0,0:14:10.41,0:14:14.21,Music,,0,0,0,,{\fad(300,300}I want to be with you again
+Dialogue: 0,0:14:14.29,0:14:17.57,Music,,0,0,0,,{\fad(300,300}so I can look in your eyes.
+Dialogue: 0,0:14:17.85,0:14:22.81,Music,,0,0,0,,{\fad(300,300}Even for a moment, it's worth it.
+Dialogue: 0,0:14:25.57,0:14:26.37,Sub,,0,0,0,,Senior !
+Dialogue: 0,0:14:32.89,0:14:36.17,Music,,0,0,0,,{\fad(300,300}What can be done against the law of the heavens ?
+Dialogue: 0,0:14:36.25,0:14:40.69,Music,,0,0,0,,{\fad(300,300}It dares to use a tribulation against your body
+Dialogue: 0,0:14:40.69,0:14:43.97,Music,,0,0,0,,{\fad(300,300}to make you enter the cycle of reincarnation.
+Dialogue: 0,0:14:44.45,0:14:46.65,Sub,,0,0,0,,If you want to exercise the law of the heavens
+Dialogue: 0,0:14:44.13,0:14:48.65,Music,,0,0,0,,{\fad(300,300}I cultivate to break free from worldly delusions.
+Dialogue: 0,0:14:47.69,0:14:49.05,Sub,,0,0,0,,you will have to kill me first !
+Dialogue: 0,0:14:48.65,0:14:52.65,Music,,0,0,0,,{\fad(300,300}I only understand when I'm regretful.
+Dialogue: 0,0:14:52.65,0:14:55.45,Music,,0,0,0,,{\fad(300,300}What's the point of not letting go ?
+Dialogue: 0,0:14:55.45,0:14:59.33,Music,,0,0,0,,{\fad(300,300}I wish I could turn around and just look away
+Dialogue: 0,0:14:59.33,0:15:02.69,Music,,0,0,0,, {\fad(300,300}from your eyes.
+Dialogue: 0,0:15:00.77,0:15:03.81,Card,,0,0,0,,{\pos(1604,446)\fad(300,000}Fist of the law of the heavens
+Dialogue: 0,0:15:02.97,0:15:07.85,Music,,0,0,0,,{\fad(300,900}But they're worth it.
+Dialogue: 0,0:15:14.25,0:15:17.37,Card,,0,0,0,,{\pos(1625,426)\fad(300,300}Apricot Village
+Dialogue: 0,0:15:19.61,0:15:21.17,Sub,,0,0,0,,I'm the only one that can see
+Dialogue: 0,0:15:22.17,0:15:23.81,Sub,,0,0,0,,this battle with law of the heavens.
+Dialogue: 0,0:15:37.81,0:15:39.37,Sub,,0,0,0,,Wan'er...
+Dialogue: 0,0:16:48.57,0:16:49.17,Sub,,0,0,0,,Look !
+Dialogue: 0,0:16:49.21,0:16:50.05,Sub,,0,0,0,,What's that ?
+Dialogue: 0,0:17:01.21,0:17:02.77,Sub,,0,0,0,,What's wrong with the Sun today ?
+Dialogue: 0,0:17:03.17,0:17:03.73,Sub,,0,0,0,,Oh my God,
+Dialogue: 0,0:17:04.01,0:17:05.01,Sub,,0,0,0,,the Moon is out too !
+Dialogue: 0,0:17:05.01,0:17:05.89,Sub,,0,0,0,,What's going on ?
+Dialogue: 0,0:17:05.89,0:17:07.17,Sub,,0,0,0,,What's happening ?
+Dialogue: 0,0:17:09.17,0:17:11.69,Sub,,0,0,0,,The Sun and Moon are shining together ?
+Dialogue: 0,0:17:26.73,0:17:30.21,Card,,0,0,0,,{\pos(1557,562)\fad(300,300)}Wang Lin\Nmerged bodies\NSoul Formation\Nand 2-stars Ancient God
+Dialogue: 0,0:18:12.21,0:18:14.05,Sub,,0,0,0,,You want to destroy Wan'er's Nascent Soul
+Dialogue: 0,0:18:14.13,0:18:15.97,Sub,,0,0,0,,and erase her existence.
+Dialogue: 0,0:18:16.17,0:18:18.01,Sub,,0,0,0,,I, Wang Lin, won't let you !
+Dialogue: 0,0:19:05.41,0:19:06.21,Sub,,0,0,0,,I did it !
+Dialogue: 0,0:19:12.09,0:19:13.09,Sub,,0,0,0,,Now,
+Dialogue: 0,0:19:13.53,0:19:16.17,Sub,,0,0,0,,she has been reincarnated with her Nascent Soul
+Dialogue: 0,0:19:16.60,0:19:18.02,Sub,,0,0,0,,so her lifespan has been extended.
+Dialogue: 0,0:19:18.05,0:19:20.44,Sub,,0,0,0,,This falls in line with the law of the heavens.
+Dialogue: 0,0:19:21.25,0:19:22.41,Sub,,0,0,0,,19 years from now
+Dialogue: 0,0:19:23.21,0:19:25.05,Sub,,0,0,0,,when her Nascent Soul reforms,
+Dialogue: 0,0:19:25.41,0:19:27.09,Sub,,0,0,0,,I know you will come back !
+Dialogue: 0,0:19:27.49,0:19:29.13,Sub,,0,0,0,,But next time,
+Dialogue: 0,0:19:29.57,0:19:31.53,Sub,,0,0,0,,I will stop you again !
+Dialogue: 0,0:19:38.97,0:19:42.70,Sub,,0,0,0,,Is this the punishment for defying the heavens ?
+Dialogue: 0,0:19:44.25,0:19:46.73,Sub,,0,0,0,,I will cultivate the Life and Death reincarnation cycle.
+Dialogue: 0,0:19:47.25,0:19:48.37,Sub,,0,0,0,,And one day,
+Dialogue: 0,0:19:48.97,0:19:50.97,Sub,,0,0,0,,I will take your place !
+Dialogue: 0,0:19:51.89,0:19:52.85,Sub,,0,0,0,,At that time,
+Dialogue: 0,0:19:53.13,0:19:55.13,Sub,,0,0,0,,I will remake the law of the heavens
+Dialogue: 0,0:19:55.49,0:19:57.61,Sub,,0,0,0,,to do as I, Wang Lin, wish.
+Dialogue: 0,0:19:58.29,0:19:59.69,Sub,,0,0,0,,I will make you
+Dialogue: 0,0:20:00.37,0:20:01.81,Sub,,0,0,0,,kneel before me !
+Dialogue: 0,0:20:05.07,0:22:37.50,Note,,0,0,0,,{\pos(12,507)\fad(700,300}Here's an emotional passage of the novel that couldn't be fully adapted:\N\NLi Muwan’s eyes showed a deep sense of reluctance. She looked at Wang Lin with a nostalgic gaze and then looked around before slowly closing her eyes. A teardrop fell from the corner of her eye.\NThe teardrop slowly fell down, creating a weak sound when it landed on the ground.\NThis sound entered Wang Lin’s ears. It made him feel like the past was collapsing…\NNo one knew if where that tear fell will create a field of memories and sorrow by next year…\NThe moment she closed her eyes, her Golden Core immediately dimmed and then shattered soon after. A small person who looked exactly like the Li Muwan of the past appeared. Her eyes were pure, but they quickly closed due to Li Muwan’s death.\NWang Lin, I’m willing to give up everything. Even if the stars fall, as long as you are willing to accompany me, your heart is the brightest light.\NWang Lin, I’m willing to give up everything. Even if all my past lives are destroyed, it won’t extinguish my reluctance to leave you.\NWang Lin, I’m willing to give up everything. Even if my life ends, even if time passes on, I hope the flower of memories never wilts.\NWang Lin, this is the karma between us. This is the choice of the heavens. After all, we are like ink and water struggling under the heavens.
+Dialogue: 0,0:05:26.25,0:05:33.29,Music,,0,0,0,,{\fad(300,300}Don't wait for the future love,
+Dialogue: 0,0:05:34.01,0:05:39.97,Music,,0,0,0,,{\fad(300,300}the soul between your eyebrows is already peaceful.
+Dialogue: 0,0:05:41.41,0:05:48.31,Music,,0,0,0,,{\fad(300,300}Ask the palm lines of time...
+Dialogue: 0,0:05:49.22,0:05:55.37,Music,,0,0,0,,{\fad(300,300}Sincerely entrust your love, don't waste time.
+Dialogue: 0,0:05:55.93,0:05:59.29,Music,,0,0,0,,{\fad(300,300}I promised in my dreams
+Dialogue: 0,0:05:59.29,0:06:03.09,Music,,0,0,0,,{\fad(300,300}that from now on no one will block our path.
+Dialogue: 0,0:06:03.13,0:06:09.45,Music,,0,0,0,,{\fad(300,300}In the blink of an eye, I will change the world.
+Dialogue: 0,0:06:09.57,0:06:13.85,Music,,0,0,0,,{\fad(300,300}These nights of longing in the past...
+Dialogue: 0,0:06:13.97,0:06:17.53,Music,,0,0,0,,{\fad(300,300}Deep in my heart,
+Dialogue: 0,0:06:17.74,0:06:19.57,Music,,0,0,0,,{\fad(300,300}I believed that you and I
+Dialogue: 0,0:06:19.57,0:06:23.65,Music,,0,0,0,,{\fad(300,300}can cross the line between life and death.
+Dialogue: 0,0:06:24.61,0:06:28.73,Music,,0,0,0,,{\fad(300,300}We will overcome our doomed fate.
+Dialogue: 0,0:06:28.81,0:06:32.09,Music,,0,0,0,,{\fad(300,300}The night won't last forever.
+Dialogue: 0,0:06:32.21,0:06:34.09,Music,,0,0,0,,{\fad(300,300}Do you believe in
+Dialogue: 0,0:06:34.09,0:06:38.53,Music,,0,0,0,,{\fad(300,300}the unbreakable reincarnation cycle ?
+Dialogue: 0,0:06:45.41,0:06:49.53,Music,,0,0,0,,{\fad(300,300}After seeing your beautiful face
+Dialogue: 0,0:06:49.61,0:06:52.89,Music,,0,0,0,,{\fad(300,300}on our first meeting.
+Dialogue: 0,0:06:52.97,0:06:54.89,Music,,0,0,0,,{\fad(300,300}I believe
+Dialogue: 0,0:06:54.89,0:06:59.33,Music,,0,0,0,,{\fad(300,300}fate cannot destroy our vows.
+Dialogue: 0,0:20:17.46,0:20:24.14,Music,,0,0,0,,{\fad(1000,300}Falling from the night sky and melting into dust\Nlike water without a source.
+Dialogue: 0,0:20:24.21,0:20:30.30,Music,,0,0,0,,{\fad(1000,300}Like the difference between clouds and mud,\Nthe truth cannot be found in conflict.
+Dialogue: 0,0:20:30.41,0:20:34.24,Music,,0,0,0,,{\fad(1000,300}Life and death\Nare like the moment when the rain falls
+Dialogue: 0,0:20:34.27,0:20:38.17,Music,,0,0,0,,{\fad(1000,300}and like many other unseparable things.
+Dialogue: 0,0:20:38.53,0:20:44.18,Music,,0,0,0,,{\fad(1000,300}In this lifetime,\Nto cultivate the truth, cultivate the world first.
+Dialogue: 0,0:20:45.36,0:20:51.19,Music,,0,0,0,,{\fad(1000,300}Old grudges had to be settled\Nbecause half an inch is engraved into my tree rings.
+Dialogue: 0,0:20:51.50,0:20:57.04,Music,,0,0,0,,{\fad(1000,300}Use the most vivid love and hate\Nto ask questions to your fate.
+Dialogue: 0,0:20:57.50,0:21:01.72,Music,,0,0,0,,{\fad(1000,300}Let your eyes be filled enough with rage\Nto pierce the heart and the soul
+Dialogue: 0,0:21:01.98,0:21:05.21,Music,,0,0,0,,{\fad(1000,300}then soften because of the mortals' fireworks.
+Dialogue: 0,0:21:05.38,0:21:11.20,Music,,0,0,0,,{\fad(1000,300}Only when you bend down can you understand\Nthe hidden edge of the blade.
+Dialogue: 0,0:21:11.72,0:21:15.40,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:21:15.50,0:21:19.32,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:21:19.50,0:21:25.17,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:21:25.43,0:21:29.10,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:21:29.31,0:21:32.88,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:21:33.00,0:21:38.92,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:21:38.99,0:21:43.00,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:21:43.03,0:21:46.82,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:21:47.41,0:21:52.65,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:21:52.72,0:21:56.60,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:21:56.64,0:22:00.44,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:22:00.74,0:22:06.30,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:22:06.94,0:22:13.16,Music,,0,0,0,,{\fad(1000,300}Snow falls as my hair turns white, winter withers\Nwhile prosperity sprouts in summer.
+Dialogue: 0,0:22:13.46,0:22:19.96,Music,,0,0,0,,{\fad(1000,300}I step into the world, with light at my fingertips,\Nthe law of cause and effect.
+Dialogue: 0,0:22:20.98,0:22:26.68,Music,,0,0,0,,{\fad(1000,300}I observe the vastness of heaven and earth so I can get rid of evil.
+Dialogue: 0,0:22:26.85,0:22:33.55,Music,,0,0,0,,{\fad(1000,300}Obsession arises from one thought, life and death arise from one thought.\NReincarnation is not to be feared.
+

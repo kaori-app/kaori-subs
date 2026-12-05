@@ -1,0 +1,208 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:02.69,0:02:05.41,Sub,,0,0,0,,Such a potent poison... It really is Hunchback Meng.
+Dialogue: 0,0:02:11.81,0:02:12.65,Sub,,0,0,0,,Stay attentive.
+Dialogue: 0,0:02:13.09,0:02:14.85,Sub,,0,0,0,,If you detect any trace of Hunchback Meng,
+Dialogue: 0,0:02:14.85,0:02:15.73,Sub,,0,0,0,,tell me immediately.
+Dialogue: 0,0:02:18.21,0:02:19.01,Sub,,0,0,0,,Master,
+Dialogue: 0,0:02:19.57,0:02:23.41,Sub,,0,0,0,,are we going after that Soul Formation old toad ?
+Dialogue: 0,0:02:23.77,0:02:25.57,Sub,,0,0,0,,Just do as you're told.
+Dialogue: 0,0:02:33.77,0:02:35.93,Sub,,0,0,0,,Why do I always have to do all the hard work ?
+Dialogue: 0,0:02:36.49,0:02:39.89,Sub,,0,0,0,,How shameless ! You're just scared of that Soul Formation cultivator.
+Dialogue: 0,0:02:57.73,0:02:59.85,Sub,,0,0,0,,There's another alpha beast in this tornado.
+Dialogue: 0,0:03:06.25,0:03:09.21,Sub,,0,0,0,,It's probing me...
+Dialogue: 0,0:03:16.05,0:03:16.85,Sub,,0,0,0,,Kill it.
+Dialogue: 0,0:03:49.17,0:03:50.37,Sub,,0,0,0,,False Nascent Soul ?
+Dialogue: 0,0:04:07.49,0:04:08.97,Sub,,0,0,0,,I can't get close.
+Dialogue: 0,0:04:09.01,0:04:10.25,Sub,,0,0,0,,I can't fight it directly.
+Dialogue: 0,0:04:35.33,0:04:36.77,Sub,,0,0,0,,Retreat another 10 zhang.
+Dialogue: 0,0:04:45.37,0:04:49.77,Sub,,0,0,0,,I refuse to believe my Divine Sense can't cut you !
+Dialogue: 0,0:04:58.45,0:05:01.73,Sub,,0,0,0,,False Nascent Soul is the limit of what I can face.
+Dialogue: 0,0:05:02.97,0:05:05.33,Sub,,0,0,0,,There must be other alpha beasts in tornadoes.
+Dialogue: 0,0:05:17.21,0:05:18.09,Sub,,0,0,0,,As I thought,
+Dialogue: 0,0:05:18.77,0:05:20.49,Sub,,0,0,0,,the closer we get to the end,
+Dialogue: 0,0:05:20.69,0:05:22.37,Sub,,0,0,0,,the stronger the beasts.
+Dialogue: 0,0:05:23.65,0:05:25.21,Sub,,0,0,0,,Master ! Master !
+Dialogue: 0,0:05:26.61,0:05:28.81,Sub,,0,0,0,,I found that old toad !
+Dialogue: 0,0:05:44.97,0:05:48.33,Sub,,0,0,0,,Little ant that poisoned my brethren,
+Dialogue: 0,0:05:48.97,0:05:54.17,Sub,,0,0,0,,I will unleash divine punishment upon you !
+Dialogue: 0,0:05:51.61,0:05:54.41,Card,,0,0,0,,{\pos(1581,467)\fad(300,000)}Tornado Beast King\NPeak Late stage Soul Formation
+Dialogue: 0,0:05:56.53,0:05:58.65,Sub,,0,0,0,,Peak Late stage Soul Formation !?
+Dialogue: 0,0:06:10.97,0:06:11.81,Sub,,0,0,0,,This is...
+Dialogue: 0,0:06:13.57,0:06:16.09,Sub,,0,0,0,,That old bastard and his toad
+Dialogue: 0,0:06:16.09,0:06:18.13,Sub,,0,0,0,,relied on their Soul Formation cultivation
+Dialogue: 0,0:06:18.25,0:06:19.89,Sub,,0,0,0,,to fight their way through.
+Dialogue: 0,0:06:20.09,0:06:20.69,Sub,,0,0,0,,But then...
+Dialogue: 0,0:06:22.57,0:06:24.57,Sub,,0,0,0,,it attracted this trial's king.
+Dialogue: 0,0:06:25.65,0:06:27.53,Sub,,0,0,0,,Thankfully, I didn't act recklessly.
+Dialogue: 0,0:06:27.57,0:06:29.57,Sub,,0,0,0,,The consequences would've been terrible.
+Dialogue: 0,0:07:29.57,0:07:30.85,Sub,,0,0,0,,Li Tian !
+Dialogue: 0,0:07:54.93,0:07:56.13,Sub,,0,0,0,,Let's let him fight.
+Dialogue: 0,0:07:56.57,0:07:58.65,Sub,,0,0,0,,Even if he doesn't die, he'll be severely injured.
+Dialogue: 0,0:07:59.57,0:08:00.21,Sub,,0,0,0,,Master,
+Dialogue: 0,0:08:00.57,0:08:03.05,Sub,,0,0,0,,the end of the first trial is right there.
+Dialogue: 0,0:08:03.41,0:08:05.89,Sub,,0,0,0,,Shouldn't we take advantage of the chaos to leave ?
+Dialogue: 0,0:08:16.33,0:08:17.69,Sub,,0,0,0,,Not now,
+Dialogue: 0,0:08:17.85,0:08:18.73,Sub,,0,0,0,,get closer.
+Dialogue: 0,0:08:23.45,0:08:25.33,Sub,,0,0,0,,Just do what you're told !
+Dialogue: 0,0:08:32.77,0:08:33.85,Sub,,0,0,0,,Go a bit closer,
+Dialogue: 0,0:08:34.01,0:08:35.53,Sub,,0,0,0,,we can't see from far away.
+Dialogue: 0,0:08:36.17,0:08:38.45,Sub,,0,0,0,,What a great spectacle !
+Dialogue: 0,0:08:50.21,0:08:52.09,Sub,,0,0,0,,Damn beast !
+Dialogue: 0,0:08:52.65,0:08:54.45,Sub,,0,0,0,,You pushed me this far !
+Dialogue: 0,0:08:57.57,0:09:00.13,Sub,,0,0,0,,This black tower cannot stop me.
+Dialogue: 0,0:09:00.73,0:09:03.17,Sub,,0,0,0,,You slaughtered countless of my brethren.
+Dialogue: 0,0:09:03.81,0:09:05.17,Sub,,0,0,0,,Little ant,
+Dialogue: 0,0:09:05.93,0:09:09.25,Sub,,0,0,0,,come out and die !
+Dialogue: 0,0:09:15.17,0:09:17.37,Sub,,0,0,0,,Bastard ! Bastard !
+Dialogue: 0,0:09:18.05,0:09:21.37,Sub,,0,0,0,,I... I cannot die here !
+Dialogue: 0,0:09:27.69,0:09:28.49,Sub,,0,0,0,,Li Tian...
+Dialogue: 0,0:09:29.49,0:09:31.37,Sub,,0,0,0,,Come to think of it,
+Dialogue: 0,0:09:31.45,0:09:33.89,Sub,,0,0,0,,you've only been with me for 1000 years.
+Dialogue: 0,0:09:38.01,0:09:40.29,Sub,,0,0,0,,I'm sorry Li Tian.
+Dialogue: 0,0:09:40.69,0:09:43.25,Sub,,0,0,0,,This old man needs to live a few more years !
+Dialogue: 0,0:09:48.29,0:09:50.01,Sub,,0,0,0,,This is your fate.
+Dialogue: 0,0:09:50.73,0:09:53.33,Sub,,0,0,0,,Blame Tornado Beast King for it !
+Dialogue: 0,0:10:08.41,0:10:12.85,Sub,,0,0,0,,Hahahahaha !
+Dialogue: 0,0:10:18.29,0:10:21.41,Sub,,0,0,0,,We mustn't waste your body either.
+Dialogue: 0,0:10:51.61,0:10:56.57,Sub,,0,0,0,,You actually devoured the core of your high quality Spirit Beast.
+Dialogue: 0,0:10:57.33,0:11:00.33,Sub,,0,0,0,,I raised it for 1000 years
+Dialogue: 0,0:11:01.17,0:11:04.25,Sub,,0,0,0,,step by step until high quality.
+Dialogue: 0,0:11:06.57,0:11:09.89,Sub,,0,0,0,,It almost became a Desolate Beast.
+Dialogue: 0,0:11:10.69,0:11:12.33,Sub,,0,0,0,,Just one more step
+Dialogue: 0,0:11:13.69,0:11:16.69,Sub,,0,0,0,,and Li Tian would've become a Desolate Beast !
+Dialogue: 0,0:11:16.93,0:11:18.41,Sub,,0,0,0,,It's your fault !
+Dialogue: 0,0:11:18.49,0:11:20.81,Sub,,0,0,0,,You forced me to devour Li Tian !
+Dialogue: 0,0:11:21.33,0:11:25.17,Sub,,0,0,0,,How laughable, it was completely loyal to you.
+Dialogue: 0,0:11:25.61,0:11:27.49,Sub,,0,0,0,,But in the end
+Dialogue: 0,0:11:27.85,0:11:32.05,Sub,,0,0,0,,you only raised it for it to become a pill.
+Dialogue: 0,0:11:32.45,0:11:34.21,Sub,,0,0,0,,So what if I did ?
+Dialogue: 0,0:11:34.57,0:11:36.37,Sub,,0,0,0,,What does it change ?
+Dialogue: 0,0:11:36.45,0:11:37.65,Sub,,0,0,0,,Enough talk !
+Dialogue: 0,0:11:38.17,0:11:41.53,Sub,,0,0,0,,Now that I'm also at Peak Late stage Soul Formation,
+Dialogue: 0,0:11:42.29,0:11:44.01,Sub,,0,0,0,,let's have a fight,
+Dialogue: 0,0:11:44.29,0:11:46.93,Sub,,0,0,0,,you damn beast !
+Dialogue: 0,0:11:51.49,0:11:53.09,Sub,,0,0,0,,Die !
+Dialogue: 0,0:12:15.69,0:12:16.89,Sub,,0,0,0,,Nine Nethers Poison,
+Dialogue: 0,0:12:17.49,0:12:18.57,Sub,,0,0,0,,explode !
+Dialogue: 0,0:12:47.97,0:12:49.77,Sub,,0,0,0,,My subjects,
+Dialogue: 0,0:12:50.37,0:12:53.81,Sub,,0,0,0,,sacrifice your bodies for your king !
+Dialogue: 0,0:13:16.93,0:13:17.73,Sub,,0,0,0,,Go !
+Dialogue: 0,0:14:00.85,0:14:03.53,Sub,,0,0,0,,Your life artifact is shattered.
+Dialogue: 0,0:14:04.37,0:14:06.61,Sub,,0,0,0,,Now die !
+Dialogue: 0,0:14:07.41,0:14:09.13,Sub,,0,0,0,,Damn beast...
+Dialogue: 0,0:14:09.69,0:14:12.37,Sub,,0,0,0,,Did you think my Poison King Cauldron
+Dialogue: 0,0:14:12.97,0:14:16.05,Sub,,0,0,0,,was forged with just any amount of Heaven Severing Poison ?
+Dialogue: 0,0:14:23.77,0:14:27.81,Sub,,0,0,0,,I want you, damn beast, to pay with your life for Li Tian !
+Dialogue: 0,0:14:33.17,0:14:34.77,Sub,,0,0,0,,Heaven Severing Poison...
+Dialogue: 0,0:14:34.89,0:14:36.33,Sub,,0,0,0,,Explode for me !
+Dialogue: 0,0:14:36.41,0:14:39.01,Sub,,0,0,0,,Explode !
+Dialogue: 0,0:15:02.57,0:15:04.57,Sub,,0,0,0,,He actually won !
+Dialogue: 0,0:15:06.37,0:15:08.05,Sub,,0,0,0,,Quick, let's go, let's go !
+Dialogue: 0,0:15:08.21,0:15:10.41,Sub,,0,0,0,,If that old toad finds us
+Dialogue: 0,0:15:10.41,0:15:11.97,Sub,,0,0,0,,we won't be able to leave !
+Dialogue: 0,0:15:13.09,0:15:13.93,Sub,,0,0,0,,Get closer.
+Dialogue: 0,0:15:16.37,0:15:17.57,Sub,,0,0,0,,Are you crazy !?
+Dialogue: 0,0:15:31.29,0:15:32.33,Sub,,0,0,0,,With my cultivation,
+Dialogue: 0,0:15:32.69,0:15:34.25,Sub,,0,0,0,,the trials will be perilous.
+Dialogue: 0,0:15:34.41,0:15:36.45,Sub,,0,0,0,,A Soul Formation's bag of holding
+Dialogue: 0,0:15:37.13,0:15:38.33,Sub,,0,0,0,,might give me an edge.
+Dialogue: 0,0:15:38.33,0:15:41.53,Sub,,0,0,0,,That's a Soul Formation cultivator !
+Dialogue: 0,0:15:41.73,0:15:44.17,Sub,,0,0,0,,He might be one step in the grave
+Dialogue: 0,0:15:44.81,0:15:46.17,Sub,,0,0,0,,but killing you
+Dialogue: 0,0:15:46.37,0:15:49.37,Sub,,0,0,0,,is as easy as crushing an ant  !
+Dialogue: 0,0:15:50.09,0:15:51.25,Sub,,0,0,0,,I can't kill him
+Dialogue: 0,0:15:51.93,0:15:53.62,Sub,,0,0,0,,but that doesn't mean he can't die.
+Dialogue: 0,0:15:54.65,0:15:55.73,Sub,,0,0,0,,Either we go all in
+Dialogue: 0,0:15:56.33,0:15:57.61,Sub,,0,0,0,,or we don't try at all.
+Dialogue: 0,0:16:03.97,0:16:08.09,Sub,,0,0,0,,Mere Core Formation and Nascent Soul beasts dare to catch me ?
+Dialogue: 0,0:16:08.57,0:16:09.81,Sub,,0,0,0,,Ridiculous.
+Dialogue: 0,0:16:13.89,0:16:14.97,Sub,,0,0,0,,It's you !
+Dialogue: 0,0:16:16.45,0:16:18.61,Sub,,0,0,0,,We're dead !
+Dialogue: 0,0:16:24.49,0:16:25.53,Sub,,0,0,0,,How dare you ?
+Dialogue: 0,0:16:27.17,0:16:28.85,Sub,,0,0,0,,You're out of fuel.
+Dialogue: 0,0:16:29.33,0:16:30.37,Sub,,0,0,0,,Come down !
+Dialogue: 0,0:16:33.57,0:16:34.69,Sub,,0,0,0,,How dare you !?
+Dialogue: 0,0:16:36.21,0:16:36.89,Sub,,0,0,0,,You...
+Dialogue: 0,0:16:36.89,0:16:37.97,Sub,,0,0,0,,A mere Core Formation...
+Dialogue: 0,0:16:38.97,0:16:40.85,Sub,,0,0,0,,A mere Core Formation brat !
+Dialogue: 0,0:17:01.53,0:17:04.25,Sub,,0,0,0,,They... saw us !
+Dialogue: 0,0:17:15.77,0:19:37.73,Note,,0,0,0,,{\fad(1000,1000)}A life artifact is similar to a blood-refined artifact. The cultivator links his life to an artifact. Although it makes the artifact stronger and it makes the artifact grow together with the cultivator's cultivation level, if the life artifact is destroyed, the consequences are terrible for the cultivator.\N\NThe Poison King Cauldron was Hunchback Meng's life artifact. After it was destroyed, he was greatly weakened. That's part of the reason why Wang Lin was able to finish him off.
+Dialogue: 0,0:17:44.24,0:17:51.12,Music,,0,0,0,,{\fad(1000,500)}Count the specks of time
+Dialogue: 0,0:17:48.12,0:17:51.12,Music,,0,0,0,,{\fad(1000,500)}floating down gently.
+Dialogue: 0,0:17:51.48,0:17:57.36,Music,,0,0,0,,{\fad(1000,500)}The carving knife in your hands etches out destiny
+Dialogue: 0,0:17:58.48,0:18:04.88,Music,,0,0,0,,{\fad(500,500)}Forever lock away the scars
+Dialogue: 0,0:18:02.28,0:18:04.88,Music,,0,0,0,,{\fad(500,500)}of this mortal life.
+Dialogue: 0,0:18:05.14,0:18:11.40,Music,,0,0,0,,{\fad(1000,500)}This fleeting youth is a thing of the past.
+Dialogue: 0,0:18:12.04,0:18:19.12,Music,,0,0,0,,{\fad(1000,1000)}The flying bird could not escape the twilight
+Dialogue: 0,0:18:14.72,0:18:19.12,Music,,0,0,0,,{\fad(1000,1000)}that fills the sky with a myriad of colors.
+Dialogue: 0,0:18:19.20,0:18:26.28,Music,,0,0,0,,{\fad(1000,500)}The night-blooming flower cannot drink
+Dialogue: 0,0:18:21.24,0:18:26.28,Music,,0,0,0,,{\fad(1000,500)}the crystalization of the golden wind and the jade dew.
+Dialogue: 0,0:18:26.72,0:18:28.80,Music,,0,0,0,,{\fad(300,300)}I will ask the heavens who exactly
+Dialogue: 0,0:18:28.80,0:18:33.56,Music,,0,0,0,,{\fad(300,500)}sliced open this world
+Dialogue: 0,0:18:30.20,0:18:33.56,Music,,0,0,0,,{\fad(500,500)}to let the rain fall in.
+Dialogue: 0,0:18:33.56,0:18:35.56,Music,,0,0,0,,{\fad(300,300)}I will refine the world
+Dialogue: 0,0:18:35.64,0:18:38.08,Music,,0,0,0,,{\fad(300,500)}to make our palm lines say
+Dialogue: 0,0:18:38.28,0:18:40.44,Music,,0,0,0,,{\fad(500,500)}that we will live forever.
+Dialogue: 0,0:18:40.44,0:18:43.36,Music,,0,0,0,,{\fad(1000,500)}Walking off the beaten path
+Dialogue: 0,0:18:43.36,0:18:46.44,Music,,0,0,0,,{\fad(500,500)}through heaven and earth.
+Dialogue: 0,0:18:47.72,0:18:53.40,Music,,0,0,0,,{\fad(1000,500)}Before returning to dust,
+Dialogue: 0,0:18:49.64,0:18:53.40,Music,,0,0,0,,{\fad(1000,500)}I will refine this mortal body.
+Dialogue: 0,0:18:54.92,0:19:02.28,Music,,0,0,0,,{\fad(1000,800)}The left shore is the joyous laughter
+Dialogue: 0,0:18:58.80,0:19:02.28,Music,,0,0,0,,{\fad(1000,800)}that can brighten up a thousand years of sadness.
+Dialogue: 0,0:19:02.28,0:19:08.88,Music,,0,0,0,,{\fad(500,500)}The right shore is an eternal silence
+Dialogue: 0,0:19:03.88,0:19:08.88,Music,,0,0,0,,{\fad(500,500)}lingering under the candlelight.
+Dialogue: 0,0:19:09.08,0:19:11.76,Music,,0,0,0,,{\fad(500,500)}To overturn this fate,
+Dialogue: 0,0:19:11.76,0:19:16.12,Music,,0,0,0,,{\fad(500,500)}I will walk against the heavens.
+Dialogue: 0,0:19:16.56,0:19:23.28,Music,,0,0,0,,{\fad(1000,800)}I will even gather the clouds
+Dialogue: 0,0:19:19.08,0:19:23.28,Music,,0,0,0,,{\fad(1000,800)}to illuminate the sky for you.
+Dialogue: 0,0:19:23.68,0:19:27.52,Music,,0,0,0,,{\fad(500,800)}All this sadness was not meaningless.
+Dialogue: 0,0:19:27.52,0:19:30.84,Music,,0,0,0,,{\fad(500,800)}How many lives and deaths\Nhave passed in the blink of an eye ?
+Dialogue: 0,0:19:30.84,0:19:36.64,Music,,0,0,0,,{\fad(500,800)}I vow to break
+Dialogue: 0,0:19:33.08,0:19:36.64,Music,,0,0,0,,{\fad(500,800)}this chess game of fate.
+Dialogue: 0,0:19:37.96,0:19:47.60,Music,,0,0,0,,{\fad(800,1500)}I vow to break
+Dialogue: 0,0:19:39.76,0:19:47.60,Music,,0,0,0,,{\fad(800,1500)}this chess game of fate.
+

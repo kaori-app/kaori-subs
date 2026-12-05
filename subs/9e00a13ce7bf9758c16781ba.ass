@@ -1,0 +1,324 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Note,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:00.17,0:02:01.57,Sub,,0,0,0,,There are so many mortals here,
+Dialogue: 0,0:02:02.41,0:02:03.73,Sub,,0,0,0,,they should be brimming with life.
+Dialogue: 0,0:02:05.13,0:02:07.39,Sub,,0,0,0,,So why is this death aura so prevalent ?
+Dialogue: 0,0:02:14.69,0:02:15.53,Sub,,0,0,0,,For a year,
+Dialogue: 0,0:02:16.45,0:02:18.93,Sub,,0,0,0,,I travelled through many cities all over Xue Yue.
+Dialogue: 0,0:02:20.17,0:02:21.73,Sub,,0,0,0,,There are no royal families here.
+Dialogue: 0,0:02:22.93,0:02:24.01,Sub,,0,0,0,,Instead,
+Dialogue: 0,0:02:24.49,0:02:26.89,Sub,,0,0,0,,every city belongs to a powerful cultivator.
+Dialogue: 0,0:02:28.37,0:02:29.17,Sub,,0,0,0,,Here,
+Dialogue: 0,0:02:30.41,0:02:31.85,Sub,,0,0,0,,the mortals are slaves.
+Dialogue: 0,0:02:33.37,0:02:35.47,Sub,,0,0,0,,The only meaning to their life
+Dialogue: 0,0:02:35.69,0:02:38.15,Sub,,0,0,0,,is to carve ice sculptures for cultivators
+Dialogue: 0,0:02:38.49,0:02:40.69,Sub,,0,0,0,,in order to make a living.
+Dialogue: 0,0:02:41.09,0:02:42.01,Sub,,0,0,0,,Thank you Immortal !
+Dialogue: 0,0:02:42.69,0:02:45.05,Sub,,0,0,0,,Mortals should have life energy,
+Dialogue: 0,0:02:45.69,0:02:48.41,Sub,,0,0,0,,but this death aura is particularly deep...
+Dialogue: 0,0:02:49.69,0:02:51.17,Sub,,0,0,0,,I don't like this place
+Dialogue: 0,0:02:51.89,0:02:55.05,Sub,,0,0,0,,but I believe I can gain a better understanding of Death here.
+Dialogue: 0,0:02:56.49,0:02:59.61,Sub,,0,0,0,,The ice sculptures of Xue Yue are very special.
+Dialogue: 0,0:03:01.04,0:03:02.99,Sub,,0,0,0,,The mortals carve the ice,
+Dialogue: 0,0:03:03.05,0:03:05.77,Sub,,0,0,0,,then a cultivator will place a formation on it
+Dialogue: 0,0:03:06.89,0:03:09.13,Sub,,0,0,0,,and use a secret technique.
+Dialogue: 0,0:03:09.57,0:03:13.13,Sub,,0,0,0,,The ice sculpture then comes to life and turns into a puppet.
+Dialogue: 0,0:03:13.73,0:03:15.57,Sub,,0,0,0,,This method is very mysterious...
+Dialogue: 0,0:03:16.09,0:03:17.85,Sub,,0,0,0,,I have been studying it for a long time
+Dialogue: 0,0:03:17.93,0:03:19.81,Sub,,0,0,0,,but I haven't learned anything yet.
+Dialogue: 0,0:03:21.01,0:03:22.21,Sub,,0,0,0,,My guess is
+Dialogue: 0,0:03:22.45,0:03:25.61,Sub,,0,0,0,,the ice sculptures are the foundation of Xue Yue.
+Dialogue: 0,0:03:25.93,0:03:27.45,Sub,,0,0,0,,If I can learn this method
+Dialogue: 0,0:03:27.45,0:03:29.56,Sub,,0,0,0,,and use it on wood carvings,
+Dialogue: 0,0:03:29.65,0:03:31.85,Sub,,0,0,0,,{\fad(000,500}it will be very beneficial to me.
+Dialogue: 0,0:03:37.41,0:03:39.37,Sub,,0,0,0,,Xue Yue's defense has become weak
+Dialogue: 0,0:03:39.61,0:03:42.97,Sub,,0,0,0,,since the remnants of the Four Sect Alliance have been active.
+Dialogue: 0,0:03:44.17,0:03:46.41,Sub,,0,0,0,,Even if the Elders are not present,
+Dialogue: 0,0:03:46.49,0:03:50.27,Sub,,0,0,0,,these disorganized groups that fled the country won't pose a threat.
+Dialogue: 0,0:03:50.57,0:03:52.81,Sub,,0,0,0,,Let's deal with those who remained in Xue Yue first
+Dialogue: 0,0:03:53.13,0:03:55.17,Sub,,0,0,0,,and then we'll get rid of those who fled.
+Dialogue: 0,0:03:55.41,0:03:57.05,Sub,,0,0,0,,Let's take our time.
+Dialogue: 0,0:03:57.61,0:03:58.58,Sub,,0,0,0,,Senior Brother,
+Dialogue: 0,0:03:58.65,0:04:02.01,Sub,,0,0,0,,are there still no news from the country of Suzaku ?
+Dialogue: 0,0:04:06.29,0:04:07.46,Sub,,0,0,0,,It's been several years
+Dialogue: 0,0:04:07.49,0:04:09.85,Sub,,0,0,0,,since the Elders went to Suzaku.
+Dialogue: 0,0:04:10.25,0:04:12.57,Sub,,0,0,0,,How can there be no news at all !?
+Dialogue: 0,0:04:13.29,0:04:16.97,Sub,,0,0,0,,The technique to forcefully raise the cultivation of an individual
+Dialogue: 0,0:04:17.19,0:04:19.61,Sub,,0,0,0,,must not be easy to pull off.
+Dialogue: 0,0:04:20.17,0:04:22.37,Sub,,0,0,0,,Now that we have our new land,
+Dialogue: 0,0:04:22.89,0:04:24.97,Sub,,0,0,0,,to raise our country to rank 5
+Dialogue: 0,0:04:25.25,0:04:28.29,Sub,,0,0,0,,we need a cultivator to reach Soul Transformation.
+Dialogue: 0,0:04:29.17,0:04:30.69,Sub,,0,0,0,,There's no other way.
+Dialogue: 0,0:04:31.89,0:04:33.89,Sub,,0,0,0,,The empowerment ceremony is too risky !
+Dialogue: 0,0:04:34.09,0:04:36.33,Sub,,0,0,0,,Everyone only has one shot at it.
+Dialogue: 0,0:04:36.61,0:04:38.77,Sub,,0,0,0,,Even if one reaches Soul Transformation,
+Dialogue: 0,0:04:38.77,0:04:40.97,Sub,,0,0,0,,he will only have 100 years of lifespan
+Dialogue: 0,0:04:40.97,0:04:43.85,Sub,,0,0,0,,and will forever be stuck at Early stage
+Dialogue: 0,0:04:43.89,0:04:45.61,Sub,,0,0,0,,without being able to breakthrough !
+Dialogue: 0,0:04:46.81,0:04:49.13,Sub,,0,0,0,,I hope that among the Elders
+Dialogue: 0,0:04:49.13,0:04:52.41,Sub,,0,0,0,,at least one will be able to reach Soul Transformation.
+Dialogue: 0,0:04:53.65,0:04:55.81,Sub,,0,0,0,,That way, we will have 100 years
+Dialogue: 0,0:04:56.45,0:04:59.45,Sub,,0,0,0,,to solidify our position as rank 5.
+Dialogue: 0,0:05:06.64,0:05:07.85,Sub,,0,0,0,,It seems
+Dialogue: 0,0:05:08.29,0:05:11.81,Sub,,0,0,0,,that Xue Yue is governed locally by City Lords.
+Dialogue: 0,0:05:13.01,0:05:16.89,Sub,,0,0,0,,So their strength must vary from city to city.
+Dialogue: 0,0:05:18.77,0:05:20.33,Sub,,0,0,0,,11 floors ?
+Dialogue: 0,0:05:31.25,0:05:31.89,Sub,,0,0,0,,Who...
+Dialogue: 0,0:05:29.81,0:05:33.09,Card,,0,0,0,,{\pos(438,538)\fad(300,300)}Sun Shouyi\N72nd Xue Yue City Lord\NLate stage Core Formation
+Dialogue: 0,0:05:31.97,0:05:33.09,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:05:34.89,0:05:36.25,Sub,,0,0,0,,I need your identity.
+Dialogue: 0,0:05:37.17,0:05:38.03,Sub,,0,0,0,,How dare you !
+Dialogue: 0,0:05:38.13,0:05:39.53,Sub,,0,0,0,,I'm the City Lord !
+Dialogue: 0,0:05:56.41,0:05:57.21,Sub,,0,0,0,,Master.
+Dialogue: 0,0:06:00.93,0:06:02.69,Card,,0,0,0,,{\pos(1568,501)} {\fad(300,000)}Sun Shouyi's third disciple\NLate stage Foundation Establishment
+Dialogue: 0,0:06:00.93,0:06:02.69,Card,,0,0,0,,{\pos(357,482)\fad(300,000)}Sun Shouyi's second disciple\NLate stage Foundation Establishment
+Dialogue: 0,0:06:04.01,0:06:06.05,Sub,,0,0,0,,According to this person's memory,
+Dialogue: 0,0:06:06.33,0:06:09.09,Sub,,0,0,0,,this girl often serves him personally.
+Dialogue: 0,0:06:09.81,0:06:11.33,Sub,,0,0,0,,Master...
+Dialogue: 0,0:06:12.45,0:06:14.01,Sub,,0,0,0,,I didn't expect that in Xue Yue,
+Dialogue: 0,0:06:14.89,0:06:18.33,Sub,,0,0,0,,a disciple serving his master would be so common.
+Dialogue: 0,0:06:20.69,0:06:22.37,Sub,,0,0,0,,Have any new ice embryos arrived ?
+Dialogue: 0,0:06:22.53,0:06:23.29,Sub,,0,0,0,,Master,
+Dialogue: 0,0:06:23.69,0:06:25.77,Sub,,0,0,0,,2 of them just arrived.
+Dialogue: 0,0:06:25.93,0:06:27.16,Sub,,0,0,0,,Bring them out
+Dialogue: 0,0:06:27.21,0:06:30.89,Sub,,0,0,0,,and let me see if your skills have improved.
+Dialogue: 0,0:06:30.89,0:06:31.65,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:07:07.13,0:07:08.45,Sub,,0,0,0,,According to this person's memory,
+Dialogue: 0,0:07:09.01,0:07:10.41,Sub,,0,0,0,,the technique's first step
+Dialogue: 0,0:07:10.93,0:07:13.53,Sub,,0,0,0,,is to construct 9 blood veins in the ice embryo.
+Dialogue: 0,0:07:13.90,0:07:14.77,Sub,,0,0,0,,The next step
+Dialogue: 0,0:07:15.57,0:07:19.13,Sub,,0,0,0,,is to use the Icy Snow Tactic of Xue Yue to activate it.
+Dialogue: 0,0:07:23.05,0:07:24.05,Sub,,0,0,0,,Master...
+Dialogue: 0,0:07:24.85,0:07:27.69,Sub,,0,0,0,,You haven't answered my question from a few days ago
+Dialogue: 0,0:07:28.41,0:07:30.65,Sub,,0,0,0,,so disciple's cultivation is having problems.
+Dialogue: 0,0:07:31.09,0:07:33.73,Sub,,0,0,0,,Please come and instruct me tonight.
+Dialogue: 0,0:07:33.81,0:07:34.53,Sub,,0,0,0,,Speak,
+Dialogue: 0,0:07:34.69,0:07:35.77,Sub,,0,0,0,,what's the issue ?
+Dialogue: 0,0:07:39.53,0:07:41.05,Sub,,0,0,0,,Master...
+Dialogue: 0,0:07:41.41,0:07:43.13,Sub,,0,0,0,,Do we talk about it here ?
+Dialogue: 0,0:07:54.49,0:07:55.49,Sub,,0,0,0,,Master,
+Dialogue: 0,0:07:55.49,0:07:56.49,Sub,,0,0,0,,disciple was wrong !
+Dialogue: 0,0:07:56.65,0:07:57.97,Sub,,0,0,0,,I didn't think straight.
+Dialogue: 0,0:07:59.24,0:08:00.13,Sub,,0,0,0,,Continue.
+Dialogue: 0,0:08:02.73,0:08:03.73,Sub,,0,0,0,,Bones of ice,
+Dialogue: 0,0:08:04.05,0:08:05.37,Sub,,0,0,0,,soul of snow !
+Dialogue: 0,0:08:20.69,0:08:21.49,Sub,,0,0,0,,Disciple
+Dialogue: 0,0:08:21.69,0:08:22.73,Sub,,0,0,0,,failed again.
+Dialogue: 0,0:08:23.13,0:08:24.41,Sub,,0,0,0,,According to this person's memory,
+Dialogue: 0,0:08:24.89,0:08:27.41,Sub,,0,0,0,,the Icy Snow Tactic emphasizes refining the heart.
+Dialogue: 0,0:08:28.17,0:08:30.65,Sub,,0,0,0,,This technique uses ice as the bones and snow as the soul
+Dialogue: 0,0:08:31.05,0:08:33.20,Sub,,0,0,0,,to form an ice and snow soul
+Dialogue: 0,0:08:33.25,0:08:35.53,Sub,,0,0,0,,and reach the state of a clear heart.
+Dialogue: 0,0:08:35.97,0:08:37.97,Sub,,0,0,0,,It's very meticulous but unstable.
+Dialogue: 0,0:08:38.13,0:08:39.81,Sub,,0,0,0,,There is no room for error.
+Dialogue: 0,0:08:40.57,0:08:42.01,Sub,,0,0,0,,Senior Brother is back !
+Dialogue: 0,0:08:44.89,0:08:46.21,Sub,,0,0,0,,Disciple greets Master.
+Dialogue: 0,0:08:46.29,0:08:47.53,Sub,,0,0,0,,I have found the place
+Dialogue: 0,0:08:47.61,0:08:49.89,Sub,,0,0,0,,where remnants of the Four Sect Alliance are hiding.
+Dialogue: 0,0:08:51.65,0:08:52.45,Sub,,0,0,0,,How about
+Dialogue: 0,0:08:52.61,0:08:55.05,Sub,,0,0,0,,we call Zhao Li of the Ice Snow Palace
+Dialogue: 0,0:08:55.77,0:08:56.97,Sub,,0,0,0,,and ask them to send...
+Dialogue: 0,0:08:56.75,0:08:57.41,Second,,0,0,0,,Lead the way.
+Dialogue: 0,0:09:11.33,0:09:11.85,Sub,,0,0,0,,Master,
+Dialogue: 0,0:09:12.09,0:09:12.97,Sub,,0,0,0,,it's right here.
+Dialogue: 0,0:09:14.90,0:09:16.85,Sub,,0,0,0,,I sense a restriction that's guarding 2 cultivators.
+Dialogue: 0,0:09:17.73,0:09:19.45,Sub,,0,0,0,,One is just a Core Formation.
+Dialogue: 0,0:09:20.53,0:09:21.49,Sub,,0,0,0,,The other one
+Dialogue: 0,0:09:21.89,0:09:23.49,Sub,,0,0,0,,oscillates between Core Formation
+Dialogue: 0,0:09:23.97,0:09:25.01,Sub,,0,0,0,,and Nascent Soul.
+Dialogue: 0,0:09:26.45,0:09:28.41,Sub,,0,0,0,,There are even hints of Soul Formation.
+Dialogue: 0,0:09:29.77,0:09:31.93,Sub,,0,0,0,,It looks like his cultivation is collapsing
+Dialogue: 0,0:09:32.21,0:09:33.41,Sub,,0,0,0,,and he's about to die.
+Dialogue: 0,0:09:33.89,0:09:35.09,Sub,,0,0,0,,You wait here.
+Dialogue: 0,0:09:36.45,0:09:39.29,Sub,,0,0,0,,Master never took risks himself before...
+Dialogue: 0,0:09:58.41,0:10:00.25,Card Hard,,0,0,0,,{\pos(1545,498)\fad(300,000)}Chen Huan\NBlack Soul Sect Junior Sect Leader \NEarly stage Core Formation
+Dialogue: 0,0:10:12.09,0:10:13.49,Sub,,0,0,0,,Please don't kill my master,
+Dialogue: 0,0:10:13.69,0:10:14.85,Sub,,0,0,0,,kill me instead !
+Dialogue: 0,0:10:15.77,0:10:17.21,Sub,,0,0,0,,I'm the Junior Sect Leader of the Black Soul Sect.
+Dialogue: 0,0:10:17.33,0:10:18.29,Sub,,0,0,0,,If you capture me,
+Dialogue: 0,0:10:18.29,0:10:19.05,Sub,,0,0,0,,you will be rewarded.
+Dialogue: 0,0:10:19.89,0:10:21.45,Sub,,0,0,0,,Please spare my master.
+Dialogue: 0,0:10:22.09,0:10:25.05,Sub,,0,0,0,,Why do you want to exchange your life for your master's ?
+Dialogue: 0,0:10:25.68,0:10:27.29,Sub,,0,0,0,,If my master didn't have
+Dialogue: 0,0:10:27.57,0:10:29.05,Sub,,0,0,0,,to drag me around,
+Dialogue: 0,0:10:29.73,0:10:32.09,Sub,,0,0,0,,he would have left a long time ago.
+Dialogue: 0,0:10:32.21,0:10:33.45,Sub,,0,0,0,,But he tried to save me...
+Dialogue: 0,0:10:33.57,0:10:34.65,Sub,,0,0,0,,Huan'er,
+Dialogue: 0,0:10:34.85,0:10:36.41,Sub,,0,0,0,,get up.
+Dialogue: 0,0:10:36.65,0:10:39.73,Sub,,0,0,0,,This person is not a cultivator of Xue Yue.
+Dialogue: 0,0:10:40.69,0:10:41.41,Sub,,0,0,0,,Master...
+Dialogue: 0,0:10:41.73,0:10:42.69,Sub,,0,0,0,,you're awake !
+Dialogue: 0,0:10:43.49,0:10:45.89,Sub,,0,0,0,,Junior greets Senior of the Black Soul Sect.
+Dialogue: 0,0:10:47.37,0:10:49.23,Sub,,0,0,0,,This person is surronded by a death aura,
+Dialogue: 0,0:10:49.29,0:10:51.28,Sub,,0,0,0,,he's about to die.
+Dialogue: 0,0:10:51.41,0:10:53.02,Sub,,0,0,0,,He's beyond saving.
+Dialogue: 0,0:10:53.17,0:10:54.25,Sub,,0,0,0,,Little friend,
+Dialogue: 0,0:10:55.05,0:10:57.33,Sub,,0,0,0,,this old man's body is too injured
+Dialogue: 0,0:10:57.53,0:10:59.25,Sub,,0,0,0,,to greet you properly.
+Dialogue: 0,0:10:59.77,0:11:01.53,Sub,,0,0,0,,I hope you will forgive me.
+Dialogue: 0,0:11:01.53,0:11:02.85,Sub,,0,0,0,,Senior's hiding place
+Dialogue: 0,0:11:03.29,0:11:05.61,Sub,,0,0,0,,has been found by Xue Yue cultivators
+Dialogue: 0,0:11:05.69,0:11:07.53,Sub,,0,0,0,,so it's best to leave now.
+Dialogue: 0,0:11:08.85,0:11:11.25,Sub,,0,0,0,,I've lived in the Four Sects Alliance for more than 30 years.
+Dialogue: 0,0:11:11.57,0:11:12.73,Sub,,0,0,0,,But I couldn't help much
+Dialogue: 0,0:11:12.89,0:11:14.09,Sub,,0,0,0,,during the war with Xue Yue.
+Dialogue: 0,0:11:15.37,0:11:16.29,Sub,,0,0,0,,This time,
+Dialogue: 0,0:11:16.89,0:11:18.53,Sub,,0,0,0,,I will do my best to help.
+Dialogue: 0,0:11:20.13,0:11:21.29,Sub,,0,0,0,,Your injury is too serious
+Dialogue: 0,0:11:21.65,0:11:24.53,Sub,,0,0,0,,for this bottle of pills to heal, but it can ease the pain.
+Dialogue: 0,0:11:25.09,0:11:27.10,Sub,,0,0,0,,This should allow you to leave this place.
+Dialogue: 0,0:11:27.89,0:11:29.13,Sub,,0,0,0,,The world is big
+Dialogue: 0,0:11:29.20,0:11:30.68,Sub,,0,0,0,,so there might be other chances
+Dialogue: 0,0:11:30.69,0:11:32.57,Sub,,0,0,0,,to recover your cultivation.
+Dialogue: 0,0:11:34.25,0:11:35.17,Sub,,0,0,0,,Little friend,
+Dialogue: 0,0:11:35.69,0:11:37.48,Sub,,0,0,0,,I don't know what Sect you're from,
+Dialogue: 0,0:11:37.53,0:11:39.53,Sub,,0,0,0,,but if I wanted to leave,
+Dialogue: 0,0:11:39.77,0:11:42.61,Sub,,0,0,0,,I could have left back then.
+Dialogue: 0,0:11:43.21,0:11:44.89,Sub,,0,0,0,,Even if it means,
+Dialogue: 0,0:11:44.89,0:11:47.93,Sub,,0,0,0,,speeding up the loss of my cultivation.
+Dialogue: 0,0:11:48.21,0:11:50.49,Sub,,0,0,0,,I can still leave right now.
+Dialogue: 0,0:11:50.89,0:11:51.61,Sub,,0,0,0,,However,
+Dialogue: 0,0:11:52.17,0:11:55.33,Sub,,0,0,0,,do you know why I don't want to leave ?
+Dialogue: 0,0:11:58.97,0:12:02.33,Sub,,0,0,0,,This is my home.
+Dialogue: 0,0:12:03.73,0:12:05.65,Sub,,0,0,0,,I was born here
+Dialogue: 0,0:12:05.93,0:12:07.05,Sub,,0,0,0,,and when I die,
+Dialogue: 0,0:12:07.65,0:12:10.25,Sub,,0,0,0,,it will also be here.
+Dialogue: 0,0:12:17.33,0:12:18.13,Sub,,0,0,0,,Little friend,
+Dialogue: 0,0:12:19.61,0:12:21.09,Sub,,0,0,0,,this artifact is for you.
+Dialogue: 0,0:12:25.65,0:12:28.57,Sub,,0,0,0,,It's to thank you for the pills you've given me.
+Dialogue: 0,0:12:35.69,0:12:36.65,Sub,,0,0,0,,Thank you, Senior.
+Dialogue: 0,0:12:38.61,0:12:39.61,Sub,,0,0,0,,Huan'er,
+Dialogue: 0,0:12:39.89,0:12:41.17,Sub,,0,0,0,,it's time to go.
+Dialogue: 0,0:12:41.24,0:12:42.05,Sub,,0,0,0,,Master,
+Dialogue: 0,0:12:42.21,0:12:43.21,Sub,,0,0,0,,where are we going ?
+Dialogue: 0,0:12:43.21,0:12:44.61,Sub,,0,0,0,,I woke up today
+Dialogue: 0,0:12:45.05,0:12:47.17,Sub,,0,0,0,,like a candle before it's extinguished.
+Dialogue: 0,0:12:52.01,0:12:52.93,Sub,,0,0,0,,Go,
+Dialogue: 0,0:12:53.61,0:12:56.89,Sub,,0,0,0,,you will have to rely on yourself in the future
+Dialogue: 0,0:12:57.41,0:13:00.01,Sub,,0,0,0,,because Master can't protect you anymore.
+Dialogue: 0,0:13:00.01,0:13:00.81,Sub,,0,0,0,,No...
+Dialogue: 0,0:13:01.33,0:13:02.13,Sub,,0,0,0,,Master...
+Dialogue: 0,0:13:03.25,0:13:04.05,Sub,,0,0,0,,don't...
+Dialogue: 0,0:13:06.69,0:13:07.69,Sub,,0,0,0,,Master !
+Dialogue: 0,0:13:39.53,0:13:40.93,Sub,,0,0,0,,Master !
+Dialogue: 0,0:13:43.33,0:13:44.81,Sub,,0,0,0,,You bastards of Xue Yue...
+Dialogue: 0,0:13:45.37,0:13:46.29,Sub,,0,0,0,,Come here !
+Dialogue: 0,0:13:46.81,0:13:48.69,Sub,,0,0,0,,Even if I die today,
+Dialogue: 0,0:13:49.28,0:13:50.41,Sub,,0,0,0,,I will die
+Dialogue: 0,0:13:50.97,0:13:53.37,Sub,,0,0,0,,while protecting my country !
+Dialogue: 0,0:14:30.01,0:14:31.77,Sub,,0,0,0,,The fake Red Butterfly's sacrifice...
+Dialogue: 0,0:14:32.73,0:14:34.65,Sub,,0,0,0,,The fear of death of Xue Yue's mortals...
+Dialogue: 0,0:14:36.41,0:14:38.53,Sub,,0,0,0,,The generosity of this Senior towards me...
+Dialogue: 0,0:14:40.05,0:14:41.93,Sub,,0,0,0,,Master !!!
+Dialogue: 0,0:14:43.05,0:14:44.61,Sub,,0,0,0,,It turns out that Death
+Dialogue: 0,0:14:46.01,0:14:47.69,Sub,,0,0,0,,has many different meanings.
+Dialogue: 0,0:14:51.45,0:14:55.65,Sub,,0,0,0,,{\pos(956,509)\fad(800,800}3 years later
+Dialogue: 0,0:14:56.97,0:14:58.50,Sub,,0,0,0,,Spring and autumn pass by,
+Dialogue: 0,0:14:59.25,0:15:01.05,Sub,,0,0,0,,snow falls as winter comes again.
+Dialogue: 0,0:15:04.89,0:15:06.37,Sub,,0,0,0,,My research on the ice sculptures
+Dialogue: 0,0:15:07.05,0:15:08.41,Sub,,0,0,0,,has made some progress.
+Dialogue: 0,0:15:09.69,0:15:13.13,Sub,,0,0,0,,The ice sculptures are maintained by the blood veins.
+Dialogue: 0,0:15:14.21,0:15:16.29,Sub,,0,0,0,,A sculpture with 49 blood veins
+Dialogue: 0,0:15:16.53,0:15:18.93,Sub,,0,0,0,,is able to achieve Core Formation level.
+Dialogue: 0,0:15:20.89,0:15:22.65,Sub,,0,0,0,,The more blood veins in the sculpture,
+Dialogue: 0,0:15:23.45,0:15:24.49,Sub,,0,0,0,,the stronger it is.
+Dialogue: 0,0:15:25.89,0:15:27.53,Sub,,0,0,0,,But if they collide with each other,
+Dialogue: 0,0:15:28.05,0:15:30.49,Sub,,0,0,0,,the sculpture will collapse.
+Dialogue: 0,0:15:31.89,0:15:33.49,Sub,,0,0,0,,This Icy Snow Tactic
+Dialogue: 0,0:15:33.89,0:15:35.77,Sub,,0,0,0,,cannot be considered correct.
+Dialogue: 0,0:15:36.97,0:15:39.81,Sub,,0,0,0,,It's definitely a branch of something else.
+Dialogue: 0,0:15:40.65,0:15:43.97,Sub,,0,0,0,,It's similar to the Six Desire Devil Lord's cultivation method.
+Dialogue: 0,0:15:47.69,0:15:48.85,Sub,,0,0,0,,Instead of snow blood,
+Dialogue: 0,0:15:49.41,0:15:51.53,Sub,,0,0,0,,these veins use pure blood.
+Dialogue: 0,0:15:52.57,0:15:55.49,Sub,,0,0,0,,This way I give it a bit of Life and Death Domain
+Dialogue: 0,0:15:56.24,0:15:58.08,Sub,,0,0,0,,to be able to control it.
+Dialogue: 0,0:16:10.41,0:16:11.77,Sub,,0,0,0,,4 years have passed.
+Dialogue: 0,0:16:13.85,0:16:15.25,Sub,,0,0,0,,It's time to leave.
+Dialogue: 0,0:16:52.77,0:16:53.73,Sub,,0,0,0,,In the war,
+Dialogue: 0,0:16:54.45,0:16:56.17,Sub,,0,0,0,,I've seen many deaths.
+Dialogue: 0,0:16:58.17,0:17:01.45,Sub,,0,0,0,,My feelings towards Death are still profound.
+Dialogue: 0,0:17:11.33,0:17:12.20,Sub,,0,0,0,,Master,
+Dialogue: 0,0:17:12.33,0:17:13.57,Sub,,0,0,0,,where are we going now ?
+Dialogue: 0,0:17:16.65,0:17:18.65,Sub,,0,0,0,,I will return to my roots.
+Dialogue: 0,0:17:20.57,0:17:22.25,Sub,,0,0,0,,But where is my home ?
+Dialogue: 0,0:17:38.05,0:17:39.97,Sub,,0,0,0,,I'm a year away from Soul Formation.
+Dialogue: 0,0:17:40.05,0:17:41.33,Sub,,0,0,0,,I was born in Zhao,
+Dialogue: 0,0:17:41.85,0:17:43.17,Sub,,0,0,0,,so I will return to Zhao.
+Dialogue: 0,0:17:43.69,0:17:45.77,Sub,,0,0,0,,That's the law of cause and effect.
+Dialogue: 0,0:17:55.52,0:20:42.12,Note,,0,0,0,,{\fad(1000,1000)}“I, Chen Huan, swear that I’ll wipe out Xue Yue !”\NWang Lin returned to the ice tower with a complicated state of mind. Although he had obtained a powerful artifact, he didn’t feel happy. He only felt a sense of melancholy.\NAt this moment, Wang Lin suddenly gained another bit of insight of his Life and Death Domain.\N\N“What is Life… what is Death…”\N\NThis question echoed in Wang Lin’s mind.\NThe late stage Soul Formation cultivator of the Black Soul Sect used the last of his cultivation to fly up to the snow fairy statue at the Divine Temple of Snow and Ice. Like a moth flying toward a flame, he exploded on the statue, leaving behind a red mark that they couldn’t get rid of.\NAlong with him, several other Soul Formation cultivators were killed in this explosion.\NAll the glory was now gone with the wind…\NIn his death, he died at the right spot. His death awakened the Four Sect Alliance cultivators that hadn’t dared to show their faces.\N\NIn the blink of an eye, another year passed.\N\NThroughout this year, Wang Lin kept thinking about the Life and Death Domain, and he gradually gained more insight. His own being had undergone a transformation in this past year.\NLooking at a mountain as a mountain, looking at a river as a river.\NHowever, Wang Lin noticed that sometimes a mountain isn’t a mountain and a river isn’t a river. It was as if there was another layer of fog blocking his eyes. He couldn’t see it, but he could feel it. When he reached out, he couldn’t touch it.\NThis type of thing won’t go away with time. He would need a sudden burst of insight to get past the fog.
+Dialogue: 0,0:18:03.90,0:18:07.78,Music,,0,0,0,,{\fad(300,300}I've had my share of wounds,
+Dialogue: 0,0:18:05.94,0:18:07.78,Music,,0,0,0,,{\fad(300,300}now I want to fight back.
+Dialogue: 0,0:18:07.86,0:18:11.34,Music,,0,0,0,,{\fad(300,300}Is my destiny a wall of restrictions
+Dialogue: 0,0:18:11.42,0:18:17.26,Music,,0,0,0,,{\fad(300,300}that's blocking all my hopes
+Dialogue: 0,0:18:14.30,0:18:17.26,Music,,0,0,0,,{\fad(300,300}for life ?
+Dialogue: 0,0:18:19.06,0:18:23.02,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:18:20.78,0:18:23.02,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:18:23.34,0:18:26.42,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:18:26.78,0:18:32.42,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:18:29.50,0:18:32.42,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:18:33.78,0:18:37.90,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:18:34.82,0:18:37.90,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:18:38.18,0:18:41.94,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:18:38.94,0:18:41.94,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:18:41.94,0:18:45.78,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:18:43.89,0:18:45.78,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:18:46.02,0:18:49.90,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:18:51.90,0:18:57.70,Music,,0,0,0,,{\fad(300,600}My new body opens its eyes
+Dialogue: 0,0:18:54.42,0:18:57.70,Music,,0,0,0,,{\fad(300,600}and awakens from its dream.
+Dialogue: 0,0:18:57.82,0:19:05.26,Music,,0,0,0,,{\fad(300,600}I have overcome many trials
+Dialogue: 0,0:18:59.94,0:19:05.26,Music,,0,0,0,,{\fad(300,600}to get this body back.
+Dialogue: 0,0:19:05.46,0:19:12.90,Music,,0,0,0,,{\fad(600,600}No matter how many endless dark nights go by,
+Dialogue: 0,0:19:09.50,0:19:12.90,Music,,0,0,0,,{\fad(600,600}I can still see.
+Dialogue: 0,0:19:13.30,0:19:22.26,Music,,0,0,0,,{\fad(600,600}By sticking to this thought, I will get it done
+Dialogue: 0,0:19:17.26,0:19:22.26,Music,,0,0,0,,{\fad(600,600}by my own hands.
+Dialogue: 0,0:19:53.14,0:19:59.10,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:19:55.86,0:19:59.10,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:19:59.10,0:20:06.66,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:20:00.54,0:20:06.66,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:20:06.70,0:20:16.06,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:20:12.66,0:20:16.06,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:20:16.30,0:20:23.90,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:20:18.82,0:20:23.90,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+

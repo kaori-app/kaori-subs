@@ -1,0 +1,248 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:13.75,0:02:14.91,Sub,,0,0,0,,As expected of Master !
+Dialogue: 0,0:02:15.31,0:02:17.74,Sub,,0,0,0,,I can't believe you managed to hide like this.
+Dialogue: 0,0:02:41.52,0:02:43.03,Sub,,0,0,0,,master of this move.
+Dialogue: 0,0:02:40.83,0:02:42.67,Sub,,0,0,0,,Is this thing also a Celestial Beast Feed ?
+Dialogue: 0,0:02:43.03,0:02:44.71,Sub,,0,0,0,,I'm unsure who is eating whom...
+Dialogue: 0,0:02:45.15,0:02:47.07,Sub,,0,0,0,,I can handle a few Celestial Beast Feeds
+Dialogue: 0,0:02:47.99,0:02:49.83,Sub,,0,0,0,,but this one is terrifying.
+Dialogue: 0,0:02:50.31,0:02:51.71,Sub,,0,0,0,,I must not disturb it.
+Dialogue: 0,0:03:04.67,0:03:05.39,Sub,,0,0,0,,This is...
+Dialogue: 0,0:03:06.15,0:03:07.67,Sub,,0,0,0,,a celestial restriction ?
+Dialogue: 0,0:03:11.91,0:03:13.15,Sub,,0,0,0,,This is bad !
+Dialogue: 0,0:03:30.99,0:03:32.95,Sub,,0,0,0,,These Celestial Beast Feeds don't have a divine sense,
+Dialogue: 0,0:03:33.67,0:03:35.39,Sub,,0,0,0,,they can only act on sight.
+Dialogue: 0,0:03:36.71,0:03:38.15,Sub,,0,0,0,,I should be able to hide.
+Dialogue: 0,0:03:52.39,0:03:53.39,Sub,,0,0,0,,As expected
+Dialogue: 0,0:04:21.95,0:04:23.47,Sub,,0,0,0,,We made it out of there
+Dialogue: 0,0:04:23.99,0:04:25.27,Sub,,0,0,0,,thanks to the wandering souls.
+Dialogue: 0,0:04:55.99,0:04:56.95,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:04:57.47,0:04:59.46,Sub,,0,0,0,,I'm afraid we are the only two people
+Dialogue: 0,0:04:59.59,0:05:01.35,Sub,,0,0,0,,remaining in the Celestial Beast Temple.
+Dialogue: 0,0:05:03.07,0:05:05.06,Sub,,0,0,0,,Since this place has already collapsed,
+Dialogue: 0,0:05:05.15,0:05:07.08,Sub,,0,0,0,,why did fellow cultivator come find me
+Dialogue: 0,0:05:07.19,0:05:09.23,Sub,,0,0,0,,instead of looking for a way out ?
+Dialogue: 0,0:05:10.59,0:05:12.25,Sub,,0,0,0,,Fellow cultivator doesn't have to worry.
+Dialogue: 0,0:05:12.30,0:05:13.95,Sub,,0,0,0,,My name is Sun Lei.
+Dialogue: 0,0:05:14.07,0:05:15.33,Sub,,0,0,0,,You must have seen
+Dialogue: 0,0:05:15.39,0:05:16.86,Sub,,0,0,0,,what happened just now.
+Dialogue: 0,0:05:17.79,0:05:19.26,Sub,,0,0,0,,I'm not afraid to tell you
+Dialogue: 0,0:05:19.39,0:05:21.39,Sub,,0,0,0,,that I'm not really from the Da Lou Sword Sect.
+Dialogue: 0,0:05:21.55,0:05:22.55,Sub,,0,0,0,,I infiltrated the sect
+Dialogue: 0,0:05:23.38,0:05:24.89,Sub,,0,0,0,,to kill and steal treasures.
+Dialogue: 0,0:05:24.95,0:05:28.19,Sub,,0,0,0,,If fellow cultivator takes one more step, I will have to act.
+Dialogue: 0,0:05:33.59,0:05:35.91,Sub,,0,0,0,,This person is only Early stage Soul Formation
+Dialogue: 0,0:05:35.99,0:05:37.87,Sub,,0,0,0,,but his divine sense is very powerful.
+Dialogue: 0,0:05:39.19,0:05:41.23,Sub,,0,0,0,,If I specifically didn't know a technique
+Dialogue: 0,0:05:41.99,0:05:43.71,Sub,,0,0,0,, to detect divine sense,
+Dialogue: 0,0:05:44.59,0:05:47.71,Sub,,0,0,0,,I would not have been able to notice him following us.
+Dialogue: 0,0:05:48.15,0:05:49.23,Sub,,0,0,0,,I know,
+Dialogue: 0,0:05:49.99,0:05:51.63,Sub,,0,0,0,,he must be hiding his cultivation.
+Dialogue: 0,0:05:52.51,0:05:53.51,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:05:54.47,0:05:56.21,Sub,,0,0,0,,I won't beat around the bush,
+Dialogue: 0,0:05:56.31,0:05:57.83,Sub,,0,0,0,,there are 3 treasures in this cave.
+Dialogue: 0,0:05:59.04,0:06:00.59,Sub,,0,0,0,,The first is a celestial jade
+Dialogue: 0,0:06:00.91,0:06:02.37,Sub,,0,0,0,,the second is celestial metal,
+Dialogue: 0,0:06:02.47,0:06:03.95,Sub,,0,0,0,,the third is a celestial sword.
+Dialogue: 0,0:06:05.18,0:06:06.67,Sub,,0,0,0,,How many
+Dialogue: 0,0:06:06.75,0:06:07.91,Sub,,0,0,0,,did you obtain ?
+Dialogue: 0,0:06:09.15,0:06:10.83,Sub,,0,0,0,,They came back too fast,
+Dialogue: 0,0:06:11.35,0:06:12.31,Sub,,0,0,0,,so I didn't get any.
+Dialogue: 0,0:06:14.59,0:06:16.31,Sub,,0,0,0,,It's hard to predict what will happen,
+Dialogue: 0,0:06:16.39,0:06:18.67,Sub,,0,0,0,,I'd rather be with him to take the treasures.
+Dialogue: 0,0:06:19.19,0:06:21.11,Sub,,0,0,0,,When facing the Celestial Beast Feeds,
+Dialogue: 0,0:06:21.67,0:06:23.35,Sub,,0,0,0,,I will still have a chance to kill him.
+Dialogue: 0,0:06:26.59,0:06:27.43,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:06:27.47,0:06:28.79,Sub,,0,0,0,,the celestial jade has been condensing
+Dialogue: 0,0:06:28.83,0:06:30.69,Sub,,0,0,0,,celestial spiritual energy for thousands of years
+Dialogue: 0,0:06:30.79,0:06:32.39,Sub,,0,0,0,,and is considered priceless.
+Dialogue: 0,0:06:33.43,0:06:34.51,Sub,,0,0,0,,My guess is that
+Dialogue: 0,0:06:35.31,0:06:36.35,Sub,,0,0,0,,the celestial metal
+Dialogue: 0,0:06:36.59,0:06:38.19,Sub,,0,0,0,,is a type of defensive artifact.
+Dialogue: 0,0:06:39.47,0:06:41.12,Sub,,0,0,0,,And the most precious thing
+Dialogue: 0,0:06:41.22,0:06:42.54,Sub,,0,0,0,,is the celestial sword.
+Dialogue: 0,0:06:44.95,0:06:46.81,Sub,,0,0,0,,There are many Celestial Beast Feeds.
+Dialogue: 0,0:06:46.91,0:06:48.79,Sub,,0,0,0,,so it will be hard to get the 3 treasures.
+Dialogue: 0,0:06:49.51,0:06:51.99,Sub,,0,0,0,,Why don't you and I work together ?
+Dialogue: 0,0:06:52.75,0:06:55.15,Sub,,0,0,0,,Oh ? And why should I help you ?
+Dialogue: 0,0:06:56.87,0:06:58.64,Sub,,0,0,0,,I only want the celestial sword.
+Dialogue: 0,0:06:58.79,0:06:59.79,Sub,,0,0,0,,The other two
+Dialogue: 0,0:07:00.39,0:07:01.35,Sub,,0,0,0,,will belong to you.
+Dialogue: 0,0:07:01.95,0:07:02.95,Sub,,0,0,0,,How is that ?
+Dialogue: 0,0:07:03.43,0:07:05.55,Sub,,0,0,0,,I don't want the celestial sword.
+Dialogue: 0,0:07:06.79,0:07:08.63,Sub,,0,0,0,,And I'm not interested
+Dialogue: 0,0:07:08.75,0:07:10.55,Sub,,0,0,0,, in the other 2 treasures either.
+Dialogue: 0,0:07:11.91,0:07:13.59,Sub,,0,0,0,,Fellow cultivator, what do you want ?
+Dialogue: 0,0:07:14.75,0:07:16.23,Sub,,0,0,0,,If he wasn't hiding his cultivation
+Dialogue: 0,0:07:16.55,0:07:17.71,Sub,,0,0,0,,I would have already killed him
+Dialogue: 0,0:07:18.71,0:07:19.87,Sub,,0,0,0,,to prevent future troubles.
+Dialogue: 0,0:07:20.63,0:07:21.83,Sub,,0,0,0,,Fellow cultivator Sun,
+Dialogue: 0,0:07:22.35,0:07:25.21,Sub,,0,0,0,,You want me to risk my life to help you get the celestial sword
+Dialogue: 0,0:07:25.34,0:07:28.15,Sub,,0,0,0,,for just 2 items that might not even be obtainable ?
+Dialogue: 0,0:07:28.27,0:07:29.52,Sub,,0,0,0,,Do you think I'm 3 years old ?
+Dialogue: 0,0:07:29.59,0:07:30.67,Sub,,0,0,0,,What do you want?
+Dialogue: 0,0:07:31.19,0:07:33.19,Sub,,0,0,0,,I noticed that when you arrived
+Dialogue: 0,0:07:33.31,0:07:35.31,Sub,,0,0,0,,you guys were able to detect the spacial rifts
+Dialogue: 0,0:07:36.19,0:07:37.79,Sub,,0,0,0,,before they even appeared…
+Dialogue: 0,0:07:40.19,0:07:41.23,Sub,,0,0,0,,Full Search Tactic
+Dialogue: 0,0:07:41.99,0:07:43.97,Sub,,0,0,0,,It's a technique of the Da Lou Sword Sect.
+Dialogue: 0,0:07:44.63,0:07:45.75,Sub,,0,0,0,,It's not a problem
+Dialogue: 0,0:07:45.99,0:07:47.03,Sub,,0,0,0,,to gift it to you.
+Dialogue: 0,0:07:47.30,0:07:49.03,Sub,,0,0,0,,Fellow cultivator is indeed quick on his decisions,
+Dialogue: 0,0:07:49.07,0:07:50.77,Sub,,0,0,0,,so I won't beat around the bush anymore
+Dialogue: 0,0:07:50.87,0:07:52.67,Sub,,0,0,0,,I want that gourd
+Dialogue: 0,0:07:52.71,0:07:54.39,Sub,,0,0,0,,in your Third Senior's bag,
+Dialogue: 0,0:07:54.99,0:07:57.11,Sub,,0,0,0,,then I’ll be willing to take this risk with you.
+Dialogue: 0,0:07:58.31,0:07:59.55,Sub,,0,0,0,,Fellow cultivator, don't make it hard for me.
+Dialogue: 0,0:08:00.39,0:08:01.39,Sub,,0,0,0,,This gourd
+Dialogue: 0,0:08:01.79,0:08:04.67,Sub,,0,0,0,,is the reason why I infiltrated the Da Lou Sword Sect.
+Dialogue: 0,0:08:05.87,0:08:08.19,Sub,,0,0,0,,If fellow cultivator helps me get the celestial sword,
+Dialogue: 0,0:08:08.64,0:08:10.67,Card,,0,0,0,,{\pos(210,458)\fad(300,000}Purification wood
+Dialogue: 0,0:08:08.63,0:08:10.27,Sub,,0,0,0,,I will give you a piece of purification wood.
+Dialogue: 0,0:08:11.47,0:08:14.07,Sub,,0,0,0,,Although it isn’t as good as the gourd
+Dialogue: 0,0:08:15.07,0:08:17.79,Sub,,0,0,0,,it can also absorb celestial spiritual energy.
+Dialogue: 0,0:08:18.99,0:08:20.55,Sub,,0,0,0,,Fellow cultivator can lead the way.
+Dialogue: 0,0:08:37.83,0:08:39.49,Sub,,0,0,0,,That black beast feed
+Dialogue: 0,0:08:39.59,0:08:42.07,Sub,,0,0,0,,must have devoured that skeleton.
+Dialogue: 0,0:08:42.59,0:08:44.11,Sub,,0,0,0,,It was nourished by the celestial treasures
+Dialogue: 0,0:08:44.15,0:08:45.53,Sub,,0,0,0,,and it gained its own domain.
+Dialogue: 0,0:08:46.59,0:08:48.75,Sub,,0,0,0,,The reason why there are so many Celestial Beast Feeds
+Dialogue: 0,0:08:48.79,0:08:50.79,Sub,,0,0,0,,is that they must all be its offspring.
+Dialogue: 0,0:08:51.83,0:08:52.83,Sub,,0,0,0,,To get the treasures,
+Dialogue: 0,0:08:52.87,0:08:54.63,Sub,,0,0,0,,we must reduce their numbers.
+Dialogue: 0,0:08:55.59,0:08:56.59,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:08:56.75,0:08:58.83,Sub,,0,0,0,,I’ll lure them out with a technique.
+Dialogue: 0,0:08:59.47,0:09:00.59,Sub,,0,0,0,,Then we
+Dialogue: 0,0:09:00.67,0:09:02.67,Sub,,0,0,0,,kill as many of them as we can.
+Dialogue: 0,0:09:03.35,0:09:04.67,Sub,,0,0,0,,Once the black one moves
+Dialogue: 0,0:09:05.39,0:09:06.89,Sub,,0,0,0,,we'll run away immediately.
+Dialogue: 0,0:09:07.07,0:09:08.55,Sub,,0,0,0,,and meet back where we met.
+Dialogue: 0,0:09:18.95,0:09:19.95,Sub,,0,0,0,,Thunder Toad !
+Dialogue: 0,0:09:20.87,0:09:21.83,Sub,,0,0,0,,Let's start.
+Dialogue: 0,0:09:35.07,0:09:36.55,Sub,,0,0,0,,Nine-colored Rainbow Smoke
+Dialogue: 0,0:09:36.59,0:09:37.23,Sub,,0,0,0,,Go!
+Dialogue: 0,0:10:14.79,0:10:15.67,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:10:15.71,0:10:16.39,Sub,,0,0,0,,together
+Dialogue: 0,0:10:16.99,0:10:18.83,Sub,,0,0,0,,we can beat any amount of beast feeds.
+Dialogue: 0,0:10:23.95,0:10:24.95,Sub,,0,0,0,,Here it comes.
+Dialogue: 0,0:10:59.39,0:11:00.39,Sub,,0,0,0,,This is bad,
+Dialogue: 0,0:11:01.35,0:11:02.59,Sub,,0,0,0,,I'm running out of spiritual energy.
+Dialogue: 0,0:11:03.15,0:11:04.15,Sub,,0,0,0,,If he acts now,
+Dialogue: 0,0:11:05.23,0:11:06.23,Sub,,0,0,0,,it's over for me.
+Dialogue: 0,0:11:11.23,0:11:12.99,Sub,,0,0,0,,Brother Sun was not where we agreed to meet
+Dialogue: 0,0:11:13.52,0:11:14.70,Sub,,0,0,0,,but it turns out you're injured.
+Dialogue: 0,0:11:15.79,0:11:16.95,Sub,,0,0,0,,In that case,
+Dialogue: 0,0:11:16.99,0:11:18.39,Sub,,0,0,0,,please continue to cultivate
+Dialogue: 0,0:11:18.95,0:11:20.23,Sub,,0,0,0,,while I protect you.
+Dialogue: 0,0:11:22.03,0:11:23.51,Sub,,0,0,0,,He faced the black beast feed
+Dialogue: 0,0:11:23.63,0:11:25.23,Sub,,0,0,0,,and was unharmed.
+Dialogue: 0,0:11:25.99,0:11:27.03,Sub,,0,0,0,,This person's cultivation
+Dialogue: 0,0:11:27.87,0:11:28.71,Sub,,0,0,0,,is enigmatic.
+Dialogue: 0,0:11:37.63,0:11:39.19,Sub,,0,0,0,,Fellow cultivator, lets go back.
+Dialogue: 0,0:11:40.43,0:11:41.99,Sub,,0,0,0,,Today, I will definitely kill that beast feed
+Dialogue: 0,0:11:42.67,0:11:43.75,Sub,,0,0,0,,to avenge my finger.
+Dialogue: 0,0:11:44.51,0:11:46.19,Sub,,0,0,0,,Bastard, come out !
+Dialogue: 0,0:12:12.59,0:12:15.67,Card,,0,0,0,,{\pos(243,499)\fad(300,300}Sun Lei's Origin Soul\NDa Lou Sword Sect
+Dialogue: 0,0:12:26.74,0:12:27.39,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:12:27.40,0:12:28.59,Sub,,0,0,0,,this technique has a time limit,
+Dialogue: 0,0:12:28.59,0:12:29.87,Sub,,0,0,0,,it will only last 10 breaths.
+Dialogue: 0,0:12:30.11,0:12:31.55,Sub,,0,0,0,,I will go get the treasures first
+Dialogue: 0,0:12:31.75,0:12:33.19,Sub,,0,0,0,,and then come to save you.
+Dialogue: 0,0:12:34.03,0:12:34.99,Sub,,0,0,0,,Fellow cultivator Sun,
+Dialogue: 0,0:12:35.47,0:12:37.39,Sub,,0,0,0,,you haven't given me the purification wood yet.
+Dialogue: 0,0:12:37.87,0:12:39.43,Sub,,0,0,0,,Why are you in such a hurry ?
+Dialogue: 0,0:13:12.83,0:13:14.19,Sub,,0,0,0,,If we fight now,
+Dialogue: 0,0:13:15.03,0:13:16.51,Sub,,0,0,0,,when the Celestial Beast Feeds come back
+Dialogue: 0,0:13:17.12,0:13:18.23,Sub,,0,0,0,,I may not survive.
+Dialogue: 0,0:13:39.87,0:13:41.79,Sub,,0,0,0,,The sword is protected by celestial restrictions.
+Dialogue: 0,0:13:42.56,0:13:44.03,Sub,,0,0,0,,Even with my Master's jade,
+Dialogue: 0,0:13:44.04,0:13:45.27,Sub,,0,0,0,,I need to take it slow.
+Dialogue: 0,0:13:46.75,0:13:48.03,Sub,,0,0,0,,A normal cultivator
+Dialogue: 0,0:13:48.71,0:13:50.55,Sub,,0,0,0,,will die if he attempts to break it.
+Dialogue: 0,0:14:01.35,0:14:03.23,Sub,,0,0,0,,Although this restriction is exquisite
+Dialogue: 0,0:14:05.19,0:14:06.79,Sub,,0,0,0,,it's not unbreakable.
+Dialogue: 0,0:14:09.47,0:14:10.55,Sub,,0,0,0,,This...this...
+Dialogue: 0,0:14:32.59,0:14:33.75,Sub,,0,0,0,,Master's treasure
+Dialogue: 0,0:14:33.77,0:14:35.26,Sub,,0,0,0,,can freeze everything for 10 breaths.
+Dialogue: 0,0:14:35.31,0:14:37.22,Sub,,0,0,0,,Yet it only lasted 8 breaths !?
+Dialogue: 0,0:14:42.67,0:14:44.19,Sub,,0,0,0,,That bastard !
+Dialogue: 0,0:15:01.55,0:15:02.79,Sub,,0,0,0,,All of this scheming
+Dialogue: 0,0:15:04.19,0:15:05.83,Sub,,0,0,0,,was in vain.
+Dialogue: 0,0:15:06.99,0:15:08.15,Sub,,0,0,0,,Let's...
+Dialogue: 0,0:15:09.23,0:15:10.79,Sub,,0,0,0,,die together !
+Dialogue: 0,0:15:13.16,0:15:14.11,Sub,,0,0,0,,Explode !
+Dialogue: 0,0:15:51.75,0:15:52.39,Sub,,0,0,0,,This is...
+Dialogue: 0,0:15:53.59,0:15:54.39,Sub,,0,0,0,,spatial rifts ?
+Dialogue: 0,0:15:58.67,0:15:59.35,Sub,,0,0,0,,Master,
+Dialogue: 0,0:15:59.85,0:16:00.91,Sub,,0,0,0,,this place is collapsing !
+Dialogue: 0,0:16:13.99,0:16:15.03,Sub,,0,0,0,,It's collapsing ! It's collapsing !
+Dialogue: 0,0:16:15.15,0:16:16.15,Sub,,0,0,0,,Not just the cave
+Dialogue: 0,0:16:16.39,0:16:19.55,Sub,,0,0,0,,but this whole Celestial Realm fragment is collapsing.
+Dialogue: 0,0:17:11.23,0:17:17.91,Music,,0,0,0,,{\fad(1000,300}Falling from the night sky and melting into dust\Nlike water without a source.
+Dialogue: 0,0:17:17.98,0:17:24.07,Music,,0,0,0,,{\fad(1000,300}Like the difference between clouds and mud,\Nthe truth cannot be found in conflict.
+Dialogue: 0,0:17:24.18,0:17:28.01,Music,,0,0,0,,{\fad(1000,300}Life and death\Nare like the moment when the rain falls
+Dialogue: 0,0:17:28.04,0:17:31.94,Music,,0,0,0,,{\fad(1000,300}and like many other unseparable things.
+Dialogue: 0,0:17:32.30,0:17:37.95,Music,,0,0,0,,{\fad(1000,300}In this lifetime,\Nto cultivate the truth, cultivate the world first.
+Dialogue: 0,0:17:39.13,0:17:44.96,Music,,0,0,0,,{\fad(1000,300}Old grudges had to be settled\Nbecause half an inch is engraved into my tree rings.
+Dialogue: 0,0:17:45.27,0:17:50.81,Music,,0,0,0,,{\fad(1000,300}Use the most vivid love and hate\Nto ask questions to your fate.
+Dialogue: 0,0:17:51.27,0:17:55.49,Music,,0,0,0,,{\fad(1000,300}Let your eyes be filled enough with rage\Nto pierce the heart and the soul
+Dialogue: 0,0:17:55.75,0:17:58.98,Music,,0,0,0,,{\fad(1000,300}then soften because of the mortals' fireworks.
+Dialogue: 0,0:17:59.15,0:18:04.97,Music,,0,0,0,,{\fad(1000,300}Only when you bend down can you understand\Nthe hidden edge of the blade.
+Dialogue: 0,0:18:05.49,0:18:09.17,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:18:09.27,0:18:13.09,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:18:13.27,0:18:18.94,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:18:19.20,0:18:22.87,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:18:23.08,0:18:26.65,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:18:26.77,0:18:32.69,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:18:32.76,0:18:36.77,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:18:36.80,0:18:40.59,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:18:41.18,0:18:46.42,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:18:46.49,0:18:50.37,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:18:50.41,0:18:54.21,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:18:54.51,0:19:00.07,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:19:00.71,0:19:06.93,Music,,0,0,0,,{\fad(1000,300}Snow falls as my hair turns white, winter withers\Nwhile prosperity sprouts in summer.
+Dialogue: 0,0:19:07.23,0:19:13.73,Music,,0,0,0,,{\fad(1000,300}I step into the world, with light at my fingertips,\Nthe law of cause and effect.
+Dialogue: 0,0:19:14.75,0:19:20.45,Music,,0,0,0,,{\fad(1000,300}I observe the vastness of heaven and earth so I can get rid of evil.
+Dialogue: 0,0:19:20.62,0:19:27.32,Music,,0,0,0,,{\fad(1000,300}Obsession arises from one thought, life and death arise from one thought.\NReincarnation is not to be feared.
+

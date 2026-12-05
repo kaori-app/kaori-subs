@@ -1,0 +1,358 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:49.58,0:01:51.06,Sub,,0,0,0,,With your cultivation,
+Dialogue: 0,0:01:51.34,0:01:54.98,Sub,,0,0,0,,how did you get the position of Cloud Sky Sect Leader ?
+Dialogue: 0,0:02:02.82,0:02:03.62,Sub,,0,0,0,,Because
+Dialogue: 0,0:02:04.90,0:02:06.54,Sub,,0,0,0,,she is my woman.
+Dialogue: 0,0:02:21.26,0:02:22.42,Sub,,0,0,0,,You're finally back.
+Dialogue: 0,0:02:22.98,0:02:23.94,Sub,,0,0,0,,It's the Sect Ancestor !
+Dialogue: 0,0:02:24.94,0:02:26.10,Sub,,0,0,0,,The Sect Ancestor is back !
+Dialogue: 0,0:02:27.34,0:02:28.22,Sub,,0,0,0,,That's awesome !
+Dialogue: 0,0:02:32.14,0:02:32.96,Sub,,0,0,0,,Ceng Niu !?
+Dialogue: 0,0:02:33.30,0:02:33.82,Sub,,0,0,0,,What ?
+Dialogue: 0,0:02:34.06,0:02:35.42,Sub,,0,0,0,,The Sect Ancestor is Ceng Niu ?!
+Dialogue: 0,0:02:35.54,0:02:37.42,Sub,,0,0,0,,The Ceng Niu who chopped off Red Butterfly's arm,
+Dialogue: 0,0:02:37.66,0:02:38.65,Second,,0,0,0,,it's him !
+Dialogue: 0,0:02:38.18,0:02:40.45,Sub,,0,0,0,,So you're the one who wants to wipe out the Cloud Sky Sect…
+Dialogue: 0,0:02:39.78,0:02:41.34,Second,,0,0,0,,As expected of the Ancestor !
+Dialogue: 0,0:02:41.50,0:02:42.92,Sub,,0,0,0,,Ceng... Ceng Niu,
+Dialogue: 0,0:02:43.14,0:02:43.50,Sub,,0,0,0,,I...
+Dialogue: 0,0:02:43.62,0:02:45.50,Sub,,0,0,0,,I didn't know you were from the Cloud Sky Sect.
+Dialogue: 0,0:02:45.86,0:02:46.70,Sub,,0,0,0,,This time...
+Dialogue: 0,0:02:46.82,0:02:48.18,Sub,,0,0,0,,This time I was reckless !
+Dialogue: 0,0:02:48.82,0:02:49.66,Sub,,0,0,0,,Reckless ?
+Dialogue: 0,0:02:50.98,0:02:53.54,Sub,,0,0,0,,Then you will pay the price of your recklessness !
+Dialogue: 0,0:03:37.30,0:03:38.26,Sub,,0,0,0,,Ceng Niu,
+Dialogue: 0,0:03:38.50,0:03:40.42,Sub,,0,0,0,,don’t push this bullying too far !
+Dialogue: 0,0:03:40.90,0:03:43.62,Sub,,0,0,0,,Bully ? Sure, today I'm the one bullying.
+Dialogue: 0,0:03:51.94,0:03:52.86,Sub,,0,0,0,,Fleeing already ?
+Dialogue: 0,0:04:02.74,0:04:03.54,Sub,,0,0,0,,Ceng Niu,
+Dialogue: 0,0:04:03.74,0:04:06.30,Sub,,0,0,0,,I've only killed a few low level disciples !
+Dialogue: 0,0:04:06.50,0:04:07.98,Sub,,0,0,0,,There is no death grudge between us !
+Dialogue: 0,0:04:09.22,0:04:11.98,Sub,,0,0,0,,Now there is.
+Dialogue: 0,0:04:42.02,0:04:43.34,Sub,,0,0,0,,Dao of Insects ?
+Dialogue: 0,0:04:44.66,0:04:45.82,Sub,,0,0,0,,That's right,
+Dialogue: 0,0:04:46.02,0:04:47.58,Sub,,0,0,0,,insects and beasts
+Dialogue: 0,0:04:47.78,0:04:49.66,Sub,,0,0,0,,are part of the laws of heaven and earth.
+Dialogue: 0,0:04:50.22,0:04:51.70,Sub,,0,0,0,,Heaven and earth are cruel.
+Dialogue: 0,0:04:52.06,0:04:53.30,Sub,,0,0,0,,If humans can eat beasts,
+Dialogue: 0,0:04:53.58,0:04:56.30,Sub,,0,0,0,,then beasts can also eat humans !
+Dialogue: 0,0:05:02.64,0:05:03.64,Sub,,0,0,0,,Seal !
+Dialogue: 0,0:05:39.98,0:05:42.38,Sub,,0,0,0,,That fiend is dead...
+Dialogue: 0,0:05:57.90,0:05:58.49,Sub,,0,0,0,,Wan'er !
+Dialogue: 0,0:06:01.34,0:06:02.28,Sub,,0,0,0,,Liu Fei, Song Qing,
+Dialogue: 0,0:06:02.30,0:06:03.30,Sub,,0,0,0,,seal the sect.
+Dialogue: 0,0:06:03.70,0:06:04.94,Sub,,0,0,0,,No one is allowed to leave.
+Dialogue: 0,0:06:05.10,0:06:05.82,Sub,,0,0,0,,Yes !
+Dialogue: 0,0:06:22.58,0:06:23.30,Sub,,0,0,0,,This is...
+Dialogue: 0,0:06:24.30,0:06:25.26,Sub,,0,0,0,,a death aura.
+Dialogue: 0,0:06:41.98,0:06:42.94,Sub,,0,0,0,,Senior...
+Dialogue: 0,0:06:46.30,0:06:47.46,Sub,,0,0,0,,Are you feeling better ?
+Dialogue: 0,0:06:50.02,0:06:51.76,Sub,,0,0,0,,Are you still going to leave ?
+Dialogue: 0,0:06:52.38,0:06:53.30,Sub,,0,0,0,,I'm not leaving.
+Dialogue: 0,0:06:54.26,0:06:55.06,Sub,,0,0,0,,Really ?
+Dialogue: 0,0:06:56.10,0:06:56.70,Sub,,0,0,0,,Really.
+Dialogue: 0,0:07:00.66,0:07:01.18,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:07:01.70,0:07:02.70,Sub,,0,0,0,,you need to recover.
+Dialogue: 0,0:07:03.26,0:07:04.26,Sub,,0,0,0,,Get some rest.
+Dialogue: 0,0:07:18.26,0:07:19.34,Sub,,0,0,0,,What the hell is going on ?
+Dialogue: 0,0:07:19.98,0:07:21.34,Sub,,0,0,0,,When I left 100 years ago,
+Dialogue: 0,0:07:21.86,0:07:23.18,Sub,,0,0,0,,Wan'er was still fine.
+Dialogue: 0,0:07:23.90,0:07:25.06,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:07:25.74,0:07:28.86,Sub,,0,0,0,,Elder Li failed to reach Nascent Soul 3 times.
+Dialogue: 0,0:07:29.38,0:07:31.30,Sub,,0,0,0,,When she last failed 30 years ago,
+Dialogue: 0,0:07:31.54,0:07:33.10,Sub,,0,0,0,,she almost died...
+Dialogue: 0,0:07:33.98,0:07:35.06,Sub,,0,0,0,,Since then
+Dialogue: 0,0:07:35.66,0:07:38.62,Sub,,0,0,0,,her health has been deteriorating day by day.
+Dialogue: 0,0:07:40.94,0:07:44.42,Sub,,0,0,0,,When I was treating Sect Leader's body,
+Dialogue: 0,0:07:44.90,0:07:49.22,Sub,,0,0,0,,I discovered that she overused her life energy in the past.
+Dialogue: 0,0:07:49.58,0:07:51.72,Sub,,0,0,0,,Hence the reduction of lifespan.
+Dialogue: 0,0:07:51.78,0:07:54.32,Sub,,0,0,0,,Now that the Sect Leader is at the end of her life,
+Dialogue: 0,0:07:54.38,0:07:57.98,Sub,,0,0,0,,she's been relying on pills to survive.
+Dialogue: 0,0:07:58.50,0:08:00.66,Sub,,0,0,0,,If she was an ordinary Core Formation cultivator,
+Dialogue: 0,0:08:00.98,0:08:02.30,Sub,,0,0,0,,she'd be long dead.
+Dialogue: 0,0:08:03.62,0:08:05.02,Sub,,0,0,0,,Overuse of life energy ?
+Dialogue: 0,0:08:06.10,0:08:08.18,Sub,,0,0,0,,The power of that jade slip was amazing...
+Dialogue: 0,0:08:08.70,0:08:11.64,Sub,,0,0,0,,So Wan'er used up her lifespan to make it...
+Dialogue: 0,0:08:11.82,0:08:13.80,Sub,,0,0,0,,Wan'er is different from Wang Zhuo.
+Dialogue: 0,0:08:13.98,0:08:15.60,Sub,,0,0,0,,He had reached Nascent Soul
+Dialogue: 0,0:08:16.22,0:08:18.24,Sub,,0,0,0,,so I could help him to be reborn.
+Dialogue: 0,0:08:18.66,0:08:20.50,Sub,,0,0,0,,But Wan'er is at the end of her lifespan.
+Dialogue: 0,0:08:21.26,0:08:22.34,Sub,,0,0,0,,If I force her reincarnation,
+Dialogue: 0,0:08:23.58,0:08:25.64,Sub,,0,0,0,,she won't be strong enough to avoid the law of heavens.
+Dialogue: 0,0:08:26.70,0:08:27.70,Sub,,0,0,0,,Now,
+Dialogue: 0,0:08:28.22,0:08:29.78,Sub,,0,0,0,,the only way to save her life
+Dialogue: 0,0:08:30.58,0:08:31.98,Sub,,0,0,0,,is to have her reach Nascent Soul.
+Dialogue: 0,0:08:33.42,0:08:34.04,Sub,,0,0,0,,Liu Fei,
+Dialogue: 0,0:08:34.06,0:08:34.76,Sub,,0,0,0,,Song Qing,
+Dialogue: 0,0:08:34.98,0:08:35.58,Sub,,0,0,0,,Yes !
+Dialogue: 0,0:08:36.18,0:08:37.48,Sub,,0,0,0,,I want to leave with Wan'er.
+Dialogue: 0,0:08:37.70,0:08:39.16,Sub,,0,0,0,,As of today,
+Dialogue: 0,0:08:39.26,0:08:41.02,Sub,,0,0,0,,you will manage the Cloud Sky Sect.
+Dialogue: 0,0:08:42.34,0:08:43.14,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:08:43.58,0:08:44.26,Sub,,0,0,0,,Also,
+Dialogue: 0,0:08:44.68,0:08:45.82,Sub,,0,0,0,,the fact that I am Ceng Niu
+Dialogue: 0,0:08:46.14,0:08:47.58,Sub,,0,0,0,,must not leak.
+Dialogue: 0,0:08:48.10,0:08:49.68,Sub,,0,0,0,,Find a way to deal with the disciples.
+Dialogue: 0,0:08:49.78,0:08:50.98,Sub,,0,0,0,,Don't worry, Ancestor.
+Dialogue: 0,0:08:51.30,0:08:53.02,Sub,,0,0,0,,I'll erase their memories.
+Dialogue: 0,0:08:56.46,0:08:58.58,Sub,,0,0,0,,Lu Fei is willing to follow Ancestor
+Dialogue: 0,0:08:58.82,0:09:00.26,Sub,,0,0,0,,to ensure your safety.
+Dialogue: 0,0:09:00.78,0:09:02.22,Sub,,0,0,0,,Tie Yan is also willing.
+Dialogue: 0,0:09:05.28,0:09:08.44,Card,,0,0,0,,{\pos(1608,511)\fad(300,300)}Snowy canyon\NCountry of Chu's border
+Dialogue: 0,0:09:19.46,0:09:21.02,Sub,,0,0,0,,Senior Zhou Yi's told me that
+Dialogue: 0,0:09:21.90,0:09:24.78,Sub,,0,0,0,,the celestial jade pagoda must be placed in a Yin Energy gathering spot.
+Dialogue: 0,0:09:25.54,0:09:26.70,Sub,,0,0,0,,The Celestial's aura
+Dialogue: 0,0:09:27.42,0:09:30.98,Sub,,0,0,0,,should help Wan'er to temporarily suppress her death aura.
+Dialogue: 0,0:09:32.50,0:09:34.54,Sub,,0,0,0,,Although there is only a hint of domain in the pagoda,
+Dialogue: 0,0:09:35.90,0:09:37.74,Sub,,0,0,0,,it must not be underestimated.
+Dialogue: 0,0:09:40.94,0:09:42.46,Sub,,0,0,0,,Thank you Ancestor.
+Dialogue: 0,0:09:43.19,0:09:44.08,Sub,,0,0,0,,I owe her too much
+Dialogue: 0,0:09:45.70,0:09:47.70,Sub,,0,0,0,,for all these years I've been gone.
+Dialogue: 0,0:09:49.70,0:09:50.58,Sub,,0,0,0,,Senior...
+Dialogue: 0,0:09:51.66,0:09:52.46,Sub,,0,0,0,,You're awake.
+Dialogue: 0,0:09:57.58,0:09:58.66,Sub,,0,0,0,,What is this ?
+Dialogue: 0,0:09:59.54,0:10:00.94,Sub,,0,0,0,,A Senior's artifact.
+Dialogue: 0,0:10:02.10,0:10:03.64,Sub,,0,0,0,,When I went to the Celestial Realm,
+Dialogue: 0,0:10:03.70,0:10:05.38,Sub,,0,0,0,,I got to meet that Senior.
+Dialogue: 0,0:10:06.10,0:10:07.50,Sub,,0,0,0,,He gave it to me before his death
+Dialogue: 0,0:10:08.02,0:10:10.06,Sub,,0,0,0,,so that I could take care of it for 1000 years.
+Dialogue: 0,0:10:12.30,0:10:14.38,Sub,,0,0,0,,The Celestial Realm is such a dangerous place...
+Dialogue: 0,0:10:14.86,0:10:15.86,Sub,,0,0,0,,are you alright ?
+Dialogue: 0,0:10:17.18,0:10:18.10,Sub,,0,0,0,,I'm fine.
+Dialogue: 0,0:10:19.26,0:10:20.22,Sub,,0,0,0,,If you want,
+Dialogue: 0,0:10:21.06,0:10:22.46,Sub,,0,0,0,,I'll tell you the whole story.
+Dialogue: 0,0:10:26.90,0:10:27.70,Sub,,0,0,0,,So...
+Dialogue: 0,0:10:28.78,0:10:32.06,Sub,,0,0,0,,Zhou Yi's wife is inside that pagoda...
+Dialogue: 0,0:10:33.02,0:10:35.30,Sub,,0,0,0,,While he's trying to avenge her death...
+Dialogue: 0,0:10:35.86,0:10:38.72,Sub,,0,0,0,,I wonder how Senior Zhou Yi is after he turned into a Sword Spirit
+Dialogue: 0,0:10:38.78,0:10:40.38,Sub,,0,0,0,,and went to the Da Lou Sword Sect.
+Dialogue: 0,0:10:41.18,0:10:42.42,Sub,,0,0,0,,Whatever the outcome,
+Dialogue: 0,0:10:44.10,0:10:45.30,Sub,,0,0,0,,it was all his choice.
+Dialogue: 0,0:10:48.30,0:10:49.78,Sub,,0,0,0,,I hope his wish comes true.
+Dialogue: 0,0:10:54.70,0:10:55.50,Sub,,0,0,0,,This is...?
+Dialogue: 0,0:10:56.26,0:10:57.58,Sub,,0,0,0,,A gift for you.
+Dialogue: 0,0:11:05.82,0:11:07.34,Sub,,0,0,0,,Grade 5 pill recipes !
+Dialogue: 0,0:11:09.74,0:11:11.06,Sub,,0,0,0,,They are so expensive,
+Dialogue: 0,0:11:11.62,0:11:13.34,Sub,,0,0,0,,where did you get them ?
+Dialogue: 0,0:11:13.94,0:11:14.86,Sub,,0,0,0,,If you want,
+Dialogue: 0,0:11:15.62,0:11:16.22,Sub,,0,0,0,,after this,
+Dialogue: 0,0:11:16.74,0:11:18.30,Sub,,0,0,0,,I'll get you even more.
+Dialogue: 0,0:11:20.10,0:11:21.26,Sub,,0,0,0,,Thank you Senior.
+Dialogue: 0,0:11:28.82,0:11:29.62,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:11:30.90,0:11:33.02,Sub,,0,0,0,,Wan'er has a favor to ask.
+Dialogue: 0,0:11:33.90,0:11:34.70,Sub,,0,0,0,,What is it ?
+Dialogue: 0,0:11:35.98,0:11:36.90,Sub,,0,0,0,,This is
+Dialogue: 0,0:11:37.62,0:11:39.82,Sub,,0,0,0,,The Soul Bloods of the Cloud Sky Sect.
+Dialogue: 0,0:11:40.70,0:11:42.14,Sub,,0,0,0,,Can you please
+Dialogue: 0,0:11:42.74,0:11:44.50,Sub,,0,0,0,,help me return it to them.
+Dialogue: 0,0:11:45.14,0:11:49.02,Sub,,0,0,0,,I'm afraid that if something happens to me,
+Dialogue: 0,0:11:50.22,0:11:51.66,Sub,,0,0,0,,I'll get them into trouble again.
+Dialogue: 0,0:11:52.22,0:11:53.88,Sub,,0,0,0,,You won't die.
+Dialogue: 0,0:11:55.30,0:11:55.92,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:11:56.66,0:11:57.48,Sub,,0,0,0,,trust me,
+Dialogue: 0,0:11:58.78,0:12:00.22,Sub,,0,0,0,,I will never
+Dialogue: 0,0:12:01.70,0:12:02.74,Sub,,0,0,0,,let you die.
+Dialogue: 0,0:12:04.70,0:12:07.16,Sub,,0,0,0,,We will stay here so you can heal in peace,
+Dialogue: 0,0:12:07.26,0:12:08.72,Sub,,0,0,0,,I'll make sure you get better.
+Dialogue: 0,0:12:13.56,0:12:17.32,Sub,,0,0,0,,{\pos(968,486)\fad(1000,1000)}1 month later
+Dialogue: 0,0:12:32.02,0:12:33.38,Sub,,0,0,0,,From today onwards,
+Dialogue: 0,0:12:34.18,0:12:34.82,Sub,,0,0,0,,this place
+Dialogue: 0,0:12:35.42,0:12:36.82,Sub,,0,0,0,,will be our new home.
+Dialogue: 0,0:12:40.14,0:12:41.02,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:12:41.46,0:12:42.70,Sub,,0,0,0,,we went to the Sea of Devils
+Dialogue: 0,0:12:43.14,0:12:44.18,Sub,,0,0,0,,to confirm that
+Dialogue: 0,0:12:44.50,0:12:46.50,Sub,,0,0,0,,the rank 6 pill that will be auctioned
+Dialogue: 0,0:12:46.70,0:12:48.40,Sub,,0,0,0,,is a Return to Origin pill.
+Dialogue: 0,0:12:48.46,0:12:50.16,Sub,,0,0,0,,The auction is in 7 days,
+Dialogue: 0,0:12:50.22,0:12:51.30,Sub,,0,0,0,,here is the invitation.
+Dialogue: 0,0:12:52.46,0:12:53.10,Sub,,0,0,0,,Okay.
+Dialogue: 0,0:12:53.50,0:12:54.78,Sub,,0,0,0,,We take our leave then.
+Dialogue: 0,0:12:56.50,0:12:56.98,Sub,,0,0,0,,Wait,
+Dialogue: 0,0:12:58.10,0:12:59.30,Sub,,0,0,0,,every Soul Formation cultivator
+Dialogue: 0,0:12:59.86,0:13:01.98,Sub,,0,0,0,,must understand the heavens in their own way.
+Dialogue: 0,0:13:02.90,0:13:04.14,Sub,,0,0,0,,The heavens are ruthless,
+Dialogue: 0,0:13:04.62,0:13:06.52,Sub,,0,0,0,,but you need a hint of emotion,
+Dialogue: 0,0:13:06.86,0:13:08.22,Sub,,0,0,0,,at least enough to move your heart.
+Dialogue: 0,0:13:08.98,0:13:11.10,Sub,,0,0,0,,The spiritual energy in your bodies is a mess.
+Dialogue: 0,0:13:11.66,0:13:14.50,Sub,,0,0,0,,The area around this pagoda is the best place for you to train.
+Dialogue: 0,0:13:14.54,0:13:15.88,Sub,,0,0,0,,Go 50 li away from it.
+Dialogue: 0,0:13:15.94,0:13:18.53,Sub,,0,0,0,,When you can get close to it with your own cultivation,
+Dialogue: 0,0:13:18.58,0:13:20.53,Sub,,0,0,0,,I will give you two a few more pointers.
+Dialogue: 0,0:13:22.14,0:13:23.82,Sub,,0,0,0,,Thank you Ancestor.
+Dialogue: 0,0:13:25.70,0:13:28.06,Sub,,0,0,0,,Although the celestial jade pagoda can suppress her death aura,
+Dialogue: 0,0:13:28.58,0:13:30.42,Sub,,0,0,0,,it's only a temporary solution.
+Dialogue: 0,0:13:31.18,0:13:33.02,Sub,,0,0,0,,If I could obtain this grade 6 pill,
+Dialogue: 0,0:13:33.66,0:13:35.50,Sub,,0,0,0,,I'm sure it'll suppress it for good
+Dialogue: 0,0:13:36.06,0:13:37.62,Sub,,0,0,0,,and restore Wan'er's life energy.
+Dialogue: 0,0:13:38.38,0:13:41.74,Sub,,0,0,0,,A grade 6 Return to Origin pill is unheard of,
+Dialogue: 0,0:13:42.46,0:13:45.62,Sub,,0,0,0,,I didn't expect its formula to show up in the Sea of Devils.
+Dialogue: 0,0:13:46.22,0:13:47.38,Sub,,0,0,0,,I'll get it,
+Dialogue: 0,0:13:47.66,0:13:49.41,Sub,,0,0,0,,so you can reach Nascent Soul.
+Dialogue: 0,0:13:50.66,0:13:51.74,Sub,,0,0,0,,Senior is leaving ?
+Dialogue: 0,0:13:52.18,0:13:53.30,Sub,,0,0,0,,I'll be right back,
+Dialogue: 0,0:13:53.78,0:13:54.58,Sub,,0,0,0,,it won't be long.
+Dialogue: 0,0:13:56.54,0:13:57.98,Sub,,0,0,0,,I want to go with you !
+Dialogue: 0,0:13:58.62,0:14:00.50,Sub,,0,0,0,,I'm much better now.
+Dialogue: 0,0:14:00.74,0:14:01.74,Sub,,0,0,0,,It's nothing serious.
+Dialogue: 0,0:14:02.74,0:14:03.54,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:14:03.98,0:14:06.60,Sub,,0,0,0,,I cut off Red Butterfly's arm in the Rain Celestial Realm.
+Dialogue: 0,0:14:07.06,0:14:08.46,Sub,,0,0,0,,Now that I'm back on Suzaku,
+Dialogue: 0,0:14:08.86,0:14:10.18,Sub,,0,0,0,,she will want her revenge.
+Dialogue: 0,0:14:10.90,0:14:12.98,Sub,,0,0,0,,There will be a lot of people there.
+Dialogue: 0,0:14:13.46,0:14:14.46,Sub,,0,0,0,,This pagoda
+Dialogue: 0,0:14:14.86,0:14:16.82,Sub,,0,0,0,,is able to withstand attacks from Ascendant cultivators.
+Dialogue: 0,0:14:17.54,0:14:18.74,Sub,,0,0,0,,It's safer here.
+Dialogue: 0,0:14:19.86,0:14:20.70,Sub,,0,0,0,,Senior...
+Dialogue: 0,0:14:22.10,0:14:24.30,Sub,,0,0,0,,I don't want to leave your side ever again.
+Dialogue: 0,0:14:25.78,0:14:26.58,Sub,,0,0,0,,Wan'er...
+Dialogue: 0,0:14:30.70,0:14:31.50,Sub,,0,0,0,,Also,
+Dialogue: 0,0:14:31.98,0:14:35.42,Sub,,0,0,0,,there's another place in the Sea of Devils I have been thinking about.
+Dialogue: 0,0:14:42.90,0:14:45.18,Sub,,0,0,0,,Why is the Ancestor so happy today ?
+Dialogue: 0,0:14:45.86,0:14:47.30,Sub,,0,0,0,,Rumor has it that the Sea of Devils
+Dialogue: 0,0:14:47.30,0:14:49.82,Sub,,0,0,0,,is where Ancestor and Elder Li met.
+Dialogue: 0,0:14:50.38,0:14:51.54,Sub,,0,0,0,,It's a nostalgia trip,
+Dialogue: 0,0:14:51.78,0:14:53.14,Sub,,0,0,0,,of course they'd be happy.
+Dialogue: 0,0:14:56.94,0:14:58.18,Sub,,0,0,0,,The Fighting Evil Sect !
+Dialogue: 0,0:15:04.30,0:15:05.90,Sub,,0,0,0,,How did this happen ?
+Dialogue: 0,0:15:11.14,0:15:14.22,Sub,,0,0,0,,The cave was here.
+Dialogue: 0,0:15:16.46,0:15:17.86,Sub,,0,0,0,,It's gone...
+Dialogue: 0,0:15:19.02,0:15:20.46,Sub,,0,0,0,,The memories of our past
+Dialogue: 0,0:15:21.30,0:15:22.78,Sub,,0,0,0,,are all gone...
+Dialogue: 0,0:15:26.86,0:15:27.66,Sub,,0,0,0,,Senior...
+Dialogue: 0,0:15:29.62,0:15:30.85,Sub,,0,0,0,,Let's go.
+Dialogue: 0,0:15:32.86,0:15:33.94,Sub,,0,0,0,,The cave is not gone.
+Dialogue: 0,0:15:46.34,0:15:47.34,Sub,,0,0,0,,The Ancestor
+Dialogue: 0,0:15:47.82,0:15:50.02,Sub,,0,0,0,,pulled a mountain out of the ground !
+Dialogue: 0,0:15:53.06,0:15:53.86,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:15:54.46,0:15:56.58,Sub,,0,0,0,,the cave is not gone.
+Dialogue: 0,0:16:00.74,0:16:01.90,Sub,,0,0,0,,An exact copy...
+Dialogue: 0,0:16:04.38,0:16:06.70,Sub,,0,0,0,,You brought me here back then,
+Dialogue: 0,0:16:07.10,0:16:08.54,Sub,,0,0,0,,saying you want to settle down
+Dialogue: 0,0:16:09.10,0:16:10.70,Sub,,0,0,0,,and built this cave.
+Dialogue: 0,0:16:13.18,0:16:15.36,Sub,,0,0,0,,I plan to stay in this cave long-term.
+Dialogue: 0,0:16:15.46,0:16:17.24,Sub,,0,0,0,,If the formation is broken,
+Dialogue: 0,0:16:17.26,0:16:18.80,Sub,,0,0,0,,I can easily escape.
+Dialogue: 0,0:16:18.82,0:16:19.92,Sub,,0,0,0,,But you
+Dialogue: 0,0:16:19.98,0:16:21.64,Sub,,0,0,0,,will have to rely on yourself.
+Dialogue: 0,0:16:25.74,0:16:26.74,Sub,,0,0,0,,Back then,
+Dialogue: 0,0:16:27.58,0:16:29.22,Sub,,0,0,0,,I made many pills here
+Dialogue: 0,0:16:29.98,0:16:31.48,Sub,,0,0,0,,while waiting for your return.
+Dialogue: 0,0:16:32.34,0:16:35.58,Sub,,0,0,0,,I remember the day you brought back a Flood Dragon.
+Dialogue: 0,0:16:36.40,0:16:37.94,Sub,,0,0,0,,I always wanted to ask
+Dialogue: 0,0:16:38.18,0:16:39.74,Sub,,0,0,0,,how you caught it.
+Dialogue: 0,0:16:40.94,0:16:42.98,Sub,,0,0,0,,But you were so cold...
+Dialogue: 0,0:16:43.78,0:16:45.10,Sub,,0,0,0,,I was afraid to ask.
+Dialogue: 0,0:16:48.10,0:16:48.90,Sub,,0,0,0,,And then,
+Dialogue: 0,0:16:49.46,0:16:51.18,Sub,,0,0,0,,I waited here for 3 years.
+Dialogue: 0,0:16:52.42,0:16:53.94,Sub,,0,0,0,,I didn't expect you to come back
+Dialogue: 0,0:16:54.34,0:16:56.10,Sub,,0,0,0,,with a bunch of people chasing you.
+Dialogue: 0,0:16:57.70,0:16:59.14,Sub,,0,0,0,,At that time, your formation
+Dialogue: 0,0:16:59.62,0:17:00.98,Sub,,0,0,0,,was able to stall enough time.
+Dialogue: 0,0:17:02.90,0:17:03.94,Sub,,0,0,0,,I helped you,
+Dialogue: 0,0:17:04.50,0:17:06.06,Sub,,0,0,0,,and then you saved me.
+Dialogue: 0,0:17:07.10,0:17:07.90,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:17:08.50,0:17:10.30,Sub,,0,0,0,,why don't we stay here for a few days ?
+Dialogue: 0,0:17:11.46,0:17:12.26,Sub,,0,0,0,,Sure.
+Dialogue: 0,0:17:21.90,0:17:22.58,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:17:22.74,0:17:23.70,Sub,,0,0,0,,what's this ?
+Dialogue: 0,0:17:25.06,0:17:26.58,Sub,,0,0,0,,This is the Thunder Frog I tamed.
+Dialogue: 0,0:17:27.46,0:17:28.62,Sub,,0,0,0,,It was seriously injured
+Dialogue: 0,0:17:29.06,0:17:30.06,Sub,,0,0,0,,in the Celestial Realm.
+Dialogue: 0,0:17:30.70,0:17:32.53,Sub,,0,0,0,,I haven't found a way to cure it yet.
+Dialogue: 0,0:17:32.86,0:17:34.26,Sub,,0,0,0,,These pills I made
+Dialogue: 0,0:17:34.62,0:17:35.98,Sub,,0,0,0,,are useless to me now.
+Dialogue: 0,0:17:36.26,0:17:37.72,Sub,,0,0,0,,I might as well give them to it.
+Dialogue: 0,0:17:44.74,0:17:45.90,Sub,,0,0,0,,It really worked !
+Dialogue: 0,0:19:32.78,0:19:33.34,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:19:33.90,0:19:34.90,Sub,,0,0,0,,it's time to go.
+Dialogue: 0,0:20:01.70,0:20:02.30,Sub,,0,0,0,,Come quick !
+Dialogue: 0,0:20:02.66,0:20:04.38,Sub,,0,0,0,,A late stage Nascent Soul cultivator ?
+Dialogue: 0,0:20:04.94,0:20:06.02,Sub,,0,0,0,,Senior, it's an honor
+Dialogue: 0,0:20:06.18,0:20:07.58,Sub,,0,0,0,,to have you here.
+Dialogue: 0,0:20:09.02,0:20:09.90,Sub,,0,0,0,,This place is messy,
+Dialogue: 0,0:20:10.06,0:20:11.74,Sub,,0,0,0,,please follow me to the third floor.
+Dialogue: 0,0:20:11.78,0:20:13.10,Sub,,0,0,0,,There's no way out.
+Dialogue: 0,0:20:13.54,0:20:14.34,Sub,,0,0,0,,This time,
+Dialogue: 0,0:20:14.62,0:20:16.14,Sub,,0,0,0,,I've made lots of preparations.
+Dialogue: 0,0:20:17.30,0:20:18.66,Sub,,0,0,0,,Do you remember the guy
+Dialogue: 0,0:20:18.66,0:20:20.34,Sub,,0,0,0,,who bought the recipes a few days ago ?
+Dialogue: 0,0:20:20.62,0:20:22.34,Sub,,0,0,0,,Do you think he will come ?
+Dialogue: 0,0:20:24.52,0:20:27.25,Card,,0,0,0,,{\pos(1486,505)\fad(300,000)}Zi Xin\NMiddle stage Nascent Soul
+Dialogue: 0,0:20:24.52,0:20:27.25,Card,,0,0,0,,{\pos(267,507)\fad(300,000)}Gongsun Fan\NMiddle stage Soul Formation
+Dialogue: 0,0:20:26.26,0:20:27.34,Sub,,0,0,0,,A Soul Formation cultivator !
+Dialogue: 0,0:20:48.02,0:20:48.50,Sub,,0,0,0,,This..
+Dialogue: 0,0:20:49.22,0:20:50.66,Sub,,0,0,0,,Who is this person ?
+Dialogue: 0,0:20:51.30,0:20:52.06,Sub,,0,0,0,,Hold your tongue,
+Dialogue: 0,0:20:52.58,0:20:54.46,Sub,,0,0,0,,the two guards are both peak Nascent Soul.
+Dialogue: 0,0:20:54.72,0:20:56.16,Sub,,0,0,0,,you don't want to anger them.
+Dialogue: 0,0:21:00.80,0:21:02.08,Sub,,0,0,0,,This pill recipe
+Dialogue: 0,0:21:02.96,0:21:04.40,Sub,,0,0,0,,is mine.
+Dialogue: 0,0:21:21.16,0:21:27.84,Music,,0,0,0,,{\fad(1000,300}Falling from the night sky and melting into dust\Nlike water without a source.
+Dialogue: 0,0:21:27.91,0:21:34.00,Music,,0,0,0,,{\fad(1000,300}Like the difference between clouds and mud,\Nthe truth cannot be found in conflict.
+Dialogue: 0,0:21:34.11,0:21:37.94,Music,,0,0,0,,{\fad(1000,300}Life and death\Nare like the moment when the rain falls
+Dialogue: 0,0:21:37.97,0:21:41.87,Music,,0,0,0,,{\fad(1000,300}and like many other unseparable things.
+Dialogue: 0,0:21:42.23,0:21:47.88,Music,,0,0,0,,{\fad(1000,300}In this lifetime,\Nto cultivate the truth, cultivate the world first.
+Dialogue: 0,0:21:49.06,0:21:54.89,Music,,0,0,0,,{\fad(1000,300}Old grudges had to be settled\Nbecause half an inch is engraved into my tree rings.
+Dialogue: 0,0:21:55.20,0:22:00.74,Music,,0,0,0,,{\fad(1000,300}Use the most vivid love and hate\Nto ask questions to your fate.
+Dialogue: 0,0:22:01.20,0:22:05.42,Music,,0,0,0,,{\fad(1000,300}Let your eyes be filled enough with rage\Nto pierce the heart and the soul
+Dialogue: 0,0:22:05.68,0:22:08.91,Music,,0,0,0,,{\fad(1000,300}then soften because of the mortals' fireworks.
+Dialogue: 0,0:22:09.08,0:22:14.90,Music,,0,0,0,,{\fad(1000,300}Only when you bend down can you understand\Nthe hidden edge of the blade.
+Dialogue: 0,0:22:15.42,0:22:19.10,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:22:19.20,0:22:23.02,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:22:23.20,0:22:28.87,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:22:29.13,0:22:32.80,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:22:33.01,0:22:36.58,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:22:36.70,0:22:42.62,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:22:42.69,0:22:46.70,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:22:46.73,0:22:50.52,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:22:51.11,0:22:56.35,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:22:56.42,0:23:00.30,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:23:00.34,0:23:04.14,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:23:04.44,0:23:10.00,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:23:10.64,0:23:16.86,Music,,0,0,0,,{\fad(1000,300}Snow falls as my hair turns white, winter withers\Nwhile prosperity sprouts in summer.
+Dialogue: 0,0:23:17.16,0:23:23.66,Music,,0,0,0,,{\fad(1000,300}I step into the world, with light at my fingertips,\Nthe law of cause and effect.
+Dialogue: 0,0:23:24.68,0:23:30.38,Music,,0,0,0,,{\fad(1000,300}I observe the vastness of heaven and earth so I can get rid of evil.
+Dialogue: 0,0:23:30.55,0:23:37.25,Music,,0,0,0,,{\fad(1000,300}Obsession arises from one thought, life and death arise from one thought.\NReincarnation is not to be feared.
+

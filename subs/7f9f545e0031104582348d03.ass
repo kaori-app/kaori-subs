@@ -1,0 +1,246 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Message,Lucida Sans,40,&H004037FF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:58.45,0:01:59.45,Sub,,0,0,0,,Greetings, Senior.
+Dialogue: 0,0:02:06.21,0:02:09.37,Card,,0,0,0,,{\fad(300,300)\pos(1462,465)}Qiu Siping\NLate Stage Core Formation
+Dialogue: 0,0:02:06.57,0:02:09.77,Sub,,0,0,0,,So there really is someone skilled in ancient restrictions.
+Dialogue: 0,0:02:11.09,0:02:12.41,Sub,,0,0,0,,Ancient restrictions ?
+Dialogue: 0,0:02:13.21,0:02:14.89,Sub,,0,0,0,,Senior, can you help me ?
+Dialogue: 0,0:02:16.69,0:02:18.01,Sub,,0,0,0,,It's not that difficult
+Dialogue: 0,0:02:18.41,0:02:20.13,Sub,,0,0,0,,but you must tell me
+Dialogue: 0,0:02:20.13,0:02:23.53,Sub,,0,0,0,,who placed this restriction on you.
+Dialogue: 0,0:02:24.45,0:02:25.97,Sub,,0,0,0,,If Senior can break it,
+Dialogue: 0,0:02:26.53,0:02:28.73,Sub,,0,0,0,,Junior will tell you everything.
+Dialogue: 0,0:02:29.25,0:02:31.17,Sub,,0,0,0,,I’ll give it a try then.
+Dialogue: 0,0:02:38.81,0:02:39.69,Sub,,0,0,0,,What is this !?
+Dialogue: 0,0:03:00.45,0:03:01.37,Sub,,0,0,0,,I won't let you go !
+Dialogue: 0,0:03:12.61,0:03:14.49,Sub,,0,0,0,,I must use this beast
+Dialogue: 0,0:03:14.49,0:03:17.41,Sub,,0,0,0,,to lure out the person who knows ancient restrictions.
+Dialogue: 0,0:03:58.73,0:04:00.13,Sub,,0,0,0,,Fellow cultivator can calm down.
+Dialogue: 0,0:04:00.17,0:04:02.09,Sub,,0,0,0,,You must be the one
+Dialogue: 0,0:04:02.09,0:04:04.25,Sub,,0,0,0,,who placed this ancient restriction.
+Dialogue: 0,0:04:05.05,0:04:07.77,Sub,,0,0,0,,Fellow cultivator, I don't have any any malicious intent.
+Dialogue: 0,0:04:08.05,0:04:10.25,Sub,,0,0,0,,I have an opportunity to offer you.
+Dialogue: 0,0:04:11.93,0:04:13.41,Sub,,0,0,0,,We're complete strangers
+Dialogue: 0,0:04:13.85,0:04:15.69,Sub,,0,0,0,,about to fight each other to death.
+Dialogue: 0,0:04:16.77,0:04:18.09,Sub,,0,0,0,,Why should I trust you ?
+Dialogue: 0,0:04:18.65,0:04:20.25,Sub,,0,0,0,,To be honest,
+Dialogue: 0,0:04:20.73,0:04:22.65,Sub,,0,0,0,,we’re both Late stage Core Formation
+Dialogue: 0,0:04:22.65,0:04:24.65,Sub,,0,0,0,,hoping to form a Nascent Soul.
+Dialogue: 0,0:04:25.25,0:04:28.65,Sub,,0,0,0,,If fellow cultivator is willing to lend me a hand,
+Dialogue: 0,0:04:28.65,0:04:29.61,Sub,,0,0,0,,I can guarantee
+Dialogue: 0,0:04:30.01,0:04:32.93,Sub,,0,0,0,,that fellow cultivator will be able to form a Nascent Soul.
+Dialogue: 0,0:04:33.73,0:04:35.29,Sub,,0,0,0,,I know where
+Dialogue: 0,0:04:35.73,0:04:39.05,Sub,,0,0,0,,you can devour a defenseless Nascent Soul
+Dialogue: 0,0:04:39.05,0:04:42.89,Sub,,0,0,0,,to greatly increase your chance of forming your Nascent Soul.
+Dialogue: 0,0:04:43.73,0:04:45.37,Sub,,0,0,0,,I know of a place
+Dialogue: 0,0:04:45.69,0:04:48.77,Sub,,0,0,0,,where 2 Nascent Souls are in sleeping.
+Dialogue: 0,0:04:49.21,0:04:50.33,Sub,,0,0,0,,If we succeed,
+Dialogue: 0,0:04:50.73,0:04:52.09,Sub,,0,0,0,,both of us
+Dialogue: 0,0:04:52.53,0:04:54.41,Sub,,0,0,0,,will get a Nascent Soul to absorb.
+Dialogue: 0,0:04:54.93,0:04:56.09,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:05:03.05,0:05:05.17,Sub,,0,0,0,,How do you know about these Nascent Souls ?
+Dialogue: 0,0:05:07.29,0:05:09.09,Sub,,0,0,0,,One of them
+Dialogue: 0,0:05:09.09,0:05:10.65,Sub,,0,0,0,,is my Senior Brother.
+Dialogue: 0,0:05:11.29,0:05:14.05,Sub,,0,0,0,,The other is my master.
+Dialogue: 0,0:05:15.81,0:05:17.29,Sub,,0,0,0,,Killing your own teacher ?
+Dialogue: 0,0:05:17.37,0:05:18.73,Sub,,0,0,0,,Nothing unusual,
+Dialogue: 0,0:05:19.09,0:05:20.65,Sub,,0,0,0,,I’ve done that before.
+Dialogue: 0,0:05:21.09,0:05:23.17,Sub,,0,0,0,,Master wanted to increase his cultivation
+Dialogue: 0,0:05:23.45,0:05:25.13,Sub,,0,0,0,,so he planned to refine me.
+Dialogue: 0,0:05:25.41,0:05:27.41,Sub,,0,0,0,,He thought I was clueless
+Dialogue: 0,0:05:27.85,0:05:30.93,Sub,,0,0,0,,but I had seen through his scheme long ago.
+Dialogue: 0,0:05:31.85,0:05:33.49,Sub,,0,0,0,,30 years ago,
+Dialogue: 0,0:05:33.49,0:05:35.85,Sub,,0,0,0,,while he was in seclusion with my Senior Brother,
+Dialogue: 0,0:05:36.17,0:05:37.93,Sub,,0,0,0,,I sabotaged them during cultivation
+Dialogue: 0,0:05:38.21,0:05:39.53,Sub,,0,0,0,,to make them fall asleep.
+Dialogue: 0,0:05:39.89,0:05:41.13,Sub,,0,0,0,,It's been a few days
+Dialogue: 0,0:05:41.13,0:05:43.89,Sub,,0,0,0,,since their consciousness were consumed by inner demons.
+Dialogue: 0,0:05:44.21,0:05:47.37,Sub,,0,0,0,,It's the best time to absorb their Nascent Souls.
+Dialogue: 0,0:05:47.65,0:05:50.85,Sub,,0,0,0,,What does this have to do with ancient restrictions ?
+Dialogue: 0,0:05:55.53,0:05:57.17,Sub,,0,0,0,,They cultivated
+Dialogue: 0,0:05:57.17,0:05:59.49,Sub,,0,0,0,,in an ancient cultivator's cave.
+Dialogue: 0,0:05:59.93,0:06:01.69,Sub,,0,0,0,,It contains too many restrictions.
+Dialogue: 0,0:06:01.69,0:06:03.85,Sub,,0,0,0,,If you trigger one, you trigger them all.
+Dialogue: 0,0:06:04.01,0:06:05.61,Sub,,0,0,0,,If I force my way in,
+Dialogue: 0,0:06:06.13,0:06:08.41,Sub,,0,0,0,,there might be nothing left for me to obtain.
+Dialogue: 0,0:06:08.81,0:06:12.17,Sub,,0,0,0,,That’s why I need fellow cultivator’s help.
+Dialogue: 0,0:06:12.73,0:06:15.25,Sub,,0,0,0,,Master is Early stage Nascent Soul
+Dialogue: 0,0:06:15.25,0:06:17.13,Sub,,0,0,0,,and Senior Brother had just broken through.
+Dialogue: 0,0:06:17.13,0:06:19.41,Sub,,0,0,0,,If fellow cultivator can open the restrictions,
+Dialogue: 0,0:06:19.41,0:06:21.53,Sub,,0,0,0,,then Master’s Nascent Soul
+Dialogue: 0,0:06:21.53,0:06:22.81,Sub,,0,0,0,,will be yours.
+Dialogue: 0,0:06:30.17,0:06:31.29,Sub,,0,0,0,,We're almost there.
+Dialogue: 0,0:06:35.93,0:06:37.01,Sub,,0,0,0,,It's right here.
+Dialogue: 0,0:06:43.89,0:06:46.73,Sub,,0,0,0,,Entering this gate will trigger a restriction.
+Dialogue: 0,0:06:47.21,0:06:49.53,Sub,,0,0,0,,I leave everything to fellow cultivator.
+Dialogue: 0,0:07:02.61,0:07:05.17,Sub,,0,0,0,,This beast is condensed from spiritual energy.
+Dialogue: 0,0:07:05.69,0:07:07.81,Sub,,0,0,0,,As long as the stone wall keeps supplying energy,
+Dialogue: 0,0:07:08.17,0:07:09.29,Sub,,0,0,0,,it cannot be killed !
+Dialogue: 0,0:07:09.97,0:07:11.45,Sub,,0,0,0,,While fighting it,
+Dialogue: 0,0:07:11.77,0:07:14.53,Sub,,0,0,0,,hidden restrictions in the walls will also launch attacks
+Dialogue: 0,0:07:14.81,0:07:16.49,Sub,,0,0,0,,that are hard to defend against !
+Dialogue: 0,0:07:20.21,0:07:22.45,Sub,,0,0,0,,Fellow cultivator, let's first destroy those walls !
+Dialogue: 0,0:07:22.81,0:07:24.25,Sub,,0,0,0,,Fighting this beast is useless !
+Dialogue: 0,0:07:31.45,0:07:32.45,Sub,,0,0,0,,As expected,
+Dialogue: 0,0:07:32.69,0:07:34.45,Sub,,0,0,0,,it wasn't the walls powering the beast
+Dialogue: 0,0:07:35.01,0:07:37.25,Sub,,0,0,0,,but the beast supplying the entire restriction.
+Dialogue: 0,0:07:37.93,0:07:40.25,Sub,,0,0,0,,Hiding the restriction's core here
+Dialogue: 0,0:07:41.09,0:07:43.37,Sub,,0,0,0,,really is the work of a restriction master.
+Dialogue: 0,0:07:44.93,0:07:46.09,Sub,,0,0,0,,However,
+Dialogue: 0,0:07:46.09,0:07:48.61,Sub,,0,0,0,,compared to the Ancient God's restrictions,
+Dialogue: 0,0:07:48.61,0:07:50.17,Sub,,0,0,0,,it's too weak.
+Dialogue: 0,0:07:55.37,0:07:57.25,Sub,,0,0,0,,Fellow cultivator’s knowledge in restrictions
+Dialogue: 0,0:07:57.25,0:07:58.69,Sub,,0,0,0,,is really something else !
+Dialogue: 0,0:08:07.09,0:08:09.05,Sub,,0,0,0,,An Ancient Teleportation Formation ?
+Dialogue: 0,0:08:12.33,0:08:13.37,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:08:13.37,0:08:16.09,Sub,,0,0,0,,Master and Senior Brother are inside this chamber.
+Dialogue: 0,0:08:30.45,0:08:31.85,Sub,,0,0,0,,Fellow cultivator, farewell !
+Dialogue: 0,0:08:34.09,0:08:35.09,Sub,,0,0,0,,Now,
+Dialogue: 0,0:08:35.53,0:08:37.05,Sub,,0,0,0,,after I craft the Restriction Flag
+Dialogue: 0,0:08:37.05,0:08:38.73,Sub,,0,0,0,,I will form my Nascent Soul.
+Dialogue: 0,0:09:36.85,0:09:39.73,Sub,,0,0,0,,I need to place 999 restrictions on this flag
+Dialogue: 0,0:09:39.93,0:09:42.09,Sub,,0,0,0,,to refine a Restriction Flag of the lowest level.
+Dialogue: 0,0:10:03.85,0:10:06.93,Sub,,0,0,0,,{\fad(500,500)\pos(181,589)}2 days later
+Dialogue: 0,0:10:19.53,0:10:20.37,Sub,,0,0,0,,I did it !
+Dialogue: 0,0:10:34.01,0:10:34.93,Sub,,0,0,0,,What’s going on !?
+Dialogue: 0,0:10:40.21,0:10:41.01,Sub,,0,0,0,,Could it be ?
+Dialogue: 0,0:10:47.65,0:10:48.57,Sub,,0,0,0,,Look !
+Dialogue: 0,0:10:58.05,0:11:00.37,Sub,,0,0,0,,Divine Retribution ? How is this possible ?
+Dialogue: 0,0:11:01.57,0:11:03.89,Sub,,0,0,0,,Since the ancient cultivation world was destroyed,
+Dialogue: 0,0:11:04.09,0:11:05.73,Sub,,0,0,0,,Divine Retribution ceased to appear.
+Dialogue: 0,0:11:05.77,0:11:07.53,Sub,,0,0,0,,Could it be an ancient artifact ?
+Dialogue: 0,0:11:08.09,0:11:09.89,Sub,,0,0,0,,That would be excellent nourishment
+Dialogue: 0,0:11:13.13,0:11:14.57,Sub,,0,0,0,,Such massive tribulation clouds...
+Dialogue: 0,0:11:14.93,0:11:16.85,Sub,,0,0,0,,It must be the appearance of a supreme artifact !
+Dialogue: 0,0:11:43.57,0:11:46.05,Sub,,0,0,0,,Ancient Gods often triggered Divine Retribution.
+Dialogue: 0,0:11:46.49,0:11:48.25,Sub,,0,0,0,,The stronger the tribulation,
+Dialogue: 0,0:11:48.33,0:11:50.21,Sub,,0,0,0,,the more powerful the artifact.
+Dialogue: 0,0:11:50.85,0:11:53.21,Sub,,0,0,0,,This tribulation is here to destroy the Restriction Flag !
+Dialogue: 0,0:12:39.33,0:12:40.49,Sub,,0,0,0,,Now or never !
+Dialogue: 0,0:13:15.49,0:13:17.77,Sub,,0,0,0,,My Golden Core can barely withstand this lightning.
+Dialogue: 0,0:13:17.77,0:13:19.93,Sub,,0,0,0,,If this continues, it will shatter.
+Dialogue: 0,0:13:20.85,0:13:22.69,Sub,,0,0,0,,I need to cultivate right now.
+Dialogue: 0,0:13:31.89,0:13:33.09,Sub,,0,0,0,,Hand over the ancient artifact
+Dialogue: 0,0:13:33.33,0:13:34.21,Sub,,0,0,0,,and I'll spare your life !
+Dialogue: 0,0:14:01.37,0:14:02.49,Sub,,0,0,0,,Hand over the artifact !
+Dialogue: 0,0:14:02.53,0:14:03.49,Sub,,0,0,0,,Be reasonable !
+Dialogue: 0,0:14:03.93,0:14:04.65,Sub,,0,0,0,,You can’t escape !
+Dialogue: 0,0:14:04.65,0:14:05.49,Sub,,0,0,0,,Hand over the artifact !
+Dialogue: 0,0:14:29.81,0:14:32.93,Sub,,0,0,0,,Nothing I ever wanted has ever escaped my grasp !
+Dialogue: 0,0:14:35.57,0:14:36.49,Sub,,0,0,0,,Nascent Soul ?
+Dialogue: 0,0:14:37.33,0:14:38.81,Sub,,0,0,0,,Little brat, die !
+Dialogue: 0,0:15:15.49,0:15:16.05,Sub,,0,0,0,,Break !
+Dialogue: 0,0:15:21.89,0:15:22.81,Sub,,0,0,0,,Search for him !
+Dialogue: 0,0:15:22.81,0:15:24.61,Sub,,0,0,0,,A mere Late stage Core Formation
+Dialogue: 0,0:15:24.61,0:15:26.61,Sub,,0,0,0,,couldn't have vanished into thin air !
+Dialogue: 0,0:15:42.41,0:15:43.21,Sub,,0,0,0,,Find him !
+Dialogue: 0,0:15:43.49,0:15:45.89,Sub,,0,0,0,,Dig into the ground if you must !
+Dialogue: 0,0:15:46.53,0:15:48.37,Sub,,0,0,0,,Since you all tried to kill me,
+Dialogue: 0,0:15:49.69,0:15:52.01,Sub,,0,0,0,,then you can't blame me for it !
+Dialogue: 0,0:15:55.89,0:15:57.85,Sub,,0,0,0,,Divine Sense, disperse !
+Dialogue: 0,0:16:14.69,0:16:16.65,Sub,,0,0,0,,He instantly killed 100 people !?
+Dialogue: 0,0:16:16.85,0:16:17.65,Sub,,0,0,0,,Retreat !
+Dialogue: 0,0:16:55.01,0:16:57.97,Card Hard,,0,0,0,,{\fad(300,000)\pos(458,482)}Wang Lin\NPeak Late stage Core Formation
+Dialogue: 0,0:16:57.65,0:16:59.89,Sub,,0,0,0,,What kind of luck does this guy have !?
+Dialogue: 0,0:16:59.89,0:17:01.65,Sub,,0,0,0,,Not only did he survive the Divine Retribution
+Dialogue: 0,0:17:01.65,0:17:04.41,Sub,,0,0,0,,but he also reached Peak Late stage Core Formation !
+Dialogue: 0,0:17:04.81,0:17:05.89,Sub,,0,0,0,,Damn it !
+Dialogue: 0,0:17:05.89,0:17:08.25,Sub,,0,0,0,,Who can I even complain to ?
+Dialogue: 0,0:17:12.65,0:17:13.53,Sub,,0,0,0,,Congratulations Master,
+Dialogue: 0,0:17:13.53,0:17:15.41,Sub,,0,0,0,,you turned that misfortune into fortune !
+Dialogue: 0,0:17:15.45,0:17:16.61,Sub,,0,0,0,,If you devour this Nascent Soul
+Dialogue: 0,0:17:16.61,0:17:18.17,Sub,,0,0,0,,you will reach Nascent Soul for sure !
+Dialogue: 0,0:17:21.57,0:17:24.13,Sub,,0,0,0,,The Ji Realm will overpower your peers of the same level.
+Dialogue: 0,0:17:24.61,0:17:26.25,Sub,,0,0,0,,But it also limits the user.
+Dialogue: 0,0:17:26.69,0:17:28.01,Sub,,0,0,0,,There has never been
+Dialogue: 0,0:17:28.05,0:17:29.57,Sub,,0,0,0,,a Ji Realm user who has broken through
+Dialogue: 0,0:17:29.57,0:17:31.37,Sub,,0,0,0,,above the level of Nascent Soul.
+Dialogue: 0,0:17:32.05,0:17:34.17,Sub,,0,0,0,,You won't be able to reach higher levels.
+Dialogue: 0,0:17:37.37,0:17:39.85,Sub,,0,0,0,,My cultivation will stop at Nascent Soul...
+Dialogue: 0,0:17:40.49,0:17:42.41,Sub,,0,0,0,,But I refuse to accept it !
+Dialogue: 0,0:18:36.01,0:18:38.17,Sub,,0,0,0,,All the stars were aligned
+Dialogue: 0,0:18:38.61,0:18:42.41,Sub,,0,0,0,,but the Ji Realm still prevented me from breaking through !
+Dialogue: 0,0:18:43.25,0:18:45.17,Sub,,0,0,0,,My success comes from the Ji Realm
+Dialogue: 0,0:18:45.17,0:18:47.21,Sub,,0,0,0,,and now my downfall comes from the Ji Realm !
+Dialogue: 0,0:18:50.69,0:18:53.29,Sub,,0,0,0,,Master... Fate is unpredictable...
+Dialogue: 0,0:18:53.29,0:18:54.37,Sub,,0,0,0,,You..
+Dialogue: 0,0:18:57.29,0:18:59.69,Sub,,0,0,0,,I never believed in fate !
+Dialogue: 0,0:19:03.24,0:21:18.81,Note,,0,0,0,,{\fad(1000,1000)}A Divine Retribution is the manifestation of the heavens' rejection towards something. The heavens send a tribulation to eradicate what they don't allow to exist. They appear as tribulation clouds that strike lightining to destroy whatever it is that defied the heavens.\N\NIf the person or object passes the tribulation, it is allowed to exist. Depending on the level of defiance towards the heavens, they can send either a single lightining or multiple clouds with ascending difficulty.\N\NA heaven defying artifact like the Restriction Flag can cause a tribulation to fall but since it was only the first level of 999 restriction is was weak enough be passed with a little help from Wang Lin.\N\NAs the tribulation lighting invaded his body, Wang Lin had no choice but to kill the hundreds of cultivators to swallow their Golden Cores in order to stabilize his cultivation and refine that lightning. That is only possible thanks to the Ancient God Tactic that allows him to devour absurd amounts of spiritual energy without his body exploding.\N\NWhat isn't said here is that he now has a refined tribulation lightning inside his body that he can use to call the tribulation back.
+Dialogue: 0,0:19:11.53,0:19:15.41,Music,,0,0,0,,{\fad(300,300}I've had my share of wounds,
+Dialogue: 0,0:19:13.57,0:19:15.41,Music,,0,0,0,,{\fad(300,300}now I want to fight back.
+Dialogue: 0,0:19:15.49,0:19:18.97,Music,,0,0,0,,{\fad(300,300}Is my destiny a wall of restrictions
+Dialogue: 0,0:19:19.05,0:19:24.89,Music,,0,0,0,,{\fad(300,300}that's blocking all my hopes
+Dialogue: 0,0:19:21.93,0:19:24.89,Music,,0,0,0,,{\fad(300,300}for life ?
+Dialogue: 0,0:19:26.69,0:19:30.65,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:19:28.41,0:19:30.65,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:19:30.97,0:19:34.05,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:19:34.41,0:19:40.05,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:19:37.13,0:19:40.05,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:19:41.41,0:19:45.53,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:19:42.45,0:19:45.53,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:19:45.81,0:19:49.57,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:19:46.57,0:19:49.57,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:19:49.57,0:19:53.41,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:19:51.52,0:19:53.41,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:19:53.65,0:19:57.53,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:19:59.53,0:20:05.33,Music,,0,0,0,,{\fad(300,600}My new body opens its eyes
+Dialogue: 0,0:20:02.05,0:20:05.33,Music,,0,0,0,,{\fad(300,600}and awakens from its dream.
+Dialogue: 0,0:20:05.45,0:20:12.89,Music,,0,0,0,,{\fad(300,600}I have overcome many trials
+Dialogue: 0,0:20:07.57,0:20:12.89,Music,,0,0,0,,{\fad(300,600}to get this body back.
+Dialogue: 0,0:20:13.09,0:20:20.53,Music,,0,0,0,,{\fad(600,600}No matter how many endless dark nights go by,
+Dialogue: 0,0:20:17.13,0:20:20.53,Music,,0,0,0,,{\fad(600,600}I can still see.
+Dialogue: 0,0:20:20.93,0:20:29.89,Music,,0,0,0,,{\fad(600,600}By sticking to this thought, I will get it done
+Dialogue: 0,0:20:24.89,0:20:29.89,Music,,0,0,0,,{\fad(600,600}by my own hands.
+Dialogue: 0,0:20:45.33,0:20:51.29,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:20:48.05,0:20:51.29,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:20:51.29,0:20:58.85,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:20:52.73,0:20:58.85,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:20:58.89,0:21:08.25,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:21:04.85,0:21:08.25,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:21:08.49,0:21:16.09,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:21:11.01,0:21:16.09,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+

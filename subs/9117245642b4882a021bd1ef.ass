@@ -1,0 +1,301 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Chong,Lucida Sans,50,&H00E0FBFD,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:53.49,0:01:55.41,Sub,,0,0,0,,Such abundant spiritual energy !
+Dialogue: 0,0:01:55.53,0:01:56.93,Sub,,0,0,0,,This cave is extraordinary.
+Dialogue: 0,0:01:58.05,0:02:01.13,Sub,,0,0,0,,The Divine Path is the treasure of our War God Shrine.
+Dialogue: 0,0:02:01.85,0:02:05.01,Sub,,0,0,0,,It can greatly increase a cultivator's success rate in forming a Nascent Soul.
+Dialogue: 0,0:02:05.01,0:02:06.33,Sub,,0,0,0,,The original Divine Path
+Dialogue: 0,0:02:06.33,0:02:09.29,Sub,,0,0,0,,was stolen by a high rank cultivation country long ago.
+Dialogue: 0,0:02:10.13,0:02:11.69,Sub,,0,0,0,,The Divine Path is extremely profound
+Dialogue: 0,0:02:11.93,0:02:13.37,Sub,,0,0,0,,and almost impossible to memorize
+Dialogue: 0,0:02:13.61,0:02:15.13,Sub,,0,0,0,,or write down.
+Dialogue: 0,0:02:18.73,0:02:21.21,Sub,,0,0,0,,But Founder Chen Chong, relied on his memory back then
+Dialogue: 0,0:02:21.21,0:02:24.05,Sub,,0,0,0,,to forcibly engrave the Divine Path onto this stone tablet
+Dialogue: 0,0:02:24.85,0:02:27.37,Sub,,0,0,0,,and died of exhaustion by doing it.
+Dialogue: 0,0:02:32.81,0:02:36.05,Sub,,0,0,0,,Disciple Chen Chong is engraving by memory.
+Dialogue: 0,0:02:36.49,0:02:40.69,Sub,,0,0,0,,Future cultivators must be extremely cautious.
+Dialogue: 0,0:02:42.25,0:02:44.81,Sub,,0,0,0,,How can a few thousand characters be hard to write down ?
+Dialogue: 0,0:02:45.33,0:02:47.09,Sub,,0,0,0,,The Divine Path is unfathomable.
+Dialogue: 0,0:02:47.85,0:02:49.17,Sub,,0,0,0,,See for yourself.
+Dialogue: 0,0:02:54.53,0:02:56.69,Sub,,0,0,0,,As long as it helps me form my Nascent Soul,
+Dialogue: 0,0:02:56.85,0:02:58.29,Sub,,0,0,0,,it's worth it.
+Dialogue: 0,0:03:03.09,0:03:03.97,Sub,,0,0,0,,What's happening !?
+Dialogue: 0,0:03:09.49,0:03:11.97,Sub,,0,0,0,,The Divine Path really can't be memorized !
+Dialogue: 0,0:03:13.45,0:03:16.21,Sub,,0,0,0,,No, it's a restriction that prevents memorization.
+Dialogue: 0,0:03:16.57,0:03:19.37,Sub,,0,0,0,,That's why it's possible to understand but not memorize.
+Dialogue: 0,0:03:19.61,0:03:21.65,Sub,,0,0,0,,Founder Chen Chong actually managed to memorize it by force
+Dialogue: 0,0:03:21.65,0:03:22.81,Sub,,0,0,0,,and write it down.
+Dialogue: 0,0:03:23.57,0:03:25.69,Sub,,0,0,0,,His perseverance was truly astonishing.
+Dialogue: 0,0:03:26.29,0:03:27.93,Sub,,0,0,0,,The fiend is in trouble !
+Dialogue: 0,0:03:28.53,0:03:31.17,Sub,,0,0,0,,Isn't this a great opportunity to finish him off ?
+Dialogue: 0,0:03:33.13,0:03:34.97,Sub,,0,0,0,,I can only use this once !
+Dialogue: 0,0:03:35.37,0:03:37.17,Sub,,0,0,0,,Fellow Corpse Sect disciples,
+Dialogue: 0,0:03:37.41,0:03:39.05,Sub,,0,0,0,,come save me !
+Dialogue: 0,0:03:44.45,0:03:45.25,Sub,,0,0,0,,Master,
+Dialogue: 0,0:03:46.29,0:03:49.57,Card,,0,0,0,,{\fad(300,300)\pos(1492,563)}Zhao Chuanliang\NBurning Fire Alliance's Corpse Sect Leader\NEarly stage Nascent Soul
+Dialogue: 0,0:03:45.85,0:03:47.93,Sub,,0,0,0,,please give me 10 more days.
+Dialogue: 0,0:03:48.37,0:03:50.29,Sub,,0,0,0,,I will definitely bring Xu Liguo back !
+Dialogue: 0,0:03:51.37,0:03:54.61,Card,,0,0,0,,{\fad(300,300)\pos(487,546)}Chen Bai\NTian Gang country's Corpse Sect Leader\NEarly stage Soul Formation
+Dialogue: 0,0:03:51.25,0:03:56.29,Sub,,0,0,0,,If I give you more time, I'm the one that will have to explain them.
+Dialogue: 0,0:03:56.85,0:04:00.21,Sub,,0,0,0,,Xu Liguo is a disciple of the Tian Gang Sect
+Dialogue: 0,0:04:00.21,0:04:02.13,Sub,,0,0,0,,the leader of the country of Tian Gang.
+Dialogue: 0,0:04:02.45,0:04:04.69,Sub,,0,0,0,,What am I going to tell them ?
+Dialogue: 0,0:04:04.69,0:04:05.41,Sub,,0,0,0,,Master,
+Dialogue: 0,0:04:05.85,0:04:07.93,Sub,,0,0,0,,Xu Liguo sent a distress signal 2 days ago.
+Dialogue: 0,0:04:08.21,0:04:09.77,Sub,,0,0,0,,We have already located him.
+Dialogue: 0,0:04:10.33,0:04:12.73,Sub,,0,0,0,,He was captured by a War God Shrine disciple named Ma Liang.
+Dialogue: 0,0:04:13.53,0:04:15.05,Sub,,0,0,0,,Just give me some time
+Dialogue: 0,0:04:15.57,0:04:17.33,Sub,,0,0,0,,and I will bring him back !
+Dialogue: 0,0:04:19.13,0:04:21.09,Sub,,0,0,0,,For the sake of our relation,
+Dialogue: 0,0:04:21.09,0:04:22.77,Sub,,0,0,0,,I'll give you 10 days.
+Dialogue: 0,0:04:23.97,0:04:26.13,Sub,,0,0,0,,But if you don't have him in 10 days,
+Dialogue: 0,0:04:26.57,0:04:29.41,Sub,,0,0,0,,don't blame me for being ruthless.
+Dialogue: 0,0:04:38.69,0:04:40.37,Sub,,0,0,0,,The soul lamp is still lit,
+Dialogue: 0,0:04:40.73,0:04:42.09,Sub,,0,0,0,,it's not too late.
+Dialogue: 0,0:04:43.25,0:04:45.29,Sub,,0,0,0,,Corpse Sect disciples, heed my order !
+Dialogue: 0,0:04:45.61,0:04:48.13,Sub,,0,0,0,,Ma Liang of the War God Shrine attacked one of us
+Dialogue: 0,0:04:48.57,0:04:50.77,Sub,,0,0,0,,and extracted the soul of our disciple !
+Dialogue: 0,0:04:50.85,0:04:51.69,Sub,,0,0,0,,It's a crime !
+Dialogue: 0,0:04:52.73,0:04:54.49,Sub,,0,0,0,,All Core Formation disciples and above
+Dialogue: 0,0:04:54.49,0:04:56.37,Sub,,0,0,0,,will follow me to the Burning Fire Alliance
+Dialogue: 0,0:04:56.65,0:04:57.73,Sub,,0,0,0,,to seek justice !
+Dialogue: 0,0:04:57.73,0:04:58.33,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:05:34.57,0:05:35.81,Sub,,0,0,0,,The Divine Path...
+Dialogue: 0,0:05:36.93,0:05:38.45,Sub,,0,0,0,,So this is the Divine Path...
+Dialogue: 0,0:05:39.17,0:05:41.81,Sub,,0,0,0,,Create an avatar to cultivate simultaneously with the main body
+Dialogue: 0,0:05:41.81,0:05:44.21,Sub,,0,0,0,,and merge the two bodies to form a Nascent Soul.
+Dialogue: 0,0:05:44.93,0:05:46.69,Sub,,0,0,0,,Of course it would increase the success chance.
+Dialogue: 0,0:05:47.49,0:05:50.57,Sub,,0,0,0,,But I don't even have enough artifacts and pills to cultivate my main body.
+Dialogue: 0,0:05:50.73,0:05:52.85,Sub,,0,0,0,,How could I possibly cultivate an avatar ?
+Dialogue: 0,0:05:53.41,0:05:55.45,Sub,,0,0,0,,I probably can't follow that path.
+Dialogue: 0,0:06:08.69,0:06:12.29,Chong,,0,0,0,,{\fad(300,000)\pos(982,556)}Chong
+Dialogue: 0,0:06:17.33,0:06:18.45,Sub,,0,0,0,,Founder Chen Chong,
+Dialogue: 0,0:06:18.45,0:06:20.45,Sub,,0,0,0,,esteemed Ancestors of the War God Shrine,
+Dialogue: 0,0:06:20.45,0:06:22.61,Sub,,0,0,0,,thank you for your guidance and kindness.
+Dialogue: 0,0:06:25.93,0:06:27.73,Sub,,0,0,0,,My matters with the War God Shrine are settled.
+Dialogue: 0,0:06:29.17,0:06:30.25,Sub,,0,0,0,,Next up is...
+Dialogue: 0,0:06:38.89,0:06:39.85,Sub,,0,0,0,,Senior.
+Dialogue: 0,0:06:41.13,0:06:43.17,Sub,,0,0,0,,If you took more time to come out,
+Dialogue: 0,0:06:43.21,0:06:45.21,Sub,,0,0,0,,I would've come in to find you.
+Dialogue: 0,0:06:56.29,0:06:57.85,Sub,,0,0,0,,I pray to heaven and earth !
+Dialogue: 0,0:06:58.01,0:07:00.17,Sub,,0,0,0,,Please come and find me...
+Dialogue: 0,0:07:00.41,0:07:02.33,Sub,,0,0,0,,If they don't come now,
+Dialogue: 0,0:07:02.33,0:07:05.53,Sub,,0,0,0,,I'll never escape these two devils !
+Dialogue: 0,0:07:06.93,0:07:08.01,Sub,,0,0,0,,What are you doing ?
+Dialogue: 0,0:07:08.01,0:07:10.25,Sub,,0,0,0,,N-Nothing, nothing !
+Dialogue: 0,0:07:10.85,0:07:14.01,Sub,,0,0,0,,I was praying for Master's long life.
+Dialogue: 0,0:07:35.97,0:07:37.33,Sub,,0,0,0,,They're really here.
+Dialogue: 0,0:07:55.77,0:07:59.57,Sub,,0,0,0,,My saviors ! You've finally come to save me !
+Dialogue: 0,0:08:01.05,0:08:01.85,Sub,,0,0,0,,Ma Liang,
+Dialogue: 0,0:08:02.65,0:08:04.41,Sub,,0,0,0,,do you know what crime you commited ?
+Dialogue: 0,0:08:04.53,0:08:05.33,Sub,,0,0,0,,I don't.
+Dialogue: 0,0:08:07.65,0:08:09.29,Sub,,0,0,0,,Of course you don't !
+Dialogue: 0,0:08:26.45,0:08:27.89,Sub,,0,0,0,,Corpse Sect...
+Dialogue: 0,0:08:28.57,0:08:31.13,Sub,,0,0,0,,You half-human half-ghost freaks,
+Dialogue: 0,0:08:31.77,0:08:32.97,Sub,,0,0,0,,what are you here for ?
+Dialogue: 0,0:08:36.29,0:08:38.81,Sub,,0,0,0,,Senior, Ma Liang killed a disciple of the Corpse Sect
+Dialogue: 0,0:08:39.37,0:08:41.53,Sub,,0,0,0,,and extracted the soul of Xu Liguo.
+Dialogue: 0,0:08:42.05,0:08:44.45,Sub,,0,0,0,,I will now take Ma Liang away
+Dialogue: 0,0:08:44.45,0:08:45.53,Sub,,0,0,0,,to punish him.
+Dialogue: 0,0:08:46.73,0:08:48.13,Sub,,0,0,0,,Did you really do it ?
+Dialogue: 0,0:08:48.69,0:08:50.21,Sub,,0,0,0,,They're framing me.
+Dialogue: 0,0:08:50.49,0:08:51.61,Sub,,0,0,0,,It's bullshit !
+Dialogue: 0,0:08:51.85,0:08:53.73,Sub,,0,0,0,,You're the one framing me !
+Dialogue: 0,0:08:53.73,0:08:55.61,Sub,,0,0,0,,You're the one bullshitting !
+Dialogue: 0,0:08:55.61,0:08:57.41,Sub,,0,0,0,,Then let us pass.
+Dialogue: 0,0:08:57.81,0:08:59.49,Sub,,0,0,0,,I'm in a hurry.
+Dialogue: 0,0:09:08.37,0:09:10.41,Sub,,0,0,0,,Senior's cultivation is profound
+Dialogue: 0,0:09:10.41,0:09:12.45,Sub,,0,0,0,,but making an enemy of the Corpse Sect
+Dialogue: 0,0:09:12.45,0:09:14.13,Sub,,0,0,0,,is not wise.
+Dialogue: 0,0:09:14.45,0:09:16.85,Sub,,0,0,0,,The Corpse Sect is the largest sect in the Burning Fire Alliance !
+Dialogue: 0,0:09:17.33,0:09:19.81,Sub,,0,0,0,,There are 8 Nascent Soul cultivators here today.
+Dialogue: 0,0:09:20.49,0:09:21.73,Sub,,0,0,0,,Think carefully.
+Dialogue: 0,0:09:21.97,0:09:24.89,Sub,,0,0,0,,Are you sure you want to protect this brat ?
+Dialogue: 0,0:09:25.37,0:09:28.17,Sub,,0,0,0,,Are you threatening me ?
+Dialogue: 0,0:09:29.89,0:09:30.69,Sub,,0,0,0,,Scram !
+Dialogue: 0,0:09:31.65,0:09:34.09,Sub,,0,0,0,,I don't feel like killing today.
+Dialogue: 0,0:09:34.73,0:09:35.69,Sub,,0,0,0,,Arrogant !
+Dialogue: 0,0:09:55.29,0:09:56.97,Sub,,0,0,0,,Underworld Mystic Ice Formation !
+Dialogue: 0,0:09:57.73,0:09:58.29,Sub,,0,0,0,,Fall !
+Dialogue: 0,0:10:01.09,0:10:02.29,Sub,,0,0,0,,They're doing it !
+Dialogue: 0,0:10:02.61,0:10:05.69,Sub,,0,0,0,,You little fiend, you'll finally be punished !
+Dialogue: 0,0:10:05.85,0:10:07.97,Sub,,0,0,0,,Grandpa Xu is going to be free !
+Dialogue: 0,0:10:20.21,0:10:23.13,Sub,,0,0,0,,I have some ties with your sect.
+Dialogue: 0,0:10:24.13,0:10:26.77,Sub,,0,0,0,,I originally didn't want to offend the Corpse Sect
+Dialogue: 0,0:10:26.77,0:10:28.17,Sub,,0,0,0,,but...
+Dialogue: 0,0:10:28.17,0:10:31.61,Sub,,0,0,0,,I, the Eight Extremes Devil Lord, haven't killed in a long time...
+Dialogue: 0,0:10:32.21,0:10:34.21,Sub,,0,0,0,,A few Early stage Nascent Soul cultivators
+Dialogue: 0,0:10:35.09,0:10:37.97,Sub,,0,0,0,,dare to act recklessly before me !?
+Dialogue: 0,0:10:47.73,0:10:49.21,Sub,,0,0,0,,A Soul Formation cultivator !
+Dialogue: 0,0:10:49.53,0:10:51.53,Sub,,0,0,0,,Quick, activate the teleportation formation !
+Dialogue: 0,0:11:12.69,0:11:13.49,Sub,,0,0,0,,This...
+Dialogue: 0,0:11:14.05,0:11:15.57,Sub,,0,0,0,,is the power of Soul Formation...
+Dialogue: 0,0:11:15.77,0:11:17.13,Sub,,0,0,0,,Now scram.
+Dialogue: 0,0:11:18.41,0:11:20.89,Sub,,0,0,0,,Nascent Soul brats, I won't kill you
+Dialogue: 0,0:11:21.49,0:11:23.61,Sub,,0,0,0,,to give some face to the Corpse Sect.
+Dialogue: 0,0:11:28.89,0:11:30.25,Sub,,0,0,0,,Ma Liang !
+Dialogue: 0,0:11:33.13,0:11:34.53,Sub,,0,0,0,,Impossible ! Impossible !
+Dialogue: 0,0:11:34.53,0:11:36.29,Sub,,0,0,0,,How could this have happened ?
+Dialogue: 0,0:11:36.69,0:11:38.93,Sub,,0,0,0,,You little fiend !
+Dialogue: 0,0:11:43.57,0:11:44.85,Sub,,0,0,0,,No, Master !
+Dialogue: 0,0:11:45.73,0:11:47.09,Sub,,0,0,0,,Let me explain.
+Dialogue: 0,0:11:47.77,0:11:49.57,Sub,,0,0,0,,I was momentarily possessed.
+Dialogue: 0,0:11:49.61,0:11:53.33,Sub,,0,0,0,,It was my fault, I'm terribly sorry...
+Dialogue: 0,0:11:53.33,0:11:55.97,Sub,,0,0,0,,What other methods do you have to contact the Corpse Sect ?
+Dialogue: 0,0:11:56.09,0:11:57.53,Sub,,0,0,0,,Use them all now.
+Dialogue: 0,0:11:58.41,0:12:00.49,Sub,,0,0,0,,He actually knew all along...
+Dialogue: 0,0:12:01.29,0:12:02.29,Sub,,0,0,0,,No way...
+Dialogue: 0,0:12:02.45,0:12:04.89,Sub,,0,0,0,,He let me do it on purpose !
+Dialogue: 0,0:12:13.01,0:12:13.89,Sub,,0,0,0,,Little guy,
+Dialogue: 0,0:12:14.73,0:12:16.85,Sub,,0,0,0,,this is the second time I've helped you.
+Dialogue: 0,0:12:17.45,0:12:21.05,Sub,,0,0,0,,No matter what misunderstanding we have, we're even now.
+Dialogue: 0,0:12:22.37,0:12:24.69,Sub,,0,0,0,,I advise you stay put now.
+Dialogue: 0,0:12:25.45,0:12:26.97,Sub,,0,0,0,,You cannot escape
+Dialogue: 0,0:12:27.69,0:12:28.93,Sub,,0,0,0,,before me.
+Dialogue: 0,0:12:30.37,0:12:32.13,Sub,,0,0,0,,Junior wouldn't dare.
+Dialogue: 0,0:12:33.81,0:12:36.49,Sub,,0,0,0,,This kid deliberately lured the Corpse Sect here
+Dialogue: 0,0:12:36.77,0:12:39.49,Sub,,0,0,0,,to use me to eliminate them
+Dialogue: 0,0:12:40.13,0:12:41.77,Sub,,0,0,0,,or to try to escape in the chaos.
+Dialogue: 0,0:12:42.77,0:12:44.05,Sub,,0,0,0,,He's bold
+Dialogue: 0,0:12:44.05,0:12:45.33,Sub,,0,0,0,,and very cunning.
+Dialogue: 0,0:12:45.81,0:12:48.09,Sub,,0,0,0,,He has good potential for a demonic cultivation.
+Dialogue: 0,0:12:49.41,0:12:51.65,Sub,,0,0,0,,If I could take him as a disciple...
+Dialogue: 0,0:12:53.57,0:12:54.57,Sub,,0,0,0,,Too bad...
+Dialogue: 0,0:12:55.13,0:12:58.17,Sub,,0,0,0,,I can't let him return alive from that place.
+Dialogue: 0,0:13:04.29,0:13:07.37,Card,,0,0,0,,{\fad(300,300)\pos(1462,465)}Chaotic Broken Stars\NSea of Devils
+Dialogue: 0,0:13:10.57,0:13:12.53,Sub,,0,0,0,,This is the Chaotic Broken Stars.
+Dialogue: 0,0:13:15.97,0:13:18.17,Sub,,0,0,0,,To enter the place we're going to
+Dialogue: 0,0:13:18.53,0:13:20.61,Sub,,0,0,0,,we need to use this ancient teleportation formation.
+Dialogue: 0,0:13:21.41,0:13:23.57,Sub,,0,0,0,,We found this place with some friends
+Dialogue: 0,0:13:23.57,0:13:25.89,Sub,,0,0,0,,after looking through ancient records.
+Dialogue: 0,0:13:26.45,0:13:28.53,Sub,,0,0,0,,It nearly took 1000 years.
+Dialogue: 0,0:13:32.33,0:13:33.49,Sub,,0,0,0,,The Chaotic Broken Stars
+Dialogue: 0,0:13:33.49,0:13:35.05,Sub,,0,0,0,,is already such a weird place.
+Dialogue: 0,0:13:37.09,0:13:38.89,Sub,,0,0,0,,Where does the formation lead to ?
+Dialogue: 0,0:13:42.29,0:13:45.53,Sub,,0,0,0,,It's a passage connected to the corpse of an Ancient God.
+Dialogue: 0,0:13:46.77,0:13:47.57,Sub,,0,0,0,,An Ancient God ?
+Dialogue: 0,0:13:47.57,0:13:51.57,Sub,,0,0,0,,They're beings from ancient times comparable to Ancient Immortals.
+Dialogue: 0,0:13:51.57,0:13:55.57,Sub,,0,0,0,,Their power reached an unimaginable level.
+Dialogue: 0,0:13:54.21,0:13:57.45,Card,,0,0,0,,{\fad(300,300)\pos(438,492)}Gun Lan\NAncient Emperor\NEarly stage Soul Formation
+Dialogue: 0,0:13:56.45,0:13:59.89,Sub,,0,0,0,,It's normal for a Core Formation brat to be unaware.
+Dialogue: 0,0:14:01.45,0:14:05.29,Sub,,0,0,0,,This person, Ancient Emperor, looks righteous
+Dialogue: 0,0:14:05.33,0:14:07.57,Sub,,0,0,0,,but has actually slaughtered countless cities.
+Dialogue: 0,0:14:07.57,0:14:10.37,Sub,,0,0,0,,He's a famous Devil Lord of the Sea of Devils.
+Dialogue: 0,0:14:34.05,0:14:35.37,Sub,,0,0,0,,Ancient Emperor,
+Dialogue: 0,0:14:35.53,0:14:38.29,Sub,,0,0,0,,this Junior is crucial for passing the third trial.
+Dialogue: 0,0:14:38.73,0:14:39.81,Sub,,0,0,0,,Don't act recklessly.
+Dialogue: 0,0:14:39.97,0:14:40.37,Sub,,0,0,0,,Oh ?
+Dialogue: 0,0:14:41.29,0:14:42.25,Sub,,0,0,0,,Are you sure ?
+Dialogue: 0,0:14:42.65,0:14:44.49,Sub,,0,0,0,,I also want to know
+Dialogue: 0,0:14:45.05,0:14:48.53,Sub,,0,0,0,,why you're bringing a Core Formation brat to the Land of the Ancient God.
+Dialogue: 0,0:14:49.13,0:14:50.81,Sub,,0,0,0,,What's the meaning of this farce ?
+Dialogue: 0,0:14:51.49,0:14:53.33,Sub,,0,0,0,,Six Desires Devil Lord,
+Dialogue: 0,0:14:53.41,0:14:56.01,Sub,,0,0,0,,one of the 7 Devil Lords of the inner Sea of Devils.
+Dialogue: 0,0:14:56.73,0:14:59.33,Sub,,0,0,0,,He can manipulate people's minds with desires
+Dialogue: 0,0:14:57.01,0:15:00.29,Card,,0,0,0,,{\fad(300,300)\pos(1542,500)}Six Desires Devil Lord\NXuan Tian Sect Leader\NMiddle stage Soul Formation
+Dialogue: 0,0:15:00.01,0:15:02.65,Sub,,0,0,0,,and has refined countless living puppets.
+Dialogue: 0,0:15:04.37,0:15:06.25,Sub,,0,0,0,,He knows the Death Spell.
+Dialogue: 0,0:15:08.77,0:15:09.65,Sub,,0,0,0,,Little brat,
+Dialogue: 0,0:15:10.41,0:15:12.93,Sub,,0,0,0,,if you can really help us in the third trial,
+Dialogue: 0,0:15:13.45,0:15:16.97,Sub,,0,0,0,,I wouldn't mind keeping you by my side forever.
+Dialogue: 0,0:15:16.97,0:15:18.77,Sub,,0,0,0,,Thank you Senior for your kindness.
+Dialogue: 0,0:15:22.13,0:15:23.97,Sub,,0,0,0,,Only Hunchback Meng is missing.
+Dialogue: 0,0:15:24.89,0:15:28.65,Sub,,0,0,0,,He was being pursued by the Giant Demon Clan. I wonder if he died.
+Dialogue: 0,0:15:30.17,0:15:31.89,Sub,,0,0,0,,Even if I were to die,
+Dialogue: 0,0:15:31.89,0:15:34.45,Sub,,0,0,0,,I would've dragged the Giant Demon Clan down with me !
+Dialogue: 0,0:15:47.93,0:15:51.33,Sub,,0,0,0,,You said this little brat knows the Death Spell ?
+Dialogue: 0,0:15:54.41,0:15:57.69,Card,,0,0,0,,{\pos(314,553)\fad(300,300)}Meng Qingfan\NHunchback Meng\NPoison Devil City Lord\NMiddle stage Soul Formation
+Dialogue: 0,0:15:57.05,0:15:59.17,Sub,,0,0,0,,Good ! Very good !
+Dialogue: 0,0:15:59.53,0:16:01.53,Sub,,0,0,0,,I wonder what effect it would have
+Dialogue: 0,0:16:01.53,0:16:03.69,Sub,,0,0,0,,if Li Tian devoured him...
+Dialogue: 0,0:16:03.69,0:16:07.57,Sub,,0,0,0,,It seems most of the Devil Lords of the Sea of Devils have come to this trip.
+Dialogue: 0,0:16:07.81,0:16:09.13,Sub,,0,0,0,,Everyone is here,
+Dialogue: 0,0:16:09.13,0:16:10.41,Sub,,0,0,0,,let's begin.
+Dialogue: 0,0:16:14.33,0:16:16.49,Sub,,0,0,0,,Take out your top-quality spirit stones.
+Dialogue: 0,0:16:18.17,0:16:20.09,Sub,,0,0,0,,Top-quality spirit stones ?
+Dialogue: 0,0:16:21.29,0:16:24.81,Sub,,0,0,0,,Top-quality spirit stones are very rare on planet Suzaku.
+Dialogue: 0,0:16:25.45,0:16:29.57,Sub,,0,0,0,,It's no wonder a Core Formation brat like you never saw one before.
+Dialogue: 0,0:16:29.93,0:16:31.13,Sub,,0,0,0,,As agreed,
+Dialogue: 0,0:16:31.49,0:16:33.57,Sub,,0,0,0,,I will provide 4 spirit stones this time.
+Dialogue: 0,0:16:35.01,0:16:36.33,Sub,,0,0,0,,Damn formation,
+Dialogue: 0,0:16:36.85,0:16:39.21,Sub,,0,0,0,,for devouring my 4 top-quality spirit stones.
+Dialogue: 0,0:17:18.31,0:19:40.37,Note,,0,0,0,,{\fad(1000,1000)}It might not be clear why the Corpse Sect would go to such lengths to save Xu Liguo. Xu Liguo comes from a rank 4 country and belonged to the sect that controls that country. He had lost his body so his sect bought a new body for him through the Corpse Sect. Since he should've possessed the body by now, the customer (Xu Liguo's sect) is asking for what they paid for. The desperate attack of the Corpse Sect is just a tentative to not lose face and keep its reputation.\N\NThe Six Desires Devil Lord is named after the six desires and seven emotions found in The Book of Rites and The Spring and Autumn Annals (ancient chinese texts). There are multiple other variations of these two concept but I'll focus on what's used in Renegade Immortal.\N\NThe six desires are lust, greed, vanity, pleasant sounds, having a good life / death, sensual pleasures (pleasures related to the 5 senses: hearing / touch / sight / smell / taste).\N\NThe seven emotions are joy, anger, sorrow, fear, love, hatred and affection.\N\NIn Renegade Immortal, both the six desires and seven emotions are used interchangeably but will always be named "six desires" which makes it a total of 13 theorical "six desires". For some reason, the first six emotions (excluding affection) are the main "six desires". I don't know why, I hope you're not confused.\N\NIt will make sense later why cultivators at Soul Formation are so different from cultivators below that.
+Dialogue: 0,0:17:46.85,0:17:53.73,Music,,0,0,0,,{\fad(1000,500)}Count the specks of time
+Dialogue: 0,0:17:50.73,0:17:53.73,Music,,0,0,0,,{\fad(1000,500)}floating down gently.
+Dialogue: 0,0:17:54.09,0:17:59.97,Music,,0,0,0,,{\fad(1000,500)}The carving knife in your hands etches out destiny.
+Dialogue: 0,0:18:01.09,0:18:07.49,Music,,0,0,0,,{\fad(500,500)}Forever lock away the scars
+Dialogue: 0,0:18:04.89,0:18:07.49,Music,,0,0,0,,{\fad(500,500)}of this mortal life.
+Dialogue: 0,0:18:07.75,0:18:14.01,Music,,0,0,0,,{\fad(1000,500)}This fleeting youth is a thing of the past.
+Dialogue: 0,0:18:14.65,0:18:21.73,Music,,0,0,0,,{\fad(1000,1000)}The flying bird could not escape the twilight
+Dialogue: 0,0:18:17.33,0:18:21.73,Music,,0,0,0,,{\fad(1000,1000)}that fills the sky with a myriad of colors.
+Dialogue: 0,0:18:21.81,0:18:28.89,Music,,0,0,0,,{\fad(1000,500)}The night-blooming flower cannot drink
+Dialogue: 0,0:18:23.85,0:18:28.89,Music,,0,0,0,,{\fad(1000,500)}the crystalization of the golden wind and the jade dew.
+Dialogue: 0,0:18:29.33,0:18:31.41,Music,,0,0,0,,{\fad(300,300)}I will ask the heavens who exactly
+Dialogue: 0,0:18:31.41,0:18:36.17,Music,,0,0,0,,{\fad(300,500)}sliced open this world
+Dialogue: 0,0:18:32.81,0:18:36.17,Music,,0,0,0,,{\fad(500,500)}to let the rain fall in.
+Dialogue: 0,0:18:36.17,0:18:38.17,Music,,0,0,0,,{\fad(300,300)}I will refine the world
+Dialogue: 0,0:18:38.25,0:18:40.69,Music,,0,0,0,,{\fad(300,500)}to make our palm lines say
+Dialogue: 0,0:18:40.89,0:18:43.05,Music,,0,0,0,,{\fad(500,500)}that we will live forever.
+Dialogue: 0,0:18:43.05,0:18:45.97,Music,,0,0,0,,{\fad(1000,500)}Walking off the beaten path
+Dialogue: 0,0:18:45.97,0:18:49.05,Music,,0,0,0,,{\fad(500,500)}through heaven and earth.
+Dialogue: 0,0:18:50.33,0:18:56.01,Music,,0,0,0,,{\fad(1000,500)}Before returning to dust,
+Dialogue: 0,0:18:52.25,0:18:56.01,Music,,0,0,0,,{\fad(1000,500)}I will refine this mortal body.
+Dialogue: 0,0:18:57.53,0:19:04.89,Music,,0,0,0,,{\fad(1000,800)}The left shore is the joyous laughter
+Dialogue: 0,0:19:01.41,0:19:04.89,Music,,0,0,0,,{\fad(1000,800)}that can brighten up a thousand years of sadness.
+Dialogue: 0,0:19:04.89,0:19:11.49,Music,,0,0,0,,{\fad(500,500)}The right shore is an eternal silence
+Dialogue: 0,0:19:06.49,0:19:11.49,Music,,0,0,0,,{\fad(500,500)}lingering under the candlelight.
+Dialogue: 0,0:19:11.69,0:19:14.37,Music,,0,0,0,,{\fad(500,500)}To overturn this fate,
+Dialogue: 0,0:19:14.37,0:19:18.73,Music,,0,0,0,,{\fad(500,500)}I will walk against the heavens.
+Dialogue: 0,0:19:19.17,0:19:25.89,Music,,0,0,0,,{\fad(1000,800)}I will even gather the clouds
+Dialogue: 0,0:19:21.69,0:19:25.89,Music,,0,0,0,,{\fad(1000,800)}to illuminate the sky for you.
+Dialogue: 0,0:19:26.29,0:19:30.13,Music,,0,0,0,,{\fad(500,800)}All this sadness was not meaningless.
+Dialogue: 0,0:19:30.13,0:19:33.45,Music,,0,0,0,,{\fad(500,800)}How many lives and deaths\Nhave passed in the blink of an eye ?
+Dialogue: 0,0:19:33.45,0:19:39.25,Music,,0,0,0,,{\fad(500,800)}I vow to break
+Dialogue: 0,0:19:35.69,0:19:39.25,Music,,0,0,0,,{\fad(500,800)}this chess game of fate.
+Dialogue: 0,0:19:40.57,0:19:50.21,Music,,0,0,0,,{\fad(800,1500)}I vow to break
+Dialogue: 0,0:19:42.37,0:19:50.21,Music,,0,0,0,,{\fad(800,1500)}this chess game of fate.
+

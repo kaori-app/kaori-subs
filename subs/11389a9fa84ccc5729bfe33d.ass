@@ -1,0 +1,363 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:04.09,0:02:04.65,Sub,,0,0,0,,Open !
+Dialogue: 0,0:02:20.28,0:02:21.05,Sub,,0,0,0,,This is...
+Dialogue: 0,0:02:21.05,0:02:24.09,Sub,,0,0,0,,a portal to the original body through the Sect Formation ?!
+Dialogue: 0,0:02:24.18,0:02:26.49,Sub,,0,0,0,,The two bodies can reunite anytime !
+Dialogue: 0,0:02:29.69,0:02:31.29,Sub,,0,0,0,,Master, I object !
+Dialogue: 0,0:02:31.33,0:02:33.54,Sub,,0,0,0,,You clearly don't trust me !
+Dialogue: 0,0:02:33.82,0:02:35.29,Sub,,0,0,0,,Yeah, you're right.
+Dialogue: 0,0:02:35.79,0:02:37.96,Sub,,0,0,0,,Master...
+Dialogue: 0,0:02:38.67,0:02:41.61,Sub,,0,0,0,,{\fad(300,300)\pos(269,201)}2 months later
+Dialogue: 0,0:02:44.33,0:02:47.17,Card,,0,0,0,,{\pos(362,490)\fad(300,000)}Wang Lin's avatar\N8th layer of Qi Condensation
+Dialogue: 0,0:02:46.73,0:02:48.23,Sub,,0,0,0,,Why did it blow up again ?
+Dialogue: 0,0:02:48.41,0:02:50.17,Sub,,0,0,0,,That's the fifth time in 2 months.
+Dialogue: 0,0:02:50.33,0:02:51.89,Sub,,0,0,0,,Will this ever work ?
+Dialogue: 0,0:02:51.96,0:02:53.59,Sub,,0,0,0,,Without good enough control over the Earth Fire,
+Dialogue: 0,0:02:53.61,0:02:55.29,Sub,,0,0,0,,the pill furnace explodes.
+Dialogue: 0,0:02:57.13,0:02:58.45,Sub,,0,0,0,,And the pill is also ruined.
+Dialogue: 0,0:02:59.01,0:03:00.97,Sub,,0,0,0,,Refining pills really is difficult.
+Dialogue: 0,0:03:00.97,0:03:02.90,Sub,,0,0,0,,Master, I think we should
+Dialogue: 0,0:03:03.12,0:03:04.58,Sub,,0,0,0,,just forget about it.
+Dialogue: 0,0:03:04.76,0:03:06.44,Sub,,0,0,0,,It blew up 5 times in 2 months !
+Dialogue: 0,0:03:06.71,0:03:08.37,Sub,,0,0,0,,Why are you making it hard for yourself ?
+Dialogue: 0,0:03:08.77,0:03:11.92,Sub,,0,0,0,,If you continue, I will feed you to the Ji Realm.
+Dialogue: 0,0:03:14.61,0:03:15.64,Sub,,0,0,0,,Master,
+Dialogue: 0,0:03:16.61,0:03:20.12,Sub,,0,0,0,,I'm afraid this ordeal will delay your cultivation.
+Dialogue: 0,0:03:20.37,0:03:21.65,Sub,,0,0,0,,Didn't your teacher tell you
+Dialogue: 0,0:03:21.64,0:03:23.80,Sub,,0,0,0,,to consult your Grandteacher ?
+Dialogue: 0,0:03:23.91,0:03:25.41,Sub,,0,0,0,,Why don't you go ask her ?
+Dialogue: 0,0:03:25.69,0:03:27.33,Sub,,0,0,0,,I don't like relying on others.
+Dialogue: 0,0:03:27.49,0:03:28.63,Sub,,0,0,0,,I prefer learning.
+Dialogue: 0,0:03:35.56,0:03:36.85,Sub,,0,0,0,,This will definitely succeed !
+Dialogue: 0,0:03:52.13,0:03:54.33,Sub,,0,0,0,,This guy will probably become
+Dialogue: 0,0:03:54.33,0:03:56.41,Sub,,0,0,0,,the first disciple of the Cloud Sky Sect
+Dialogue: 0,0:03:56.41,0:03:58.61,Sub,,0,0,0,,to be expelled for destroying pill furnaces.
+Dialogue: 0,0:04:07.97,0:04:08.93,Sub,,0,0,0,,Senior Brother !
+Dialogue: 0,0:04:09.49,0:04:10.89,Sub,,0,0,0,,I made some pills yesterday.
+Dialogue: 0,0:04:11.17,0:04:11.97,Sub,,0,0,0,,They're good.
+Dialogue: 0,0:04:12.29,0:04:12.81,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:04:12.81,0:04:13.93,Sub,,0,0,0,,where are you going ?
+Dialogue: 0,0:04:13.96,0:04:14.92,Sub,,0,0,0,,The Southern Courtyard.
+Dialogue: 0,0:04:16.29,0:04:17.45,Sub,,0,0,0,,Senior Brother,
+Dialogue: 0,0:04:17.61,0:04:20.49,Sub,,0,0,0,,do you know the direction of the Southern Courtyard ?
+Dialogue: 0,0:04:24.41,0:04:25.65,Sub,,0,0,0,,It's you !
+Dialogue: 0,0:04:26.33,0:04:27.89,Sub,,0,0,0,,You're an inner disciple,
+Dialogue: 0,0:04:28.07,0:04:29.73,Sub,,0,0,0,,why didn't you get a Spirit Beast ?
+Dialogue: 0,0:04:30.05,0:04:32.45,Sub,,0,0,0,,Junior Sister, Teacher is waiting for you.
+Dialogue: 0,0:04:32.73,0:04:33.81,Sub,,0,0,0,,On my way.
+Dialogue: 0,0:04:36.33,0:04:39.33,Sub,,0,0,0,,The more I look at her, the prettier she is.
+Dialogue: 0,0:04:37.69,0:04:40.69,Card,,0,0,0,,{\pos(367,459)\fad(300,300)}Cheng Xian\NEarly stage Foundation Establishment
+Dialogue: 0,0:04:43.97,0:04:44.77,Sub,,0,0,0,,Junior Brother,
+Dialogue: 0,0:04:44.89,0:04:47.41,Sub,,0,0,0,,do you know Junior Sister Cheng Ling ?
+Dialogue: 0,0:04:50.21,0:04:51.61,Sub,,0,0,0,,Junior doesn't like to be touched,
+Dialogue: 0,0:04:51.61,0:04:52.69,Sub,,0,0,0,,don't worry.
+Dialogue: 0,0:04:52.73,0:04:53.53,Sub,,0,0,0,,Junior Brother,
+Dialogue: 0,0:04:54.05,0:04:54.57,Sub,,0,0,0,,what's your name ?
+Dialogue: 0,0:04:55.05,0:04:56.61,Sub,,0,0,0,,I'm a disciple of the Southern Courtyard.
+Dialogue: 0,0:04:57.01,0:04:58.81,Sub,,0,0,0,,I saw that you were looking for directions,
+Dialogue: 0,0:04:59.13,0:04:59.93,Sub,,0,0,0,,I'll take you there.
+Dialogue: 0,0:05:02.21,0:05:03.05,Sub,,0,0,0,,I'm Wang Lin.
+Dialogue: 0,0:05:04.21,0:05:05.17,Sub,,0,0,0,,My name is Cheng Xian.
+Dialogue: 0,0:05:06.53,0:05:07.49,Sub,,0,0,0,,I remember now,
+Dialogue: 0,0:05:07.49,0:05:09.13,Sub,,0,0,0,,you entered the sect 2 months ago
+Dialogue: 0,0:05:09.13,0:05:11.21,Sub,,0,0,0,,as the disciple of Master Zhou Lin.
+Dialogue: 0,0:05:11.61,0:05:12.96,Sub,,0,0,0,,You're so lucky.
+Dialogue: 0,0:05:12.97,0:05:15.01,Sub,,0,0,0,,Do you know how many people in the sect dream
+Dialogue: 0,0:05:15.01,0:05:18.21,Sub,,0,0,0,,of becoming Zhou Lin's disciple ?
+Dialogue: 0,0:05:18.81,0:05:19.61,Sub,,0,0,0,,Why ?
+Dialogue: 0,0:05:20.25,0:05:22.05,Sub,,0,0,0,,Is he that good of an alchemist ?
+Dialogue: 0,0:05:23.55,0:05:25.08,Sub,,0,0,0,,It has nothing to do with that.
+Dialogue: 0,0:05:26.33,0:05:27.77,Sub,,0,0,0,,I can tell you,
+Dialogue: 0,0:05:28.09,0:05:29.69,Sub,,0,0,0,,but you have to promise me that
+Dialogue: 0,0:05:29.69,0:05:32.49,Sub,,0,0,0,,you will introduce me to Junior Sister Cheng Ling.
+Dialogue: 0,0:05:32.57,0:05:33.70,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:05:34.97,0:05:36.77,Sub,,0,0,0,,If you won't speak, then forget it.
+Dialogue: 0,0:05:36.93,0:05:38.89,Sub,,0,0,0,,Senior Brother Wang...
+Dialogue: 0,0:05:39.17,0:05:40.81,Sub,,0,0,0,,See ? I already called you Senior.
+Dialogue: 0,0:05:40.81,0:05:42.61,Sub,,0,0,0,,Just introduce me to her !
+Dialogue: 0,0:05:43.01,0:05:45.82,Sub,,0,0,0,,I'm really in love with her.
+Dialogue: 0,0:05:46.09,0:05:46.98,Sub,,0,0,0,,Do me a favor.
+Dialogue: 0,0:05:47.53,0:05:48.41,Sub,,0,0,0,,Okay ?
+Dialogue: 0,0:05:48.49,0:05:49.45,Sub,,0,0,0,,Tell me,
+Dialogue: 0,0:05:49.81,0:05:51.97,Sub,,0,0,0,,why do people want to be Zhou Lin's disciple  ?
+Dialogue: 0,0:05:52.65,0:05:54.85,Sub,,0,0,0,,Because Zhou Lin has a good teacher.
+Dialogue: 0,0:05:55.20,0:05:57.05,Sub,,0,0,0,,Everyone in the Cloud Sky Sect knows her,
+Dialogue: 0,0:05:57.22,0:06:00.23,Sub,,0,0,0,,Elder Li of the Southern Courtyard is a genius.
+Dialogue: 0,0:06:00.42,0:06:03.89,Sub,,0,0,0,,She is one of the three rank 5 alchemists in the Cloud Sky Sect.
+Dialogue: 0,0:06:04.37,0:06:05.53,Sub,,0,0,0,,But they don't know that
+Dialogue: 0,0:06:05.58,0:06:09.25,Sub,,0,0,0,,Elder Li used to be a disciple of the Luo River Sect in the Burning Fire Country.
+Dialogue: 0,0:06:11.97,0:06:13.05,Sub,,0,0,0,,Elder Li ?
+Dialogue: 0,0:06:14.49,0:06:16.69,Sub,,0,0,0,,There's no such thing as coincidences in this world.
+Dialogue: 0,0:06:26.13,0:06:27.33,Sub,,0,0,0,,Are you Wang Lin ?
+Dialogue: 0,0:06:33.25,0:06:34.05,Sub,,0,0,0,,That's right.
+Dialogue: 0,0:06:37.75,0:06:41.34,Card,,0,0,0,,{\pos(397,504)\fad(300,300)}Li Muwan\NCloud Sky Sect Elder\NEarly stage Core Formation
+Dialogue: 0,0:06:43.18,0:06:46.18,Sub,,0,0,0,,...but he couldn't have changed his aura to this extent.
+Dialogue: 0,0:06:49.69,0:06:51.33,Sub,,0,0,0,,We've been apart for 200 years
+Dialogue: 0,0:06:52.09,0:06:53.89,Sub,,0,0,0,,and my appearance is no longer that of Ma Liang.
+Dialogue: 0,0:06:55.08,0:06:56.37,Sub,,0,0,0,,She cannot recognize me.
+Dialogue: 0,0:06:56.77,0:06:59.45,Music,,0,0,0,,{\fad(300,300)}Walking off the beaten path
+Dialogue: 0,0:06:59.45,0:07:03.57,Music,,0,0,0,,{\fad(300,300)}through heaven and earth.
+Dialogue: 0,0:07:04.01,0:07:06.53,Music,,0,0,0,,{\fad(300,300)}Before returning to dust,
+Dialogue: 0,0:07:06.53,0:07:10.61,Music,,0,0,0,,{\fad(300,300)}I will refine this mortal body.
+Dialogue: 0,0:07:11.17,0:07:15.13,Music,,0,0,0,,{\fad(300,300)}The left shore is the joyous laughter
+Dialogue: 0,0:07:15.21,0:07:18.48,Music,,0,0,0,,{\fad(300,300)}that can brighten up a thousand years of sadness.
+Dialogue: 0,0:07:18.49,0:07:20.73,Music,,0,0,0,,{\fad(300,300)}The right shore is an eternal silence
+Dialogue: 0,0:07:20.77,0:07:25.37,Music,,0,0,0,,{\fad(300,300)}lingering under the candlelight.
+Dialogue: 0,0:07:25.45,0:07:28.13,Music,,0,0,0,,{\fad(300,300)}To overturn this fate,
+Dialogue: 0,0:07:27.93,0:07:28.93,Sub,,0,0,0,,Let's go.
+Dialogue: 0,0:07:28.13,0:07:32.17,Music,,0,0,0,,{\fad(300,300)}I will walk against the heavens.
+Dialogue: 0,0:07:30.81,0:07:31.57,Sub,,0,0,0,,Where ?
+Dialogue: 0,0:07:32.92,0:07:35.05,Music,,0,0,0,,{\fad(300,300)}I will even gather the clouds
+Dialogue: 0,0:07:33.09,0:07:34.61,Sub,,0,0,0,,We have some people to kill.
+Dialogue: 0,0:07:35.05,0:07:39.13,Music,,0,0,0,,{\fad(300,300)}to illuminate the sky for you.
+Dialogue: 0,0:07:36.85,0:07:38.17,Sub,,0,0,0,,This voice...
+Dialogue: 0,0:07:39.41,0:07:41.25,Sub,,0,0,0,,Look at her...
+Dialogue: 0,0:07:41.57,0:07:44.69,Sub,,0,0,0,,In the past, she could barely complete a Heaven Separating Pill.
+Dialogue: 0,0:07:44.73,0:07:48.00,Sub,,0,0,0,,But now, she is an Elder who can make grade 5 pills.
+Dialogue: 0,0:07:40.16,0:07:44.06,Music,,0,0,0,,{\fad(300,300)}All this sadness was not meaningless.
+Dialogue: 0,0:07:44.10,0:07:47.22,Music,,0,0,0,,{\fad(300,300)}How many lives and deaths have passed in the blink of an eye ?
+Dialogue: 0,0:07:47.45,0:07:49.45,Music,,0,0,0,,{\fad(300,300)}I vow to break
+Dialogue: 0,0:07:49.48,0:07:54.15,Music,,0,0,0,,{\fad(300,300)}this chess game of fate.
+Dialogue: 0,0:07:51.00,0:07:52.14,Sub,,0,0,0,,What's wrong ?
+Dialogue: 0,0:07:55.00,0:07:56.81,Sub,,0,0,0,,Disciple's pill furnaces exploded.
+Dialogue: 0,0:07:58.31,0:07:59.31,Sub,,0,0,0,,They exploded ?
+Dialogue: 0,0:07:59.93,0:08:02.52,Sub,,0,0,0,,It must be because your spiritual energy rose too fast
+Dialogue: 0,0:08:02.65,0:08:04.74,Sub,,0,0,0,,so the Earth Fire is unstable.
+Dialogue: 0,0:08:04.90,0:08:06.43,Sub,,0,0,0,,This is a common mistake.
+Dialogue: 0,0:08:06.83,0:08:09.69,Sub,,0,0,0,,With some practice, you will get used to it.
+Dialogue: 0,0:08:11.21,0:08:12.85,Sub,,0,0,0,,Since you're a disciple of Zhou Lin,
+Dialogue: 0,0:08:13.10,0:08:14.77,Sub,,0,0,0,,I'll give you this pill furnace.
+Dialogue: 0,0:08:15.17,0:08:18.73,Sub,,0,0,0,,You can fail 100 times with it without explosions.
+Dialogue: 0,0:08:20.26,0:08:21.61,Sub,,0,0,0,,If after 100 tries,
+Dialogue: 0,0:08:21.85,0:08:24.09,Sub,,0,0,0,,you still can't control your Earth Fire
+Dialogue: 0,0:08:24.29,0:08:25.89,Sub,,0,0,0,,then it means you don't have the talent
+Dialogue: 0,0:08:26.59,0:08:27.89,Sub,,0,0,0,,and you should give up
+Dialogue: 0,0:08:27.90,0:08:29.25,Sub,,0,0,0,,to join the Outer Sect.
+Dialogue: 0,0:08:31.13,0:08:34.09,Sub,,0,0,0,,Thank you, Grandteacher. Junior will take take his leave.
+Dialogue: 0,0:08:38.71,0:08:39.91,Sub,,0,0,0,,Ma Liang...
+Dialogue: 0,0:08:43.25,0:08:45.85,Sub,,0,0,0,,How can someone have such a similar voice ?
+Dialogue: 0,0:08:46.33,0:08:47.49,Sub,,0,0,0,,Even if there was,
+Dialogue: 0,0:08:47.89,0:08:50.69,Sub,,0,0,0,,it's impossible for his facial expressions to be the same.
+Dialogue: 0,0:08:53.01,0:08:54.93,Sub,,0,0,0,,But if he really is him,
+Dialogue: 0,0:08:55.01,0:08:58.57,Sub,,0,0,0,,then why didn't his Divine Sense react at all ?
+Dialogue: 0,0:09:00.31,0:09:01.97,Sub,,0,0,0,,Am I overthinking ?
+Dialogue: 0,0:09:10.13,0:09:11.65,Sub,,0,0,0,,Junior Sister, wait a minute.
+Dialogue: 0,0:09:13.37,0:09:14.17,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:09:14.78,0:09:18.21,Sub,,0,0,0,,I heard from you a month ago that you were missing Dragon Mushrooms.
+Dialogue: 0,0:09:18.25,0:09:19.85,Sub,,0,0,0,,I searched the entire country of Chu
+Dialogue: 0,0:09:19.85,0:09:23.29,Sub,,0,0,0,,and finally found one on the Suishi Mountains.
+Dialogue: 0,0:09:24.61,0:09:26.13,Sub,,0,0,0,,Thank you Senior Brother Sun
+Dialogue: 0,0:09:26.69,0:09:28.53,Sub,,0,0,0,,but I have found a substitute.
+Dialogue: 0,0:09:28.93,0:09:31.01,Sub,,0,0,0,,I refined the pill 3 days ago.
+Dialogue: 0,0:09:31.53,0:09:32.81,Sub,,0,0,0,,It's not valuable but...
+Dialogue: 0,0:09:32.85,0:09:34.45,Sub,,0,0,0,,you should keep it for yourself.
+Dialogue: 0,0:09:36.06,0:09:36.69,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:09:37.13,0:09:39.09,Sub,,0,0,0,,You're not a direct disciple of the Ancestors.
+Dialogue: 0,0:09:39.09,0:09:41.73,Sub,,0,0,0,,The only way for you to get high level pill recipes
+Dialogue: 0,0:09:41.77,0:09:44.05,Sub,,0,0,0,,is by forming a cultivation pair with a direct disciple.
+Dialogue: 0,0:09:44.16,0:09:45.61,Sub,,0,0,0,,You and I have known each other for a long time,
+Dialogue: 0,0:09:45.61,0:09:48.29,Sub,,0,0,0,,don't you understand my feelings for you ?
+Dialogue: 0,0:09:48.29,0:09:50.72,Sub,,0,0,0,,Never mention it again.
+Dialogue: 0,0:09:56.84,0:09:59.32,Sub,,0,0,0,,The Ancestors have arranged our marriage already.
+Dialogue: 0,0:09:59.48,0:10:00.88,Sub,,0,0,0,,This matter is settled.
+Dialogue: 0,0:10:01.44,0:10:04.37,Sub,,0,0,0,,Junior Sister, you'd better think about it carefully.
+Dialogue: 0,0:10:11.48,0:10:13.52,Sub,,0,0,0,,Senior Brother, is everything alright ?
+Dialogue: 0,0:10:15.16,0:10:16.44,Sub,,0,0,0,,Why are you still here ?
+Dialogue: 0,0:10:16.48,0:10:17.12,Sub,,0,0,0,,Senior Brother,
+Dialogue: 0,0:10:17.26,0:10:18.52,Sub,,0,0,0,,I must take the initiative.
+Dialogue: 0,0:10:18.80,0:10:21.00,Sub,,0,0,0,,Let's go to the Eastern Courtyard and find Junior Sister Cheng.
+Dialogue: 0,0:10:21.68,0:10:22.48,Sub,,0,0,0,,Wait a minute,
+Dialogue: 0,0:10:22.52,0:10:23.65,Sub,,0,0,0,,I'll call us a ride
+Dialogue: 0,0:10:23.65,0:10:24.89,Sub,,0,0,0,,so you don't get tired.
+Dialogue: 0,0:10:34.84,0:10:36.08,Sub,,0,0,0,,Big Ape, Small Ape !
+Dialogue: 0,0:10:45.76,0:10:47.40,Sub,,0,0,0,,Your Spirit Apes are just like you,
+Dialogue: 0,0:10:47.96,0:10:48.85,Sub,,0,0,0,,same vibe.
+Dialogue: 0,0:10:51.88,0:10:53.17,Sub,,0,0,0,,Let's go, Senior Brother Wang.
+Dialogue: 0,0:11:08.01,0:11:09.39,Sub,,0,0,0,,In the whole Cloud Sky Sect,
+Dialogue: 0,0:11:09.40,0:11:12.41,Sub,,0,0,0,,I'm the only person who can use Spirit Apes as mounts.
+Dialogue: 0,0:11:16.00,0:11:19.32,Sub,,0,0,0,,This is water for refining pills made by my teacher.
+Dialogue: 0,0:11:19.59,0:11:22.08,Sub,,0,0,0,,I also use these two apes to brew spirit fruits into wine.
+Dialogue: 0,0:11:22.61,0:11:24.48,Sub,,0,0,0,,Brother, you're the only one
+Dialogue: 0,0:11:24.52,0:11:26.69,Sub,,0,0,0,,I've ever given any of this.
+Dialogue: 0,0:11:44.68,0:11:45.68,Sub,,0,0,0,,How do I look ?
+Dialogue: 0,0:11:46.56,0:11:47.78,Sub,,0,0,0,,Exactly the same.
+Dialogue: 0,0:12:01.09,0:12:01.97,Sub,,0,0,0,,It's her, she's here...
+Dialogue: 0,0:12:02.00,0:12:03.81,Sub,,0,0,0,,Help me set the stage
+Dialogue: 0,0:12:04.21,0:12:05.96,Sub,,0,0,0,,so that I can leave a good impression.
+Dialogue: 0,0:12:07.48,0:12:08.28,Sub,,0,0,0,,Were you looking for me ?
+Dialogue: 0,0:12:08.36,0:12:09.00,Sub,,0,0,0,,He is.
+Dialogue: 0,0:12:11.21,0:12:12.44,Sub,,0,0,0,,Hello Junior Sister Cheng,
+Dialogue: 0,0:12:12.48,0:12:13.45,Sub,,0,0,0,,I'm Cheng Xian.
+Dialogue: 0,0:12:13.96,0:12:15.20,Sub,,0,0,0,,I want to be friends with you.
+Dialogue: 0,0:12:20.28,0:12:22.40,Sub,,0,0,0,,But you're just a low-rank disciple.
+Dialogue: 0,0:12:22.44,0:12:23.69,Sub,,0,0,0,,Are you worthy
+Dialogue: 0,0:12:23.68,0:12:24.77,Sub,,0,0,0,,of being my friend ?
+Dialogue: 0,0:12:25.51,0:12:26.41,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:12:26.41,0:12:27.80,Sub,,0,0,0,,you just entered the sect.
+Dialogue: 0,0:12:27.84,0:12:29.64,Sub,,0,0,0,,If I give you guidance
+Dialogue: 0,0:12:29.76,0:12:31.96,Sub,,0,0,0,,you will progress rapidly.
+Dialogue: 0,0:12:35.25,0:12:36.28,Sub,,0,0,0,,Don't bother me.
+Dialogue: 0,0:12:36.37,0:12:38.32,Sub,,0,0,0,,You're just a low-rank disciple. Look at yourself !
+Dialogue: 0,0:12:45.29,0:12:45.77,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:12:45.77,0:12:47.05,Sub,,0,0,0,,I didn't mean anything else.
+Dialogue: 0,0:12:47.81,0:12:48.65,Sub,,0,0,0,,I just want to...
+Dialogue: 0,0:12:49.05,0:12:51.50,Sub,,0,0,0,,I just want to practice alchemy with you !
+Dialogue: 0,0:12:54.69,0:12:55.13,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:12:56.87,0:12:58.17,Sub,,0,0,0,,don't misunderstand !
+Dialogue: 0,0:12:59.23,0:13:00.05,Sub,,0,0,0,,Shut up !
+Dialogue: 0,0:13:09.19,0:13:10.43,Sub,,0,0,0,,She's just a low-rank alchemist...
+Dialogue: 0,0:13:11.46,0:13:14.09,Sub,,0,0,0,,How could her teacher have given her such a powerful artifact ?
+Dialogue: 0,0:13:15.95,0:13:18.27,Sub,,0,0,0,,Junior Sister, please listen to me !
+Dialogue: 0,0:13:19.03,0:13:20.23,Sub,,0,0,0,,How dare you...
+Dialogue: 0,0:13:20.87,0:13:22.23,Sub,,0,0,0,,Go to hell !
+Dialogue: 0,0:13:30.51,0:13:31.43,Sub,,0,0,0,,Calm down,
+Dialogue: 0,0:13:31.79,0:13:33.55,Sub,,0,0,0,,do you really want to kill him ?
+Dialogue: 0,0:13:33.83,0:13:35.38,Sub,,0,0,0,,It doesn't matter if I kill him,
+Dialogue: 0,0:13:35.82,0:13:37.23,Sub,,0,0,0,,Teacher won't blame me.
+Dialogue: 0,0:13:37.98,0:13:40.87,Sub,,0,0,0,,If this escalates, it won't benefit anyone.
+Dialogue: 0,0:13:42.77,0:13:44.67,Sub,,0,0,0,,If I get my hands on you again,
+Dialogue: 0,0:13:44.72,0:13:46.51,Sub,,0,0,0,,I won't let you go so easily.
+Dialogue: 0,0:13:50.65,0:13:53.43,Sub,,0,0,0,,Her temper is a little bit explosive... right ?
+Dialogue: 0,0:13:55.13,0:13:56.49,Sub,,0,0,0,,Take care of yourself.
+Dialogue: 0,0:13:57.66,0:13:58.91,Sub,,0,0,0,,I must thank you,
+Dialogue: 0,0:13:58.99,0:14:00.19,Sub,,0,0,0,,take this jade slip.
+Dialogue: 0,0:14:00.51,0:14:02.25,Sub,,0,0,0,,If you ever need my help with anything,
+Dialogue: 0,0:14:02.25,0:14:03.49,Sub,,0,0,0,,don't hesitate !
+Dialogue: 0,0:14:38.49,0:14:40.07,Sub,,0,0,0,,after 93 tries...
+Dialogue: 0,0:14:36.79,0:14:38.49,Sub,,0,0,0,,You finally made it
+Dialogue: 0,0:14:40.31,0:14:42.63,Sub,,0,0,0,,Luckily the pill furnace didn't explode.
+Dialogue: 0,0:14:43.27,0:14:44.10,Sub,,0,0,0,,Junior Brother !
+Dialogue: 0,0:14:44.43,0:14:45.20,Sub,,0,0,0,,Junior Brother !
+Dialogue: 0,0:14:49.67,0:14:50.57,Sub,,0,0,0,,Junior Brother,
+Dialogue: 0,0:14:50.57,0:14:52.63,Sub,,0,0,0,,here's the Foundation Pill recipe. Please take it.
+Dialogue: 0,0:14:54.74,0:14:55.25,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:14:56.34,0:14:57.31,Sub,,0,0,0,,Why are you so polite ?
+Dialogue: 0,0:14:57.55,0:14:59.49,Sub,,0,0,0,,Every time we come, you prepare spirit fruits for them.
+Dialogue: 0,0:14:59.57,0:15:00.95,Sub,,0,0,0,,Look how fat they got !
+Dialogue: 0,0:15:01.66,0:15:03.23,Sub,,0,0,0,,Come on, let's go.
+Dialogue: 0,0:15:04.23,0:15:05.75,Sub,,0,0,0,,Why are you in such a hurry today?
+Dialogue: 0,0:15:06.35,0:15:08.43,Sub,,0,0,0,,Junior Sister Cheng asked me out.
+Dialogue: 0,0:15:08.91,0:15:10.33,Sub,,0,0,0,,Recently, this Junior Sister
+Dialogue: 0,0:15:10.33,0:15:11.82,Sub,,0,0,0,,became very enthusiastic about me.
+Dialogue: 0,0:15:12.15,0:15:14.59,Sub,,0,0,0,,Maybe she suddenly found out that I'm the best.
+Dialogue: 0,0:15:14.63,0:15:15.57,Sub,,0,0,0,,Alright, I'm leaving,
+Dialogue: 0,0:15:15.57,0:15:16.65,Sub,,0,0,0,,I need to prepare.
+Dialogue: 0,0:15:16.85,0:15:17.53,Sub,,0,0,0,,Let's go !
+Dialogue: 0,0:15:24.93,0:15:25.73,Sub,,0,0,0,,Master,
+Dialogue: 0,0:15:25.85,0:15:27.81,Sub,,0,0,0,,this is a high grade pill.
+Dialogue: 0,0:15:27.91,0:15:29.59,Sub,,0,0,0,,With your current skill,
+Dialogue: 0,0:15:29.70,0:15:31.71,Sub,,0,0,0,,the success rate will be low.
+Dialogue: 0,0:15:31.91,0:15:32.71,Sub,,0,0,0,,You're noisy.
+Dialogue: 0,0:15:34.79,0:15:37.91,Sub,,0,0,0,,Look at it in a positive way,
+Dialogue: 0,0:15:38.63,0:15:39.49,Sub,,0,0,0,,you're just...
+Dialogue: 0,0:15:39.81,0:15:41.77,Sub,,0,0,0,,a step away from Foundation Establishment !
+Dialogue: 0,0:15:41.89,0:15:42.93,Sub,,0,0,0,,You just need one pill !
+Dialogue: 0,0:15:42.95,0:15:44.24,Sub,,0,0,0,,I'll congratulate you early.
+Dialogue: 0,0:15:55.10,0:15:57.07,Sub,,0,0,0,,Maybe this is the way.
+Dialogue: 0,0:16:18.53,0:16:20.35,Sub,,0,0,0,,You're catalysing the reaction !
+Dialogue: 0,0:16:20.63,0:16:23.19,Sub,,0,0,0,,Master always has great ideas !
+Dialogue: 0,0:16:37.07,0:16:39.33,Sub,,0,0,0,,Finally, I can reach Foundation Establishment.
+Dialogue: 0,0:17:10.37,0:17:12.53,Sub,,0,0,0,,Congratulations on reaching Foundation Establishment !
+Dialogue: 0,0:17:13.25,0:17:14.41,Sub,,0,0,0,,This isn't enough !
+Dialogue: 0,0:17:30.77,0:17:32.81,Card,,0,0,0,,{\pos(388,475)\fad(300,000)}Wang Lin's avatar\NPeak Late stage Foundation Establishment
+Dialogue: 0,0:17:38.53,0:17:40.01,Sub,,0,0,0,,in just a few months.
+Dialogue: 0,0:17:37.41,0:17:38.53,Sub,,0,0,0,,You already progressed this much
+Dialogue: 0,0:17:40.33,0:17:43.09,Sub,,0,0,0,,It's fast, but slower than my expectations.
+Dialogue: 0,0:17:46.34,0:17:47.45,Sub,,0,0,0,,Master, do you smell that ?
+Dialogue: 0,0:17:47.53,0:17:49.17,Sub,,0,0,0,,I smell some blood.
+Dialogue: 0,0:17:55.69,0:17:56.33,Sub,,0,0,0,,Is this...
+Dialogue: 0,0:17:56.89,0:17:57.66,Sub,,0,0,0,,Big Ape ?
+Dialogue: 0,0:17:58.45,0:17:59.81,Sub,,0,0,0,,The wound on his belly
+Dialogue: 0,0:17:59.89,0:18:01.93,Sub,,0,0,0,,was obviously made by someone's hand.
+Dialogue: 0,0:18:02.37,0:18:04.01,Sub,,0,0,0,,Someone took his Beast Core !
+Dialogue: 0,0:18:04.45,0:18:06.41,Sub,,0,0,0,,It must have come here for help...
+Dialogue: 0,0:18:06.93,0:18:08.23,Sub,,0,0,0,,It survived all the way
+Dialogue: 0,0:18:08.25,0:18:09.33,Sub,,0,0,0,,but died from exhaustion.
+Dialogue: 0,0:18:09.37,0:18:10.97,Sub,,0,0,0,,So Cheng Xian is in danger ?
+Dialogue: 0,0:18:11.04,0:18:12.05,Sub,,0,0,0,,What should we do ?
+Dialogue: 0,0:18:12.77,0:18:13.88,Sub,,0,0,0,,Should we save him ?
+Dialogue: 0,0:18:14.89,0:18:16.41,Sub,,0,0,0,,Cheng Xian took care of me.
+Dialogue: 0,0:18:16.77,0:18:17.65,Sub,,0,0,0,,We save him.
+Dialogue: 0,0:18:17.77,0:18:20.81,Sub,,0,0,0,,It's not worth taking risks for Cheng Xian.
+Dialogue: 0,0:18:20.89,0:18:22.85,Sub,,0,0,0,,And your cultivation is limited !
+Dialogue: 0,0:18:24.09,0:18:26.61,Sub,,0,0,0,,Don't forget, I'm not alone.
+Dialogue: 0,0:18:32.49,0:18:33.96,Sub,,0,0,0,,Master, what are you doing !?
+Dialogue: 0,0:18:47.01,0:18:48.17,Sub,,0,0,0,,It's him !
+Dialogue: 0,0:18:53.47,0:21:08.42,Note,,0,0,0,,{\fad(1000,1000)}Wang Lin was able to absorb so many Foundation Pills at once thanks to the Ancient God Tactic. A normal cultivator would have exploded by consuming this many pills at once.
+Dialogue: 0,0:19:01.78,0:19:05.66,Music,,0,0,0,,{\fad(300,300}I've had my share of wounds,
+Dialogue: 0,0:19:03.82,0:19:05.66,Music,,0,0,0,,{\fad(300,300}now I want to fight back.
+Dialogue: 0,0:19:05.74,0:19:09.22,Music,,0,0,0,,{\fad(300,300}Is my destiny a wall of restrictions
+Dialogue: 0,0:19:09.30,0:19:15.14,Music,,0,0,0,,{\fad(300,300}that's blocking all my hopes
+Dialogue: 0,0:19:12.18,0:19:15.14,Music,,0,0,0,,{\fad(300,300}for life ?
+Dialogue: 0,0:19:16.94,0:19:20.90,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:19:18.66,0:19:20.90,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:19:21.22,0:19:24.30,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:19:24.66,0:19:30.30,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:19:27.38,0:19:30.30,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:19:31.66,0:19:35.78,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:19:32.70,0:19:35.78,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:19:36.06,0:19:39.82,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:19:36.82,0:19:39.82,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:19:39.82,0:19:43.66,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:19:41.77,0:19:43.66,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:19:43.90,0:19:47.78,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:19:49.78,0:19:55.58,Music,,0,0,0,,{\fad(300,600}My new body opens its eyes
+Dialogue: 0,0:19:52.30,0:19:55.58,Music,,0,0,0,,{\fad(300,600}and awakens from its dream.
+Dialogue: 0,0:19:55.70,0:20:03.14,Music,,0,0,0,,{\fad(300,600}I have overcome many trials
+Dialogue: 0,0:19:57.82,0:20:03.14,Music,,0,0,0,,{\fad(300,600}to get this body back.
+Dialogue: 0,0:20:03.34,0:20:10.78,Music,,0,0,0,,{\fad(600,600}No matter how many endless dark nights go by,
+Dialogue: 0,0:20:07.38,0:20:10.78,Music,,0,0,0,,{\fad(600,600}I can still see.
+Dialogue: 0,0:20:11.18,0:20:20.14,Music,,0,0,0,,{\fad(600,600}By sticking to this thought, I will get it done
+Dialogue: 0,0:20:15.14,0:20:20.14,Music,,0,0,0,,{\fad(600,600}by my own hands.
+Dialogue: 0,0:20:35.58,0:20:41.54,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:20:38.30,0:20:41.54,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:20:41.54,0:20:49.10,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:20:42.98,0:20:49.10,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:20:49.14,0:20:58.50,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:20:55.10,0:20:58.50,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:20:58.74,0:21:06.34,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:21:01.26,0:21:06.34,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+

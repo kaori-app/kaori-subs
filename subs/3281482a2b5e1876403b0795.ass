@@ -1,0 +1,382 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Message,Lucida Sans,40,&H004037FF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:53.45,0:01:54.57,Sub,,0,0,0,,Qiu Siping said
+Dialogue: 0,0:01:55.13,0:01:57.13,Sub,,0,0,0,,that this cave belonged to an ancient cultivator.
+Dialogue: 0,0:01:57.13,0:01:59.97,Sub,,0,0,0,,Maybe one of these texts has hints about the Ji Realm.
+Dialogue: 0,0:02:07.41,0:02:08.33,Sub,,0,0,0,,Found it !
+Dialogue: 0,0:02:11.69,0:02:13.73,Sub,,0,0,0,,There is only a single way to overcome
+Dialogue: 0,0:02:13.81,0:02:14.97,Sub,,0,0,0,,the limits of the Ji Realm:
+Dialogue: 0,0:02:15.17,0:02:18.21,Sub,,0,0,0,,Abandon the cultivation the Ji Realm granted you.
+Dialogue: 0,0:02:18.45,0:02:19.81,Sub,,0,0,0,,Shatter your cultivation.
+Dialogue: 0,0:02:19.97,0:02:21.29,Sub,,0,0,0,,After shattering your cultivation,
+Dialogue: 0,0:02:21.29,0:02:23.05,Sub,,0,0,0,,the Ji Realm will dissipate.
+Dialogue: 0,0:02:23.33,0:02:26.29,Sub,,0,0,0,,This is the only way to escape the Ji Realm.
+Dialogue: 0,0:02:26.41,0:02:27.77,Sub,,0,0,0,,Cultivate from zero
+Dialogue: 0,0:02:28.01,0:02:29.53,Sub,,0,0,0,,and redo all your breakthroughs.
+Dialogue: 0,0:02:30.61,0:02:33.61,Sub,,0,0,0,,Does that mean that you need to discard your Ancient God body ?
+Dialogue: 0,0:02:35.01,0:02:36.09,Sub,,0,0,0,,Not necessarily.
+Dialogue: 0,0:02:36.81,0:02:39.65,Sub,,0,0,0,,The Divine Path... So this is the Divine Path !
+Dialogue: 0,0:02:40.17,0:02:42.73,Sub,,0,0,0,,Create an avatar to cultivate simultaneously with the main body
+Dialogue: 0,0:02:42.73,0:02:45.21,Sub,,0,0,0,,and merge the two bodies to form a Nascent Soul.
+Dialogue: 0,0:02:48.41,0:02:51.89,Sub,,0,0,0,,I can use the Divine Path to create an avatar and form my Nascent Soul.
+Dialogue: 0,0:02:51.93,0:02:54.01,Sub,,0,0,0,,How is that any different ?
+Dialogue: 0,0:02:54.41,0:02:57.17,Sub,,0,0,0,,Master, the avatar must also cultivate from scratch
+Dialogue: 0,0:02:57.45,0:02:58.85,Sub,,0,0,0,,to the Nascent Soul breakthrough
+Dialogue: 0,0:02:58.85,0:03:01.37,Sub,,0,0,0,,and merge with the original body to attempt to form a Nascent Soul.
+Dialogue: 0,0:03:01.65,0:03:03.37,Sub,,0,0,0,,I wasn't able to form an avatar before
+Dialogue: 0,0:03:03.57,0:03:05.57,Sub,,0,0,0,,because I didn't have enough pills and artifacts.
+Dialogue: 0,0:03:05.89,0:03:07.93,Sub,,0,0,0,,With the harvest from the Land of the Ancient God,
+Dialogue: 0,0:03:08.17,0:03:10.29,Sub,,0,0,0,,this looks like the perfect time and place to try.
+Dialogue: 0,0:03:10.41,0:03:12.21,Sub,,0,0,0,,It's too risky !
+Dialogue: 0,0:03:12.33,0:03:14.77,Sub,,0,0,0,,The avatar's lifespan will only be 30 years !
+Dialogue: 0,0:03:15.01,0:03:17.17,Sub,,0,0,0,,If you don't form a Nascent Soul within 30 years,
+Dialogue: 0,0:03:17.17,0:03:19.25,Sub,,0,0,0,,it will all be for nothing !
+Dialogue: 0,0:03:19.25,0:03:20.06,Sub,,0,0,0,,Besides...
+Dialogue: 0,0:03:19.57,0:03:20.57,Second,,0,0,0,,No need to discuss this any further,
+Dialogue: 0,0:03:20.57,0:03:23.09,Sub,,0,0,0,,I must form Nascent Soul in order to get revenge.
+Dialogue: 0,0:04:42.97,0:04:46.09,Sub,,0,0,0,,The country of Chu is at the north of the Burning Fire country
+Dialogue: 0,0:04:46.45,0:04:48.41,Sub,,0,0,0,,and at the east of the country of Xuanwu.
+Dialogue: 0,0:04:48.49,0:04:50.73,Sub,,0,0,0,,It also shares a border with the Sea of Devils
+Dialogue: 0,0:04:51.49,0:04:53.65,Sub,,0,0,0,,next to the Broken Rocks Mountains.
+Dialogue: 0,0:04:54.21,0:04:55.45,Sub,,0,0,0,,Its territory is vast
+Dialogue: 0,0:04:55.77,0:04:57.53,Sub,,0,0,0,,and is populated by many cultivators.
+Dialogue: 0,0:04:58.09,0:05:00.05,Sub,,0,0,0,,Even if it's just a rank 3 country,
+Dialogue: 0,0:05:00.65,0:05:04.69,Sub,,0,0,0,,it's at the pinnacle of rank 3 countries thanks to the Cloud Sky Sect,
+Dialogue: 0,0:05:03.21,0:05:06.29,Card,,0,0,0,,{\fad(300,300)\pos(1435,474)}Cloud Sky Sect\NCountry of Chu
+Dialogue: 0,0:05:05.33,0:05:07.85,Sub,,0,0,0,,a major sect specialized in alchemy.
+Dialogue: 0,0:05:08.37,0:05:13.77,Sub,,0,0,0,,It will eventually produce a Soul Formation cultivator and rise to rank 4.
+Dialogue: 0,0:05:18.09,0:05:20.29,Card,,0,0,0,,{\pos(1549,517)\fad(300,300)}Cheng Fei\NSword Qi Sect disciple\NLate stage Foundation Establishment
+Dialogue: 0,0:05:23.05,0:05:26.17,Card,,0,0,0,,{\pos(1297,456)\fad(300,300)}Cheng Ling\NEarly stage Foundation Establishment
+Dialogue: 0,0:05:23.81,0:05:25.65,Sub,,0,0,0,,We are still 1000 li away,
+Dialogue: 0,0:05:25.77,0:05:27.17,Sub,,0,0,0,,why did we land here ?
+Dialogue: 0,0:05:27.73,0:05:29.09,Sub,,0,0,0,,If I want to become a disciple
+Dialogue: 0,0:05:29.25,0:05:30.77,Sub,,0,0,0,,then why do I have to walk ?
+Dialogue: 0,0:05:31.13,0:05:32.57,Sub,,0,0,0,,Keep your voice down,
+Dialogue: 0,0:05:32.85,0:05:34.65,Sub,,0,0,0,,everyone else is walking too.
+Dialogue: 0,0:05:34.97,0:05:36.85,Sub,,0,0,0,,This is a show of respect towards the sect.
+Dialogue: 0,0:05:41.89,0:05:45.05,Sub,,0,0,0,,Big Brother, why do you want me to join the Cloud Sky Sect ?
+Dialogue: 0,0:05:45.33,0:05:46.77,Sub,,0,0,0,,I don’t want to refine pills,
+Dialogue: 0,0:05:46.85,0:05:49.01,Sub,,0,0,0,,I want to join Sword Qi Sect like you !
+Dialogue: 0,0:05:49.57,0:05:50.49,Sub,,0,0,0,,Don't say that.
+Dialogue: 0,0:05:51.29,0:05:52.09,Sub,,0,0,0,,You know that
+Dialogue: 0,0:05:52.17,0:05:54.57,Sub,,0,0,0,,the Cloud Sky Sect is the strongest in the country of Chu.
+Dialogue: 0,0:05:54.89,0:05:57.45,Sub,,0,0,0,,The Cloud Sky Sect once refined a grade 5 pill.
+Dialogue: 0,0:05:57.89,0:06:00.49,Sub,,0,0,0,,In order to buy that pill, a rank 4 country
+Dialogue: 0,0:06:00.61,0:06:03.65,Sub,,0,0,0,,specially created a formation for the Cloud Sky Sect
+Dialogue: 0,0:06:03.85,0:06:06.77,Sub,,0,0,0,,that even ordinary rank 4 countries would struggle to break.
+Dialogue: 0,0:06:06.77,0:06:08.41,Sub,,0,0,0,,What do you think now ?
+Dialogue: 0,0:06:09.45,0:06:12.33,Sub,,0,0,0,,Well, that does pique my interest a bit.
+Dialogue: 0,0:06:12.86,0:06:14.03,Sub,,0,0,0,,Very well,
+Dialogue: 0,0:06:14.05,0:06:15.65,Sub,,0,0,0,,once I join the Cloud Sky Sect,
+Dialogue: 0,0:06:15.77,0:06:16.57,Sub,,0,0,0,,I will make pills
+Dialogue: 0,0:06:16.61,0:06:17.85,Sub,,0,0,0,,to help you in your cultivation.
+Dialogue: 0,0:06:19.41,0:06:20.21,Sub,,0,0,0,,You...
+Dialogue: 0,0:06:20.97,0:06:23.45,Sub,,0,0,0,,Do you think entering Cloud Sky Sect will be easy ?
+Dialogue: 0,0:06:23.49,0:06:25.77,Sub,,0,0,0,,They only recruit every 30 years.
+Dialogue: 0,0:06:25.81,0:06:29.21,Sub,,0,0,0,,Not only do major families of Chu send their descendents here
+Dialogue: 0,0:06:29.41,0:06:31.69,Sub,,0,0,0,,but many rogue cultivators also try their chance.
+Dialogue: 0,0:06:32.17,0:06:33.61,Sub,,0,0,0,,Thousands will participate
+Dialogue: 0,0:06:33.69,0:06:35.45,Sub,,0,0,0,,but less than 10 will be accepted.
+Dialogue: 0,0:06:35.57,0:06:36.85,Sub,,0,0,0,,Don’t worry,
+Dialogue: 0,0:06:36.89,0:06:38.17,Sub,,0,0,0,,a girl as adorable as me
+Dialogue: 0,0:06:38.21,0:06:39.29,Sub,,0,0,0,,is sure to be chosen.
+Dialogue: 0,0:06:40.41,0:06:41.81,Sub,,0,0,0,,You might not know
+Dialogue: 0,0:06:41.85,0:06:43.93,Sub,,0,0,0,,but the Cloud Sky Sect's recruitment is quite peculiar.
+Dialogue: 0,0:06:44.41,0:06:46.77,Sub,,0,0,0,,Unlike other sects that value talent and spiritual roots,
+Dialogue: 0,0:06:46.97,0:06:48.45,Sub,,0,0,0,,they value fate.
+Dialogue: 0,0:06:48.61,0:06:49.85,Sub,,0,0,0,,Big Brother, look at that person !
+Dialogue: 0,0:06:50.21,0:06:52.01,Sub,,0,0,0,,Why are his clothes are so funny ?
+Dialogue: 0,0:06:55.41,0:06:57.77,Sub,,0,0,0,,Hey, are you here to join the sect as well ?
+Dialogue: 0,0:06:57.93,0:07:00.33,Sub,,0,0,0,,Why are you dressed like a beggar ?
+Dialogue: 0,0:07:04.05,0:07:06.05,Sub,,0,0,0,,Hey, are you mute ?
+Dialogue: 0,0:07:06.05,0:07:07.25,Sub,,0,0,0,,I’m talking to you.
+Dialogue: 0,0:07:07.25,0:07:08.53,Sub,,0,0,0,,It's a pointless question.
+Dialogue: 0,0:07:08.77,0:07:10.81,Sub,,0,0,0,,Why else would I be heading to the Cloud Sky Sect ?
+Dialogue: 0,0:07:08.85,0:07:10.97,Card,,0,0,0,,{\fad(300,000)\pos(1558,487)}Wang Lin's avatar\N3rd layer of Qi Condensation
+Dialogue: 0,0:07:11.37,0:07:12.13,Sub,,0,0,0,,You...
+Dialogue: 0,0:07:13.45,0:07:15.77,Sub,,0,0,0,,You’ve always been spoiled for being cute
+Dialogue: 0,0:07:15.77,0:07:17.53,Sub,,0,0,0,,but you rarely get ignored.
+Dialogue: 0,0:07:19.57,0:07:20.37,Sub,,0,0,0,,Let’s go.
+Dialogue: 0,0:07:24.57,0:07:27.01,Sub,,0,0,0,,It’s been so long since I felt the fatigue of a mortal.
+Dialogue: 0,0:07:27.69,0:07:28.45,Sub,,0,0,0,,Master,
+Dialogue: 0,0:07:28.69,0:07:31.61,Sub,,0,0,0,,why must you participate in this disciple selection ?
+Dialogue: 0,0:07:32.13,0:07:34.05,Sub,,0,0,0,,I came out of the Sea of Devils
+Dialogue: 0,0:07:34.05,0:07:35.61,Sub,,0,0,0,,specifically for this place.
+Dialogue: 0,0:07:35.81,0:07:37.37,Sub,,0,0,0,,If I can become a sect disciple,
+Dialogue: 0,0:07:37.37,0:07:38.89,Sub,,0,0,0,,I will use the Cloud Sky Sect's help
+Dialogue: 0,0:07:39.21,0:07:41.05,Sub,,0,0,0,,to form my Nascent Soul.
+Dialogue: 0,0:07:46.73,0:07:48.69,Sub,,0,0,0,,The will of the heavens is unpredictable...
+Dialogue: 0,0:07:49.13,0:07:52.73,Sub,,0,0,0,,I never thought that I'd join a sect again one day.
+Dialogue: 0,0:08:02.65,0:08:04.05,Sub,,0,0,0,,Incredible !
+Dialogue: 0,0:08:04.09,0:08:05.21,Sub,,0,0,0,,Among the candidates
+Dialogue: 0,0:08:05.21,0:08:07.45,Sub,,0,0,0,,there are 2nd and 3rd layers of Qi Condensation
+Dialogue: 0,0:08:07.57,0:08:10.57,Sub,,0,0,0,,and also people up to Core Formation.
+Dialogue: 0,0:08:31.17,0:08:34.37,Card,,0,0,0,,{\pos(1431,546)\fad(300,300)}Zhou Lin\NCloud Sky Sect 9th generation disciple\NEarly stage Core Formation
+Dialogue: 0,0:08:34.69,0:08:36.53,Sub,,0,0,0,,If you wish to join the Cloud Sky Sect,
+Dialogue: 0,0:08:37.09,0:08:38.49,Sub,,0,0,0,,your seniority will be low.
+Dialogue: 0,0:08:39.61,0:08:42.61,Sub,,0,0,0,,If you’re not willing, then leave now.
+Dialogue: 0,0:08:47.29,0:08:48.69,Sub,,0,0,0,,Since no one left,
+Dialogue: 0,0:08:49.09,0:08:50.33,Sub,,0,0,0,,then let's start.
+Dialogue: 0,0:08:50.85,0:08:54.57,Sub,,0,0,0,,The Cloud Sky Sect’s disciple selection begins now !
+Dialogue: 0,0:08:55.49,0:08:56.41,Sub,,0,0,0,,It’s starting, it’s starting !
+Dialogue: 0,0:09:06.65,0:09:09.29,Sub,,0,0,0,,Using whatever method you choose,
+Dialogue: 0,0:09:09.85,0:09:13.57,Sub,,0,0,0,,as long as you can feel what substance is inside this pillar
+Dialogue: 0,0:09:14.37,0:09:17.05,Sub,,0,0,0,,then you'll be qualified.
+Dialogue: 0,0:09:17.69,0:09:20.53,Sub,,0,0,0,,You have 6 hours.
+Dialogue: 0,0:09:30.85,0:09:31.89,Sub,,0,0,0,,I saw nothing !
+Dialogue: 0,0:09:33.45,0:09:34.29,Sub,,0,0,0,,Watch me !
+Dialogue: 0,0:09:51.65,0:09:52.81,Sub,,0,0,0,,My artifact !
+Dialogue: 0,0:09:52.97,0:09:53.85,Sub,,0,0,0,,He lost his artifact ?
+Dialogue: 0,0:09:53.85,0:09:56.93,Sub,,0,0,0,,You may use any method you can think of.
+Dialogue: 0,0:09:57.69,0:09:58.69,Sub,,0,0,0,,Don’t worry,
+Dialogue: 0,0:09:59.29,0:10:02.21,Sub,,0,0,0,,your artifacts will be returned after the selection.
+Dialogue: 0,0:10:03.41,0:10:04.21,Sub,,0,0,0,,My turn !
+Dialogue: 0,0:10:05.05,0:10:05.85,Sub,,0,0,0,,I’ll try too !
+Dialogue: 0,0:10:08.17,0:10:08.57,Sub,,0,0,0,,Me too !
+Dialogue: 0,0:10:11.21,0:10:12.25,Sub,,0,0,0,,I don't believe it !
+Dialogue: 0,0:10:18.17,0:10:20.13,Sub,,0,0,0,,Master, why aren’t you moving yet ?
+Dialogue: 0,0:10:20.89,0:10:23.85,Sub,,0,0,0,,There clearly is some kind of restriction to prevent anyone from probing.
+Dialogue: 0,0:10:26.09,0:10:27.41,Sub,,0,0,0,,What a coincidence,
+Dialogue: 0,0:10:27.69,0:10:29.85,Sub,,0,0,0,,you’re an Enlightened of Ancient God restrictions.
+Dialogue: 0,0:10:29.93,0:10:32.33,Sub,,0,0,0,,Even if this avatar doesn't have your cultivation,
+Dialogue: 0,0:10:32.53,0:10:35.97,Sub,,0,0,0,,you still have all the memories of the Ancient God.
+Dialogue: 0,0:10:37.49,0:10:39.13,Sub,,0,0,0,,Master is truly impressive.
+Dialogue: 0,0:10:39.29,0:10:41.21,Sub,,0,0,0,,Even without his cultivation or Ji Realm,
+Dialogue: 0,0:10:41.21,0:10:43.97,Sub,,0,0,0,,he still has a domineering aura around him.
+Dialogue: 0,0:10:51.57,0:10:52.69,Sub,,0,0,0,,11 Eleven pills,
+Dialogue: 0,0:10:53.89,0:10:55.13,Sub,,0,0,0,,11 jade slips
+Dialogue: 0,0:10:55.93,0:10:58.17,Sub,,0,0,0,,and 11 tokens engraved with pill furnaces.
+Dialogue: 0,0:10:59.01,0:11:00.37,Sub,,0,0,0,,Why are there different items ?
+Dialogue: 0,0:11:00.97,0:11:01.77,Sub,,0,0,0,,Wait...
+Dialogue: 0,0:11:02.53,0:11:06.41,Sub,,0,0,0,,the Cloud Sky Sect isn't selecting experts in restrictions.
+Dialogue: 0,0:11:10.89,0:11:11.81,Sub,,0,0,0,,Someone found it ?
+Dialogue: 0,0:11:11.81,0:11:12.61,Sub,,0,0,0,,Look over there !
+Dialogue: 0,0:11:13.01,0:11:14.09,Sub,,0,0,0,,How did she do it ?
+Dialogue: 0,0:11:14.17,0:11:15.25,Sub,,0,0,0,,She's no ordinary girl.
+Dialogue: 0,0:11:15.53,0:11:17.89,Sub,,0,0,0,,So you can actually take these things out ?
+Dialogue: 0,0:11:18.93,0:11:21.09,Sub,,0,0,0,,You pass.
+Dialogue: 0,0:11:22.77,0:11:25.49,Sub,,0,0,0,,So the real selection has nothing to do with the candidate.
+Dialogue: 0,0:11:25.77,0:11:27.97,Sub,,0,0,0,,It's the items inside that choose the disciples.
+Dialogue: 0,0:11:28.33,0:11:29.57,Sub,,0,0,0,,The 3 kinds of items
+Dialogue: 0,0:11:30.13,0:11:31.77,Sub,,0,0,0,,correspond to 3 different outcomes.
+Dialogue: 0,0:11:33.09,0:11:34.49,Sub,,0,0,0,,What are the outcomes ?
+Dialogue: 0,0:11:35.21,0:11:36.81,Sub,,0,0,0,,We won't know until we try.
+Dialogue: 0,0:11:42.57,0:11:43.97,Sub,,0,0,0,,I... I passed !
+Dialogue: 0,0:11:45.45,0:11:47.97,Sub,,0,0,0,,It's a pity this pill is of the fire element.
+Dialogue: 0,0:11:48.09,0:11:50.69,Sub,,0,0,0,,Otherwise, I could've been your teacher.
+Dialogue: 0,0:11:51.33,0:11:54.21,Sub,,0,0,0,,Congratulations on becoming an inner disciple of the Cloud Sky Sect.
+Dialogue: 0,0:11:54.61,0:11:55.89,Sub,,0,0,0,,Keep this pill.
+Dialogue: 0,0:11:57.13,0:11:59.37,Sub,,0,0,0,,The jade slip means you pass this trial
+Dialogue: 0,0:11:56.65,0:11:58.45,Third,,0,0,0,,You will give it to your teacher
+Dialogue: 0,0:11:59.41,0:12:01.73,Sub,,0,0,0,,and the pill makes you an inner disciple directly.
+Dialogue: 0,0:11:58.57,0:12:00.21,Third,,0,0,0,,to thank him for accepting you as disciple.
+Dialogue: 0,0:12:03.53,0:12:04.89,Sub,,0,0,0,,Then what is the token ?
+Dialogue: 0,0:12:05.25,0:12:08.05,Sub,,0,0,0,,Only 1 hour is left before the end of the test.
+Dialogue: 0,0:12:08.97,0:12:10.25,Sub,,0,0,0,,I can tell you
+Dialogue: 0,0:12:10.89,0:12:13.33,Sub,,0,0,0,,that there are 4 types of items in this pillar.
+Dialogue: 0,0:12:13.77,0:12:18.45,Sub,,0,0,0,,Jade slips, pills, tokens, and a pill furnace.
+Dialogue: 0,0:12:19.45,0:12:20.65,Sub,,0,0,0,,A pill furnace ?
+Dialogue: 0,0:12:21.25,0:12:22.69,Sub,,0,0,0,,Those who obtain jade slips
+Dialogue: 0,0:12:22.73,0:12:23.97,Sub,,0,0,0,,pass this test.
+Dialogue: 0,0:12:24.65,0:12:25.97,Sub,,0,0,0,,Those who obtain a pill
+Dialogue: 0,0:12:26.05,0:12:27.85,Sub,,0,0,0,,directly become inner sect disciples
+Dialogue: 0,0:12:28.57,0:12:29.45,Sub,,0,0,0,,Those who obtain a token
+Dialogue: 0,0:12:29.85,0:12:31.61,Sub,,0,0,0,,also become inner disciples
+Dialogue: 0,0:12:31.69,0:12:35.77,Sub,,0,0,0,,and can exchange the token for a grade 3 pill.
+Dialogue: 0,0:12:36.85,0:12:38.37,Sub,,0,0,0,,If you can obtain the pill furnace,
+Dialogue: 0,0:12:38.73,0:12:43.13,Sub,,0,0,0,,you will become a core disciple directly under the Sect Leader.
+Dialogue: 0,0:12:44.05,0:12:47.01,Sub,,0,0,0,,Master, quickly find it !
+Dialogue: 0,0:12:47.01,0:12:48.73,Sub,,0,0,0,,Everyone will admire you !
+Dialogue: 0,0:12:48.85,0:12:50.41,Sub,,0,0,0,,You'll have countless pills !
+Dialogue: 0,0:12:50.57,0:12:51.53,Sub,,0,0,0,,I won't waste time.
+Dialogue: 0,0:12:54.81,0:12:56.33,Sub,,0,0,0,,Being an inner disciple is enough.
+Dialogue: 0,0:12:56.45,0:12:57.45,Sub,,0,0,0,,Water element !?
+Dialogue: 0,0:12:59.37,0:13:01.49,Sub,,0,0,0,,Will you be my disciple ?
+Dialogue: 0,0:13:05.81,0:13:08.41,Sub,,0,0,0,,Then I’ll accept this gift.
+Dialogue: 0,0:13:10.37,0:13:11.37,Sub,,0,0,0,,I got one too !
+Dialogue: 0,0:13:11.41,0:13:12.29,Sub,,0,0,0,,I also have one !
+Dialogue: 0,0:13:12.69,0:13:13.65,Sub,,0,0,0,,You got one ?
+Dialogue: 0,0:13:13.65,0:13:14.45,Sub,,0,0,0,,Look at mine !
+Dialogue: 0,0:13:23.93,0:13:25.41,Sub,,0,0,0,,The Dragonborn Furnace !
+Dialogue: 0,0:13:29.13,0:13:30.65,Sub,,0,0,0,,A Sect Leader disciple will appear !--
+Dialogue: 0,0:13:30.77,0:13:31.97,Sub,,0,0,0,,Who is this lucky ?
+Dialogue: 0,0:13:31.97,0:13:32.57,Sub,,0,0,0,,Look up there !
+Dialogue: 0,0:13:36.65,0:13:37.57,Sub,,0,0,0,,What happened ?
+Dialogue: 0,0:13:38.09,0:13:39.29,Sub,,0,0,0,,Still, he failed.
+Dialogue: 0,0:13:40.17,0:13:42.25,Sub,,0,0,0,,Over the past 8000 years of the Cloud Sky Sect
+Dialogue: 0,0:13:42.53,0:13:45.89,Sub,,0,0,0,,only 6 Seniors ever got the pill furnace.
+Dialogue: 0,0:13:50.49,0:13:52.57,Sub,,0,0,0,,Sometimes, you need a little luck in life.
+Dialogue: 0,0:13:53.41,0:13:55.05,Sub,,0,0,0,,But you can't rely on luck alone.
+Dialogue: 0,0:13:55.41,0:13:57.73,Sub,,0,0,0,,This concludes this test of the disciple selection.
+Dialogue: 0,0:13:58.45,0:14:00.53,Sub,,0,0,0,,Those who failed will be escorted out.
+Dialogue: 0,0:14:01.13,0:14:02.33,Sub,,0,0,0,,Those who obtained items,
+Dialogue: 0,0:14:02.77,0:14:03.85,Sub,,0,0,0,,follow me up the mountain.
+Dialogue: 0,0:14:04.25,0:14:05.05,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:14:18.05,0:14:20.05,Sub,,0,0,0,,Such a domineering pill furnace...
+Dialogue: 0,0:14:27.21,0:14:29.05,Sub,,0,0,0,,The buildings are entirely made of jade.
+Dialogue: 0,0:14:29.33,0:14:32.01,Sub,,0,0,0,,This alchemy sect must be really wealthy !
+Dialogue: 0,0:14:41.33,0:14:43.01,Sub,,0,0,0,,Such abundant spiritual energy !
+Dialogue: 0,0:14:43.01,0:14:45.77,Sub,,0,0,0,,The Cloud Sky Sect really is an excellent place for cultivation.
+Dialogue: 0,0:15:06.41,0:15:08.17,Card Hard,,0,0,0,,{\pos(1408,563)\fad(300,000)}Song Qing\NCloud Sky Sect Leader\NMiddle stage Nascent Soul
+Dialogue: 0,0:15:08.53,0:15:10.89,Sub,,0,0,0,,9th generation disciple Zhou Lin, pays respects to Sect Leader.
+Dialogue: 0,0:15:12.97,0:15:16.37,Sub,,0,0,0,,Here are the 6 who passed the disciple selection.
+Dialogue: 0,0:15:16.85,0:15:18.73,Sub,,0,0,0,,3 obtained jade slips
+Dialogue: 0,0:15:18.93,0:15:20.25,Sub,,0,0,0,,2 obtained pills
+Dialogue: 0,0:15:20.45,0:15:21.81,Sub,,0,0,0,,and 1 obtained a token.
+Dialogue: 0,0:15:25.29,0:15:26.69,Sub,,0,0,0,,Those who obtained jade slips
+Dialogue: 0,0:15:27.09,0:15:30.37,Sub,,0,0,0,,will have to undergo a second test
+Dialogue: 0,0:15:30.45,0:15:33.97,Sub,,0,0,0,,to decide whether they become inner disciples.
+Dialogue: 0,0:15:34.01,0:15:34.53,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:15:34.81,0:15:36.53,Sub,,0,0,0,,Those who obtained pills
+Dialogue: 0,0:15:36.61,0:15:39.05,Sub,,0,0,0,,will take 9th generation disciples as their teacher.
+Dialogue: 0,0:15:39.65,0:15:42.29,Sub,,0,0,0,,Junior Sun, you choose your disciple first.
+Dialogue: 0,0:15:43.93,0:15:45.09,Sub,,0,0,0,,Thank you, Sect Leader.
+Dialogue: 0,0:15:51.45,0:15:52.77,Card,,0,0,0,,{\fad(300,000)\pos(1527,501)}Sun Zhenwei\N9th generation Cloud Sky Sect disciple\NLate stage Core Formation
+Dialogue: 0,0:15:57.29,0:16:00.37,Sub,,0,0,0,,Sect Leader, disciple wishes to take this person as disciple.
+Dialogue: 0,0:16:00.53,0:16:02.53,Sub,,0,0,0,,He obtained a water element pill
+Dialogue: 0,0:16:03.09,0:16:05.33,Sub,,0,0,0,,that perfectly matches my current needs for alchemy.
+Dialogue: 0,0:16:08.61,0:16:11.85,Sub,,0,0,0,,Junior Sun, are you willing to yield this person ?
+Dialogue: 0,0:16:13.21,0:16:15.29,Sub,,0,0,0,,Zhou Lin is Elder Li’s only disciple.
+Dialogue: 0,0:16:15.41,0:16:16.93,Sub,,0,0,0,,Naturally, I wish to help him.
+Dialogue: 0,0:16:18.09,0:16:18.89,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:16:20.21,0:16:21.97,Sub,,0,0,0,,Then who will you choose ?
+Dialogue: 0,0:16:25.85,0:16:27.29,Sub,,0,0,0,,Disciple pays respects to Teacher.
+Dialogue: 0,0:16:28.61,0:16:30.49,Sub,,0,0,0,,You haven’t obtained inner disciple qualifications yet.
+Dialogue: 0,0:16:30.81,0:16:32.09,Sub,,0,0,0,,You can't choose your teacher yet.
+Dialogue: 0,0:16:35.65,0:16:37.13,Sub,,0,0,0,,This girl is quite clever.
+Dialogue: 0,0:16:38.01,0:16:39.53,Sub,,0,0,0,,Although you only obtained a jade slip,
+Dialogue: 0,0:16:39.77,0:16:41.37,Sub,,0,0,0,,your courage is commendable.
+Dialogue: 0,0:16:42.09,0:16:44.57,Sub,,0,0,0,,I’ll make an exception and take you as my disciple.
+Dialogue: 0,0:16:45.13,0:16:46.49,Sub,,0,0,0,,As for the inner disciple,
+Dialogue: 0,0:16:48.69,0:16:49.65,Sub,,0,0,0,,I'll take him.
+Dialogue: 0,0:16:49.85,0:16:50.65,Sub,,0,0,0,,Sect Leader,
+Dialogue: 0,0:16:50.77,0:16:52.05,Sub,,0,0,0,,is this acceptable ?
+Dialogue: 0,0:16:52.05,0:16:54.29,Sub,,0,0,0,,This... this is against the sect's rules.
+Dialogue: 0,0:16:55.97,0:16:57.21,Sub,,0,0,0,,No problem, no problem.
+Dialogue: 0,0:16:57.53,0:16:59.61,Sub,,0,0,0,,Since Junior Sun has spoken,
+Dialogue: 0,0:17:00.37,0:17:01.81,Sub,,0,0,0,,then let it be so.
+Dialogue: 0,0:17:04.13,0:17:04.53,Sub,,0,0,0,,But...
+Dialogue: 0,0:17:04.57,0:17:05.65,Sub,,0,0,0,,You're dismissed.
+Dialogue: 0,0:17:06.37,0:17:07.17,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:17:14.61,0:17:17.29,Sub,,0,0,0,,The Cloud Sky Sect is divided into the inner and outer sect.
+Dialogue: 0,0:17:17.89,0:17:19.21,Sub,,0,0,0,,The inner sect refines pills
+Dialogue: 0,0:17:19.25,0:17:20.69,Sub,,0,0,0,,and the outer sect guards it.
+Dialogue: 0,0:17:21.25,0:17:22.93,Sub,,0,0,0,,Since you are an inner disciple,
+Dialogue: 0,0:17:23.33,0:17:25.93,Sub,,0,0,0,,you will focus on alchemy.
+Dialogue: 0,0:17:27.77,0:17:29.13,Sub,,0,0,0,,Such extravagance !
+Dialogue: 0,0:17:29.49,0:17:31.61,Sub,,0,0,0,,There are so many precious plants
+Dialogue: 0,0:17:31.73,0:17:33.53,Sub,,0,0,0,,in this disciple's garden !
+Dialogue: 0,0:17:34.33,0:17:35.13,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:17:35.85,0:17:37.37,Sub,,0,0,0,,you are my first disciple.
+Dialogue: 0,0:17:37.77,0:17:38.77,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:17:39.13,0:17:40.93,Sub,,0,0,0,,you will live in this room.
+Dialogue: 0,0:17:41.57,0:17:43.25,Sub,,0,0,0,,I will go in seclusion for several months
+Dialogue: 0,0:17:43.29,0:17:44.89,Sub,,0,0,0,,to absorb the Water Spirit Pill.
+Dialogue: 0,0:17:45.49,0:17:46.45,Sub,,0,0,0,,You will find
+Dialogue: 0,0:17:46.65,0:17:49.09,Sub,,0,0,0,,my insights on alchemy inside this jade slip
+Dialogue: 0,0:17:49.29,0:17:50.37,Sub,,0,0,0,,along with pill formulas.
+Dialogue: 0,0:17:50.65,0:17:52.01,Sub,,0,0,0,,Read them for yourself.
+Dialogue: 0,0:17:52.93,0:17:55.69,Sub,,0,0,0,,I will teach you personally when I come out.
+Dialogue: 0,0:17:57.13,0:17:58.53,Sub,,0,0,0,,You may freely use
+Dialogue: 0,0:17:58.73,0:18:00.09,Sub,,0,0,0,,the herbs in this garden.
+Dialogue: 0,0:18:00.29,0:18:02.13,Sub,,0,0,0,,But remember, don’t uproot them.
+Dialogue: 0,0:18:03.57,0:18:04.77,Sub,,0,0,0,,And this furnace
+Dialogue: 0,0:18:05.45,0:18:07.89,Sub,,0,0,0,,is my greeting gift for you.
+Dialogue: 0,0:18:09.41,0:18:10.21,Sub,,0,0,0,,Thank you, Teacher !
+Dialogue: 0,0:18:11.09,0:18:12.33,Sub,,0,0,0,,During my seclusion,
+Dialogue: 0,0:18:12.65,0:18:15.21,Sub,,0,0,0,,if you have any questions about alchemy,
+Dialogue: 0,0:18:15.65,0:18:16.93,Sub,,0,0,0,,go find your Grandteacher.
+Dialogue: 0,0:18:17.57,0:18:19.13,Sub,,0,0,0,,She is very kind
+Dialogue: 0,0:18:19.53,0:18:21.17,Sub,,0,0,0,,and will explain to you the details
+Dialogue: 0,0:18:21.37,0:18:23.89,Sub,,0,0,0,,about the inner workings of alchemy.
+Dialogue: 0,0:18:24.77,0:18:25.41,Sub,,0,0,0,,Alright,
+Dialogue: 0,0:18:25.81,0:18:27.45,Sub,,0,0,0,,I should go now.
+Dialogue: 0,0:18:27.85,0:18:28.97,Sub,,0,0,0,,Just a heads up,
+Dialogue: 0,0:18:30.65,0:18:31.77,Sub,,0,0,0,,you’re still young
+Dialogue: 0,0:18:32.41,0:18:33.65,Sub,,0,0,0,,so while I’m in seclusion,
+Dialogue: 0,0:18:33.65,0:18:35.01,Sub,,0,0,0,,take good care of yourself
+Dialogue: 0,0:18:35.73,0:18:38.09,Sub,,0,0,0,,and remember to never cut corners.
+Dialogue: 0,0:18:42.21,0:18:43.61,Sub,,0,0,0,,This small pill furnace
+Dialogue: 0,0:18:44.45,0:18:48.29,Sub,,0,0,0,,is the same quality as the Hundred Beasts Spirit Furnace I traded for in the Sea of Devils.
+Dialogue: 0,0:18:50.05,0:18:51.09,Sub,,0,0,0,,This cheap Master of yours
+Dialogue: 0,0:18:51.09,0:18:52.37,Sub,,0,0,0,,is surprisingly kind.
+Dialogue: 0,0:19:16.17,0:19:17.53,Sub,,0,0,0,,Teacher, Teacher !
+Dialogue: 0,0:19:18.17,0:19:19.29,Sub,,0,0,0,,I have a disciple !
+Dialogue: 0,0:19:32.63,0:19:36.51,Music,,0,0,0,,{\fad(300,300}I've had my share of wounds,
+Dialogue: 0,0:19:34.67,0:19:36.51,Music,,0,0,0,,{\fad(300,300}now I want to fight back.
+Dialogue: 0,0:19:36.59,0:19:40.07,Music,,0,0,0,,{\fad(300,300}Is my destiny a wall of restrictions
+Dialogue: 0,0:19:40.15,0:19:45.99,Music,,0,0,0,,{\fad(300,300}that's blocking all my hopes
+Dialogue: 0,0:19:43.03,0:19:45.99,Music,,0,0,0,,{\fad(300,300}for life ?
+Dialogue: 0,0:19:47.79,0:19:51.75,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:19:49.51,0:19:51.75,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:19:52.07,0:19:55.15,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:19:55.51,0:20:01.15,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:19:58.23,0:20:01.15,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:20:02.51,0:20:06.63,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:20:03.55,0:20:06.63,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:20:06.91,0:20:10.67,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:20:07.67,0:20:10.67,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:20:10.67,0:20:14.51,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:20:12.62,0:20:14.51,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:20:14.75,0:20:18.63,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:20:20.63,0:20:26.43,Music,,0,0,0,,{\fad(300,600}My new body opens its eyes
+Dialogue: 0,0:20:23.15,0:20:26.43,Music,,0,0,0,,{\fad(300,600}and awakens from its dream.
+Dialogue: 0,0:20:26.55,0:20:33.99,Music,,0,0,0,,{\fad(300,600}I have overcome many trials
+Dialogue: 0,0:20:28.67,0:20:33.99,Music,,0,0,0,,{\fad(300,600}to get this body back.
+Dialogue: 0,0:20:34.19,0:20:41.63,Music,,0,0,0,,{\fad(600,600}No matter how many endless dark nights go by,
+Dialogue: 0,0:20:38.23,0:20:41.63,Music,,0,0,0,,{\fad(600,600}I can still see.
+Dialogue: 0,0:20:42.03,0:20:50.99,Music,,0,0,0,,{\fad(600,600}By sticking to this thought, I will get it done
+Dialogue: 0,0:20:45.99,0:20:50.99,Music,,0,0,0,,{\fad(600,600}by my own hands.
+Dialogue: 0,0:21:06.43,0:21:12.39,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:21:09.15,0:21:12.39,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:21:12.39,0:21:19.95,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:21:13.83,0:21:19.95,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:21:19.99,0:21:29.35,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:21:25.95,0:21:29.35,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:21:29.59,0:21:37.19,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:21:32.11,0:21:37.19,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+

@@ -1,0 +1,305 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Teng,Roboto,100,&H0070D2F1,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:59.61,0:02:01.01,Sub,,0,0,0,,Bunch of losers !
+Dialogue: 0,0:02:01.89,0:02:04.17,Sub,,0,0,0,,All the disciples in the capital were killed.
+Dialogue: 0,0:02:05.53,0:02:07.57,Sub,,0,0,0,,How will I explain this to the Master ?
+Dialogue: 0,0:02:09.29,0:02:12.49,Sub,,0,0,0,,Was the Spirit Vein of the capital affected ?
+Dialogue: 0,0:02:13.49,0:02:15.33,Sub,,0,0,0,,No Sect Leader, everything is normal.
+Dialogue: 0,0:02:17.25,0:02:20.74,Card,,0,0,0,,{\pos(839,505)\fad(300,300)}Wu Cunsu\NTiandao Sect Leader\NEarly stage Nascent Soul
+Dialogue: 0,0:02:17.05,0:02:17.85,Sub,,0,0,0,,Good.
+Dialogue: 0,0:02:18.77,0:02:21.17,Sub,,0,0,0,,We won't make a fuss about this then.
+Dialogue: 0,0:02:21.89,0:02:23.93,Sub,,0,0,0,,Go tell the Master I request a meeting.
+Dialogue: 0,0:02:24.17,0:02:25.69,Sub,,0,0,0,,I have something to tell him.
+Dialogue: 0,0:02:28.81,0:02:29.61,Sub,,0,0,0,,Sect Leader,
+Dialogue: 0,0:02:30.29,0:02:32.01,Sub,,0,0,0,,since we are in the Tiandao Sect,
+Dialogue: 0,0:02:32.85,0:02:35.13,Sub,,0,0,0,,shouldn't you ask him to meet you ?
+Dialogue: 0,0:02:35.77,0:02:38.25,Sub,,0,0,0,,He's just a Teng Family branch member.
+Dialogue: 0,0:02:38.77,0:02:39.77,Sub,,0,0,0,,Shut up !
+Dialogue: 0,0:02:40.69,0:02:42.45,Sub,,0,0,0,,Don't bring this matter ever again.
+Dialogue: 0,0:02:43.09,0:02:44.65,Sub,,0,0,0,,If the Master hears about it,
+Dialogue: 0,0:02:44.97,0:02:46.69,Sub,,0,0,0,,I won't save your ass.
+Dialogue: 0,0:03:07.65,0:03:08.49,Sub,,0,0,0,,Let go of me.
+Dialogue: 0,0:03:10.09,0:03:11.13,Sub,,0,0,0,,Don't...
+Dialogue: 0,0:03:11.17,0:03:12.85,Sub,,0,0,0,,Sit down, sit down !
+Dialogue: 0,0:03:18.41,0:03:21.69,Card Hard,,0,0,0,,{\pos(447,553)\fad(300,300)}Teng Xuan\NBranch of the Teng Family\NEarly stage Core Formation
+Dialogue: 0,0:03:23.21,0:03:24.01,Sub,,0,0,0,,Good boy.
+Dialogue: 0,0:03:24.21,0:03:25.41,Sub,,0,0,0,,Master.
+Dialogue: 0,0:03:26.76,0:03:28.13,Sub,,0,0,0,,Wu Cunsu,
+Dialogue: 0,0:03:28.13,0:03:30.53,Sub,,0,0,0,,is an old dog obedient because it's old
+Dialogue: 0,0:03:30.53,0:03:33.45,Sub,,0,0,0,,or is it old because it's obedient ?
+Dialogue: 0,0:03:34.45,0:03:38.01,Sub,,0,0,0,,I don't think your Ancestors understood this concept.
+Dialogue: 0,0:03:40.77,0:03:42.17,Sub,,0,0,0,,Master,
+Dialogue: 0,0:03:42.69,0:03:46.77,Sub,,0,0,0,,the Tiandao Sect is under your command.
+Dialogue: 0,0:03:47.81,0:03:49.53,Sub,,0,0,0,,How's it going in the capital ?
+Dialogue: 0,0:03:51.69,0:03:54.53,Sub,,0,0,0,,A few disciples were hurt by a criminal.
+Dialogue: 0,0:03:54.89,0:03:55.89,Sub,,0,0,0,,It's nothing serious.
+Dialogue: 0,0:03:55.89,0:03:57.81,Sub,,0,0,0,,Do not worry about it.
+Dialogue: 0,0:04:06.44,0:04:10.21,Sub,,0,0,0,,I don't care how many of your disciples are hurt or dead.
+Dialogue: 0,0:04:10.69,0:04:13.81,Sub,,0,0,0,,But if something happens to what you're protecting...
+Dialogue: 0,0:04:14.73,0:04:15.93,Sub,,0,0,0,,The Teng Family
+Dialogue: 0,0:04:16.72,0:04:19.09,Sub,,0,0,0,,won't hesitate to replace you.
+Dialogue: 0,0:04:19.17,0:04:20.16,Sub,,0,0,0,,Absolutely.
+Dialogue: 0,0:04:20.61,0:04:24.37,Sub,,0,0,0,,I'm going to the capital to catch the criminal.
+Dialogue: 0,0:04:25.20,0:04:27.00,Sub,,0,0,0,,Tiandao Sect Leader,
+Dialogue: 0,0:04:26.42,0:04:27.72,Second,,0,0,0,,What's going on ?
+Dialogue: 0,0:04:27.93,0:04:29.37,Sub,,0,0,0,,come out now.
+Dialogue: 0,0:05:18.25,0:05:20.57,Sub,,0,0,0,,He's Early stage Nascent Soul, like me.
+Dialogue: 0,0:05:20.57,0:05:22.33,Sub,,0,0,0,,But he broke the formation in one move.
+Dialogue: 0,0:05:22.72,0:05:24.69,Sub,,0,0,0,,I'd rather not anger him.
+Dialogue: 0,0:05:25.21,0:05:26.41,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:05:26.67,0:05:28.89,Sub,,0,0,0,,how did I offend you ?
+Dialogue: 0,0:05:29.09,0:05:31.17,Sub,,0,0,0,,Why did you attack the formation ?
+Dialogue: 0,0:05:31.97,0:05:34.13,Teng,,0,0,0,,{\fad(500,500)\pos(842,410)}Teng
+Dialogue: 0,0:05:32.05,0:05:33.33,Sub,,0,0,0,,Wu Cunsu...
+Dialogue: 0,0:05:33.81,0:05:35.69,Sub,,0,0,0,,What are you talking about ?
+Dialogue: 0,0:05:37.09,0:05:39.05,Sub,,0,0,0,,Bold of you
+Dialogue: 0,0:05:39.81,0:05:42.25,Sub,,0,0,0,,to trespass on the Teng Family's territory.
+Dialogue: 0,0:05:42.53,0:05:43.49,Sub,,0,0,0,,Kill him
+Dialogue: 0,0:05:43.88,0:05:45.49,Sub,,0,0,0,,and refine his Nascent Soul.
+Dialogue: 0,0:05:45.49,0:05:48.21,Sub,,0,0,0,,The Teng Family is able to control the Tiandao Sect...
+Dialogue: 0,0:05:48.69,0:05:50.95,Sub,,0,0,0,,The country of Zhao really has changed...
+Dialogue: 0,0:05:51.61,0:05:53.25,Sub,,0,0,0,,All the Spirit Roots,
+Dialogue: 0,0:05:53.61,0:05:56.73,Sub,,0,0,0,,can't be to just feed this Core Formation Junior.
+Dialogue: 0,0:05:56.73,0:05:58.01,Sub,,0,0,0,,Something's wrong.
+Dialogue: 0,0:05:58.73,0:06:00.29,Sub,,0,0,0,,If you won't kill him,
+Dialogue: 0,0:06:01.09,0:06:02.65,Sub,,0,0,0,,someone else will.
+Dialogue: 0,0:06:03.05,0:06:05.13,Sub,,0,0,0,,And they will also deal with you.
+Dialogue: 0,0:06:05.13,0:06:07.05,Sub,,0,0,0,,Useless Sect Leader...
+Dialogue: 0,0:06:07.63,0:06:09.09,Sub,,0,0,0,,Wu Cunsu...
+Dialogue: 0,0:06:09.57,0:06:14.01,Sub,,0,0,0,,Don't forget who the country of Zhao belongs to.
+Dialogue: 0,0:06:17.05,0:06:17.89,Sub,,0,0,0,,Junior,
+Dialogue: 0,0:06:18.45,0:06:20.89,Sub,,0,0,0,,the Tiandao Sect is not a place for you to run rampant.
+Dialogue: 0,0:06:20.93,0:06:21.89,Sub,,0,0,0,,You will die for it !
+Dialogue: 0,0:06:35.85,0:06:36.49,Sub,,0,0,0,,Die !
+Dialogue: 0,0:06:46.13,0:06:48.01,Sub,,0,0,0,,He killed Wu Cunsu in one move...
+Dialogue: 0,0:06:48.41,0:06:49.33,Sub,,0,0,0,,He...
+Dialogue: 0,0:06:49.37,0:06:50.93,Sub,,0,0,0,,What kind of cultivation does he have ?
+Dialogue: 0,0:06:57.30,0:06:58.12,Sub,,0,0,0,,You,
+Dialogue: 0,0:06:59.05,0:07:00.09,Sub,,0,0,0,,tell me.
+Dialogue: 0,0:07:00.81,0:07:03.45,Sub,,0,0,0,,What's the secret plan of the Teng Family ?
+Dialogue: 0,0:07:05.25,0:07:06.13,Sub,,0,0,0,,Let go of me !
+Dialogue: 0,0:07:06.49,0:07:07.61,Sub,,0,0,0,,How dare you touch me ?
+Dialogue: 0,0:07:07.97,0:07:11.49,Sub,,0,0,0,,My Ancestor, Teng Huayuan, won't let you live !
+Dialogue: 0,0:07:13.49,0:07:15.13,Sub,,0,0,0,,He's very protective.
+Dialogue: 0,0:07:15.29,0:07:16.21,Sub,,0,0,0,,Just wait and see.
+Dialogue: 0,0:07:16.29,0:07:20.45,Sub,,0,0,0,,If you dare to hurt me, he'll tear you apart !
+Dialogue: 0,0:07:20.61,0:07:21.61,Sub,,0,0,0,,I...
+Dialogue: 0,0:07:22.21,0:07:24.73,Sub,,0,0,0,,am lucky to have met you !
+Dialogue: 0,0:07:27.38,0:07:28.41,Sub,,0,0,0,,Please spare my life !
+Dialogue: 0,0:07:28.41,0:07:30.05,Sub,,0,0,0,,I'll tell you everything !
+Dialogue: 0,0:07:32.73,0:07:33.57,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:07:33.85,0:07:35.85,Sub,,0,0,0,,this is a map of all the Spirit Veins in Zhao.
+Dialogue: 0,0:07:35.85,0:07:37.69,Sub,,0,0,0,,These veins were built by the Ancestor.
+Dialogue: 0,0:07:37.69,0:07:39.41,Sub,,0,0,0,,They are used to extract Spirit Roots of mortals
+Dialogue: 0,0:07:39.41,0:07:40.85,Sub,,0,0,0,,to feed the Teng Family.
+Dialogue: 0,0:07:41.69,0:07:43.41,Sub,,0,0,0,,This thing is actually hidden
+Dialogue: 0,0:07:43.41,0:07:45.45,Sub,,0,0,0,,underneath the country of Zhao.
+Dialogue: 0,0:07:48.09,0:07:50.65,Sub,,0,0,0,,The Spirit Vein is located at the bottom of the mountain gate.
+Dialogue: 0,0:07:50.81,0:07:53.29,Sub,,0,0,0,,The disciples of Tiandao Sect usually take care of it.
+Dialogue: 0,0:07:53.29,0:07:54.39,Sub,,0,0,0,,If Senior wants to see it...
+Dialogue: 0,0:08:36.21,0:08:38.89,Sub,,0,0,0,,It is indeed the Spirit Roots of mortals.
+Dialogue: 0,0:08:39.73,0:08:42.93,Sub,,0,0,0,,They use the mortals of a country to raise the Teng Family.
+Dialogue: 0,0:08:43.13,0:08:44.89,Sub,,0,0,0,,Teng Huayuan
+Dialogue: 0,0:08:45.45,0:08:48.01,Sub,,0,0,0,,you're down to using such cruel methods
+Dialogue: 0,0:08:48.29,0:08:50.09,Sub,,0,0,0,,for your own benefits.
+Dialogue: 0,0:08:53.17,0:08:57.45,Sub,,0,0,0,,How did you extract the Spirit Roots from the mortals ?
+Dialogue: 0,0:08:59.69,0:09:00.33,Sub,,0,0,0,,This...
+Dialogue: 0,0:09:02.01,0:09:03.13,Sub,,0,0,0,,Xu Liguo.
+Dialogue: 0,0:09:07.81,0:09:09.93,Sub,,0,0,0,,You defy my Master like that ?
+Dialogue: 0,0:09:10.25,0:09:12.49,Sub,,0,0,0,,You must have a death wish.
+Dialogue: 0,0:09:28.69,0:09:29.41,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:09:29.61,0:09:30.57,Sub,,0,0,0,,Senior, let me talk !
+Dialogue: 0,0:09:30.57,0:09:31.29,Sub,,0,0,0,,Let me talk !
+Dialogue: 0,0:09:31.64,0:09:33.49,Sub,,0,0,0,,I haven't eaten enough yet !
+Dialogue: 0,0:09:33.73,0:09:35.69,Sub,,0,0,0,,You are such an ungrateful guy.
+Dialogue: 0,0:09:54.89,0:09:56.57,Sub,,0,0,0,,Each sect that guards a Spirit Vein
+Dialogue: 0,0:09:56.57,0:09:57.69,Sub,,0,0,0,,has a formation
+Dialogue: 0,0:09:58.45,0:10:01.49,Sub,,0,0,0,,to absorb the Spirit Roots of mortals
+Dialogue: 0,0:10:01.65,0:10:05.18,Sub,,0,0,0,,and transport them through the Veins to feed the Teng Family.
+Dialogue: 0,0:10:12.17,0:10:14.21,Sub,,0,0,0,,How dare you hurt me ?
+Dialogue: 0,0:10:14.61,0:10:17.77,Sub,,0,0,0,,I will pay you back a hundredfold
+Dialogue: 0,0:10:18.23,0:10:20.09,Sub,,0,0,0,,until you wish you were dead.
+Dialogue: 0,0:10:22.41,0:10:25.53,Sub,,0,0,0,,Who's this person you're trying to call here ?
+Dialogue: 0,0:10:26.77,0:10:27.64,Sub,,0,0,0,,That's...
+Dialogue: 0,0:10:28.01,0:10:29.37,Sub,,0,0,0,,Old Man Ji Mo.
+Dialogue: 0,0:10:32.25,0:10:33.97,Sub,,0,0,0,,Let's meet him then.
+Dialogue: 0,0:10:34.93,0:10:37.29,Sub,,0,0,0,,Immortal Ji Mo is here,
+Dialogue: 0,0:10:37.69,0:10:40.97,Sub,,0,0,0,,everybody make way.
+Dialogue: 0,0:10:42.63,0:10:43.57,Sub,,0,0,0,,This flower carriage...
+Dialogue: 0,0:10:43.91,0:10:45.57,Sub,,0,0,0,,It's really Immortal Ji Mo !
+Dialogue: 0,0:10:59.25,0:11:00.45,Sub,,0,0,0,,Immortal Ji Mo,
+Dialogue: 0,0:11:00.77,0:11:03.69,Sub,,0,0,0,,you said you'd give me a treasure to increase my cultivation.
+Dialogue: 0,0:11:03.97,0:11:05.77,Sub,,0,0,0,,That was already 3 days ago.
+Dialogue: 0,0:11:06.05,0:11:07.81,Sub,,0,0,0,,You didn't forget did you ?
+Dialogue: 0,0:11:07.81,0:11:08.86,Sub,,0,0,0,,Right ?
+Dialogue: 0,0:11:07.93,0:11:09.77,Card,,0,0,0,,{\pos(1525,537)\fad(300,000)}Old man Ji Mo\NTeng  Family Guest Elder\NMiddle stage Nascent Soul
+Dialogue: 0,0:11:10.29,0:11:11.57,Sub,,0,0,0,,I wouldn't dare to.
+Dialogue: 0,0:11:11.77,0:11:15.73,Sub,,0,0,0,,In Zhao, there is nothing that I, Immortal Ji Mo, cannot do.
+Dialogue: 0,0:11:16.05,0:11:17.37,Sub,,0,0,0,,Forget about the treasure,
+Dialogue: 0,0:11:17.41,0:11:19.57,Sub,,0,0,0,,let's kill a few Foundation Establishments brats
+Dialogue: 0,0:11:19.57,0:11:20.65,Sub,,0,0,0,,so you can use their blood
+Dialogue: 0,0:11:20.65,0:11:23.09,Sub,,0,0,0,,to replenish your vitality.
+Dialogue: 0,0:11:23.49,0:11:24.93,Sub,,0,0,0,,Isn't it a great idea ?
+Dialogue: 0,0:11:28.25,0:11:29.69,Sub,,0,0,0,,Immortal Ji Mo,
+Dialogue: 0,0:11:29.73,0:11:31.97,Sub,,0,0,0,,is this something urgent ?
+Dialogue: 0,0:11:32.17,0:11:33.53,Sub,,0,0,0,,Don't you want to be with me ?
+Dialogue: 0,0:11:33.73,0:11:34.48,Sub,,0,0,0,,Get lost !
+Dialogue: 0,0:11:47.65,0:11:49.21,Sub,,0,0,0,,Please spare my life.
+Dialogue: 0,0:11:49.33,0:11:50.37,Sub,,0,0,0,,Please spare my life.
+Dialogue: 0,0:11:52.61,0:11:54.05,Sub,,0,0,0,,I must act fast,
+Dialogue: 0,0:11:54.05,0:11:55.05,Sub,,0,0,0,,I must act fast !
+Dialogue: 0,0:11:55.41,0:11:57.85,Sub,,0,0,0,,If another Teng Family Member dies because of me,
+Dialogue: 0,0:11:57.85,0:11:59.05,Sub,,0,0,0,,this will be bad !
+Dialogue: 0,0:12:25.29,0:12:26.29,Sub,,0,0,0,,Fellow cultivator !
+Dialogue: 0,0:12:26.61,0:12:29.13,Sub,,0,0,0,,Spare Teng Xuan's life, we can discuss this matter.
+Dialogue: 0,0:12:32.25,0:12:34.01,Sub,,0,0,0,,I destroyed the Spirit Vein.
+Dialogue: 0,0:12:34.05,0:12:35.41,Sub,,0,0,0,,Old man Ji Mo,
+Dialogue: 0,0:12:35.61,0:12:37.37,Sub,,0,0,0,,do you think this can be discussed ?
+Dialogue: 0,0:12:37.85,0:12:40.45,Sub,,0,0,0,,I don't know where this Early stage Nascent Soul came from.
+Dialogue: 0,0:12:40.49,0:12:41.85,Sub,,0,0,0,,In any case,
+Dialogue: 0,0:12:41.85,0:12:42.97,Sub,,0,0,0,,fighting him isn't worth it.
+Dialogue: 0,0:12:44.52,0:12:45.17,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:12:45.33,0:12:46.67,Sub,,0,0,0,,you must not be aware
+Dialogue: 0,0:12:46.97,0:12:48.89,Sub,,0,0,0,,but there are 9 branches of Spirit Veins.
+Dialogue: 0,0:12:49.45,0:12:51.01,Sub,,0,0,0,,They are all built by the Teng Family.
+Dialogue: 0,0:12:51.01,0:12:54.45,Sub,,0,0,0,,The one under the Tiandao Sect is just an auxilary.
+Dialogue: 0,0:12:54.73,0:12:56.53,Sub,,0,0,0,,If the Spirit Vein is destroyed, it can be rebuilt.
+Dialogue: 0,0:12:56.69,0:12:58.45,Sub,,0,0,0,,But the dead cannot come back to life.
+Dialogue: 0,0:12:59.13,0:12:59.97,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:12:59.97,0:13:01.25,Sub,,0,0,0,,come with me to Teng Family City
+Dialogue: 0,0:13:01.25,0:13:02.81,Sub,,0,0,0,,and apologize to the Teng Patriarch.
+Dialogue: 0,0:13:02.81,0:13:04.09,Sub,,0,0,0,,And this matter is settled.
+Dialogue: 0,0:13:06.13,0:13:07.21,Sub,,0,0,0,,It looks like
+Dialogue: 0,0:13:07.77,0:13:09.69,Sub,,0,0,0,,Old man Ji Mo has been living
+Dialogue: 0,0:13:09.69,0:13:11.33,Sub,,0,0,0,,quite a good life lately.
+Dialogue: 0,0:13:12.09,0:13:12.89,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:13:13.56,0:13:14.93,Sub,,0,0,0,,have we met before ?
+Dialogue: 0,0:13:16.37,0:13:19.09,Sub,,0,0,0,,It seems that fellow cultivator is not from the country of Zhao.
+Dialogue: 0,0:13:19.12,0:13:21.85,Sub,,0,0,0,,Zhao is under the control of the Teng Family.
+Dialogue: 0,0:13:22.09,0:13:25.93,Sub,,0,0,0,,The 9 Spirit Veins are not used by normal people.
+Dialogue: 0,0:13:26.21,0:13:29.01,Sub,,0,0,0,,They nourish 9 powerful Nascent Soul Core Members !
+Dialogue: 0,0:13:29.01,0:13:30.09,Sub,,0,0,0,,The other sects
+Dialogue: 0,0:13:30.09,0:13:31.93,Sub,,0,0,0,,have to rely on the Teng Family.
+Dialogue: 0,0:13:32.77,0:13:35.13,Sub,,0,0,0,,Not to mention us rogue cultivators.
+Dialogue: 0,0:13:36.17,0:13:37.33,Sub,,0,0,0,,9 Nascent Soul cultivators ?
+Dialogue: 0,0:13:39.33,0:13:39.89,Sub,,0,0,0,,Yes.
+Dialogue: 0,0:13:40.49,0:13:41.57,Sub,,0,0,0,,For 200 years,
+Dialogue: 0,0:13:41.57,0:13:43.05,Sub,,0,0,0,,the Teng Patriarch has been working hard
+Dialogue: 0,0:13:43.05,0:13:45.17,Sub,,0,0,0,,to build the Spirit Veins.
+Dialogue: 0,0:13:45.57,0:13:48.32,Sub,,0,0,0,,He has nourished 9 Nascent Soul cultivators
+Dialogue: 0,0:13:48.53,0:13:51.13,Sub,,0,0,0,,to push the Teng Family to the number one spot.
+Dialogue: 0,0:13:52.57,0:13:54.57,Sub,,0,0,0,,And the Teng Patriarch himself,
+Dialogue: 0,0:13:54.89,0:13:57.33,Sub,,0,0,0,,is not someone you can offend.
+Dialogue: 0,0:13:57.65,0:13:59.09,Sub,,0,0,0,,Listen to this old man.
+Dialogue: 0,0:13:59.09,0:14:02.57,Sub,,0,0,0,,Never, ever kill the Teng Family.
+Dialogue: 0,0:14:12.25,0:14:12.89,Sub,,0,0,0,,You...
+Dialogue: 0,0:14:13.13,0:14:15.33,Sub,,0,0,0,,You don't know your place !
+Dialogue: 0,0:14:15.77,0:14:18.45,Sub,,0,0,0,,You could've just apologized.
+Dialogue: 0,0:14:18.89,0:14:21.81,Sub,,0,0,0,,But now, I can only take your head as compensation !
+Dialogue: 0,0:14:51.57,0:14:53.97,Sub,,0,0,0,,You are just a lowly Early stage Nascent Soul
+Dialogue: 0,0:14:54.01,0:14:56.57,Sub,,0,0,0,,yet you dare to act arrogantly in front of me !?
+Dialogue: 0,0:15:13.29,0:15:14.05,Sub,,0,0,0,,Slash !
+Dialogue: 0,0:15:24.21,0:15:25.01,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:15:25.14,0:15:26.21,Sub,,0,0,0,,let's talk this out !
+Dialogue: 0,0:15:26.33,0:15:27.81,Sub,,0,0,0,,Let's talk this out !
+Dialogue: 0,0:15:27.81,0:15:30.73,Sub,,0,0,0,,Do you know why I want to kill the Teng Family ?
+Dialogue: 0,0:15:32.36,0:15:33.41,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:15:33.45,0:15:36.04,Sub,,0,0,0,,I don't know what grudges you have with the Teng Family.
+Dialogue: 0,0:15:36.09,0:15:38.37,Sub,,0,0,0,,I'm just a Guest Elder serving the Teng.
+Dialogue: 0,0:15:38.37,0:15:39.65,Sub,,0,0,0,,400 years ago,
+Dialogue: 0,0:15:41.05,0:15:43.77,Sub,,0,0,0,, you had a disciple called Bai Zhan, I killed him.
+Dialogue: 0,0:15:44.29,0:15:45.77,Sub,,0,0,0,,Do you remember ?
+Dialogue: 0,0:15:48.41,0:15:49.93,Sub,,0,0,0,,He deserved it.
+Dialogue: 0,0:15:50.57,0:15:51.89,Sub,,0,0,0,,But you paid and assassin
+Dialogue: 0,0:15:51.89,0:15:53.89,Sub,,0,0,0,,and caused a commotion in Teng Family City.
+Dialogue: 0,0:15:55.17,0:15:55.97,Sub,,0,0,0,,In the end,
+Dialogue: 0,0:15:56.89,0:15:59.09,Sub,,0,0,0,,so many people were killed...
+Dialogue: 0,0:16:03.81,0:16:05.17,Sub,,0,0,0,,It's you ?
+Dialogue: 0,0:16:05.41,0:16:07.17,Sub,,0,0,0,,That Qi Condensation brat !
+Dialogue: 0,0:16:17.77,0:16:19.85,Sub,,0,0,0,,I wanted to eat his Nascent Soul...
+Dialogue: 0,0:16:20.45,0:16:22.57,Sub,,0,0,0,,But looking at the way Master is,
+Dialogue: 0,0:16:22.57,0:16:24.89,Sub,,0,0,0,,I'd rather not touch it.
+Dialogue: 0,0:16:26.69,0:16:28.41,Sub,,0,0,0,,Teng Huayuan...
+Dialogue: 0,0:16:29.41,0:16:32.29,Sub,,0,0,0,,Since you like those 9 Nascent Soul so much,
+Dialogue: 0,0:16:32.99,0:16:34.33,Sub,,0,0,0,,I will kill them
+Dialogue: 0,0:16:35.29,0:16:37.09,Sub,,0,0,0,,one by one.
+Dialogue: 0,0:16:37.57,0:16:38.77,Sub,,0,0,0,,I will destroy them
+Dialogue: 0,0:16:39.13,0:16:41.21,Sub,,0,0,0,,one by one.
+Dialogue: 0,0:16:45.09,0:16:47.69,Sub,,0,0,0,,I want you to see your Teng Family
+Dialogue: 0,0:16:48.68,0:16:50.81,Sub,,0,0,0,,get wiped out !
+Dialogue: 0,0:17:01.20,0:17:05.08,Music,,0,0,0,,{\fad(300,300}I've had my share of wounds,
+Dialogue: 0,0:17:03.24,0:17:05.08,Music,,0,0,0,,{\fad(300,300}now I want to fight back.
+Dialogue: 0,0:17:05.16,0:17:08.64,Music,,0,0,0,,{\fad(300,300}Is my destiny a wall of restrictions
+Dialogue: 0,0:17:08.72,0:17:14.56,Music,,0,0,0,,{\fad(300,300}that's blocking all my hopes
+Dialogue: 0,0:17:11.60,0:17:14.56,Music,,0,0,0,,{\fad(300,300}for life ?
+Dialogue: 0,0:17:16.36,0:17:20.32,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:17:18.08,0:17:20.32,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:17:20.64,0:17:23.72,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:17:24.08,0:17:29.72,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:17:26.80,0:17:29.72,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:17:31.08,0:17:35.20,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:17:32.12,0:17:35.20,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:17:35.48,0:17:39.24,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:17:36.24,0:17:39.24,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:17:39.24,0:17:43.08,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:17:41.19,0:17:43.08,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:17:43.32,0:17:47.20,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:17:49.20,0:17:55.00,Music,,0,0,0,,{\fad(300,600}My new body opens its eyes
+Dialogue: 0,0:17:51.72,0:17:55.00,Music,,0,0,0,,{\fad(300,600}and awakens from its dream.
+Dialogue: 0,0:17:55.12,0:18:02.56,Music,,0,0,0,,{\fad(300,600}I have overcome many trials
+Dialogue: 0,0:17:57.24,0:18:02.56,Music,,0,0,0,,{\fad(300,600}to get this body back.
+Dialogue: 0,0:18:02.76,0:18:10.20,Music,,0,0,0,,{\fad(600,600}No matter how many endless dark nights go by,
+Dialogue: 0,0:18:06.80,0:18:10.20,Music,,0,0,0,,{\fad(600,600}I can still see.
+Dialogue: 0,0:18:10.60,0:18:19.56,Music,,0,0,0,,{\fad(600,600}By sticking to this thought, I will get it done
+Dialogue: 0,0:18:14.56,0:18:19.56,Music,,0,0,0,,{\fad(600,600}by my own hands.
+Dialogue: 0,0:18:35.00,0:18:40.96,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:18:37.72,0:18:40.96,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:18:40.96,0:18:48.52,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:18:42.40,0:18:48.52,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:18:48.56,0:18:57.92,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:18:54.52,0:18:57.92,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:18:58.16,0:19:05.76,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:19:00.68,0:19:05.76,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+

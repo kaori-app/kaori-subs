@@ -1,0 +1,333 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:03.13,0:02:04.25,Sub,,0,0,0,,This purple lightning
+Dialogue: 0,0:02:04.97,0:02:07.29,Sub,,0,0,0,,is the same as the one on Restriction Mountain.
+Dialogue: 0,0:02:18.09,0:02:19.73,Sub,,0,0,0,,Is the memory inheritance
+Dialogue: 0,0:02:20.05,0:02:21.17,Sub,,0,0,0,,right over there ?
+Dialogue: 0,0:02:21.77,0:02:23.77,Sub,,0,0,0,,The Ancient God's memory inheritance
+Dialogue: 0,0:02:24.01,0:02:25.81,Sub,,0,0,0,,is the most precious treasure for everyone
+Dialogue: 0,0:02:26.29,0:02:28.17,Sub,,0,0,0,,but is useless to me...
+Dialogue: 0,0:02:28.89,0:02:31.73,Sub,,0,0,0,,As an inner demon separated from Tu Si,
+Dialogue: 0,0:02:31.77,0:02:33.05,Sub,,0,0,0,,I already know
+Dialogue: 0,0:02:33.05,0:02:34.41,Sub,,0,0,0,,what he knew.
+Dialogue: 0,0:02:34.81,0:02:37.81,Sub,,0,0,0,,If it weren't for the rules of the inheritances
+Dialogue: 0,0:02:38.65,0:02:40.81,Sub,,0,0,0,,that require both inheritances to be obtained,
+Dialogue: 0,0:02:40.97,0:02:43.53,Sub,,0,0,0,,I wouldn't have gone through such trouble.
+Dialogue: 0,0:02:58.85,0:03:00.09,Sub,,0,0,0,,What is that monster ?
+Dialogue: 0,0:03:00.25,0:03:02.29,Sub,,0,0,0,,The guardian beast of the Land of the Ancient God ?
+Dialogue: 0,0:03:01.65,0:03:03.69,Second,,0,0,0,,I am here by order
+Dialogue: 0,0:03:04.41,0:03:06.01,Sub,,0,0,0,,of the Ancient God
+Dialogue: 0,0:03:06.05,0:03:08.57,Sub,,0,0,0,,to guard the memory inheritance.
+Dialogue: 0,0:03:09.09,0:03:11.09,Sub,,0,0,0,,Without the Master's order,
+Dialogue: 0,0:03:11.57,0:03:14.57,Sub,,0,0,0,,no one may enter.
+Dialogue: 0,0:03:16.45,0:03:17.41,Sub,,0,0,0,,You damn beast,
+Dialogue: 0,0:03:17.73,0:03:19.81,Sub,,0,0,0,,your master is already dead.
+Dialogue: 0,0:03:20.05,0:03:20.89,Sub,,0,0,0,,Now,
+Dialogue: 0,0:03:21.53,0:03:23.29,Sub,,0,0,0,,I'm the Ancient God.
+Dialogue: 0,0:03:23.41,0:03:25.65,Sub,,0,0,0,,A pipe dream !
+Dialogue: 0,0:03:26.45,0:03:29.05,Sub,,0,0,0,,You are just an inner demon.
+Dialogue: 0,0:03:34.93,0:03:36.33,Sub,,0,0,0,,Matters of gods
+Dialogue: 0,0:03:36.61,0:03:39.97,Sub,,0,0,0,,don't need a beast's comments.
+Dialogue: 0,0:03:40.33,0:03:42.41,Sub,,0,0,0,,Blood Sea Warriors, heed my order.
+Dialogue: 0,0:03:43.33,0:03:45.17,Sub,,0,0,0,,Kill this beast.
+Dialogue: 0,0:03:45.81,0:03:46.85,Sub,,0,0,0,,Let's fight !
+Dialogue: 0,0:03:46.85,0:03:48.57,Sub,,0,0,0,,It all depends on this final move !
+Dialogue: 0,0:03:49.17,0:03:51.57,Sub,,0,0,0,,You mere moths flying into the flame
+Dialogue: 0,0:03:51.81,0:03:54.41,Sub,,0,0,0,,are utterly foolish !
+Dialogue: 0,0:04:21.69,0:04:23.89,Sub,,0,0,0,,The Blood Sea Warriors attacked the beast
+Dialogue: 0,0:04:24.65,0:04:26.73,Sub,,0,0,0,,but Duo Mu detonated them all...
+Dialogue: 0,0:04:27.65,0:04:28.45,Sub,,0,0,0,,Could it be...?
+Dialogue: 0,0:04:37.37,0:04:39.53,Sub,,0,0,0,,God Sealing Great Formation...
+Dialogue: 0,0:04:44.45,0:04:45.41,Sub,,0,0,0,,Activate !
+Dialogue: 0,0:04:51.01,0:04:53.33,Sub,,0,0,0,,Do you still remember me,
+Dialogue: 0,0:04:53.37,0:04:54.89,Sub,,0,0,0,,Li Peng ?
+Dialogue: 0,0:04:52.29,0:04:55.17,Card,,0,0,0,,{\fad(300,000)\pos(1600,456)}Li Peng\NDead Soul Sea Guardian Beast
+Dialogue: 0,0:04:56.33,0:04:57.89,Sub,,0,0,0,,So the reason I failed
+Dialogue: 0,0:04:57.89,0:04:59.65,Sub,,0,0,0,,to capture you was because
+Dialogue: 0,0:05:00.53,0:05:01.69,Sub,,0,0,0,,you had
+Dialogue: 0,0:05:01.97,0:05:04.25,Sub,,0,0,0,,taken over the guardian beast's body.
+Dialogue: 0,0:05:04.45,0:05:05.81,Sub,,0,0,0,,You're about to die,
+Dialogue: 0,0:05:05.89,0:05:07.57,Sub,,0,0,0,,stop pretending to be calm !
+Dialogue: 0,0:05:08.65,0:05:09.89,Sub,,0,0,0,,You guys
+Dialogue: 0,0:05:10.89,0:05:12.57,Sub,,0,0,0,,waited all these years...
+Dialogue: 0,0:05:13.25,0:05:14.53,Sub,,0,0,0,,It seems that
+Dialogue: 0,0:05:15.33,0:05:17.49,Sub,,0,0,0,,you really intend to kill me this time.
+Dialogue: 0,0:05:21.05,0:05:22.33,Sub,,0,0,0,,There's one more,
+Dialogue: 0,0:05:23.05,0:05:25.41,Sub,,0,0,0,,make him explode too !
+Dialogue: 0,0:05:27.85,0:05:28.65,Sub,,0,0,0,,Oh ?
+Dialogue: 0,0:05:29.25,0:05:31.73,Sub,,0,0,0,,So you are all in the same team ?
+Dialogue: 0,0:05:32.33,0:05:34.01,Sub,,0,0,0,,Tuo Sen's reaction is strange,
+Dialogue: 0,0:05:34.45,0:05:36.13,Sub,,0,0,0,,he's neither angry nor worried.
+Dialogue: 0,0:05:36.77,0:05:38.93,Sub,,0,0,0,,It's as if none of this is a danger to him.
+Dialogue: 0,0:05:41.73,0:05:42.53,Sub,,0,0,0,,However,
+Dialogue: 0,0:05:43.73,0:05:46.21,Sub,,0,0,0,,what makes you think
+Dialogue: 0,0:05:47.33,0:05:49.85,Sub,,0,0,0,,that you can kill a god ?
+Dialogue: 0,0:05:58.37,0:05:59.65,Sub,,0,0,0,,I am evil,
+Dialogue: 0,0:06:00.25,0:06:01.29,Sub,,0,0,0,,a great evil !
+Dialogue: 0,0:06:01.97,0:06:03.77,Sub,,0,0,0,,I was born from evil thoughts,
+Dialogue: 0,0:06:03.77,0:06:06.25,Sub,,0,0,0,,I never hide my evil thoughts to pretend to be kind !
+Dialogue: 0,0:06:06.33,0:06:07.13,Sub,,0,0,0,,You will not
+Dialogue: 0,0:06:07.65,0:06:09.65,Sub,,0,0,0,,obtain the Ancient God's inheritance today
+Dialogue: 0,0:06:09.65,0:06:11.69,Sub,,0,0,0,,not because you can't kill me
+Dialogue: 0,0:06:12.49,0:06:15.25,Sub,,0,0,0,,but because you don't know anything about the memory inheritance.
+Dialogue: 0,0:06:15.29,0:06:16.53,Sub,,0,0,0,,You have no idea
+Dialogue: 0,0:06:16.53,0:06:18.81,Sub,,0,0,0,,where the true memory inheritance is !
+Dialogue: 0,0:06:21.53,0:06:24.17,Sub,,0,0,0,,As expected, I don't feel the memory inheritance down there.
+Dialogue: 0,0:06:23.49,0:06:24.61,Second,,0,0,0,,Actually,
+Dialogue: 0,0:06:26.25,0:06:28.17,Sub,,0,0,0,,even if you knew,
+Dialogue: 0,0:06:28.61,0:06:31.37,Sub,,0,0,0,,you will never get past me
+Dialogue: 0,0:06:31.49,0:06:33.81,Sub,,0,0,0,,to obtain the memory inheritance !
+Dialogue: 0,0:06:35.29,0:06:36.85,Sub,,0,0,0,,Since Tuo Sen came here,
+Dialogue: 0,0:06:37.13,0:06:39.29,Sub,,0,0,0,,it means the memory inheritance must be around here.
+Dialogue: 0,0:06:39.65,0:06:40.93,Sub,,0,0,0,,If it's not down there,
+Dialogue: 0,0:06:41.21,0:06:42.13,Sub,,0,0,0,,then where is it ?
+Dialogue: 0,0:06:44.33,0:06:45.13,Sub,,0,0,0,,No...
+Dialogue: 0,0:06:45.53,0:06:46.97,Sub,,0,0,0,,There is one more place !
+Dialogue: 0,0:06:47.57,0:06:48.53,Sub,,0,0,0,,As I thought !
+Dialogue: 0,0:06:48.73,0:06:50.85,Sub,,0,0,0,,It was clever to hide it in plain sight.
+Dialogue: 0,0:06:52.53,0:06:54.21,Sub,,0,0,0,,Let's kill Tuo Sen first,
+Dialogue: 0,0:06:54.37,0:06:56.93,Sub,,0,0,0,,then split his inheritance of power among ourselves !
+Dialogue: 0,0:06:58.13,0:06:58.73,Sub,,0,0,0,,Little guy,
+Dialogue: 0,0:06:59.13,0:07:01.01,Sub,,0,0,0,,seize the opportunity to enter the formation
+Dialogue: 0,0:07:01.01,0:07:03.05,Sub,,0,0,0,,and deal the fatal blow with your Soul Devourer powers !
+Dialogue: 0,0:07:04.33,0:07:05.61,Sub,,0,0,0,,Success or failure
+Dialogue: 0,0:07:05.85,0:07:07.61,Sub,,0,0,0,,depend on you !
+Dialogue: 0,0:07:09.53,0:07:10.69,Sub,,0,0,0,,Wait, not yet !
+Dialogue: 0,0:07:12.73,0:07:14.69,Sub,,0,0,0,,At least there is a clever one among you.
+Dialogue: 0,0:07:16.73,0:07:17.33,Sub,,0,0,0,,What the...?
+Dialogue: 0,0:07:17.57,0:07:18.49,Sub,,0,0,0,,Little guy,
+Dialogue: 0,0:07:19.09,0:07:20.33,Sub,,0,0,0,,what is the meaning of this ?
+Dialogue: 0,0:07:20.33,0:07:21.65,Sub,,0,0,0,,From the beginning,
+Dialogue: 0,0:07:21.65,0:07:23.33,Sub,,0,0,0,,I only wanted to leave this place.
+Dialogue: 0,0:07:23.41,0:07:25.41,Sub,,0,0,0,,Your quarrels have nothing to do with me.
+Dialogue: 0,0:07:24.93,0:07:26.41,Second,,0,0,0,,In that case,
+Dialogue: 0,0:07:26.41,0:07:27.93,Sub,,0,0,0,,you can die !
+Dialogue: 0,0:07:28.17,0:07:29.57,Sub,,0,0,0,,My artifact,
+Dialogue: 0,0:07:29.57,0:07:30.25,Sub,,0,0,0,,devour !
+Dialogue: 0,0:07:32.41,0:07:33.33,Sub,,0,0,0,,My artifact ?
+Dialogue: 0,0:07:33.97,0:07:35.69,Sub,,0,0,0,,Why can't I sense it !?
+Dialogue: 0,0:07:35.69,0:07:37.69,Sub,,0,0,0,,It's the Ancient God's restriction,
+Dialogue: 0,0:07:37.69,0:07:39.69,Sub,,0,0,0,,this brat was prepared all along !
+Dialogue: 0,0:07:43.09,0:07:45.49,Sub,,0,0,0,,You all were so proud of yourselves
+Dialogue: 0,0:07:46.01,0:07:49.13,Sub,,0,0,0,,but you've been tricked by a mere Core Formation brat !
+Dialogue: 0,0:07:49.81,0:07:50.81,Sub,,0,0,0,,Hilarious !
+Dialogue: 0,0:07:56.65,0:07:58.81,Sub,,0,0,0,,I've had enough of this,
+Dialogue: 0,0:07:59.69,0:08:01.93,Sub,,0,0,0,,this is the end of the show.
+Dialogue: 0,0:08:02.65,0:08:04.25,Sub,,0,0,0,,Ancient God Tactic,
+Dialogue: 0,0:08:04.97,0:08:05.85,Sub,,0,0,0,,activate !
+Dialogue: 0,0:08:19.53,0:08:20.69,Sub,,0,0,0,,How naive !
+Dialogue: 0,0:08:23.49,0:08:26.25,Sub,,0,0,0,,No one can oppose a god.
+Dialogue: 0,0:08:29.33,0:08:30.65,Sub,,0,0,0,,And now,
+Dialogue: 0,0:08:30.93,0:08:33.09,Sub,,0,0,0,,you will all die here !
+Dialogue: 0,0:08:38.69,0:08:39.77,Sub,,0,0,0,,The power of an Ancient God
+Dialogue: 0,0:08:39.81,0:08:41.77,Sub,,0,0,0,,isn't something mortals can stand against.
+Dialogue: 0,0:08:42.01,0:08:43.61,Sub,,0,0,0,,If Tuo Sen obtains the memory inheritance,
+Dialogue: 0,0:08:43.61,0:08:45.01,Sub,,0,0,0,,I will also die for sure.
+Dialogue: 0,0:08:45.69,0:08:47.61,Sub,,0,0,0,,What am I missing ?
+Dialogue: 0,0:08:48.29,0:08:49.33,Sub,,0,0,0,,Actually,
+Dialogue: 0,0:08:49.33,0:08:51.09,Sub,,0,0,0,,even if you knew,
+Dialogue: 0,0:08:51.85,0:08:54.29,Sub,,0,0,0,,you will never get past me
+Dialogue: 0,0:08:54.61,0:08:56.69,Sub,,0,0,0,,to obtain the memory inheritance !
+Dialogue: 0,0:08:57.53,0:08:59.61,Sub,,0,0,0,,What does this sentence really mean ?
+Dialogue: 0,0:09:01.89,0:09:03.09,Sub,,0,0,0,,Could it be...?
+Dialogue: 0,0:09:12.49,0:09:13.29,Sub,,0,0,0,,Again ?
+Dialogue: 0,0:09:26.41,0:09:27.85,Sub,,0,0,0,,Core Formation brat,
+Dialogue: 0,0:09:28.57,0:09:31.05,Sub,,0,0,0,,stop struggling for nothing.
+Dialogue: 0,0:09:31.77,0:09:33.97,Sub,,0,0,0,,The passage to the memory inheritance
+Dialogue: 0,0:09:34.37,0:09:36.09,Sub,,0,0,0,,can only be entered by Divine Sense.
+Dialogue: 0,0:09:36.37,0:09:37.89,Sub,,0,0,0,,Is my guess correct ?
+Dialogue: 0,0:09:45.05,0:09:46.49,Sub,,0,0,0,,Mere tricks...
+Dialogue: 0,0:10:48.41,0:10:50.25,Sub,,0,0,0,,I split my Soul into Divine Sense
+Dialogue: 0,0:10:50.41,0:10:51.61,Sub,,0,0,0,,for the memory inheritance.
+Dialogue: 0,0:10:52.49,0:10:53.37,Sub,,0,0,0,,Transfer !
+Dialogue: 0,0:10:57.49,0:10:58.81,Sub,,0,0,0,,You what ?
+Dialogue: 0,0:10:59.05,0:11:00.85,Sub,,0,0,0,,Core Formation brat,
+Dialogue: 0,0:11:01.01,0:11:03.69,Sub,,0,0,0,,how dare you compete with me !?
+Dialogue: 0,0:11:24.09,0:11:26.21,Sub,,0,0,0,,NOOOO !!!
+Dialogue: 0,0:12:51.45,0:12:53.21,Sub,,0,0,0,,He's refining an artifact
+Dialogue: 0,0:12:53.33,0:12:54.53,Sub,,0,0,0,,with planets ?
+Dialogue: 0,0:13:18.69,0:13:19.93,Sub,,0,0,0,,Such a powerful pressure !
+Dialogue: 0,0:13:27.69,0:13:28.93,Sub,,0,0,0,,He threw it away ?
+Dialogue: 0,0:13:30.53,0:13:31.65,Sub,,0,0,0,,If such an artifact
+Dialogue: 0,0:13:31.77,0:13:33.69,Sub,,0,0,0,,fell in the hands of any cultivator,
+Dialogue: 0,0:13:33.73,0:13:35.69,Sub,,0,0,0,,they would have unmatched power.
+Dialogue: 0,0:13:36.05,0:13:37.81,Sub,,0,0,0,,In the Ancient God's memories,
+Dialogue: 0,0:13:37.97,0:13:40.41,Sub,,0,0,0,,there are methods for alchemy and artifact crafting.
+Dialogue: 0,0:13:40.65,0:13:41.89,Sub,,0,0,0,,This is unvaluable...
+Dialogue: 0,0:13:43.01,0:13:44.29,Sub,,0,0,0,,But the materials
+Dialogue: 0,0:13:44.29,0:13:45.93,Sub,,0,0,0,,really are too extravagant...
+Dialogue: 0,0:13:46.57,0:13:48.13,Sub,,0,0,0,,Among Ancient Gods,
+Dialogue: 0,0:13:48.57,0:13:52.81,Sub,,0,0,0,,there are no cultivation levels like in the cultivation world.
+Dialogue: 0,0:13:53.33,0:13:54.93,Sub,,0,0,0,,Ancient Gods refine their bodies.
+Dialogue: 0,0:13:54.93,0:13:59.41,Sub,,0,0,0,,Cultivation only involves the Divine Sense and the body.
+Dialogue: 0,0:13:59.89,0:14:01.53,Sub,,0,0,0,,Every Ancient God
+Dialogue: 0,0:14:01.53,0:14:04.45,Sub,,0,0,0,,will use most of the spiritual energy they devour
+Dialogue: 0,0:14:04.65,0:14:06.65,Sub,,0,0,0,,to strengthen their body.
+Dialogue: 0,0:14:07.45,0:14:11.05,Sub,,0,0,0,,When the body reaches the limit of how much spiritual energy it can hold,
+Dialogue: 0,0:14:11.73,0:14:14.81,Sub,,0,0,0,,it will undergo a reconstruction
+Dialogue: 0,0:14:15.21,0:14:17.13,Sub,,0,0,0,,to make the body bigger.
+Dialogue: 0,0:14:18.29,0:14:19.65,Sub,,0,0,0,,This is a process
+Dialogue: 0,0:14:19.65,0:14:21.49,Sub,,0,0,0,,of qualitative change.
+Dialogue: 0,0:14:22.09,0:14:24.25,Sub,,0,0,0,,The more reconstructions there are,
+Dialogue: 0,0:14:24.89,0:14:26.89,Sub,,0,0,0,,the stronger the cultivation.
+Dialogue: 0,0:14:27.97,0:14:30.53,Sub,,0,0,0,,The memory inheritance you absorbed
+Dialogue: 0,0:14:31.09,0:14:33.61,Sub,,0,0,0,,contains the memories of my entire life.
+Dialogue: 0,0:14:34.61,0:14:37.37,Sub,,0,0,0,,I went through 8 reconstructions.
+Dialogue: 0,0:14:37.89,0:14:38.97,Sub,,0,0,0,,And you
+Dialogue: 0,0:14:39.29,0:14:41.41,Sub,,0,0,0,,by using your Divine Sense as the guide
+Dialogue: 0,0:14:41.41,0:14:43.69,Sub,,0,0,0,,and my memories as the trigger
+Dialogue: 0,0:14:43.69,0:14:45.89,Sub,,0,0,0,,have already gone through it once.
+Dialogue: 0,0:14:47.61,0:14:49.37,Sub,,0,0,0,,I have placed the location
+Dialogue: 0,0:14:49.57,0:14:52.93,Sub,,0,0,0,,of the Void Ink Stones in your memories.
+Dialogue: 0,0:14:53.69,0:14:54.85,Sub,,0,0,0,,Take them.
+Dialogue: 0,0:14:56.09,0:14:57.29,Sub,,0,0,0,,How far you can go
+Dialogue: 0,0:14:58.05,0:14:59.77,Sub,,0,0,0,,in the rest of your journey
+Dialogue: 0,0:15:00.17,0:15:02.41,Sub,,0,0,0,,will depend on yourself.
+Dialogue: 0,0:15:20.61,0:15:24.29,Sub,,0,0,0,,{\fad(600,600)\pos(1710,609)}200 years later
+Dialogue: 0,0:15:57.29,0:15:58.69,Sub,,0,0,0,,I never thought that
+Dialogue: 0,0:15:58.69,0:16:01.21,Sub,,0,0,0,,I would see myself in this body once again.
+Dialogue: 0,0:16:03.73,0:16:05.53,Sub,,0,0,0,,I have placed the location
+Dialogue: 0,0:16:06.17,0:16:09.49,Sub,,0,0,0,,of the Void Ink Stones in your memories.
+Dialogue: 0,0:16:10.45,0:16:11.57,Sub,,0,0,0,,Take them.
+Dialogue: 0,0:16:54.77,0:16:55.53,Sub,,0,0,0,,Open !
+Dialogue: 0,0:17:00.41,0:17:02.37,Sub,,0,0,0,,I want your body,
+Dialogue: 0,0:17:02.37,0:17:03.57,Sub,,0,0,0,,dead man.
+Dialogue: 0,0:17:03.89,0:17:04.93,Sub,,0,0,0,,Divine Sense,
+Dialogue: 0,0:17:05.41,0:17:06.05,Sub,,0,0,0,,return !
+Dialogue: 0,0:17:06.49,0:17:07.33,Sub,,0,0,0,,This time,
+Dialogue: 0,0:17:07.33,0:17:08.97,Sub,,0,0,0,,no one can stop me !
+Dialogue: 0,0:17:10.21,0:17:12.61,Sub,,0,0,0,,Be it his talent or Spirit Root, Ma Liang's body
+Dialogue: 0,0:17:13.21,0:17:14.85,Sub,,0,0,0,,is far superior to my previous body.
+Dialogue: 0,0:17:16.01,0:17:17.69,Sub,,0,0,0,,Congratulations on your new life.
+Dialogue: 0,0:17:35.97,0:17:37.41,Sub,,0,0,0,,Underworld Ice Flame,
+Dialogue: 0,0:17:37.41,0:17:38.21,Sub,,0,0,0,,appear !
+Dialogue: 0,0:17:59.09,0:18:00.17,Sub,,0,0,0,,Land of the Ancient God,
+Dialogue: 0,0:18:01.05,0:18:01.85,Sub,,0,0,0,,farewell.
+Dialogue: 0,0:18:19.89,0:18:22.61,Sub,,0,0,0,,Stop torturing me !
+Dialogue: 0,0:18:23.25,0:18:24.25,Sub,,0,0,0,,I'll talk !
+Dialogue: 0,0:18:24.61,0:18:25.69,Sub,,0,0,0,,I'll talk !
+Dialogue: 0,0:18:26.37,0:18:28.37,Sub,,0,0,0,,Tu Si's memory inheritance
+Dialogue: 0,0:18:28.93,0:18:31.97,Sub,,0,0,0,,will take 1000 years to reform if he doesn't absorb it.
+Dialogue: 0,0:18:39.45,0:18:41.37,Sub,,0,0,0,,1000 years...
+Dialogue: 0,0:18:41.97,0:18:43.25,Sub,,0,0,0,,I will wait !
+Dialogue: 0,0:18:43.73,0:18:45.33,Sub,,0,0,0,,Core Formation brat,
+Dialogue: 0,0:18:45.81,0:18:47.77,Sub,,0,0,0,,the day I leave this place
+Dialogue: 0,0:18:47.89,0:18:50.49,Sub,,0,0,0,,will be the day you die !
+Dialogue: 0,0:18:51.45,0:18:52.53,Sub,,0,0,0,,Even if I
+Dialogue: 0,0:18:52.53,0:18:55.53,Sub,,0,0,0,,have to seach high and low,
+Dialogue: 0,0:18:55.89,0:18:58.13,Sub,,0,0,0,,I will definitely kill you
+Dialogue: 0,0:18:58.61,0:19:00.93,Sub,,0,0,0,,and leave no trace of your existence !
+Dialogue: 0,0:19:05.77,0:21:21.63,Note,,0,0,0,,{\fad(1000,1000)}The scene of Wang Lin tranfering his soul to the memory inheritance was VERY different in the novel. The problem is that they kept the novel's dialogue but not what happens in it. I took the liberty of rewriting Wang Lin's dialogue to fit to what happens in the donghua.\N\NIn the novel, Li Peng had a clone that he sacrified to allow Wang Lin to enter the memory inheritance.\N\N“Tuo Sen, anyone but you can inherit Master’s memory inheritance. Little guy, it all depends on your luck!”\NThose last words were meant for Wang Lin. In that moment, he made a decision, a decision that would cost him a price he could barely withstand.\N\NSuddenly, the man covered in scales pointed his hand at his brow and said, “Using my clone as a sacrifice, I transfer the memory inheritance!” His clone quickly shook, and along with the spear, both turned into golden specks of light and disappeared. Wang Lin’s soul, which was spreading out quickly, shrunk, as if it were being sucked in by a strong force. In the blink of an eye, Wang Lin’s soul was sucked in by the special scale and disappeared.\N-> This is what they made Wang Lin say but it makes no sense in the donghua's context which is why I changed it.
+Dialogue: 0,0:19:14.39,0:19:18.27,Music,,0,0,0,,{\fad(300,300}I've had my share of wounds,
+Dialogue: 0,0:19:16.43,0:19:18.27,Music,,0,0,0,,{\fad(300,300}now I want to fight back.
+Dialogue: 0,0:19:18.35,0:19:21.83,Music,,0,0,0,,{\fad(300,300}Is my destiny a wall of restrictions
+Dialogue: 0,0:19:21.91,0:19:27.75,Music,,0,0,0,,{\fad(300,300}that's blocking all my hopes
+Dialogue: 0,0:19:24.79,0:19:27.75,Music,,0,0,0,,{\fad(300,300}for life ?
+Dialogue: 0,0:19:29.55,0:19:33.51,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:19:31.27,0:19:33.51,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:19:33.83,0:19:36.91,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:19:37.27,0:19:42.91,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:19:39.99,0:19:42.91,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:19:44.27,0:19:48.39,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:19:45.31,0:19:48.39,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:19:48.67,0:19:52.43,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:19:49.43,0:19:52.43,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:19:52.43,0:19:56.27,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:19:54.38,0:19:56.27,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:19:56.51,0:20:00.39,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:20:02.39,0:20:08.19,Music,,0,0,0,,{\fad(300,600}My new body opens its eyes
+Dialogue: 0,0:20:04.91,0:20:08.19,Music,,0,0,0,,{\fad(300,600}and awakens from its dream.
+Dialogue: 0,0:20:08.31,0:20:15.75,Music,,0,0,0,,{\fad(300,600}I have overcome many trials
+Dialogue: 0,0:20:10.43,0:20:15.75,Music,,0,0,0,,{\fad(300,600}to get this body back.
+Dialogue: 0,0:20:15.95,0:20:23.39,Music,,0,0,0,,{\fad(600,600}No matter how many endless dark nights go by,
+Dialogue: 0,0:20:19.99,0:20:23.39,Music,,0,0,0,,{\fad(600,600}I can still see.
+Dialogue: 0,0:20:23.79,0:20:32.75,Music,,0,0,0,,{\fad(600,600}By sticking to this thought, I will get it done
+Dialogue: 0,0:20:27.75,0:20:32.75,Music,,0,0,0,,{\fad(600,600}by my own hands.
+Dialogue: 0,0:20:48.19,0:20:54.15,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:20:50.91,0:20:54.15,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:20:54.15,0:21:01.71,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:20:55.59,0:21:01.71,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:21:01.75,0:21:11.11,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:21:07.71,0:21:11.11,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:21:11.35,0:21:18.95,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:21:13.87,0:21:18.95,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+Dialogue: 0,0:15:21.53,0:15:27.25,Music,,0,0,0,,{\fad(300,600}My new body opens its eyes
+Dialogue: 0,0:15:24.17,0:15:27.25,Music,,0,0,0,,{\fad(300,600}and awakens from its dream
+Dialogue: 0,0:15:27.73,0:15:34.81,Music,,0,0,0,,{\fad(300,600}as if it's proclaiming the descent
+Dialogue: 0,0:15:29.17,0:15:34.81,Music,,0,0,0,,{\fad(300,600}of a new god.
+Dialogue: 0,0:15:35.05,0:15:42.53,Music,,0,0,0,,{\fad(600,600}The number of stars on my forehead
+Dialogue: 0,0:15:39.29,0:15:42.53,Music,,0,0,0,,{\fad(600,600}now represent how strong I am.
+Dialogue: 0,0:15:42.81,0:15:52.21,Music,,0,0,0,,{\fad(600,600}I will stand above the clouds to protect
+Dialogue: 0,0:15:46.89,0:15:52.21,Music,,0,0,0,,{\fad(600,600}those dear to my heart.
+Dialogue: 0,0:15:59.89,0:16:03.65,Music,,0,0,0,,{\fad(300,300}My flesh and blood witnessed the past,
+Dialogue: 0,0:16:01.77,0:16:03.65,Music,,0,0,0,,{\fad(300,300}my adversity pushed me to brave the waves.
+Dialogue: 0,0:16:03.93,0:16:07.17,Music,,0,0,0,,{\fad(300,300}How do you navigate through the years passing by ?
+Dialogue: 0,0:16:07.37,0:16:13.13,Music,,0,0,0,,{\fad(300,300}Nirvana and rebirth are no longer
+Dialogue: 0,0:16:10.29,0:16:13.13,Music,,0,0,0,,{\fad(300,300}out of reach.
+Dialogue: 0,0:16:14.61,0:16:18.53,Music,,0,0,0,,{\fad(300,300}Immortals
+Dialogue: 0,0:16:15.81,0:16:18.53,Music,,0,0,0,,{\fad(300,300}are obsessed with delusions of grandeur.
+Dialogue: 0,0:16:19.01,0:16:22.61,Music,,0,0,0,,{\fad(300,300}Renegades
+Dialogue: 0,0:16:19.77,0:16:22.61,Music,,0,0,0,,{\fad(300,300}seek to crush the impermanence of the heavens.
+Dialogue: 0,0:16:22.81,0:16:26.49,Music,,0,0,0,,{\fad(300,300}Don't tell me that I overestimate myself
+Dialogue: 0,0:16:24.89,0:16:26.49,Music,,0,0,0,,{\fad(300,300}and that the path to revenge leads to hell
+Dialogue: 0,0:16:26.81,0:16:30.53,Music,,0,0,0,,{\fad(600,600}because I don't see the harm in that.
+Dialogue: 0,0:16:32.09,0:16:37.85,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:16:34.85,0:16:37.85,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:16:38.17,0:16:45.41,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:16:39.49,0:16:45.41,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:16:45.69,0:16:54.89,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:16:51.61,0:16:54.89,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:16:55.09,0:17:02.65,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:16:57.85,0:17:02.65,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+Dialogue: 0,0:17:18.17,0:17:23.97,Music,,0,0,0,,{\fad(300,600}Returning to my body opened my eyes,
+Dialogue: 0,0:17:20.97,0:17:23.97,Music,,0,0,0,,{\fad(300,600}I need to continue my Immortal journey.
+Dialogue: 0,0:17:24.21,0:17:31.45,Music,,0,0,0,,{\fad(300,600}With a flick of a finger,
+Dialogue: 0,0:17:25.61,0:17:31.45,Music,,0,0,0,,{\fad(300,600}only my indomitable heart remains.
+Dialogue: 0,0:17:31.89,0:17:40.97,Music,,0,0,0,,{\fad(300,600}Life and death trials temper me, I am not afraid of losing my soul.
+Dialogue: 0,0:17:37.61,0:17:40.97,Music,,0,0,0,,{\fad(300,600}Even if there are countless tribulations and hardships.
+Dialogue: 0,0:17:41.17,0:17:48.73,Music,,0,0,0,,{\fad(600,600}Overcome this fate, smash through the obstacles,
+Dialogue: 0,0:17:43.85,0:17:48.73,Music,,0,0,0,,{\fad(600,600}like the descent of a god.
+

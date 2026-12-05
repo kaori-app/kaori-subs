@@ -1,0 +1,242 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Underworld Yin,Lucida Sans,80,&H009769FF,&H0000FFFF,&H00322CEB,&H00000000,-1,0,0,0,100,95,0,0,1,2,1.0,2,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:48.73,0:01:52.05,Sub,,0,0,0,,{\fad(800,500)\pos(960,492)}3 years later
+Dialogue: 0,0:01:53.77,0:01:54.65,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:01:54.97,0:01:56.37,Sub,,0,0,0,,I’m leaving seclusion.
+Dialogue: 0,0:01:57.25,0:01:58.61,Sub,,0,0,0,,You don't have to worry,
+Dialogue: 0,0:01:59.05,0:02:00.80,Sub,,0,0,0,,I have memorized the Underworld Ascension Method
+Dialogue: 0,0:02:00.85,0:02:03.64,Sub,,0,0,0,,and the technique to locate extreme Yin energy gathering spots.
+Dialogue: 0,0:02:03.81,0:02:06.00,Sub,,0,0,0,,I will find a suitable place to cultivate.
+Dialogue: 0,0:02:07.69,0:02:09.41,Sub,,0,0,0,,I’m sorry for dragging you into this.
+Dialogue: 0,0:02:09.53,0:02:10.64,Sub,,0,0,0,,When you helped me,
+Dialogue: 0,0:02:10.65,0:02:12.36,Sub,,0,0,0,,you used too much of your Origin Soul's energy.
+Dialogue: 0,0:02:13.17,0:02:15.49,Sub,,0,0,0,,If you hadn't, you wouldn't be in this state.
+Dialogue: 0,0:02:15.73,0:02:17.21,Sub,,0,0,0,,I will form my Golden Core.
+Dialogue: 0,0:02:17.29,0:02:17.84,Sub,,0,0,0,,Wait for me.
+Dialogue: 0,0:02:22.01,0:02:23.17,Sub,,0,0,0,,You will wake up,
+Dialogue: 0,0:02:23.25,0:02:24.01,Sub,,0,0,0,,right ?
+Dialogue: 0,0:02:32.85,0:02:35.80,Sub,,0,0,0,,It's been 100 years...
+Dialogue: 0,0:02:36.21,0:02:38.68,Sub,,0,0,0,,Master...
+Dialogue: 0,0:02:38.69,0:02:42.20,Sub,,0,0,0,,you abandoned your corpse last time.
+Dialogue: 0,0:02:43.01,0:02:44.40,Sub,,0,0,0,,But this time,
+Dialogue: 0,0:02:45.09,0:02:47.48,Sub,,0,0,0,,you won’t escape !
+Dialogue: 0,0:02:45.89,0:02:47.65,Card,,0,0,0,,{\pos(1571,488)\fad(300,000)}Zi Daren\NWu Yu's Corpse Puppet\NMiddle stage Nascent Soul
+Dialogue: 0,0:02:50.89,0:02:53.05,Sub,,0,0,0,,The Yin energy is dense here.
+Dialogue: 0,0:02:57.21,0:02:59.53,Card,,0,0,0,,{\pos(1534,429)\fad(300,300)}Village ruins
+Dialogue: 0,0:03:08.73,0:03:10.40,Sub,,0,0,0,,Steamed buns for sale !
+Dialogue: 0,0:03:18.89,0:03:20.09,Sub,,0,0,0,,Scram !
+Dialogue: 0,0:03:49.41,0:03:51.01,Sub,,0,0,0,,It was destroyed in a single night
+Dialogue: 0,0:03:51.05,0:03:54.95,Sub,,0,0,0,,and an extreme Yin energy gathering spot was created by these countless deaths...
+Dialogue: 0,0:03:52.65,0:03:56.13,Underworld Yin,,0,0,0,,{\fad(1000,1000)\pos(981,241)}Grade 1\NUnderworld Yin
+Dialogue: 0,0:04:19.97,0:04:21.89,Sub,,0,0,0,,The maze formation is complete.
+Dialogue: 0,0:04:36.29,0:04:39.52,Sub,,0,0,0,,The Underworld Ascension Method has 9 layers.
+Dialogue: 0,0:04:40.25,0:04:41.64,Sub,,0,0,0,,Every 3 layers requires you
+Dialogue: 0,0:04:41.65,0:04:46.12,Sub,,0,0,0,,to open the meridians for the Dantian, Qi Sea, and the ancestral meridian.
+Dialogue: 0,0:04:46.57,0:04:48.65,Sub,,0,0,0,,This is called meridian awakening.
+Dialogue: 0,0:04:48.89,0:04:50.44,Sub,,0,0,0,,The success rate of meridian awakening
+Dialogue: 0,0:04:50.53,0:04:53.56,Sub,,0,0,0,,is heavily influenced by the quality of the Yin energy.
+Dialogue: 0,0:04:54.97,0:04:56.48,Sub,,0,0,0,,When a meridian awakening succeeds,
+Dialogue: 0,0:04:56.49,0:04:58.37,Sub,,0,0,0,,a Cold Core will be condensed.
+Dialogue: 0,0:04:58.53,0:04:59.81,Sub,,0,0,0,,With that Cold Core,
+Dialogue: 0,0:04:59.81,0:05:02.84,Sub,,0,0,0,,your spiritual energy will become cold spiritual energy.
+Dialogue: 0,0:05:03.37,0:05:06.28,Sub,,0,0,0,,Finally, by merging the 3 Cold Cores,
+Dialogue: 0,0:05:06.29,0:05:09.56,Sub,,0,0,0,,you will have a chance to reach Core Formation directly.
+Dialogue: 0,0:05:25.09,0:05:27.53,Card,,0,0,0,,{\pos(1432,467)\fad(300,300)}Adai\NLate stage Foundation Establishment
+Dialogue: 0,0:05:33.25,0:05:34.89,Sub,,0,0,0,,Who dares to trespass ?
+Dialogue: 0,0:05:55.05,0:05:56.69,Sub,,0,0,0,,Still not leaving ?
+Dialogue: 0,0:06:13.25,0:06:14.57,Sub,,0,0,0,,You're courting death !
+Dialogue: 0,0:06:27.45,0:06:27.96,Sub,,0,0,0,,Shit !
+Dialogue: 0,0:06:29.85,0:06:31.37,Sub,,0,0,0,,I can’t retrieve it...
+Dialogue: 0,0:06:51.37,0:06:53.01,Sub,,0,0,0,,What kind of technique is this ?
+Dialogue: 0,0:06:53.89,0:06:56.05,Sub,,0,0,0,,Its healing effect is extraordinary...
+Dialogue: 0,0:06:59.53,0:07:00.97,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:07:01.29,0:07:02.56,Sub,,0,0,0,,If you leave now
+Dialogue: 0,0:07:02.89,0:07:04.45,Sub,,0,0,0,,and stop interrupting my cultivation,
+Dialogue: 0,0:07:04.45,0:07:06.12,Sub,,0,0,0,,I’ll let this matter slide.
+Dialogue: 0,0:07:08.97,0:07:10.64,Sub,,0,0,0,,Now stay out of my way.
+Dialogue: 0,0:07:10.97,0:07:11.88,Sub,,0,0,0,,And if you don't,
+Dialogue: 0,0:07:12.01,0:07:13.08,Sub,,0,0,0,,I will destroy you.
+Dialogue: 0,0:07:28.33,0:07:29.76,Sub,,0,0,0,,You mean this formation ?
+Dialogue: 0,0:07:49.29,0:07:51.20,Sub,,0,0,0,,The talismans on this guy's body are weird.
+Dialogue: 0,0:07:51.61,0:07:53.68,Sub,,0,0,0,,I must avoid conflict...
+Dialogue: 0,0:07:55.17,0:07:56.53,Sub,,0,0,0,,You’re courting death !
+Dialogue: 0,0:08:06.41,0:08:08.73,Card,,0,0,0,,{\pos(1504,425)\fad(300,300)}Thousand Illusions Bead
+Dialogue: 0,0:08:08.21,0:08:09.49,Sub,,0,0,0,,This is an artifact !
+Dialogue: 0,0:08:12.73,0:08:13.80,Sub,,0,0,0,,Core Formation ?
+Dialogue: 0,0:08:14.85,0:08:15.77,Sub,,0,0,0,,This is…
+Dialogue: 0,0:08:16.17,0:08:17.77,Sub,,0,0,0,,an illusion artifact.
+Dialogue: 0,0:08:32.33,0:08:33.24,Sub,,0,0,0,,Nascent Soul !
+Dialogue: 0,0:08:37.09,0:08:39.09,Sub,,0,0,0,,These illusions are very realistic.
+Dialogue: 0,0:08:39.29,0:08:41.74,Sub,,0,0,0,,The more spiritual energy flows into the bead,
+Dialogue: 0,0:08:41.97,0:08:43.97,Sub,,0,0,0,,the higher the illusory cultivation level becomes.
+Dialogue: 0,0:08:44.01,0:08:45.81,Sub,,0,0,0,,It's difficult to see through it
+Dialogue: 0,0:08:45.93,0:08:47.08,Sub,,0,0,0,,so it's perfect
+Dialogue: 0,0:08:47.53,0:08:48.93,Sub,,0,0,0,,for intimidation.
+Dialogue: 0,0:08:50.89,0:08:52.32,Sub,,0,0,0,,This guy is weird
+Dialogue: 0,0:08:52.89,0:08:54.69,Sub,,0,0,0,,for trading such an artifact
+Dialogue: 0,0:08:54.81,0:08:56.68,Sub,,0,0,0,,against a minor maze formation.
+Dialogue: 0,0:08:57.01,0:08:59.25,Sub,,0,0,0,,I should find a better cultivation spot.
+Dialogue: 0,0:09:06.89,0:09:08.81,Underworld Yin,,0,0,0,,{\fad(300,000)\pos(891,626)}Grade 5\NUnderworld Yin
+Dialogue: 0,0:09:11.57,0:09:13.33,Sub,,0,0,0,,This place is different,
+Dialogue: 0,0:09:13.57,0:09:16.10,Sub,,0,0,0,,the Yin energy is far denser than elsewhere.
+Dialogue: 0,0:09:21.89,0:09:23.20,Sub,,0,0,0,,Begin meridian awakening !
+Dialogue: 0,0:09:30.61,0:09:32.53,Sub,,0,0,0,,Wang Lin doesn’t know that
+Dialogue: 0,0:09:32.57,0:09:34.23,Sub,,0,0,0,,his spiritual energy
+Dialogue: 0,0:09:34.25,0:09:37.97,Sub,,0,0,0,,is being affected by the extreme Yin conditions
+Dialogue: 0,0:09:38.01,0:09:41.29,Sub,,0,0,0,,and is slowly evolving towards the Ji Realm.
+Dialogue: 0,0:09:41.29,0:09:43.21,Sub,,0,0,0,,The main reason this is happening
+Dialogue: 0,0:09:43.21,0:09:46.80,Sub,,0,0,0,,is that the Underworld Ascension Method
+Dialogue: 0,0:09:47.21,0:09:50.00,Sub,,0,0,0,,is one of the rare techniques
+Dialogue: 0,0:09:50.17,0:09:53.84,Sub,,0,0,0,,capable of cultivating Ji Realm spiritual energy.
+Dialogue: 0,0:10:18.61,0:10:20.53,Sub,,0,0,0,,In the Underworld Ascension Method,
+Dialogue: 0,0:10:20.61,0:10:22.73,Sub,,0,0,0,,each meridian awakening gets more difficult.
+Dialogue: 0,0:10:22.93,0:10:26.57,Sub,,0,0,0,,I must find an even better extreme Yin energy gathering spot.
+Dialogue: 0,0:10:42.17,0:10:43.49,Sub,,0,0,0,,It's been a century,
+Dialogue: 0,0:10:44.13,0:10:46.12,Sub,,0,0,0,,I never thought you’d gain sentience.
+Dialogue: 0,0:10:46.73,0:10:48.16,Sub,,0,0,0,,I can spare you
+Dialogue: 0,0:10:48.81,0:10:51.77,Sub,,0,0,0,,but you will have to use your bond with Master
+Dialogue: 0,0:10:52.13,0:10:54.40,Sub,,0,0,0,,to help me locate his Nascent Soul.
+Dialogue: 0,0:10:56.01,0:10:57.24,Sub,,0,0,0,,Let’s go,
+Dialogue: 0,0:10:57.25,0:10:58.20,Sub,,0,0,0,,take me to him.
+Dialogue: 0,0:10:59.13,0:11:01.76,Sub,,0,0,0,,If you can find Master’s Nascent Soul,
+Dialogue: 0,0:11:01.93,0:11:04.80,Sub,,0,0,0,,I’ll devour it and gain my freedom.
+Dialogue: 0,0:11:04.89,0:11:08.80,Sub,,0,0,0,,And you might evolve into a Corpse Demon.
+Dialogue: 0,0:11:30.93,0:11:31.89,Underworld Yin,,0,0,0,,{\pos(1421,629)\fad(300,000)}Grade 2\NUnderworld Yin
+Dialogue: 0,0:11:31.49,0:11:33.33,Sub,,0,0,0,,It's still Underworld Yin level...
+Dialogue: 0,0:11:39.25,0:11:41.01,Sub,,0,0,0,,You’ve been following me this whole time,
+Dialogue: 0,0:11:41.45,0:11:42.61,Sub,,0,0,0,,what do you want ?
+Dialogue: 0,0:11:48.05,0:11:49.97,Sub,,0,0,0,,Do you want me to follow you ?
+Dialogue: 0,0:13:32.25,0:13:33.25,Sub,,0,0,0,,This statue
+Dialogue: 0,0:13:33.25,0:13:34.72,Sub,,0,0,0,,looks like it's alive.
+Dialogue: 0,0:13:47.53,0:13:49.93,Underworld Yin,,0,0,0,,{\fad(300,000)\pos(997,662)}Grade 10\NUnderworld Yin
+Dialogue: 0,0:13:48.65,0:13:50.69,Sub,,0,0,0,,This extreme Yin energy gathering spot
+Dialogue: 0,0:13:50.85,0:13:52.49,Sub,,0,0,0,,is Grade 10 Underworld Yin !
+Dialogue: 0,0:14:00.65,0:14:03.97,Sub,,0,0,0,,{\fad(800,800)\pos(960,485)}5 days later
+Dialogue: 0,0:14:12.65,0:14:15.96,Sub,,0,0,0,,I have already mastered the 5th layer of the Underworld Ascension Method.
+Dialogue: 0,0:14:59.57,0:15:01.72,Sub,,0,0,0,,I have found you...
+Dialogue: 0,0:15:26.77,0:15:28.57,Sub,,0,0,0,,Young friend, don’t act rashly.
+Dialogue: 0,0:15:28.65,0:15:30.85,Sub,,0,0,0,,This old man means no harm.
+Dialogue: 0,0:15:44.53,0:15:45.32,Sub,,0,0,0,,Adai,
+Dialogue: 0,0:15:46.29,0:15:48.37,Sub,,0,0,0,,don’t be rude to our guest.
+Dialogue: 0,0:15:45.89,0:15:48.41,Card,,0,0,0,,{\pos(361,432)\fad(300,300)}Wu Yu's Nascent Soul
+Dialogue: 0,0:15:52.33,0:15:53.57,Sub,,0,0,0,,Master...
+Dialogue: 0,0:15:53.85,0:15:56.44,Sub,,0,0,0,,It's been 100 years...
+Dialogue: 0,0:15:57.21,0:15:58.52,Sub,,0,0,0,,But this time,
+Dialogue: 0,0:15:59.25,0:16:01.37,Sub,,0,0,0,,you won’t escape.
+Dialogue: 0,0:16:05.69,0:16:06.64,Sub,,0,0,0,,Who is he ?
+Dialogue: 0,0:16:06.85,0:16:08.17,Sub,,0,0,0,,Are you his master ?
+Dialogue: 0,0:16:08.25,0:16:10.41,Sub,,0,0,0,,He's my Corpse Puppet.
+Dialogue: 0,0:16:12.73,0:16:15.12,Sub,,0,0,0,,I'm an Ancestor of the Corpse Sect of Zhao.
+Dialogue: 0,0:16:15.13,0:16:17.36,Sub,,0,0,0,,All disciples of the Corpse Sect
+Dialogue: 0,0:16:17.37,0:16:19.72,Sub,,0,0,0,,must find a corpse to refine into
+Dialogue: 0,0:16:19.77,0:16:21.37,Sub,,0,0,0,,their Corpse Puppet.
+Dialogue: 0,0:16:21.49,0:16:23.25,Sub,,0,0,0,,As cultivation increases,
+Dialogue: 0,0:16:23.33,0:16:25.84,Sub,,0,0,0,,the Corpse Puppet will get stronger.
+Dialogue: 0,0:16:26.01,0:16:28.01,Sub,,0,0,0,,Your Corpse Puppet rebelled ?
+Dialogue: 0,0:16:28.81,0:16:29.60,Sub,,0,0,0,,Yes...
+Dialogue: 0,0:16:30.29,0:16:33.04,Sub,,0,0,0,,300 years ago, when I came here,
+Dialogue: 0,0:16:33.17,0:16:35.44,Sub,,0,0,0,,my Corpse Puppet was influenced by the Yin energy,
+Dialogue: 0,0:16:35.73,0:16:36.96,Sub,,0,0,0,,escaped my control
+Dialogue: 0,0:16:37.05,0:16:38.36,Sub,,0,0,0,,and attacked me.
+Dialogue: 0,0:16:39.65,0:16:42.92,Sub,,0,0,0,,The other one is my former corpse
+Dialogue: 0,0:16:43.57,0:16:46.08,Sub,,0,0,0,,that has somehow gained sentience...
+Dialogue: 0,0:16:47.97,0:16:50.44,Sub,,0,0,0,,I really need your help, young friend.
+Dialogue: 0,0:16:50.89,0:16:52.20,Sub,,0,0,0,,I can use a secret technique
+Dialogue: 0,0:16:52.21,0:16:54.76,Sub,,0,0,0,,to open a teleportation formation
+Dialogue: 0,0:16:54.77,0:16:57.32,Sub,,0,0,0,,directly to the Corpse Sect.
+Dialogue: 0,0:16:58.69,0:17:00.77,Sub,,0,0,0,,If you can activate a teleportation formation,
+Dialogue: 0,0:17:00.77,0:17:02.69,Sub,,0,0,0,,then why are you still here ?
+Dialogue: 0,0:17:03.77,0:17:06.92,Sub,,0,0,0,,I must not go further than 100 li away from my corpse
+Dialogue: 0,0:17:03.77,0:17:06.92,Second,,0,0,0,,Note: 1 li = 150m
+Dialogue: 0,0:17:07.13,0:17:08.84,Sub,,0,0,0,,or my weak Nascent Soul
+Dialogue: 0,0:17:08.85,0:17:11.44,Sub,,0,0,0,,might dissipate.
+Dialogue: 0,0:17:12.61,0:17:16.68,Sub,,0,0,0,,I beg you, find my Senior Brother Ye Zizai and ask him to rescue me.
+Dialogue: 0,0:17:48.53,0:17:49.84,Sub,,0,0,0,,Adai told me that
+Dialogue: 0,0:17:49.85,0:17:51.68,Sub,,0,0,0,,you cultivate with Yin energy.
+Dialogue: 0,0:17:51.69,0:17:54.28,Sub,,0,0,0,,The Corpse Sect has secluded cultivation caves
+Dialogue: 0,0:17:56.17,0:17:58.52,Sub,,0,0,0,,with Earth-level Yin energy.
+Dialogue: 0,0:17:59.09,0:17:59.89,Sub,,0,0,0,,Young friend,
+Dialogue: 0,0:18:00.01,0:18:01.92,Sub,,0,0,0,,I’ll activate the formation now.
+Dialogue: 0,0:18:04.69,0:18:06.05,Sub,,0,0,0,,It's now up to you
+Dialogue: 0,0:18:06.05,0:18:07.52,Sub,,0,0,0,,to decide what you do !
+Dialogue: 0,0:18:08.41,0:18:10.32,Sub,,0,0,0,,The Corpse Puppet is clearly bloodthirsty...
+Dialogue: 0,0:18:10.97,0:18:12.16,Sub,,0,0,0,,If I don’t leave now,
+Dialogue: 0,0:18:12.29,0:18:13.36,Sub,,0,0,0,,I’ll be in danger
+Dialogue: 0,0:18:13.77,0:18:14.92,Sub,,0,0,0,,when that guy breaks in.
+Dialogue: 0,0:18:15.85,0:18:16.69,Sub,,0,0,0,,Agreed.
+Dialogue: 0,0:18:27.21,0:18:31.40,Sub,,0,0,0,,Master, this time you won’t escape !
+Dialogue: 0,0:18:41.09,0:20:42.97,Note,,0,0,0,,{\fad(1000,1000)}As you may know, Daoism is not an exact science and you don't need to understand any of the inner working of chinese internal alchemy.\N\NAll you need to know is that to reach Core Formation Wang Lin needs to absorb Yin energy, condense 3 Cold Cores and fuse them together to make a Golden Core.\N\NUnderworld Yin < Earth Yin\N\NThe Ji Realm will be explained later.\N\N"To go into seclusion" is to isolate oneself for cultivation, recover from injuries, refine artifacts, etc...\N\NFor the curious:\NThere are 3 Dantian in the body located in the head, the heart and the lower abdomen (the 3 spots mentioned by the Underworld Ascension Method but with different names). In general, the Dantian is the location where spiritual energy is stored and is where cultivation happens (where a foundation is built to house a Golden Core, a Nascent Soul, an Origin Soul, etc...).\NFeel free to dig up that rabbit hole on your own if you want.
+Dialogue: 0,0:18:46.57,0:18:52.21,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:18:49.22,0:18:52.21,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:18:52.85,0:18:57.81,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:18:54.69,0:18:57.81,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:18:57.97,0:19:03.73,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:19:03.85,0:19:09.45,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:19:09.73,0:19:15.05,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:19:11.61,0:19:15.05,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:19:15.33,0:19:20.65,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:19:17.23,0:19:20.65,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:19:20.69,0:19:26.37,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:19:23.57,0:19:26.37,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:19:26.81,0:19:31.01,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:19:28.97,0:19:31.01,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:19:31.09,0:19:34.33,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:19:34.37,0:19:37.41,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:19:37.54,0:19:42.97,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:19:39.23,0:19:42.97,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:19:42.97,0:19:46.09,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:19:46.09,0:19:49.13,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:19:49.13,0:19:54.49,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:19:51.01,0:19:54.49,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:19:54.49,0:19:57.45,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:19:57.45,0:20:00.25,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:20:00.25,0:20:05.73,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:20:02.29,0:20:05.73,Music,,0,0,0,,{\fad(500,700)}I'll still fight.
+Dialogue: 0,0:20:05.93,0:20:09.09,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:20:09.09,0:20:12.13,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:20:12.13,0:20:17.81,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:20:14.45,0:20:17.81,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

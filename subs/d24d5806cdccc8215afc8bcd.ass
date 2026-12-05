@@ -1,0 +1,342 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:04.73,0:02:06.53,Sub,,0,0,0,,Early stage Soul Formation ?
+Dialogue: 0,0:02:06.53,0:02:08.05,Sub,,0,0,0,,This is a great opportunity,
+Dialogue: 0,0:02:08.05,0:02:09.05,Sub,,0,0,0,,we should act now !
+Dialogue: 0,0:02:30.41,0:02:31.20,Sub,,0,0,0,,Master,
+Dialogue: 0,0:02:31.21,0:02:32.33,Sub,,0,0,0,,don't scare me like that.
+Dialogue: 0,0:02:32.65,0:02:34.37,Sub,,0,0,0,,My Origin Soul got damaged.
+Dialogue: 0,0:02:34.49,0:02:36.01,Sub,,0,0,0,,I need to recover as soon as possible.
+Dialogue: 0,0:02:43.21,0:02:44.21,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:02:44.25,0:02:45.66,Sub,,0,0,0,,what happened to cause you
+Dialogue: 0,0:02:45.69,0:02:47.09,Sub,,0,0,0,,to end up in such a state ?
+Dialogue: 0,0:02:48.93,0:02:50.29,Sub,,0,0,0,,Giant Demon Clan ?
+Dialogue: 0,0:02:55.17,0:02:56.73,Sub,,0,0,0,,A Celestial Realm fragment collapse.
+Dialogue: 0,0:02:59.05,0:02:59.81,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:02:59.85,0:03:01.29,Sub,,0,0,0,,not just anyone can escape
+Dialogue: 0,0:03:01.49,0:03:03.61,Sub,,0,0,0,,the collapse of a Celestial Realm fragment.
+Dialogue: 0,0:03:04.53,0:03:06.21,Sub,,0,0,0,,I'm Chi Hu of the Giant Demon Clan.
+Dialogue: 0,0:03:06.81,0:03:08.70,Sub,,0,0,0,,What's your name ?
+Dialogue: 0,0:03:09.13,0:03:10.73,Sub,,0,0,0,,I'm Ceng Niu.
+Dialogue: 0,0:03:12.01,0:03:12.89,Sub,,0,0,0,,Ceng Niu...
+Dialogue: 0,0:03:14.37,0:03:15.65,Sub,,0,0,0,,Is this cultivator part of
+Dialogue: 0,0:03:16.01,0:03:17.85,Sub,,0,0,0,,the Ceng family of the rank 5
+Dialogue: 0,0:03:17.85,0:03:20.06,Sub,,0,0,0,,country of Heaven Soul from Suzaku ?
+Dialogue: 0,0:03:20.65,0:03:23.13,Sub,,0,0,0,,He is Early stage Soul Formation at such a young age
+Dialogue: 0,0:03:23.45,0:03:25.53,Sub,,0,0,0,,and he can even control wandering souls...
+Dialogue: 0,0:03:26.21,0:03:29.21,Sub,,0,0,0,,He must be the core disciple of a rank 5 country.
+Dialogue: 0,0:03:30.25,0:03:31.01,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:03:31.49,0:03:32.93,Sub,,0,0,0,,can I come closer to talk ?
+Dialogue: 0,0:03:44.73,0:03:45.49,Sub,,0,0,0,,Brother Ceng,
+Dialogue: 0,0:03:46.09,0:03:47.49,Sub,,0,0,0,,I'll be frank with you.
+Dialogue: 0,0:03:47.89,0:03:49.72,Sub,,0,0,0,,Since we are both from Suzaku,
+Dialogue: 0,0:03:49.81,0:03:51.09,Sub,,0,0,0,,I hope you can help me.
+Dialogue: 0,0:03:52.57,0:03:54.73,Sub,,0,0,0,,Once you see this, you will understand.
+Dialogue: 0,0:03:59.61,0:04:02.93,Card,,0,0,0,,{\pos(1655,538)\fad(300,300)}Jade coffin\NCentral fragment\NRain Celestial Realm
+Dialogue: 0,0:04:03.37,0:04:05.21,Sub,,0,0,0,,A coffin made of celestial jades ?!
+Dialogue: 0,0:04:06.33,0:04:08.77,Sub,,0,0,0,,So there are such treasures in the Celestial Realm...
+Dialogue: 0,0:04:09.33,0:04:10.13,Sub,,0,0,0,,Brother Ceng,
+Dialogue: 0,0:04:10.53,0:04:12.21,Sub,,0,0,0,,that place was found many years ago
+Dialogue: 0,0:04:12.66,0:04:14.41,Sub,,0,0,0,,by a genius of my clan
+Dialogue: 0,0:04:14.41,0:04:15.77,Sub,,0,0,0,,when he came in here.
+Dialogue: 0,0:04:16.69,0:04:17.50,Sub,,0,0,0,,That place
+Dialogue: 0,0:04:17.53,0:04:18.85,Sub,,0,0,0,,is guarded by celestial beasts
+Dialogue: 0,0:04:19.05,0:04:21.25,Sub,,0,0,0,,and powerful restrictions.
+Dialogue: 0,0:04:21.57,0:04:22.81,Sub,,0,0,0,,As he wasn't powerful enough,
+Dialogue: 0,0:04:22.81,0:04:24.09,Sub,,0,0,0,,he didn't act recklessly.
+Dialogue: 0,0:04:24.49,0:04:26.61,Sub,,0,0,0,,He recorded his sight in this jade
+Dialogue: 0,0:04:26.61,0:04:27.81,Sub,,0,0,0,,and returned safely.
+Dialogue: 0,0:04:29.37,0:04:30.37,Sub,,0,0,0,,It has been many years.
+Dialogue: 0,0:04:30.73,0:04:32.77,Sub,,0,0,0,,It probably has been found by someone.
+Dialogue: 0,0:04:33.97,0:04:34.73,Sub,,0,0,0,,Not possible !
+Dialogue: 0,0:04:35.13,0:04:37.09,Sub,,0,0,0,,I promise you this place has not been found.
+Dialogue: 0,0:04:38.01,0:04:39.57,Sub,,0,0,0,,There is a reason,
+Dialogue: 0,0:04:40.21,0:04:42.13,Sub,,0,0,0,,but I cannot tell you right now.
+Dialogue: 0,0:04:43.17,0:04:44.17,Sub,,0,0,0,,Forgive me Brother Ceng.
+Dialogue: 0,0:04:45.33,0:04:47.17,Sub,,0,0,0,,Chi Hu and I are complete strangers
+Dialogue: 0,0:04:47.61,0:04:49.05,Sub,,0,0,0,,but he wants to team up with me...
+Dialogue: 0,0:04:49.74,0:04:52.61,Sub,,0,0,0,,He must have really liked my wandering souls.
+Dialogue: 0,0:04:53.05,0:04:54.81,Sub,,0,0,0,,I'm afraid it will be hard
+Dialogue: 0,0:04:55.37,0:04:57.01,Sub,,0,0,0,,for just the both of us to get there.
+Dialogue: 0,0:04:57.37,0:04:58.33,Sub,,0,0,0,,To be honest,
+Dialogue: 0,0:04:58.85,0:05:00.36,Sub,,0,0,0,,I have also asked
+Dialogue: 0,0:05:00.40,0:05:01.77,Sub,,0,0,0,,another person for help.
+Dialogue: 0,0:05:02.25,0:05:03.49,Sub,,0,0,0,,If the three of us go,
+Dialogue: 0,0:05:03.77,0:05:05.33,Sub,,0,0,0,,I’m pretty confident that we will get there.
+Dialogue: 0,0:05:06.21,0:05:07.65,Sub,,0,0,0,,But don't worry Brother Ceng,
+Dialogue: 0,0:05:07.97,0:05:09.13,Sub,,0,0,0,,we will divide equally
+Dialogue: 0,0:05:09.45,0:05:10.81,Sub,,0,0,0,,the treasures we will find.
+Dialogue: 0,0:05:11.93,0:05:13.53,Sub,,0,0,0,,Take your time to consider my offer.
+Dialogue: 0,0:05:14.49,0:05:15.53,Sub,,0,0,0,,If you agree,
+Dialogue: 0,0:05:15.69,0:05:16.69,Sub,,0,0,0,,in one month,
+Dialogue: 0,0:05:16.74,0:05:19.21,Sub,,0,0,0,,use this jade to teleport to my fragment.
+Dialogue: 0,0:05:24.01,0:05:24.81,Sub,,0,0,0,,Brother Ceng,
+Dialogue: 0,0:05:25.21,0:05:27.21,Sub,,0,0,0,,I hope you will join me !
+Dialogue: 0,0:05:30.57,0:05:31.97,Sub,,0,0,0,,First of all, I need to recover.
+Dialogue: 0,0:05:32.45,0:05:34.25,Sub,,0,0,0,,I'd rather not take any risks
+Dialogue: 0,0:05:37.53,0:05:39.93,Sub,,0,0,0,,{\pos(956,525)\fad(300,300)}A few days later
+Dialogue: 0,0:05:45.81,0:05:47.41,Sub,,0,0,0,,Celestial spiritual energy
+Dialogue: 0,0:05:48.01,0:05:50.89,Sub,,0,0,0,,before the Soul Transformation breakthrough
+Dialogue: 0,0:05:51.17,0:05:52.49,Sub,,0,0,0,,cannot be used.
+Dialogue: 0,0:05:53.73,0:05:56.65,Sub,,0,0,0,,It's a poison if I try to absorb it before that point.
+Dialogue: 0,0:05:57.57,0:05:59.81,Sub,,0,0,0,,Fortunately, I gained a lot from this trip.
+Dialogue: 0,0:06:00.97,0:06:02.65,Sub,,0,0,0,,This is a naturally formed celestial jade.
+Dialogue: 0,0:06:03.41,0:06:05.24,Sub,,0,0,0,,The celestial spiritual energy inside it
+Dialogue: 0,0:06:05.29,0:06:07.29,Sub,,0,0,0,,is way stronger than the ones I condensed.
+Dialogue: 0,0:06:08.33,0:06:10.10,Sub,,0,0,0,,To cultivate after Soul Transformation,
+Dialogue: 0,0:06:10.41,0:06:12.37,Sub,,0,0,0,,this one is even more efficient.
+Dialogue: 0,0:06:14.45,0:06:15.93,Sub,,0,0,0,,But this thing doesn't look
+Dialogue: 0,0:06:16.45,0:06:18.41,Sub,,0,0,0,,like a defensive artifact.
+Dialogue: 0,0:06:28.21,0:06:29.57,Sub,,0,0,0,,What an ingenious technique !
+Dialogue: 0,0:06:30.41,0:06:33.01,Sub,,0,0,0,,It turns out this jade was carved by an ancient Celestial !
+Dialogue: 0,0:06:45.29,0:06:48.09,Card,,0,0,0,,{\pos(1618,479)\fad(300,200)}Tian Bao\NHeavenly Treasure Celestial
+Dialogue: 0,0:06:46.21,0:06:49.45,Sub,,0,0,0,,I am Tian Bao, the Heavenly Treasure Celestial.
+Dialogue: 0,0:06:49.49,0:06:52.45,Sub,,0,0,0,,I have always dreamed of creating
+Dialogue: 0,0:06:53.21,0:06:56.05,Sub,,0,0,0,,the most powerful artifact in existence.
+Dialogue: 0,0:06:57.25,0:07:00.45,Sub,,0,0,0,,This dream of mine has ended
+Dialogue: 0,0:07:01.13,0:07:04.37,Sub,,0,0,0,,with the destruction of the Celestial Realm.
+Dialogue: 0,0:07:04.77,0:07:08.32,Sub,,0,0,0,,I have sealed my God Slaying Chariot in a cave.
+Dialogue: 0,0:07:09.05,0:07:13.57,Sub,,0,0,0,,If someone ever obtains this jade,
+Dialogue: 0,0:07:14.65,0:07:16.89,Sub,,0,0,0,,please retrieve it.
+Dialogue: 0,0:07:18.01,0:07:19.61,Sub,,0,0,0,,The God Slaying Chariot ?
+Dialogue: 0,0:07:19.69,0:07:20.73,Sub,,0,0,0,,This artifact
+Dialogue: 0,0:07:21.13,0:07:23.21,Sub,,0,0,0,,might still be in Tian Bao's cave !
+Dialogue: 0,0:07:23.61,0:07:25.25,Sub,,0,0,0,,A celestial artifact is incomparable
+Dialogue: 0,0:07:25.37,0:07:27.06,Sub,,0,0,0,,to artifacts of our world.
+Dialogue: 0,0:07:27.81,0:07:28.73,Sub,,0,0,0,,I must not miss
+Dialogue: 0,0:07:29.41,0:07:30.53,Sub,,0,0,0,,this opportunity.
+Dialogue: 0,0:07:33.61,0:07:36.93,Sub,,0,0,0,,{\pos(958,518)\fad(500,800)}10 days later
+Dialogue: 0,0:07:36.21,0:07:39.37,Card,,0,0,0,,{\pos(1611,475)\fad(300,300}Stone Forest Fragment\NRain Celestial Realm
+Dialogue: 0,0:07:38.85,0:07:41.25,Sub,,0,0,0,,I have already searched all the fragments
+Dialogue: 0,0:07:41.45,0:07:42.85,Sub,,0,0,0,,of the Da Lou Sword Sect.
+Dialogue: 0,0:07:43.73,0:07:44.96,Sub,,0,0,0,,The Celestial Realm is vast,
+Dialogue: 0,0:07:45.41,0:07:47.61,Sub,,0,0,0,,if the cave isn't somewhere I can teleport to,
+Dialogue: 0,0:07:48.05,0:07:49.81,Sub,,0,0,0,,it will take me a long time to find.
+Dialogue: 0,0:07:54.65,0:07:55.21,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:07:55.49,0:07:56.13,Sub,,0,0,0,,save me !
+Dialogue: 0,0:08:06.37,0:08:08.97,Card,,0,0,0,,{\pos(1571,517)\fad(300,000)}Sima Yun\NShattered Silver Planet, Kui Shui Sect\NEarly stage Soul Formation
+Dialogue: 0,0:08:06.65,0:08:07.45,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:08:07.69,0:08:08.89,Sub,,0,0,0,,this has nothing to do with you.
+Dialogue: 0,0:08:09.09,0:08:09.97,Sub,,0,0,0,,Please leave.
+Dialogue: 0,0:08:11.77,0:08:13.77,Sub,,0,0,0,,He tried to steal my celestial jade.
+Dialogue: 0,0:08:14.05,0:08:15.25,Sub,,0,0,0,,If you help me to kill him,
+Dialogue: 0,0:08:15.49,0:08:16.61,Sub,,0,0,0,,we can split evenly !
+Dialogue: 0,0:08:16.69,0:08:17.49,Sub,,0,0,0,,Nonsense !
+Dialogue: 0,0:08:18.21,0:08:20.01,Sub,,0,0,0,,You're the one that stole from me.
+Dialogue: 0,0:08:25.41,0:08:27.01,Sub,,0,0,0,,We both come from planet Suzaku,
+Dialogue: 0,0:08:27.10,0:08:28.25,Sub,,0,0,0,,help me this once !
+Dialogue: 0,0:08:28.33,0:08:28.93,Sub,,0,0,0,,Scram !
+Dialogue: 0,0:08:29.29,0:08:32.21,Sub,,0,0,0,,Don't get me involved in this matter between you two.
+Dialogue: 0,0:08:34.65,0:08:36.01,Sub,,0,0,0,,Since you aren't willing to help,
+Dialogue: 0,0:08:36.53,0:08:38.69,Sub,,0,0,0,,then I might as well pass the buck.
+Dialogue: 0,0:08:39.01,0:08:39.81,Sub,,0,0,0,,I don't want
+Dialogue: 0,0:08:39.93,0:08:41.21,Sub,,0,0,0,,this celestial jade anymore !
+Dialogue: 0,0:08:57.01,0:08:57.69,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:08:58.37,0:08:59.73,Sub,,0,0,0,,I am Sima Yun from the Kui Shui Sect.
+Dialogue: 0,0:09:00.21,0:09:01.25,Sub,,0,0,0,,And fellow cultivator is ?
+Dialogue: 0,0:09:02.12,0:09:02.94,Sub,,0,0,0,,Ceng Niu.
+Dialogue: 0,0:09:04.01,0:09:05.03,Sub,,0,0,0,,Fellow cultivator Ceng,
+Dialogue: 0,0:09:05.17,0:09:06.85,Sub,,0,0,0,,I have been searching here for a few days,
+Dialogue: 0,0:09:07.25,0:09:09.25,Sub,,0,0,0,,there is no more celestial spiritual energy left.
+Dialogue: 0,0:09:09.53,0:09:10.65,Sub,,0,0,0,,Don't waste your time.
+Dialogue: 0,0:09:11.01,0:09:13.01,Sub,,0,0,0,,I don't know if you have any teleportation formations locations.
+Dialogue: 0,0:09:13.05,0:09:14.04,Sub,,0,0,0,,But if you do,
+Dialogue: 0,0:09:14.09,0:09:15.49,Sub,,0,0,0,,maybe we can exchange them.
+Dialogue: 0,0:09:16.53,0:09:19.65,Sub,,0,0,0,,He should also have a map of teleportation formations given by his sect.
+Dialogue: 0,0:09:22.25,0:09:23.81,Sub,,0,0,0,,What will you exchange with me ?
+Dialogue: 0,0:09:32.49,0:09:33.93,Sub,,0,0,0,,This person has 5 fragments
+Dialogue: 0,0:09:34.53,0:09:36.29,Sub,,0,0,0,,on the western side.
+Dialogue: 0,0:09:36.41,0:09:37.43,Sub,,0,0,0,,Fellow cultivator Ceng,
+Dialogue: 0,0:09:37.53,0:09:39.72,Sub,,0,0,0,,my map has 21 fragments
+Dialogue: 0,0:09:39.81,0:09:41.49,Sub,,0,0,0,,and 8 of them overlap with yours.
+Dialogue: 0,0:09:41.53,0:09:42.67,Sub,,0,0,0,,How about we trade
+Dialogue: 0,0:09:42.73,0:09:44.21,Sub,,0,0,0,,after you wipe off a few.
+Dialogue: 0,0:09:53.41,0:09:54.41,Sub,,0,0,0,,Fellow cultivator Ceng,
+Dialogue: 0,0:09:54.53,0:09:56.37,Sub,,0,0,0,,if you have the chance to come to my planet,
+Dialogue: 0,0:09:56.52,0:09:57.65,Sub,,0,0,0,,I’ll certainly welcome you.
+Dialogue: 0,0:09:58.33,0:09:59.13,Sub,,0,0,0,,Sure.
+Dialogue: 0,0:09:59.33,0:10:00.17,Sub,,0,0,0,,I shall take my leave.
+Dialogue: 0,0:10:00.61,0:10:02.41,Sub,,0,0,0,,Since that bastard tried to steal from me,
+Dialogue: 0,0:10:02.69,0:10:04.29,Sub,,0,0,0,,I will definitely not let him get away.
+Dialogue: 0,0:10:06.43,0:10:07.45,Sub,,0,0,0,,It seems that
+Dialogue: 0,0:10:07.91,0:10:09.57,Sub,,0,0,0,,the fragments of the Da Lou Sword Sect
+Dialogue: 0,0:10:10.33,0:10:13.21,Sub,,0,0,0,,were just the tip of the iceberg of the Celestial Realm.
+Dialogue: 0,0:10:13.77,0:10:16.61,Card,,0,0,0,,{\pos(1644,492)\fad(300,300}Tiger Mountain Fragment\NRain Celestial Realm
+Dialogue: 0,0:10:26.93,0:10:27.65,Sub,,0,0,0,,I found it !
+Dialogue: 0,0:10:30.37,0:10:31.85,Sub,,0,0,0,,A tiger-shaped mountain ?
+Dialogue: 0,0:10:31.89,0:10:33.42,Sub,,0,0,0,,Such a place really exists ?
+Dialogue: 0,0:10:49.37,0:10:52.01,Card,,0,0,0,,{\pos(1611,568)\fad(300,000)}Celestial Tian Bao's cave\NTiger Mountain Fragment\NRain Celestial Realm
+Dialogue: 0,0:10:58.09,0:10:59.65,Sub,,0,0,0,,It seems that it has already been looted.
+Dialogue: 0,0:11:00.77,0:11:02.89,Sub,,0,0,0,,That's a shame, it was so hard to find this place.
+Dialogue: 0,0:11:19.77,0:11:21.45,Sub,,0,0,0,,The God Slaying Chariot
+Dialogue: 0,0:11:21.49,0:11:24.49,Sub,,0,0,0,,is sealed in the 10th room of the cave,
+Dialogue: 0,0:11:25.01,0:11:26.77,Sub,,0,0,0,,waiting for the one destined for it.
+Dialogue: 0,0:11:27.29,0:11:29.41,Sub,,0,0,0,,There are only 9 rooms in this cave.
+Dialogue: 0,0:11:30.21,0:11:31.85,Sub,,0,0,0,,Where is the 10th ?
+Dialogue: 0,0:11:32.07,0:11:35.73,Sub,,0,0,0,,The God Slaying Chariot is my life's work.
+Dialogue: 0,0:11:36.25,0:11:37.97,Sub,,0,0,0,,If it can be completed,
+Dialogue: 0,0:11:38.96,0:11:39.65,Sub,,0,0,0,,I...
+Dialogue: 0,0:11:40.37,0:11:42.29,Sub,,0,0,0,,won't have any regrets.
+Dialogue: 0,0:11:47.37,0:11:48.69,Sub,,0,0,0,,The cave is sinking.
+Dialogue: 0,0:11:49.81,0:11:52.21,Sub,,0,0,0,,Even if people found this cave, very few would be able
+Dialogue: 0,0:11:52.21,0:11:54.81,Sub,,0,0,0,,to find the room with the real treasure inside.
+Dialogue: 0,0:12:15.45,0:12:16.57,Sub,,0,0,0,,I don't know
+Dialogue: 0,0:12:17.01,0:12:18.45,Sub,,0,0,0,,what's in this room.
+Dialogue: 0,0:12:25.13,0:12:28.01,Card,,0,0,0,,{\pos(1642,426)\fad(300,300)}God Slaying Chariots
+Dialogue: 0,0:12:30.09,0:12:31.69,Sub,,0,0,0,,It looks like a celestial beast
+Dialogue: 0,0:12:32.61,0:12:34.21,Sub,,0,0,0,,that has come back to life.
+Dialogue: 0,0:12:35.57,0:12:36.61,Sub,,0,0,0,,This is
+Dialogue: 0,0:12:36.86,0:12:38.21,Sub,,0,0,0,,the God Slaying Chariot !
+Dialogue: 0,0:12:51.30,0:12:54.17,Card,,0,0,0,,{\pos(324,425)\fad(300,000}Fei\NSoul of the God Slaying Chariot
+Dialogue: 0,0:12:53.21,0:12:55.25,Sub,,0,0,0,,What an overwhelming pressure !
+Dialogue: 0,0:12:55.37,0:12:57.24,Sub,,0,0,0,,The smallest of those beasts
+Dialogue: 0,0:12:57.37,0:13:00.25,Sub,,0,0,0,,is stronger than the 9-headed dragon in the Land of the Ancient God.
+Dialogue: 0,0:13:00.74,0:13:03.33,Sub,,0,0,0,,Although the jade didn't record the name of those beasts,
+Dialogue: 0,0:13:04.10,0:13:05.45,Sub,,0,0,0,,it did mention that
+Dialogue: 0,0:13:05.45,0:13:07.70,Sub,,0,0,0,,each chariot has chains to bind them.
+Dialogue: 0,0:13:08.33,0:13:10.09,Sub,,0,0,0,,So they can't move more than 9 meters away.
+Dialogue: 0,0:13:15.81,0:13:17.13,Sub,,0,0,0,,Using the God Slaying Chariot
+Dialogue: 0,0:13:17.65,0:13:18.93,Sub,,0,0,0,,with my Soul Formation cultivation
+Dialogue: 0,0:13:19.37,0:13:20.57,Sub,,0,0,0,,is impossible.
+Dialogue: 0,0:13:21.73,0:13:24.05,Sub,,0,0,0,,I can only seal these beasts for now.
+Dialogue: 0,0:13:33.33,0:13:35.33,Sub,,0,0,0,,Celestial Tian Bao wouldn't have thought that
+Dialogue: 0,0:13:36.01,0:13:38.21,Sub,,0,0,0,,his inestimable celestial artifacts would end up
+Dialogue: 0,0:13:38.89,0:13:41.17,Sub,,0,0,0,,in the hands of an Early stage Soul Formation.
+Dialogue: 0,0:13:42.85,0:13:43.53,Sub,,0,0,0,,Seal !
+Dialogue: 0,0:14:01.41,0:14:03.21,Sub,,0,0,0,,This God Slaying Chariot is so ingenious,
+Dialogue: 0,0:14:04.17,0:14:05.97,Sub,,0,0,0,,it's being powered by the beast soul inside.
+Dialogue: 0,0:14:06.89,0:14:07.81,Sub,,0,0,0,,I'm sure that
+Dialogue: 0,0:14:08.17,0:14:09.73,Sub,,0,0,0,,its power won't disappoint me.
+Dialogue: 0,0:14:10.89,0:14:12.73,Sub,,0,0,0,,This is the smallest of the 3 beasts
+Dialogue: 0,0:14:13.05,0:14:15.09,Sub,,0,0,0,,so maybe I can use the Beast Trap on it.
+Dialogue: 0,0:14:15.81,0:14:17.53,Sub,,0,0,0,,But even if the Beast Trap works,
+Dialogue: 0,0:14:17.72,0:14:19.25,Sub,,0,0,0,,will I be able to withstand
+Dialogue: 0,0:14:19.77,0:14:21.85,Sub,,0,0,0,,the absorption of spiritual energy ?
+Dialogue: 0,0:14:29.29,0:14:31.01,Sub,,0,0,0,,The harvest on this trip
+Dialogue: 0,0:14:31.01,0:14:32.57,Sub,,0,0,0,,has been very good.
+Dialogue: 0,0:14:33.53,0:14:35.13,Sub,,0,0,0,,But it also was dangerous.
+Dialogue: 0,0:14:35.61,0:14:38.25,Sub,,0,0,0,,If anything had gone wrong during that fragment collapse,
+Dialogue: 0,0:14:38.41,0:14:40.01,Sub,,0,0,0,,I would be dead by now.
+Dialogue: 0,0:14:41.36,0:14:42.33,Sub,,0,0,0,,Therefore,
+Dialogue: 0,0:14:42.73,0:14:44.53,Sub,,0,0,0,,I have to carefully consider
+Dialogue: 0,0:14:44.53,0:14:46.57,Sub,,0,0,0,,Chi Hu's invitation.
+Dialogue: 0,0:14:47.24,0:14:49.01,Sub,,0,0,0,,Not to mention the 3 celestial swords,
+Dialogue: 0,0:14:49.73,0:14:51.21,Sub,,0,0,0,,the celestial jade coffin
+Dialogue: 0,0:14:51.52,0:14:53.85,Sub,,0,0,0,,will be crucial for my future Soul Transformation.
+Dialogue: 0,0:14:54.69,0:14:56.56,Sub,,0,0,0,,As long as my cultivation reaches Soul Transformation,
+Dialogue: 0,0:14:56.58,0:14:58.21,Sub,,0,0,0,,I will be able to wake up Senior Situ.
+Dialogue: 0,0:14:59.25,0:15:00.85,Sub,,0,0,0,,I can also bring some
+Dialogue: 0,0:15:01.53,0:15:03.53,Sub,,0,0,0,,celestial herbs back to Wan'er.
+Dialogue: 0,0:15:12.61,0:15:15.25,Card,,0,0,0,,{\pos(1572,472)\fad(300,000}Central Cold Fragment Entrance\NRain Celestial Realm
+Dialogue: 0,0:15:15.97,0:15:16.81,Sub,,0,0,0,,They're here.
+Dialogue: 0,0:15:17.05,0:15:17.97,Sub,,0,0,0,,I just don't know
+Dialogue: 0,0:15:18.21,0:15:19.29,Sub,,0,0,0,,which one it is.
+Dialogue: 0,0:15:36.74,0:15:37.81,Sub,,0,0,0,,Fellow cultivator Red Butterfly,
+Dialogue: 0,0:15:37.82,0:15:39.25,Sub,,0,0,0,,I've been waiting for you.
+Dialogue: 0,0:15:41.49,0:15:42.85,Sub,,0,0,0,,If what you said is false,
+Dialogue: 0,0:15:43.77,0:15:45.69,Sub,,0,0,0,,I won’t let this end so easily !
+Dialogue: 0,0:15:46.21,0:15:47.81,Sub,,0,0,0,,Fellow cultivator Red Butterfly can relax.
+Dialogue: 0,0:15:47.82,0:15:48.73,Sub,,0,0,0,,This jade was made
+Dialogue: 0,0:15:48.73,0:15:51.37,Sub,,0,0,0,,by my Giant Demon Clan’s Ancestor, Xi Zu.
+Dialogue: 0,0:15:52.58,0:15:54.69,Sub,,0,0,0,,He should have no reason to lie.
+Dialogue: 0,0:15:55.71,0:15:56.61,Sub,,0,0,0,,Xi Zu ?
+Dialogue: 0,0:15:57.93,0:15:59.05,Sub,,0,0,0,,On planet Suzaku,
+Dialogue: 0,0:15:59.06,0:16:00.97,Sub,,0,0,0,,my Giant Demon Clan and your country of Xue Yue
+Dialogue: 0,0:16:00.98,0:16:03.13,Sub,,0,0,0,,are the only non natives to the planet.
+Dialogue: 0,0:16:03.56,0:16:05.93,Sub,,0,0,0,,Xi Zu and your master were friends.
+Dialogue: 0,0:16:05.93,0:16:08.01,Sub,,0,0,0,,How could I lie to you ?
+Dialogue: 0,0:16:09.69,0:16:11.49,Sub,,0,0,0,,Since it was recorded by Xi Zu himself,
+Dialogue: 0,0:16:11.96,0:16:13.93,Sub,,0,0,0,,then I'll believe you and go on this trip.
+Dialogue: 0,0:16:14.41,0:16:15.77,Sub,,0,0,0,,The only treasure I want
+Dialogue: 0,0:16:15.77,0:16:17.05,Sub,,0,0,0,,is that jade coffin.
+Dialogue: 0,0:16:17.45,0:16:18.53,Sub,,0,0,0,,It must be mine !
+Dialogue: 0,0:16:21.61,0:16:23.81,Sub,,0,0,0,,She really is too overbearing.
+Dialogue: 0,0:16:25.65,0:16:27.25,Sub,,0,0,0,,Fellow cultivator Red Butterfly,
+Dialogue: 0,0:16:27.26,0:16:28.85,Sub,,0,0,0,,this matter is not so easily decided.
+Dialogue: 0,0:16:29.37,0:16:30.73,Sub,,0,0,0,,After all, besides the two of us,
+Dialogue: 0,0:16:30.81,0:16:31.73,Sub,,0,0,0,,one more person
+Dialogue: 0,0:16:32.17,0:16:34.01,Sub,,0,0,0,,should also join us on this trip.
+Dialogue: 0,0:16:34.02,0:16:35.21,Sub,,0,0,0,,I've promised him that
+Dialogue: 0,0:16:35.69,0:16:37.49,Sub,,0,0,0,,if the three of us work together,
+Dialogue: 0,0:16:37.63,0:16:38.65,Sub,,0,0,0,,we would split
+Dialogue: 0,0:16:39.33,0:16:40.17,Sub,,0,0,0,,all the treasures we find
+Dialogue: 0,0:16:40.61,0:16:42.21,Sub,,0,0,0,,evenly among us.
+Dialogue: 0,0:16:43.73,0:16:45.73,Sub,,0,0,0,,Since I'm the young master of the Giant Demon Clan,
+Dialogue: 0,0:16:46.00,0:16:47.37,Sub,,0,0,0,,I must keep my word.
+Dialogue: 0,0:16:47.93,0:16:48.69,Sub,,0,0,0,,Oh ?
+Dialogue: 0,0:16:48.91,0:16:49.65,Sub,,0,0,0,,And who is it ?
+Dialogue: 0,0:16:50.36,0:16:51.25,Sub,,0,0,0,,Ceng Niu.
+Dialogue: 0,0:16:52.53,0:16:53.89,Sub,,0,0,0,,Just like you and me,
+Dialogue: 0,0:16:53.97,0:16:55.38,Sub,,0,0,0,,he comes from planet Suzaku.
+Dialogue: 0,0:16:56.07,0:16:57.69,Sub,,0,0,0,,From planet Suzaku ?
+Dialogue: 0,0:17:00.03,0:17:00.80,Sub,,0,0,0,,Brother Ceng !
+Dialogue: 0,0:17:00.82,0:17:02.26,Sub,,0,0,0,,So you did come afterall.
+Dialogue: 0,0:17:02.28,0:17:04.29,Sub,,0,0,0,,It's you !
+Dialogue: 0,0:17:19.80,0:17:26.48,Music,,0,0,0,,{\fad(1000,300}Falling from the night sky and melting into dust\Nlike water without a source.
+Dialogue: 0,0:17:26.55,0:17:32.64,Music,,0,0,0,,{\fad(1000,300}Like the difference between clouds and mud,\Nthe truth cannot be found in conflict.
+Dialogue: 0,0:17:32.75,0:17:36.58,Music,,0,0,0,,{\fad(1000,300}Life and death\Nare like the moment when the rain falls
+Dialogue: 0,0:17:36.61,0:17:40.51,Music,,0,0,0,,{\fad(1000,300}and like many other unseparable things.
+Dialogue: 0,0:17:40.87,0:17:46.52,Music,,0,0,0,,{\fad(1000,300}In this lifetime,\Nto cultivate the truth, cultivate the world first.
+Dialogue: 0,0:17:47.70,0:17:53.53,Music,,0,0,0,,{\fad(1000,300}Old grudges had to be settled\Nbecause half an inch is engraved into my tree rings.
+Dialogue: 0,0:17:53.84,0:17:59.38,Music,,0,0,0,,{\fad(1000,300}Use the most vivid love and hate\Nto ask questions to your fate.
+Dialogue: 0,0:17:59.84,0:18:04.06,Music,,0,0,0,,{\fad(1000,300}Let your eyes be filled enough with rage\Nto pierce the heart and the soul
+Dialogue: 0,0:18:04.32,0:18:07.55,Music,,0,0,0,,{\fad(1000,300}then soften because of the mortals' fireworks.
+Dialogue: 0,0:18:07.72,0:18:13.54,Music,,0,0,0,,{\fad(1000,300}Only when you bend down can you understand\Nthe hidden edge of the blade.
+Dialogue: 0,0:18:14.06,0:18:17.74,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:18:17.84,0:18:21.66,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:18:21.84,0:18:27.51,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:18:27.77,0:18:31.44,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:18:31.65,0:18:35.22,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:18:35.34,0:18:41.26,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:18:41.33,0:18:45.34,Music,,0,0,0,,{\fad(1000,300}The human mind is nature,\Nthe rain fell silently like an answer.
+Dialogue: 0,0:18:45.37,0:18:49.16,Music,,0,0,0,,{\fad(1000,300}Life and death are just moments away,\Nthere are many other solutions to grudges.
+Dialogue: 0,0:18:49.75,0:18:54.99,Music,,0,0,0,,{\fad(1000,300}Use your dusty heart\Nto depict the world.
+Dialogue: 0,0:18:55.06,0:18:58.94,Music,,0,0,0,,{\fad(1000,500}One stroke is for killing.\NAfter struggling for hundreds of years, I endured letting go.
+Dialogue: 0,0:18:58.98,0:19:02.78,Music,,0,0,0,,{\fad(1000,500}One stroke is for caring.\NEverywhere there is life, there are thousands of lights.
+Dialogue: 0,0:19:03.08,0:19:08.64,Music,,0,0,0,,{\fad(1000,300}Give up your mind to be refined\Nby this endless world.
+Dialogue: 0,0:19:09.28,0:19:15.50,Music,,0,0,0,,{\fad(1000,300}Snow falls as my hair turns white, winter withers\Nwhile prosperity sprouts in summer.
+Dialogue: 0,0:19:15.80,0:19:22.30,Music,,0,0,0,,{\fad(1000,300}I step into the world, with light at my fingertips,\Nthe law of cause and effect.
+Dialogue: 0,0:19:23.32,0:19:29.02,Music,,0,0,0,,{\fad(1000,300}I observe the vastness of heaven and earth so I can get rid of evil.
+Dialogue: 0,0:19:29.19,0:19:35.89,Music,,0,0,0,,{\fad(1000,300}Obsession arises from one thought, life and death arise from one thought.\NReincarnation is not to be feared.
+

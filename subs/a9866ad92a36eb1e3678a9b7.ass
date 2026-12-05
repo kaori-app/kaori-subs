@@ -1,0 +1,318 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Intro,Roboto,55,&H0054A6CB,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:51.09,0:01:52.09,Sub,,0,0,0,,Zhang Hu...
+Dialogue: 0,0:01:52.61,0:01:53.45,Sub,,0,0,0,,You...
+Dialogue: 0,0:01:56.41,0:01:57.77,Sub,,0,0,0,,You should leave.
+Dialogue: 0,0:02:00.25,0:02:01.65,Sub,,0,0,0,,I'll handle the body.
+Dialogue: 0,0:02:04.53,0:02:05.76,Sub,,0,0,0,,Come with me !
+Dialogue: 0,0:02:06.33,0:02:06.92,Sub,,0,0,0,,I...
+Dialogue: 0,0:02:10.37,0:02:12.09,Sub,,0,0,0,,I'll stay to clean things up.
+Dialogue: 0,0:02:12.21,0:02:13.32,Sub,,0,0,0,,I'll find an excuse
+Dialogue: 0,0:02:13.33,0:02:14.69,Sub,,0,0,0,,so no one will suspect me.
+Dialogue: 0,0:02:15.21,0:02:16.93,Sub,,0,0,0,,It will be best for both of us.
+Dialogue: 0,0:02:19.45,0:02:20.24,Sub,,0,0,0,,Fine...
+Dialogue: 0,0:02:22.13,0:02:23.96,Sub,,0,0,0,,Wang Lin, take care.
+Dialogue: 0,0:02:26.33,0:02:28.17,Sub,,0,0,0,,It's the law of the jungle
+Dialogue: 0,0:02:28.53,0:02:30.41,Sub,,0,0,0,,and I might be the next one.
+Dialogue: 0,0:02:42.89,0:02:45.81,Sub,,0,0,0,,Senior, why can't I condense spiritual energy ?
+Dialogue: 0,0:02:58.53,0:02:59.53,Sub,,0,0,0,,Senior...
+Dialogue: 0,0:02:59.77,0:03:01.69,Sub,,0,0,0,,Is there something wrong with my cultivation ?
+Dialogue: 0,0:03:02.29,0:03:04.76,Sub,,0,0,0,,There's a plant called the Qi Scattering Grass.
+Dialogue: 0,0:03:05.89,0:03:07.12,Sub,,0,0,0,,If you're poisoned by it,
+Dialogue: 0,0:03:07.13,0:03:09.13,Sub,,0,0,0,,you can no longer condense spiritual energy
+Dialogue: 0,0:03:09.17,0:03:11.24,Sub,,0,0,0,,and your cultivation cannot advance.
+Dialogue: 0,0:03:11.97,0:03:13.20,Sub,,0,0,0,,Someone poisoned you.
+Dialogue: 0,0:03:13.65,0:03:15.08,Sub,,0,0,0,,Do you know who it might be ?
+Dialogue: 0,0:03:17.77,0:03:19.44,Sub,,0,0,0,,This pill and bag of holding
+Dialogue: 0,0:03:19.45,0:03:22.00,Sub,,0,0,0,,are gifts for you, my disciple.
+Dialogue: 0,0:03:22.81,0:03:23.84,Sub,,0,0,0,,Listen to me.
+Dialogue: 0,0:03:24.25,0:03:25.85,Sub,,0,0,0,,That cheap master of yours,
+Dialogue: 0,0:03:25.89,0:03:26.96,Sub,,0,0,0,,just kill him !
+Dialogue: 0,0:03:27.21,0:03:28.09,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:03:28.13,0:03:29.37,Sub,,0,0,0,,you're knowledgeable.
+Dialogue: 0,0:03:29.57,0:03:30.52,Sub,,0,0,0,,Do you know
+Dialogue: 0,0:03:30.53,0:03:32.53,Sub,,0,0,0,,how to cure this poison ?
+Dialogue: 0,0:03:33.01,0:03:35.33,Sub,,0,0,0,,The only option is to fight poison with poison.
+Dialogue: 0,0:03:35.45,0:03:37.24,Sub,,0,0,0,,But can you endure the pain ?
+Dialogue: 0,0:03:39.09,0:03:40.52,Sub,,0,0,0,,As long as I can keep cultivating,
+Dialogue: 0,0:03:40.53,0:03:41.73,Sub,,0,0,0,,I'm not afraid !
+Dialogue: 0,0:03:47.25,0:03:49.29,Sub,,0,0,0,,Don't be late for the sect gathering !
+Dialogue: 0,0:03:50.13,0:03:51.76,Sub,,0,0,0,,The Xuan Dao Sect is arriving soon...
+Dialogue: 0,0:03:52.21,0:03:53.41,Sub,,0,0,0,,Senior Brother, wait for me !
+Dialogue: 0,0:03:53.65,0:03:54.28,Sub,,0,0,0,,Hurry up !
+Dialogue: 0,0:03:56.33,0:03:57.12,Sub,,0,0,0,,Wow !
+Dialogue: 0,0:03:58.25,0:03:59.04,Sub,,0,0,0,,Wow !
+Dialogue: 0,0:04:09.61,0:04:11.56,Sub,,0,0,0,,Ouyang Dao from the Xuan Dao Sect
+Dialogue: 0,0:04:11.57,0:04:14.16,Sub,,0,0,0,,has arrived with his disciples.
+Dialogue: 0,0:04:15.25,0:04:16.77,Sub,,0,0,0,,Look at the sky !
+Dialogue: 0,0:04:25.41,0:04:26.72,Sub,,0,0,0,,So impressive !
+Dialogue: 0,0:04:26.73,0:04:27.72,Sub,,0,0,0,,Be quiet,
+Dialogue: 0,0:04:27.73,0:04:29.84,Sub,,0,0,0,,don't flatter them.
+Dialogue: 0,0:04:34.61,0:04:36.16,Sub,,0,0,0,,Wow, so impressive !
+Dialogue: 0,0:04:41.05,0:04:44.01,Sub,,0,0,0,,It's the Xuan Dao Sect's guardian beast: the Thousand-legged Centipede.
+Dialogue: 0,0:04:44.05,0:04:47.20,Sub,,0,0,0,,Judging by its size, it must be over 300 years old.
+Dialogue: 0,0:04:47.89,0:04:48.84,Sub,,0,0,0,,Stay away from it,
+Dialogue: 0,0:04:49.09,0:04:51.32,Sub,,0,0,0,,its poison could kill you instantly !
+Dialogue: 0,0:04:51.89,0:04:53.33,Sub,,0,0,0,,Over 300 years...
+Dialogue: 0,0:04:53.37,0:04:54.56,Sub,,0,0,0,,This centipede is perfect.
+Dialogue: 0,0:05:21.73,0:05:24.33,Card,,0,0,0,,{\pos(377,528)\fad(300,300)}Liu Mei\NXuan Dao Sect disciple\N12th layer of Qi Condensation
+Dialogue: 0,0:05:22.73,0:05:23.68,Sub,,0,0,0,,The cultivation world
+Dialogue: 0,0:05:23.69,0:05:25.77,Sub,,0,0,0,,has such beautiful female cultivators ?
+Dialogue: 0,0:05:26.25,0:05:28.48,Sub,,0,0,0,,Our prettiest Senior Sister Zhou
+Dialogue: 0,0:05:28.49,0:05:30.60,Sub,,0,0,0,,doesn't even compare to her pinky.
+Dialogue: 0,0:05:33.85,0:05:37.16,Sub,,0,0,0,,Is this the power of love ?
+Dialogue: 0,0:05:37.85,0:05:40.24,Sub,,0,0,0,,If I had such a beautiful fairy,
+Dialogue: 0,0:05:41.33,0:05:43.49,Sub,,0,0,0,,I'd die without regrets.
+Dialogue: 0,0:05:43.77,0:05:45.53,Sub,,0,0,0,,She's so beautiful...
+Dialogue: 0,0:06:14.13,0:06:15.60,Sub,,0,0,0,,My fairy, I'm here !
+Dialogue: 0,0:06:15.69,0:06:17.21,Sub,,0,0,0,,She's mine!
+Dialogue: 0,0:06:17.73,0:06:19.25,Sub,,0,0,0,,No, she's mine !
+Dialogue: 0,0:06:21.13,0:06:22.00,Sub,,0,0,0,,Break !
+Dialogue: 0,0:06:29.57,0:06:31.52,Sub,,0,0,0,,I was born with a pure Water Spirit Root.
+Dialogue: 0,0:06:31.65,0:06:32.96,Sub,,0,0,0,,Among my peers,
+Dialogue: 0,0:06:32.97,0:06:35.36,Sub,,0,0,0,,no one can resist my charm.
+Dialogue: 0,0:06:35.97,0:06:38.61,Sub,,0,0,0,,This guy is only at the 1st layer of Qi Condensation
+Dialogue: 0,0:06:38.69,0:06:41.09,Sub,,0,0,0,,but he was the first to recover his senses.
+Dialogue: 0,0:06:41.29,0:06:42.65,Sub,,0,0,0,,Weird...
+Dialogue: 0,0:06:42.69,0:06:46.28,Sub,,0,0,0,,When did the Xuan Dao Sect start practicing charm spells ?
+Dialogue: 0,0:06:47.17,0:06:48.88,Sub,,0,0,0,,That's really despicable.
+Dialogue: 0,0:06:52.69,0:06:55.08,Sub,,0,0,0,,My disciple has a pure Water Spirit Root.
+Dialogue: 0,0:06:55.41,0:06:57.60,Sub,,0,0,0,,You really are fools
+Dialogue: 0,0:06:57.61,0:06:59.24,Sub,,0,0,0,,for calling it a spell.
+Dialogue: 0,0:06:59.25,0:07:00.48,Sub,,0,0,0,,How utterly ridiculous.
+Dialogue: 0,0:06:59.09,0:07:01.93,Card,,0,0,0,,{\pos(348,541)\fad(300,300)}Qin Gulei\NXuan Dao Sect Elder\NPeak Late stage\NFoundation Establishment
+Dialogue: 0,0:07:02.73,0:07:05.53,Card,,0,0,0,,{\pos(1579,531)\fad(300,300)}Ouyang Dao\NXuan Dao Sect Elder\NPeak Late stage\NFoundation Establishment
+Dialogue: 0,0:07:02.81,0:07:03.60,Sub,,0,0,0,,Junior Brother,
+Dialogue: 0,0:07:04.01,0:07:06.12,Sub,,0,0,0,,I can see that among the Heng Yue Sect disciples,
+Dialogue: 0,0:07:06.13,0:07:07.93,Sub,,0,0,0,,none have such a pure Spirit Root.
+Dialogue: 0,0:07:07.97,0:07:09.88,Sub,,0,0,0,,It's no wonder that fellow cultivator Daoxu
+Dialogue: 0,0:07:09.89,0:07:11.32,Sub,,0,0,0,,couldn't tell the difference.
+Dialogue: 0,0:07:12.77,0:07:14.00,Sub,,0,0,0,,I see...
+Dialogue: 0,0:07:14.37,0:07:19.12,Sub,,0,0,0,,It's too early to be saying such harsh words.
+Dialogue: 0,0:07:20.73,0:07:21.72,Sub,,0,0,0,,Fellow cultivator Huanglong.
+Dialogue: 0,0:07:22.97,0:07:26.00,Sub,,0,0,0,,You must be tired from your trip
+Dialogue: 0,0:07:26.01,0:07:27.80,Sub,,0,0,0,,so you can rest for a few days.
+Dialogue: 0,0:07:28.57,0:07:31.44,Sub,,0,0,0,,As for the competition between disciples,
+Dialogue: 0,0:07:32.13,0:07:34.60,Sub,,0,0,0,,it will begin in 3 days.
+Dialogue: 0,0:07:34.61,0:07:36.24,Sub,,0,0,0,,Review your judgement after it.
+Dialogue: 0,0:07:54.13,0:07:55.05,Sub,,0,0,0,,Wang Zhuo,
+Dialogue: 0,0:07:55.57,0:07:58.00,Sub,,0,0,0,,you'll guide the Xuan Dao Sect's disciples.
+Dialogue: 0,0:07:58.41,0:07:59.80,Sub,,0,0,0,,If you mess up,
+Dialogue: 0,0:08:00.29,0:08:01.68,Sub,,0,0,0,,I won't spare you.
+Dialogue: 0,0:08:02.13,0:08:03.00,Sub,,0,0,0,,Don't worry Master.
+Dialogue: 0,0:08:03.61,0:08:05.20,Sub,,0,0,0,,Disciple will take care of
+Dialogue: 0,0:08:05.21,0:08:07.00,Sub,,0,0,0,,the Seniors from the Xuan Dao Sect.
+Dialogue: 0,0:08:11.77,0:08:13.68,Sub,,0,0,0,,This centipede really is magnificent !
+Dialogue: 0,0:08:16.09,0:08:16.88,Sub,,0,0,0,,Step back !
+Dialogue: 0,0:08:17.13,0:08:18.04,Sub,,0,0,0,,It's aggressive !
+Dialogue: 0,0:08:21.29,0:08:22.96,Sub,,0,0,0,,During your stay at Heng Yue Sect,
+Dialogue: 0,0:08:23.37,0:08:25.28,Sub,,0,0,0,,we will take care of trivial tasks
+Dialogue: 0,0:08:25.97,0:08:27.61,Sub,,0,0,0,,such as feeding your beast.
+Dialogue: 0,0:08:27.77,0:08:28.36,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:08:29.41,0:08:32.40,Sub,,0,0,0,,you'll feed the centipede for the next few days.
+Dialogue: 0,0:08:40.41,0:08:41.76,Sub,,0,0,0,,This beast is dangerous.
+Dialogue: 0,0:08:42.21,0:08:44.48,Sub,,0,0,0,,First I'll suppress the poison in your body
+Dialogue: 0,0:08:44.49,0:08:46.17,Sub,,0,0,0,,so you can use some spiritual energy.
+Dialogue: 0,0:08:46.69,0:08:49.61,Sub,,0,0,0,,But it'll only last half an incense stick of time.
+Dialogue: 0,0:08:46.69,0:08:49.61,Second,,0,0,0,,Note: 1 incense stick of time = 15 min
+Dialogue: 0,0:08:49.65,0:08:51.81,Sub,,0,0,0,,Thanks Senior, it'll be enough.
+Dialogue: 0,0:09:41.49,0:09:42.77,Sub,,0,0,0,,That's enough.
+Dialogue: 0,0:09:57.81,0:09:59.85,Sub,,0,0,0,,The centipede is a poisonous beast,
+Dialogue: 0,0:09:59.89,0:10:02.32,Sub,,0,0,0,,of course it recovered quickly from the sedative.
+Dialogue: 0,0:10:49.89,0:10:52.24,Sub,,0,0,0,,This venom is too strong...
+Dialogue: 0,0:11:09.77,0:11:10.89,Sub,,0,0,0,,If you die now,
+Dialogue: 0,0:11:10.89,0:11:12.88,Sub,,0,0,0,,I'll be lonely for a few more centuries.
+Dialogue: 0,0:11:12.89,0:11:14.36,Sub,,0,0,0,,I won't die yet,
+Dialogue: 0,0:11:14.41,0:11:15.80,Sub,,0,0,0,,I must free you first, Senior.
+Dialogue: 0,0:11:17.77,0:11:20.28,Sub,,0,0,0,,Try circulating your spiritual energy.
+Dialogue: 0,0:11:33.93,0:11:35.45,Sub,,0,0,0,,2nd layer of Qi Condensation ?
+Dialogue: 0,0:11:40.89,0:11:42.05,Sub,,0,0,0,,4th layer...
+Dialogue: 0,0:11:42.33,0:11:43.33,Sub,,0,0,0,,5th layer...
+Dialogue: 0,0:11:49.93,0:11:52.13,Sub,,0,0,0,,14th layer of Qi Condensation !
+Dialogue: 0,0:11:56.77,0:12:00.01,Card,,0,0,0,,{\pos(1625,500)\fad(300,300)}Wang Lin\NHeng Yue Sect disciple\N14th layer of Qi Condensation
+Dialogue: 0,0:12:03.33,0:12:04.17,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:12:04.25,0:12:06.36,Sub,,0,0,0,,how did I breakthrough to the 14th layer ?
+Dialogue: 0,0:12:06.61,0:12:09.29,Sub,,0,0,0,,The centipede's venom opened all the restraints in your body
+Dialogue: 0,0:12:09.29,0:12:11.85,Sub,,0,0,0,,and released all the spiritual energy you accumulated
+Dialogue: 0,0:12:11.85,0:12:13.81,Sub,,0,0,0,,which helped you to breakthrough.
+Dialogue: 0,0:12:15.49,0:12:16.20,Sub,,0,0,0,,Wang Lin !
+Dialogue: 0,0:12:19.77,0:12:22.04,Sub,,0,0,0,,That Heng Yue disciple was right,
+Dialogue: 0,0:12:22.05,0:12:23.64,Sub,,0,0,0,,you really were hiding here.
+Dialogue: 0,0:12:24.41,0:12:27.88,Sub,,0,0,0,,I wonder why you were so eager to find me.
+Dialogue: 0,0:12:28.81,0:12:29.68,Sub,,0,0,0,,Stop pretending !
+Dialogue: 0,0:12:30.29,0:12:32.24,Sub,,0,0,0,,Our guardian centipede
+Dialogue: 0,0:12:32.25,0:12:33.61,Sub,,0,0,0,,is suddenly weakened.
+Dialogue: 0,0:12:33.65,0:12:34.59,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:12:34.61,0:12:36.01,Sub,,0,0,0,,this was your doing !
+Dialogue: 0,0:12:38.29,0:12:39.29,Sub,,0,0,0,,Weird...
+Dialogue: 0,0:12:39.49,0:12:40.88,Sub,,0,0,0,,It was fine when I fed it.
+Dialogue: 0,0:12:41.53,0:12:43.17,Sub,,0,0,0,,How could this have happened ?
+Dialogue: 0,0:12:47.97,0:12:49.60,Sub,,0,0,0,,Little friend, wait a moment.
+Dialogue: 0,0:12:59.01,0:12:59.89,Sub,,0,0,0,,Master...
+Dialogue: 0,0:13:07.81,0:13:09.56,Sub,,0,0,0,,This is the Heng Yue Sect
+Dialogue: 0,0:13:09.57,0:13:11.81,Sub,,0,0,0,,and the competition hasn't started yet.
+Dialogue: 0,0:13:11.81,0:13:13.76,Sub,,0,0,0,,If you harm someone now,
+Dialogue: 0,0:13:13.77,0:13:16.36,Sub,,0,0,0,,it would dishonor the Xuan Dao Sect.
+Dialogue: 0,0:13:16.37,0:13:18.76,Sub,,0,0,0,,Think carefully about this.
+Dialogue: 0,0:13:31.93,0:13:33.04,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:13:33.33,0:13:34.36,Sub,,0,0,0,,see you at the competition.
+Dialogue: 0,0:13:38.97,0:13:41.65,Card,,0,0,0,,{\pos(321,477)\fad(300,300)}Wang Lin's room\NHeng Yue Sect
+Dialogue: 0,0:13:39.85,0:13:41.40,Sub,,0,0,0,,Thank you for saving me earlier.
+Dialogue: 0,0:13:43.17,0:13:44.88,Sub,,0,0,0,,You're my disciple,
+Dialogue: 0,0:13:44.89,0:13:47.36,Sub,,0,0,0,,I can't let outsiders bully you.
+Dialogue: 0,0:13:49.26,0:13:51.13,Sub,,0,0,0,,Why are you still at the 1st layer ?
+Dialogue: 0,0:13:51.37,0:13:52.45,Sub,,0,0,0,,Didn't you have...
+Dialogue: 0,0:13:54.13,0:13:56.96,Sub,,0,0,0,,Have you been slacking off lately ?
+Dialogue: 0,0:14:00.13,0:14:02.25,Sub,,0,0,0,,You're already at the 14th layer.
+Dialogue: 0,0:14:02.29,0:14:03.89,Sub,,0,0,0,,The cultivation world is dangerous
+Dialogue: 0,0:14:03.89,0:14:07.29,Sub,,0,0,0,,so I'll teach you how to hide your cultivation.
+Dialogue: 0,0:14:10.77,0:14:12.20,Sub,,0,0,0,,Is disciple too slow ?
+Dialogue: 0,0:14:12.81,0:14:14.16,Sub,,0,0,0,,I'll cultivate harder then.
+Dialogue: 0,0:14:15.53,0:14:18.28,Sub,,0,0,0,,This kid seems honest but is actually cunning.
+Dialogue: 0,0:14:18.97,0:14:21.64,Sub,,0,0,0,,I'm sure he's the one who killed Liu Shulang.
+Dialogue: 0,0:14:22.29,0:14:24.32,Sub,,0,0,0,,But he must be at the 3rd layer
+Dialogue: 0,0:14:24.33,0:14:26.13,Sub,,0,0,0,,in order to survive a Soul Search.
+Dialogue: 0,0:14:26.17,0:14:27.28,Sub,,0,0,0,,When that happens,
+Dialogue: 0,0:14:27.29,0:14:29.00,Sub,,0,0,0,,the treasure you are hiding
+Dialogue: 0,0:14:29.01,0:14:30.40,Sub,,0,0,0,,will be mine !
+Dialogue: 0,0:14:31.61,0:14:32.80,Sub,,0,0,0,,The competition is near
+Dialogue: 0,0:14:32.81,0:14:36.00,Sub,,0,0,0,,go ahead and reach the 3rd layer of Qi Condensation
+Dialogue: 0,0:14:36.01,0:14:37.72,Sub,,0,0,0,,so I can be proud of you.
+Dialogue: 0,0:14:38.17,0:14:38.84,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:14:40.09,0:14:41.69,Sub,,0,0,0,,Master, have some tea.
+Dialogue: 0,0:14:41.77,0:14:42.28,Sub,,0,0,0,,Sure.
+Dialogue: 0,0:14:47.05,0:14:50.25,Card,,0,0,0,,{\pos(1588,455)\fad(300,300)}Pine Peak Mountain\NHeng Yue Sect
+Dialogue: 0,0:15:22.71,0:15:32.05,Sub,,0,0,0,,Note: It doesn't make any sense for these characters to be here right now, it's pure fanservice because the adaptation was supposed to only be 24 episodes long.
+Dialogue: 0,0:15:33.61,0:15:37.01,Card,,0,0,0,,{\pos(458,521)\fad(300,300)}Li Muwan\NLuo River Sect\N12th layer of Qi Condensation
+Dialogue: 0,0:15:45.41,0:15:47.72,Sub,,0,0,0,,Our Luo River Sect doesn't do such competitions.
+Dialogue: 0,0:15:49.05,0:15:50.04,Sub,,0,0,0,,Let's watch it.
+Dialogue: 0,0:15:50.97,0:15:52.52,Sub,,0,0,0,,The people of Zhao are more combative than us.
+Dialogue: 0,0:15:52.53,0:15:54.17,Sub,,0,0,0,,Our countries are distant
+Dialogue: 0,0:15:54.21,0:15:57.13,Sub,,0,0,0,,so if our master didn't need Dao Fruits for alchemy
+Dialogue: 0,0:15:57.21,0:15:58.72,Sub,,0,0,0,,from the Xuan Dao Sect
+Dialogue: 0,0:15:58.73,0:16:01.16,Sub,,0,0,0,,and activated the Ancient Teleportation Formations,
+Dialogue: 0,0:16:01.17,0:16:02.01,Sub,,0,0,0,,we...
+Dialogue: 0,0:16:02.05,0:16:04.73,Sub,,0,0,0,,would never have been able to come here.
+Dialogue: 0,0:16:01.97,0:16:05.33,Card,,0,0,0,,{\pos(400,465)\fad(300,300)}Li Qiqing\NLuo River Sect disciple\NMiddle stage Foundation Establishment
+Dialogue: 0,0:16:05.85,0:16:08.25,Sub,,0,0,0,,Their cultivators focus mostly on combat
+Dialogue: 0,0:16:08.25,0:16:09.72,Sub,,0,0,0,,unlike us from the Burning Fire country
+Dialogue: 0,0:16:09.73,0:16:11.92,Sub,,0,0,0,,who focus on refining pills and artifacts.
+Dialogue: 0,0:16:12.57,0:16:13.61,Sub,,0,0,0,,Little sister,
+Dialogue: 0,0:16:14.01,0:16:15.77,Sub,,0,0,0,,you've had an easy life
+Dialogue: 0,0:16:15.89,0:16:18.13,Sub,,0,0,0,,and don't know the dangers of the world.
+Dialogue: 0,0:16:18.41,0:16:20.40,Sub,,0,0,0,,I hope you'll get to travel more
+Dialogue: 0,0:16:20.69,0:16:22.53,Sub,,0,0,0,,and learn to be cautious.
+Dialogue: 0,0:16:31.13,0:16:31.97,Sub,,0,0,0,,Look !
+Dialogue: 0,0:16:37.25,0:16:40.09,Sub,,0,0,0,,This competition will be a king of the hill.
+Dialogue: 0,0:16:40.33,0:16:42.68,Sub,,0,0,0,,The last disciple standing
+Dialogue: 0,0:16:42.69,0:16:45.28,Sub,,0,0,0,,will determine the winning sect.
+Dialogue: 0,0:16:46.17,0:16:47.33,Sub,,0,0,0,,I officially declare
+Dialogue: 0,0:16:47.33,0:16:50.28,Sub,,0,0,0,,that the competition between the Heng Yue Sect and the Xuan Dao Sect
+Dialogue: 0,0:16:50.29,0:16:51.92,Sub,,0,0,0,,begins now !
+Dialogue: 0,0:17:02.17,0:17:03.77,Sub,,0,0,0,,I'm Zhang Kuang from the Heng Yue Sect,
+Dialogue: 0,0:17:03.77,0:17:05.21,Sub,,0,0,0,,please enlighten me.
+Dialogue: 0,0:17:05.49,0:17:06.76,Sub,,0,0,0,,Senior Zhang's lotus sword qi
+Dialogue: 0,0:17:06.77,0:17:09.40,Sub,,0,0,0,,could easily defeat 10 of them.
+Dialogue: 0,0:17:12.41,0:17:13.24,Sub,,0,0,0,,What's going on ?
+Dialogue: 0,0:17:19.09,0:17:22.41,Card,,0,0,0,,{\pos(358,520)\fad(300,300)}Zhou Peng\NXuan Dao Sect disciple\N13th layer of Qi Condensation
+Dialogue: 0,0:17:29.01,0:17:30.68,Sub,,0,0,0,,What's your name ?
+Dialogue: 0,0:18:03.29,0:18:05.09,Sub,,0,0,0,,13th layer of Qi Condensation ?
+Dialogue: 0,0:18:05.61,0:18:08.04,Sub,,0,0,0,,I'm the Xuan Dao Sect's top disciple,
+Dialogue: 0,0:18:08.05,0:18:09.08,Sub,,0,0,0,,Zhou Peng.
+Dialogue: 0,0:18:10.05,0:18:10.60,Sub,,0,0,0,,You...
+Dialogue: 0,0:18:11.17,0:18:12.68,Sub,,0,0,0,,As a token of our sincerity,
+Dialogue: 0,0:18:12.69,0:18:14.60,Sub,,0,0,0,,we wish to minimize injuries this time.
+Dialogue: 0,0:18:14.61,0:18:17.20,Sub,,0,0,0,,Let this one match decide it all.
+Dialogue: 0,0:18:17.97,0:18:21.84,Sub,,0,0,0,,If one of your disciples can beat him,
+Dialogue: 0,0:18:21.85,0:18:23.84,Sub,,0,0,0,,then the Heng Yue Sect wins.
+Dialogue: 0,0:18:25.73,0:18:27.29,Sub,,0,0,0,,The Xuan Dao Sect
+Dialogue: 0,0:18:27.33,0:18:30.49,Sub,,0,0,0,,actually sent their top disciple at the 13th layer to bully them ?
+Dialogue: 0,0:18:30.89,0:18:34.25,Card,,0,0,0,,{\pos(390,523)\fad(300,300)}Lu Song\NHeng Yue Sect disciple\N10th layer of Qi Condensation
+Dialogue: 0,0:18:34.57,0:18:35.81,Sub,,0,0,0,,Senior Brother Lu Song !
+Dialogue: 0,0:18:35.85,0:18:38.14,Sub,,0,0,0,,He's the best disciple Heng Yue had in the past century.
+Dialogue: 0,0:18:38.16,0:18:39.60,Sub,,0,0,0,,I'm sure he'll win !
+Dialogue: 0,0:18:40.17,0:18:42.12,Sub,,0,0,0,,Lu Song's sword qi is impressive.
+Dialogue: 0,0:18:42.61,0:18:43.61,Sub,,0,0,0,,However...
+Dialogue: 0,0:18:44.09,0:18:45.29,Sub,,0,0,0,,He can't beat him.
+Dialogue: 0,0:18:46.21,0:18:47.36,Sub,,0,0,0,,Let me try !
+Dialogue: 0,0:18:52.41,0:18:53.12,Sub,,0,0,0,,You...
+Dialogue: 0,0:18:53.77,0:18:55.92,Sub,,0,0,0,,Your cultivation isn't high enough.
+Dialogue: 0,0:19:25.53,0:19:26.09,Sub,,0,0,0,,Go !
+Dialogue: 0,0:19:55.17,0:19:56.44,Sub,,0,0,0,,Who's next !?
+Dialogue: 0,0:20:03.85,0:20:06.65,Sub,,0,0,0,,The Heng Yue Sect really is worthless.
+Dialogue: 0,0:20:09.81,0:20:11.32,Sub,,0,0,0,,You're just a bunch of trash !
+Dialogue: 0,0:20:34.34,0:22:36.26,Note,,0,0,0,,{\fad(1000,1000)}A breakthrough in cultivation is when a character levels up and overcomes their current bottleneck in cultivation. Breakthroughs are always important moments because they mean an increase in power.\NCultivation realms for Qi Condensation are segmented into layers numbered from 1 to 15.\NLater cultivation realms are segmented between early stage, middle stage, late stage and peak late stage.\NWhether it's going from a sub-level to another one or advancing to the next realm of cultivation, it always involves a breakthrough.\N\NA LOT of stuff is getting cut & rewritten here, I won't go over all of it because there is just too much and most of it won't have too many consequences. Just know that novel Wang Lin doesn't go from layer 1 to layer 14 in one go but has to work for it.
+Dialogue: 0,0:20:39.89,0:20:45.53,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:20:42.54,0:20:45.53,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:20:46.17,0:20:51.13,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:20:48.01,0:20:51.13,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:20:51.29,0:20:57.05,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:20:57.17,0:21:02.77,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:21:03.05,0:21:08.37,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:21:04.93,0:21:08.37,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:21:08.65,0:21:13.97,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:21:10.55,0:21:13.97,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:21:14.01,0:21:19.69,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:21:16.89,0:21:19.69,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:21:20.13,0:21:24.33,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:21:22.29,0:21:24.33,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:21:24.41,0:21:27.65,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:21:27.69,0:21:30.73,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:21:30.86,0:21:36.29,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:21:32.55,0:21:36.29,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:21:36.29,0:21:39.41,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:21:39.41,0:21:42.45,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:21:42.45,0:21:47.81,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:21:44.33,0:21:47.81,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:21:47.81,0:21:50.77,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:21:50.77,0:21:53.57,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:21:53.57,0:21:59.05,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:21:55.61,0:21:59.05,Music,,0,0,0,,{\fad(500,700)}I'll still fight.
+Dialogue: 0,0:21:59.25,0:22:02.41,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:22:02.41,0:22:05.45,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:22:05.45,0:22:11.13,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:22:07.77,0:22:11.13,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

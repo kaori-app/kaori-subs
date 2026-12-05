@@ -1,0 +1,271 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:52.01,0:01:52.93,Sub,,0,0,0,,Did you hear ?
+Dialogue: 0,0:01:53.05,0:01:55.53,Sub,,0,0,0,,Someone is targeted by the Hundred Days Execution Order.
+Dialogue: 0,0:01:55.57,0:01:57.37,Sub,,0,0,0,,He also killed a group of Core Formation cultivators.
+Dialogue: 0,0:01:57.45,0:02:00.45,Sub,,0,0,0,,I heard ! Even the Grand Elder was killed !
+Dialogue: 0,0:02:00.53,0:02:01.81,Sub,,0,0,0,,This is too sinister...
+Dialogue: 0,0:02:02.01,0:02:03.33,Sub,,0,0,0,,Is he Nascent Soul ?
+Dialogue: 0,0:02:05.65,0:02:06.65,Sub,,0,0,0,,This is... wait...
+Dialogue: 0,0:02:17.01,0:02:18.13,Sub,,0,0,0,,It's him !
+Dialogue: 0,0:02:18.25,0:02:19.53,Sub,,0,0,0,,Run ! Quick !
+Dialogue: 0,0:02:28.57,0:02:30.33,Sub,,0,0,0,,This fiend broke Xue Ming's formation
+Dialogue: 0,0:02:30.57,0:02:32.05,Sub,,0,0,0,,like it was nothing...
+Dialogue: 0,0:02:32.97,0:02:34.45,Sub,,0,0,0,,If we obey him,
+Dialogue: 0,0:02:34.89,0:02:36.37,Sub,,0,0,0,,we might be able to survive.
+Dialogue: 0,0:02:36.65,0:02:38.49,Sub,,0,0,0,,This person's strength is terrifying.
+Dialogue: 0,0:02:38.89,0:02:40.89,Sub,,0,0,0,,We must be very careful.
+Dialogue: 0,0:02:42.05,0:02:44.65,Sub,,0,0,0,,It seems becoming his disciple was the right choice.
+Dialogue: 0,0:02:44.93,0:02:46.01,Sub,,0,0,0,,If I follow him,
+Dialogue: 0,0:02:46.25,0:02:47.77,Sub,,0,0,0,,I'll be able to do as I please
+Dialogue: 0,0:02:47.77,0:02:49.33,Sub,,0,0,0,,in the outer Sea of Devils.
+Dialogue: 0,0:02:49.97,0:02:52.81,Sub,,0,0,0,,I need to establish a foothold in the Sea of Devils
+Dialogue: 0,0:02:53.49,0:02:56.45,Sub,,0,0,0,,and the Fighting Evil Sect is my best choice for that.
+Dialogue: 0,0:02:59.93,0:03:02.17,Sub,,0,0,0,,I used a bit too much of my Ji Realm earlier
+Dialogue: 0,0:03:02.69,0:03:03.65,Sub,,0,0,0,,but it's okay.
+Dialogue: 0,0:03:03.93,0:03:05.29,Sub,,0,0,0,,It should recover quickly
+Dialogue: 0,0:03:05.29,0:03:07.17,Sub,,0,0,0,,if I nourish it within my Sea of Consciousness.
+Dialogue: 0,0:03:12.33,0:03:13.81,Sub,,0,0,0,,He actually did it....
+Dialogue: 0,0:03:14.65,0:03:15.89,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:03:16.89,0:03:19.29,Sub,,0,0,0,,I am the strongest person below Nascent Soul.
+Dialogue: 0,0:03:22.73,0:03:24.49,Sub,,0,0,0,,When I first met him,
+Dialogue: 0,0:03:25.29,0:03:26.93,Sub,,0,0,0,,I thought he was Sun Youcai.
+Dialogue: 0,0:03:27.17,0:03:29.01,Sub,,0,0,0,,I nearly caused a misunderstanding.
+Dialogue: 0,0:03:30.13,0:03:33.49,Sub,,0,0,0,,Had we really fought back then,
+Dialogue: 0,0:03:34.21,0:03:36.89,Sub,,0,0,0,,he would've slaughtered everyone present.
+Dialogue: 0,0:03:37.73,0:03:41.81,Sub,,0,0,0,,He wouldn't even have shown an ounce of mercy towards me.
+Dialogue: 0,0:03:42.65,0:03:43.89,Sub,,0,0,0,,You don't need to worry.
+Dialogue: 0,0:03:44.49,0:03:46.21,Sub,,0,0,0,,After I'm done with all this,
+Dialogue: 0,0:03:46.21,0:03:48.45,Sub,,0,0,0,,I'll take you back to the Burning Fire Alliance.
+Dialogue: 0,0:04:10.97,0:04:14.21,Sub,,0,0,0,,Fellow cultivator afflicted by the Hundred Days Execution Order,
+Dialogue: 0,0:04:14.25,0:04:17.09,Sub,,0,0,0,,Grand Elder Qian Kun provoked you
+Dialogue: 0,0:04:17.57,0:04:19.21,Sub,,0,0,0,,and killing him was justified.
+Dialogue: 0,0:04:19.45,0:04:22.61,Sub,,0,0,0,,You already killed dozens of our disciples.
+Dialogue: 0,0:04:23.09,0:04:24.09,Sub,,0,0,0,,However...
+Dialogue: 0,0:04:24.41,0:04:28.93,Sub,,0,0,0,,Do you truly think my Fighting Evil Sect is made of lambs to prey on ?
+Dialogue: 0,0:04:29.97,0:04:34.49,Sub,,0,0,0,,Formation !
+Dialogue: 0,0:04:34.73,0:04:35.85,Sub,,0,0,0,,10 000 cultivators in a formation...
+Dialogue: 0,0:04:35.85,0:04:41.57,Sub,,0,0,0,,The headquarters of the Fighting Evil Sect has 13 562 members
+Dialogue: 0,0:04:41.89,0:04:43.77,Sub,,0,0,0,,and they're all here !
+Dialogue: 0,0:04:44.49,0:04:47.01,Sub,,0,0,0,,The Great Dragon Formation actually exists !
+Dialogue: 0,0:04:55.29,0:04:57.37,Card Hard,,0,0,0,,{\fad(300,000)\pos(1534,495)}Xie Donglai\NFighting Evil Sect Leader\NLate stage Core Formation
+Dialogue: 0,0:04:55.93,0:04:59.37,Sub,,0,0,0,,The Great Dragon Formation is the protection formation of the Fighting Evil Sect.
+Dialogue: 0,0:04:59.77,0:05:02.13,Sub,,0,0,0,,Unless you are a Nascent Soul cultivator,
+Dialogue: 0,0:05:02.29,0:05:03.53,Sub,,0,0,0,,it's impossible to break.
+Dialogue: 0,0:05:05.93,0:05:07.97,Sub,,0,0,0,,The formation isn't fully active yet.
+Dialogue: 0,0:05:07.97,0:05:11.65,Sub,,0,0,0,,My brother and I are Elders of a branch of the sect
+Dialogue: 0,0:05:11.93,0:05:15.65,Sub,,0,0,0,,Please let us negotiate with the Sect Leader for you.
+Dialogue: 0,0:05:15.89,0:05:16.77,Sub,,0,0,0,,Yes, yes !
+Dialogue: 0,0:05:17.17,0:05:19.49,Sub,,0,0,0,,We can still stop the formation now.
+Dialogue: 0,0:05:19.97,0:05:21.01,Sub,,0,0,0,,Once it's activated,
+Dialogue: 0,0:05:21.01,0:05:22.37,Sub,,0,0,0,,it will be too late.
+Dialogue: 0,0:05:23.17,0:05:25.85,Sub,,0,0,0,,Are you trying to pull a trick in front of Master ?
+Dialogue: 0,0:05:26.33,0:05:28.85,Sub,,0,0,0,,No need, just take care of Miss Li.
+Dialogue: 0,0:05:30.57,0:05:31.37,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:05:31.81,0:05:32.61,Sub,,0,0,0,,Senior !
+Dialogue: 0,0:05:34.37,0:05:35.25,Sub,,0,0,0,,Be careful...
+Dialogue: 0,0:05:39.93,0:05:42.25,Sub,,0,0,0,,They need to set up this big formation
+Dialogue: 0,0:05:42.33,0:05:43.93,Sub,,0,0,0,,so it's the perfect time to attack.
+Dialogue: 0,0:07:05.57,0:07:07.29,Sub,,0,0,0,,Formation, activate !
+Dialogue: 0,0:07:27.65,0:07:28.61,Sub,,0,0,0,,His cultivation...
+Dialogue: 0,0:07:28.89,0:07:32.61,Sub,,0,0,0,,went from Late stage to Peak Late stage Core Formation !
+Dialogue: 0,0:07:33.09,0:07:33.89,Sub,,0,0,0,,Wait,
+Dialogue: 0,0:07:33.89,0:07:35.45,Sub,,0,0,0,,he's still breaking through !
+Dialogue: 0,0:07:35.49,0:07:36.41,Sub,,0,0,0,,This is...
+Dialogue: 0,0:07:47.21,0:07:50.45,Card Hard,,0,0,0,,{\pos(1693,498)\fad(300,300)}Xie Donglai\NFighting Evil Sect Leader\NFalse Nascent Soul
+Dialogue: 0,0:07:53.33,0:07:54.81,Sub,,0,0,0,,False Nascent Soul realm...
+Dialogue: 0,0:07:55.13,0:07:56.21,Sub,,0,0,0,,False Nascent Soul
+Dialogue: 0,0:07:56.21,0:07:57.93,Sub,,0,0,0,,is below Early stage Nascent Soul.
+Dialogue: 0,0:07:57.93,0:07:59.73,Sub,,0,0,0,,But it's infinitely close to Nascent Soul.
+Dialogue: 0,0:08:00.01,0:08:01.45,Sub,,0,0,0,,The Fighting Evil Sect
+Dialogue: 0,0:08:01.65,0:08:03.53,Sub,,0,0,0,,doesn't accept traitors.
+Dialogue: 0,0:08:04.21,0:08:05.49,Sub,,0,0,0,,I thought he would win
+Dialogue: 0,0:08:05.61,0:08:07.01,Sub,,0,0,0,,but now the situation has changed...
+Dialogue: 0,0:08:07.13,0:08:08.21,Sub,,0,0,0,,He will lose !
+Dialogue: 0,0:08:09.77,0:08:11.53,Sub,,0,0,0,,He still has my Soul Blood...
+Dialogue: 0,0:08:11.97,0:08:13.09,Sub,,0,0,0,,If he dies,
+Dialogue: 0,0:08:13.09,0:08:14.85,Sub,,0,0,0,,I will die alongside him !
+Dialogue: 0,0:08:16.17,0:08:17.69,Sub,,0,0,0,,This Great Dragon Formation
+Dialogue: 0,0:08:17.69,0:08:19.77,Sub,,0,0,0,,must have some kind of weakness !
+Dialogue: 0,0:08:21.41,0:08:22.69,Sub,,0,0,0,,I have heard
+Dialogue: 0,0:08:22.69,0:08:24.21,Sub,,0,0,0,,the rumors about
+Dialogue: 0,0:08:24.21,0:08:26.13,Sub,,0,0,0,,what you did along the way.
+Dialogue: 0,0:08:26.41,0:08:29.05,Sub,,0,0,0,,No one below Nascent Soul can beat you.
+Dialogue: 0,0:08:29.93,0:08:33.53,Sub,,0,0,0,,But now, my cultivation is the equivalent of Nascent Soul !
+Dialogue: 0,0:08:34.09,0:08:36.93,Sub,,0,0,0,,Let's see if you can defeat me !
+Dialogue: 0,0:08:38.97,0:08:39.81,Sub,,0,0,0,,This formation...
+Dialogue: 0,0:08:48.17,0:08:49.97,Sub,,0,0,0,,The Myriad Blood Demon Formation...
+Dialogue: 0,0:08:50.13,0:08:52.01,Sub,,0,0,0,,I know that you broke
+Dialogue: 0,0:08:52.25,0:08:55.37,Sub,,0,0,0,,that traitor Xue Ming's Myriad Blood Demon Formation.
+Dialogue: 0,0:08:55.73,0:08:57.81,Sub,,0,0,0,,But the formation was only
+Dialogue: 0,0:08:58.73,0:09:01.25,Sub,,0,0,0,,a tenth of the power of the Great Dragon Formation !
+Dialogue: 0,0:09:01.61,0:09:03.37,Sub,,0,0,0,,You've gathered the spiritual energy
+Dialogue: 0,0:09:03.37,0:09:05.37,Sub,,0,0,0,,of 10 000 people on yourself.
+Dialogue: 0,0:09:05.45,0:09:08.01,Sub,,0,0,0,,You just temporarily increased your cultivation.
+Dialogue: 0,0:09:10.13,0:09:12.73,Sub,,0,0,0,,With my cultivation, it will only take an instant
+Dialogue: 0,0:09:12.73,0:09:14.41,Sub,,0,0,0,,to kill you !
+Dialogue: 0,0:09:27.57,0:09:30.01,Sub,,0,0,0,,Since I could break that Myriad Blood Demon Formation,
+Dialogue: 0,0:09:30.09,0:09:32.01,Sub,,0,0,0,,then I can break the Great Dragon Formation too !
+Dialogue: 0,0:09:40.21,0:09:41.17,Sub,,0,0,0,,You fool.
+Dialogue: 0,0:09:41.93,0:09:43.33,Sub,,0,0,0,,The might of a Nascent Soul
+Dialogue: 0,0:09:43.45,0:09:45.93,Sub,,0,0,0,,is not something a Junior like you can resist !
+Dialogue: 0,0:09:46.33,0:09:48.77,Sub,,0,0,0,,Since it operates like the Myriad Blood Demon Formation...
+Dialogue: 0,0:09:49.53,0:09:51.17,Sub,,0,0,0,,...he just needs to find its core !
+Dialogue: 0,0:09:54.97,0:09:56.41,Sub,,0,0,0,,Mere tricks !
+Dialogue: 0,0:10:08.93,0:10:10.17,Sub,,0,0,0,,The dragon's head !
+Dialogue: 0,0:10:11.01,0:10:12.61,Sub,,0,0,0,,Splendid !
+Dialogue: 0,0:10:13.17,0:10:15.37,Sub,,0,0,0,,It's been 100 years
+Dialogue: 0,0:10:15.65,0:10:18.25,Sub,,0,0,0,,since I have seen someone attack the formation !
+Dialogue: 0,0:10:21.49,0:10:23.57,Sub,,0,0,0,,It's time to eat !
+Dialogue: 0,0:10:24.37,0:10:26.77,Sub,,0,0,0,,A... a Nascent Soul cultivator !?
+Dialogue: 0,0:10:26.93,0:10:29.53,Sub,,0,0,0,,Wang Lin, you damn fiend !
+Dialogue: 0,0:10:37.29,0:10:39.37,Sub,,0,0,0,,Who gave you the audacity to challenge
+Dialogue: 0,0:10:39.41,0:10:40.85,Sub,,0,0,0,,our mighty sect
+Dialogue: 0,0:10:40.85,0:10:43.09,Sub,,0,0,0,,with such little strength ?
+Dialogue: 0,0:10:43.49,0:10:44.81,Sub,,0,0,0,,Mighty sect ?
+Dialogue: 0,0:10:45.21,0:10:47.17,Sub,,0,0,0,,You're too pretentious.
+Dialogue: 0,0:10:55.09,0:10:55.81,Sub,,0,0,0,,What ?
+Dialogue: 0,0:10:56.13,0:10:57.61,Sub,,0,0,0,,What the hell is this thing ?!
+Dialogue: 0,0:10:59.13,0:11:01.57,Sub,,0,0,0,,Grandpa Xu is the first demon of the world !
+Dialogue: 0,0:11:06.77,0:11:08.69,Sub,,0,0,0,,I must kill this monster today
+Dialogue: 0,0:11:08.85,0:11:10.85,Sub,,0,0,0,,in the name of the heavens !
+Dialogue: 0,0:11:29.41,0:11:32.69,Sub,,0,0,0,,Junior, you're no match for the teleportation
+Dialogue: 0,0:11:32.97,0:11:35.21,Sub,,0,0,0,,of the Nascent Soul level.
+Dialogue: 0,0:11:43.53,0:11:45.41,Sub,,0,0,0,,The formation... isn't broken !?
+Dialogue: 0,0:11:56.01,0:11:59.85,Sub,,0,0,0,,Did you think that our sect protection formation would break easily ?
+Dialogue: 0,0:12:02.61,0:12:04.01,Sub,,0,0,0,,If this formation is invincible,
+Dialogue: 0,0:12:04.01,0:12:05.93,Sub,,0,0,0,,then if enough people fuel it
+Dialogue: 0,0:12:06.57,0:12:08.49,Sub,,0,0,0,,it might even give Soul Formation level cultivation.
+Dialogue: 0,0:12:08.89,0:12:10.05,Sub,,0,0,0,,If that's true,
+Dialogue: 0,0:12:10.49,0:12:13.73,Sub,,0,0,0,,why didn't the Fighting Evil Sect invade South Dipper City ?
+Dialogue: 0,0:12:14.05,0:12:17.13,Sub,,0,0,0,,This formation must have a fatal weakness.
+Dialogue: 0,0:12:22.17,0:12:23.13,Sub,,0,0,0,,Could it be...
+Dialogue: 0,0:12:23.29,0:12:25.01,Sub,,0,0,0,,Neither you or your friends
+Dialogue: 0,0:12:26.05,0:12:27.69,Sub,,0,0,0,,will be able to escape !
+Dialogue: 0,0:12:28.53,0:12:29.33,Sub,,0,0,0,,Kill them !
+Dialogue: 0,0:12:38.85,0:12:40.29,Sub,,0,0,0,,Go ahead and try !
+Dialogue: 0,0:12:44.61,0:12:46.21,Sub,,0,0,0,,That old ghost Xie Donglai
+Dialogue: 0,0:12:46.21,0:12:47.41,Sub,,0,0,0,,is playing dirty !
+Dialogue: 0,0:13:17.17,0:13:18.09,Sub,,0,0,0,,That's good...
+Dialogue: 0,0:13:18.13,0:13:19.33,Sub,,0,0,0,,If she gets injured,
+Dialogue: 0,0:13:19.33,0:13:21.17,Sub,,0,0,0,,I probably won't live either.
+Dialogue: 0,0:13:31.69,0:13:34.53,Sub,,0,0,0,,It's not that easy to break my golden bowl !
+Dialogue: 0,0:13:59.49,0:14:02.21,Sub,,0,0,0,,The Fighting Evil Sect is lacking females.
+Dialogue: 0,0:14:02.21,0:14:03.41,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:14:03.81,0:14:05.61,Sub,,0,0,0,,you belong to me !
+Dialogue: 0,0:14:06.73,0:14:07.57,Sub,,0,0,0,,You...
+Dialogue: 0,0:14:08.09,0:14:09.53,Sub,,0,0,0,,can die.
+Dialogue: 0,0:14:21.01,0:14:21.81,Sub,,0,0,0,,Senior !
+Dialogue: 0,0:14:22.89,0:14:24.73,Sub,,0,0,0,,Senior Brother, you're injured...
+Dialogue: 0,0:14:25.29,0:14:28.97,Sub,,0,0,0,,Master, fighting a Nascent Soul as a Core Formation
+Dialogue: 0,0:14:29.29,0:14:30.49,Sub,,0,0,0,,isn't possible.
+Dialogue: 0,0:14:30.49,0:14:32.29,Sub,,0,0,0,,We should retreat for now.
+Dialogue: 0,0:14:31.73,0:14:34.89,Second,,0,0,0,,This Great Dragon Formation can't be broken by Core Formation cultivators.
+Dialogue: 0,0:14:35.41,0:14:37.09,Sub,,0,0,0,,We really should retreat.
+Dialogue: 0,0:14:40.01,0:14:43.33,Sub,,0,0,0,,Am I going to die here ?
+Dialogue: 0,0:14:43.89,0:14:45.65,Sub,,0,0,0,,Help ! Help me !
+Dialogue: 0,0:14:52.21,0:14:53.61,Sub,,0,0,0,,We won't retreat.
+Dialogue: 0,0:15:01.21,0:15:04.49,Sub,,0,0,0,,Be reasonable and give me your Golden Cores now.
+Dialogue: 0,0:15:04.53,0:15:07.21,Sub,,0,0,0,,If you don't, none of you will survive !
+Dialogue: 0,0:15:29.61,0:15:30.61,Sub,,0,0,0,,He can't hold on !
+Dialogue: 0,0:15:43.57,0:15:45.37,Sub,,0,0,0,,Are they the same strength now ?
+Dialogue: 0,0:15:45.49,0:15:46.93,Sub,,0,0,0,,Xie Donglai is retreating !
+Dialogue: 0,0:15:47.33,0:15:48.77,Sub,,0,0,0,,Could he already be tired ?
+Dialogue: 0,0:16:07.53,0:16:09.33,Sub,,0,0,0,,And now he's stronger...
+Dialogue: 0,0:16:18.05,0:16:20.97,Sub,,0,0,0,,This is the end of this battle !
+Dialogue: 0,0:16:22.49,0:16:23.29,Sub,,0,0,0,,No !
+Dialogue: 0,0:16:23.45,0:16:24.93,Sub,,0,0,0,,One last test.
+Dialogue: 0,0:16:34.53,0:16:35.85,Sub,,0,0,0,,Just as I thought.
+Dialogue: 0,0:16:43.65,0:16:44.69,Sub,,0,0,0,,Senior !
+Dialogue: 0,0:16:44.17,0:16:44.69,Second,,0,0,0,,Master !
+Dialogue: 0,0:16:44.89,0:16:46.13,Sub,,0,0,0,,Are you alright ?
+Dialogue: 0,0:16:46.97,0:16:50.85,Sub,,0,0,0,,I found the way to beat the Great Dragon Formation.
+Dialogue: 0,0:15:17.57,0:15:20.45,Music,,0,0,0,,I don't want to believe in whoever decides fate,
+Dialogue: 0,0:15:20.45,0:15:23.33,Music,,0,0,0,,I will let the world refine my soul.
+Dialogue: 0,0:15:23.33,0:15:26.21,Music,,0,0,0,,So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:15:26.21,0:15:29.09,Music,,0,0,0,,I will fight.
+Dialogue: 0,0:15:29.09,0:15:31.97,Music,,0,0,0,,I'll break through the abyss of despair
+Dialogue: 0,0:15:31.97,0:15:34.85,Music,,0,0,0,,to finally learn who I really am.
+Dialogue: 0,0:15:34.85,0:15:37.73,Music,,0,0,0,,My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:15:37.73,0:15:40.61,Music,,0,0,0,,I embrace this obsession.
+Dialogue: 0,0:15:41.41,0:15:43.81,Music,,0,0,0,,I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:15:44.25,0:15:46.57,Music,,0,0,0,,Even if this suffering shatters my soul
+Dialogue: 0,0:15:47.17,0:15:49.33,Music,,0,0,0,,and I'm reborn countless times in hell,
+Dialogue: 0,0:15:49.97,0:15:52.01,Music,,0,0,0,,I'll still fight.
+Dialogue: 0,0:15:52.89,0:15:54.93,Music,,0,0,0,,It's hard to avoid loneliness
+Dialogue: 0,0:15:55.69,0:15:57.77,Music,,0,0,0,,when you are above everyone else.
+Dialogue: 0,0:15:57.77,0:16:00.57,Music,,0,0,0,,Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:16:00.57,0:16:03.49,Music,,0,0,0,,be afraid of a firefly ?
+Dialogue: 0,0:16:59.88,0:17:05.52,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:17:02.18,0:17:05.52,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:17:06.16,0:17:11.12,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:17:08.00,0:17:11.12,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:17:11.28,0:17:17.04,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:17:17.16,0:17:22.76,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:17:23.04,0:17:28.36,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:17:24.92,0:17:28.36,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:17:28.64,0:17:33.96,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:17:30.54,0:17:33.96,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:17:34.00,0:17:39.68,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:17:36.88,0:17:39.68,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:17:40.12,0:17:44.32,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:17:42.28,0:17:44.32,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:17:44.40,0:17:47.64,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:17:47.68,0:17:50.72,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:17:50.85,0:17:56.28,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:17:52.54,0:17:56.28,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:17:56.28,0:17:59.40,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:17:59.40,0:18:02.44,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:18:02.44,0:18:07.80,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:18:04.32,0:18:07.80,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:18:07.80,0:18:10.76,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:18:10.76,0:18:13.56,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:18:13.56,0:18:19.04,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:18:15.60,0:18:19.04,Music,,0,0,0,,{\fad(500,700)}I'll still fight.
+Dialogue: 0,0:18:19.24,0:18:22.40,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:18:22.40,0:18:25.44,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:18:25.44,0:18:31.12,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:18:27.76,0:18:31.12,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

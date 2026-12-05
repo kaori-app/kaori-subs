@@ -1,0 +1,378 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: 
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Ending77,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:02:20.65,0:02:21.57,Sub,,0,0,0,,Let's play chase !
+Dialogue: 0,0:02:23.57,0:02:24.37,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:02:25.69,0:02:27.69,Sub,,0,0,0,,I will wait for you to be reborn.
+Dialogue: 0,0:02:53.21,0:02:57.09,Sub,,0,0,0,,{\pos(181,603)\fad(600,600}6 months later
+Dialogue: 0,0:02:58.45,0:02:59.21,Sub,,0,0,0,,Push !
+Dialogue: 0,0:02:59.37,0:03:00.25,Sub,,0,0,0,,Come on !
+Dialogue: 0,0:03:00.37,0:03:01.57,Sub,,0,0,0,,I see it.
+Dialogue: 0,0:03:02.13,0:03:02.97,Sub,,0,0,0,,Harder !
+Dialogue: 0,0:03:06.21,0:03:07.09,Sub,,0,0,0,,Awesome !
+Dialogue: 0,0:03:08.97,0:03:10.17,Sub,,0,0,0,,Congratulations, Mister Zhou.
+Dialogue: 0,0:03:10.41,0:03:11.49,Sub,,0,0,0,,It's a girl.
+Dialogue: 0,0:03:11.57,0:03:13.13,Sub,,0,0,0,,Mother and daughter are safe.
+Dialogue: 0,0:03:13.21,0:03:14.37,Sub,,0,0,0,,But the kid's body
+Dialogue: 0,0:03:14.57,0:03:16.01,Sub,,0,0,0,,is very weak.
+Dialogue: 0,0:03:16.17,0:03:18.41,Sub,,0,0,0,,You'll have to take care of her.
+Dialogue: 0,0:03:18.69,0:03:19.53,Sub,,0,0,0,,Definitely. Definitely.
+Dialogue: 0,0:03:19.97,0:03:20.77,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:03:22.41,0:03:23.61,Sub,,0,0,0,,Come on in.
+Dialogue: 0,0:03:41.19,0:03:43.25,Card,,0,0,0,,{\pos(473,462)\fad(300,300)}Zhou Ru
+Dialogue: 0,0:03:46.33,0:03:47.17,Sub,,0,0,0,,It worked.
+Dialogue: 0,0:03:53.85,0:03:56.01,Sub,,0,0,0,,Given how weak Wan'er's Nascent Soul is,
+Dialogue: 0,0:03:56.61,0:03:58.89,Sub,,0,0,0,,it will take about 18 years for her to wake up
+Dialogue: 0,0:03:58.93,0:04:00.43,Sub,,0,0,0,,and recover her memory.
+Dialogue: 0,0:04:01.57,0:04:02.37,Sub,,0,0,0,,At that time,
+Dialogue: 0,0:04:02.61,0:04:05.41,Sub,,0,0,0,,the law of the heavens will surely come again...
+Dialogue: 0,0:04:05.57,0:04:06.37,Sub,,0,0,0,,Wan'er,
+Dialogue: 0,0:04:07.01,0:04:08.97,Sub,,0,0,0,,I will protect you.
+Dialogue: 0,0:04:11.49,0:04:14.65,Sub,,0,0,0,,{\fad(600,600)\pos(972,503)}1 year later
+Dialogue: 0,0:04:18.49,0:04:19.29,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:04:19.97,0:04:22.65,Sub,,0,0,0,,Going through Chu is the easiest way to reach the Immortal Graveyard.
+Dialogue: 0,0:04:23.09,0:04:25.13,Sub,,0,0,0,,Then it's up to Senior.
+Dialogue: 0,0:04:26.37,0:04:28.89,Sub,,0,0,0,,I haven't come to Chu in 100 years.
+Dialogue: 0,0:04:28.89,0:04:31.13,Sub,,0,0,0,,There seems to be many changes.
+Dialogue: 0,0:04:31.29,0:04:32.13,Sub,,0,0,0,,Yes it has,
+Dialogue: 0,0:04:32.37,0:04:34.17,Sub,,0,0,0,,I heard that nowadays the Cloud Sky Sect
+Dialogue: 0,0:04:34.45,0:04:36.73,Sub,,0,0,0,,is the number one sect in Chu.
+Dialogue: 0,0:04:37.25,0:04:39.05,Sub,,0,0,0,,It's not what it used to be.
+Dialogue: 0,0:04:54.25,0:04:55.89,Sub,,0,0,0,,A messenger from Suzaku ?
+Dialogue: 0,0:04:56.65,0:04:58.13,Sub,,0,0,0,,What is he doing here ?
+Dialogue: 0,0:04:58.77,0:05:00.12,Sub,,0,0,0,,Fellow cultivator Ceng Niu,
+Dialogue: 0,0:05:00.17,0:05:01.53,Sub,,0,0,0,,Mount Suzaku ordered
+Dialogue: 0,0:05:02.13,0:05:03.13,Sub,,0,0,0,,that in 3 months,
+Dialogue: 0,0:05:03.61,0:05:05.50,Sub,,0,0,0,,in the western Heaven Temple,
+Dialogue: 0,0:05:05.53,0:05:07.48,Sub,,0,0,0,,you are to fight Red Butterfly.
+Dialogue: 0,0:05:07.53,0:05:08.17,Sub,,0,0,0,,What ?
+Dialogue: 0,0:05:08.56,0:05:09.33,Sub,,0,0,0,,Ceng Niu ?
+Dialogue: 0,0:05:14.09,0:05:15.65,Sub,,0,0,0,,Go back and tell them
+Dialogue: 0,0:05:15.73,0:05:17.21,Sub,,0,0,0,,that if they want a fight
+Dialogue: 0,0:05:17.29,0:05:19.09,Sub,,0,0,0,,it will have to be in 10 years.
+Dialogue: 0,0:05:22.65,0:05:24.53,Sub,,0,0,0,,This Ceng Niu is really something.
+Dialogue: 0,0:05:25.17,0:05:27.65,Sub,,0,0,0,,He doesn't even give in to the country of Suzaku.
+Dialogue: 0,0:05:27.65,0:05:29.57,Sub,,0,0,0,,Old friends in the valley,
+Dialogue: 0,0:05:29.69,0:05:30.69,Sub,,0,0,0,,please come in.
+Dialogue: 0,0:05:35.45,0:05:36.42,Sub,,0,0,0,,Old friends ?
+Dialogue: 0,0:05:47.45,0:05:48.29,Sub,,0,0,0,,Wang Lin ?!
+Dialogue: 0,0:05:47.45,0:05:48.29,Third,,0,0,0,,It's him !
+Dialogue: 0,0:05:51.17,0:05:52.21,Sub,,0,0,0,,Fellow cultivators,
+Dialogue: 0,0:05:52.73,0:05:53.57,Sub,,0,0,0,,please sit.
+Dialogue: 0,0:05:56.85,0:05:59.77,Sub,,0,0,0,,I don't know if I should call you fellow cultivator Wang
+Dialogue: 0,0:05:59.85,0:06:01.53,Sub,,0,0,0,,or fellow cultivator Ceng.
+Dialogue: 0,0:06:02.29,0:06:03.72,Sub,,0,0,0,,Names are just what we call each other.
+Dialogue: 0,0:06:03.77,0:06:05.31,Sub,,0,0,0,,There is no need to worry too much about it.
+Dialogue: 0,0:06:05.37,0:06:06.17,Sub,,0,0,0,,Back then,
+Dialogue: 0,0:06:06.37,0:06:08.17,Sub,,0,0,0,,I didn't know Senior's identity.
+Dialogue: 0,0:06:08.49,0:06:10.87,Sub,,0,0,0,,I hope Senior can forgive my rudeness.
+Dialogue: 0,0:06:10.97,0:06:12.13,Sub,,0,0,0,,If I understand correctly
+Dialogue: 0,0:06:12.81,0:06:14.89,Sub,,0,0,0,,you're going to the Immortal Graveyard
+Dialogue: 0,0:06:15.69,0:06:17.53,Sub,,0,0,0,,to find your father's body.
+Dialogue: 0,0:06:18.13,0:06:18.93,Sub,,0,0,0,,Exactly.
+Dialogue: 0,0:06:20.53,0:06:21.37,Sub,,0,0,0,,Brother Wang,
+Dialogue: 0,0:06:21.57,0:06:24.17,Sub,,0,0,0,,why don't you come with us ?
+Dialogue: 0,0:06:26.33,0:06:29.69,Sub,,0,0,0,,Why did you agree to go, fellow cultivator Sun ?
+Dialogue: 0,0:06:31.53,0:06:32.45,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:06:32.93,0:06:34.97,Sub,,0,0,0,,inside the Immortal Graveyard there's a relic
+Dialogue: 0,0:06:35.13,0:06:37.25,Sub,,0,0,0,,named the Reincarnation Tree.
+Dialogue: 0,0:06:37.53,0:06:39.56,Sub,,0,0,0,,Junior has a map that can lead us there.
+Dialogue: 0,0:06:39.69,0:06:41.05,Sub,,0,0,0,,If you meditate under it,
+Dialogue: 0,0:06:41.21,0:06:44.89,Sub,,0,0,0,,you can experience a life cycle, it's useful for Soul Formation domains.
+Dialogue: 0,0:06:46.01,0:06:48.93,Sub,,0,0,0,,This may be helpful for Nascent Soul cultivators
+Dialogue: 0,0:06:49.77,0:06:51.57,Sub,,0,0,0,,but for those above the middle stage of Soul Formation
+Dialogue: 0,0:06:51.73,0:06:53.28,Sub,,0,0,0,,the effects are minimal.
+Dialogue: 0,0:06:53.73,0:06:57.21,Sub,,0,0,0,,I believe fellow cultivator Sun has other goals for this trip.
+Dialogue: 0,0:07:01.53,0:07:03.17,Sub,,0,0,0,,Brother Wang is very insightful,
+Dialogue: 0,0:07:03.21,0:07:04.41,Sub,,0,0,0,,I'm impressed.
+Dialogue: 0,0:07:04.65,0:07:06.05,Sub,,0,0,0,,Fellow cultivator Zi Xin, don't blame me.
+Dialogue: 0,0:07:06.53,0:07:08.13,Sub,,0,0,0,,If it was just for the Reincarnation Tree,
+Dialogue: 0,0:07:08.29,0:07:10.05,Sub,,0,0,0,,I wouldn't follow you there.
+Dialogue: 0,0:07:10.61,0:07:11.77,Sub,,0,0,0,,What I want
+Dialogue: 0,0:07:12.29,0:07:13.85,Sub,,0,0,0,,is the Reincarnation Fruit.
+Dialogue: 0,0:07:14.41,0:07:15.33,Sub,,0,0,0,,the Reincarnation Fruit ?
+Dialogue: 0,0:07:15.61,0:07:16.41,Sub,,0,0,0,,That's right !
+Dialogue: 0,0:07:17.17,0:07:18.37,Sub,,0,0,0,,The Reincarnation Fruit
+Dialogue: 0,0:07:18.37,0:07:22.17,Sub,,0,0,0,,will increase one's chance of reaching Soul Transformation by 30%.
+Dialogue: 0,0:07:22.37,0:07:24.97,Sub,,0,0,0,,It's a treasure for us Soul Formation cultivators.
+Dialogue: 0,0:07:25.45,0:07:27.37,Sub,,0,0,0,,If Brother Wang is willing to go
+Dialogue: 0,0:07:27.65,0:07:29.17,Sub,,0,0,0,,harvest Reincarnation Fruits,
+Dialogue: 0,0:07:29.17,0:07:30.77,Sub,,0,0,0,,we will split them evenly.
+Dialogue: 0,0:07:30.85,0:07:31.65,Sub,,0,0,0,,How does it sound ?
+Dialogue: 0,0:07:32.37,0:07:33.64,Sub,,0,0,0,,If they're so precious,
+Dialogue: 0,0:07:33.69,0:07:35.55,Sub,,0,0,0,,why don't you just keep them for yourself
+Dialogue: 0,0:07:35.61,0:07:36.97,Sub,,0,0,0,,instead of asking me for help ?
+Dialogue: 0,0:07:40.21,0:07:41.89,Sub,,0,0,0,,Brother Wang doesn't know
+Dialogue: 0,0:07:41.89,0:07:43.21,Sub,,0,0,0,,but the Immortal Graveyard
+Dialogue: 0,0:07:43.53,0:07:45.37,Sub,,0,0,0,,is a very dangerous place.
+Dialogue: 0,0:07:44.49,0:07:47.73,Card,,0,0,0,,{\pos(1581,507)\fad(300,300)}Entrance of the\NImmortal Graveyard
+Dialogue: 0,0:07:45.97,0:07:48.65,Sub,,0,0,0,,It's the home of powerful native savages.
+Dialogue: 0,0:07:48.81,0:07:51.05,Sub,,0,0,0,,Even the country of Suzaku dreads them.
+Dialogue: 0,0:07:51.73,0:07:53.45,Sub,,0,0,0,,If Brother Wang accompanies me,
+Dialogue: 0,0:07:53.49,0:07:56.09,Sub,,0,0,0,,this trip will be much safer.
+Dialogue: 0,0:07:56.57,0:07:58.63,Sub,,0,0,0,,As long as we find the Reincarnation Tree,
+Dialogue: 0,0:07:58.73,0:08:02.37,Sub,,0,0,0,,I have a method for it to bear fruit
+Dialogue: 0,0:08:02.65,0:08:04.53,Sub,,0,0,0,,within 3 hours.
+Dialogue: 0,0:08:05.33,0:08:06.17,Sub,,0,0,0,,Interested now ?
+Dialogue: 0,0:08:12.21,0:08:13.01,Sub,,0,0,0,,How about this:
+Dialogue: 0,0:08:13.41,0:08:16.53,Sub,,0,0,0,,we will wait for you outside the Immortal Graveyard for a month.
+Dialogue: 0,0:08:16.57,0:08:17.81,Sub,,0,0,0,,If you don’t come,
+Dialogue: 0,0:08:17.89,0:08:19.33,Sub,,0,0,0,,it's alright.
+Dialogue: 0,0:08:19.61,0:08:21.57,Sub,,0,0,0,,We will go on our own.
+Dialogue: 0,0:08:22.13,0:08:22.73,Sub,,0,0,0,,See you.
+Dialogue: 0,0:08:28.33,0:08:30.85,Sub,,0,0,0,,Tu Si's memory mentioned the Reincarnation Fruit.
+Dialogue: 0,0:08:31.73,0:08:34.09,Sub,,0,0,0,,If smeared over an Ancient God's body
+Dialogue: 0,0:08:34.77,0:08:36.69,Sub,,0,0,0,,it will cleanse the meridians
+Dialogue: 0,0:08:37.21,0:08:38.61,Sub,,0,0,0,,and merge with the flesh and blood.
+Dialogue: 0,0:08:39.69,0:08:41.65,Sub,,0,0,0,,The speed at which the body absorbs energy
+Dialogue: 0,0:08:42.09,0:08:43.49,Sub,,0,0,0,,will increase significantly.
+Dialogue: 0,0:08:44.77,0:08:45.73,Sub,,0,0,0,,This process
+Dialogue: 0,0:08:46.13,0:08:47.25,Sub,,0,0,0,,is called body cleansing.
+Dialogue: 0,0:08:48.45,0:08:49.89,Sub,,0,0,0,,Only through body cleansing
+Dialogue: 0,0:08:50.37,0:08:52.89,Sub,,0,0,0,,can one be regarded as a true Ancient God.
+Dialogue: 0,0:08:54.01,0:08:57.17,Card,,0,0,0,,{\pos(1577,498)\fad(300,300}Red Butterfly's residence\NCountry of Suzaku
+Dialogue: 0,0:09:02.77,0:09:05.78,Sub,,0,0,0,,The Elders were furious because Ceng Niu postponed the battle.
+Dialogue: 0,0:09:05.85,0:09:08.18,Sub,,0,0,0,,I wanted to go down there to catch him myself
+Dialogue: 0,0:09:08.21,0:09:10.37,Sub,,0,0,0,,but these guys stopped me again.
+Dialogue: 0,0:09:11.21,0:09:13.41,Sub,,0,0,0,,I don't even know who this Ceng Niu is.
+Dialogue: 0,0:09:13.85,0:09:15.97,Sub,,0,0,0,,I can't believe they intervened 3 times already.
+Dialogue: 0,0:09:20.01,0:09:21.03,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:09:21.09,0:09:23.51,Sub,,0,0,0,,why don't I sneak down the mountain and kill him for you ?
+Dialogue: 0,0:09:23.57,0:09:24.65,Sub,,0,0,0,,Even if they find out
+Dialogue: 0,0:09:25.09,0:09:26.97,Sub,,0,0,0,,they will only punish me to 100 years of secluded cultivation.
+Dialogue: 0,0:09:26.97,0:09:28.46,Sub,,0,0,0,,Stay here Senior Brother.
+Dialogue: 0,0:09:28.54,0:09:30.46,Sub,,0,0,0,,Ceng Niu wanted to destroy my Dao Heart
+Dialogue: 0,0:09:30.85,0:09:31.97,Sub,,0,0,0,,but he never thought that
+Dialogue: 0,0:09:32.69,0:09:35.00,Sub,,0,0,0,,not only was it not destroyed,
+Dialogue: 0,0:09:35.05,0:09:37.08,Sub,,0,0,0,,but it's even more complete now.
+Dialogue: 0,0:09:37.17,0:09:39.57,Sub,,0,0,0,,I don't know what the intentions of Mount Suzaku are
+Dialogue: 0,0:09:40.49,0:09:42.29,Sub,,0,0,0,,regarding our upcoming battle.
+Dialogue: 0,0:09:43.21,0:09:45.65,Sub,,0,0,0,,But this is exactly what I want.
+Dialogue: 0,0:09:51.25,0:09:52.05,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:09:52.69,0:09:54.73,Card,,0,0,0,,{\pos(1625,459)\fad(300,000}Spirit of the Eastern Sea
+Dialogue: 0,0:09:53.01,0:09:54.61,Sub,,0,0,0,,This is the Spirit of the Eastern Sea that I've found,
+Dialogue: 0,0:09:54.81,0:09:56.10,Sub,,0,0,0,,it will regrow your arm.
+Dialogue: 0,0:09:56.17,0:09:56.97,Sub,,0,0,0,,Please take it.
+Dialogue: 0,0:09:58.21,0:09:59.41,Sub,,0,0,0,,I don't need it.
+Dialogue: 0,0:10:00.09,0:10:01.69,Sub,,0,0,0,,Every time I look at my empty sleeve,
+Dialogue: 0,0:10:02.33,0:10:04.25,Sub,,0,0,0,,my urge to kill Ceng Niu increases.
+Dialogue: 0,0:10:05.17,0:10:06.33,Sub,,0,0,0,,Until I kill Ceng Niu,
+Dialogue: 0,0:10:06.93,0:10:08.37,Sub,,0,0,0,,my arm will stay missing.
+Dialogue: 0,0:10:09.45,0:10:10.25,Sub,,0,0,0,,Junior Sister !
+Dialogue: 0,0:10:12.25,0:10:14.13,Sub,,0,0,0,,He's using my arm
+Dialogue: 0,0:10:14.29,0:10:15.37,Sub,,0,0,0,,to curse me.
+Dialogue: 0,0:10:16.49,0:10:17.05,Sub,,0,0,0,,Ceng Niu...
+Dialogue: 0,0:10:17.81,0:10:20.09,Sub,,0,0,0,,I'm definitely going to kill you !
+Dialogue: 0,0:10:21.25,0:10:22.37,Sub,,0,0,0,,One more poison curse,
+Dialogue: 0,0:10:22.85,0:10:24.41,Sub,,0,0,0,,just in case she shows up.
+Dialogue: 0,0:10:25.61,0:10:28.69,Sub,,0,0,0,,The country of Suzaku knows where I'm hiding.
+Dialogue: 0,0:10:28.89,0:10:30.97,Sub,,0,0,0,,but they didn't tell Red Butterfly
+Dialogue: 0,0:10:31.13,0:10:32.97,Sub,,0,0,0,,and only sent a challenge letter.
+Dialogue: 0,0:10:33.41,0:10:34.65,Sub,,0,0,0,,This is weird.
+Dialogue: 0,0:10:40.09,0:10:42.29,Sub,,0,0,0,,This battle with Red Butterfly is inevitable
+Dialogue: 0,0:10:43.57,0:10:45.57,Sub,,0,0,0,,so I'd better get ready.
+Dialogue: 0,0:11:08.73,0:11:10.21,Sub,,0,0,0,,I'm taking back the Beast Trap
+Dialogue: 0,0:11:10.81,0:11:12.61,Sub,,0,0,0,,to use for this beast.
+Dialogue: 0,0:11:13.81,0:11:16.10,Sub,,0,0,0,,If you wish to stay, then follow me.
+Dialogue: 0,0:11:16.42,0:11:18.41,Sub,,0,0,0,,If you don’t, then you may leave.
+Dialogue: 0,0:11:35.85,0:11:36.65,Sub,,0,0,0,,Capture !
+Dialogue: 0,0:12:06.57,0:12:07.77,Sub,,0,0,0,,Restrain !
+Dialogue: 0,0:12:26.89,0:12:28.59,Sub,,0,0,0,,So you thought about it
+Dialogue: 0,0:12:28.69,0:12:30.00,Sub,,0,0,0,,and you're following me ?
+Dialogue: 0,0:12:36.21,0:12:37.49,Sub,,0,0,0,,Look at her.
+Dialogue: 0,0:12:45.09,0:12:46.36,Sub,,0,0,0,,You've had a busy day,
+Dialogue: 0,0:12:46.41,0:12:47.69,Sub,,0,0,0,,go get something to eat.
+Dialogue: 0,0:12:48.01,0:12:49.73,Sub,,0,0,0,,Come, dinner's waiting for you.
+Dialogue: 0,0:13:00.89,0:13:01.77,Sub,,0,0,0,,Wan'er...
+Dialogue: 0,0:13:18.61,0:13:19.49,Sub,,0,0,0,,Wan'er...
+Dialogue: 0,0:13:22.37,0:13:23.53,Sub,,0,0,0,,in 18 years
+Dialogue: 0,0:13:24.33,0:13:26.41,Sub,,0,0,0,,you will remember everything about us.
+Dialogue: 0,0:13:27.57,0:13:28.53,Sub,,0,0,0,,That's when
+Dialogue: 0,0:13:28.97,0:13:30.69,Sub,,0,0,0,,the law of the heavens will come again.
+Dialogue: 0,0:13:31.49,0:13:33.45,Sub,,0,0,0,,I must be prepared
+Dialogue: 0,0:13:34.25,0:13:35.41,Sub,,0,0,0,,to face it again.
+Dialogue: 0,0:13:38.97,0:13:41.45,Sub,,0,0,0,,The Immortal Graveyard can help me raise my cultivation.
+Dialogue: 0,0:13:42.57,0:13:44.13,Sub,,0,0,0,,So even if it's dangerous,
+Dialogue: 0,0:13:44.81,0:13:46.53,Sub,,0,0,0,,I still have to go.
+Dialogue: 0,0:14:02.17,0:14:03.37,Sub,,0,0,0,,While I'm gone,
+Dialogue: 0,0:14:03.77,0:14:05.17,Sub,,0,0,0,,you will take care of Wan'er.
+Dialogue: 0,0:14:05.29,0:14:06.33,Sub,,0,0,0,,Without fail.
+Dialogue: 0,0:14:06.65,0:14:07.33,Sub,,0,0,0,,Sure.
+Dialogue: 0,0:14:08.49,0:14:09.53,Sub,,0,0,0,,You have the talent
+Dialogue: 0,0:14:09.69,0:14:10.65,Sub,,0,0,0,,and you're hard-working.
+Dialogue: 0,0:14:11.45,0:14:12.29,Sub,,0,0,0,,Keep it up,
+Dialogue: 0,0:14:12.29,0:14:14.04,Sub,,0,0,0,,I'm sure you will reach Soul Formation.
+Dialogue: 0,0:14:14.17,0:14:15.44,Sub,,0,0,0,,This is for you,
+Dialogue: 0,0:14:15.57,0:14:16.69,Sub,,0,0,0,,study it well.
+Dialogue: 0,0:14:18.57,0:14:19.85,Sub,,0,0,0,,Thank you, Ancestor.
+Dialogue: 0,0:14:22.33,0:14:23.29,Sub,,0,0,0,,Look at this.
+Dialogue: 0,0:14:26.41,0:14:27.45,Sub,,0,0,0,,Little Ru, look !
+Dialogue: 0,0:14:28.21,0:14:29.81,Sub,,0,0,0,,I'll come back for you.
+Dialogue: 0,0:14:31.45,0:14:32.25,Sub,,0,0,0,,Wait for me.
+Dialogue: 0,0:14:46.77,0:14:47.33,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:14:48.17,0:14:49.09,Sub,,0,0,0,,Junior Wang Lin
+Dialogue: 0,0:14:49.25,0:14:50.73,Sub,,0,0,0,,promised Senior Zhou Yi
+Dialogue: 0,0:14:51.17,0:14:52.81,Sub,,0,0,0,,to take care of you for 1000 years.
+Dialogue: 0,0:14:53.17,0:14:53.93,Sub,,0,0,0,,Right now,
+Dialogue: 0,0:14:54.17,0:14:55.89,Sub,,0,0,0,,Junior will go to the Immortal Graveyard.
+Dialogue: 0,0:14:56.45,0:14:57.77,Sub,,0,0,0,,It's a very dangerous place
+Dialogue: 0,0:14:58.65,0:14:59.93,Sub,,0,0,0,,so I would like to borrow a sword.
+Dialogue: 0,0:15:09.57,0:15:11.37,Sub,,0,0,0,,The Sword Spirit
+Dialogue: 0,0:15:11.93,0:15:13.05,Sub,,0,0,0,,is gone.
+Dialogue: 0,0:15:13.89,0:15:14.93,Sub,,0,0,0,,If I want to use it,
+Dialogue: 0,0:15:15.25,0:15:16.65,Sub,,0,0,0,,I will need a Sword Spirit.
+Dialogue: 0,0:15:17.41,0:15:18.25,Sub,,0,0,0,,Xu Liguo,
+Dialogue: 0,0:15:18.57,0:15:19.33,Sub,,0,0,0,,come out.
+Dialogue: 0,0:15:21.17,0:15:23.45,Sub,,0,0,0,,I'm finally out !
+Dialogue: 0,0:15:30.93,0:15:33.61,Sub,,0,0,0,,Even if I'm your slave, you could treat me better.
+Dialogue: 0,0:15:45.89,0:15:47.81,Sub,,0,0,0,,With a devil as the Sword Spirit,
+Dialogue: 0,0:15:47.97,0:15:50.17,Sub,,0,0,0,,I can only utilize a fraction of the sword's power.
+Dialogue: 0,0:15:51.21,0:15:52.61,Sub,,0,0,0,,When I get the chance,
+Dialogue: 0,0:15:53.36,0:15:55.41,Sub,,0,0,0,,I must look for a more suitable Sword Spirit.
+Dialogue: 0,0:16:08.37,0:16:09.17,Sub,,0,0,0,,Senior Sun,
+Dialogue: 0,0:16:09.93,0:16:11.09,Sub,,0,0,0,,it has been a month.
+Dialogue: 0,0:16:11.09,0:16:12.25,Sub,,0,0,0,,Why are we still waiting ?
+Dialogue: 0,0:16:13.21,0:16:16.57,Sub,,0,0,0,,Do you know how many floors there are in this place ?
+Dialogue: 0,0:16:17.57,0:16:18.53,Sub,,0,0,0,,I don't.
+Dialogue: 0,0:16:19.21,0:16:20.49,Sub,,0,0,0,,But my father said before
+Dialogue: 0,0:16:20.97,0:16:23.13,Sub,,0,0,0,,that this place is relatively safe above the fourth floor.
+Dialogue: 0,0:16:23.17,0:16:25.01,Sub,,0,0,0,,The lower you go, the more dangerous it gets.
+Dialogue: 0,0:16:25.37,0:16:26.49,Sub,,0,0,0,,And I'm certain that
+Dialogue: 0,0:16:26.85,0:16:28.57,Sub,,0,0,0,,the Reincarnation Tree is on the third floor.
+Dialogue: 0,0:16:28.89,0:16:30.33,Sub,,0,0,0,,My father saw it with his own eyes.
+Dialogue: 0,0:16:31.13,0:16:32.97,Sub,,0,0,0,,Including Brother Wang,
+Dialogue: 0,0:16:33.21,0:16:35.33,Sub,,0,0,0,,with 3 Soul Formation cultivators,
+Dialogue: 0,0:16:35.45,0:16:37.21,Sub,,0,0,0,,as long as we avoid the fourth floor,
+Dialogue: 0,0:16:37.49,0:16:39.17,Sub,,0,0,0,,it should be safe.
+Dialogue: 0,0:16:41.33,0:16:43.25,Sub,,0,0,0,,But if he doesn't come...
+Dialogue: 0,0:16:47.17,0:16:48.09,Sub,,0,0,0,,Brother Wang !
+Dialogue: 0,0:16:51.17,0:16:52.05,Sub,,0,0,0,,Sorry for the wait.
+Dialogue: 0,0:16:53.13,0:16:54.81,Sub,,0,0,0,,I had some minor trouble along the way.
+Dialogue: 0,0:16:56.97,0:16:58.93,Sub,,0,0,0,,I found this person following me
+Dialogue: 0,0:16:59.13,0:17:00.58,Sub,,0,0,0,,after I entered the Immortal Graveyard.
+Dialogue: 0,0:17:00.61,0:17:02.16,Sub,,0,0,0,,He was trying to ambush me.
+Dialogue: 0,0:17:02.33,0:17:04.05,Sub,,0,0,0,,Is he one of the native savages ?
+Dialogue: 0,0:17:05.85,0:17:06.73,Sub,,0,0,0,,Impossible,
+Dialogue: 0,0:17:06.89,0:17:08.77,Sub,,0,0,0,,the savages cannot leave the underground.
+Dialogue: 0,0:17:09.01,0:17:10.49,Sub,,0,0,0,,How did he end up here ?
+Dialogue: 0,0:17:11.21,0:17:14.37,Sub,,0,0,0,,I'm afraid there's something going on in the Immortal Graveyard.
+Dialogue: 0,0:17:14.97,0:17:15.93,Sub,,0,0,0,,We have to hurry,
+Dialogue: 0,0:17:16.01,0:17:16.89,Sub,,0,0,0,,I'll clear the way.
+Dialogue: 0,0:17:22.41,0:17:24.85,Card,,0,0,0,,{\pos(1592,510)\fad(300,300}Immortal Graveyard\NFirst floor
+Dialogue: 0,0:17:30.37,0:17:32.65,Sub,,0,0,0,,The entrance to the second floor is east of here.
+Dialogue: 0,0:17:40.25,0:17:41.81,Sub,,0,0,0,,This place is huge.
+Dialogue: 0,0:17:42.93,0:17:44.81,Sub,,0,0,0,,I can't scan it all with my Divine Sense.
+Dialogue: 0,0:17:46.37,0:17:48.17,Card,,0,0,0,,{\pos(1594,490)\fad(300,000}Tattoo puppets\NImmortal Graveyard
+Dialogue: 0,0:17:52.85,0:17:53.81,Sub,,0,0,0,,Senior, help me !
+Dialogue: 0,0:18:03.17,0:18:04.49,Sub,,0,0,0,,The skulls of these men
+Dialogue: 0,0:18:04.97,0:18:07.41,Sub,,0,0,0,,are same as what you found above ground.
+Dialogue: 0,0:18:08.25,0:18:08.85,Sub,,0,0,0,,But
+Dialogue: 0,0:18:09.37,0:18:11.25,Sub,,0,0,0,,none of them were savages.
+Dialogue: 0,0:18:12.25,0:18:13.21,Sub,,0,0,0,,What are they ?
+Dialogue: 0,0:18:13.81,0:18:15.09,Sub,,0,0,0,,Tattoo puppets.
+Dialogue: 0,0:18:15.65,0:18:17.97,Sub,,0,0,0,,So it's just regular puppets ?
+Dialogue: 0,0:18:18.77,0:18:20.29,Sub,,0,0,0,,It is said that the real savages
+Dialogue: 0,0:18:20.57,0:18:22.81,Sub,,0,0,0,,can turn a cultivator into a puppet.
+Dialogue: 0,0:18:23.64,0:18:25.00,Sub,,0,0,0,,The characteristic of these puppets
+Dialogue: 0,0:18:25.25,0:18:27.77,Sub,,0,0,0,,are these tattoo
+Dialogue: 0,0:18:27.93,0:18:29.25,Sub,,0,0,0,,and red eyes.
+Dialogue: 0,0:18:30.41,0:18:33.57,Sub,,0,0,0,,But these tattoo puppets are not as powerful as a real savages.
+Dialogue: 0,0:18:33.97,0:18:37.09,Sub,,0,0,0,,You don't usually run into them until the second floor.
+Dialogue: 0,0:18:37.13,0:18:39.45,Sub,,0,0,0,,I don't know why they're here.
+Dialogue: 0,0:18:39.53,0:18:41.37,Sub,,0,0,0,,This leaf on the head of the puppet,
+Dialogue: 0,0:18:42.17,0:18:43.65,Sub,,0,0,0,,what does it mean ?
+Dialogue: 0,0:18:44.77,0:18:45.37,Sub,,0,0,0,,Miss ?
+Dialogue: 0,0:18:45.81,0:18:46.69,Sub,,0,0,0,,Lady Zi Xin,
+Dialogue: 0,0:18:46.85,0:18:47.77,Sub,,0,0,0,,are you okay ?
+Dialogue: 0,0:18:49.69,0:18:50.57,Sub,,0,0,0,,It's fine,
+Dialogue: 0,0:18:51.45,0:18:52.69,Sub,,0,0,0,,the entrance is just ahead.
+Dialogue: 0,0:18:57.33,0:18:58.13,Sub,,0,0,0,,Miss, be careful.
+Dialogue: 0,0:18:58.69,0:19:01.37,Card,,0,0,0,,{\pos(1525,514)\fad(300,000}Forsaken Immortal Clan\N3-leaf Shaman
+Dialogue: 0,0:19:03.69,0:19:04.81,Sub,,0,0,0,,A real savage
+Dialogue: 0,0:19:05.33,0:19:06.41,Sub,,0,0,0,,with Nascent Soul cultivation !
+Dialogue: 0,0:19:13.41,0:19:15.05,Sub,,0,0,0,,(Forsaken Immortal Clan's language) Invaders,
+Dialogue: 0,0:19:15.37,0:19:16.73,Sub,,0,0,0,,you are all
+Dialogue: 0,0:19:17.01,0:19:18.49,Sub,,0,0,0,,going to die !
+Dialogue: 0,0:19:26.25,0:19:27.98,Sub,,0,0,0,,Why are there such savages
+Dialogue: 0,0:19:28.09,0:19:29.89,Sub,,0,0,0,,in planet Suzaku's underground ?
+Dialogue: 0,0:19:50.03,0:19:53.33,Music,,0,0,0,,{\fad(300,300}To let go of the consequences of my actions
+Dialogue: 0,0:19:53.33,0:19:55.05,Music,,0,0,0,,{\fad(300,300}is to ignore the law of cause and effect
+Dialogue: 0,0:19:55.09,0:19:56.99,Music,,0,0,0,,{\fad(300,300}like scattered ink.
+Dialogue: 0,0:19:57.87,0:20:04.47,Ending77,,0,0,0,,{\fad(300,300}As destiny falls
+Dialogue: 0,0:20:00.71,0:20:04.47,Ending77,,0,0,0,,{\fad(300,300}in exchange for this moment of tainted dreams.
+Dialogue: 0,0:20:04.47,0:20:12.07,Ending77,,0,0,0,,{\fad(300,300}It makes the mountains lose their colors,
+Dialogue: 0,0:20:07.71,0:20:12.07,Ending77,,0,0,0,,{\fad(300,300}wither and melt into rivers.
+Dialogue: 0,0:20:12.51,0:20:19.63,Ending77,,0,0,0,,{\fad(300,300}Who can deceive
+Dialogue: 0,0:20:15.27,0:20:19.63,Ending77,,0,0,0,,{\fad(300,300}the law of the heavens ?
+Dialogue: 0,0:20:19.95,0:20:22.95,Ending77,,0,0,0,,{\fad(300,300}Countless generations
+Dialogue: 0,0:20:21.23,0:20:22.95,Ending77,,0,0,0,,{\fad(300,300}have tried before me.
+Dialogue: 0,0:20:23.24,0:20:26.67,Ending77,,0,0,0,,{\fad(300,300}But how could I not catch my dreams
+Dialogue: 0,0:20:25.07,0:20:26.67,Ending77,,0,0,0,,{\fad(300,300}within my warm fingers ?
+Dialogue: 0,0:20:27.23,0:20:30.75,Music,,0,0,0,,{\fad(300,300}You're at my side when I'm alone
+Dialogue: 0,0:20:30.75,0:20:34.07,Music,,0,0,0,,{\fad(300,300}giving me the strength to fight the will of the heavens.
+Dialogue: 0,0:20:34.83,0:20:38.03,Music,,0,0,0,,{\fad(300,300}Fortunately, my mind was open and honest.
+Dialogue: 0,0:20:38.39,0:20:42.23,Ending77,,0,0,0,,{\fad(300,300}I'm sorry we never got to see the fireworks
+Dialogue: 0,0:20:40.23,0:20:42.23,Ending77,,0,0,0,,{\fad(300,300}in the streets.
+Dialogue: 0,0:20:42.39,0:20:47.19,Ending77,,0,0,0,,{\fad(300,300}Can I break the vortex of our destiny ?
+Dialogue: 0,0:20:43.95,0:20:47.19,Ending77,,0,0,0,,{\fad(300,300}Can I break the rules ?
+Dialogue: 0,0:20:47.20,0:20:49.91,Music,,0,0,0,,{\fad(300,300}To run towards you !
+Dialogue: 0,0:20:49.95,0:20:53.23,Music,,0,0,0,,{\fad(300,300}I will fight the law of the heavens and the law of cause and effect
+Dialogue: 0,0:20:53.23,0:20:57.87,Music,,0,0,0,,{\fad(300,300}to cut down this tribulation with my own hands
+Dialogue: 0,0:20:57.87,0:21:01.27,Music,,0,0,0,,{\fad(300,300}and break through the reincarnation cycle.
+Dialogue: 0,0:21:01.31,0:21:05.95,Music,,0,0,0,,{\fad(300,300}All of that for the stars in your eyes.
+Dialogue: 0,0:21:06.40,0:21:11.63,Music,,0,0,0,,{\fad(300,300}I wish to bend this dream for the fire in my heart.
+Dialogue: 0,0:21:11.75,0:21:15.55,Music,,0,0,0,,{\fad(300,300}If your soul is willing to wander,
+Dialogue: 0,0:21:15.55,0:21:20.19,Ending77,,0,0,0,,{\fad(300,300}can I still take your hands
+Dialogue: 0,0:21:17.23,0:21:20.19,Ending77,,0,0,0,,{\fad(300,300}and hold them tight ?
+Dialogue: 0,0:21:20.35,0:21:23.27,Music,,0,0,0,,{\fad(300,300}I will defy the heavens and prevent the stars from falling.
+Dialogue: 0,0:21:23.27,0:21:28.15,Music,,0,0,0,,{\fad(300,300}I will overthrow the Immortals and the Demons in my heart.
+Dialogue: 0,0:21:28.16,0:21:31.43,Music,,0,0,0,,{\fad(300,300}I dream of destroying
+Dialogue: 0,0:21:31.59,0:21:36.15,Music,,0,0,0,,{\fad(300,300}the shackles of our fate.
+Dialogue: 0,0:21:36.15,0:21:40.11,Music,,0,0,0,,{\fad(300,300}You're the only one that can ignore the law of cause and effect.
+Dialogue: 0,0:21:40.11,0:21:42.91,Music,,0,0,0,,{\fad(300,300}You're the hardest to let go of.
+Dialogue: 0,0:21:42.99,0:21:46.79,Music,,0,0,0,,{\fad(300,300}I want to be with you again
+Dialogue: 0,0:21:46.87,0:21:50.15,Music,,0,0,0,,{\fad(300,300}so I can look in your eyes.
+Dialogue: 0,0:21:50.43,0:21:55.39,Music,,0,0,0,,{\fad(300,1500}Even for a moment, it's worth it.
+
