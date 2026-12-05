@@ -1,0 +1,345 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 127
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,38,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Pavilion,Lucida Sans,100,&H007EC7F0,&H0000FFFF,&H002E457B,&H002E457B,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.38,0:00:07.15,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.15,0:00:11.10,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.58,0:00:15.83,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.83,0:00:20.99,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.26,0:00:24.98,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.38,0:00:28.23,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.23,0:00:33.50,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.70,0:00:37.46,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.82,0:00:40.46,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.86,0:00:44.83,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.83,0:00:47.82,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:47.98,0:00:50.67,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.69,0:00:54.02,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.26,0:00:57.19,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.19,0:01:00.27,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.43,0:01:03.15,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.15,0:01:06.59,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.67,0:01:19.03,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.19,0:01:22.11,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.27,0:01:25.23,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.35,0:01:28.19,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.19,0:01:32.83,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.58,0:01:43.46,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:51.87,0:01:52.43,Sub,,0,0,0,,Break !
+Dialogue: 0,0:02:01.63,0:02:02.90,Sub,,0,0,0,,To win this battle,
+Dialogue: 0,0:02:03.47,0:02:04.82,Sub,,0,0,0,,you must do 3 things.
+Dialogue: 0,0:02:05.55,0:02:06.90,Sub,,0,0,0,,The first is
+Dialogue: 0,0:02:07.75,0:02:09.18,Sub,,0,0,0,,to break the demonic formation
+Dialogue: 0,0:02:10.03,0:02:11.58,Sub,,0,0,0,,to force him to appear.
+Dialogue: 0,0:02:13.83,0:02:14.78,Sub,,0,0,0,,The formation is destroyed.
+Dialogue: 0,0:02:15.27,0:02:16.22,Sub,,0,0,0,,Soldiers, hear my orders !
+Dialogue: 0,0:02:17.15,0:02:18.63,Sub,,0,0,0,,Assist the Sky Demon Envoy
+Dialogue: 0,0:02:18.75,0:02:19.63,Sub,,0,0,0,,in breaching the city !
+Dialogue: 0,0:02:19.71,0:02:20.50,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:02:21.31,0:02:22.50,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:02:31.99,0:02:32.78,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:02:57.35,0:02:58.22,Sub,,0,0,0,,Full army
+Dialogue: 0,0:02:58.75,0:02:59.22,Sub,,0,0,0,,relocation !
+Dialogue: 0,0:03:05.55,0:03:06.78,Sub,,0,0,0,,You all...
+Dialogue: 0,0:03:07.47,0:03:08.58,Sub,,0,0,0,,are courting death !
+Dialogue: 0,0:03:14.43,0:03:15.63,Sub,,0,0,0,,The power of the Fire Demon !
+Dialogue: 0,0:03:16.03,0:03:17.63,Sub,,0,0,0,,Our countries have fought for countless years
+Dialogue: 0,0:03:17.67,0:03:19.67,Sub,,0,0,0,,but this is the first time the Fire Demon acted.
+Dialogue: 0,0:03:19.83,0:03:20.50,Sub,,0,0,0,,Why today ?
+Dialogue: 0,0:03:21.71,0:03:24.03,Sub,,0,0,0,,We Ancient Demon Spirits guard the 9 countries.
+Dialogue: 0,0:03:24.07,0:03:25.82,Sub,,0,0,0,,We shouldn't interfere in wars.
+Dialogue: 0,0:03:26.51,0:03:29.70,Sub,,0,0,0,,But if the Fire Demon senses my aura on you...
+Dialogue: 0,0:03:30.07,0:03:31.98,Sub,,0,0,0,,I'm sure he'll come out enraged !
+Dialogue: 0,0:03:32.99,0:03:34.54,Sub,,0,0,0,,He isn't weaker than me.
+Dialogue: 0,0:03:35.47,0:03:36.46,Sub,,0,0,0,,This means...
+Dialogue: 0,0:03:37.59,0:03:40.78,Sub,,0,0,0,,it will be a true life or death trial for you.
+Dialogue: 0,0:03:46.19,0:03:47.99,Card,,0,0,0,,{\fad(300,000)\pos(1577,454)}Fire Demon
+Dialogue: 0,0:03:46.31,0:03:47.78,Sub,,0,0,0,,Bei Luo's stench...
+Dialogue: 0,0:03:48.63,0:03:50.54,Sub,,0,0,0,,How dare you lay a finger on my territory !
+Dialogue: 0,0:03:51.23,0:03:51.78,Sub,,0,0,0,,Well...
+Dialogue: 0,0:03:52.23,0:03:53.10,Sub,,0,0,0,,Very well !
+Dialogue: 0,0:03:53.87,0:03:55.62,Sub,,0,0,0,,Since you broke the rules first,
+Dialogue: 0,0:03:56.31,0:03:57.90,Sub,,0,0,0,,I will let you know
+Dialogue: 0,0:03:58.67,0:04:00.18,Sub,,0,0,0,,the meaning of...
+Dialogue: 0,0:04:01.11,0:04:02.75,Sub,,0,0,0,,an Ancient Demon's wrath !
+Dialogue: 0,0:04:05.55,0:04:06.43,Sub,,0,0,0,,Order the army
+Dialogue: 0,0:04:06.43,0:04:07.42,Sub,,0,0,0,,to retreat.
+Dialogue: 0,0:04:09.27,0:04:10.67,Sub,,0,0,0,,Entire army, retreat !
+Dialogue: 0,0:04:16.03,0:04:17.14,Sub,,0,0,0,,You mere ants
+Dialogue: 0,0:04:17.63,0:04:19.06,Sub,,0,0,0,,shall be incinerated
+Dialogue: 0,0:04:19.55,0:04:21.42,Sub,,0,0,0,,never to be reborn !
+Dialogue: 0,0:04:24.43,0:04:25.91,Sub,,0,0,0,,The Fire Demon is too strong for us.
+Dialogue: 0,0:04:25.95,0:04:26.63,Sub,,0,0,0,,Brother Wang,
+Dialogue: 0,0:04:26.63,0:04:27.06,Sub,,0,0,0,,withdraw !
+Dialogue: 0,0:04:30.03,0:04:31.02,Sub,,0,0,0,,Do you still think
+Dialogue: 0,0:04:31.67,0:04:33.70,Sub,,0,0,0,,you can contend with me all alone ?
+Dialogue: 0,0:05:12.71,0:05:13.66,Sub,,0,0,0,,Devil Energy ?
+Dialogue: 0,0:05:14.39,0:05:15.78,Sub,,0,0,0,,Interesting...
+Dialogue: 0,0:05:25.63,0:05:26.82,Sub,,0,0,0,,Demonic Finger !
+Dialogue: 0,0:05:36.23,0:05:37.54,Sub,,0,0,0,,The power of this finger
+Dialogue: 0,0:05:38.03,0:05:40.10,Sub,,0,0,0,,is far above your cultivation level.
+Dialogue: 0,0:05:40.95,0:05:41.63,Sub,,0,0,0,,However...
+Dialogue: 0,0:05:42.19,0:05:44.54,Sub,,0,0,0,,you're still an ant trying to shake a tree.
+Dialogue: 0,0:05:58.91,0:06:00.30,Sub,,0,0,0,,You attack so aggressively...
+Dialogue: 0,0:06:00.83,0:06:02.22,Sub,,0,0,0,,What does Bei Luo expect to do
+Dialogue: 0,0:06:02.83,0:06:04.38,Sub,,0,0,0,,by sending you here ?
+Dialogue: 0,0:06:05.31,0:06:06.94,Sub,,0,0,0,,Is he naive enough
+Dialogue: 0,0:06:07.63,0:06:09.22,Sub,,0,0,0,,to think that you could beat me
+Dialogue: 0,0:06:09.95,0:06:11.50,Sub,,0,0,0,,with your mere strength ?
+Dialogue: 0,0:06:22.87,0:06:24.23,Sub,,0,0,0,,Dao of the Underworld...
+Dialogue: 0,0:06:24.63,0:06:25.82,Sub,,0,0,0,,Underworld River !
+Dialogue: 0,0:06:30.11,0:06:31.83,Sub,,0,0,0,,1 000 000 strands of slaughter energy,
+Dialogue: 0,0:06:31.83,0:06:33.38,Sub,,0,0,0,,fuse into one !
+Dialogue: 0,0:06:42.83,0:06:44.15,Sub,,0,0,0,,With your strength alone,
+Dialogue: 0,0:06:44.19,0:06:45.78,Sub,,0,0,0,,it will be impossible to defeat him.
+Dialogue: 0,0:06:46.23,0:06:47.42,Sub,,0,0,0,,So the second thing...
+Dialogue: 0,0:06:48.03,0:06:50.66,Sub,,0,0,0,,is to find a way to get within 100 zhang of him
+Dialogue: 0,0:06:48.03,0:06:50.66,Second,,0,0,0,,Note: 1 zhang = 3m
+Dialogue: 0,0:06:51.27,0:06:52.46,Sub,,0,0,0,,and use this spell
+Dialogue: 0,0:06:53.03,0:06:54.62,Sub,,0,0,0,,condense a body for me
+Dialogue: 0,0:06:55.43,0:06:57.10,Sub,,0,0,0,,and allow me to fight the Fire Demon.
+Dialogue: 0,0:06:57.71,0:06:59.42,Sub,,0,0,0,,This boy is just an Ascendant.
+Dialogue: 0,0:06:59.79,0:07:01.90,Sub,,0,0,0,,The Sky Demon must have a plan if he sent him.
+Dialogue: 0,0:07:03.47,0:07:04.15,Sub,,0,0,0,,Little ant,
+Dialogue: 0,0:07:04.87,0:07:06.02,Sub,,0,0,0,,this game
+Dialogue: 0,0:07:06.91,0:07:08.22,Sub,,0,0,0,,has come to an end !
+Dialogue: 0,0:07:09.35,0:07:10.18,Sub,,0,0,0,,Demonic Spell...
+Dialogue: 0,0:07:10.59,0:07:11.63,Sub,,0,0,0,,Demon Slaughter !
+Dialogue: 0,0:07:18.67,0:07:19.95,Sub,,0,0,0,,The Fire Demon's Life Artifact !
+Dialogue: 0,0:07:20.63,0:07:21.26,Sub,,0,0,0,,Die !
+Dialogue: 0,0:07:24.15,0:07:24.83,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:07:30.75,0:07:31.94,Sub,,0,0,0,,Given the gap in cultivation,
+Dialogue: 0,0:07:32.71,0:07:35.11,Sub,,0,0,0,,the Stop Spell will last for less than a breath.
+Dialogue: 0,0:07:35.71,0:07:36.79,Sub,,0,0,0,,But it should be enough !
+Dialogue: 0,0:07:39.27,0:07:40.62,Sub,,0,0,0,,Useless tricks !
+Dialogue: 0,0:07:44.07,0:07:45.18,Sub,,0,0,0,,I'm within 100 zhang,
+Dialogue: 0,0:07:45.63,0:07:46.22,Sub,,0,0,0,,Bei Luo !
+Dialogue: 0,0:08:04.71,0:08:05.38,Sub,,0,0,0,,Impossible !
+Dialogue: 0,0:08:06.03,0:08:08.19,Sub,,0,0,0,,How did you break the restriction to leave the city ?
+Dialogue: 0,0:08:09.23,0:08:10.71,Sub,,0,0,0,,We pay respects to the Ancestor !
+Dialogue: 0,0:08:15.83,0:08:16.34,Sub,,0,0,0,,This is...
+Dialogue: 0,0:08:17.23,0:08:18.30,Sub,,0,0,0,,the aura of an Ancient God !
+Dialogue: 0,0:08:18.63,0:08:19.94,Sub,,0,0,0,,By using his blood
+Dialogue: 0,0:08:20.19,0:08:21.50,Sub,,0,0,0,,to condense a body
+Dialogue: 0,0:08:21.91,0:08:23.43,Sub,,0,0,0,,and by linking our Divine Senses,
+Dialogue: 0,0:08:23.83,0:08:25.42,Sub,,0,0,0,,I was able to bypass the restriction
+Dialogue: 0,0:08:26.23,0:08:27.78,Sub,,0,0,0,,to walk out of the Sky Demon Country.
+Dialogue: 0,0:08:28.43,0:08:29.30,Sub,,0,0,0,,Despicable !
+Dialogue: 0,0:08:33.43,0:08:36.07,Sub,,0,0,0,,The Ancient Demon Spirit fragments have been separated for too long.
+Dialogue: 0,0:08:36.23,0:08:37.38,Sub,,0,0,0,,If we don't fuse soon,
+Dialogue: 0,0:08:37.63,0:08:40.24,Sub,,0,0,0,,we will completely dissipate to return to the heavens and the earth.
+Dialogue: 0,0:08:40.47,0:08:43.27,Sub,,0,0,0,,Our fusion will begin the process of rebirth !
+Dialogue: 0,0:08:44.43,0:08:45.98,Sub,,0,0,0,,As for the others...
+Dialogue: 0,0:08:46.51,0:08:48.98,Sub,,0,0,0,,I will also devour them one by one.
+Dialogue: 0,0:08:49.63,0:08:51.22,Sub,,0,0,0,,You wish !
+Dialogue: 0,0:08:51.63,0:08:53.22,Sub,,0,0,0,,The third thing you need to do
+Dialogue: 0,0:08:52.95,0:08:56.11,Card,,0,0,0,,{\fad(300,300)\pos(1544,481)}Fire Demon Tower\NFire Demon City
+Dialogue: 0,0:08:54.03,0:08:55.54,Sub,,0,0,0,,is also the most important.
+Dialogue: 0,0:08:56.27,0:08:57.66,Sub,,0,0,0,,Enter the Fire Demon Tower
+Dialogue: 0,0:08:58.11,0:08:59.78,Sub,,0,0,0,,and destroy the Fire Demon statue.
+Dialogue: 0,0:09:01.03,0:09:02.98,Sub,,0,0,0,,Statues are the source of our power.
+Dialogue: 0,0:09:03.51,0:09:04.70,Sub,,0,0,0,,If it's destroyed,
+Dialogue: 0,0:09:05.31,0:09:06.82,Sub,,0,0,0,,we will win this battle.
+Dialogue: 0,0:09:08.43,0:09:10.02,Sub,,0,0,0,,Once I devour the Fire Demon,
+Dialogue: 0,0:09:10.75,0:09:12.82,Sub,,0,0,0,,I will tell you where your friend is.
+Dialogue: 0,0:09:11.35,0:09:13.03,Card Hard,,0,0,0,,{\fad(300,000)\pos(1538,508)}Fire Demon avatar\NPeak Late stage Ascendant
+Dialogue: 0,0:09:13.23,0:09:16.27,Sub,,0,0,0,,The power of the Fire Demon and his avatar both come from the statue.
+Dialogue: 0,0:09:16.47,0:09:17.91,Sub,,0,0,0,,If it's destroyed, they both die.
+Dialogue: 0,0:09:18.03,0:09:20.19,Sub,,0,0,0,,I will do my best to hold back his original body
+Dialogue: 0,0:09:20.23,0:09:21.83,Sub,,0,0,0,,and help you kill the avatar
+Dialogue: 0,0:09:22.07,0:09:23.91,Sub,,0,0,0,,to destroy the statue as soon as possible.
+Dialogue: 0,0:09:24.03,0:09:25.26,Sub,,0,0,0,,God Slaying Chariot !
+Dialogue: 0,0:10:17.23,0:10:18.94,Sub,,0,0,0,,You condensed a body with his blood
+Dialogue: 0,0:10:19.59,0:10:21.30,Sub,,0,0,0,,but it's only a temporary measure.
+Dialogue: 0,0:10:22.19,0:10:24.02,Sub,,0,0,0,,Within my Fire Demon Country,
+Dialogue: 0,0:10:24.47,0:10:25.62,Sub,,0,0,0,,you can't defeat me !
+Dialogue: 0,0:10:29.27,0:10:32.42,Sub,,0,0,0,,Wait until I devour that brat with the Ancient God aura.
+Dialogue: 0,0:10:33.11,0:10:34.82,Sub,,0,0,0,,One day, the one who unites the 9 demons
+Dialogue: 0,0:10:35.63,0:10:37.10,Sub,,0,0,0,,will be me !
+Dialogue: 0,0:10:58.87,0:11:00.10,Sub,,0,0,0,,Treacherous brat !
+Dialogue: 0,0:11:01.11,0:11:02.06,Sub,,0,0,0,,I am
+Dialogue: 0,0:11:02.63,0:11:03.58,Sub,,0,0,0,,your opponent !
+Dialogue: 0,0:11:03.95,0:11:05.10,Sub,,0,0,0,,Get away from me !
+Dialogue: 0,0:11:20.83,0:11:21.71,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:11:21.95,0:11:22.58,Sub,,0,0,0,,now !
+Dialogue: 0,0:11:38.23,0:11:40.06,Sub,,0,0,0,,Ling Tianhou's sword energy !
+Dialogue: 0,0:11:41.55,0:11:42.14,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:12:14.35,0:12:15.43,Sub,,0,0,0,,No !!!
+Dialogue: 0,0:12:18.79,0:12:20.38,Sub,,0,0,0,,We've been apart for too long.
+Dialogue: 0,0:12:21.63,0:12:23.58,Sub,,0,0,0,,It's time to end this !
+Dialogue: 0,0:12:44.03,0:12:44.70,Sub,,0,0,0,,This is...
+Dialogue: 0,0:12:49.27,0:12:52.03,Card,,0,0,0,,{\pos(1518,504)\fad(300,300)}7-colored Space\NWang Lin's Sea of Consciousness
+Dialogue: 0,0:12:55.91,0:12:56.74,Sub,,0,0,0,,Senior Situ,
+Dialogue: 0,0:12:57.31,0:12:58.42,Sub,,0,0,0,,I've mastered the Attraction technique !
+Dialogue: 0,0:13:14.79,0:13:15.50,Sub,,0,0,0,,These are...
+Dialogue: 0,0:13:16.71,0:13:18.70,Sub,,0,0,0,,all the spells I learned.
+Dialogue: 0,0:13:20.03,0:13:21.51,Sub,,0,0,0,,After you destroy the statue,
+Dialogue: 0,0:13:22.31,0:13:23.42,Sub,,0,0,0,,I will help you
+Dialogue: 0,0:13:23.87,0:13:26.03,Sub,,0,0,0,,to obtain the Ancient Demon inheritance.
+Dialogue: 0,0:13:26.91,0:13:30.10,Sub,,0,0,0,,You may choose one spell to cultivate to completion.
+Dialogue: 0,0:13:31.11,0:13:32.02,Sub,,0,0,0,,Apart from you,
+Dialogue: 0,0:13:32.79,0:13:34.23,Sub,,0,0,0,,I've only given this inheritance
+Dialogue: 0,0:13:34.23,0:13:35.78,Sub,,0,0,0,,to two other cultivators.
+Dialogue: 0,0:13:36.83,0:13:38.22,Sub,,0,0,0,,The second one
+Dialogue: 0,0:13:39.47,0:13:41.30,Sub,,0,0,0,,was one of the most talented
+Dialogue: 0,0:13:42.19,0:13:43.82,Sub,,0,0,0,,I have ever met.
+Dialogue: 0,0:13:44.11,0:13:44.82,Sub,,0,0,0,,Who was it ?
+Dialogue: 0,0:13:45.87,0:13:46.70,Sub,,0,0,0,,Sun Yun.
+Dialogue: 0,0:13:48.35,0:13:50.58,Sub,,0,0,0,,That day, I saw a similar scene
+Dialogue: 0,0:13:50.59,0:13:52.39,Sub,,0,0,0,,within the All-Seer's Sea of Consciousness...
+Dialogue: 0,0:13:53.15,0:13:55.62,Sub,,0,0,0,,This 7-colored space is a spell that should only be unlocked
+Dialogue: 0,0:13:55.79,0:13:57.10,Sub,,0,0,0,,after Illusory Yin and Corporeal Yang.
+Dialogue: 0,0:13:58.67,0:14:00.46,Sub,,0,0,0,,But now, with the Ancient Demon inheritance,
+Dialogue: 0,0:14:01.79,0:14:03.82,Sub,,0,0,0,,I am experiencing it ahead of time.
+Dialogue: 0,0:14:05.35,0:14:07.90,Sub,,0,0,0,,I can choose one spell to cultivate to completion...
+Dialogue: 0,0:14:33.23,0:14:33.86,Sub,,0,0,0,,This is...
+Dialogue: 0,0:14:34.71,0:14:35.98,Sub,,0,0,0,,a strand of slaughter energy ?
+Dialogue: 0,0:14:37.51,0:14:38.42,Sub,,0,0,0,,How can this be ?
+Dialogue: 0,0:14:39.35,0:14:40.22,Sub,,0,0,0,,If this is true,
+Dialogue: 0,0:14:40.55,0:14:42.47,Sub,,0,0,0,,when I cultivate the Celestial Slaughter Art to completion,
+Dialogue: 0,0:14:42.51,0:14:43.86,Sub,,0,0,0,,I will die on the spot
+Dialogue: 0,0:14:45.47,0:14:48.02,Sub,,0,0,0,,and become one of the All-Seer's Life Seals...
+Dialogue: 0,0:14:51.83,0:14:53.30,Sub,,0,0,0,,The Celestial Slaughter Art
+Dialogue: 0,0:14:54.07,0:14:55.74,Sub,,0,0,0,,is far too vicious.
+Dialogue: 0,0:14:56.59,0:14:58.10,Sub,,0,0,0,,Fortunately, I haven't fully cultivated it.
+Dialogue: 0,0:14:59.11,0:15:01.06,Sub,,0,0,0,,Otherwise, I'm afraid I would have fallen for it.
+Dialogue: 0,0:15:04.31,0:15:05.95,Sub,,0,0,0,,I wonder if Sun Yun's disappearance
+Dialogue: 0,0:15:05.99,0:15:07.54,Sub,,0,0,0,,was also related to this...
+Dialogue: -1,0:15:05.47,0:15:06.75,Pavilion,,0,0,0,,{\fad(600,000)\move(1406,756,1236,562)\frz(12)\fry(2)}Purple Cloud Pavilion
+Dialogue: 0,0:15:06.75,0:15:08.03,Pavilion,,0,0,0,,{\fad(000,100)\frz(12)\fry(2)\move(1236,562, 1212,503)}Purple Cloud Pavilion
+Dialogue: 0,0:15:09.07,0:15:10.02,Sub,,0,0,0,,All-Seer...
+Dialogue: 0,0:15:11.11,0:15:12.42,Sub,,0,0,0,,I told you that
+Dialogue: 0,0:15:13.23,0:15:14.34,Sub,,0,0,0,,if you don't betray me,
+Dialogue: 0,0:15:15.03,0:15:16.86,Sub,,0,0,0,,I would never betray you in my life.
+Dialogue: 0,0:15:18.31,0:15:20.02,Sub,,0,0,0,,But if you betray me...
+Dialogue: 0,0:15:24.07,0:15:25.62,Sub,,0,0,0,,How was your comprehension ?
+Dialogue: 0,0:15:31.43,0:15:33.19,Card,,0,0,0,,{\fad(300,000)\pos(1591,478)}Bei Luo\NAncient Demon
+Dialogue: 0,0:15:34.03,0:15:34.90,Sub,,0,0,0,,Senior Bei Luo.
+Dialogue: 0,0:15:36.23,0:15:38.94,Sub,,0,0,0,,I successfully devoured the Fire Demon fragment.
+Dialogue: 0,0:15:39.87,0:15:41.90,Sub,,0,0,0,,I don't need to use your blood anymore
+Dialogue: 0,0:15:42.43,0:15:44.10,Sub,,0,0,0,,to step out of the Sky Demon Country.
+Dialogue: 0,0:15:45.03,0:15:46.23,Sub,,0,0,0,,Within 100 years,
+Dialogue: 0,0:15:46.87,0:15:49.18,Sub,,0,0,0,,I will fuse with the remaining 7 fragments.
+Dialogue: 0,0:15:50.15,0:15:50.86,Sub,,0,0,0,,At that time...
+Dialogue: 0,0:15:51.51,0:15:52.94,Sub,,0,0,0,,I, Ancient Demon Bei Luo,
+Dialogue: 0,0:15:53.59,0:15:55.02,Sub,,0,0,0,,will be reborn.
+Dialogue: 0,0:15:56.95,0:15:57.74,Sub,,0,0,0,,In this battle,
+Dialogue: 0,0:15:58.27,0:15:59.99,Sub,,0,0,0,,your contribution was indispensable.
+Dialogue: 0,0:16:00.83,0:16:03.51,Sub,,0,0,0,,While you were meditating during the past few months,
+Dialogue: 0,0:16:03.63,0:16:05.94,Sub,,0,0,0,,I found the location of your friend's Divine Sense.
+Dialogue: 0,0:16:07.43,0:16:08.66,Sub,,0,0,0,,That place collapses
+Dialogue: 0,0:16:09.03,0:16:10.26,Sub,,0,0,0,,once every 500 years.
+Dialogue: 0,0:16:11.75,0:16:12.90,Sub,,0,0,0,,When it collapses,
+Dialogue: 0,0:16:13.63,0:16:17.26,Sub,,0,0,0,,it will suck numerous artifacts and Spirit Beasts from outside.
+Dialogue: 0,0:16:18.75,0:16:21.50,Sub,,0,0,0,,It's the root of the tide in the outside world.
+Dialogue: 0,0:16:22.11,0:16:23.14,Sub,,0,0,0,,However, this place...
+Dialogue: 0,0:16:23.63,0:16:25.30,Sub,,0,0,0,,has become a bottomless abyss
+Dialogue: 0,0:16:25.83,0:16:28.26,Sub,,0,0,0,,after the countless tides.
+Dialogue: 0,0:16:29.35,0:16:32.51,Card,,0,0,0,,{\fad(300,300)\pos(1579,500)}Tide Abyss\NWater Demon Country
+Dialogue: 0,0:16:29.43,0:16:30.66,Sub,,0,0,0,,People also call it...
+Dialogue: 0,0:16:31.31,0:16:32.82,Sub,,0,0,0,,the Tide Abyss.
+Dialogue: 0,0:16:33.39,0:16:35.42,Sub,,0,0,0,,Your friend is in there.
+Dialogue: 0,0:16:36.11,0:16:37.83,Sub,,0,0,0,,That place is unfathomably deep,
+Dialogue: 0,0:16:37.87,0:16:39.30,Sub,,0,0,0,,are you certain you want to go ?
+Dialogue: 0,0:16:40.03,0:16:41.91,Sub,,0,0,0,,I need to repay my friend's kindness.
+Dialogue: 0,0:16:42.03,0:16:43.22,Sub,,0,0,0,,I must go.
+Dialogue: 0,0:16:45.03,0:16:45.70,Sub,,0,0,0,,So be it.
+Dialogue: 0,0:16:47.51,0:16:49.82,Sub,,0,0,0,,There are 6 entrances to the Tide Abyss
+Dialogue: 0,0:16:50.51,0:16:51.82,Sub,,0,0,0,,but only a single exit
+Dialogue: 0,0:16:52.55,0:16:53.82,Sub,,0,0,0,,located in Fire Demon Country.
+Dialogue: 0,0:16:55.75,0:16:58.82,Sub,,0,0,0,,I can only sense that your friend is closest to the Water Demon Country's entrance.
+Dialogue: 0,0:16:59.79,0:17:00.86,Sub,,0,0,0,,But I can't find
+Dialogue: 0,0:17:01.43,0:17:02.54,Sub,,0,0,0,,his exact location.
+Dialogue: 0,0:17:09.75,0:17:10.74,Sub,,0,0,0,,Take this.
+Dialogue: 0,0:17:11.91,0:17:13.42,Sub,,0,0,0,,Just merge your Divine Sense into it,
+Dialogue: 0,0:17:13.95,0:17:16.38,Sub,,0,0,0,,and you'll be able to see everything inside the Tide Abyss.
+Dialogue: 0,0:17:17.15,0:17:18.26,Sub,,0,0,0,,Thank you, Senior Ancient Demon.
+Dialogue: 0,0:17:19.03,0:17:19.82,Sub,,0,0,0,,I shall take my leave.
+Dialogue: 0,0:17:22.63,0:17:25.78,Sub,,0,0,0,,This boy has the aura of the royal Ancient God bloodline...
+Dialogue: 0,0:17:27.03,0:17:28.62,Sub,,0,0,0,,If I could devour him,
+Dialogue: 0,0:17:29.31,0:17:30.82,Sub,,0,0,0,,it would be a great tonic.
+Dialogue: 0,0:17:31.75,0:17:34.26,Sub,,0,0,0,,But if my Ancient Demon Clan survived until now,
+Dialogue: 0,0:17:35.03,0:17:36.70,Sub,,0,0,0,,the Ancient Gods might still be alive.
+Dialogue: 0,0:17:37.55,0:17:38.70,Sub,,0,0,0,,Devouring this boy
+Dialogue: 0,0:17:39.39,0:17:40.62,Sub,,0,0,0,,isn't worth the trouble.
+Dialogue: 0,0:17:42.23,0:17:43.10,Sub,,0,0,0,,However...
+Dialogue: 0,0:17:43.67,0:17:45.90,Sub,,0,0,0,,while I, Bei Luo, can resist this temptation,
+Dialogue: 0,0:17:46.83,0:17:48.94,Sub,,0,0,0,,I wonder if Ancient Devil Ta Jia
+Dialogue: 0,0:17:49.75,0:17:51.90,Sub,,0,0,0,,will be able to do the same.
+Dialogue: 0,0:17:56.63,0:17:57.90,Sub,,0,0,0,,If my guess is correct,
+Dialogue: 0,0:17:58.43,0:18:00.30,Sub,,0,0,0,,they should also be within the Tide Abyss.
+Dialogue: 0,0:18:01.43,0:18:03.71,Sub,,0,0,0,,I must find Senior Zhou Yi as soon as possible !
+Dialogue: 100,0:18:23.53,0:20:57.56,Note,,0,0,0,,{\fad(1000,000)}I'm adding this note here to state the obvious because a lot of people didn't understand what happened with the Ancient Demon inheritance and asked me questions about it.\NWith the Ancient Demon inheritance, Wang Lin is able to choose one of his spells to master to completion. Wang Lin chooses the Celestial Slaughter Art that is represented by the version of himself wearing a gray robe (similar to the gray-robed All-Seer he met in the Heavenly Fate Sect). This gray-robed version of himself shows him what it would mean to complete the Celestial Slaughter Art and transforms into a strand of slaughter energy. Wang Lin understands that this spell the All-Seer gave him was in fact a trap set by the All-Seer to devour him.\NHe refuses to cultivate the Celestial Slaughter Art to completion and exits the Ancient Demon inheritance not empty-handed but with knowledge of the All-Seer's betrayal. He doesn't get to choose another spell to cultivate because he already chose the Celestial Slaughter Art.
+Dialogue: 0,0:18:44.68,0:18:50.16,Music,,0,0,0,,{\fad(600,600)}Ask
+Dialogue: 0,0:18:46.20,0:18:48.00,Stamp,,0,0,0,,{\pos(1514,677)}Qi Condensation
+Dialogue: 0,0:18:47.12,0:18:50.16,Music,,0,0,0,,{\fad(600,600)}the perilous path filled with countless blades.
+Dialogue: 0,0:18:49.64,0:18:51.28,Stamp,,0,0,0,,{\pos(1299,685)}Foundation Establishment
+Dialogue: 0,0:18:50.80,0:18:56.96,Music,,0,0,0,,{\fad(600,600)}Can the mundane world be shattered
+Dialogue: 0,0:18:52.16,0:18:54.60,Stamp,,0,0,0,,{\pos(1557,705)\fad(800,000)}Core Formation
+Dialogue: 0,0:18:55.36,0:18:58.04,Stamp,,0,0,0,,{\fad(800,000)\pos(1557,705)}Nascent Soul
+Dialogue: 0,0:18:53.60,0:18:56.96,Music,,0,0,0,,{\fad(600,600)}by a child's steadfast heart ?
+Dialogue: 0,0:18:57.08,0:19:03.20,Music,,0,0,0,,{\fad(600,600)}If the laws of this world
+Dialogue: 0,0:18:58.92,0:19:01.48,Stamp,,0,0,0,,{\pos(368,638)\fad(800,300)}Soul Formation
+Dialogue: 0,0:19:01.80,0:19:04.68,Stamp,,0,0,0,,{\pos(1445,688)\fad(800,000)}Soul Transformation
+Dialogue: 0,0:18:59.88,0:19:03.20,Music,,0,0,0,,{\fad(600,600)}stand in the way,
+Dialogue: 0,0:19:04.16,0:19:10.00,Music,,0,0,0,,{\fad(600,600)}I'll defy the universe to tread the heavens
+Dialogue: 0,0:19:08.00,0:19:10.96,Stamp,,0,0,0,,{\pos(1574,688)\fad(800,000)}Ascendant
+Dialogue: 0,0:19:06.36,0:19:10.00,Music,,0,0,0,,{\fad(600,600)}and ask this question to the sky.
+Dialogue: 0,0:19:10.44,0:19:15.88,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:19:12.82,0:19:15.88,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:19:17.04,0:19:22.96,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:19:19.60,0:19:22.96,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:19:23.36,0:19:28.72,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:19:25.88,0:19:28.72,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:19:28.72,0:19:36.24,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:19:31.04,0:19:36.24,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:19:37.20,0:19:40.64,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:19:38.64,0:19:40.64,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:19:40.76,0:19:44.48,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:19:42.08,0:19:44.48,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:19:44.56,0:19:50.20,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:19:46.16,0:19:50.20,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:19:50.52,0:19:54.04,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:19:51.88,0:19:54.04,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:19:54.04,0:19:57.60,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:19:55.08,0:19:57.60,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:19:57.68,0:20:03.00,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:19:59.44,0:20:03.00,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:20:04.36,0:20:09.24,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:20:05.68,0:20:09.24,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:20:23.80,0:20:27.48,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:20:25.44,0:20:27.48,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:20:27.56,0:20:31.32,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:20:28.84,0:20:31.32,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:20:31.32,0:20:37.00,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:20:33.00,0:20:37.00,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:20:37.28,0:20:40.84,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:20:38.64,0:20:40.84,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:20:40.83,0:20:44.44,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:20:41.80,0:20:44.44,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:20:44.44,0:20:50.04,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:20:46.40,0:20:50.04,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:20:50.76,0:20:56.12,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:20:51.60,0:20:56.12,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+

@@ -1,0 +1,383 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 99_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,35.5,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Ending77,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:50.29,0:01:52.01,Card,,0,0,0,,{\pos(344,534)\fad(300,000)}Outer Suzaku Tomb
+Dialogue: 0,0:01:51.41,0:01:53.05,Sub,,0,0,0,,The Suzaku Tomb isn’t large,
+Dialogue: 0,0:01:53.21,0:01:54.69,Sub,,0,0,0,,it's divided into the inner and outer tomb.
+Dialogue: 0,0:01:54.73,0:01:56.12,Sub,,0,0,0,,A single sweep of Divine Sense
+Dialogue: 0,0:01:56.17,0:01:57.85,Sub,,0,0,0,,should help you find an altar.
+Dialogue: 0,0:01:58.01,0:01:59.53,Sub,,0,0,0,,Pass through it to enter the inner tomb.
+Dialogue: 0,0:01:59.57,0:02:01.37,Sub,,0,0,0,,There is a mountain at the center,
+Dialogue: 0,0:02:01.41,0:02:02.60,Sub,,0,0,0,,that is Ye Wuyou’s tomb.
+Dialogue: 0,0:02:06.09,0:02:08.24,Sub,,0,0,0,,Will you...
+Dialogue: 0,0:02:09.01,0:02:09.84,Sub,,0,0,0,,play with me ?
+Dialogue: 0,0:02:10.57,0:02:11.65,Sub,,0,0,0,,A monster ?
+Dialogue: 0,0:02:11.85,0:02:12.24,Sub,,0,0,0,,No.
+Dialogue: 0,0:02:12.69,0:02:14.44,Sub,,0,0,0,,It seems that the fire element of this place
+Dialogue: 0,0:02:14.69,0:02:15.84,Sub,,0,0,0,,manifested as a fire spirit.
+Dialogue: 0,0:02:23.17,0:02:23.97,Sub,,0,0,0,,As expected,
+Dialogue: 0,0:02:23.97,0:02:25.49,Sub,,0,0,0,,the scorched earth of this place
+Dialogue: 0,0:02:25.61,0:02:27.08,Sub,,0,0,0,,will endlessly heal this thing.
+Dialogue: 0,0:02:28.21,0:02:30.36,Sub,,0,0,0,,Will you...
+Dialogue: 0,0:02:31.09,0:02:32.20,Sub,,0,0,0,,play with me !?
+Dialogue: 0,0:02:38.61,0:02:39.21,Sub,,0,0,0,,Break !
+Dialogue: 0,0:02:48.77,0:02:49.57,Sub,,0,0,0,,This is
+Dialogue: 0,0:02:51.05,0:02:52.09,Sub,,0,0,0,,a soul strand ?
+Dialogue: 0,0:02:52.53,0:02:53.88,Sub,,0,0,0,,Every grain of this scorched earth
+Dialogue: 0,0:02:54.21,0:02:55.32,Sub,,0,0,0,,is actually a soul strand.
+Dialogue: 0,0:02:56.05,0:02:57.49,Sub,,0,0,0,,These soul strands are weak,
+Dialogue: 0,0:02:57.69,0:02:59.05,Sub,,0,0,0,,so they must be mortals.
+Dialogue: 0,0:02:59.89,0:03:01.72,Sub,,0,0,0,,Situ said the soul strands are in the inner tomb.
+Dialogue: 0,0:03:03.05,0:03:04.36,Sub,,0,0,0,,So why are they here ?
+Dialogue: 0,0:03:05.81,0:03:06.60,Sub,,0,0,0,,Could it be
+Dialogue: 0,0:03:07.25,0:03:09.24,Sub,,0,0,0,,that my soul strand is also one of these spirits ?
+Dialogue: 0,0:03:12.41,0:03:15.73,Sub,,0,0,0,,{\fad(300,300)\pos(216,523)}3 days later
+Dialogue: 0,0:03:14.37,0:03:15.28,Sub,,0,0,0,,3 days
+Dialogue: 0,0:03:15.81,0:03:17.48,Sub,,0,0,0,,and still no trace of the altar.
+Dialogue: 0,0:03:19.65,0:03:20.16,Sub,,0,0,0,,Senior !
+Dialogue: 0,0:03:20.57,0:03:21.52,Sub,,0,0,0,,Senior, save me !
+Dialogue: 0,0:03:22.05,0:03:23.56,Sub,,0,0,0,,If you help me
+Dialogue: 0,0:03:23.81,0:03:24.96,Sub,,0,0,0,,I can tell you
+Dialogue: 0,0:03:25.25,0:03:27.24,Sub,,0,0,0,,how to enter the inner tomb !
+Dialogue: 0,0:03:43.85,0:03:44.97,Sub,,0,0,0,,Junior's name is Murong Yun.
+Dialogue: 0,0:03:45.37,0:03:46.93,Sub,,0,0,0,,Thank you, seniors, for saving me.
+Dialogue: 0,0:03:47.25,0:03:50.37,Card,,0,0,0,,{\pos(490,567)\fad(300,300)}Mo Yunhai\NEarly stage Soul Transformation
+Dialogue: 0,0:03:47.77,0:03:49.08,Sub,,0,0,0,,This old man is Mo Yunhai.
+Dialogue: 0,0:03:49.69,0:03:50.76,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:03:51.41,0:03:52.52,Sub,,0,0,0,,you're really skilled.
+Dialogue: 0,0:03:53.69,0:03:54.28,Sub,,0,0,0,,Junior,
+Dialogue: 0,0:03:54.97,0:03:55.92,Sub,,0,0,0,,you said that
+Dialogue: 0,0:03:56.37,0:03:58.80,Sub,,0,0,0,,you know how to enter the inner tomb.
+Dialogue: 0,0:03:59.77,0:04:00.24,Sub,,0,0,0,,Senior Mo,
+Dialogue: 0,0:04:00.65,0:04:02.02,Sub,,0,0,0,,when I arrived here
+Dialogue: 0,0:04:02.05,0:04:03.29,Sub,,0,0,0,,I saw Qian Feng
+Dialogue: 0,0:04:03.33,0:04:04.85,Sub,,0,0,0,,with several Forsaken Immortal Clan Warriors
+Dialogue: 0,0:04:04.85,0:04:06.29,Sub,,0,0,0,,enter the inner tomb.
+Dialogue: 0,0:04:06.81,0:04:08.25,Sub,,0,0,0,,If not for my low cultivation,
+Dialogue: 0,0:04:08.57,0:04:10.01,Sub,,0,0,0,,I'd have entered too.
+Dialogue: 0,0:04:11.81,0:04:13.89,Sub,,0,0,0,,I wonder where they entered.
+Dialogue: 0,0:04:14.45,0:04:15.81,Sub,,0,0,0,,At an altar.
+Dialogue: 0,0:04:16.17,0:04:18.05,Sub,,0,0,0,,But it's very remote
+Dialogue: 0,0:04:18.13,0:04:19.85,Sub,,0,0,0,,and the entrance has complex restrictions.
+Dialogue: 0,0:04:19.97,0:04:21.89,Sub,,0,0,0,,With all these strange things nearby,
+Dialogue: 0,0:04:22.05,0:04:23.37,Sub,,0,0,0,,I couldn't enter it alone.
+Dialogue: 0,0:04:24.17,0:04:25.24,Sub,,0,0,0,,If you can promise
+Dialogue: 0,0:04:25.69,0:04:27.12,Sub,,0,0,0,,to take me in with you,
+Dialogue: 0,0:04:27.65,0:04:28.49,Sub,,0,0,0,,then Junior
+Dialogue: 0,0:04:28.69,0:04:30.17,Sub,,0,0,0,,will lead you both there.
+Dialogue: 0,0:04:31.93,0:04:32.64,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:04:33.81,0:04:34.76,Sub,,0,0,0,,it should be manageable
+Dialogue: 0,0:04:34.81,0:04:35.80,Sub,,0,0,0,,if we join forces.
+Dialogue: 0,0:04:36.69,0:04:37.88,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:04:42.97,0:04:44.17,Sub,,0,0,0,,This is the place !
+Dialogue: 0,0:04:56.65,0:04:57.88,Sub,,0,0,0,,Is this altar
+Dialogue: 0,0:04:58.57,0:04:59.76,Sub,,0,0,0,,the one you mentioned ?
+Dialogue: 0,0:05:01.45,0:05:02.45,Sub,,0,0,0,,That central spot
+Dialogue: 0,0:05:02.49,0:05:03.25,Sub,,0,0,0,,is the entrance.
+Dialogue: 0,0:05:03.97,0:05:05.16,Sub,,0,0,0,,Soul Search !
+Dialogue: 0,0:05:13.97,0:05:15.60,Sub,,0,0,0,,He's not lying.
+Dialogue: 0,0:05:16.97,0:05:17.89,Sub,,0,0,0,,However,
+Dialogue: 0,0:05:18.29,0:05:20.64,Sub,,0,0,0,,only one person can enter successfully.
+Dialogue: 0,0:05:23.45,0:05:24.61,Sub,,0,0,0,,I confirm it's here.
+Dialogue: 0,0:05:24.73,0:05:25.36,Sub,,0,0,0,,Fellow cultivator,
+Dialogue: 0,0:05:25.89,0:05:27.28,Sub,,0,0,0,,I'll go first.
+Dialogue: 0,0:05:40.37,0:05:41.45,Sub,,0,0,0,,You're quite clever.
+Dialogue: 0,0:05:41.45,0:05:42.69,Sub,,0,0,0,,How did you notice ?
+Dialogue: 0,0:05:43.29,0:05:44.24,Sub,,0,0,0,,I can tell you
+Dialogue: 0,0:05:44.97,0:05:46.84,Sub,,0,0,0,,but you'll have to answer my questions first.
+Dialogue: 0,0:05:47.61,0:05:48.48,Sub,,0,0,0,,Interesting...
+Dialogue: 0,0:05:49.01,0:05:50.25,Sub,,0,0,0,,But you answer me first !
+Dialogue: 0,0:05:50.49,0:05:51.96,Sub,,0,0,0,,Your clothes are ancient,
+Dialogue: 0,0:05:52.69,0:05:54.20,Sub,,0,0,0,,modern cultivators don't wear those.
+Dialogue: 0,0:05:54.81,0:05:55.89,Sub,,0,0,0,,Just this was enough ?
+Dialogue: 0,0:05:56.37,0:05:57.44,Sub,,0,0,0,,Of course, there are other reasons.
+Dialogue: 0,0:05:58.29,0:05:59.44,Sub,,0,0,0,,Now you tell me.
+Dialogue: 0,0:06:00.05,0:06:00.69,Sub,,0,0,0,,Who
+Dialogue: 0,0:06:00.97,0:06:01.96,Sub,,0,0,0,,are you ?
+Dialogue: 0,0:06:02.57,0:06:04.40,Sub,,0,0,0,,I'm formed from soul strands.
+Dialogue: 0,0:06:05.17,0:06:06.32,Sub,,0,0,0,,Why are you here ?
+Dialogue: 0,0:06:07.61,0:06:09.41,Sub,,0,0,0,,When this place shattered,
+Dialogue: 0,0:06:09.53,0:06:11.16,Sub,,0,0,0,,soul strands scattered everywhere.
+Dialogue: 0,0:06:11.85,0:06:13.12,Sub,,0,0,0,,Your soul strand might be nearby,
+Dialogue: 0,0:06:13.25,0:06:14.16,Sub,,0,0,0,,right over there.
+Dialogue: 0,0:06:15.57,0:06:16.85,Sub,,0,0,0,,What's your objective ?
+Dialogue: 0,0:06:17.17,0:06:18.65,Sub,,0,0,0,,I have no particular purpose.
+Dialogue: 0,0:06:18.73,0:06:20.73,Sub,,0,0,0,,I just don't want people to succeed.
+Dialogue: 0,0:06:22.73,0:06:23.81,Sub,,0,0,0,,Your turn now.
+Dialogue: 0,0:06:24.05,0:06:25.29,Sub,,0,0,0,,What gave me out ?
+Dialogue: 0,0:06:25.61,0:06:27.73,Sub,,0,0,0,,The spiritual energy in those lightning bolts
+Dialogue: 0,0:06:27.77,0:06:29.68,Sub,,0,0,0,,was enough to kill you instantly
+Dialogue: 0,0:06:30.29,0:06:31.80,Sub,,0,0,0,,but they just kept following you.
+Dialogue: 0,0:06:32.61,0:06:34.73,Sub,,0,0,0,,Your self-centered act was too fake.
+Dialogue: 0,0:06:35.45,0:06:36.29,Sub,,0,0,0,,Tell me,
+Dialogue: 0,0:06:36.61,0:06:37.76,Sub,,0,0,0,,where is the real altar ?
+Dialogue: 0,0:06:38.29,0:06:39.40,Sub,,0,0,0,,You'll never know !
+Dialogue: 0,0:06:48.65,0:06:49.25,Sub,,0,0,0,,Seal !
+Dialogue: 0,0:06:57.53,0:06:59.21,Sub,,0,0,0,,Even if you kill these soul strands,
+Dialogue: 0,0:06:59.21,0:07:00.97,Sub,,0,0,0,,it's people of planet Suzaku that will die.
+Dialogue: 0,0:07:01.41,0:07:02.20,Sub,,0,0,0,,But I
+Dialogue: 0,0:07:03.05,0:07:05.52,Sub,,0,0,0,,can absorb new soul strands to revive.
+Dialogue: 0,0:07:06.05,0:07:07.76,Sub,,0,0,0,,You can't kill me !
+Dialogue: 0,0:07:15.05,0:07:15.84,Sub,,0,0,0,,I won't kill you,
+Dialogue: 0,0:07:17.09,0:07:18.40,Sub,,0,0,0,,but I will seal you.
+Dialogue: 0,0:07:19.41,0:07:21.64,Sub,,0,0,0,,You will be cut off from the outside.
+Dialogue: 0,0:07:22.45,0:07:25.04,Sub,,0,0,0,,When your host's lifespan ends,
+Dialogue: 0,0:07:26.01,0:07:26.40,Sub,,0,0,0,,you
+Dialogue: 0,0:07:27.29,0:07:28.68,Sub,,0,0,0,,will also die.
+Dialogue: 0,0:07:30.05,0:07:31.81,Sub,,0,0,0,,I'll tell you where the altar is !
+Dialogue: 0,0:07:31.89,0:07:32.60,Sub,,0,0,0,,Now let me out !
+Dialogue: 0,0:07:33.57,0:07:34.20,Sub,,0,0,0,,Speak.
+Dialogue: 0,0:07:35.17,0:07:36.21,Sub,,0,0,0,,East of here
+Dialogue: 0,0:07:36.29,0:07:38.41,Sub,,0,0,0,,in a valley surrounded by 9 peaks.
+Dialogue: 0,0:07:38.69,0:07:40.84,Sub,,0,0,0,,The mist there is white instead of black.
+Dialogue: 0,0:07:41.89,0:07:43.65,Sub,,0,0,0,,The altar is at the bottom.
+Dialogue: 0,0:07:51.73,0:07:53.40,Sub,,0,0,0,,You liar !
+Dialogue: 0,0:07:57.97,0:07:59.64,Sub,,0,0,0,,As more cultivators
+Dialogue: 0,0:07:59.77,0:08:01.96,Sub,,0,0,0,,discovered the secret of the soul strands,
+Dialogue: 0,0:08:02.49,0:08:05.48,Sub,,0,0,0,,they started slaughtering them repeatedly,
+Dialogue: 0,0:08:05.81,0:08:08.17,Sub,,0,0,0,,waiting for their own soul strand to appear.
+Dialogue: 0,0:08:08.29,0:08:11.44,Sub,,0,0,0,,This cruel method was sacrificing the lives of others
+Dialogue: 0,0:08:11.77,0:08:13.64,Sub,,0,0,0,,to find their own soul strand.
+Dialogue: 0,0:08:14.41,0:08:16.84,Sub,,0,0,0,,This made the situation in the Suzaku Tomb
+Dialogue: 0,0:08:17.57,0:08:19.68,Sub,,0,0,0,,even more chaotic.
+Dialogue: 0,0:08:22.21,0:08:23.61,Sub,,0,0,0,,It should have recovered by now,
+Dialogue: 0,0:08:23.61,0:08:25.17,Sub,,0,0,0,,lure it out again.
+Dialogue: 0,0:08:45.49,0:08:47.21,Sub,,0,0,0,,Still no sign of my soul strand !
+Dialogue: 0,0:08:51.13,0:08:51.85,Sub,,0,0,0,,Explode !
+Dialogue: 0,0:09:01.85,0:09:02.41,Sub,,0,0,0,,He...
+Dialogue: 0,0:09:02.81,0:09:03.56,Sub,,0,0,0,,He's dead...
+Dialogue: 0,0:09:04.37,0:09:06.13,Sub,,0,0,0,,His soul strand was destroyed.
+Dialogue: 0,0:09:08.17,0:09:08.64,Sub,,0,0,0,,Again !
+Dialogue: 0,0:09:09.13,0:09:10.81,Sub,,0,0,0,,We're waiting here for my soul strand.
+Dialogue: 0,0:09:10.85,0:09:12.17,Sub,,0,0,0,,If it doesn't appear,
+Dialogue: 0,0:09:12.21,0:09:13.37,Sub,,0,0,0,,then each time it reforms
+Dialogue: 0,0:09:13.41,0:09:14.20,Sub,,0,0,0,,we kill the spirit.
+Dialogue: 0,0:09:20.05,0:09:23.21,Card,,0,0,0,,{\fad(300,300)\pos(345,547)}Outer Suzaku Tomb Altar
+Dialogue: 0,0:09:28.25,0:09:29.56,Sub,,0,0,0,,Long time no see,
+Dialogue: 0,0:09:30.13,0:09:30.80,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:09:32.17,0:09:32.60,Sub,,0,0,0,,Scram !
+Dialogue: 0,0:09:38.17,0:09:40.33,Sub,,0,0,0,,You really are Early stage Soul Transformation...
+Dialogue: 0,0:09:40.49,0:09:42.28,Sub,,0,0,0,,Your progress is astonishing.
+Dialogue: 0,0:09:43.21,0:09:44.81,Sub,,0,0,0,,Zhuque Zi's death is imminent.
+Dialogue: 0,0:09:45.33,0:09:46.21,Sub,,0,0,0,,Our battle
+Dialogue: 0,0:09:46.25,0:09:47.49,Sub,,0,0,0,,is unnecessary.
+Dialogue: 0,0:09:47.69,0:09:49.13,Sub,,0,0,0,,I don't just fight you
+Dialogue: 0,0:09:49.21,0:09:51.04,Sub,,0,0,0,,because my master told me to.
+Dialogue: 0,0:09:51.81,0:09:54.65,Sub,,0,0,0,,It's for your Thousand Illusions Ruthless Domain.
+Dialogue: 0,0:09:54.77,0:09:55.77,Sub,,0,0,0,,Am I right ?
+Dialogue: 0,0:09:55.85,0:09:57.24,Sub,,0,0,0,,I use illusions
+Dialogue: 0,0:09:57.61,0:09:59.04,Sub,,0,0,0,,to experience mortal emotions
+Dialogue: 0,0:09:59.45,0:10:00.76,Sub,,0,0,0,,and cultivate ruthlessness.
+Dialogue: 0,0:10:01.57,0:10:02.53,Sub,,0,0,0,,While you
+Dialogue: 0,0:10:02.81,0:10:04.44,Sub,,0,0,0,,started with emotions
+Dialogue: 0,0:10:04.85,0:10:06.05,Sub,,0,0,0,,to comprehend Life and Death.
+Dialogue: 0,0:10:06.09,0:10:07.08,Sub,,0,0,0,,By becoming mortal
+Dialogue: 0,0:10:07.29,0:10:09.25,Sub,,0,0,0,,you understood the Dao of Life and Death !
+Dialogue: 0,0:10:09.93,0:10:10.52,Sub,,0,0,0,,You and I
+Dialogue: 0,0:10:11.29,0:10:12.40,Sub,,0,0,0,,are the same.
+Dialogue: 0,0:10:15.49,0:10:16.63,Sub,,0,0,0,,I don't have time for this
+Dialogue: 0,0:10:16.89,0:10:18.61,Sub,,0,0,0,,but Liu Mei is Middle stage Soul Transformation
+Dialogue: 0,0:10:18.61,0:10:20.09,Sub,,0,0,0,,so I can't end this quickly...
+Dialogue: 0,0:10:20.29,0:10:22.08,Sub,,0,0,0,,I must get my soul strand as fast as possible.
+Dialogue: 0,0:10:23.37,0:10:25.41,Sub,,0,0,0,,If you dare to use the Billion-Soul Flag,
+Dialogue: 0,0:10:25.77,0:10:27.85,Sub,,0,0,0,,I'll just destroy this altar.
+Dialogue: 0,0:10:28.21,0:10:30.04,Sub,,0,0,0,,It will take days to reform
+Dialogue: 0,0:10:31.01,0:10:32.65,Sub,,0,0,0,,and you can't wait that long...
+Dialogue: 0,0:10:37.81,0:10:39.24,Sub,,0,0,0,,What do you really want ?
+Dialogue: 0,0:10:40.65,0:10:43.52,Sub,,0,0,0,,I just need one last illusion to complete my domain
+Dialogue: 0,0:10:44.13,0:10:45.52,Sub,,0,0,0,,and reach Late stage Soul Transformation.
+Dialogue: 0,0:10:46.13,0:10:47.53,Sub,,0,0,0,,I will borrow your Dao
+Dialogue: 0,0:10:47.57,0:10:50.28,Sub,,0,0,0,,to complete my Thousand Illusions.
+Dialogue: 0,0:10:51.17,0:10:52.20,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:10:54.97,0:10:55.88,Sub,,0,0,0,,Just one illusion ?
+Dialogue: 0,0:10:56.81,0:10:57.68,Sub,,0,0,0,,I'll show you,
+Dialogue: 0,0:10:58.37,0:10:59.84,Sub,,0,0,0,,just don't regret it later.
+Dialogue: 0,0:11:03.85,0:11:05.56,Sub,,0,0,0,,My Thousand Illusions Ruthless Domain
+Dialogue: 0,0:11:06.21,0:11:09.12,Sub,,0,0,0,,is like a peacock's thousand feathers.
+Dialogue: 0,0:11:09.77,0:11:10.48,Sub,,0,0,0,,Each feather
+Dialogue: 0,0:11:10.77,0:11:11.88,Sub,,0,0,0,,is an illusion.
+Dialogue: 0,0:11:12.37,0:11:13.20,Sub,,0,0,0,,Each illusion
+Dialogue: 0,0:11:13.45,0:11:14.84,Sub,,0,0,0,,is one of my avatar's lifetimes.
+Dialogue: 0,0:11:15.45,0:11:17.32,Sub,,0,0,0,,Now that only the last one remains
+Dialogue: 0,0:11:18.09,0:11:18.85,Sub,,0,0,0,,You...
+Dialogue: 0,0:11:19.21,0:11:21.08,Sub,,0,0,0,,will become my cauldron !
+Dialogue: 0,0:11:22.29,0:11:23.52,Sub,,0,0,0,,Red Butterfly's Ruthless Domain
+Dialogue: 0,0:11:23.89,0:11:25.20,Sub,,0,0,0,,required severing love.
+Dialogue: 0,0:11:26.01,0:11:27.89,Sub,,0,0,0,,But this woman is so cold-hearted
+Dialogue: 0,0:11:27.93,0:11:29.37,Sub,,0,0,0,,that she has no love to sever.
+Dialogue: 0,0:11:29.61,0:11:30.32,Sub,,0,0,0,,Her domain
+Dialogue: 0,0:11:31.09,0:11:33.20,Sub,,0,0,0,,is far above Red Butterfly's.
+Dialogue: 0,0:11:36.25,0:11:37.64,Sub,,0,0,0,,The beauty of this world
+Dialogue: 0,0:11:37.97,0:11:39.88,Sub,,0,0,0,,resides in its ruthlessness.
+Dialogue: 0,0:11:40.57,0:11:42.05,Sub,,0,0,0,,The beauty of a rainbow
+Dialogue: 0,0:11:42.29,0:11:43.88,Sub,,0,0,0,,is admired by millions
+Dialogue: 0,0:11:44.41,0:11:46.40,Sub,,0,0,0,,but cannot be captured.
+Dialogue: 0,0:11:47.17,0:11:49.08,Sub,,0,0,0,,Like the tail of a peacock,
+Dialogue: 0,0:11:49.61,0:11:51.37,Sub,,0,0,0,,even if it's beautiful,
+Dialogue: 0,0:11:51.57,0:11:53.12,Sub,,0,0,0,,it can rarely be seen.
+Dialogue: 0,0:11:54.13,0:11:54.84,Sub,,0,0,0,,Ruthless...
+Dialogue: 0,0:11:55.77,0:11:57.24,Sub,,0,0,0,,I thought that your domain
+Dialogue: 0,0:11:57.37,0:11:59.48,Sub,,0,0,0,,was aligned with the law of the heavens.
+Dialogue: 0,0:12:00.21,0:12:03.09,Sub,,0,0,0,,Our paths diverge but we share the same ruthlessness.
+Dialogue: 0,0:12:03.77,0:12:07.05,Sub,,0,0,0,,I never expected your domain to have such a glaring flaw.
+Dialogue: 0,0:12:07.37,0:12:09.89,Sub,,0,0,0,,It makes devouring your domain easy.
+Dialogue: 0,0:12:10.65,0:12:12.40,Sub,,0,0,0,,It's almost a bit disappointing.
+Dialogue: 0,0:12:13.17,0:12:14.01,Sub,,0,0,0,,Devour !
+Dialogue: 0,0:12:16.81,0:12:19.37,Sub,,0,0,0,,Who cares about the law of the heavens ?
+Dialogue: 0,0:12:19.57,0:12:20.93,Sub,,0,0,0,,Between heaven and earth,
+Dialogue: 0,0:12:21.09,0:12:22.72,Sub,,0,0,0,,what must die will die
+Dialogue: 0,0:12:23.45,0:12:26.32,Sub,,0,0,0,,even if the law of the heavens allows the opposite.
+Dialogue: 0,0:12:27.01,0:12:29.05,Sub,,0,0,0,,I don't agree with that.
+Dialogue: 0,0:12:29.77,0:12:31.04,Sub,,0,0,0,,Your last illusion
+Dialogue: 0,0:12:31.57,0:12:32.96,Sub,,0,0,0,,will not be my domain.
+Dialogue: 0,0:12:33.49,0:12:36.12,Sub,,0,0,0,,Life and Death Reincarnation cycle !
+Dialogue: 0,0:12:41.77,0:12:43.73,Sub,,0,0,0,,I really like this physical body
+Dialogue: 0,0:12:43.89,0:12:45.88,Sub,,0,0,0,,that you have found for me.
+Dialogue: 0,0:12:49.53,0:12:50.61,Sub,,0,0,0,,Brother Wang,
+Dialogue: 0,0:12:50.89,0:12:53.37,Sub,,0,0,0,,this is how much I understood of Liu Mei's domain.
+Dialogue: 0,0:12:53.81,0:12:55.40,Sub,,0,0,0,,She only needs one last illusion
+Dialogue: 0,0:12:55.53,0:12:56.68,Sub,,0,0,0,,to reach a thousand.
+Dialogue: 0,0:12:57.37,0:12:58.76,Sub,,0,0,0,,Brother Wang, you must be careful.
+Dialogue: 0,0:13:00.49,0:13:02.97,Sub,,0,0,0,,If Liu Mei really wants to devour my domain,
+Dialogue: 0,0:13:03.13,0:13:05.65,Sub,,0,0,0,,then I'm no match for her with my cultivation.
+Dialogue: 0,0:13:07.01,0:13:08.16,Sub,,0,0,0,,There is only one way
+Dialogue: 0,0:13:08.81,0:13:10.17,Sub,,0,0,0,,to break her Dao Heart.
+Dialogue: 0,0:13:11.57,0:13:12.92,Sub,,0,0,0,,Little brother,
+Dialogue: 0,0:13:13.77,0:13:15.77,Sub,,0,0,0,,you finally remembered me.
+Dialogue: 0,0:13:16.89,0:13:18.28,Sub,,0,0,0,,I think you need a new body.
+Dialogue: 0,0:13:19.17,0:13:20.45,Sub,,0,0,0,,I'll help you get one
+Dialogue: 0,0:13:20.49,0:13:22.12,Sub,,0,0,0,,and give you back your freedom.
+Dialogue: 0,0:13:23.05,0:13:25.77,Sub,,0,0,0,,Lust is the perfect counter to Liu Mei's Ruthlessness.
+Dialogue: 0,0:13:26.37,0:13:27.68,Sub,,0,0,0,,Once Mei Ji takes over,
+Dialogue: 0,0:13:28.41,0:13:29.92,Sub,,0,0,0,,Liu Mei will lose her mind
+Dialogue: 0,0:13:30.77,0:13:32.32,Sub,,0,0,0,,and become Mei Ji's puppet.
+Dialogue: 0,0:13:33.61,0:13:34.36,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:13:35.29,0:13:36.40,Sub,,0,0,0,,you bastard !
+Dialogue: 0,0:13:37.21,0:13:39.04,Sub,,0,0,0,,If you hadn't insisted on devouring my domain,
+Dialogue: 0,0:13:39.77,0:13:42.53,Sub,,0,0,0,,I wouldn't have had the chance to let Mei Ji possess you.
+Dialogue: 0,0:13:43.25,0:13:44.29,Sub,,0,0,0,,You brought
+Dialogue: 0,0:13:44.49,0:13:46.04,Sub,,0,0,0,,all this upon yourself !
+Dialogue: 0,0:13:46.76,0:13:47.52,Sub,,0,0,0,,Seal !
+Dialogue: 0,0:13:48.65,0:13:50.84,Sub,,0,0,0,,The Thousand Illusions Ruthless Domain
+Dialogue: 0,0:13:51.93,0:13:53.32,Sub,,0,0,0,,will be stained by lust
+Dialogue: 0,0:13:54.01,0:13:55.53,Sub,,0,0,0,,breaking its ruthlessness.
+Dialogue: 0,0:13:56.65,0:13:57.89,Sub,,0,0,0,,Formation,
+Dialogue: 0,0:13:57.97,0:13:58.69,Sub,,0,0,0,,activate !
+Dialogue: 0,0:14:05.37,0:14:06.36,Sub,,0,0,0,,Little sister,
+Dialogue: 0,0:14:06.81,0:14:09.61,Sub,,0,0,0,,will you obediently give me your physical body ?
+Dialogue: 0,0:14:19.93,0:14:20.97,Sub,,0,0,0,,What's wrong ?
+Dialogue: 0,0:14:21.45,0:14:23.19,Sub,,0,0,0,,A part of my domain
+Dialogue: 0,0:14:23.53,0:14:24.93,Sub,,0,0,0,,is about to possess a body.
+Dialogue: 0,0:14:25.37,0:14:26.85,Sub,,0,0,0,,Is that your old
+Dialogue: 0,0:14:26.89,0:14:28.08,Sub,,0,0,0,,Lust Domain ?
+Dialogue: 0,0:14:29.29,0:14:30.52,Sub,,0,0,0,,If the possession succeeds
+Dialogue: 0,0:14:31.17,0:14:32.84,Sub,,0,0,0,,she will take a part of my power.
+Dialogue: 0,0:14:33.17,0:14:34.57,Sub,,0,0,0,,I can't allow this.
+Dialogue: 0,0:14:35.13,0:14:37.36,Sub,,0,0,0,,I need to wipe her out today.
+Dialogue: 0,0:14:44.01,0:14:47.05,Sub,,0,0,0,,How can there be a force interrupting the possession !?
+Dialogue: 0,0:14:47.49,0:14:49.68,Sub,,0,0,0,,She wants to get rid of me !
+Dialogue: 0,0:14:54.61,0:14:55.08,Sub,,0,0,0,,Activate !
+Dialogue: 0,0:14:59.81,0:15:01.57,Sub,,0,0,0,,Since neither can take over the body
+Dialogue: 0,0:15:01.69,0:15:03.20,Sub,,0,0,0,,then we will merge !
+Dialogue: 0,0:15:44.41,0:15:45.32,Sub,,0,0,0,,I didn't expect
+Dialogue: 0,0:15:46.17,0:15:48.48,Sub,,0,0,0,,that my final illusion
+Dialogue: 0,0:15:49.21,0:15:50.64,Sub,,0,0,0,,would be one of lust.
+Dialogue: 0,0:15:51.93,0:15:52.68,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:15:53.36,0:15:55.20,Sub,,0,0,0,,you have ruined my Dao Heart
+Dialogue: 0,0:15:55.41,0:15:58.57,Sub,,0,0,0,,by transforming my domain into the Thousand Illusions Lust Domain !
+Dialogue: 0,0:15:58.97,0:16:00.45,Sub,,0,0,0,,This grudge between us
+Dialogue: 0,0:16:00.93,0:16:02.12,Sub,,0,0,0,,is irreconcilable !
+Dialogue: 0,0:16:08.29,0:16:11.41,Card,,0,0,0,,{\pos(348,579)\fad(300,300)}Mountain River\NSuzaku Tomb
+Dialogue: 0,0:16:14.77,0:16:15.92,Sub,,0,0,0,,According to Situ,
+Dialogue: 0,0:16:16.69,0:16:19.21,Sub,,0,0,0,,there should be a mountain in the center of the inner tomb.
+Dialogue: 0,0:16:19.57,0:16:21.13,Sub,,0,0,0,,The crystal should be there.
+Dialogue: 0,0:16:21.77,0:16:23.49,Sub,,0,0,0,,I think that in order to find the center,
+Dialogue: 0,0:16:23.49,0:16:24.88,Sub,,0,0,0,,I need to cross this ravine.
+Dialogue: 0,0:16:27.09,0:16:28.25,Sub,,0,0,0,,The soul strands here
+Dialogue: 0,0:16:28.29,0:16:29.64,Sub,,0,0,0,,are getting stronger.
+Dialogue: 0,0:16:30.57,0:16:32.45,Sub,,0,0,0,,I'd rather not provoke them.
+Dialogue: 0,0:16:40.97,0:16:41.65,Sub,,0,0,0,,Shit !
+Dialogue: 0,0:16:42.17,0:16:44.09,Sub,,0,0,0,,The tomb's collapse is accelerating !
+Dialogue: 0,0:16:55.67,0:19:31.84,Note,,0,0,0,,{\fad(1000,1000)}The scene was already cryptic in the novel, it's even more confusing in the donghua. It will get explained later anyways. Feel free to read what happened in the novel and try to read between the lines:\N\NHer domain was currently far above Wang Lin’s Life and Death Domain, which was only at the Early stage of Soul Transformation, so he obviously couldn’t resist it.\NThe pink mist that covered everything within tens of thousands of kilometers was now slowly condensing back toward the valley.\NThis process lasted for two days. All of the pink mist outside of the valley had come back, but the valley itself was still covered in pink mist. From inside the mist, the painful cries of a woman could be heard, but that voice was also filled with pleasure. The voice was like the song of a fairy that would make anyone’s heart pound and blood surge.\NAfter an unknown amount of time, the pink mist gradually faded, revealing a woman lying on the side of the altar. Clarity slowly returned to her eyes.\N[...]\N“I can’t believe that the last illusion of the Thousand Illusion Ruthless Domain is this illusion. The moment this illusion appears, the domain changes to the Thousand Illusion Lust Domain. All of this is like an illusion, yet it is so real. I never thought that my Thousand Illusion Ruthless Domain’s last illusion would be obtained like this… Master wanted me to leave my mark on Wang Lin’s dao heart, but he never would have thought that my last illusion would contain his aura…”\N[...]\NWang Lin’s body appeared in a wasteland in the inner section of the Suzaku Tomb. After he appeared, he looked into the sky with a very complex expression.\NWhile being surrounded by the pink mist, he felt like he was in a dream. When the pink mist dissipated, he saw a woman below him. At that moment, his heart felt pain for her.
+Dialogue: 0,0:17:12.79,0:17:16.09,Music,,0,0,0,,{\fad(300,300}To let go of the consequences of my actions
+Dialogue: 0,0:17:16.09,0:17:17.81,Music,,0,0,0,,{\fad(300,300}is to ignore the law of cause and effect
+Dialogue: 0,0:17:17.85,0:17:19.75,Music,,0,0,0,,{\fad(300,300}like scattered ink.
+Dialogue: 0,0:17:20.63,0:17:27.23,Ending77,,0,0,0,,{\fad(300,300}As destiny falls
+Dialogue: 0,0:17:23.47,0:17:27.23,Ending77,,0,0,0,,{\fad(300,300}in exchange for this moment of tainted dreams.
+Dialogue: 0,0:17:27.23,0:17:34.83,Ending77,,0,0,0,,{\fad(300,300}It makes the mountains lose their colors,
+Dialogue: 0,0:17:30.47,0:17:34.83,Ending77,,0,0,0,,{\fad(300,300}wither and melt into rivers.
+Dialogue: 0,0:17:35.27,0:17:42.39,Ending77,,0,0,0,,{\fad(300,300}Who can deceive
+Dialogue: 0,0:17:38.03,0:17:42.39,Ending77,,0,0,0,,{\fad(300,300}the law of the heavens ?
+Dialogue: 0,0:17:42.71,0:17:45.71,Ending77,,0,0,0,,{\fad(300,300}Countless generations
+Dialogue: 0,0:17:43.99,0:17:45.71,Ending77,,0,0,0,,{\fad(300,300}have tried before me.
+Dialogue: 0,0:17:46.00,0:17:49.43,Ending77,,0,0,0,,{\fad(300,300}But how could I not catch my dreams
+Dialogue: 0,0:17:47.83,0:17:49.43,Ending77,,0,0,0,,{\fad(300,300}within my warm fingers ?
+Dialogue: 0,0:17:49.99,0:17:53.51,Music,,0,0,0,,{\fad(300,300}You're at my side when I'm alone
+Dialogue: 0,0:17:53.51,0:17:56.83,Music,,0,0,0,,{\fad(300,300}giving me the strength to fight the will of the heavens.
+Dialogue: 0,0:17:57.59,0:18:00.79,Music,,0,0,0,,{\fad(300,300}Fortunately, my mind was open and honest.
+Dialogue: 0,0:18:01.15,0:18:04.99,Ending77,,0,0,0,,{\fad(300,300}I'm sorry we never got to see the fireworks
+Dialogue: 0,0:18:02.99,0:18:04.99,Ending77,,0,0,0,,{\fad(300,300}in the streets.
+Dialogue: 0,0:18:05.15,0:18:09.95,Ending77,,0,0,0,,{\fad(300,300}Can I break the vortex of our destiny ?
+Dialogue: 0,0:18:06.71,0:18:09.95,Ending77,,0,0,0,,{\fad(300,300}Can I break the rules ?
+Dialogue: 0,0:18:09.96,0:18:12.67,Music,,0,0,0,,{\fad(300,300}To run towards you !
+Dialogue: 0,0:18:12.71,0:18:15.99,Music,,0,0,0,,{\fad(300,300}I will fight the law of the heavens and the law of cause and effect
+Dialogue: 0,0:18:15.99,0:18:20.63,Music,,0,0,0,,{\fad(300,300}to cut down this tribulation with my own hands
+Dialogue: 0,0:18:20.63,0:18:24.03,Music,,0,0,0,,{\fad(300,300}and break through the reincarnation cycle.
+Dialogue: 0,0:18:24.07,0:18:28.71,Music,,0,0,0,,{\fad(300,300}All of that for the stars in your eyes.
+Dialogue: 0,0:18:29.16,0:18:34.39,Music,,0,0,0,,{\fad(300,300}I wish to bend this dream for the fire in my heart.
+Dialogue: 0,0:18:34.51,0:18:38.31,Music,,0,0,0,,{\fad(300,300}If your soul is willing to wander,
+Dialogue: 0,0:18:38.31,0:18:42.95,Ending77,,0,0,0,,{\fad(300,300}can I still take your hands
+Dialogue: 0,0:18:39.99,0:18:42.95,Ending77,,0,0,0,,{\fad(300,300}and hold them tight ?
+Dialogue: 0,0:18:43.11,0:18:46.03,Music,,0,0,0,,{\fad(300,300}I will defy the heavens and prevent the stars from falling.
+Dialogue: 0,0:18:46.03,0:18:50.91,Music,,0,0,0,,{\fad(300,300}I will overthrow the Immortals and the Demons in my heart.
+Dialogue: 0,0:18:50.92,0:18:54.19,Music,,0,0,0,,{\fad(300,300}I dream of destroying
+Dialogue: 0,0:18:54.35,0:18:58.91,Music,,0,0,0,,{\fad(300,300}the shackles of our fate.
+Dialogue: 0,0:18:58.91,0:19:02.87,Music,,0,0,0,,{\fad(300,300}You're the only one that can ignore the law of cause and effect.
+Dialogue: 0,0:19:02.87,0:19:05.67,Music,,0,0,0,,{\fad(300,300}You're the hardest to let go of.
+Dialogue: 0,0:19:05.75,0:19:09.55,Music,,0,0,0,,{\fad(300,300}I want to be with you again
+Dialogue: 0,0:19:09.63,0:19:12.91,Music,,0,0,0,,{\fad(300,300}so I can look in your eyes.
+Dialogue: 0,0:19:13.19,0:19:18.15,Music,,0,0,0,,{\fad(300,300}Even for a moment, it's worth it.
+

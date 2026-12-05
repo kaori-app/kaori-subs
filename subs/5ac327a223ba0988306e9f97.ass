@@ -1,0 +1,388 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 93_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,37.5,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Ending77,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Wufeng,Lucida Sans,100,&H007C6C5F,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,5,1
+Style: Soul Refining Sect,Lucida Sans,100,&H005D38FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,2,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:54.01,0:01:57.96,Sub,,0,0,0,,The first Suzaku sacrificed himself
+Dialogue: 0,0:01:59.21,0:02:03.09,Sub,,0,0,0,,along with 9 Middle stage Ascendant cultivators
+Dialogue: 0,0:02:03.21,0:02:06.48,Sub,,0,0,0,,to make the 5 Sealing Swords
+Dialogue: 0,0:02:07.61,0:02:11.33,Sub,,0,0,0,,and seal the Forsaken Immortal Clan for tens of thousands of years.
+Dialogue: 0,0:02:11.97,0:02:12.84,Sub,,0,0,0,,But today,
+Dialogue: 0,0:02:13.89,0:02:17.01,Card,,0,0,0,,{\pos(1645,520)\fad(300,300)}Original Ancestor of the\NForsaken Immortal Clan\N11-Leaf
+Dialogue: 0,0:02:13.77,0:02:16.48,Sub,,0,0,0,,this old man can rival peak Ascendant !
+Dialogue: 0,0:02:16.93,0:02:20.72,Sub,,0,0,0,,No one can stop my clan from taking back planet Fu Wen !
+Dialogue: 0,0:02:28.33,0:02:29.72,Sub,,0,0,0,,Back then,
+Dialogue: 0,0:02:30.65,0:02:32.64,Sub,,0,0,0,,this old man was but a coward
+Dialogue: 0,0:02:33.41,0:02:37.13,Sub,,0,0,0,,who had to watch countless clan members die.
+Dialogue: 0,0:02:37.85,0:02:40.13,Sub,,0,0,0,,For tens of thousands of years,
+Dialogue: 0,0:02:40.21,0:02:43.52,Sub,,0,0,0,,they fed me the lives of my own brethren
+Dialogue: 0,0:02:44.09,0:02:46.68,Sub,,0,0,0,,because I was the Ancestor.
+Dialogue: 0,0:02:47.41,0:02:49.76,Sub,,0,0,0,,This old man is a sinner...
+Dialogue: 0,0:02:50.45,0:02:52.12,Sub,,0,0,0,,I deserve to die...
+Dialogue: 0,0:02:53.73,0:02:56.80,Sub,,0,0,0,,I will be sealed by these swords
+Dialogue: 0,0:02:57.57,0:03:00.05,Sub,,0,0,0,,in place of the Forsaken Immortal Tree.
+Dialogue: 0,0:03:01.69,0:03:03.60,Sub,,0,0,0,,I offer my soul
+Dialogue: 0,0:03:04.25,0:03:05.80,Sub,,0,0,0,,as sacrifice.
+Dialogue: 0,0:03:06.89,0:03:07.88,Sub,,0,0,0,,In exchange,
+Dialogue: 0,0:03:08.77,0:03:10.85,Sub,,0,0,0,,the Forsaken Immortal Clan
+Dialogue: 0,0:03:11.13,0:03:12.40,Sub,,0,0,0,,will be free !
+Dialogue: 0,0:03:14.57,0:03:16.89,Sub,,0,0,0,,I will die for the Dao
+Dialogue: 0,0:03:17.09,0:03:18.48,Sub,,0,0,0,,so that my clan
+Dialogue: 0,0:03:19.53,0:03:21.68,Sub,,0,0,0,,may walk this earth again !
+Dialogue: 0,0:03:27.77,0:03:30.89,Card,,0,0,0,,{\pos(1653,458)\fad(300,300)}Ancestral Spirit Tree\NForsaken Immortal Clan
+Dialogue: 0,0:03:53.81,0:03:55.20,Sub,,0,0,0,,Forsaken Immortal Clan,
+Dialogue: 0,0:03:55.65,0:03:57.40,Sub,,0,0,0,,bid farewell to the Ancestor.
+Dialogue: 0,0:03:58.05,0:04:00.52,Sub,,0,0,0,,Farewell Ancestor.
+Dialogue: 0,0:04:01.13,0:04:02.89,Sub,,0,0,0,,Take back the planet !
+Dialogue: 0,0:04:03.13,0:04:03.92,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:04:04.41,0:04:05.12,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:04:05.49,0:04:06.28,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:04:06.53,0:04:07.68,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:04:11.61,0:04:15.80,Sub,,0,0,0,,As the 14th generation Suzaku,
+Dialogue: 0,0:04:16.33,0:04:19.77,Sub,,0,0,0,,I command all countries of planet Suzaku
+Dialogue: 0,0:04:20.29,0:04:21.84,Sub,,0,0,0,,to wage war against
+Dialogue: 0,0:04:22.89,0:04:24.69,Sub,,0,0,0,,the Forsaken Immortal Clan !
+Dialogue: 0,0:04:43.69,0:04:46.37,Sub,,0,0,0,,Even if I'm one step from Soul Transformation,
+Dialogue: 0,0:04:46.61,0:04:48.53,Sub,,0,0,0,,the amount of celestial jades I have
+Dialogue: 0,0:04:48.53,0:04:51.01,Sub,,0,0,0,,is far from enough to breakthrough.
+Dialogue: 0,0:04:51.41,0:04:53.17,Sub,,0,0,0,,Celestial jades are rare.
+Dialogue: 0,0:04:53.33,0:04:56.01,Sub,,0,0,0,,I must return to the Soul Refining Sect first
+Dialogue: 0,0:04:56.21,0:04:58.97,Sub,,0,0,0,,to seek Senior Du Tian’s guidance.
+Dialogue: 0,0:05:05.29,0:05:06.29,Sub,,0,0,0,,This is…
+Dialogue: 0,0:05:07.65,0:05:09.77,Sub,,0,0,0,,{\fad(000,500)}the Forsaken Immortal Clan ?
+Dialogue: 0,0:05:12.69,0:05:15.65,Card,,0,0,0,,{\fad(300,300)\pos(1627,433)}Country of Zhao
+Dialogue: 0,0:05:29.13,0:05:30.61,Card,,0,0,0,,{\pos(1339,504)\fad(300,000)}Wang Zhuo\NXuan Dao Sect Elder\NLate stage Core Formation
+Dialogue: 0,0:05:31.21,0:05:32.05,Sub,,0,0,0,,Be careful !
+Dialogue: 0,0:05:40.41,0:05:41.45,Sub,,0,0,0,,Junior Brother !
+Dialogue: 0,0:05:42.37,0:05:43.77,Sub,,0,0,0,,You Forsaken Immortal bandits,
+Dialogue: 0,0:05:43.77,0:05:44.97,Sub,,0,0,0,,come out and face me !
+Dialogue: 0,0:05:49.05,0:05:50.13,Sub,,0,0,0,,That’s…
+Dialogue: 0,0:05:50.05,0:05:53.29,Card,,0,0,0,,{\pos(1528,501)\fad(300,300)}Pang Long\NForsaken Immortal Clan\N6-Leaf Shaman
+Dialogue: 0,0:05:51.49,0:05:52.72,Sub,,0,0,0,,a 6-leaf Shaman !
+Dialogue: 0,0:05:54.49,0:05:55.88,Sub,,0,0,0,,Little brats
+Dialogue: 0,0:05:56.53,0:05:58.25,Sub,,0,0,0,,you can keep trying,
+Dialogue: 0,0:05:58.25,0:06:00.04,Sub,,0,0,0,,I'm not done playing with you.
+Dialogue: 0,0:06:01.17,0:06:03.24,Sub,,0,0,0,,Since you refuse to surrender,
+Dialogue: 0,0:06:03.69,0:06:06.32,Sub,,0,0,0,,I will let my Juniors practice on you !
+Dialogue: 0,0:06:25.69,0:06:27.04,Sub,,0,0,0,,I’ll fight you to the death !
+Dialogue: 0,0:06:40.73,0:06:41.76,Sub,,0,0,0,,Boring.
+Dialogue: 0,0:06:42.73,0:06:43.60,Sub,,0,0,0,,Die !
+Dialogue: 0,0:06:58.61,0:06:59.24,Sub,,0,0,0,,Break.
+Dialogue: 0,0:07:03.53,0:07:04.65,Sub,,0,0,0,,Who’s there ?!
+Dialogue: 0,0:07:07.81,0:07:08.80,Sub,,0,0,0,,Soul Transformation !
+Dialogue: 0,0:07:09.57,0:07:10.28,Sub,,0,0,0,,Run !
+Dialogue: 0,0:07:10.81,0:07:11.93,Sub,,0,0,0,,Mosquito Beast !
+Dialogue: 0,0:07:33.81,0:07:35.97,Sub,,0,0,0,,When you reach Nascent Soul,
+Dialogue: 0,0:07:36.49,0:07:38.24,Sub,,0,0,0,,you will remember the past.
+Dialogue: 0,0:07:39.41,0:07:40.57,Sub,,0,0,0,,It’s you ?
+Dialogue: 0,0:07:41.13,0:07:43.81,Sub,,0,0,0,,The Senior that reached Soul Formation at Heng Yue...
+Dialogue: 0,0:07:44.09,0:07:45.49,Sub,,0,0,0,,A few years have passed
+Dialogue: 0,0:07:46.05,0:07:48.29,Sub,,0,0,0,,and you’re already at Late stage Core Formation.
+Dialogue: 0,0:07:48.61,0:07:49.08,Sub,,0,0,0,,Not bad.
+Dialogue: 0,0:07:51.01,0:07:54.13,Sub,,0,0,0,,Unfortunately, I haven't managed to form a Nascent Soul.
+Dialogue: 0,0:07:55.61,0:07:56.89,Sub,,0,0,0,,I’ll help you.
+Dialogue: 0,0:08:15.49,0:08:18.77,Card,,0,0,0,,{\pos(1558,507)\fad(300,300)}Wang Zhuo\NXuan Dao Sect Elder\NEarly stage Nascent Soul
+Dialogue: 0,0:08:24.41,0:08:25.42,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:08:26.93,0:08:27.52,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:08:28.01,0:08:30.41,Sub,,0,0,0,,We're the last remnants of the Wang Family,
+Dialogue: 0,0:08:30.97,0:08:32.65,Sub,,0,0,0,,you don't need to thank me.
+Dialogue: 0,0:08:35.01,0:08:36.49,Sub,,0,0,0,,Times have changed...
+Dialogue: 0,0:08:37.89,0:08:40.69,Sub,,0,0,0,,We once took the Spirit Root test together.
+Dialogue: 0,0:08:40.93,0:08:42.65,Sub,,0,0,0,,Who could’ve imagined
+Dialogue: 0,0:08:42.69,0:08:45.17,Sub,,0,0,0,,that things would turn out like this ?
+Dialogue: 0,0:08:45.25,0:08:46.41,Sub,,0,0,0,,What happened
+Dialogue: 0,0:08:47.01,0:08:48.89,Sub,,0,0,0,,for planet Suzaku to be in this state ?
+Dialogue: 0,0:08:48.97,0:08:50.17,Sub,,0,0,0,,You don’t know !?
+Dialogue: 0,0:08:50.49,0:08:51.85,Sub,,0,0,0,,These past few years,
+Dialogue: 0,0:08:51.85,0:08:53.89,Sub,,0,0,0,,I haven’t been on planet Suzaku.
+Dialogue: 0,0:08:55.21,0:08:56.76,Sub,,0,0,0,,Wang Lin’s cultivation
+Dialogue: 0,0:08:57.89,0:09:00.09,Sub,,0,0,0,,can now traverse the void...
+Dialogue: 0,0:09:03.21,0:09:04.00,Sub,,0,0,0,,3 years ago,
+Dialogue: 0,0:09:05.13,0:09:07.77,Sub,,0,0,0,,the Forsaken Immortal Clan declared war against Suzaku.
+Dialogue: 0,0:09:07.93,0:09:10.48,Sub,,0,0,0,,The country of Suzaku called all countries for help in the war.
+Dialogue: 0,0:09:11.21,0:09:12.73,Sub,,0,0,0,,But who would've thought
+Dialogue: 0,0:09:12.73,0:09:15.01,Sub,,0,0,0,,that the Forsaken Immortal Clan plotted for millennia.
+Dialogue: 0,0:09:15.01,0:09:17.21,Sub,,0,0,0,,They had sent 9 cultivators to the surface
+Dialogue: 0,0:09:17.21,0:09:19.53,Sub,,0,0,0,,to infiltrate important countries.
+Dialogue: 0,0:09:19.89,0:09:22.33,Sub,,0,0,0,,Now, these 9 all hold key positions.
+Dialogue: 0,0:09:22.41,0:09:24.41,Sub,,0,0,0,,Only 5 of them have been exposed.
+Dialogue: 0,0:09:24.45,0:09:26.17,Sub,,0,0,0,,But with their help from within,
+Dialogue: 0,0:09:26.21,0:09:28.60,Sub,,0,0,0,,the country of Suzaku was forced to retreat.
+Dialogue: 0,0:09:29.73,0:09:31.29,Sub,,0,0,0,,To try to turn the tide,
+Dialogue: 0,0:09:31.41,0:09:34.17,Sub,,0,0,0,,Qian Feng challenged the Forsaken Immortal Clan's young patriarch alone.
+Dialogue: 0,0:09:34.21,0:09:35.85,Sub,,0,0,0,,After 3 days and 3 nights,
+Dialogue: 0,0:09:35.89,0:09:37.04,Sub,,0,0,0,,Their duel
+Dialogue: 0,0:09:37.53,0:09:38.56,Sub,,0,0,0,,ended in a draw.
+Dialogue: 0,0:09:39.81,0:09:41.33,Sub,,0,0,0,,After the stalemate,
+Dialogue: 0,0:09:41.45,0:09:44.93,Sub,,0,0,0,,the Forsaken Immortal Clan agreed to a truce.
+Dialogue: 0,0:09:46.21,0:09:48.05,Sub,,0,0,0,,But no one expected
+Dialogue: 0,0:09:48.61,0:09:50.36,Sub,,0,0,0,,that the condition for this truce
+Dialogue: 0,0:09:51.01,0:09:53.84,Sub,,0,0,0,,was for Suzaku to cede all countries under rank 4
+Dialogue: 0,0:09:54.41,0:09:57.40,Sub,,0,0,0,,and hand over their cultivators and gifted children.
+Dialogue: 0,0:09:59.05,0:10:00.00,Sub,,0,0,0,,Since then
+Dialogue: 0,0:10:00.69,0:10:03.44,Sub,,0,0,0,,all rank 3 countries have been in this state.
+Dialogue: 0,0:10:04.41,0:10:06.05,Sub,,0,0,0,,Some were forced to surrender
+Dialogue: 0,0:10:06.05,0:10:07.89,Sub,,0,0,0,,and others refused to yield,
+Dialogue: 0,0:10:08.05,0:10:10.13,Sub,,0,0,0,,becoming a living hell.
+Dialogue: 0,0:10:11.69,0:10:13.64,Sub,,0,0,0,,Our Country of Zhao is struggling to hold on.
+Dialogue: 0,0:10:14.25,0:10:15.79,Sub,,0,0,0,,We're at our wit's end.
+Dialogue: 0,0:10:16.21,0:10:17.65,Sub,,0,0,0,,The mission of our squad
+Dialogue: 0,0:10:17.69,0:10:19.44,Sub,,0,0,0,,was to get help from a rank 4 country
+Dialogue: 0,0:10:19.89,0:10:22.32,Sub,,0,0,0,,in hope that someone will accept to shelter us.
+Dialogue: 0,0:10:23.25,0:10:24.21,Sub,,0,0,0,,But...
+Dialogue: 0,0:10:25.13,0:10:27.01,Sub,,0,0,0,,not only did they coldly refuse
+Dialogue: 0,0:10:27.01,0:10:29.65,Sub,,0,0,0,,but they even mocked us for resisting.
+Dialogue: 0,0:10:30.29,0:10:32.05,Sub,,0,0,0,,And problems never come alone,
+Dialogue: 0,0:10:32.45,0:10:35.41,Sub,,0,0,0,,we were ambushed by the Forsaken Immortal Clan on our way back.
+Dialogue: 0,0:10:35.57,0:10:37.29,Sub,,0,0,0,,I fear it won't be long
+Dialogue: 0,0:10:37.33,0:10:38.97,Sub,,0,0,0,,before Zhao falls too.
+Dialogue: 0,0:10:40.09,0:10:40.72,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:10:41.73,0:10:43.73,Sub,,0,0,0,,can you return to Zhao ?
+Dialogue: 0,0:10:51.85,0:10:52.85,Sub,,0,0,0,,Master,
+Dialogue: 0,0:10:53.13,0:10:55.45,Sub,,0,0,0,,if this Senior is so powerful,
+Dialogue: 0,0:10:55.69,0:10:57.97,Sub,,0,0,0,,couldn't he resolve our country's crisis ?
+Dialogue: 0,0:11:00.01,0:11:01.61,Sub,,0,0,0,,If he helps us,
+Dialogue: 0,0:11:01.61,0:11:03.69,Sub,,0,0,0,,he'd make enemies of both sides.
+Dialogue: 0,0:11:04.33,0:11:05.84,Sub,,0,0,0,,In these times,
+Dialogue: 0,0:11:06.49,0:11:09.08,Sub,,0,0,0,,no one wants be in this kind of situation.
+Dialogue: 0,0:11:19.41,0:11:20.16,Sub,,0,0,0,,Your Highness
+Dialogue: 0,0:11:21.13,0:11:22.57,Sub,,0,0,0,,3 children in the capital
+Dialogue: 0,0:11:22.57,0:11:24.68,Sub,,0,0,0,,were already taken by the outsiders.
+Dialogue: 0,0:11:21.01,0:11:24.13,Card,,0,0,0,,{\fad(300,300)\pos(491,469)}Wang Qi\NPrince of Zhao
+Dialogue: 0,0:11:21.01,0:11:24.13,Card,,0,0,0,,{\pos(1637,432)\fad(300,300)}Queen consort of Zhao
+Dialogue: 0,0:11:24.97,0:11:26.33,Card,,0,0,0,,{\pos(1644,474)\fad(300,000)}Wang Yu\NCrown prince of Zhao
+Dialogue: 0,0:11:25.41,0:11:28.12,Sub,,0,0,0,,Are you sure that place can protect Yu'er ?
+Dialogue: 0,0:11:29.09,0:11:30.00,Sub,,0,0,0,,I'm not sure.
+Dialogue: 0,0:11:30.65,0:11:32.17,Sub,,0,0,0,,But my great-grandfather told me
+Dialogue: 0,0:11:32.25,0:11:34.12,Sub,,0,0,0,,the family's oldest rule:
+Dialogue: 0,0:11:34.73,0:11:36.57,Sub,,0,0,0,,When facing annihilation,
+Dialogue: 0,0:11:36.93,0:11:38.57,Sub,,0,0,0,,enter the Ancestral Home
+Dialogue: 0,0:11:38.73,0:11:40.17,Sub,,0,0,0,,and your life will be saved.
+Dialogue: 0,0:11:40.21,0:11:42.88,Sub,,0,0,0,,What's so special about that Ancestral Home ?
+Dialogue: 0,0:11:43.45,0:11:46.09,Sub,,0,0,0,,Before our Wang Family came to the capital,
+Dialogue: 0,0:11:46.53,0:11:49.13,Sub,,0,0,0,,one of us became a powerful Immortal.
+Dialogue: 0,0:11:49.57,0:11:50.84,Sub,,0,0,0,,He's known as the Ancestor.
+Dialogue: 0,0:11:51.81,0:11:52.93,Sub,,0,0,0,,The Ancestral Home
+Dialogue: 0,0:11:53.21,0:11:55.33,Sub,,0,0,0,,must contain something he left.
+Dialogue: 0,0:11:55.65,0:11:57.17,Sub,,0,0,0,,But after all these years,
+Dialogue: 0,0:11:57.21,0:11:58.81,Sub,,0,0,0,,I'm not sure if it's true.
+Dialogue: 0,0:12:00.05,0:12:02.64,Sub,,0,0,0,,Where have all the Immortals from the capital gone ?
+Dialogue: 0,0:12:03.17,0:12:05.32,Sub,,0,0,0,,They could've protected us !
+Dialogue: 0,0:12:06.09,0:12:08.88,Sub,,0,0,0,,They returned to their sects to fight.
+Dialogue: 0,0:12:09.21,0:12:10.00,Sub,,0,0,0,,If defeated,
+Dialogue: 0,0:12:10.81,0:12:12.28,Sub,,0,0,0,,they'll gather at a designated place.
+Dialogue: 0,0:12:26.09,0:12:27.73,Sub,,0,0,0,,The Sect Formation is falling !
+Dialogue: 0,0:12:30.93,0:12:32.93,Wufeng,,0,0,0,,{\frz340\move(1043,455,901,426)}Wufeng Valley
+Dialogue: 0,0:12:33.73,0:12:35.68,Sub,,0,0,0,,Everyone, retreat to Heng Yue Mountain !
+Dialogue: 0,0:12:36.25,0:12:36.80,Sub,,0,0,0,,Hurry !
+Dialogue: 0,0:12:48.69,0:12:50.41,Sub,,0,0,0,,Did you tell everyone ?
+Dialogue: 0,0:12:50.81,0:12:52.40,Sub,,0,0,0,,They all went to Heng Yue Mountain.
+Dialogue: 0,0:12:53.89,0:12:54.77,Sub,,0,0,0,,Let's go !
+Dialogue: 0,0:13:02.69,0:13:04.13,Sub,,0,0,0,,Quick, into the Ancestral Home !
+Dialogue: 0,0:13:07.41,0:13:09.04,Sub,,0,0,0,,You run quite fast
+Dialogue: 0,0:13:17.13,0:13:17.89,Sub,,0,0,0,,Your Highness...
+Dialogue: 0,0:13:17.93,0:13:20.17,Sub,,0,0,0,,Hand over this child with a Spirit Root
+Dialogue: 0,0:13:20.17,0:13:21.52,Sub,,0,0,0,,and I'll spare your lives.
+Dialogue: 0,0:13:23.01,0:13:23.72,Sub,,0,0,0,,Never !
+Dialogue: 0,0:13:29.65,0:13:31.72,Sub,,0,0,0,,Your country is interesting,
+Dialogue: 0,0:13:32.41,0:13:34.08,Sub,,0,0,0,,why did you gather here like this ?
+Dialogue: 0,0:13:35.09,0:13:36.12,Sub,,0,0,0,,Does this place
+Dialogue: 0,0:13:36.57,0:13:38.40,Sub,,0,0,0,,hide some artifacts ?
+Dialogue: 0,0:13:39.93,0:13:41.60,Sub,,0,0,0,,You're welcome to try.
+Dialogue: 0,0:13:42.49,0:13:43.44,Sub,,0,0,0,,Interesting !
+Dialogue: 0,0:13:44.29,0:13:45.40,Sub,,0,0,0,,Let me see
+Dialogue: 0,0:13:46.01,0:13:48.76,Sub,,0,0,0,,what makes you so confident.
+Dialogue: 0,0:14:09.33,0:14:10.69,Sub,,0,0,0,,The Ancestor !
+Dialogue: 0,0:14:10.93,0:14:12.57,Sub,,0,0,0,,He really exists...
+Dialogue: 0,0:14:19.41,0:14:22.01,Sub,,0,0,0,,This is the legacy of the Ancestor of Zhao,
+Dialogue: 0,0:14:22.01,0:14:23.65,Sub,,0,0,0,,it will surely protect us !
+Dialogue: 0,0:14:25.25,0:14:26.64,Sub,,0,0,0,,The Ancestor has appeared !
+Dialogue: 0,0:14:27.85,0:14:29.00,Sub,,0,0,0,,The Ancestor has appeared !
+Dialogue: 0,0:14:29.45,0:14:31.64,Sub,,0,0,0,,I knew he would protect us !
+Dialogue: 0,0:14:33.65,0:14:35.96,Sub,,0,0,0,,It's actually a domain artifact...
+Dialogue: 0,0:14:36.25,0:14:38.64,Sub,,0,0,0,,Greetings, Elder !
+Dialogue: 0,0:14:38.65,0:14:42.00,Sub,,0,0,0,,But its owner's cultivation is too weak.
+Dialogue: 0,0:14:38.41,0:14:40.93,Card,,0,0,0,,{\fad(300,000)\pos(1448,500)}Mo Luo\NForsaken Immortal Clan\N6-Leaf Shaman
+Dialogue: 0,0:14:44.05,0:14:46.44,Sub,,0,0,0,,Merely Early stage Soul Formation...
+Dialogue: 0,0:14:47.25,0:14:49.16,Sub,,0,0,0,,Even if he came here personally,
+Dialogue: 0,0:14:49.69,0:14:51.60,Sub,,0,0,0,,he wouldn't survive,
+Dialogue: 0,0:14:52.09,0:14:54.20,Sub,,0,0,0,,let alone his artifact.
+Dialogue: 0,0:14:59.65,0:15:01.41,Sub,,0,0,0,,The country's artifact is attacked !
+Dialogue: 0,0:15:01.41,0:15:02.72,Sub,,0,0,0,,what do we do ?
+Dialogue: 0,0:15:06.21,0:15:08.32,Sub,,0,0,0,,This object is intriguing.
+Dialogue: 0,0:15:10.01,0:15:12.52,Sub,,0,0,0,,It would be a pity to destroy it.
+Dialogue: 0,0:15:26.65,0:15:28.80,Sub,,0,0,0,,It's a real treasure !
+Dialogue: 0,0:15:34.05,0:15:36.20,Sub,,0,0,0,,For this object's sake,
+Dialogue: 0,0:15:36.85,0:15:38.92,Sub,,0,0,0,,I won't make things difficult for you.
+Dialogue: 0,0:15:40.01,0:15:42.72,Sub,,0,0,0,,Become vassals of our Forsaken Immortal Clan
+Dialogue: 0,0:15:42.73,0:15:45.80,Sub,,0,0,0,,and you'll be far better than under Suzaku.
+Dialogue: 0,0:15:46.61,0:15:47.72,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:15:47.73,0:15:48.81,Sub,,0,0,0,,Dream on !
+Dialogue: 0,0:15:48.81,0:15:52.64,Sub,,0,0,0,,We'll defend Zhao to the death !
+Dialogue: 0,0:15:52.65,0:15:54.20,Sub,,0,0,0,,We'll never surrender !
+Dialogue: 0,0:15:54.45,0:15:55.60,Sub,,0,0,0,,In that case,
+Dialogue: 0,0:15:56.01,0:15:57.12,Sub,,0,0,0,,the Country of Zhao
+Dialogue: 0,0:15:57.73,0:15:59.88,Sub,,0,0,0,,shall be destroyed today !
+Dialogue: 0,0:16:10.37,0:16:11.44,Sub,,0,0,0,,You
+Dialogue: 0,0:16:12.61,0:16:13.84,Sub,,0,0,0,,are unworthy.
+Dialogue: 0,0:16:32.37,0:16:33.60,Sub,,0,0,0,,Ancestor !
+Dialogue: 0,0:16:34.33,0:16:35.36,Sub,,0,0,0,,Ancestor !
+Dialogue: 0,0:16:36.25,0:16:37.68,Sub,,0,0,0,,Ancestor !
+Dialogue: 0,0:16:38.21,0:16:39.52,Sub,,0,0,0,,Ancestor !
+Dialogue: 0,0:16:40.89,0:16:43.12,Sub,,0,0,0,,His cultivation is unfathomable.
+Dialogue: 0,0:16:43.85,0:16:45.92,Sub,,0,0,0,,At first glance, Peak Late stage Soul Formation
+Dialogue: 0,0:16:46.93,0:16:49.40,Sub,,0,0,0,,but it contains a strange power...
+Dialogue: 0,0:16:51.25,0:16:52.29,Sub,,0,0,0,,Hand over
+Dialogue: 0,0:16:53.21,0:16:54.37,Sub,,0,0,0,,the wood carving.
+Dialogue: 0,0:16:57.41,0:16:58.33,Sub,,0,0,0,,Tattoo,
+Dialogue: 0,0:16:58.41,0:16:59.29,Sub,,0,0,0,,explode !
+Dialogue: 0,0:17:09.41,0:17:10.25,Sub,,0,0,0,,What !?
+Dialogue: 0,0:17:10.25,0:17:13.20,Sub,,0,0,0,,He neutralized my attack so easily ?
+Dialogue: 0,0:17:14.29,0:17:17.00,Sub,,0,0,0,,It's just a rank 3 country's Ancestor
+Dialogue: 0,0:17:17.73,0:17:20.05,Sub,,0,0,0,,but he's a Soul Transformation old monster !
+Dialogue: 0,0:17:20.21,0:17:22.48,Sub,,0,0,0,,Why is this happening to me ?
+Dialogue: 0,0:17:26.61,0:17:28.53,Sub,,0,0,0,,Did I allow you to leave ?
+Dialogue: 0,0:17:31.77,0:17:32.65,Sub,,0,0,0,,Sir,
+Dialogue: 0,0:17:33.09,0:17:35.56,Sub,,0,0,0,,we have a truce with Suzaku.
+Dialogue: 0,0:17:36.25,0:17:38.00,Sub,,0,0,0,,Do you dare to break it ?
+Dialogue: 0,0:17:39.01,0:17:40.24,Sub,,0,0,0,,So what if I do ?
+Dialogue: 0,0:18:04.53,0:18:06.29,Sub,,0,0,0,,Since it has come to this,
+Dialogue: 0,0:18:06.29,0:18:08.92,Sub,,0,0,0,,I must use the Reincarnation Tree's power to go back !
+Dialogue: 0,0:18:25.85,0:18:26.74,Sub,,0,0,0,,Bind !
+Dialogue: 0,0:18:36.09,0:18:37.73,Sub,,0,0,0,,If you kill me,
+Dialogue: 0,0:18:37.81,0:18:40.49,Sub,,0,0,0,,there will be a lingering tattoo curse on you.
+Dialogue: 0,0:18:40.57,0:18:42.01,Sub,,0,0,0,,When my Seniors see it
+Dialogue: 0,0:18:42.09,0:18:43.36,Sub,,0,0,0,,they will kill you.
+Dialogue: 0,0:18:43.41,0:18:45.09,Sub,,0,0,0,,I have already killed quite a few
+Dialogue: 0,0:18:45.13,0:18:47.08,Sub,,0,0,0,,Forsaken Immortal Clan members.
+Dialogue: 0,0:18:47.81,0:18:49.28,Sub,,0,0,0,,6-leaf Warrior ?
+Dialogue: 0,0:18:49.89,0:18:51.36,Sub,,0,0,0,,And even Shamans !
+Dialogue: 0,0:18:52.17,0:18:53.01,Sub,,0,0,0,,No...
+Dialogue: 0,0:18:53.17,0:18:54.88,Sub,,0,0,0,,Impossible !
+Dialogue: 0,0:18:54.89,0:18:55.89,Sub,,0,0,0,,Absorb !
+Dialogue: 0,0:19:11.69,0:19:14.20,Sub,,0,0,0,,Junior Zhen Fengxiao of the Xuan Dao Sect
+Dialogue: 0,0:19:14.49,0:19:16.20,Sub,,0,0,0,,pays respects to Ancestor.
+Dialogue: 0,0:19:17.89,0:19:19.41,Sub,,0,0,0,,I'm not your Ancestor.
+Dialogue: 0,0:19:19.81,0:19:21.45,Second,,0,0,0,,Note: they say 200 but it's incorrect
+Dialogue: 0,0:19:19.81,0:19:21.45,Sub,,0,0,0,,100 years ago,
+Dialogue: 0,0:19:21.45,0:19:23.89,Sub,,0,0,0,,when you reached Soul Formation at the Xuan Dao Sect,
+Dialogue: 0,0:19:23.89,0:19:25.77,Sub,,0,0,0,,you earned the title of Ancestor.
+Dialogue: 0,0:19:26.17,0:19:27.09,Sub,,0,0,0,,And now,
+Dialogue: 0,0:19:27.29,0:19:28.96,Sub,,0,0,0,,you've saved Zhao
+Dialogue: 0,0:19:28.97,0:19:30.64,Sub,,0,0,0,,from certain destruction.
+Dialogue: 0,0:19:31.09,0:19:33.21,Sub,,0,0,0,,Fulfilling the Ancestor's role.
+Dialogue: 0,0:19:33.77,0:19:37.20,Sub,,0,0,0,,You are Zhao's rightful Ancestor !
+Dialogue: 0,0:19:40.81,0:19:41.68,Sub,,0,0,0,,My son,
+Dialogue: 0,0:19:41.93,0:19:43.92,Sub,,0,0,0,,it doesn't matter if you aren't chosen.
+Dialogue: 0,0:19:44.65,0:19:46.37,Sub,,0,0,0,,You can always come back home,
+Dialogue: 0,0:19:46.37,0:19:47.60,Sub,,0,0,0,,you still have your parents.
+Dialogue: 0,0:19:48.89,0:19:50.60,Sub,,0,0,0,,500 years have passed...
+Dialogue: 0,0:19:58.65,0:20:01.20,Sub,,0,0,0,,We pay respects to Zhao's Ancestor !
+Dialogue: 0,0:20:03.49,0:20:05.29,Sub,,0,0,0,,Lectures on cultivation
+Dialogue: 0,0:20:05.53,0:20:07.65,Sub,,0,0,0,,to clarify the right path
+Dialogue: 0,0:20:09.49,0:20:12.21,Sub,,0,0,0,,will help Core Formations form Nascent Souls.
+Dialogue: 0,0:20:14.13,0:20:15.65,Sub,,0,0,0,,Seeing a domain
+Dialogue: 0,0:20:16.21,0:20:18.05,Sub,,0,0,0,,and understanding the heavens
+Dialogue: 0,0:20:19.13,0:20:21.36,Sub,,0,0,0,,gives Nascent Souls hope for Soul Formation.
+Dialogue: 0,0:20:22.77,0:20:24.37,Sub,,0,0,0,,Stronger formations
+Dialogue: 0,0:20:24.65,0:20:26.35,Sub,,0,0,0,,will help resist invaders.
+Dialogue: 0,0:20:26.81,0:20:28.88,Sub,,0,0,0,,Only a Soul Transformation can break them.
+Dialogue: 0,0:20:30.33,0:20:31.84,Sub,,0,0,0,,The future of Zhao
+Dialogue: 0,0:20:33.01,0:20:34.76,Sub,,0,0,0,,will depend on their own fate.
+Dialogue: 0,0:20:49.13,0:20:50.81,Sub,,0,0,0,,Have you decided ?
+Dialogue: 0,0:20:54.89,0:20:56.37,Sub,,0,0,0,,In both my lives,
+Dialogue: 0,0:20:56.61,0:20:58.32,Sub,,0,0,0,,the Wang Family raised me.
+Dialogue: 0,0:20:58.89,0:21:00.41,Sub,,0,0,0,,All I want now
+Dialogue: 0,0:21:01.25,0:21:03.33,Sub,,0,0,0,,is to spend my remaining time
+Dialogue: 0,0:21:03.33,0:21:05.33,Sub,,0,0,0,,protecting future generations !
+Dialogue: 0,0:21:07.01,0:21:08.57,Sub,,0,0,0,,Matters of the past
+Dialogue: 0,0:21:08.61,0:21:09.97,Sub,,0,0,0,,end here.
+Dialogue: 0,0:21:11.61,0:21:14.29,Sub,,0,0,0,,I too must attend to my duties.
+Dialogue: 0,0:21:19.53,0:21:20.41,Sub,,0,0,0,,Take care.
+Dialogue: 0,0:21:34.93,0:21:37.09,Soul Refining Sect,,0,0,0,,{\pos(960,462)\fad(500,300)}Soul
+Dialogue: 0,0:21:34.93,0:21:37.09,Soul Refining Sect,,0,0,0,,{\pos(960,562)\fad(500,300)}Refining
+Dialogue: 0,0:21:34.93,0:21:37.09,Soul Refining Sect,,0,0,0,,{\pos(960,662)\fad(500,300)}Sect
+Dialogue: 0,0:21:47.53,0:21:49.49,Sub,,0,0,0,,Little friend Ceng Niu,
+Dialogue: 0,0:21:50.17,0:21:51.69,Sub,,0,0,0,,you're finally back.
+Dialogue: 0,0:22:20.55,0:22:23.85,Music,,0,0,0,,{\fad(300,300}To let go of the consequences of my actions
+Dialogue: 0,0:22:23.85,0:22:25.57,Music,,0,0,0,,{\fad(300,300}is to ignore the law of cause and effect
+Dialogue: 0,0:22:25.61,0:22:27.51,Music,,0,0,0,,{\fad(300,300}like scattered ink.
+Dialogue: 0,0:22:28.39,0:22:34.99,Ending77,,0,0,0,,{\fad(300,300}As destiny falls
+Dialogue: 0,0:22:31.23,0:22:34.99,Ending77,,0,0,0,,{\fad(300,300}in exchange for this moment of tainted dreams.
+Dialogue: 0,0:22:34.99,0:22:42.59,Ending77,,0,0,0,,{\fad(300,300}It makes the mountains lose their colors,
+Dialogue: 0,0:22:38.23,0:22:42.59,Ending77,,0,0,0,,{\fad(300,300}wither and melt into rivers.
+Dialogue: 0,0:22:43.03,0:22:50.15,Ending77,,0,0,0,,{\fad(300,300}Who can deceive
+Dialogue: 0,0:22:45.79,0:22:50.15,Ending77,,0,0,0,,{\fad(300,300}the law of the heavens ?
+Dialogue: 0,0:22:50.47,0:22:53.47,Ending77,,0,0,0,,{\fad(300,300}Countless generations
+Dialogue: 0,0:22:51.75,0:22:53.47,Ending77,,0,0,0,,{\fad(300,300}have tried before me.
+Dialogue: 0,0:22:53.76,0:22:57.19,Ending77,,0,0,0,,{\fad(300,300}But how could I not catch my dreams
+Dialogue: 0,0:22:55.59,0:22:57.19,Ending77,,0,0,0,,{\fad(300,300}within my warm fingers ?
+Dialogue: 0,0:22:57.75,0:23:01.27,Music,,0,0,0,,{\fad(300,300}You're at my side when I'm alone
+Dialogue: 0,0:23:01.27,0:23:04.59,Music,,0,0,0,,{\fad(300,300}giving me the strength to fight the will of the heavens.
+Dialogue: 0,0:23:05.35,0:23:08.55,Music,,0,0,0,,{\fad(300,300}Fortunately, my mind was open and honest.
+Dialogue: 0,0:23:08.91,0:23:12.75,Ending77,,0,0,0,,{\fad(300,300}I'm sorry we never got to see the fireworks
+Dialogue: 0,0:23:10.75,0:23:12.75,Ending77,,0,0,0,,{\fad(300,300}in the streets.
+Dialogue: 0,0:23:12.91,0:23:17.71,Ending77,,0,0,0,,{\fad(300,300}Can I break the vortex of our destiny ?
+Dialogue: 0,0:23:14.47,0:23:17.71,Ending77,,0,0,0,,{\fad(300,300}Can I break the rules ?
+Dialogue: 0,0:23:17.72,0:23:20.43,Music,,0,0,0,,{\fad(300,300}To run towards you !
+Dialogue: 0,0:23:20.47,0:23:23.75,Music,,0,0,0,,{\fad(300,300}I will fight the law of the heavens and the law of cause and effect
+Dialogue: 0,0:23:23.75,0:23:28.39,Music,,0,0,0,,{\fad(300,300}to cut down this tribulation with my own hands
+Dialogue: 0,0:23:28.39,0:23:31.79,Music,,0,0,0,,{\fad(300,300}and break through the reincarnation cycle.
+Dialogue: 0,0:23:31.83,0:23:36.47,Music,,0,0,0,,{\fad(300,300}All of that for the stars in your eyes.
+Dialogue: 0,0:23:36.92,0:23:42.15,Music,,0,0,0,,{\fad(300,300}I wish to bend this dream for the fire in my heart.
+Dialogue: 0,0:23:42.27,0:23:46.07,Music,,0,0,0,,{\fad(300,300}If your soul is willing to wander,
+Dialogue: 0,0:23:46.07,0:23:50.71,Ending77,,0,0,0,,{\fad(300,300}can I still take your hands
+Dialogue: 0,0:23:47.75,0:23:50.71,Ending77,,0,0,0,,{\fad(300,300}and hold them tight ?
+Dialogue: 0,0:23:50.87,0:23:53.79,Music,,0,0,0,,{\fad(300,300}I will defy the heavens and prevent the stars from falling.
+Dialogue: 0,0:23:53.79,0:23:58.67,Music,,0,0,0,,{\fad(300,300}I will overthrow the Immortals and the Demons in my heart.
+Dialogue: 0,0:23:58.68,0:24:01.95,Music,,0,0,0,,{\fad(300,300}I dream of destroying
+Dialogue: 0,0:24:02.11,0:24:06.67,Music,,0,0,0,,{\fad(300,300}the shackles of our fate.
+Dialogue: 0,0:24:06.67,0:24:10.63,Music,,0,0,0,,{\fad(300,300}You're the only one that can ignore the law of cause and effect.
+Dialogue: 0,0:24:10.63,0:24:13.43,Music,,0,0,0,,{\fad(300,300}You're the hardest to let go of.
+Dialogue: 0,0:24:13.51,0:24:17.31,Music,,0,0,0,,{\fad(300,300}I want to be with you again
+Dialogue: 0,0:24:17.39,0:24:20.67,Music,,0,0,0,,{\fad(300,300}so I can look in your eyes.
+Dialogue: 0,0:24:20.95,0:24:25.91,Music,,0,0,0,,{\fad(300,1500}Even for a moment, it's worth it.
+

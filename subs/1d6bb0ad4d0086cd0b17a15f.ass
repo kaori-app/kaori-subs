@@ -1,0 +1,406 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 120
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,38,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.38,0:00:07.15,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.15,0:00:11.10,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.58,0:00:15.83,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.83,0:00:20.99,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.26,0:00:24.98,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.38,0:00:28.23,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.23,0:00:33.50,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.70,0:00:37.46,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.82,0:00:40.46,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.86,0:00:44.83,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.83,0:00:47.82,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:47.98,0:00:50.67,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.69,0:00:54.02,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.26,0:00:57.19,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.19,0:01:00.27,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.43,0:01:03.15,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.15,0:01:06.59,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.67,0:01:19.03,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.19,0:01:22.11,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.27,0:01:25.23,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.35,0:01:28.19,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.19,0:01:32.83,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.58,0:01:43.46,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:57.03,0:01:58.55,Sub,,0,0,0,,Given his temperament,
+Dialogue: 0,0:01:58.99,0:02:01.75,Sub,,0,0,0,,he won't forgive me for the bet we made earlier.
+Dialogue: 0,0:02:02.75,0:02:04.91,Sub,,0,0,0,,I have served the Sky Demon Country for centuries.
+Dialogue: 0,0:02:04.91,0:02:05.91,Sub,,0,0,0,,If I kill you,
+Dialogue: 0,0:02:05.91,0:02:07.59,Sub,,0,0,0,,the Demon Emperor will forgive me !
+Dialogue: 0,0:02:08.55,0:02:10.71,Sub,,0,0,0,,It's time for you to die !
+Dialogue: 0,0:02:12.15,0:02:12.75,Sub,,0,0,0,,Jin Wuxu,
+Dialogue: 0,0:02:12.75,0:02:13.47,Sub,,0,0,0,,what are you doing !?
+Dialogue: 0,0:02:13.47,0:02:14.48,Sub,,0,0,0,,How dare you !
+Dialogue: 0,0:02:21.71,0:02:22.75,Sub,,0,0,0,,Someone else is interfering ?
+Dialogue: 0,0:02:23.19,0:02:23.91,Sub,,0,0,0,,This power...
+Dialogue: 0,0:02:24.35,0:02:25.23,Sub,,0,0,0,,Could it be him ?
+Dialogue: 0,0:02:31.47,0:02:32.55,Sub,,0,0,0,,The 15th strike !
+Dialogue: 0,0:02:40.03,0:02:42.76,Sub,,0,0,0,,Back then, I prayed to the Ancient Demon in the Dragon Pool for years
+Dialogue: 0,0:02:42.76,0:02:44.23,Sub,,0,0,0,,before I could suppress my defying heart.
+Dialogue: 0,0:02:44.51,0:02:47.44,Sub,,0,0,0,,This guy dares to reach Ascendant through his own defying heart.
+Dialogue: 0,0:02:47.51,0:02:48.67,Sub,,0,0,0,,He's got some nerve.
+Dialogue: 0,0:02:59.04,0:03:02.16,Card,,0,0,0,,{\pos(327,540)\fad(300,300)}Demon Spirit Land's Entrance\NEast Demon Spirit Sea\NPlanet Tian Yun
+Dialogue: 0,0:03:05.11,0:03:05.87,Sub,,0,0,0,,Divine Retribution !?
+Dialogue: 0,0:03:06.55,0:03:08.15,Sub,,0,0,0,,Who can summon such a tribulation !?
+Dialogue: 0,0:03:11.00,0:03:13.96,Card,,0,0,0,,{\fad(300,300)\pos(355,465)}Blood Ancestor\NNirvana Cleanser
+Dialogue: 0,0:03:11.03,0:03:13.28,Sub,,0,0,0,,Why would a tribulation fall in the Demon Spirit Land ?
+Dialogue: 0,0:03:13.51,0:03:15.04,Sub,,0,0,0,,Xixue is still there !
+Dialogue: 0,0:03:16.19,0:03:18.32,Sub,,0,0,0,,The tribulation in the East Demon Spirit Sea
+Dialogue: 0,0:03:18.39,0:03:20.95,Sub,,0,0,0,,is somehow affecting the fate of planet Tian Yun ?
+Dialogue: 0,0:03:24.95,0:03:26.40,Sub,,0,0,0,,It's a lightning tribulation...
+Dialogue: 0,0:03:26.59,0:03:28.08,Sub,,0,0,0,,If this kid survives it,
+Dialogue: 0,0:03:28.11,0:03:29.03,Sub,,0,0,0,,the law of the heavens
+Dialogue: 0,0:03:29.47,0:03:31.60,Sub,,0,0,0,,will have trouble dealing with his Ascendant cultivation.
+Dialogue: 0,0:03:32.19,0:03:33.31,Sub,,0,0,0,,No one can touch
+Dialogue: 0,0:03:33.95,0:03:35.43,Sub,,0,0,0,,my obsession !
+Dialogue: 0,0:03:36.19,0:03:38.08,Sub,,0,0,0,,I cultivated the Dao for 700 years
+Dialogue: 0,0:03:38.35,0:03:41.48,Sub,,0,0,0,,and somehow I keep encountering these tribulations !
+Dialogue: 0,0:04:43.51,0:04:44.63,Sub,,0,0,0,,Demonic Transformation !
+Dialogue: 0,0:04:51.91,0:04:53.23,Sub,,0,0,0,,Accept your fate and stay mortal
+Dialogue: 0,0:04:53.55,0:04:54.91,Sub,,0,0,0,,or defy it to become immortal !
+Dialogue: 0,0:05:05.95,0:05:07.51,Sub,,0,0,0,,If the heavens want to kill me...
+Dialogue: 0,0:05:09.59,0:05:10.55,Sub,,0,0,0,,then I will...
+Dialogue: 0,0:05:11.99,0:05:13.47,Sub,,0,0,0,,slaughter the heavens !
+Dialogue: 0,0:05:38.35,0:05:38.75,Sub,,0,0,0,,He...
+Dialogue: 0,0:05:39.31,0:05:40.83,Sub,,0,0,0,,actually withstood the tribulation !
+Dialogue: 0,0:05:46.31,0:05:48.31,Sub,,0,0,0,,He turned celestial spiritual energy into demonic energy.
+Dialogue: 0,0:05:49.03,0:05:50.87,Sub,,0,0,0,,He's using his defying intent to resist the tribulation !
+Dialogue: 0,0:05:52.11,0:05:53.87,Sub,,0,0,0,,If I hadn't given up back then...
+Dialogue: 0,0:05:54.75,0:05:56.15,Sub,,0,0,0,,I wonder if I could be like him,
+Dialogue: 0,0:05:56.71,0:05:59.07,Sub,,0,0,0,,carving a path of cultivation where we defy the heavens.
+Dialogue: 0,0:06:06.95,0:06:08.12,Sub,,0,0,0,,The law of the heavens
+Dialogue: 0,0:06:08.71,0:06:10.71,Sub,,0,0,0,,will definitely not let this slide.
+Dialogue: 0,0:06:13.31,0:06:13.87,Sub,,0,0,0,,This is...
+Dialogue: 0,0:06:14.71,0:06:15.60,Sub,,0,0,0,,the Heaven's Might !
+Dialogue: 0,0:06:16.79,0:06:19.04,Sub,,0,0,0,,This kid is just reaching Ascendant through defiance.
+Dialogue: 0,0:06:19.31,0:06:21.48,Sub,,0,0,0,,Why would it summon a second tribulation ?
+Dialogue: 0,0:06:21.55,0:06:23.08,Sub,,0,0,0,,Could it be that his obsession
+Dialogue: 0,0:06:23.31,0:06:25.48,Sub,,0,0,0,,must absolutely be destroyed by the Heaven's Might !?
+Dialogue: 0,0:06:25.99,0:06:27.24,Sub,,0,0,0,,If that's the case...
+Dialogue: 0,0:06:27.59,0:06:29.56,Sub,,0,0,0,,the entire Sky Demon City will be buried with him !
+Dialogue: 0,0:06:30.11,0:06:31.23,Sub,,0,0,0,,Had I known...
+Dialogue: 0,0:06:31.79,0:06:34.04,Sub,,0,0,0,,I wouldn't have allowed him to undergo this tribulation.
+Dialogue: 0,0:06:37.91,0:06:39.44,Sub,,0,0,0,,The Heaven's Might is locked on him...
+Dialogue: 0,0:06:39.71,0:06:40.63,Sub,,0,0,0,,I can't move him...
+Dialogue: 0,0:06:41.31,0:06:41.91,Sub,,0,0,0,,It's coming !
+Dialogue: 0,0:06:46.71,0:06:47.31,Sub,,0,0,0,,Everyone,
+Dialogue: 0,0:06:48.11,0:06:48.91,Sub,,0,0,0,,evacuate immediately !
+Dialogue: 0,0:06:56.55,0:06:57.39,Sub,,0,0,0,,Run !
+Dialogue: 0,0:07:02.95,0:07:03.75,Sub,,0,0,0,,Hurry up !
+Dialogue: 0,0:07:04.51,0:07:06.03,Sub,,0,0,0,,The Heaven's Might is still increasing.
+Dialogue: 0,0:07:11.71,0:07:12.75,Sub,,0,0,0,,Venerable Ancestors,
+Dialogue: 0,0:07:13.31,0:07:14.60,Sub,,0,0,0,,please save the Sky Demon Country !
+Dialogue: 0,0:07:18.91,0:07:20.03,Sub,,0,0,0,,You little rascal,
+Dialogue: 0,0:07:19.84,0:07:22.16,Card,,0,0,0,,{\fad(300,000)\pos(364,448)}Sky Demon Country's Ancestor
+Dialogue: 0,0:07:20.79,0:07:22.11,Sub,,0,0,0,,how long have I been in seclusion ?
+Dialogue: 0,0:07:22.51,0:07:23.83,Sub,,0,0,0,,The sky is already falling on us !
+Dialogue: 0,0:07:24.51,0:07:25.39,Sub,,0,0,0,,It's a long story,
+Dialogue: 0,0:07:25.51,0:07:26.60,Sub,,0,0,0,,save the population first !
+Dialogue: 0,0:07:38.31,0:07:39.68,Sub,,0,0,0,,Spatial Relocation !
+Dialogue: 0,0:07:43.43,0:07:44.67,Sub,,0,0,0,,You must leave this place for now.
+Dialogue: 0,0:07:52.51,0:07:54.48,Sub,,0,0,0,,I'm a descendant of the Ancient Demons
+Dialogue: 0,0:07:54.59,0:07:56.35,Sub,,0,0,0,,who transcended the law of the heavens.
+Dialogue: 0,0:07:56.35,0:07:58.40,Sub,,0,0,0,,This means I also am free from the law of the heavens !
+Dialogue: 0,0:07:58.63,0:07:59.15,Sub,,0,0,0,,Now,
+Dialogue: 0,0:07:59.71,0:08:01.83,Sub,,0,0,0,,let me test this shitty Divine Retribution !
+Dialogue: 0,0:08:32.51,0:08:34.31,Sub,,0,0,0,,The heavens can't shake my Dao Heart
+Dialogue: 0,0:08:35.19,0:08:36.91,Sub,,0,0,0,,so they will try to eradicate my existence !
+Dialogue: 0,0:08:38.51,0:08:39.95,Sub,,0,0,0,,They can destroy my body,
+Dialogue: 0,0:08:41.31,0:08:42.43,Sub,,0,0,0,,but they can't destroy
+Dialogue: 0,0:08:44.11,0:08:44.80,Sub,,0,0,0,,my Dao Heart !
+Dialogue: 0,0:09:13.91,0:09:16.16,Sub,,0,0,0,,No wonder they say that when the Heaven's Might acts,
+Dialogue: 0,0:09:16.19,0:09:17.44,Sub,,0,0,0,,no one is allowed to resist.
+Dialogue: 0,0:09:17.55,0:09:19.19,Sub,,0,0,0,,Its power is truly formidable...
+Dialogue: 0,0:09:29.19,0:09:30.31,Sub,,0,0,0,,Come !
+Dialogue: 0,0:09:54.31,0:09:56.15,Sub,,0,0,0,,Even if I die today,
+Dialogue: 0,0:09:57.15,0:09:58.31,Sub,,0,0,0,,even if my body turns to ashes,
+Dialogue: 0,0:09:59.43,0:10:01.35,Sub,,0,0,0,,even if my Dao is annihilated,
+Dialogue: 0,0:10:07.11,0:10:07.99,Sub,,0,0,0,,I will still...
+Dialogue: 0,0:10:08.83,0:10:10.75,Sub,,0,0,0,,hold on to my...
+Dialogue: 0,0:10:11.47,0:10:12.27,Sub,,0,0,0,,Dao.
+Dialogue: 0,0:10:19.99,0:10:22.47,Sub,,0,0,0,,Using a mortal body to resist the Heaven's Might...
+Dialogue: 0,0:10:23.51,0:10:24.47,Sub,,0,0,0,,Interesting.
+Dialogue: 0,0:10:27.39,0:10:28.83,Sub,,0,0,0,,For tens of thousands of years,
+Dialogue: 0,0:10:29.43,0:10:32.67,Sub,,0,0,0,,you're one of the few that chose to face the Heaven's Might.
+Dialogue: 0,0:10:34.19,0:10:36.67,Sub,,0,0,0,,Some were struck until their souls scattered.
+Dialogue: 0,0:10:37.59,0:10:39.55,Sub,,0,0,0,,Some became puppets of the law of the heavens.
+Dialogue: 0,0:10:41.43,0:10:42.11,Sub,,0,0,0,,But you...
+Dialogue: 0,0:10:43.35,0:10:45.11,Sub,,0,0,0,,actually carried your obsession
+Dialogue: 0,0:10:46.39,0:10:48.44,Sub,,0,0,0,,all the way to the Ascendant breakthrough.
+Dialogue: 0,0:10:50.03,0:10:50.96,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:10:51.51,0:10:52.79,Sub,,0,0,0,,Countless years ago,
+Dialogue: 0,0:10:53.31,0:10:54.95,Sub,,0,0,0,,when the universe first formed,
+Dialogue: 0,0:10:55.91,0:10:57.80,Sub,,0,0,0,,there was a race born alongside the law of the heavens.
+Dialogue: 0,0:10:57.91,0:10:59.47,Sub,,0,0,0,,They called themselves the Ancient Order.
+Dialogue: 0,0:11:01.39,0:11:03.20,Sub,,0,0,0,,They drank Divine Retributions like wine,
+Dialogue: 0,0:11:03.79,0:11:05.80,Sub,,0,0,0,,stepped on the Heaven's Might like on stairs.
+Dialogue: 0,0:11:06.31,0:11:07.90,Sub,,0,0,0,,They were the world's first
+Dialogue: 0,0:11:08.31,0:11:10.16,Sub,,0,0,0,,Defiant Cultivators.
+Dialogue: 0,0:11:10.75,0:11:12.11,Sub,,0,0,0,,Later, the Ancient Order split into 3.
+Dialogue: 0,0:11:13.11,0:11:15.07,Sub,,0,0,0,,Those with extreme power called themselves Ancient Gods.
+Dialogue: 0,0:11:15.99,0:11:18.15,Sub,,0,0,0,,Those that walked the path of slaughter called themselves Ancient Devils.
+Dialogue: 0,0:11:19.03,0:11:19.99,Sub,,0,0,0,,And we...
+Dialogue: 0,0:11:20.83,0:11:22.87,Sub,,0,0,0,,who used Dao-destroying spells
+Dialogue: 0,0:11:23.55,0:11:25.03,Sub,,0,0,0,,are the Ancient Demons.
+Dialogue: 0,0:11:26.63,0:11:28.75,Sub,,0,0,0,,I am a strand of an Ancient Demon's soul.
+Dialogue: 0,0:11:29.75,0:11:32.15,Sub,,0,0,0,,There are 8 other strands like me in the other countries.
+Dialogue: 0,0:11:33.91,0:11:36.76,Sub,,0,0,0,,I have been trapped in the War Demon Drum for thousands of years.
+Dialogue: 0,0:11:36.91,0:11:39.79,Sub,,0,0,0,,But today, you awakened me with your defiant intent.
+Dialogue: 0,0:11:40.75,0:11:42.31,Sub,,0,0,0,,That is karma.
+Dialogue: 0,0:11:43.71,0:11:44.63,Sub,,0,0,0,,What do you want ?
+Dialogue: 0,0:11:47.55,0:11:48.79,Sub,,0,0,0,,It's simple.
+Dialogue: 0,0:11:49.75,0:11:51.95,Sub,,0,0,0,,I cannot stray too far from the War Demon Drum
+Dialogue: 0,0:11:52.63,0:11:53.39,Sub,,0,0,0,,so I need you
+Dialogue: 0,0:11:53.39,0:11:56.92,Sub,,0,0,0,,to get the other 8 soul strands from the other countries' sacred artifacts
+Dialogue: 0,0:11:57.31,0:11:59.51,Sub,,0,0,0,,and help me become a complete Ancient Demon.
+Dialogue: 0,0:11:58.04,0:12:00.00,Card,,0,0,0,,{\fad(300,000)\pos(358,448)}Sky Demon
+Dialogue: 0,0:12:01.19,0:12:02.39,Sub,,0,0,0,,After all these years
+Dialogue: 0,0:12:02.91,0:12:04.31,Sub,,0,0,0,,I can't be the first Defiant Cultivator.
+Dialogue: 0,0:12:05.35,0:12:06.43,Sub,,0,0,0,,Why did you choose me ?
+Dialogue: 0,0:12:06.91,0:12:08.91,Sub,,0,0,0,,They can't withstand my power.
+Dialogue: 0,0:12:10.11,0:12:10.87,Sub,,0,0,0,,But you...
+Dialogue: 0,0:12:11.71,0:12:13.99,Sub,,0,0,0,,have the aura of an Ancient God within you.
+Dialogue: 0,0:12:14.75,0:12:16.48,Sub,,0,0,0,,Gods and Demons share the same origin
+Dialogue: 0,0:12:16.51,0:12:18.51,Sub,,0,0,0,,so you can withstand my power.
+Dialogue: 0,0:12:20.31,0:12:21.52,Sub,,0,0,0,,Why should I help you ?
+Dialogue: 0,0:12:25.19,0:12:28.31,Sub,,0,0,0,,Because I can help you survive the Heaven's Might !
+Dialogue: 0,0:12:29.15,0:12:30.27,Sub,,0,0,0,,I will help you.
+Dialogue: 0,0:12:30.95,0:12:32.19,Sub,,0,0,0,,I'll use your body
+Dialogue: 0,0:12:32.75,0:12:34.92,Sub,,0,0,0,,to fight back against the law of the heavens !
+Dialogue: 0,0:12:35.35,0:12:36.43,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:13:01.07,0:13:02.39,Sub,,0,0,0,,This aura...
+Dialogue: 0,0:13:32.20,0:13:38.72,Music,,0,0,0,,{\fad(600,600)}Soul, come back. We advance and retreat as one.
+Dialogue: 0,0:13:35.44,0:13:38.72,Music,,0,0,0,,{\fad(600,600)}Divine Sense, come back. Don't fear the Heaven's Might.
+Dialogue: 0,0:13:38.72,0:13:45.12,Music,,0,0,0,,{\fad(600,600)}Shared peril, shared resolve,
+Dialogue: 0,0:13:41.56,0:13:45.12,Music,,0,0,0,,{\fad(600,600)}I'll make sure our voices converge to break the cycle.
+Dialogue: 0,0:13:45.23,0:13:46.67,Sub,,0,0,0,,Dao Destruction !
+Dialogue: 0,0:13:59.72,0:14:02.92,Music,,0,0,0,,{\fad(600,300)}The war drum never stops,
+Dialogue: 0,0:14:00.03,0:14:01.55,Sub,,0,0,0,,We pay respects to the Ancestor !
+Dialogue: 0,0:14:01.16,0:14:02.92,Music,,0,0,0,,{\fad(600,300)}it's summoning the Ancient Demon in my body.
+Dialogue: 0,0:14:02.92,0:14:06.40,Music,,0,0,0,,{\fad(600,600)}Through the dust covered years,
+Dialogue: 0,0:14:04.40,0:14:06.40,Music,,0,0,0,,{\fad(600,600)}who shared the pulse of the law of the heavens ?
+Dialogue: 0,0:14:06.40,0:14:09.80,Music,,0,0,0,,{\fad(600,600)}Break free from the shackles and unite.
+Dialogue: 0,0:14:07.88,0:14:09.80,Music,,0,0,0,,{\fad(600,600)}Defiance will beat the law of cause and effect.
+Dialogue: 0,0:14:09.80,0:14:12.88,Music,,0,0,0,,{\fad(600,300)}This burning symbol
+Dialogue: 0,0:14:11.04,0:14:12.88,Music,,0,0,0,,{\fad(600,300)}ignores its rusted outlines.
+Dialogue: 0,0:14:12.88,0:14:15.88,Music,,0,0,0,,{\fad(600,600)}Listen to the fifteenth drumroll
+Dialogue: 0,0:14:14.04,0:14:15.88,Music,,0,0,0,,{\fad(600,600)}as this roar cleanses the night.
+Dialogue: 0,0:14:14.35,0:14:15.79,Sub,,0,0,0,,We of the Ancient Order
+Dialogue: 0,0:14:15.88,0:14:19.28,Music,,0,0,0,,{\fad(600,600)}The stars can be shattered
+Dialogue: 0,0:14:16.63,0:14:18.71,Sub,,0,0,0,,have never feared the Heaven's Might !
+Dialogue: 0,0:14:17.36,0:14:19.28,Music,,0,0,0,,{\fad(600,600)}our clash rewrites the laws.
+Dialogue: 0,0:14:19.28,0:14:22.68,Music,,0,0,0,,{\fad(600,600)}Time rewound, reversed,
+Dialogue: 0,0:14:20.76,0:14:22.68,Music,,0,0,0,,{\fad(600,600)}the past has laid the groundwork for this moment.
+Dialogue: 0,0:14:22.68,0:14:25.72,Music,,0,0,0,,{\fad(600,600)}Defying
+Dialogue: 0,0:14:23.72,0:14:25.72,Music,,0,0,0,,{\fad(600,600)}Breakthrough !
+Dialogue: 0,0:14:25.72,0:14:31.08,Music,,0,0,0,,{\fad(600,600)}Awaken me,
+Dialogue: 0,0:14:27.76,0:14:31.08,Music,,0,0,0,,{\fad(600,600)}resonate in my veins.
+Dialogue: 0,0:14:31.68,0:14:36.96,Music,,0,0,0,,{\fad(600,600)}My Divine Sense overlaps with the Demon Spirit's.
+Dialogue: 0,0:14:33.83,0:14:36.96,Music,,0,0,0,,{\fad(600,600)}Their radiance intertwines and complements.
+Dialogue: 0,0:14:38.13,0:14:43.56,Music,,0,0,0,,{\fad(600,300)}If one were to critique,
+Dialogue: 0,0:14:40.47,0:14:43.56,Music,,0,0,0,,{\fad(600,300)}the distinction between good and evil is too flimsy.
+Dialogue: 0,0:14:44.52,0:14:50.68,Music,,0,0,0,,{\fad(600,600)}You and I are together in our thoughts
+Dialogue: 0,0:14:47.04,0:14:50.68,Music,,0,0,0,,{\fad(600,600)}whether we advance or retreat.
+Dialogue: 0,0:14:51.40,0:14:57.36,Music,,0,0,0,,{\fad(600,600)}Defy conventions to shatter the laws.
+Dialogue: 0,0:14:54.11,0:14:57.36,Music,,0,0,0,,{\fad(600,600)}Start strong by taking on this storm.
+Dialogue: 0,0:14:57.36,0:15:03.48,Music,,0,0,0,,{\fad(600,600)}You and I, Demon and God fused,
+Dialogue: 0,0:14:59.92,0:15:03.48,Music,,0,0,0,,{\fad(600,600)}are fighting together.
+Dialogue: 0,0:15:03.68,0:15:09.80,Music,,0,0,0,,{\fad(600,600)}I'll break free of this karma step by step.
+Dialogue: 0,0:15:06.47,0:15:09.80,Music,,0,0,0,,{\fad(600,600)}I'll turn the page of this tribulation by my own hand.
+Dialogue: 0,0:15:10.00,0:15:15.24,Music,,0,0,0,,{\fad(600,600)}It's a dead end, yet also a breakthrough.
+Dialogue: 0,0:15:12.45,0:15:15.24,Music,,0,0,0,,{\fad(600,600)}I choose when to move forward or retreat
+Dialogue: 0,0:15:15.44,0:15:18.76,Music,,0,0,0,,{\fad(600,600)}as a Defiant Cultivator.
+Dialogue: 0,0:15:19.44,0:15:25.64,Music,,0,0,0,,{\fad(600,600)}Soul, come back ! We advance and retreat together.
+Dialogue: 0,0:15:22.52,0:15:25.64,Music,,0,0,0,,{\fad(600,600)}Fear not the wrath of the heavens, shatter the reincarnation cycle,
+Dialogue: 0,0:15:25.64,0:15:28.04,Music,,0,0,0,,{\fad(600,600)}I'll accompany you.
+Dialogue: 0,0:15:28.40,0:15:33.64,Music,,0,0,0,,{\fad(600,300)}The Ancient Demon Spirit between my eyebrows
+Dialogue: 0,0:15:30.83,0:15:32.27,Sub,,0,0,0,,How many years has it been...
+Dialogue: 0,0:15:30.56,0:15:33.64,Music,,0,0,0,,{\fad(600,300)}is awakening.
+Dialogue: 0,0:15:33.79,0:15:36.19,Sub,,0,0,0,,The taste of these crimson clouds
+Dialogue: 0,0:15:34.64,0:15:41.20,Music,,0,0,0,,{\fad(600,600)}Defying the sky, palms pressed together, forming a seal.
+Dialogue: 0,0:15:37.23,0:15:39.35,Sub,,0,0,0,,is still so delicious.
+Dialogue: 0,0:15:37.16,0:15:41.20,Music,,0,0,0,,{\fad(600,600)}Shoulder to shoulder, defying the heavens' will.
+Dialogue: 0,0:15:41.56,0:15:46.96,Music,,0,0,0,,{\fad(600,600)}Demon and God share my body,
+Dialogue: 0,0:15:44.04,0:15:46.96,Music,,0,0,0,,{\fad(600,600)}together we move forward.
+Dialogue: 0,0:15:46.96,0:15:52.80,Music,,0,0,0,,{\fad(600,600)}Shatter the heavens, their Dao and this tribulation.
+Dialogue: 0,0:15:49.81,0:15:52.80,Music,,0,0,0,,{\fad(600,600)}What is there to fear in the Heaven's Might
+Dialogue: 0,0:15:53.28,0:15:59.04,Music,,0,0,0,,{\fad(600,600)}when defying it ?
+Dialogue: 0,0:15:54.99,0:15:55.79,Sub,,0,0,0,,The tribulation...
+Dialogue: 0,0:15:56.71,0:15:57.84,Sub,,0,0,0,,has dispersed.
+Dialogue: 0,0:16:03.31,0:16:04.51,Sub,,0,0,0,,Meet me in 3 months
+Dialogue: 0,0:16:05.43,0:16:06.71,Sub,,0,0,0,,at the Dragon Pool.
+Dialogue: 0,0:16:13.31,0:16:15.56,Sub,,0,0,0,,I need to quickly find a place to cultivate in seclusion.
+Dialogue: 0,0:16:28.39,0:16:29.36,Sub,,0,0,0,,Where is he ?
+Dialogue: 0,0:16:30.11,0:16:30.79,Sub,,0,0,0,,Gu Yundun !
+Dialogue: 0,0:16:30.32,0:16:31.60,Card,,0,0,0,,{\pos(1408,500)}Sky Demon Country's\NSecond Ancestor
+Dialogue: 0,0:16:31.31,0:16:31.91,Sub,,0,0,0,,Come here !
+Dialogue: 0,0:16:33.63,0:16:34.43,Sub,,0,0,0,,Grandson is here.
+Dialogue: 0,0:16:35.55,0:16:37.91,Sub,,0,0,0,,That kid was chosen by the Ancestor.
+Dialogue: 0,0:16:38.71,0:16:40.31,Sub,,0,0,0,,We must bring him to the Dragon Pool alive.
+Dialogue: 0,0:16:41.11,0:16:41.59,Sub,,0,0,0,,Also,
+Dialogue: 0,0:16:42.27,0:16:43.79,Sub,,0,0,0,,you need to rebuild this place how it was before.
+Dialogue: 0,0:16:44.43,0:16:45.23,Sub,,0,0,0,,Grandson obeys.
+Dialogue: 0,0:16:56.79,0:16:58.75,Sub,,0,0,0,,Although my mental state is ready for Ascendant,
+Dialogue: 0,0:17:00.31,0:17:03.11,Sub,,0,0,0,,I still need to cultivate in seclusion to truly reach Ascendant.
+Dialogue: 0,0:17:05.35,0:17:05.95,Sub,,0,0,0,,Right now,
+Dialogue: 0,0:17:06.91,0:17:09.08,Sub,,0,0,0,,the celestial's cave is my best choice.
+Dialogue: 0,0:17:11.35,0:17:13.51,Sub,,0,0,0,,This is the first gift I give you,
+Dialogue: 0,0:17:13.51,0:17:14.83,Sub,,0,0,0,,an Ascendant Crystal.
+Dialogue: 0,0:17:15.71,0:17:17.11,Sub,,0,0,0,,It's useless to you now,
+Dialogue: 0,0:17:17.99,0:17:20.11,Sub,,0,0,0,,but if one day you are about to reach the Ascendant realm,
+Dialogue: 0,0:17:20.39,0:17:22.07,Sub,,0,0,0,,then it will help you.
+Dialogue: 0,0:17:22.39,0:17:23.91,Sub,,0,0,0,,If I succeed in reaching Ascendant today,
+Dialogue: 0,0:17:24.95,0:17:26.91,Sub,,0,0,0,,I promise to find a way to repay you, Senior.
+Dialogue: 0,0:17:40.95,0:17:42.11,Sub,,0,0,0,,To reach Ascendant,
+Dialogue: 0,0:17:42.11,0:17:43.79,Sub,,0,0,0,,one's Dao Heart must be complete.
+Dialogue: 0,0:17:44.11,0:17:46.24,Sub,,0,0,0,,Then, by using celestial spiritual energy as fuel,
+Dialogue: 0,0:17:46.28,0:17:48.24,Sub,,0,0,0,,the Dao Heart and the domain are refined together
+Dialogue: 0,0:17:48.31,0:17:49.83,Sub,,0,0,0,,until they fuse into one.
+Dialogue: 0,0:17:50.47,0:17:50.95,Sub,,0,0,0,,This...
+Dialogue: 0,0:17:51.31,0:17:53.55,Sub,,0,0,0,,is the legendary "Seeking the Dao in the morning".
+Dialogue: 0,0:17:55.11,0:17:57.27,Sub,,0,0,0,,During the fusion, origin energy is created.
+Dialogue: 0,0:17:57.95,0:17:59.31,Sub,,0,0,0,,This energy is extremely precious.
+Dialogue: 0,0:17:59.83,0:18:01.75,Sub,,0,0,0,,After the Celestial Realm emerged,
+Dialogue: 0,0:18:02.31,0:18:03.71,Sub,,0,0,0,,cultivators seeking immortality
+Dialogue: 0,0:18:03.99,0:18:06.43,Sub,,0,0,0,,made this origin energy their life energy.
+Dialogue: 0,0:18:07.23,0:18:08.19,Sub,,0,0,0,,Hence the saying:
+Dialogue: 0,0:18:08.47,0:18:09.91,Sub,,0,0,0,,"as long as they have a sliver of energy
+Dialogue: 0,0:18:10.71,0:18:13.23,Sub,,0,0,0,,the cultivators are immortal."
+Dialogue: 0,0:18:14.79,0:18:15.83,Sub,,0,0,0,,The Ascendant breakthrough
+Dialogue: 0,0:18:16.31,0:18:18.91,Sub,,0,0,0,,is the process of condensing origin energy into an Ascendant Crystal.
+Dialogue: 0,0:18:19.95,0:18:20.71,Sub,,0,0,0,,If successful,
+Dialogue: 0,0:18:21.07,0:18:24.35,Sub,,0,0,0,,the Ascendant Crystal becomes the heart of the Origin Soul.
+Dialogue: 0,0:18:24.91,0:18:26.31,Sub,,0,0,0,,The two fuse into one.
+Dialogue: 0,0:18:26.79,0:18:28.27,Sub,,0,0,0,,The Origin Soul becomes the domain,
+Dialogue: 0,0:18:28.51,0:18:30.35,Sub,,0,0,0,,the domain becomes the Origin Soul.
+Dialogue: 0,0:18:31.71,0:18:32.71,Sub,,0,0,0,,If it fails...
+Dialogue: 0,0:18:33.31,0:18:35.07,Sub,,0,0,0,,that's the death trial of Ascendant.
+Dialogue: 0,0:18:35.91,0:18:37.96,Sub,,0,0,0,,The celestial flame will turn the Origin Soul to dust.
+Dialogue: 0,0:18:38.43,0:18:38.95,Sub,,0,0,0,,This is...
+Dialogue: 0,0:18:39.07,0:18:41.79,Sub,,0,0,0,,"dying by the sunset".
+Dialogue: 0,0:18:42.23,0:18:42.91,Sub,,0,0,0,,This is bad !
+Dialogue: 0,0:18:51.35,0:18:51.91,Sub,,0,0,0,,Senior...
+Dialogue: 0,0:18:54.03,0:18:55.76,Sub,,0,0,0,,Let my crystallized obsession
+Dialogue: 0,0:18:56.91,0:18:57.83,Sub,,0,0,0,,help you
+Dialogue: 0,0:18:58.03,0:18:59.59,Sub,,0,0,0,,take this final step.
+Dialogue: 0,0:19:08.95,0:19:09.91,Sub,,0,0,0,,Thank you, Senior.
+Dialogue: 0,0:19:18.52,0:19:24.16,Music,,0,0,0,,{\fad(600,600)}Ask
+Dialogue: 0,0:19:20.96,0:19:24.16,Music,,0,0,0,,{\fad(600,600)}the perilous path filled with counless blades.
+Dialogue: 0,0:19:24.76,0:19:30.96,Music,,0,0,0,,{\fad(600,600)}Can the mundane world be shattered
+Dialogue: 0,0:19:27.56,0:19:30.96,Music,,0,0,0,,{\fad(600,600)}by a child's steadfast heart ?
+Dialogue: 0,0:19:31.16,0:19:37.20,Music,,0,0,0,,{\fad(600,600)}If the laws of this world
+Dialogue: 0,0:19:31.28,0:19:36.04,Sub,,0,0,0,,{\fad(400,800)\pos(1730,500)}10 years later
+Dialogue: 0,0:19:34.29,0:19:37.20,Music,,0,0,0,,{\fad(600,600)}stand in the way,
+Dialogue: 0,0:19:38.20,0:19:43.96,Music,,0,0,0,,{\fad(600,600)}I'll defy the universe to tread the heavens
+Dialogue: 0,0:19:40.32,0:19:43.96,Music,,0,0,0,,{\fad(600,600)}and ask this question to the sky.
+Dialogue: 0,0:19:44.48,0:19:49.72,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:19:46.86,0:19:49.72,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:19:51.16,0:19:56.92,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:19:53.72,0:19:56.92,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:19:57.52,0:20:02.72,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:19:59.88,0:20:02.72,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:20:02.72,0:20:10.28,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:20:05.04,0:20:10.28,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:20:11.24,0:20:14.68,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:20:12.68,0:20:14.68,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:20:14.84,0:20:18.52,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:20:16.12,0:20:18.52,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:20:18.64,0:20:24.20,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:20:20.20,0:20:24.20,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:20:24.52,0:20:28.08,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:20:25.92,0:20:28.08,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:20:28.08,0:20:31.64,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:20:29.12,0:20:31.64,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:20:31.72,0:20:37.04,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:20:33.40,0:20:37.04,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:20:36.67,0:20:38.23,Sub,,0,0,0,,After 700 years of seeking the Dao...
+Dialogue: 0,0:20:38.40,0:20:43.28,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:20:39.48,0:20:42.64,Card,,0,0,0,,{\fad(300,300)\pos(358,491)}Wang Lin's avatar\NEarly stage Ascendant
+Dialogue: 0,0:20:40.55,0:20:42.07,Sub,,0,0,0,,I finally reached Ascendant.
+Dialogue: 0,0:20:39.72,0:20:43.28,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:20:44.16,0:20:51.16,Stamp,,0,0,0,,{\pos(960,262)\fad(000,1000)}A lifetime's journey of defying
+Dialogue: 0,0:20:44.16,0:20:51.16,Stamp,,0,0,0,,{\pos(960,534)\fad(000,1000)}An Ascendant to subdue the heavens
+Dialogue: 0,0:20:58.40,0:21:04.48,Music,,0,0,0,,{\fad(600,1200)}Defying,
+Dialogue: 0,0:20:58.95,0:21:04.48,Music,,0,0,0,,{\fad(600,1200)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:21:04.88,0:21:07.12,Music,,0,0,0,,{\fad(300,300)}Mortals defy their fate to become immortal.\NThis obsession could shatter everything.
+Dialogue: 0,0:21:06.24,0:21:08.04,Stamp,,0,0,0,,{\pos(1077,667)}Qi Condensation
+Dialogue: 0,0:21:07.16,0:21:11.28,Music,,0,0,0,,{\fad(200,300)}The path is shaped by the heart, the heart attains enlightenment, the Dao.\NHaving traversed every road ahead, I've never had fear of frost.
+Dialogue: 0,0:21:09.68,0:21:11.32,Stamp,,0,0,0,,{\pos(801,690)}Foundation Establishment
+Dialogue: 0,0:21:11.40,0:21:14.64,Music,,0,0,0,,{\fad(200,300)}Defying the heaven and the earth.\NCultivate the heart, have feelings, and these feelings will move heaven and earth.
+Dialogue: 0,0:21:12.24,0:21:14.64,Stamp,,0,0,0,,{\fad(800,000)\pos(1054,694)}Core Formation
+Dialogue: 0,0:21:14.72,0:21:17.80,Music,,0,0,0,,{\fad(300,300)}Whether it's karma or fate,\NI will choose my path to Ascendant.
+Dialogue: 0,0:21:15.44,0:21:18.08,Stamp,,0,0,0,,{\fad(800,000)\pos(1116,705)}Nascent Soul
+Dialogue: 0,0:21:17.84,0:21:20.24,Music,,0,0,0,,{\fad(300,300)}Keep these thoughts, and you will stay mortal.\NBreak through countless adversities, and you can become immortal.
+Dialogue: 0,0:21:20.28,0:21:24.40,Music,,0,0,0,,{\fad(300,300)}The path is shaped by the heart, the heart attains enlightenment, the Dao.\NHaving traversed every road ahead, I've never had fear of frost.
+Dialogue: 0,0:21:19.00,0:21:21.52,Stamp,,0,0,0,,{\fad(800,300)\pos(378,690)}Soul Formation
+Dialogue: 0,0:21:21.88,0:21:24.72,Stamp,,0,0,0,,{\fad(800,000)\pos(994,677)}Soul Transformation
+Dialogue: 0,0:21:24.76,0:21:27.68,Stamp,,0,0,0,,{\pos(1133,697)\fad(800,000)}Ascendant
+Dialogue: 0,0:21:24.52,0:21:27.80,Music,,0,0,0,,{\fad(200,300)}Defying the heaven and the earth.\NCultivate the heart, have feelings, and these feelings will move heaven and earth.
+Dialogue: 0,0:21:27.84,0:21:30.92,Music,,0,0,0,,{\fad(300,300)}Whether it's karma or fate,\NI will choose my path to Ascendant.
+Dialogue: 0,0:21:30.92,0:21:36.40,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:21:33.32,0:21:36.40,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:21:37.36,0:21:43.16,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:21:39.80,0:21:43.16,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:21:43.56,0:21:48.92,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:21:46.00,0:21:48.92,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:21:48.92,0:21:56.48,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:21:51.12,0:21:56.48,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:21:53.56,0:21:56.88,Stamp,,0,0,0,,{\fade(255,170,170,0,500,2000,2200)\pos(803,682)}The Dao is indifferent
+Dialogue: 0,0:21:57.28,0:21:59.08,Stamp,,0,0,0,,{\pos(297,570)\fs(60)}Accept your fate\Nand stay mortal\Nor defy it\Nto become immortal
+Dialogue: 0,0:21:59.08,0:22:00.88,Music,,0,0,0,,{\fad(000,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:22:00.88,0:22:04.40,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:22:02.32,0:22:04.40,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:22:04.40,0:22:09.36,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:22:05.92,0:22:09.36,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:22:10.60,0:22:14.08,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:22:12.00,0:22:14.08,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:22:14.08,0:22:17.56,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:22:15.12,0:22:17.56,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:22:17.72,0:22:23.04,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:22:19.40,0:22:23.04,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:22:24.32,0:22:29.00,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:22:25.20,0:22:29.00,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:22:57.07,0:22:59.84,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:22:57.96,0:22:59.84,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:23:00.16,0:23:03.92,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:23:01.44,0:23:03.92,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:23:04.12,0:23:09.72,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:23:05.88,0:23:09.72,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:23:09.76,0:23:13.36,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:23:10.68,0:23:11.92,Stamp,,0,0,0,,{\pos(750,629)\fs(83)\fade(170,170,170,0,500,2000,2200)}Defy the heavens through your actions
+Dialogue: 0,0:23:11.24,0:23:13.36,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:23:13.36,0:23:17.12,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:23:14.44,0:23:17.28,Stamp,,0,0,0,,{\pos(1110,632)\fad(500,000)\fs(70)}Defy the heavens\Nby cultivating
+Dialogue: 0,0:23:14.40,0:23:17.12,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:23:17.28,0:23:22.64,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:23:19.00,0:23:22.64,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:23:23.60,0:23:28.70,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:23:24.44,0:23:28.70,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:23:31.15,0:23:36.04,Note,,0,0,0,,{\fad(1000,1000)}“The law of the heavens isn’t afraid of cultivators hiding, because once they hide, then their heart no longer contains the meaning of defying…”\N“What the law of the heaven is really afraid of is those who choose not to avoid but to face it… For those creatures, the heavens will do everything it can to erase them… You aren’t the first one, and you won’t be the last…”\N“When others face Ascendant, they either follow the law of the heavens or avoid it, so divine retribution doesn’t arrive. Yet you chose to face it, and that caused the divine retribution to descend…”\N\N[...]\N\NAt the moment the Ascendant Crystal is formed, you might feel like you have become nothing and your soul is wandering the heavens and earth. This feeling is extremely rare and it is called Ascendant Enlightenment.\NNormally, the first thing cultivators on a cultivation planet do is use this moment of comprehension to pull their soul strand back from the Cultivation Planet Crystal. Although the chance is only 50%, they must try !\NWang Lin had already recovered his soul strand, so he obviously didn’t need to do this. At this moment, all of the celestial jades in his bag had already been placed around him. The last bit of celestial spiritual energy had just been squeezed out from the jade before they turned to dust.\N\NThere was a fire storm raging inside Wang Lin as his body underwent earth-shattering changes. His origin soul was like a giant cocoon, his domain was the life inside the cocoon, and the celestial spiritual energy was the raging fire outside the cocoon !\N"Seeking the Dao in the morning only to die by the sunset" is something every Ascendant cultivator knows, and it has a lot to do with this flame. If one can’t get past this trial, then this flame will go from ethereal to real and will burn the origin soul and body to dust in an instant !
+Dialogue: 0,0:23:41.99,0:23:44.19,Sub,,0,0,0,,What a sweet and delicious aura...
+Dialogue: 0,0:23:45.71,0:23:47.79,Sub,,0,0,0,,The origin energy of a newborn Ascendant
+Dialogue: 0,0:23:48.91,0:23:51.59,Sub,,0,0,0,,is like a freshly opened bottle of wine.
+

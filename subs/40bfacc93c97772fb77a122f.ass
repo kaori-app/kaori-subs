@@ -1,0 +1,401 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 112_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: City,Lucida Sans,70,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,1.0,2,2,10,10,5,1
+Style: Stamp,Lucida Calligraphy,150,&HA6FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:49.05,0:01:50.89,Sub,,0,0,0,,{\pos(960,513)\fad(300,300)}2 years later
+Dialogue: 0,0:01:53.65,0:01:55.93,Sub,,0,0,0,,Rank 3 demonic energy is equivalent to Foundation Establishment.
+Dialogue: 0,0:01:56.85,0:01:59.05,Sub,,0,0,0,,10 times that is Core Formation.
+Dialogue: 0,0:01:59.77,0:02:01.17,Sub,,0,0,0,,If I extrapolate,
+Dialogue: 0,0:02:01.33,0:02:03.77,Sub,,0,0,0,,Soul Transformation requires rank 30 000.
+Dialogue: 0,0:02:05.21,0:02:08.73,Sub,,0,0,0,,I barely have enough celestial jades to reach Late stage Soul Transformation.
+Dialogue: 0,0:02:09.81,0:02:12.45,Sub,,0,0,0,,Using this demonic energy and converting it to celestial spiritual energy
+Dialogue: 0,0:02:12.49,0:02:15.25,Sub,,0,0,0,,is currently my best method to breakthrough to Ascendant.
+Dialogue: 0,0:02:18.29,0:02:19.61,Sub,,0,0,0,,In these 2 years,
+Dialogue: 0,0:02:19.61,0:02:21.37,Sub,,0,0,0,,the tribe has grown considerably.
+Dialogue: 0,0:02:22.01,0:02:23.53,Sub,,0,0,0,,It's really crowded now.
+Dialogue: 0,0:02:24.61,0:02:27.57,Sub,,0,0,0,,The souls within their Soul Flags need to be nurtured many times
+Dialogue: 0,0:02:27.93,0:02:29.57,Sub,,0,0,0,,to reach their full power.
+Dialogue: 0,0:02:30.73,0:02:33.61,Sub,,0,0,0,,Instead of teaching them how to nurture the souls,
+Dialogue: 0,0:02:34.37,0:02:37.25,Sub,,0,0,0,,I might as well put the Billion-Soul Flag here as a defensive formation.
+Dialogue: 0,0:02:42.81,0:02:44.09,Sub,,0,0,0,,Soul Refining Tribe,
+Dialogue: 0,0:02:44.77,0:02:46.41,Sub,,0,0,0,,release your souls into the black clouds
+Dialogue: 0,0:02:47.09,0:02:48.09,Sub,,0,0,0,,twice a day.
+Dialogue: 0,0:02:48.69,0:02:50.21,Sub,,0,0,0,,It will temper your souls.
+Dialogue: 0,0:02:50.21,0:02:52.53,Sub,,0,0,0,,Thank you, Ancestor,
+Dialogue: 0,0:02:52.89,0:02:55.97,Sub,,0,0,0,,for giving us this divine technique !
+Dialogue: 0,0:03:06.89,0:03:07.69,Sub,,0,0,0,,Brother Thirteen,
+Dialogue: 0,0:03:08.49,0:03:10.81,Sub,,0,0,0,,what does it feel like to cultivate the Soul Refining spell ?
+Dialogue: 0,0:03:15.37,0:03:16.65,Sub,,0,0,0,,Why do you ask him ?
+Dialogue: 0,0:03:16.93,0:03:17.97,Sub,,0,0,0,,He's crippled.
+Dialogue: 0,0:03:18.45,0:03:19.61,Sub,,0,0,0,,He doesn't even talk anymore.
+Dialogue: 0,0:03:21.01,0:03:23.25,Sub,,0,0,0,,Everyone, run ! There's a demon beast !
+Dialogue: 0,0:03:29.73,0:03:30.45,Sub,,0,0,0,,Everyone, run !
+Dialogue: 0,0:03:31.09,0:03:31.73,Sub,,0,0,0,,Run !
+Dialogue: 0,0:03:38.21,0:03:38.81,Sub,,0,0,0,,Run !
+Dialogue: 0,0:03:57.41,0:03:58.50,Sub,,0,0,0,,Brother Thirteen...
+Dialogue: 0,0:03:58.09,0:03:58.77,Second,,0,0,0,,Ancestor,
+Dialogue: 0,0:03:59.45,0:04:01.25,Sub,,0,0,0,,when Thirteen was hunting,
+Dialogue: 0,0:04:01.25,0:04:03.05,Sub,,0,0,0,,he encountered a rare demon beast
+Dialogue: 0,0:04:03.85,0:04:05.13,Sub,,0,0,0,,By the time I arrived,
+Dialogue: 0,0:04:06.13,0:04:07.25,Sub,,0,0,0,,it was already too late.
+Dialogue: 0,0:04:08.81,0:04:09.45,Sub,,0,0,0,,I understand,
+Dialogue: 0,0:04:10.37,0:04:11.33,Sub,,0,0,0,,you may leave.
+Dialogue: 0,0:04:11.53,0:04:12.13,Sub,,0,0,0,,Let's go.
+Dialogue: 0,0:04:20.73,0:04:22.05,Sub,,0,0,0,,His meridians are shattered
+Dialogue: 0,0:04:22.61,0:04:25.81,Sub,,0,0,0,,but how could he have demonic energy of rank 2 ?
+Dialogue: 0,0:04:29.45,0:04:31.97,Sub,,0,0,0,,He forcibly absorbed demonic energy to store it inside his flesh.
+Dialogue: 0,0:04:32.29,0:04:34.25,Sub,,0,0,0,,It must have been excruciatingly painful
+Dialogue: 0,0:04:34.41,0:04:36.41,Sub,,0,0,0,,but he endured it for 2 whole years.
+Dialogue: 0,0:04:36.97,0:04:38.37,Sub,,0,0,0,,His determination is undeniable.
+Dialogue: 0,0:04:39.37,0:04:40.85,Sub,,0,0,0,,But with his meridians shattered,
+Dialogue: 0,0:04:41.61,0:04:43.57,Sub,,0,0,0,,the only thing that can save him now
+Dialogue: 0,0:04:44.45,0:04:45.85,Sub,,0,0,0,,is the Ancient God Tactic.
+Dialogue: 0,0:04:46.65,0:04:47.57,Sub,,0,0,0,,But this technique...
+Dialogue: 0,0:04:48.37,0:04:50.09,Sub,,0,0,0,,isn't something I can give so easily.
+Dialogue: 0,0:05:06.85,0:05:08.53,Sub,,0,0,0,,Thank you Ancestor, for saving my life !
+Dialogue: 0,0:05:08.89,0:05:10.37,Sub,,0,0,0,,You forcibly absorbed demonic energy.
+Dialogue: 0,0:05:10.93,0:05:12.41,Sub,,0,0,0,,Do you know the more you absorb,
+Dialogue: 0,0:05:12.41,0:05:13.89,Sub,,0,0,0,,the closer you are to death ?
+Dialogue: 0,0:05:14.21,0:05:15.33,Sub,,0,0,0,,Thirteen knows.
+Dialogue: 0,0:05:16.01,0:05:17.49,Sub,,0,0,0,,But I just thought that
+Dialogue: 0,0:05:17.49,0:05:18.85,Sub,,0,0,0,,by forcibly absorbing demonic energy,
+Dialogue: 0,0:05:18.85,0:05:21.65,Sub,,0,0,0,,I might still have a sliver of a chance to cultivate.
+Dialogue: 0,0:05:22.89,0:05:24.89,Sub,,0,0,0,,I don't want to be useless to the tribe
+Dialogue: 0,0:05:24.89,0:05:26.01,Sub,,0,0,0,,or to the Ancestor !
+Dialogue: 0,0:05:26.89,0:05:28.81,Sub,,0,0,0,,I can give you a body refining method
+Dialogue: 0,0:05:29.21,0:05:31.97,Sub,,0,0,0,,that will allow you to assimilate demonic energy into your flesh.
+Dialogue: 0,0:05:32.01,0:05:34.01,Sub,,0,0,0,,Although you won't be able to use spells,
+Dialogue: 0,0:05:34.57,0:05:36.53,Sub,,0,0,0,,your body will become stronger and stronger.
+Dialogue: 0,0:05:37.61,0:05:39.37,Sub,,0,0,0,,This body refining method is extremely painful.
+Dialogue: 0,0:05:39.69,0:05:42.01,Sub,,0,0,0,,If you mess up, even I might not be able to save you.
+Dialogue: 0,0:05:42.85,0:05:43.97,Sub,,0,0,0,,Can you withstand it ?
+Dialogue: 0,0:05:44.65,0:05:45.25,Sub,,0,0,0,,Thirteen
+Dialogue: 0,0:05:46.17,0:05:47.81,Sub,,0,0,0,,will definitely not let the Ancestor down !
+Dialogue: 0,0:05:52.41,0:05:53.49,Sub,,0,0,0,,I'm very familiar
+Dialogue: 0,0:05:54.81,0:05:55.97,Sub,,0,0,0,,with that look in his eyes...
+Dialogue: 0,0:06:01.97,0:06:05.05,Sub,,0,0,0,,If he can cultivate the Giant Demon Clan's body cultivation method,
+Dialogue: 0,0:06:05.81,0:06:08.05,Sub,,0,0,0,,I will teach him the first layer of the Ancient God Tactic.
+Dialogue: 0,0:06:08.93,0:06:10.53,Sub,,0,0,0,,It all depends on his fate.
+Dialogue: 0,0:06:14.05,0:06:15.33,Sub,,0,0,0,,We pay respects to the Ancestor.
+Dialogue: 0,0:06:16.09,0:06:19.25,Sub,,0,0,0,,This child is the one I mentioned before, Hu Pao.
+Dialogue: 0,0:06:20.01,0:06:22.13,Sub,,0,0,0,,He was born with rank 2 demonic energy.
+Dialogue: 0,0:06:22.53,0:06:23.97,Sub,,0,0,0,,In just a few short months,
+Dialogue: 0,0:06:24.29,0:06:26.69,Sub,,0,0,0,,he has already refined 13 Soul Flags.
+Dialogue: 0,0:06:27.09,0:06:27.93,Sub,,0,0,0,,Greetings, Ancestor.
+Dialogue: 0,0:06:24.21,0:06:27.33,Card,,0,0,0,,{\fad(300,300)\pos(403,459)}Hu Pao\NSoul Refining Tribe
+Dialogue: 0,0:06:29.41,0:06:31.85,Sub,,0,0,0,,Hu Pao has already cultivated the Soul Refining spell to the fourth stage
+Dialogue: 0,0:06:31.85,0:06:33.05,Sub,,0,0,0,,and I have 5 primary souls.
+Dialogue: 0,0:06:33.77,0:06:34.85,Sub,,0,0,0,,Ancestor, have a look.
+Dialogue: 0,0:06:49.13,0:06:50.85,Sub,,0,0,0,,Don't disrespect the Ancestor !
+Dialogue: 0,0:06:55.41,0:06:56.89,Sub,,0,0,0,,This child is extremely talented.
+Dialogue: 0,0:06:57.65,0:06:59.69,Sub,,0,0,0,,He might be even more talented than Red Butterfly.
+Dialogue: 0,0:07:00.81,0:07:02.97,Sub,,0,0,0,,If we let him grow freely within the tribe,
+Dialogue: 0,0:07:03.85,0:07:05.25,Sub,,0,0,0,,he might cause trouble in the future.
+Dialogue: 0,0:07:06.01,0:07:07.85,Sub,,0,0,0,,You will cultivate by my side.
+Dialogue: 0,0:07:09.53,0:07:11.25,Sub,,0,0,0,,Hu Pao pays respects to Master !
+Dialogue: 0,0:07:20.33,0:07:21.81,Sub,,0,0,0,,The Soul Refining Tribe is here !
+Dialogue: 0,0:07:21.93,0:07:23.01,Sub,,0,0,0,,Now surrender peacefully !
+Dialogue: 0,0:07:25.13,0:07:26.21,Sub,,0,0,0,,Those who lay down their arms
+Dialogue: 0,0:07:26.61,0:07:27.53,Sub,,0,0,0,,will be spared !
+Dialogue: 0,0:07:29.41,0:07:30.89,Sub,,0,0,0,,Soul Refining Tribe,
+Dialogue: 0,0:07:31.21,0:07:32.65,Sub,,0,0,0,,deploy our great formation !
+Dialogue: 0,0:07:33.01,0:07:34.49,Sub,,0,0,0,,The Holy Soul Refining Sect
+Dialogue: 0,0:07:34.81,0:07:36.41,Sub,,0,0,0,,shall live forever !
+Dialogue: 0,0:07:40.61,0:07:41.53,Sub,,0,0,0,,4 years ago,
+Dialogue: 0,0:07:42.41,0:07:45.13,Sub,,0,0,0,,I wasn't in a hurry to join Ancient Demon City's army
+Dialogue: 0,0:07:45.25,0:07:46.93,Sub,,0,0,0,,because I didn't have a foothold.
+Dialogue: 0,0:07:48.05,0:07:49.89,Sub,,0,0,0,,Now that the Soul Refining Tribe's influence is established,
+Dialogue: 0,0:07:51.05,0:07:52.49,Sub,,0,0,0,,it's time to leave.
+Dialogue: 0,0:08:17.69,0:08:18.81,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:08:19.25,0:08:21.21,Sub,,0,0,0,,the Soul Refining Tribe will cease to expand.
+Dialogue: 0,0:08:21.37,0:08:23.61,Sub,,0,0,0,,You shall cultivate with all your might.
+Dialogue: 0,0:08:24.17,0:08:24.89,Sub,,0,0,0,,Ouyang Hua,
+Dialogue: 0,0:08:25.37,0:08:26.85,Sub,,0,0,0,,if the tribe encounters danger in the future,
+Dialogue: 0,0:08:27.25,0:08:28.89,Sub,,0,0,0,,use this jade slip to send me a message.
+Dialogue: 0,0:08:29.05,0:08:31.09,Sub,,0,0,0,,Junior will fulfill his duty !
+Dialogue: 0,0:08:32.01,0:08:34.41,Sub,,0,0,0,,We bid farewell to the Ancestor !
+Dialogue: 0,0:08:42.49,0:08:45.61,Card Hard,,0,0,0,,{\fad(300,300)\pos(1518,451)}Ancient Demon City\NDemon Spirit Land
+Dialogue: 0,0:08:43.93,0:08:44.89,Sub,,0,0,0,,Long time no see.
+Dialogue: 0,0:08:43.45,0:08:46.05,City,,0,0,0,,{\move(1008,369,975,372)\fr-17}Ancient Demon City
+Dialogue: 0,0:08:50.85,0:08:51.81,Sub,,0,0,0,,Let's go, let's go.
+Dialogue: 0,0:08:52.09,0:08:54.05,Sub,,0,0,0,,Where is the commander of this place ?
+Dialogue: 0,0:08:57.61,0:08:58.81,Sub,,0,0,0,,Where did those savages come from ?
+Dialogue: 0,0:08:59.13,0:09:01.45,Sub,,0,0,0,,The Commander is not someone you can meet like that !
+Dialogue: 0,0:09:01.69,0:09:02.41,Sub,,0,0,0,,Scram !
+Dialogue: 0,0:09:03.01,0:09:03.65,Sub,,0,0,0,,How dare you !
+Dialogue: 0,0:09:09.05,0:09:10.61,Sub,,0,0,0,,You dare to attack Ancient Demon City !?
+Dialogue: 0,0:09:10.61,0:09:11.17,Sub,,0,0,0,,Presumptuous !
+Dialogue: 0,0:09:13.73,0:09:14.49,Sub,,0,0,0,,That punch...
+Dialogue: 0,0:09:15.41,0:09:16.25,Sub,,0,0,0,,was wrong.
+Dialogue: 0,0:09:17.61,0:09:18.65,Sub,,0,0,0,,Thirteen was reckless.
+Dialogue: 0,0:09:19.33,0:09:20.37,Sub,,0,0,0,,But in my eyes,
+Dialogue: 0,0:09:20.37,0:09:21.61,Sub,,0,0,0,,anyone who disrespects the Ancestor
+Dialogue: 0,0:09:21.61,0:09:22.21,Sub,,0,0,0,,is an enemy.
+Dialogue: 0,0:09:23.33,0:09:25.61,Sub,,0,0,0,,I mean your punching technique was wrong.
+Dialogue: 0,0:09:26.21,0:09:27.97,Sub,,0,0,0,,You used all your strength but 40% of the power was lost
+Dialogue: 0,0:09:28.49,0:09:30.09,Sub,,0,0,0,,because you weren't able to control your heart.
+Dialogue: 0,0:09:30.73,0:09:32.01,Sub,,0,0,0,,With your current strength,
+Dialogue: 0,0:09:32.89,0:09:34.65,Sub,,0,0,0,,that demon soldier wouldn't have withstood the blow.
+Dialogue: 0,0:09:34.89,0:09:35.77,Sub,,0,0,0,,You're courting death !
+Dialogue: 0,0:09:39.61,0:09:40.45,Sub,,0,0,0,,Watch carefully
+Dialogue: 0,0:09:41.45,0:09:42.61,Sub,,0,0,0,,how I punch.
+Dialogue: 0,0:09:44.65,0:09:46.29,Sub,,0,0,0,,Although body refining is different from spells,
+Dialogue: 0,0:09:47.21,0:09:49.29,Sub,,0,0,0,,being in control is still the crux.
+Dialogue: 0,0:09:56.81,0:09:59.17,Sub,,0,0,0,,On the cultivation path, only the strong reign supreme.
+Dialogue: 0,0:09:59.29,0:09:59.81,Sub,,0,0,0,,Remember,
+Dialogue: 0,0:10:00.29,0:10:01.53,Sub,,0,0,0,,don't be belligerent
+Dialogue: 0,0:10:02.21,0:10:03.61,Sub,,0,0,0,,but never fear battle.
+Dialogue: 0,0:10:10.01,0:10:11.73,Sub,,0,0,0,,We pay respects to Commander Yao !
+Dialogue: 0,0:10:12.25,0:10:13.53,Sub,,0,0,0,,The Blood Ancestor's daughter...
+Dialogue: 0,0:10:14.57,0:10:16.61,Sub,,0,0,0,,This Yao Xixue always acts domineeringly.
+Dialogue: 0,0:10:17.61,0:10:19.17,Sub,,0,0,0,,She doesn't have good intentions.
+Dialogue: 0,0:10:23.77,0:10:24.61,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:10:25.09,0:10:26.33,Sub,,0,0,0,,I presume you've also come
+Dialogue: 0,0:10:26.57,0:10:29.37,Sub,,0,0,0,,to Ancient Demon City in order to gain military merits.
+Dialogue: 0,0:10:30.37,0:10:31.53,Sub,,0,0,0,,The Demon General ordered you
+Dialogue: 0,0:10:31.81,0:10:32.69,Sub,,0,0,0,,to follow me.
+Dialogue: 0,0:10:33.41,0:10:35.09,Sub,,0,0,0,,Given this woman's arrogance,
+Dialogue: 0,0:10:35.37,0:10:37.41,Sub,,0,0,0,,she wouldn't willingly relay messages like that.
+Dialogue: 0,0:10:38.25,0:10:39.81,Sub,,0,0,0,,The Demon General who defeated her
+Dialogue: 0,0:10:40.21,0:10:41.89,Sub,,0,0,0,,must be extraordinarily powerful.
+Dialogue: 0,0:10:43.29,0:10:44.65,Sub,,0,0,0,,Wait for me in the city.
+Dialogue: 0,0:10:45.33,0:10:46.01,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:10:50.73,0:10:53.93,Card Hard,,0,0,0,,{\pos(1549,461)\fad(300,300)}Left Wing Demon General's Manor\NAncient Demon City
+Dialogue: 0,0:11:04.25,0:11:06.09,Sub,,0,0,0,,Over 10 Soul Transformation cultivators
+Dialogue: 0,0:11:06.41,0:11:08.09,Sub,,0,0,0,,and many are at Late stage...
+Dialogue: 0,0:11:10.61,0:11:12.49,Sub,,0,0,0,,I saw in Luo Yun's memories that this Demon General
+Dialogue: 0,0:11:12.49,0:11:14.25,Sub,,0,0,0,,has subdued many Soul Transformation cultivators
+Dialogue: 0,0:11:14.25,0:11:16.25,Sub,,0,0,0,,and has never been defeated on the battlefield.
+Dialogue: 0,0:11:17.33,0:11:19.85,Sub,,0,0,0,,He must be a powerhouse who has reached Ascendant.
+Dialogue: 0,0:11:23.85,0:11:24.77,Sub,,0,0,0,,Your Excellency,
+Dialogue: 0,0:11:25.01,0:11:25.89,Sub,,0,0,0,,I have brought him here.
+Dialogue: 0,0:11:27.77,0:11:31.13,Card Hard,,0,0,0,,{\fad(300,300)\pos(413,544)}Mo Lihai\NLeft Wing Demon General\NRank 200 000 demonic energy\NPeak Late stage Soul Transformation
+Dialogue: 0,0:11:28.21,0:11:30.45,Sub,,0,0,0,,The foreigner that attacked my demon soldiers
+Dialogue: 0,0:11:30.45,0:11:32.25,Sub,,0,0,0,,outside the wall...
+Dialogue: 0,0:11:32.89,0:11:34.01,Sub,,0,0,0,,was it you !?
+Dialogue: 0,0:11:37.09,0:11:37.77,Sub,,0,0,0,,I was wrong.
+Dialogue: 0,0:11:38.53,0:11:40.21,Sub,,0,0,0,,This person's cultivation hasn't reached Ascendant.
+Dialogue: 0,0:11:41.05,0:11:42.85,Sub,,0,0,0,,If he's only Peak Late stage Soul Transformation.
+Dialogue: 0,0:11:43.21,0:11:44.25,Sub,,0,0,0,,Then how did he manage
+Dialogue: 0,0:11:44.53,0:11:47.01,Sub,,0,0,0,,to remain undefeated for thousands of years in the Demon Spirit Land
+Dialogue: 0,0:11:47.29,0:11:49.93,Sub,,0,0,0,,and subdue so many powerful cultivators ?
+Dialogue: 0,0:11:51.41,0:11:52.21,Sub,,0,0,0,,It was me.
+Dialogue: 0,0:11:56.49,0:11:58.45,Sub,,0,0,0,,Then let me see
+Dialogue: 0,0:11:58.69,0:12:00.53,Sub,,0,0,0,,what kind of skills you have !
+Dialogue: 0,0:12:02.01,0:12:03.09,Sub,,0,0,0,,Death Finger !
+Dialogue: 0,0:12:07.05,0:12:08.37,Sub,,0,0,0,,With this finger,
+Dialogue: 0,0:12:08.89,0:12:11.21,Sub,,0,0,0,,you can become an Elder of my manor.
+Dialogue: 0,0:12:12.37,0:12:15.13,Sub,,0,0,0,,Demon Spirit Land has inner and outer positions.
+Dialogue: 0,0:12:15.29,0:12:16.81,Sub,,0,0,0,,Only the outer positions like Commander
+Dialogue: 0,0:12:16.85,0:12:17.77,Sub,,0,0,0,,and Chief Commander
+Dialogue: 0,0:12:17.81,0:12:19.21,Sub,,0,0,0,,can command troops
+Dialogue: 0,0:12:19.81,0:12:20.97,Sub,,0,0,0,,and obtain military merits.
+Dialogue: 0,0:12:21.85,0:12:22.57,Sub,,0,0,0,,I don't want
+Dialogue: 0,0:12:23.13,0:12:24.05,Sub,,0,0,0,,an inner position.
+Dialogue: 0,0:12:25.69,0:12:27.89,Sub,,0,0,0,,You actually know the difference between inner and outer positions ?
+Dialogue: 0,0:12:27.93,0:12:29.65,Sub,,0,0,0,,As long as your strength is sufficient,
+Dialogue: 0,0:12:29.65,0:12:32.49,Sub,,0,0,0,,you foreigners can obtain any outer position.
+Dialogue: 0,0:12:34.13,0:12:36.09,Sub,,0,0,0,,But that finger from before...
+Dialogue: 0,0:12:36.69,0:12:37.73,Sub,,0,0,0,,is not enough !
+Dialogue: 0,0:12:38.13,0:12:39.29,Sub,,0,0,0,,You may continue.
+Dialogue: 0,0:12:51.69,0:12:52.53,Sub,,0,0,0,,It's this move...
+Dialogue: 0,0:12:53.25,0:12:53.81,Sub,,0,0,0,,It's coming.
+Dialogue: 0,0:12:54.41,0:12:56.73,Sub,,0,0,0,,This is my Ten Collapse Battle Intent.
+Dialogue: 0,0:12:56.77,0:12:58.25,Sub,,0,0,0,,If you withstand 8 collapses,
+Dialogue: 0,0:12:58.65,0:12:59.81,Sub,,0,0,0,,you will be a Commander.
+Dialogue: 0,0:13:00.57,0:13:01.85,Sub,,0,0,0,,Withstand them all
+Dialogue: 0,0:13:02.49,0:13:04.05,Sub,,0,0,0,,and you will be a Chief Commander !
+Dialogue: 0,0:13:05.81,0:13:06.65,Sub,,0,0,0,,First collapse,
+Dialogue: 0,0:13:07.69,0:13:08.69,Sub,,0,0,0,,Mountain Crusher !
+Dialogue: 0,0:13:10.45,0:13:12.89,Sub,,0,0,0,,How many collapses do you think he can take ?
+Dialogue: 0,0:13:13.25,0:13:15.65,Sub,,0,0,0,,The Ten Collapse Battle Intent can shake the world.
+Dialogue: 0,0:13:15.65,0:13:17.33,Sub,,0,0,0,,This person's strength is mediocre
+Dialogue: 0,0:13:17.69,0:13:19.81,Sub,,0,0,0,,so I think no more than 2 collapses.
+Dialogue: 0,0:13:24.93,0:13:26.09,Sub,,0,0,0,,Demonic Finger !
+Dialogue: 0,0:13:30.65,0:13:31.81,Sub,,0,0,0,,Such a powerful spell !
+Dialogue: 0,0:13:40.21,0:13:41.25,Sub,,0,0,0,,Second collapse,
+Dialogue: 0,0:13:42.13,0:13:43.29,Sub,,0,0,0,,Cloud Splitter !
+Dialogue: 0,0:13:45.61,0:13:47.49,Sub,,0,0,0,,This second collapse uses the momentum of the first one
+Dialogue: 0,0:13:48.01,0:13:49.81,Sub,,0,0,0,,to be 10 times stronger.
+Dialogue: 0,0:13:50.49,0:13:51.65,Sub,,0,0,0,,If I fought to the death,
+Dialogue: 0,0:13:52.09,0:13:54.21,Sub,,0,0,0,,I'd have to use the Underworld Finger or the God Slaying Chariot.
+Dialogue: 0,0:13:55.25,0:13:56.77,Sub,,0,0,0,,But there are many powerful experts here,
+Dialogue: 0,0:13:57.33,0:13:58.81,Sub,,0,0,0,,I can't play all my cards now.
+Dialogue: 0,0:13:59.81,0:14:00.77,Sub,,0,0,0,,If I can't face it head-on,
+Dialogue: 0,0:14:01.49,0:14:03.01,Sub,,0,0,0,,then I might as well attack
+Dialogue: 0,0:14:03.41,0:14:04.57,Sub,,0,0,0,,and seize the initiative.
+Dialogue: 0,0:14:05.53,0:14:07.09,Sub,,0,0,0,,Celestial Slaughter Art !
+Dialogue: 0,0:14:31.21,0:14:32.13,Sub,,0,0,0,,Very good !
+Dialogue: 0,0:14:32.57,0:14:33.73,Sub,,0,0,0,,Under my Battle Intent,
+Dialogue: 0,0:14:34.09,0:14:36.45,Sub,,0,0,0,,you're one of the few that fights back.
+Dialogue: 0,0:14:37.41,0:14:40.13,Sub,,0,0,0,,Let's see if you can break the remaining 8 collapses !
+Dialogue: 0,0:14:41.49,0:14:42.13,Sub,,0,0,0,,Third collapse,
+Dialogue: 0,0:14:43.30,0:14:45.93,Stamp,,0,0,0,,{\pos(352,397)\fad(500,500)}Tide
+Dialogue: 0,0:14:44.01,0:14:45.93,Stamp,,0,0,0,,{\pos(1433,497)\fad(300,500)}Breaker
+Dialogue: 0,0:14:43.69,0:14:44.45,Sub,,0,0,0,,Tide Breaker !
+Dialogue: 0,0:14:47.69,0:14:49.21,Sub,,0,0,0,,Another tenfold increase in strength...
+Dialogue: 0,0:14:50.41,0:14:53.85,Sub,,0,0,0,,how can he unleash spells that exceed his demonic energy cultivation !?
+Dialogue: 0,0:15:08.73,0:15:09.97,Sub,,0,0,0,,Impressive !
+Dialogue: 0,0:15:12.89,0:15:14.61,Sub,,0,0,0,,But it all ends here.
+Dialogue: 0,0:15:18.61,0:15:19.73,Sub,,0,0,0,,Fourth collapse...
+Dialogue: 0,0:15:21.45,0:15:22.73,Sub,,0,0,0,,Star Shatterer !
+Dialogue: 0,0:15:37.21,0:15:39.53,Sub,,0,0,0,,The Ten Collapse Battle Intent is extremely domineering.
+Dialogue: 0,0:15:39.61,0:15:40.81,Sub,,0,0,0,,With my cultivation,
+Dialogue: 0,0:15:41.25,0:15:43.21,Sub,,0,0,0,,I could only withstand up to the fifth collapse.
+Dialogue: 0,0:15:43.45,0:15:45.41,Sub,,0,0,0,,If it weren't for the artifact my father gave me,
+Dialogue: 0,0:15:45.41,0:15:47.45,Sub,,0,0,0,,I wouldn't have gotten the Commander position.
+Dialogue: 0,0:15:47.81,0:15:49.25,Sub,,0,0,0,,It's normal for Wang Lin
+Dialogue: 0,0:15:49.81,0:15:50.93,Sub,,0,0,0,,to give up here.
+Dialogue: 0,0:15:52.17,0:15:55.45,Sub,,0,0,0,,Resisting the fourth collapse is no easy feat.
+Dialogue: 0,0:15:56.01,0:15:56.93,Sub,,0,0,0,,Back down
+Dialogue: 0,0:15:57.41,0:15:59.49,Sub,,0,0,0,,and you can become an Elder.
+Dialogue: 0,0:16:01.53,0:16:02.61,Sub,,0,0,0,,Faith...
+Dialogue: 0,0:16:03.97,0:16:05.29,Sub,,0,0,0,,Your Ten Collapse Battle Intent
+Dialogue: 0,0:16:05.77,0:16:08.09,Sub,,0,0,0,,is a spell born from faith.
+Dialogue: 0,0:16:08.73,0:16:09.93,Sub,,0,0,0,,Interesting...
+Dialogue: 0,0:16:11.01,0:16:12.13,Sub,,0,0,0,,The Ten Collapse Battle Intent
+Dialogue: 0,0:16:12.77,0:16:14.89,Sub,,0,0,0,,doesn't come from his demonic power cultivation
+Dialogue: 0,0:16:15.13,0:16:17.85,Sub,,0,0,0,,but from his long-held faith in certain victory on the battlefield.
+Dialogue: 0,0:16:19.01,0:16:21.69,Sub,,0,0,0,,This move has defeated countless cultivators over thousands of years.
+Dialogue: 0,0:16:22.41,0:16:24.69,Sub,,0,0,0,,Each victory solidified his faith in victory,
+Dialogue: 0,0:16:25.01,0:16:28.73,Sub,,0,0,0,,ultimately creating this Ten Collapse Battle Intent with each collapse stronger than the last.
+Dialogue: 0,0:16:29.45,0:16:31.85,Sub,,0,0,0,,If he keeps winning with this faith in victory,
+Dialogue: 0,0:16:32.81,0:16:35.49,Sub,,0,0,0,,his Ten Collapse Battle Intent will continue to evolve
+Dialogue: 0,0:16:36.13,0:16:37.37,Sub,,0,0,0,,endlessly.
+Dialogue: 0,0:16:39.05,0:16:40.37,Sub,,0,0,0,,But since it's just faith,
+Dialogue: 0,0:16:40.89,0:16:42.61,Sub,,0,0,0,,then there is one thing I can use.
+Dialogue: 0,0:16:43.49,0:16:44.97,Sub,,0,0,0,,Demonic Finger...
+Dialogue: 0,0:16:57.81,0:16:59.53,Sub,,0,0,0,,Your Dao is fundamentally different from mine,
+Dialogue: 0,0:17:00.41,0:17:02.89,Sub,,0,0,0,,if you want to truly grasp the essence of the Demonic Finger,
+Dialogue: 0,0:17:04.45,0:17:06.21,Sub,,0,0,0,,you must transform into a demon.
+Dialogue: 0,0:17:12.21,0:17:15.89,Sub,,0,0,0,,You're the first to ever have a breakthrough during my Ten Collapse Battle Intent.
+Dialogue: 0,0:17:16.49,0:17:17.81,Sub,,0,0,0,,How interesting !
+Dialogue: 0,0:17:18.73,0:17:20.05,Sub,,0,0,0,,Let me see
+Dialogue: 0,0:17:20.25,0:17:21.81,Sub,,0,0,0,,how much progress you've made.
+Dialogue: 0,0:17:22.41,0:17:23.41,Sub,,0,0,0,,Fifth collapse,
+Dialogue: 0,0:17:24.01,0:17:25.01,Sub,,0,0,0,,Soul Turner !
+Dialogue: 0,0:17:43.01,0:17:44.57,Sub,,0,0,0,,Why is my Battle Intent
+Dialogue: 0,0:17:44.61,0:17:46.09,Sub,,0,0,0,,becoming unstable ?
+Dialogue: 0,0:17:50.01,0:17:50.97,Sub,,0,0,0,,I'm seizing your wisdom
+Dialogue: 0,0:17:51.81,0:17:53.05,Sub,,0,0,0,,to break your Dao.
+Dialogue: 0,0:17:54.57,0:17:56.13,Sub,,0,0,0,,Although your faith is strong,
+Dialogue: 0,0:17:57.09,0:17:58.85,Sub,,0,0,0,,my demonic thoughts can break it.
+Dialogue: 0,0:18:01.17,0:18:02.21,Sub,,0,0,0,,Sixth collapse,
+Dialogue: 0,0:18:03.29,0:18:04.25,Sub,,0,0,0,,Wheel Stopper !
+Dialogue: 0,0:18:22.93,0:18:24.69,Sub,,0,0,0,,The key to breaking your Ten Collapse Battle Intent
+Dialogue: 0,0:18:25.25,0:18:26.45,Sub,,0,0,0,,isn't cultivation
+Dialogue: 0,0:18:27.41,0:18:29.29,Sub,,0,0,0,,but a contest of faith !
+Dialogue: 0,0:18:31.77,0:18:32.53,Sub,,0,0,0,,Not bad !
+Dialogue: 0,0:18:33.09,0:18:35.33,Sub,,0,0,0,,I, Mo Lihai, have roamed battlefields
+Dialogue: 0,0:18:35.69,0:18:37.17,Sub,,0,0,0,,and been victorious for thousands years !
+Dialogue: 0,0:18:38.05,0:18:40.05,Sub,,0,0,0,,With what faith do you expect to defeat me ?
+Dialogue: 0,0:18:40.69,0:18:41.81,Sub,,0,0,0,,Seventh collapse,
+Dialogue: 0,0:18:42.77,0:18:44.01,Sub,,0,0,0,,Calamity Annihilation !
+Dialogue: 0,0:19:18.41,0:19:19.49,Sub,,0,0,0,,One finger...
+Dialogue: 0,0:19:20.29,0:19:21.41,Sub,,0,0,0,,to become a demon !
+Dialogue: 0,0:19:29.05,0:19:29.85,Sub,,0,0,0,,Mo Lihai...
+Dialogue: 0,0:19:30.13,0:19:31.21,Sub,,0,0,0,,was forced back !
+Dialogue: 0,0:19:49.17,0:19:50.09,Sub,,0,0,0,,So thrilling !
+Dialogue: 0,0:19:50.85,0:19:51.65,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:19:52.09,0:19:53.69,Sub,,0,0,0,,I really underestimated you !
+Dialogue: 0,0:19:54.49,0:19:56.85,Sub,,0,0,0,,Prepare for the last 3 collapses !
+Dialogue: 0,0:19:57.45,0:19:58.89,Sub,,0,0,0,,Let's see which one of us
+Dialogue: 0,0:19:58.89,0:20:01.25,Sub,,0,0,0,,has the strongest faith !
+Dialogue: 0,0:20:02.61,0:20:04.21,Sub,,0,0,0,,The demonic thoughts are too strong...
+Dialogue: 0,0:20:04.41,0:20:06.41,Sub,,0,0,0,,They nearly devoured my Dao Heart.
+Dialogue: 0,0:20:07.21,0:20:08.57,Sub,,0,0,0,,If I transform into a demon,
+Dialogue: 0,0:20:09.01,0:20:11.89,Sub,,0,0,0,,then even if I win, the loss would outweigh the gains.
+Dialogue: 0,0:20:13.61,0:20:14.45,Sub,,0,0,0,,Demon General,
+Dialogue: 0,0:20:14.85,0:20:16.01,Sub,,0,0,0,,I forfeit.
+Dialogue: 0,0:20:27.41,0:20:29.49,Sub,,0,0,0,,Such intense demonic thoughts
+Dialogue: 0,0:20:29.93,0:20:32.45,Sub,,0,0,0,,aren't even your true Dao Heart ?
+Dialogue: 0,0:20:32.89,0:20:34.53,Sub,,0,0,0,,You know when to retreat
+Dialogue: 0,0:20:34.61,0:20:36.41,Sub,,0,0,0,,and you understand when to make the right decision.
+Dialogue: 0,0:20:36.53,0:20:37.17,Sub,,0,0,0,,Good !
+Dialogue: 0,0:20:37.65,0:20:39.21,Sub,,0,0,0,,Although you didn't break the 10 collapses,
+Dialogue: 0,0:20:39.65,0:20:43.13,Sub,,0,0,0,,with your strength, you are qualified to become a Commander.
+Dialogue: 0,0:20:44.09,0:20:45.77,Sub,,0,0,0,,I appoint you today as Commander,
+Dialogue: 0,0:20:46.41,0:20:48.57,Sub,,0,0,0,,you will command 10 000 demon soldiers.
+Dialogue: 0,0:20:49.21,0:20:50.49,Sub,,0,0,0,,You can return to the city.
+Dialogue: 0,0:20:51.13,0:20:52.05,Sub,,0,0,0,,In 7 days,
+Dialogue: 0,0:20:52.81,0:20:55.05,Sub,,0,0,0,,someone will take you to your assigned barracks.
+Dialogue: 0,0:20:56.01,0:20:57.13,Sub,,0,0,0,,Thank you, General.
+Dialogue: 0,0:21:03.49,0:21:04.97,Sub,,0,0,0,,This person entered the manor as a nobody
+Dialogue: 0,0:21:05.45,0:21:07.29,Sub,,0,0,0,,with his Middle stage Soul Transformation cultivation,
+Dialogue: 0,0:21:07.97,0:21:11.01,Sub,,0,0,0,,but he was able to become a Commander all by himself...
+Dialogue: 0,0:21:16.43,0:23:21.18,Note,,0,0,0,,{\fad(1000,1000)}As the mosquito beast rushed across the sky, every tribe it passed activated their protection formation. In their eyes, the mosquito was simply too strong. It was already creating sonic booms just by flying across the sky. The thunderous roars it let out made it seem like thunder was descending upon the earth, creating an overall very shocking scene.\N\NBefore, when Wang Lin first entered the Demon Spirit Land, he didn’t know about the existence of the formations and tribes. The formations also had the ability to hide the people within, so he wasn’t able to find anyone. However, now he had a certain understanding of the Demon Spirit Land, so looking down now, he saw countless tribes.\N\NThere were strong and weak, large and small ones, and the population varied greatly between the tribes.\N\N“If my Soul Refining Tribe can unite all of the tribes in the Demon Spirit Land, it will become a force that will even shock the nine countries here!” Wang Lin’s eyes became cold.
+Dialogue: 0,0:21:22.17,0:21:27.81,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:21:24.47,0:21:27.81,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:21:28.45,0:21:33.41,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:21:30.29,0:21:33.41,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:21:33.57,0:21:39.33,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:21:39.45,0:21:45.05,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:21:45.33,0:21:50.65,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:21:47.21,0:21:50.65,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:21:50.93,0:21:56.25,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:21:52.83,0:21:56.25,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:21:56.29,0:22:01.97,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:21:59.17,0:22:01.97,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:22:02.41,0:22:06.61,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:22:04.57,0:22:06.61,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:22:06.69,0:22:09.93,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:22:09.97,0:22:13.01,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:22:13.14,0:22:18.57,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:22:14.83,0:22:18.57,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:22:18.57,0:22:21.69,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:22:21.69,0:22:24.73,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:22:24.73,0:22:30.09,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:22:26.61,0:22:30.09,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:22:30.09,0:22:33.05,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:22:33.05,0:22:35.85,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:22:35.85,0:22:41.33,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:22:37.89,0:22:41.33,Music,,0,0,0,,{\fad(500,700)}I'll still fight.
+Dialogue: 0,0:22:41.53,0:22:44.69,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:22:44.69,0:22:47.73,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:22:47.73,0:22:53.41,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:22:50.05,0:22:53.41,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

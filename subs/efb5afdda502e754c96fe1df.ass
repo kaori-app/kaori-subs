@@ -1,0 +1,245 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 117_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,30,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: City,Lucida Sans,115,&H006BC7DE,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:56.49,0:01:58.49,Sub,,0,0,0,,The Death energy here is really thick
+Dialogue: 0,0:01:58.73,0:02:00.17,Sub,,0,0,0,,and the killing intent
+Dialogue: 0,0:02:00.25,0:02:02.20,Sub,,0,0,0,,is at least 10 times fiercer than outside.
+Dialogue: 0,0:02:24.33,0:02:25.40,Sub,,0,0,0,,A newcomer !
+Dialogue: 0,0:02:26.21,0:02:27.85,Sub,,0,0,0,,He looks so clean and innocent.
+Dialogue: 0,0:02:28.13,0:02:31.16,Sub,,0,0,0,,He's got the kind of skin I love peeling the most !
+Dialogue: 0,0:02:33.41,0:02:35.12,Sub,,0,0,0,,Is this the scent of a newcomer ?
+Dialogue: 0,0:02:35.61,0:02:37.16,Sub,,0,0,0,,Perfect, time to kill another one
+Dialogue: 0,0:02:37.65,0:02:39.12,Sub,,0,0,0,,and drink his blood !
+Dialogue: 0,0:02:40.77,0:02:44.88,Sub,,0,0,0,,These are all felons awaiting their execution.
+Dialogue: 0,0:02:46.65,0:02:49.72,Sub,,0,0,0,,Fellow cultivator Wang, you can do as you please.
+Dialogue: 0,0:02:57.21,0:02:58.88,Sub,,0,0,0,,I wonder how many Life Seals
+Dialogue: 0,0:02:59.25,0:03:01.40,Sub,,0,0,0,,I can make with these prisoners.
+Dialogue: 0,0:03:08.33,0:03:10.81,Sub,,0,0,0,,{\fad(600,000)\pos(145,432)}5 days later
+Dialogue: 0,0:03:11.09,0:03:13.52,Sub,,0,0,0,,I felt an intense killing intent earlier.
+Dialogue: 0,0:03:14.73,0:03:15.45,Sub,,0,0,0,,Could it be...
+Dialogue: 0,0:03:16.69,0:03:18.17,Sub,,0,0,0,,that there is another secret
+Dialogue: 0,0:03:18.49,0:03:19.72,Sub,,0,0,0,,beneath this Hong Prison ?
+Dialogue: 0,0:03:21.09,0:03:22.12,Sub,,0,0,0,,The Celestial Slaughter Art
+Dialogue: 0,0:03:22.97,0:03:24.73,Sub,,0,0,0,,uses strands of killing intent
+Dialogue: 0,0:03:24.77,0:03:26.12,Sub,,0,0,0,,to refine Life Seals.
+Dialogue: 0,0:03:27.41,0:03:29.16,Sub,,0,0,0,,I have killed all of them
+Dialogue: 0,0:03:29.65,0:03:31.77,Sub,,0,0,0,,but only gained some useless Death energy.
+Dialogue: 0,0:03:32.45,0:03:33.76,Sub,,0,0,0,,What am I missing ?
+Dialogue: 0,0:03:35.01,0:03:37.48,Sub,,0,0,0,,Because you don't have enough urge to kill.
+Dialogue: 0,0:03:38.57,0:03:41.36,Sub,,0,0,0,,If you don't immerse yourself in slaughter
+Dialogue: 0,0:03:42.13,0:03:44.28,Sub,,0,0,0,,to refine a Killing Heart,
+Dialogue: 0,0:03:45.01,0:03:47.64,Sub,,0,0,0,,you will not be able to generate enough killing intent.
+Dialogue: 0,0:03:48.89,0:03:52.44,Sub,,0,0,0,,No matter how hard you try, it's useless.
+Dialogue: 0,0:03:53.53,0:03:55.08,Sub,,0,0,0,,Refine the heart through killing,
+Dialogue: 0,0:03:55.85,0:03:57.48,Sub,,0,0,0,,transform the heart into a demon.
+Dialogue: 0,0:03:58.29,0:04:01.40,Sub,,0,0,0,,That is my Demon Slaughter Dao.
+Dialogue: 0,0:04:02.29,0:04:05.40,Sub,,0,0,0,,If you wish to learn the true Demon Slaughter Dao,
+Dialogue: 0,0:04:06.09,0:04:08.48,Sub,,0,0,0,,I can grant you an opportunity.
+Dialogue: 0,0:04:08.97,0:04:10.56,Sub,,0,0,0,,But whether you can use it
+Dialogue: 0,0:04:11.41,0:04:13.92,Sub,,0,0,0,,will depend on your own fate.
+Dialogue: 0,0:04:14.89,0:04:15.97,Sub,,0,0,0,,What's the condition ?
+Dialogue: 0,0:04:17.85,0:04:19.60,Sub,,0,0,0,,As a warden,
+Dialogue: 0,0:04:20.09,0:04:22.36,Sub,,0,0,0,,I cannot leave the Hong Prison.
+Dialogue: 0,0:04:23.09,0:04:24.64,Sub,,0,0,0,,If you succeed,
+Dialogue: 0,0:04:25.81,0:04:28.08,Sub,,0,0,0,,I want you to use your slaughter spell
+Dialogue: 0,0:04:28.81,0:04:31.20,Sub,,0,0,0,,to kill the Demon General Shi Xiao !
+Dialogue: 0,0:04:33.01,0:04:33.68,Sub,,0,0,0,,Deal.
+Dialogue: 0,0:04:40.17,0:04:42.00,Sub,,0,0,0,,Follow me.
+Dialogue: 0,0:04:54.29,0:04:55.76,Sub,,0,0,0,,Such a powerful killing intent !
+Dialogue: 0,0:04:56.61,0:04:58.56,Sub,,0,0,0,,It's enough to stimulate my own killing intent.
+Dialogue: 0,0:05:01.09,0:05:03.00,Sub,,0,0,0,,It seems he wasn't lying.
+Dialogue: 0,0:05:06.33,0:05:09.21,Sub,,0,0,0,,This is where the Demon Emperor's sword is nourished.
+Dialogue: 0,0:05:08.17,0:05:10.73,Card,,0,0,0,,{\fad(300,300)\pos(1607,495)}Slaughter Blood Pool\NHong Prison
+Dialogue: 0,0:05:09.37,0:05:11.72,Sub,,0,0,0,,This place was created by the Emperor himself.
+Dialogue: 0,0:05:12.25,0:05:13.52,Sub,,0,0,0,,The killing intent here is so fierce
+Dialogue: 0,0:05:14.09,0:05:15.56,Sub,,0,0,0,,that it can invade your mind.
+Dialogue: 0,0:05:16.21,0:05:18.16,Sub,,0,0,0,,If your heart isn't strong,
+Dialogue: 0,0:05:18.69,0:05:21.04,Sub,,0,0,0,,I'm afraid you will end up like them
+Dialogue: 0,0:05:21.57,0:05:24.68,Sub,,0,0,0,,and turn into a walking corpse.
+Dialogue: 0,0:05:26.05,0:05:27.88,Sub,,0,0,0,,This is a one-way ticket,
+Dialogue: 0,0:05:28.69,0:05:30.61,Sub,,0,0,0,,have you thought it through ?
+Dialogue: 0,0:05:45.09,0:05:47.37,Sub,,0,0,0,,Nourish the Demon Emperor's sword ?
+Dialogue: 0,0:06:29.89,0:06:31.68,Sub,,0,0,0,,What a great place for slaughter !
+Dialogue: 0,0:06:34.89,0:06:36.84,Sub,,0,0,0,,This slaughter energy condensed from killing intent
+Dialogue: 0,0:06:37.89,0:06:40.36,Sub,,0,0,0,,should be perfect for cultivating the Celestial Slaughter Art.
+Dialogue: 0,0:06:41.13,0:06:43.01,Sub,,0,0,0,,Why am I unable to use it ?
+Dialogue: 0,0:06:43.77,0:06:44.72,Sub,,0,0,0,,Or is it...
+Dialogue: 0,0:06:45.41,0:06:47.17,Sub,,0,0,0,,that there isn't enough slaughter energy ?
+Dialogue: 0,0:07:23.81,0:07:24.40,Sub,,0,0,0,,Wrong...
+Dialogue: 0,0:07:24.05,0:07:27.97,Sub,,0,0,0,,{\fad(600,300)\pos(149,432)}3 days later
+Dialogue: 0,0:07:25.97,0:07:26.84,Sub,,0,0,0,,I'm still wrong !
+Dialogue: 0,0:07:27.69,0:07:29.88,Sub,,0,0,0,,What's the method to transform this slaughter energy
+Dialogue: 0,0:07:30.93,0:07:32.37,Sub,,0,0,0,,into strands of killing intent ?
+Dialogue: 0,0:07:40.65,0:07:41.61,Sub,,0,0,0,,Who's there !?
+Dialogue: 0,0:08:04.61,0:08:06.29,Sub,,0,0,0,,How could he be trapped here
+Dialogue: 0,0:08:06.69,0:08:07.88,Sub,,0,0,0,,with such a cultivation ?
+Dialogue: 0,0:08:14.97,0:08:16.37,Sub,,0,0,0,,Such fierce sword energy !
+Dialogue: 0,0:08:23.89,0:08:25.72,Sub,,0,0,0,,Is this silver dragon the Emperor's sword ?
+Dialogue: 0,0:08:37.81,0:08:38.88,Sub,,0,0,0,,Release me...
+Dialogue: 0,0:08:39.49,0:08:40.76,Sub,,0,0,0,,Let me out !
+Dialogue: 0,0:08:41.21,0:08:42.24,Sub,,0,0,0,,I see...
+Dialogue: 0,0:08:42.77,0:08:43.76,Sub,,0,0,0,,To leave this place
+Dialogue: 0,0:08:44.69,0:08:46.37,Sub,,0,0,0,,you must pass the Emperor's sword.
+Dialogue: 0,0:08:46.85,0:08:49.52,Sub,,0,0,0,,No wonder he said it was a one way ticket...
+Dialogue: 0,0:08:50.73,0:08:52.33,Sub,,0,0,0,,The Emperor's sword is strong,
+Dialogue: 0,0:08:52.49,0:08:54.12,Sub,,0,0,0,,I have no way of fighting it head-on.
+Dialogue: 0,0:09:00.93,0:09:03.41,Sub,,0,0,0,,If the slaughter energy is used to nourish the sword
+Dialogue: 0,0:09:03.57,0:09:06.49,Sub,,0,0,0,,and that same slaughter energy is born from prisoners killing each other,
+Dialogue: 0,0:09:07.09,0:09:09.17,Sub,,0,0,0,,then it stops if they all die.
+Dialogue: 0,0:09:09.29,0:09:11.97,Sub,,0,0,0,,Why would the Emperor's sword destroy its own food source ?
+Dialogue: 0,0:09:12.73,0:09:13.48,Sub,,0,0,0,,Could it be...
+Dialogue: 0,0:09:21.49,0:09:23.73,Sub,,0,0,0,,In this blood pool, no one is able to die.
+Dialogue: 0,0:09:24.17,0:09:25.60,Sub,,0,0,0,,The prisoners fight endlessly
+Dialogue: 0,0:09:26.57,0:09:29.92,Sub,,0,0,0,,to provide an endless supply of slaughter energy for the sword.
+Dialogue: 0,0:09:30.97,0:09:33.45,Sub,,0,0,0,,Who knows how many years these people have been trapped here.
+Dialogue: 0,0:09:33.89,0:09:35.05,Sub,,0,0,0,,If I want to get out,
+Dialogue: 0,0:09:35.53,0:09:37.08,Sub,,0,0,0,,I must master the Celestial Slaughter Art.
+Dialogue: 0,0:09:38.29,0:09:39.76,Sub,,0,0,0,,That's my only way out.
+Dialogue: 0,0:10:02.69,0:10:03.76,Sub,,0,0,0,,Now die !
+Dialogue: 0,0:10:56.09,0:10:57.48,Sub,,0,0,0,,You can't get out !
+Dialogue: 0,0:11:03.69,0:11:05.08,Sub,,0,0,0,,What am I missing ?
+Dialogue: 0,0:11:21.29,0:11:22.80,Sub,,0,0,0,,Transform Death into Life
+Dialogue: 0,0:11:24.13,0:11:25.72,Sub,,0,0,0,,and back into Death.
+Dialogue: 0,0:11:26.81,0:11:29.60,Sub,,0,0,0,,This perpetual cycle nourishes the Emperor's sword.
+Dialogue: 0,0:11:30.05,0:11:31.48,Sub,,0,0,0,,The Celestial Slaughter Art
+Dialogue: 0,0:11:31.81,0:11:35.28,Sub,,0,0,0,,is an imitation of a celestial spell.
+Dialogue: 0,0:11:35.69,0:11:37.28,Sub,,0,0,0,,It matches with your
+Dialogue: 0,0:11:37.89,0:11:39.16,Sub,,0,0,0,,Life and Death Domain.
+Dialogue: 0,0:11:42.37,0:11:43.16,Sub,,0,0,0,,That's why...
+Dialogue: 0,0:11:43.97,0:11:45.04,Sub,,0,0,0,,That's why...
+Dialogue: 0,0:11:46.01,0:11:47.56,Sub,,0,0,0,,Use killing intent to take lives
+Dialogue: 0,0:11:49.09,0:11:51.17,Sub,,0,0,0,,and refine that life into a Life Seal !
+Dialogue: 0,0:11:52.13,0:11:53.40,Sub,,0,0,0,,Create Life with Death
+Dialogue: 0,0:11:55.01,0:11:56.56,Sub,,0,0,0,,and Death with Life !
+Dialogue: 0,0:11:57.45,0:11:58.88,Sub,,0,0,0,,Celestial Slaughter Art !
+Dialogue: 0,0:12:04.53,0:12:06.64,Sub,,0,0,0,,I'm finally free...
+Dialogue: 0,0:12:25.49,0:12:25.96,Sub,,0,0,0,,You...
+Dialogue: 0,0:12:26.37,0:12:28.80,Sub,,0,0,0,,You actually used the blood pool to your advantage !?
+Dialogue: 0,0:12:31.09,0:12:32.88,Sub,,0,0,0,,So the key to the Celestial Slaughter Art
+Dialogue: 0,0:12:33.49,0:12:35.40,Sub,,0,0,0,,was the Life and Death Reincarnation Cycle.
+Dialogue: 0,0:12:35.97,0:12:36.84,Sub,,0,0,0,,It's useless...
+Dialogue: 0,0:12:38.21,0:12:39.64,Sub,,0,0,0,,The Emperor's sword is coming...
+Dialogue: 0,0:12:40.65,0:12:42.08,Sub,,0,0,0,,You won't get out.
+Dialogue: 0,0:12:53.77,0:12:55.20,Sub,,0,0,0,,Strands of slaughter energy...
+Dialogue: 0,0:12:57.29,0:12:58.05,Sub,,0,0,0,,Go !
+Dialogue: 0,0:13:11.61,0:13:13.00,Sub,,0,0,0,,It's over...
+Dialogue: 0,0:13:14.25,0:13:15.76,Sub,,0,0,0,,Even Demon Generals
+Dialogue: 0,0:13:17.09,0:13:18.48,Sub,,0,0,0,,are unable to block
+Dialogue: 0,0:13:19.25,0:13:20.80,Sub,,0,0,0,,the Emperor's sword.
+Dialogue: 0,0:13:20.81,0:13:22.12,Sub,,0,0,0,,From Life to Death...
+Dialogue: 0,0:13:22.89,0:13:24.44,Sub,,0,0,0,,Life Seals !
+Dialogue: 0,0:13:46.37,0:13:48.32,Sub,,0,0,0,,He actually withstood the Emperor's sword !?
+Dialogue: 0,0:13:58.09,0:13:58.92,Sub,,0,0,0,,Save me !
+Dialogue: 0,0:13:59.77,0:14:00.56,Sub,,0,0,0,,Farewell.
+Dialogue: 0,0:14:09.61,0:14:12.41,Card,,0,0,0,,{\pos(1608,488)\fad(300,300)}Sword Hall\NSky Demon City
+Dialogue: 0,0:14:14.09,0:14:16.01,Card,,0,0,0,,{\fad(300,000)\pos(1655,471)}Demon Emperor's sword
+Dialogue: 0,0:14:22.97,0:14:24.93,Sub,,0,0,0,,What kind of grievance has she suffered
+Dialogue: 0,0:14:25.57,0:14:26.92,Sub,,0,0,0,,to cause such anger ?
+Dialogue: 0,0:14:34.29,0:14:34.80,Sub,,0,0,0,,What is this ?
+Dialogue: 0,0:14:35.01,0:14:36.57,Sub,,0,0,0,,The Emperor's sword is angry.
+Dialogue: 0,0:14:36.69,0:14:38.04,Sub,,0,0,0,,A disaster is coming
+Dialogue: 0,0:14:38.41,0:14:39.68,Sub,,0,0,0,,and blood will flow.
+Dialogue: 0,0:14:41.05,0:14:42.00,Sub,,0,0,0,,How powerful
+Dialogue: 0,0:14:42.81,0:14:44.28,Sub,,0,0,0,,do you two think
+Dialogue: 0,0:14:43.81,0:14:45.93,Card,,0,0,0,,{\pos(995,557)\fad(300,000)}Hai Zhu\NDa Lou Sword Sect disciple\NLate stage Soul Transformation
+Dialogue: 0,0:14:43.81,0:14:45.93,Card,,0,0,0,,{\pos(1622,557)\fad(300,000)}Wei Yang\NDa Lou Sword Sect disciple\NLate stage Soul Transformation
+Dialogue: 0,0:14:44.93,0:14:46.12,Sub,,0,0,0,,this sword is ?
+Dialogue: 0,0:14:47.05,0:14:48.61,Sub,,0,0,0,,Not inferior to Master's swords.
+Dialogue: 0,0:14:49.85,0:14:51.81,Card,,0,0,0,,{\fad(300,000)\pos(1557,523)}Mo Fei\NDemon General\NRank 250 000 Demonic Energy\N(Peak Late stage Soul Transformation)
+Dialogue: 0,0:14:54.17,0:14:55.48,Sub,,0,0,0,,That's the direction of...
+Dialogue: 0,0:14:56.33,0:14:57.49,Sub,,0,0,0,,the Hong Prison !?
+Dialogue: 0,0:14:58.09,0:14:59.09,Sub,,0,0,0,,The Emperor's sword
+Dialogue: 0,0:14:59.73,0:15:01.68,Sub,,0,0,0,,couldn't possibly be heading for Wang Lin, right ?
+Dialogue: 0,0:15:03.09,0:15:04.36,Sub,,0,0,0,,With Wang Lin's cultivation,
+Dialogue: 0,0:15:04.61,0:15:06.64,Sub,,0,0,0,,how could he offend the Emperor's sword ?
+Dialogue: 0,0:15:07.89,0:15:09.29,Sub,,0,0,0,,I must be overthinking...
+Dialogue: 0,0:15:16.57,0:15:19.12,Sub,,0,0,0,,Don't leave now if you want to stay alive.
+Dialogue: 0,0:15:20.49,0:15:21.48,Sub,,0,0,0,,Stay close to me.
+Dialogue: 0,0:15:22.53,0:15:24.60,Sub,,0,0,0,,We've stirred up a huge mess...
+Dialogue: 0,0:15:24.93,0:15:27.68,Sub,,0,0,0,,How did this guy manage to attract the Emperor's sword ?
+Dialogue: 0,0:15:28.09,0:15:29.32,Sub,,0,0,0,,If he gets caught,
+Dialogue: 0,0:15:29.89,0:15:31.48,Sub,,0,0,0,,I'll be implicated too...
+Dialogue: 0,0:15:44.13,0:15:45.05,Sub,,0,0,0,,Hurry, go !
+Dialogue: 0,0:15:45.37,0:15:47.29,Sub,,0,0,0,,And don't forget our deal.
+Dialogue: 0,0:16:03.73,0:16:05.33,Sub,,0,0,0,,Is there a place for secluded cultivation ?
+Dialogue: 0,0:16:08.01,0:16:08.84,Sub,,0,0,0,,Follow me.
+Dialogue: 0,0:16:12.97,0:16:13.73,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:16:16.17,0:16:17.64,Sub,,0,0,0,,So it really was him...
+Dialogue: 0,0:16:36.37,0:16:39.05,Sub,,0,0,0,,{\fad(800,800)\pos(143,432)}5 days later
+Dialogue: 0,0:16:42.81,0:16:45.60,Sub,,0,0,0,,My 3792 Life Seals
+Dialogue: 0,0:16:47.49,0:16:48.40,Sub,,0,0,0,,are complete.
+Dialogue: 0,0:16:59.77,0:17:05.41,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:17:02.07,0:17:05.41,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:17:06.05,0:17:11.01,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:17:07.89,0:17:11.01,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:17:11.17,0:17:16.93,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:17:17.05,0:17:22.65,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:17:22.93,0:17:28.25,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:17:24.81,0:17:28.25,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:17:28.53,0:17:33.85,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:17:30.43,0:17:33.85,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:17:33.89,0:17:39.57,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:17:36.77,0:17:39.57,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:17:40.01,0:17:44.21,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:17:42.17,0:17:44.21,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:17:44.29,0:17:47.53,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:17:47.57,0:17:50.61,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:17:50.74,0:17:56.17,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:17:52.43,0:17:56.17,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:17:56.17,0:17:59.29,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:17:59.29,0:18:02.33,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:18:02.33,0:18:07.69,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:18:04.21,0:18:07.69,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:18:07.69,0:18:10.65,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:18:10.65,0:18:13.45,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:18:13.45,0:18:18.93,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:18:15.49,0:18:18.93,Music,,0,0,0,,{\fad(1500,700)}I'll still fight.
+Dialogue: 0,0:18:19.13,0:18:22.29,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:18:22.29,0:18:25.33,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:18:25.33,0:18:31.01,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:18:27.65,0:18:31.01,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

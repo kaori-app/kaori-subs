@@ -1,0 +1,409 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 82_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Ending77,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Water,Roboto,100,&H00FCE5D6,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:52.33,0:01:54.16,Sub,,0,0,0,,After being pushed this far,
+Dialogue: 0,0:01:55.09,0:01:57.02,Sub,,0,0,0,,I have been enlightened.
+Dialogue: 0,0:01:57.23,0:01:58.96,Sub,,0,0,0,,Thank you for helping me realize
+Dialogue: 0,0:02:01.06,0:02:02.59,Sub,,0,0,0,,that even a heartless person
+Dialogue: 0,0:02:02.96,0:02:05.60,Sub,,0,0,0,,cannot escape the Life and Death reincarnation cycle !
+Dialogue: 0,0:02:08.60,0:02:10.19,Sub,,0,0,0,,The reincarnation cycle
+Dialogue: 0,0:02:11.46,0:02:13.63,Sub,,0,0,0,,is the Dao of Life and Death.
+Dialogue: 0,0:02:23.60,0:02:25.30,Sub,,0,0,0,,How is this possible !?
+Dialogue: 0,0:03:11.29,0:03:12.79,Sub,,0,0,0,,The Dao of reincarnation
+Dialogue: 0,0:03:13.80,0:03:15.16,Sub,,0,0,0,,should be ruthless.
+Dialogue: 0,0:03:16.03,0:03:16.96,Sub,,0,0,0,,Unfortunately
+Dialogue: 0,0:03:17.76,0:03:18.66,Sub,,0,0,0,,ruthlessness
+Dialogue: 0,0:03:19.73,0:03:20.73,Sub,,0,0,0,,and heartlessness
+Dialogue: 0,0:03:21.60,0:03:23.79,Sub,,0,0,0,,are separated by only a thin line.
+Dialogue: 0,0:03:23.83,0:03:26.03,Sub,,0,0,0,,But that's what made the difference.
+Dialogue: 0,0:03:28.43,0:03:30.63,Sub,,0,0,0,,Domain battles
+Dialogue: 0,0:03:31.23,0:03:32.59,Sub,,0,0,0,,between cultivators
+Dialogue: 0,0:03:33.06,0:03:36.32,Sub,,0,0,0,,are just them proving their own Dao to each other.
+Dialogue: 0,0:03:36.76,0:03:37.79,Sub,,0,0,0,,And this battle
+Dialogue: 0,0:03:38.40,0:03:40.16,Sub,,0,0,0,,was won by Ceng Niu.
+Dialogue: 0,0:03:41.26,0:03:42.19,Sub,,0,0,0,,Ancestor is right
+Dialogue: 0,0:03:42.83,0:03:44.63,Sub,,0,0,0,,but Red Butterfly is also impressive
+Dialogue: 0,0:03:44.80,0:03:46.87,Sub,,0,0,0,,as she achieved enlightenment from this loss.
+Dialogue: 0,0:03:48.23,0:03:50.73,Sub,,0,0,0,,If I could have reached Soul Transformation
+Dialogue: 0,0:03:51.60,0:03:53.73,Sub,,0,0,0,,even the reincarnation cycle
+Dialogue: 0,0:03:53.89,0:03:56.13,Sub,,0,0,0,,would be suppressed by ruthlessness.
+Dialogue: 0,0:03:56.56,0:03:58.16,Sub,,0,0,0,,However
+Dialogue: 0,0:03:58.86,0:04:00.43,Sub,,0,0,0,,I haven't lost yet !
+Dialogue: 0,0:04:01.69,0:04:03.23,Sub,,0,0,0,,Four Spirits Killing Formation !
+Dialogue: 0,0:04:11.00,0:04:11.99,Sub,,0,0,0,,Today
+Dialogue: 0,0:04:13.23,0:04:16.39,Sub,,0,0,0,,is the day I complete the Heaven Defying Bead.
+Dialogue: 0,0:04:19.90,0:04:20.86,Sub,,0,0,0,,Metal spirit,
+Dialogue: 0,0:04:20.96,0:04:21.57,Sub,,0,0,0,,explode !
+Dialogue: 0,0:04:24.56,0:04:25.33,Sub,,0,0,0,,Ceng Niu,
+Dialogue: 0,0:04:26.20,0:04:28.36,Sub,,0,0,0,,even if I need to sacrifice my 4 spirits,
+Dialogue: 0,0:04:29.06,0:04:30.56,Sub,,0,0,0,,I will kill you !
+Dialogue: 0,0:04:31.43,0:04:32.82,Sub,,0,0,0,,My 3 spirits,
+Dialogue: 0,0:04:32.96,0:04:33.73,Sub,,0,0,0,,explode together !
+Dialogue: 0,0:04:36.03,0:04:37.59,Sub,,0,0,0,,Since my soul was injured
+Dialogue: 0,0:04:38.29,0:04:40.73,Sub,,0,0,0,,my cultivation has fallen to Early stage Soul Formation.
+Dialogue: 0,0:04:40.89,0:04:41.99,Sub,,0,0,0,,Red Butterfly's attack
+Dialogue: 0,0:04:42.43,0:04:44.33,Sub,,0,0,0,,will greatly injure me even if I survive.
+Dialogue: 0,0:04:45.56,0:04:47.50,Sub,,0,0,0,,Is mutual destruction
+Dialogue: 0,0:04:47.56,0:04:49.83,Sub,,0,0,0,,the outcome Zhuque Zi is looking for ?
+Dialogue: 0,0:04:52.96,0:04:54.33,Sub,,0,0,0,,I can only gamble once
+Dialogue: 0,0:04:54.93,0:04:56.73,Sub,,0,0,0,,to see if he will intervene.
+Dialogue: 0,0:04:56.73,0:04:57.76,Sub,,0,0,0,,If you kill me,
+Dialogue: 0,0:04:58.39,0:04:59.65,Sub,,0,0,0,,then we both die !
+Dialogue: 0,0:04:59.65,0:05:00.86,Sub,,0,0,0,,Let's see that !
+Dialogue: 0,0:05:07.13,0:05:08.09,Sub,,0,0,0,,Enough...
+Dialogue: 0,0:05:12.33,0:05:15.01,Sub,,0,0,0,,The outcome of this duel is clear.
+Dialogue: 0,0:05:17.89,0:05:18.69,Sub,,0,0,0,,Ceng Niu,
+Dialogue: 0,0:05:19.49,0:05:20.41,Sub,,0,0,0,,you won.
+Dialogue: 0,0:05:21.37,0:05:22.49,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:05:23.09,0:05:25.45,Sub,,0,0,0,,you are a disciple of Suzaku,
+Dialogue: 0,0:05:26.05,0:05:28.49,Sub,,0,0,0,,under the Immortal's Path Sect.
+Dialogue: 0,0:05:29.77,0:05:31.81,Sub,,0,0,0,,I will grant you one wish.
+Dialogue: 0,0:05:32.65,0:05:34.09,Sub,,0,0,0,,What do you desire ?
+Dialogue: 0,0:05:34.45,0:05:35.53,Sub,,0,0,0,,Feel free to ask.
+Dialogue: 0,0:05:36.61,0:05:37.45,Sub,,0,0,0,,I want this.
+Dialogue: 0,0:05:38.93,0:05:39.57,Sub,,0,0,0,,You !
+Dialogue: 0,0:05:42.77,0:05:44.45,Sub,,0,0,0,,Then I’ll give you half of it.
+Dialogue: 0,0:05:45.57,0:05:48.33,Sub,,0,0,0,,Where there is mercy, there is forgiveness.
+Dialogue: 0,0:05:53.72,0:05:54.65,Sub,,0,0,0,,Thank you Suzaku.
+Dialogue: 0,0:05:55.62,0:05:56.37,Sub,,0,0,0,,This duel
+Dialogue: 0,0:05:56.82,0:05:58.73,Sub,,0,0,0,,has drained you both greatly.
+Dialogue: 0,0:05:59.32,0:06:00.02,Sub,,0,0,0,,Now
+Dialogue: 0,0:06:00.59,0:06:02.02,Sub,,0,0,0,,you both need to rest.
+Dialogue: 0,0:06:02.69,0:06:03.29,Sub,,0,0,0,,You can go.
+Dialogue: 0,0:06:35.75,0:06:37.98,Sub,,0,0,0,,What exactly does Zhuque Zi want ?
+Dialogue: 0,0:06:39.22,0:06:42.29,Card,,0,0,0,,{\pos(1660,497)\fad(300,300)}Forbidden area\NCountry of Suzaku
+Dialogue: 0,0:06:40.35,0:06:44.55,Sub,,0,0,0,,The competition to become the 15th generation Suzaku is imminent.
+Dialogue: 0,0:06:45.75,0:06:46.95,Sub,,0,0,0,,Tell me,
+Dialogue: 0,0:06:47.55,0:06:49.44,Sub,,0,0,0,,how are the preparations going ?
+Dialogue: 0,0:06:49.62,0:06:50.15,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:06:50.82,0:06:53.29,Sub,,0,0,0,,disciple is diligently following your teachings.
+Dialogue: 0,0:06:56.75,0:06:57.78,Sub,,0,0,0,,I heard that
+Dialogue: 0,0:06:58.62,0:07:00.58,Sub,,0,0,0,,your furnace escaped.
+Dialogue: 0,0:07:01.33,0:07:02.35,Sub,,0,0,0,,Is this true ?
+Dialogue: 0,0:07:03.02,0:07:03.85,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:07:04.13,0:07:06.41,Sub,,0,0,0,,Zi Xin must have been freed by someone.
+Dialogue: 0,0:07:07.19,0:07:09.05,Sub,,0,0,0,,They broke my restrictions
+Dialogue: 0,0:07:09.65,0:07:11.54,Sub,,0,0,0,,so their cultivation must surpass mine.
+Dialogue: 0,0:07:11.75,0:07:13.15,Sub,,0,0,0,,This matter isn’t simple,
+Dialogue: 0,0:07:13.85,0:07:15.32,Sub,,0,0,0,,I will find the culprit.
+Dialogue: 0,0:07:15.92,0:07:16.72,Sub,,0,0,0,,Don't bother,
+Dialogue: 0,0:07:17.72,0:07:19.98,Sub,,0,0,0,,you won't have to look for her.
+Dialogue: 0,0:07:20.75,0:07:22.32,Sub,,0,0,0,,Your master has found
+Dialogue: 0,0:07:22.75,0:07:25.78,Sub,,0,0,0,,a better furnace candidate for you.
+Dialogue: 0,0:07:27.79,0:07:29.81,Sub,,0,0,0,,The type of furnace I need is rare...
+Dialogue: 0,0:07:30.33,0:07:32.16,Sub,,0,0,0,,Who is Ancestor referring to ?
+Dialogue: 0,0:07:33.35,0:07:35.82,Sub,,0,0,0,,In the duel between Red Butterfly and Ceng Niu
+Dialogue: 0,0:07:36.62,0:07:37.91,Sub,,0,0,0,,both their domains
+Dialogue: 0,0:07:37.99,0:07:39.25,Sub,,0,0,0,,have evolved.
+Dialogue: 0,0:07:40.35,0:07:41.49,Sub,,0,0,0,,But their souls
+Dialogue: 0,0:07:41.55,0:07:43.09,Sub,,0,0,0,,have been severely injured.
+Dialogue: 0,0:07:43.55,0:07:47.35,Sub,,0,0,0,,If you can devour Red Butterfly’s spiritual energy and domain,
+Dialogue: 0,0:07:48.73,0:07:49.69,Sub,,0,0,0,,you will
+Dialogue: 0,0:07:50.37,0:07:51.53,Sub,,0,0,0,,completely absorb
+Dialogue: 0,0:07:52.13,0:07:54.13,Sub,,0,0,0,,her Ruthless Domain.
+Dialogue: 0,0:07:54.79,0:07:56.33,Sub,,0,0,0,,As a result,
+Dialogue: 0,0:07:56.79,0:07:58.82,Sub,,0,0,0,,your chance of reaching Ascendant
+Dialogue: 0,0:07:59.79,0:08:01.78,Sub,,0,0,0,,will increase.
+Dialogue: 0,0:08:02.29,0:08:04.45,Sub,,0,0,0,,Did the Ancestor take her in
+Dialogue: 0,0:08:04.59,0:08:05.55,Sub,,0,0,0,,just for me ?
+Dialogue: 0,0:08:07.15,0:08:07.99,Sub,,0,0,0,,Thank you Ancestor !
+Dialogue: 0,0:08:10.72,0:08:11.49,Sub,,0,0,0,,You
+Dialogue: 0,0:08:12.49,0:08:14.85,Sub,,0,0,0,,must not disappoint me now.
+Dialogue: 0,0:08:15.13,0:08:15.76,Sub,,0,0,0,,Yes !
+Dialogue: 0,0:08:17.59,0:08:19.49,Sub,,0,0,0,,It is a bit regrettable
+Dialogue: 0,0:08:20.75,0:08:23.01,Sub,,0,0,0,,that we must do this to Red Butterfly...
+Dialogue: 0,0:08:23.62,0:08:25.17,Sub,,0,0,0,,Your master is getting old.
+Dialogue: 0,0:08:25.82,0:08:27.09,Sub,,0,0,0,,I can't bear
+Dialogue: 0,0:08:27.93,0:08:30.17,Sub,,0,0,0,,to do certain things anymore.
+Dialogue: 0,0:08:30.99,0:08:31.78,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:08:32.02,0:08:33.28,Sub,,0,0,0,,don't worry.
+Dialogue: 0,0:08:33.35,0:08:34.93,Sub,,0,0,0,,That way the title of Suzaku
+Dialogue: 0,0:08:34.99,0:08:36.89,Sub,,0,0,0,,won't be passed to an outsider.
+Dialogue: 0,0:08:37.79,0:08:38.99,Sub,,0,0,0,,It will be me or Junior Sister.
+Dialogue: 0,0:08:39.01,0:08:39.82,Sub,,0,0,0,,No one else.
+Dialogue: 0,0:08:40.45,0:08:41.29,Sub,,0,0,0,,Enough,
+Dialogue: 0,0:08:41.61,0:08:42.53,Sub,,0,0,0,,you can leave.
+Dialogue: 0,0:08:43.21,0:08:43.83,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:08:50.46,0:08:53.56,Card,,0,0,0,,{\pos(1670,500)\fad(300,300)}Red Butterfly's cave\NCountry of Suzaku
+Dialogue: 0,0:09:00.57,0:09:01.45,Sub,,0,0,0,,Ceng Niu...
+Dialogue: 0,0:09:02.53,0:09:03.69,Sub,,0,0,0,,Next time,
+Dialogue: 0,0:09:04.73,0:09:06.09,Sub,,0,0,0,,I will kill you !
+Dialogue: 0,0:09:06.83,0:09:09.19,Sub,,0,0,0,,I’ll grant your wish for you.
+Dialogue: 0,0:09:09.46,0:09:10.57,Sub,,0,0,0,,Who is it !?
+Dialogue: 0,0:09:26.06,0:09:27.40,Sub,,0,0,0,,I'm Qian Feng,
+Dialogue: 0,0:09:27.80,0:09:29.13,Sub,,0,0,0,,we met earlier today...
+Dialogue: 0,0:09:30.86,0:09:32.37,Sub,,0,0,0,,What are you doing ?
+Dialogue: 0,0:09:33.43,0:09:34.96,Sub,,0,0,0,,I want your domain
+Dialogue: 0,0:09:35.46,0:09:37.46,Sub,,0,0,0,,and your four elemental spirits !
+Dialogue: 0,0:09:44.23,0:09:44.96,Sub,,0,0,0,,How ?
+Dialogue: 0,0:09:45.50,0:09:46.49,Sub,,0,0,0,,This…
+Dialogue: 0,0:09:49.26,0:09:50.39,Sub,,0,0,0,,Qing He,
+Dialogue: 0,0:09:51.26,0:09:53.86,Sub,,0,0,0,,if you cannot help her overcome her fate,
+Dialogue: 0,0:09:54.76,0:09:56.71,Sub,,0,0,0,,Red Butterfly will be dead
+Dialogue: 0,0:09:56.83,0:09:58.57,Sub,,0,0,0,,by the end of the war.
+Dialogue: 0,0:10:00.26,0:10:01.23,Sub,,0,0,0,,What she predicted
+Dialogue: 0,0:10:02.60,0:10:04.26,Sub,,0,0,0,,was this death...
+Dialogue: 0,0:10:38.00,0:10:39.87,Sub,,0,0,0,,Did Senior Brother succeed ?
+Dialogue: 0,0:10:44.23,0:10:45.26,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:10:45.96,0:10:47.70,Sub,,0,0,0,,she is my cultivation furnace.
+Dialogue: 0,0:10:48.20,0:10:49.39,Sub,,0,0,0,,I named her Heartless.
+Dialogue: 0,0:10:50.77,0:10:53.27,Sub,,0,0,0,,Congratulations on your breakthrough, Senior Brother.
+Dialogue: 0,0:10:55.00,0:10:56.13,Sub,,0,0,0,,When will I
+Dialogue: 0,0:10:56.63,0:10:58.03,Sub,,0,0,0,,be like you, Senior Brother ?
+Dialogue: 0,0:11:03.60,0:11:04.26,Sub,,0,0,0,,Don't worry,
+Dialogue: 0,0:11:06.63,0:11:07.49,Sub,,0,0,0,,take your time.
+Dialogue: 0,0:11:10.23,0:11:13.19,Sub,,0,0,0,,Heartless is the third person whose domain I’ve devoured.
+Dialogue: 0,0:11:14.06,0:11:14.74,Sub,,0,0,0,,Junior Sister,
+Dialogue: 0,0:11:15.56,0:11:16.73,Sub,,0,0,0,,one day
+Dialogue: 0,0:11:17.46,0:11:19.03,Sub,,0,0,0,,you will become my furnace too.
+Dialogue: 0,0:11:20.00,0:11:20.63,Sub,,0,0,0,,I...
+Dialogue: 0,0:11:21.60,0:11:23.53,Sub,,0,0,0,,will become the next Suzaku !
+Dialogue: 0,0:11:33.50,0:11:34.73,Sub,,0,0,0,,It’s a pity that...
+Dialogue: 0,0:11:35.06,0:11:36.56,Sub,,0,0,0,,there can only be
+Dialogue: 0,0:11:36.76,0:11:38.37,Sub,,0,0,0,,one Suzaku.
+Dialogue: 0,0:11:39.66,0:11:40.39,Sub,,0,0,0,,Liu Mei...
+Dialogue: 0,0:11:40.60,0:11:41.61,Sub,,0,0,0,,Disciple is listening.
+Dialogue: 0,0:11:42.10,0:11:45.41,Sub,,0,0,0,,You cultivate the Thousand Illusions Ruthless Domain.
+Dialogue: 0,0:11:45.43,0:11:48.13,Sub,,0,0,0,,Now that only your last illusion is missing
+Dialogue: 0,0:11:49.03,0:11:51.36,Sub,,0,0,0,,you need to find a profound domain
+Dialogue: 0,0:11:51.97,0:11:53.26,Sub,,0,0,0,,and devour it.
+Dialogue: 0,0:11:53.83,0:11:56.14,Sub,,0,0,0,,By transforming it into your final illusion
+Dialogue: 0,0:11:57.26,0:11:58.79,Sub,,0,0,0,,the Thousand Illusions Ruthless Domain
+Dialogue: 0,0:11:59.30,0:12:00.83,Sub,,0,0,0,,will reach completion.
+Dialogue: 0,0:12:01.63,0:12:03.86,Sub,,0,0,0,,The original person I prepared for you
+Dialogue: 0,0:12:04.50,0:12:07.14,Sub,,0,0,0,,was Zhou Yi from the Five Elements Sect.
+Dialogue: 0,0:12:07.56,0:12:10.99,Sub,,0,0,0,,His Craze Domain was extremely rare.
+Dialogue: 0,0:12:11.97,0:12:12.94,Sub,,0,0,0,,Unfortunately,
+Dialogue: 0,0:12:13.60,0:12:16.06,Sub,,0,0,0,,this person completely disappeared
+Dialogue: 0,0:12:16.84,0:12:18.20,Sub,,0,0,0,,within the Celestial Realm.
+Dialogue: 0,0:12:20.66,0:12:21.93,Sub,,0,0,0,,Ancestor, don't worry.
+Dialogue: 0,0:12:22.70,0:12:25.03,Sub,,0,0,0,,Disciple will create more avatars
+Dialogue: 0,0:12:25.20,0:12:26.60,Sub,,0,0,0,,and descend the mountain
+Dialogue: 0,0:12:26.76,0:12:28.30,Sub,,0,0,0,,to comprehend the Dao.
+Dialogue: 0,0:12:30.50,0:12:32.59,Sub,,0,0,0,,You once had an avatar
+Dialogue: 0,0:12:33.03,0:12:36.13,Sub,,0,0,0,,in the country of Zhao, under the Xuan Dao Sect.
+Dialogue: 0,0:12:36.83,0:12:38.73,Sub,,0,0,0,,During a sect competition
+Dialogue: 0,0:12:39.30,0:12:41.90,Sub,,0,0,0,,you met a disciple from the Heng Yue Sect
+Dialogue: 0,0:12:42.46,0:12:44.06,Sub,,0,0,0,,named Wang Lin.
+Dialogue: 0,0:12:44.43,0:12:45.96,Sub,,0,0,0,,Do you remember him ?
+Dialogue: 0,0:12:46.60,0:12:48.03,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:12:52.16,0:12:52.93,Sub,,0,0,0,,Him ?!
+Dialogue: 0,0:12:53.40,0:12:54.46,Sub,,0,0,0,,That's right,
+Dialogue: 0,0:12:54.96,0:12:56.03,Sub,,0,0,0,,Ceng Niu
+Dialogue: 0,0:12:56.56,0:12:58.09,Sub,,0,0,0,,is Wang Lin.
+Dialogue: 0,0:12:58.87,0:12:59.78,Sub,,0,0,0,,He
+Dialogue: 0,0:12:59.97,0:13:02.66,Sub,,0,0,0,,is the person I found for you.
+Dialogue: 0,0:13:03.57,0:13:05.90,Sub,,0,0,0,,Red Butterfly’s Dao heart was shattered,
+Dialogue: 0,0:13:06.03,0:13:07.63,Sub,,0,0,0,,leaving no room for improvement.
+Dialogue: 0,0:13:08.30,0:13:09.83,Sub,,0,0,0,,But Wang Lin is different.
+Dialogue: 0,0:13:10.26,0:13:12.23,Sub,,0,0,0,,You must watch him closely
+Dialogue: 0,0:13:12.66,0:13:14.79,Sub,,0,0,0,,and when his domain is ripe,
+Dialogue: 0,0:13:15.53,0:13:17.03,Sub,,0,0,0,,you must refine him
+Dialogue: 0,0:13:17.40,0:13:18.79,Sub,,0,0,0,,into your cultivation furnace.
+Dialogue: 0,0:13:19.57,0:13:21.06,Sub,,0,0,0,,When that happens,
+Dialogue: 0,0:13:22.00,0:13:23.73,Sub,,0,0,0,,his Life and Death Domain
+Dialogue: 0,0:13:24.17,0:13:25.97,Sub,,0,0,0,,will be yours.
+Dialogue: 0,0:13:27.60,0:13:28.83,Sub,,0,0,0,,At that time,
+Dialogue: 0,0:13:29.13,0:13:30.61,Sub,,0,0,0,,compared to Feng’er
+Dialogue: 0,0:13:30.66,0:13:32.03,Sub,,0,0,0,,you will be even more likely
+Dialogue: 0,0:13:32.46,0:13:34.63,Sub,,0,0,0,,to inherit the title of Suzaku.
+Dialogue: 0,0:13:35.63,0:13:36.56,Sub,,0,0,0,,Disciple obeys.
+Dialogue: 0,0:13:48.37,0:13:49.49,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:13:50.90,0:13:52.09,Sub,,0,0,0,,He was the only one
+Dialogue: 0,0:13:52.10,0:13:55.29,Sub,,0,0,0,,who resisted my avatar’s charm constitution.
+Dialogue: 0,0:13:56.03,0:13:57.59,Sub,,0,0,0,,In just 500 years,
+Dialogue: 0,0:13:57.80,0:13:59.59,Sub,,0,0,0,,he’s caught the eye of the Ancestor.
+Dialogue: 0,0:14:00.43,0:14:02.06,Sub,,0,0,0,,This man isn't simple.
+Dialogue: 0,0:14:03.46,0:14:05.19,Sub,,0,0,0,,Perhaps I should take this chance
+Dialogue: 0,0:14:05.60,0:14:07.46,Sub,,0,0,0,,to leave a mark in his heart
+Dialogue: 0,0:14:08.00,0:14:10.06,Sub,,0,0,0,,for future use.
+Dialogue: 0,0:14:13.06,0:14:14.49,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:14:13.77,0:14:16.01,Card Hard,,0,0,0,,{\pos(1663,494)}Main hall\NCountry of Suzaku
+Dialogue: 0,0:14:14.89,0:14:17.09,Sub,,0,0,0,,you will enter seclusion with me.
+Dialogue: 0,0:14:17.73,0:14:18.53,Sub,,0,0,0,,Recently,
+Dialogue: 0,0:14:19.06,0:14:22.16,Sub,,0,0,0,,more and more tattoo puppets have infiltrated the surface.
+Dialogue: 0,0:14:22.85,0:14:24.41,Sub,,0,0,0,,The Forsaken Immortal Clan
+Dialogue: 0,0:14:24.45,0:14:26.29,Sub,,0,0,0,,must be plotting something.
+Dialogue: 0,0:14:27.43,0:14:29.22,Sub,,0,0,0,,We must conserve our strength
+Dialogue: 0,0:14:29.89,0:14:31.49,Sub,,0,0,0,,to prepare for the worst.
+Dialogue: 0,0:14:32.16,0:14:32.86,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:14:34.39,0:14:35.32,Sub,,0,0,0,,Do you
+Dialogue: 0,0:14:36.03,0:14:38.16,Sub,,0,0,0,,remember Yunque Zi ?
+Dialogue: 0,0:14:40.09,0:14:41.31,Sub,,0,0,0,,Wasn't he the one
+Dialogue: 0,0:14:41.43,0:14:44.45,Sub,,0,0,0,,who competed with you for the title of 14th Suzaku ?
+Dialogue: 0,0:14:46.36,0:14:47.36,Sub,,0,0,0,,Correct,
+Dialogue: 0,0:14:48.01,0:14:50.44,Sub,,0,0,0,,after failing to seize the position,
+Dialogue: 0,0:14:50.53,0:14:52.79,Sub,,0,0,0,,he began wandering planet Suzaku.
+Dialogue: 0,0:14:53.43,0:14:56.69,Sub,,0,0,0,,I thought he had given up on fighting
+Dialogue: 0,0:14:56.99,0:14:58.16,Sub,,0,0,0,,but unexpectedly
+Dialogue: 0,0:14:58.63,0:15:01.29,Sub,,0,0,0,,he secretly trained his own disciples.
+Dialogue: 0,0:15:02.16,0:15:03.05,Sub,,0,0,0,,His goal
+Dialogue: 0,0:15:03.69,0:15:05.16,Sub,,0,0,0,,is pretty clear.
+Dialogue: 0,0:15:06.33,0:15:07.82,Sub,,0,0,0,,But the title of Suzaku
+Dialogue: 0,0:15:08.39,0:15:11.42,Sub,,0,0,0,,must never fall to Yunque Zi's faction.
+Dialogue: 0,0:15:12.53,0:15:13.85,Sub,,0,0,0,,Is that clear ?
+Dialogue: 0,0:15:14.59,0:15:15.66,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:15:16.69,0:15:17.82,Sub,,0,0,0,,Junior Brother,
+Dialogue: 0,0:15:18.33,0:15:21.72,Sub,,0,0,0,,since you released Qian Feng's furnace, Zi Xin,
+Dialogue: 0,0:15:22.09,0:15:23.82,Sub,,0,0,0,,and took her under your wing...
+Dialogue: 0,0:15:24.39,0:15:26.96,Sub,,0,0,0,,That means you are declaring war...
+Dialogue: 0,0:15:27.93,0:15:30.52,Sub,,0,0,0,,I won't let you get away with this.
+Dialogue: 0,0:15:31.19,0:15:33.11,Sub,,0,0,0,,I won't spare a single one
+Dialogue: 0,0:15:33.23,0:15:35.69,Sub,,0,0,0,,of your 4 disciples.
+Dialogue: 0,0:15:39.96,0:15:40.85,Sub,,0,0,0,,Senior Brother,
+Dialogue: 0,0:15:41.25,0:15:43.64,Sub,,0,0,0,,we've fought throughout our entire lives.
+Dialogue: 0,0:15:43.69,0:15:44.82,Sub,,0,0,0,,Since that's the case,
+Dialogue: 0,0:15:45.16,0:15:46.82,Sub,,0,0,0,,then let's see
+Dialogue: 0,0:15:47.49,0:15:50.49,Sub,,0,0,0,,if it's your disciples
+Dialogue: 0,0:15:50.79,0:15:52.89,Sub,,0,0,0,,or my chosen candidates
+Dialogue: 0,0:15:53.13,0:15:54.42,Sub,,0,0,0,,that will prevail.
+Dialogue: 0,0:16:24.29,0:16:25.92,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:16:28.13,0:16:30.48,Sub,,0,0,0,,Although Zhuque Zi promised my safety,
+Dialogue: 0,0:16:30.56,0:16:32.13,Sub,,0,0,0,,Red Butterfly is still alive
+Dialogue: 0,0:16:32.36,0:16:34.96,Sub,,0,0,0,,and the Immortal's Path Sect is acting suspiciously.
+Dialogue: 0,0:16:35.09,0:16:36.26,Sub,,0,0,0,,They cannot be trusted.
+Dialogue: 0,0:16:37.51,0:16:38.49,Sub,,0,0,0,,My injuries are severe
+Dialogue: 0,0:16:39.09,0:16:39.96,Sub,,0,0,0,,so the priority now
+Dialogue: 0,0:16:40.36,0:16:41.76,Sub,,0,0,0,,is to return to Zhao
+Dialogue: 0,0:16:42.16,0:16:44.11,Sub,,0,0,0,,to find a secluded place to recover
+Dialogue: 0,0:16:44.33,0:16:46.56,Sub,,0,0,0,,and breakthrough to Late stage Soul Formation.
+Dialogue: 0,0:16:53.49,0:16:54.70,Sub,,0,0,0,,Transfer shift !
+Dialogue: 0,0:16:55.25,0:16:55.92,Sub,,0,0,0,,Ceng Niu,
+Dialogue: 0,0:16:56.65,0:16:58.29,Sub,,0,0,0,,even if I must self-destruct my Origin Soul,
+Dialogue: 0,0:16:58.49,0:16:59.89,Sub,,0,0,0,,I will send you to your death !
+Dialogue: 0,0:17:11.05,0:17:12.93,Sub,,0,0,0,,What kind of formation is this !?
+Dialogue: 0,0:17:21.13,0:17:22.32,Sub,,0,0,0,,Junior Sister Red Butterfly,
+Dialogue: 0,0:17:23.33,0:17:25.22,Sub,,0,0,0,,I promised to help you.
+Dialogue: 0,0:17:25.76,0:17:26.86,Sub,,0,0,0,,I kept
+Dialogue: 0,0:17:27.43,0:17:28.56,Sub,,0,0,0,,my word...
+Dialogue: 0,0:17:29.76,0:17:32.90,Card,,0,0,0,,{\pos(1668,501)\fad(300,300)}Far North\Nof the Suzaku continent
+Dialogue: 0,0:17:36.29,0:17:37.82,Sub,,0,0,0,,Junior Ceng Niu,
+Dialogue: 0,0:17:38.93,0:17:40.69,Sub,,0,0,0,,you’ve finally arrived.
+Dialogue: 0,0:17:41.16,0:17:42.86,Sub,,0,0,0,,A Soul Transformation old monster ?
+Dialogue: 0,0:17:43.16,0:17:43.96,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:17:45.66,0:17:48.36,Sub,,0,0,0,,Li Yuanfeng, Suzerain of Xue Yue.
+Dialogue: 0,0:17:49.33,0:17:50.96,Sub,,0,0,0,,I'm here on behalf of Red Butterfly
+Dialogue: 0,0:17:51.79,0:17:53.56,Sub,,0,0,0,,to take your life.
+Dialogue: 0,0:17:55.56,0:17:57.21,Sub,,0,0,0,,I heard that Xue Yue
+Dialogue: 0,0:17:57.65,0:18:00.24,Sub,,0,0,0,,was forcefully raised to a rank 5 cultivation country.
+Dialogue: 0,0:18:00.33,0:18:01.99,Sub,,0,0,0,,7 Soul Formation Elders
+Dialogue: 0,0:18:02.19,0:18:04.42,Sub,,0,0,0,,went to Suzaku with Red Butterfly.
+Dialogue: 0,0:18:05.79,0:18:07.76,Sub,,0,0,0,,By using an unorthodox technique,
+Dialogue: 0,0:18:08.79,0:18:10.26,Sub,,0,0,0,,only one survived
+Dialogue: 0,0:18:11.09,0:18:12.96,Sub,,0,0,0,,and reached Soul Transformation.
+Dialogue: 0,0:18:13.38,0:18:15.16,Sub,,0,0,0,,I assume that’s you.
+Dialogue: 0,0:18:16.49,0:18:18.58,Sub,,0,0,0,,Thanks to the opportunity given by Red Butterfly,
+Dialogue: 0,0:18:18.65,0:18:20.12,Sub,,0,0,0,,I had a breakthrough.
+Dialogue: 0,0:18:21.25,0:18:22.76,Sub,,0,0,0,,But I cannot forget my roots...
+Dialogue: 0,0:18:23.76,0:18:25.39,Sub,,0,0,0,,You severed Red Butterfly’s arm.
+Dialogue: 0,0:18:26.53,0:18:27.52,Sub,,0,0,0,,And Red Butterfly
+Dialogue: 0,0:18:27.76,0:18:29.99,Sub,,0,0,0,,is the hope of Xue Yue.
+Dialogue: 0,0:18:30.96,0:18:32.72,Sub,,0,0,0,,For both personal and public reasons
+Dialogue: 0,0:18:33.16,0:18:36.22,Sub,,0,0,0,,I will not let you live another day.
+Dialogue: 0,0:18:36.76,0:18:38.96,Sub,,0,0,0,,If I face a Soul Transformation now,
+Dialogue: 0,0:18:39.49,0:18:40.99,Sub,,0,0,0,,I stand no chance.
+Dialogue: 0,0:18:48.13,0:18:49.97,Sub,,0,0,0,,Even with my soul injured,
+Dialogue: 0,0:18:50.19,0:18:51.99,Sub,,0,0,0,,I should still be able to open spatial rifts.
+Dialogue: 0,0:18:53.19,0:18:54.86,Sub,,0,0,0,,I have set a formation here.
+Dialogue: 0,0:18:55.69,0:18:57.06,Sub,,0,0,0,,Spatial rifts
+Dialogue: 0,0:18:57.85,0:18:59.36,Sub,,0,0,0,,cannot be opened.
+Dialogue: 0,0:19:00.06,0:19:01.56,Sub,,0,0,0,,Your Star Compass
+Dialogue: 0,0:19:02.29,0:19:03.19,Sub,,0,0,0,,is useless.
+Dialogue: 0,0:19:06.17,0:19:07.48,Sub,,0,0,0,,Oh... right,
+Dialogue: 0,0:19:07.85,0:19:08.99,Sub,,0,0,0,,I forgot to tell you.
+Dialogue: 0,0:19:09.73,0:19:11.59,Sub,,0,0,0,,The formation also prevents teleportation.
+Dialogue: 0,0:19:12.29,0:19:12.86,Sub,,0,0,0,,This formation
+Dialogue: 0,0:19:13.56,0:19:14.32,Sub,,0,0,0,,is called
+Dialogue: 0,0:19:14.59,0:19:16.49,Sub,,0,0,0,,the Heaven-Sealing Formation !
+Dialogue: 0,0:19:18.85,0:19:19.79,Sub,,0,0,0,,Ceng Niu,
+Dialogue: 0,0:19:20.39,0:19:21.32,Sub,,0,0,0,,this time
+Dialogue: 0,0:19:21.99,0:19:23.62,Sub,,0,0,0,,you have no escape.
+Dialogue: 0,0:19:27.33,0:19:29.69,Sub,,0,0,0,,Still refusing to give up ?
+Dialogue: 0,0:19:35.76,0:19:36.73,Sub,,0,0,0,,Sun Tai,
+Dialogue: 0,0:19:36.93,0:19:37.76,Sub,,0,0,0,,come quickly !
+Dialogue: 0,0:19:46.43,0:19:48.00,Sub,,0,0,0,,Another Soul Transformation ?
+Dialogue: 0,0:19:48.63,0:19:49.85,Sub,,0,0,0,,Junior Ceng Niu,
+Dialogue: 0,0:19:50.56,0:19:51.86,Sub,,0,0,0,,as I told you,
+Dialogue: 0,0:19:52.39,0:19:53.16,Sub,,0,0,0,,today
+Dialogue: 0,0:19:53.86,0:19:56.02,Sub,,0,0,0,,is the day you die.
+Dialogue: 0,0:20:20.13,0:20:23.43,Music,,0,0,0,,{\fad(300,300}To let go of the consequences of my actions
+Dialogue: 0,0:20:23.43,0:20:25.15,Music,,0,0,0,,{\fad(300,300}is to ignore the law of cause and effect
+Dialogue: 0,0:20:25.19,0:20:27.09,Music,,0,0,0,,{\fad(300,300}like scattered ink.
+Dialogue: 0,0:20:27.97,0:20:34.57,Ending77,,0,0,0,,{\fad(300,300}As destiny falls
+Dialogue: 0,0:20:30.81,0:20:34.57,Ending77,,0,0,0,,{\fad(300,300}in exchange for this moment of tainted dreams.
+Dialogue: 0,0:20:34.57,0:20:42.17,Ending77,,0,0,0,,{\fad(300,300}It makes the mountains lose their colors,
+Dialogue: 0,0:20:37.81,0:20:42.17,Ending77,,0,0,0,,{\fad(300,300}wither and melt into rivers.
+Dialogue: 0,0:20:42.61,0:20:49.73,Ending77,,0,0,0,,{\fad(300,300}Who can deceive
+Dialogue: 0,0:20:45.37,0:20:49.73,Ending77,,0,0,0,,{\fad(300,300}the law of the heavens ?
+Dialogue: 0,0:20:50.05,0:20:53.05,Ending77,,0,0,0,,{\fad(300,300}Countless generations
+Dialogue: 0,0:20:51.33,0:20:53.05,Ending77,,0,0,0,,{\fad(300,300}have tried before me.
+Dialogue: 0,0:20:53.34,0:20:56.77,Ending77,,0,0,0,,{\fad(300,300}But how could I not catch my dreams
+Dialogue: 0,0:20:55.17,0:20:56.77,Ending77,,0,0,0,,{\fad(300,300}within my warm fingers ?
+Dialogue: 0,0:20:57.33,0:21:00.85,Music,,0,0,0,,{\fad(300,300}You're at my side when I'm alone
+Dialogue: 0,0:21:00.85,0:21:04.17,Music,,0,0,0,,{\fad(300,300}giving me the strength to fight the will of the heavens.
+Dialogue: 0,0:21:04.93,0:21:08.13,Music,,0,0,0,,{\fad(300,300}Fortunately, my mind was open and honest.
+Dialogue: 0,0:21:08.49,0:21:12.33,Ending77,,0,0,0,,{\fad(300,300}I'm sorry we never got to see the fireworks
+Dialogue: 0,0:21:10.33,0:21:12.33,Ending77,,0,0,0,,{\fad(300,300}in the streets.
+Dialogue: 0,0:21:12.49,0:21:17.29,Ending77,,0,0,0,,{\fad(300,300}Can I break the vortex of our destiny ?
+Dialogue: 0,0:21:14.05,0:21:17.29,Ending77,,0,0,0,,{\fad(300,300}Can I break the rules ?
+Dialogue: 0,0:21:17.30,0:21:20.01,Music,,0,0,0,,{\fad(300,300}To run towards you !
+Dialogue: 0,0:21:20.05,0:21:23.33,Music,,0,0,0,,{\fad(300,300}I will fight the law of the heavens and the law of cause and effect
+Dialogue: 0,0:21:23.33,0:21:27.97,Music,,0,0,0,,{\fad(300,300}to cut down this tribulation with my own hands
+Dialogue: 0,0:21:27.97,0:21:31.37,Music,,0,0,0,,{\fad(300,300}and break through the reincarnation cycle.
+Dialogue: 0,0:21:31.41,0:21:36.05,Music,,0,0,0,,{\fad(300,300}All of that for the stars in your eyes.
+Dialogue: 0,0:21:36.50,0:21:41.73,Music,,0,0,0,,{\fad(300,300}I wish to bend this dream for the fire in my heart.
+Dialogue: 0,0:21:41.85,0:21:45.65,Music,,0,0,0,,{\fad(300,300}If your soul is willing to wander,
+Dialogue: 0,0:21:45.65,0:21:50.29,Ending77,,0,0,0,,{\fad(300,300}can I still take your hands
+Dialogue: 0,0:21:47.33,0:21:50.29,Ending77,,0,0,0,,{\fad(300,300}and hold them tight ?
+Dialogue: 0,0:21:50.45,0:21:53.37,Music,,0,0,0,,{\fad(300,300}I will defy the heavens and prevent the stars from falling.
+Dialogue: 0,0:21:53.37,0:21:58.25,Music,,0,0,0,,{\fad(300,300}I will overthrow the Immortals and the Demons in my heart.
+Dialogue: 0,0:21:58.26,0:22:01.53,Music,,0,0,0,,{\fad(300,300}I dream of destroying
+Dialogue: 0,0:22:01.69,0:22:06.25,Music,,0,0,0,,{\fad(300,300}the shackles of our fate.
+Dialogue: 0,0:22:06.25,0:22:10.21,Music,,0,0,0,,{\fad(300,300}You're the only one that can ignore the law of cause and effect.
+Dialogue: 0,0:22:10.21,0:22:13.01,Music,,0,0,0,,{\fad(300,300}You're the hardest to let go of.
+Dialogue: 0,0:22:13.09,0:22:16.89,Music,,0,0,0,,{\fad(300,300}I want to be with you again
+Dialogue: 0,0:22:16.97,0:22:20.25,Music,,0,0,0,,{\fad(300,300}so I can look in your eyes.
+Dialogue: 0,0:22:20.53,0:22:25.49,Music,,0,0,0,,{\fad(300,1500}Even for a moment, it's worth it.
+

@@ -1,0 +1,379 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 116_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: City,Lucida Sans,115,&H006BC7DE,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Map,Lucida Sans,60,&H00000000,&H000000FF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+Style: Prison,Lucida Sans,70,&H000000FF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.0,2,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:52.69,0:01:54.32,Sub,,0,0,0,,One of the 9 countries of Demon Spirit Land,
+Dialogue: 0,0:01:54.45,0:01:55.36,Sub,,0,0,0,,the Sky Demon Country,
+Dialogue: 0,0:01:54.43,0:01:57.71,Map,,0,0,0,,{\fad(500,500)\t(\fs50)\move(960,285,997,304)}Sky Demon Country
+Dialogue: 0,0:01:54.43,0:01:57.71,Map,,0,0,0,,{\fad(500,500)\move(539,297,730,351)\fs30\t(\fs20)}Sky Demon City
+Dialogue: 0,0:01:54.43,0:01:57.71,Map,,0,0,0,,{\fad(500,500)\t(\fs50)\move(89,324,405,392)}Fire\NDemon\NCountry
+Dialogue: 0,0:01:54.43,0:01:57.71,Map,,0,0,0,,{\fad(500,500)\fs50\move(1161,393,1093,395)\t(\fs40)}Dragon Pool
+Dialogue: 0,0:01:56.29,0:01:59.48,Sub,,0,0,0,,holds a competition between the Demon Generals every 300 years.
+Dialogue: 0,0:02:00.09,0:02:01.12,Sub,,0,0,0,,The victor
+Dialogue: 0,0:02:01.37,0:02:04.40,Sub,,0,0,0,,is given treasures and spells by the Demon Emperor.
+Dialogue: 0,0:02:05.89,0:02:07.32,Sub,,0,0,0,,But this competition
+Dialogue: 0,0:02:07.85,0:02:09.28,Sub,,0,0,0,,is different from before.
+Dialogue: 0,0:02:10.81,0:02:12.08,Sub,,0,0,0,,200 years ago,
+Dialogue: 0,0:02:12.25,0:02:14.97,Sub,,0,0,0,,the war between the Sky Demon Country and the Fire Demon Country
+Dialogue: 0,0:02:14.97,0:02:16.80,Sub,,0,0,0,,caused heavy casualties on both sides.
+Dialogue: 0,0:02:18.09,0:02:20.16,Sub,,0,0,0,,Our side even lost a Demon Commander-in-Chief
+Dialogue: 0,0:02:20.29,0:02:21.89,Sub,,0,0,0,,and a Vice Commander-in-Chief.
+Dialogue: 0,0:02:22.41,0:02:25.77,Sub,,0,0,0,,One of the Vice Commander-in-Chief filled the position of Commander-in-Chief.
+Dialogue: 0,0:02:26.13,0:02:27.00,Sub,,0,0,0,,For this reason,
+Dialogue: 0,0:02:27.61,0:02:31.33,Sub,,0,0,0,,there are currently 2 vacant Vice Commander-in-Chief positions.
+Dialogue: 0,0:02:31.89,0:02:34.20,Sub,,0,0,0,,Besides the rewards, this competition
+Dialogue: 0,0:02:35.01,0:02:37.35,Sub,,0,0,0,,is also a Vice Commander-in-Chief selection.
+Dialogue: 0,0:02:38.69,0:02:41.57,Sub,,0,0,0,,All the Demon Generals are eyeing these positions.
+Dialogue: 0,0:02:41.81,0:02:44.36,Sub,,0,0,0,,I needed 18 people with strong bodies
+Dialogue: 0,0:02:45.09,0:02:46.68,Sub,,0,0,0,,to refine the Eighteen Demonic Bodies.
+Dialogue: 0,0:02:47.81,0:02:49.12,Sub,,0,0,0,,Since you took Thirteen back,
+Dialogue: 0,0:02:49.81,0:02:51.32,Sub,,0,0,0,,I no longer have enough.
+Dialogue: 0,0:02:54.77,0:02:55.76,Sub,,0,0,0,,But I believe
+Dialogue: 0,0:02:56.41,0:02:57.68,Sub,,0,0,0,,that with your help,
+Dialogue: 0,0:02:58.41,0:03:00.36,Sub,,0,0,0,,I can become a Vice Commander-in-Chief
+Dialogue: 0,0:03:00.93,0:03:03.64,Sub,,0,0,0,,even without the Eighteen Demonic Bodies.
+Dialogue: 0,0:03:04.57,0:03:05.65,Sub,,0,0,0,,Since I've agreed,
+Dialogue: 0,0:03:05.69,0:03:07.41,Sub,,0,0,0,,I will help you with all my strength.
+Dialogue: 0,0:03:07.69,0:03:09.37,Sub,,0,0,0,,But I have an urgent matter to deal with before.
+Dialogue: 0,0:03:09.49,0:03:10.28,Sub,,0,0,0,,I'll come back
+Dialogue: 0,0:03:10.45,0:03:11.40,Sub,,0,0,0,,in 2 months.
+Dialogue: 0,0:03:12.53,0:03:13.08,Sub,,0,0,0,,Fine,
+Dialogue: 0,0:03:13.81,0:03:14.84,Sub,,0,0,0,,it's settled then.
+Dialogue: 0,0:03:19.69,0:03:20.33,Sub,,0,0,0,,Ancestor !
+Dialogue: 0,0:03:20.37,0:03:21.48,Sub,,0,0,0,,The Ancestor is back !
+Dialogue: 0,0:03:23.85,0:03:24.52,Sub,,0,0,0,,It's the Ancestor !
+Dialogue: 0,0:03:25.13,0:03:25.92,Sub,,0,0,0,,The Ancestor has returned !
+Dialogue: 0,0:03:26.57,0:03:27.16,Sub,,0,0,0,,Ancestor !
+Dialogue: 0,0:03:27.17,0:03:28.48,Sub,,0,0,0,,The Ancestor is back !
+Dialogue: 0,0:03:29.77,0:03:32.08,Sub,,0,0,0,,We welcome back the Ancestor.
+Dialogue: 0,0:03:32.29,0:03:34.60,Sub,,0,0,0,,We welcome back the Ancestor !
+Dialogue: 0,0:03:35.33,0:03:36.40,Sub,,0,0,0,,This sight
+Dialogue: 0,0:03:37.17,0:03:39.56,Sub,,0,0,0,,reminds me of the old Soul Refining Sect.
+Dialogue: 0,0:03:40.97,0:03:42.08,Sub,,0,0,0,,Ancestor,
+Dialogue: 0,0:03:42.09,0:03:43.08,Sub,,0,0,0,,in your absence,
+Dialogue: 0,0:03:43.61,0:03:46.81,Sub,,0,0,0,,all disciples have been cultivating diligently as you instructed.
+Dialogue: 0,0:03:47.09,0:03:49.76,Sub,,0,0,0,,We released our souls into the black clouds every day
+Dialogue: 0,0:03:49.89,0:03:51.21,Sub,,0,0,0,,to temper them.
+Dialogue: 0,0:03:51.73,0:03:54.60,Sub,,0,0,0,,Now, we have both mastered Soul Flags and the spells you taught us.
+Dialogue: 0,0:03:55.21,0:03:55.68,Sub,,0,0,0,,Not bad.
+Dialogue: 0,0:04:09.77,0:04:11.64,Sub,,0,0,0,,Thirteen, you're awake !
+Dialogue: 0,0:04:16.49,0:04:18.00,Sub,,0,0,0,,Ancestor ?! You're safe !
+Dialogue: 0,0:04:19.69,0:04:21.60,Sub,,0,0,0,,Thirteen thanks the Ancestor for saving my life !
+Dialogue: 0,0:04:25.77,0:04:27.05,Sub,,0,0,0,,I know what happened.
+Dialogue: 0,0:04:27.65,0:04:28.57,Sub,,0,0,0,,This past year,
+Dialogue: 0,0:04:28.65,0:04:29.57,Sub,,0,0,0,,you've worked hard.
+Dialogue: 0,0:04:31.93,0:04:33.60,Sub,,0,0,0,,When the Ancestor left and didn't return...
+Dialogue: 0,0:04:34.29,0:04:35.57,Sub,,0,0,0,,I thought that as long as you're safe
+Dialogue: 0,0:04:35.57,0:04:36.96,Sub,,0,0,0,,I could die without regrets !
+Dialogue: 0,0:04:37.69,0:04:39.05,Sub,,0,0,0,,I don't have much time.
+Dialogue: 0,0:04:39.73,0:04:41.52,Sub,,0,0,0,,I must go to Sky Demon City in 2 months.
+Dialogue: 0,0:04:42.61,0:04:44.33,Sub,,0,0,0,,Since both of you are here today,
+Dialogue: 0,0:04:44.61,0:04:46.17,Sub,,0,0,0,,I have important things to teach you.
+Dialogue: 0,0:04:46.73,0:04:47.96,Sub,,0,0,0,,Soul Refining has 2 parts
+Dialogue: 0,0:04:48.88,0:04:50.64,Sub,,0,0,0,,and Soul Refining was just the first one.
+Dialogue: 0,0:04:50.69,0:04:52.69,Sub,,0,0,0,,The second part is called Soul Extracting.
+Dialogue: 0,0:04:53.33,0:04:53.88,Sub,,0,0,0,,Ouyang Hua,
+Dialogue: 0,0:04:54.89,0:04:57.61,Sub,,0,0,0,,you will now continue to lead everyone in cultivating spells.
+Dialogue: 0,0:04:58.29,0:04:59.08,Sub,,0,0,0,,But remember,
+Dialogue: 0,0:04:59.65,0:05:01.53,Sub,,0,0,0,,you can only impart this one to direct disciples.
+Dialogue: 0,0:05:01.69,0:05:02.84,Sub,,0,0,0,,Disciple will remember.
+Dialogue: 0,0:05:03.21,0:05:03.72,Sub,,0,0,0,,Thirteen,
+Dialogue: 0,0:05:05.21,0:05:06.88,Sub,,0,0,0,,your cultivation is different from others.
+Dialogue: 0,0:05:07.65,0:05:10.21,Sub,,0,0,0,,This is the next part of the Giant Demon Clan's body cultivation method.
+Dialogue: 0,0:05:10.37,0:05:11.76,Sub,,0,0,0,,Continue to cultivate it.
+Dialogue: 0,0:05:12.21,0:05:12.92,Sub,,0,0,0,,Thank you, Ancestor !
+Dialogue: 0,0:05:14.37,0:05:15.48,Sub,,0,0,0,,Ouyang Hua, Thirteen...
+Dialogue: 0,0:05:16.49,0:05:17.60,Sub,,0,0,0,,Disciples are listening.
+Dialogue: 0,0:05:18.09,0:05:19.00,Sub,,0,0,0,,From now on,
+Dialogue: 0,0:05:19.69,0:05:21.57,Sub,,0,0,0,,the Soul Refining Tribe will no longer lie low.
+Dialogue: 0,0:05:21.89,0:05:23.25,Sub,,0,0,0,,We will expand at full strength.
+Dialogue: 0,0:05:23.57,0:05:25.09,Sub,,0,0,0,,The next time I come back,
+Dialogue: 0,0:05:25.33,0:05:27.57,Sub,,0,0,0,,I want a tribe with at least a million members.
+Dialogue: 0,0:05:30.17,0:05:31.33,Sub,,0,0,0,,Disciples will obey !
+Dialogue: 0,0:05:31.37,0:05:32.88,Sub,,0,0,0,,We will not disappoint the Ancestor !
+Dialogue: 0,0:05:34.29,0:05:36.48,Sub,,0,0,0,,This trip to Sky Demon City will be dangerous.
+Dialogue: 0,0:05:37.29,0:05:39.28,Sub,,0,0,0,,Although the Billion-Soul Flag isn't fully refilled yet,
+Dialogue: 0,0:05:40.33,0:05:41.61,Sub,,0,0,0,,I can still use it.
+Dialogue: 0,0:05:52.57,0:05:53.64,Sub,,0,0,0,,The Soul Refining Tribe
+Dialogue: 0,0:05:54.37,0:05:56.89,Sub,,0,0,0,,will have to rely on these other Soul Flags for protection.
+Dialogue: 0,0:06:06.89,0:06:08.12,Sub,,0,0,0,,Take care of the tribe.
+Dialogue: 0,0:06:08.89,0:06:09.69,Sub,,0,0,0,,Dismissed.
+Dialogue: 0,0:06:09.77,0:06:10.61,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:06:13.13,0:06:13.64,Sub,,0,0,0,,Ancestor...
+Dialogue: 0,0:06:14.89,0:06:16.28,Sub,,0,0,0,,Hu Pao, he...
+Dialogue: 0,0:06:17.41,0:06:18.48,Sub,,0,0,0,,He might already be...
+Dialogue: 0,0:06:18.89,0:06:20.05,Sub,,0,0,0,,He's still alive.
+Dialogue: 0,0:06:20.13,0:06:20.64,Sub,,0,0,0,,What !?
+Dialogue: 0,0:06:21.09,0:06:22.12,Sub,,0,0,0,,If Hu Pao had died,
+Dialogue: 0,0:06:22.89,0:06:25.20,Sub,,0,0,0,,I would have sensed the souls of his Soul Flags.
+Dialogue: 0,0:06:26.57,0:06:29.17,Sub,,0,0,0,,I also swept Ancient Demon City with my Divine Sense
+Dialogue: 0,0:06:29.17,0:06:30.72,Sub,,0,0,0,,but didn't find a trace of him.
+Dialogue: 0,0:06:32.69,0:06:35.08,Sub,,0,0,0,,That must mean he's in some mysterious place.
+Dialogue: 0,0:06:36.09,0:06:37.45,Sub,,0,0,0,,With my current cultivation,
+Dialogue: 0,0:06:37.81,0:06:39.21,Sub,,0,0,0,,I'm unable to find him.
+Dialogue: 0,0:06:40.41,0:06:43.57,Card,,0,0,0,,{\fad(300,300)\pos(241,528)}Demon Tower\NAncient Battleground\NSky Demon Country
+Dialogue: 0,0:06:42.77,0:06:43.44,Sub,,0,0,0,,Master,
+Dialogue: 0,0:06:44.21,0:06:45.40,Sub,,0,0,0,,I have learned that
+Dialogue: 0,0:06:46.09,0:06:48.52,Sub,,0,0,0,,he has reached Peak Late stage Soul Transformation
+Dialogue: 0,0:06:49.41,0:06:51.24,Sub,,0,0,0,,and will participate in the Demon General competition
+Dialogue: 0,0:06:51.29,0:06:53.56,Sub,,0,0,0,,alongside the Demon General of Ancient Demon City.
+Dialogue: 0,0:06:54.65,0:06:57.65,Card,,0,0,0,,{\fad(300,300)\pos(242,444)}Ta Jia's Scattered Devil
+Dialogue: 0,0:06:55.13,0:06:58.28,Sub,,0,0,0,,He actually cultivates pretty fast.
+Dialogue: 0,0:06:59.01,0:07:00.72,Sub,,0,0,0,,Keep an eye on him
+Dialogue: 0,0:07:01.29,0:07:03.16,Sub,,0,0,0,,but don't alert him.
+Dialogue: 0,0:07:05.57,0:07:07.24,Sub,,0,0,0,,How about the other candidates ?
+Dialogue: 0,0:07:08.49,0:07:11.12,Sub,,0,0,0,,None have shown signs of breakthroughs yet.
+Dialogue: 0,0:07:12.01,0:07:14.88,Sub,,0,0,0,,However, I have been training a new batch of demon guards.
+Dialogue: 0,0:07:15.57,0:07:16.84,Sub,,0,0,0,,Once they are fully trained,
+Dialogue: 0,0:07:17.17,0:07:19.40,Sub,,0,0,0,,they will assist in Master's return.
+Dialogue: 0,0:07:20.29,0:07:22.21,Sub,,0,0,0,,Hu Pao pays respects to Benefactor !
+Dialogue: 0,0:07:22.57,0:07:24.16,Sub,,0,0,0,,You've made good progress lately.
+Dialogue: 0,0:07:24.93,0:07:27.96,Sub,,0,0,0,,Once you refine all the souls of this ancient battleground,
+Dialogue: 0,0:07:28.41,0:07:30.88,Sub,,0,0,0,,you will be strong enough to become Master's demon guard.
+Dialogue: 0,0:07:31.89,0:07:33.40,Sub,,0,0,0,,This is all thanks to Benefactor !
+Dialogue: 0,0:07:33.97,0:07:34.93,Sub,,0,0,0,,You saved my life,
+Dialogue: 0,0:07:34.93,0:07:35.76,Sub,,0,0,0,,taught me spells,
+Dialogue: 0,0:07:36.41,0:07:37.85,Sub,,0,0,0,,and brought me here to cultivate.
+Dialogue: 0,0:07:38.17,0:07:39.69,Sub,,0,0,0,,Hu Pao will remember your kindness !
+Dialogue: 0,0:07:48.01,0:07:50.01,Sub,,0,0,0,,{\fad(800,800)\pos(960,520)}2 months later
+Dialogue: 0,0:08:03.89,0:08:04.89,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:08:06.09,0:08:07.09,Sub,,0,0,0,,Now tell me
+Dialogue: 0,0:08:07.29,0:08:08.96,Sub,,0,0,0,,the real way to use the Blood Soul Pill.
+Dialogue: 0,0:08:10.89,0:08:12.44,Sub,,0,0,0,,I will never tell you.
+Dialogue: 0,0:08:13.13,0:08:15.36,Sub,,0,0,0,,Now go ahead and kill me if you dare !
+Dialogue: 0,0:08:17.49,0:08:19.48,Sub,,0,0,0,,My cultivation hasn't reached Ascendant yet.
+Dialogue: 0,0:08:19.69,0:08:21.60,Sub,,0,0,0,,If I forcibly Soul Search her,
+Dialogue: 0,0:08:21.89,0:08:24.28,Sub,,0,0,0,,the slightest mistake might kill her.
+Dialogue: 0,0:08:25.49,0:08:26.88,Sub,,0,0,0,,If you refuse to speak,
+Dialogue: 0,0:08:27.29,0:08:30.56,Sub,,0,0,0,,I can use restrictions to make you disappear from this world.
+Dialogue: 0,0:08:31.89,0:08:33.69,Sub,,0,0,0,,It's a fate worse than death.
+Dialogue: 0,0:08:34.65,0:08:35.32,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:08:35.69,0:08:36.92,Sub,,0,0,0,,sooner or later,
+Dialogue: 0,0:08:37.21,0:08:39.16,Sub,,0,0,0,,my father will kill you, extract your soul,
+Dialogue: 0,0:08:39.17,0:08:40.60,Sub,,0,0,0,,and imprison you in the Underworld !
+Dialogue: 0,0:08:41.09,0:08:43.88,Sub,,0,0,0,,At that time you'll know what it means to be better off dead !
+Dialogue: 0,0:08:47.37,0:08:49.84,Sub,,0,0,0,,Agreeing to help Mo Lihai in the Demon General competition
+Dialogue: 0,0:08:50.29,0:08:51.92,Sub,,0,0,0,,was to rescue Thirteen
+Dialogue: 0,0:08:52.29,0:08:55.41,Sub,,0,0,0,,but it's also the fastest way for me to become a Demon General.
+Dialogue: 0,0:08:56.29,0:08:58.20,Sub,,0,0,0,,But the Billion-Soul Flag is weakened,
+Dialogue: 0,0:08:58.89,0:09:00.08,Sub,,0,0,0,,the Blood Soul Pills are useless,
+Dialogue: 0,0:09:00.77,0:09:03.17,Sub,,0,0,0,,and Situ's 3 killing spells need to be used sparingly...
+Dialogue: 0,0:09:04.09,0:09:06.77,Sub,,0,0,0,,That means I need to rely on the Celestial Slaughter Art.
+Dialogue: 0,0:09:07.69,0:09:10.28,Sub,,0,0,0,,The Life Seals refined by the Celestial Slaughter Art
+Dialogue: 0,0:09:10.61,0:09:12.36,Sub,,0,0,0,,can be used offensively.
+Dialogue: 0,0:09:12.69,0:09:14.45,Sub,,0,0,0,,They're hard to defend against.
+Dialogue: 0,0:09:15.21,0:09:17.12,Sub,,0,0,0,,I have killed many living beings
+Dialogue: 0,0:09:17.37,0:09:19.68,Sub,,0,0,0,,but I have only refined a couple Life Seals.
+Dialogue: 0,0:09:20.41,0:09:22.40,Sub,,0,0,0,,The few times I refined a Life Seal
+Dialogue: 0,0:09:22.41,0:09:24.36,Sub,,0,0,0,,appear to be random.
+Dialogue: 0,0:09:24.73,0:09:27.00,Sub,,0,0,0,,What's the logic behind them ?
+Dialogue: 0,0:09:27.89,0:09:28.68,Sub,,0,0,0,,Brother Wang,
+Dialogue: 0,0:09:29.77,0:09:30.88,Sub,,0,0,0,,the time has come.
+Dialogue: 0,0:09:31.29,0:09:32.28,Sub,,0,0,0,,Let's go.
+Dialogue: 0,0:09:32.97,0:09:35.93,Card,,0,0,0,,{\fad(300,300)\pos(242,432)}Sky Demon City
+Dialogue: 0,0:09:37.29,0:09:39.41,City,,0,0,0,,{\move(951,346,951,361)\t(\fs125\frx4)}Sky Demon City
+Dialogue: 0,0:09:49.69,0:09:51.16,Sub,,0,0,0,,Welcome, Demon General Mo !
+Dialogue: 0,0:09:51.49,0:09:52.68,Sub,,0,0,0,,After 30 years...
+Dialogue: 0,0:09:53.29,0:09:54.44,Sub,,0,0,0,,I'm finally back.
+Dialogue: 0,0:10:08.65,0:10:10.36,Sub,,0,0,0,,We pay respects to the Demon General.
+Dialogue: 0,0:10:11.85,0:10:12.80,Sub,,0,0,0,,Stand up !
+Dialogue: 0,0:10:13.97,0:10:16.56,Sub,,0,0,0,,This is my good friend, Vice-General Wang.
+Dialogue: 0,0:10:16.57,0:10:17.80,Sub,,0,0,0,,When you meet him,
+Dialogue: 0,0:10:18.21,0:10:19.40,Sub,,0,0,0,,treat him like me.
+Dialogue: 0,0:10:19.41,0:10:20.64,Sub,,0,0,0,,We pay respects to Vice-General Wang !
+Dialogue: 0,0:10:21.77,0:10:22.44,Sub,,0,0,0,,Brother Wang,
+Dialogue: 0,0:10:22.45,0:10:23.20,Sub,,0,0,0,,please.
+Dialogue: 0,0:10:26.29,0:10:28.93,Card,,0,0,0,,{\fad(300,000)\pos(242,487)}Imperial Capital\NSky Demon City
+Dialogue: 0,0:10:26.37,0:10:28.64,Sub,,0,0,0,,Blood Demon Wine, come take a look !
+Dialogue: 0,0:10:28.97,0:10:30.16,Sub,,0,0,0,,This thing looks beautiful.
+Dialogue: 0,0:10:30.17,0:10:31.00,Sub,,0,0,0,,Let's go take a look !
+Dialogue: 0,0:10:31.41,0:10:32.32,Sub,,0,0,0,,Blood Demon Wine !
+Dialogue: 0,0:10:32.89,0:10:34.04,Sub,,0,0,0,,So many river lanterns !
+Dialogue: 0,0:10:36.81,0:10:37.72,Sub,,0,0,0,,Take care.
+Dialogue: 0,0:10:58.69,0:11:00.93,Sub,,0,0,0,,Isn't this the renowned Demon General Mo ?
+Dialogue: 0,0:11:01.01,0:11:02.89,Sub,,0,0,0,,Who is that person beside him ?
+Dialogue: 0,0:11:02.97,0:11:03.96,Sub,,0,0,0,,I don't know.
+Dialogue: 0,0:11:04.37,0:11:05.52,Sub,,0,0,0,,But in previous competitions
+Dialogue: 0,0:11:05.61,0:11:08.08,Sub,,0,0,0,,each Demon General was able to have one helper.
+Dialogue: 0,0:11:09.45,0:11:11.24,Sub,,0,0,0,,Since Demon General Mo chose him,
+Dialogue: 0,0:11:11.37,0:11:13.00,Sub,,0,0,0,,he must be special.
+Dialogue: 0,0:11:13.37,0:11:14.40,Sub,,0,0,0,,He is no ordinary soldier.
+Dialogue: 0,0:11:15.25,0:11:18.40,Sub,,0,0,0,,The capital, Sky Demon City, is divided into inner and outer city.
+Dialogue: 0,0:11:18.85,0:11:22.48,Sub,,0,0,0,,The Tian, De, Xuan, and Huang districts form the inner city.
+Dialogue: 0,0:11:23.57,0:11:26.96,Sub,,0,0,0,,The Yu, Zhou, Hong, and Huãng districts form the outer city.
+Dialogue: 0,0:11:27.57,0:11:29.04,Sub,,0,0,0,,The inner city is for officials
+Dialogue: 0,0:11:29.09,0:11:30.56,Sub,,0,0,0,,and the outer city for the military.
+Dialogue: 0,0:11:31.21,0:11:34.68,Sub,,0,0,0,,I live in the Hong district.
+Dialogue: 0,0:11:35.25,0:11:37.29,Sub,,0,0,0,,If Brother Wang doesn't mind,
+Dialogue: 0,0:11:37.41,0:11:39.04,Sub,,0,0,0,,please stay at my residence.
+Dialogue: 0,0:11:39.69,0:11:41.45,Sub,,0,0,0,,I'll follow what you've arranged for me.
+Dialogue: 0,0:11:41.77,0:11:43.69,Sub,,0,0,0,,It's been a while since I was last here
+Dialogue: 0,0:11:43.97,0:11:46.80,Sub,,0,0,0,,but the capital is as bustling as ever.
+Dialogue: 0,0:12:10.85,0:12:13.16,Sub,,0,0,0,,If I want to become a Vice Commander-in-Chief,
+Dialogue: 0,0:12:13.45,0:12:15.36,Sub,,0,0,0,,we need to be wary of 2 people.
+Dialogue: 0,0:12:16.97,0:12:18.00,Sub,,0,0,0,,The first
+Dialogue: 0,0:12:18.37,0:12:21.57,Sub,,0,0,0,,is Mo Fei, the one who guards our border with the Fire Demon Country.
+Dialogue: 0,0:12:21.69,0:12:23.36,Sub,,0,0,0,,This person is famous on the battlefields
+Dialogue: 0,0:12:23.61,0:12:25.84,Sub,,0,0,0,,and is the strongest among the Demon Generals.
+Dialogue: 0,0:12:27.97,0:12:28.93,Sub,,0,0,0,,The second person
+Dialogue: 0,0:12:29.17,0:12:30.16,Sub,,0,0,0,,is named Shi Xiao.
+Dialogue: 0,0:12:30.77,0:12:32.16,Sub,,0,0,0,,He also guards the border.
+Dialogue: 0,0:12:32.89,0:12:35.21,Sub,,0,0,0,,We've been at odds with each other for years.
+Dialogue: 0,0:12:35.29,0:12:37.13,Sub,,0,0,0,,His spell, the Six Finger Demon Sword,
+Dialogue: 0,0:12:37.21,0:12:38.40,Sub,,0,0,0,,is unpredictable.
+Dialogue: 0,0:12:47.85,0:12:49.36,Sub,,0,0,0,,Speak of the devil.
+Dialogue: 0,0:12:51.49,0:12:53.33,Card,,0,0,0,,{\fad(300,000)\pos(417,553)}Shi Xiao\NDemon General\NRank 200 000 Demonic Energy\N(Peak Late stage Soul Transformation)
+Dialogue: 0,0:13:28.33,0:13:29.04,Sub,,0,0,0,,Thank you.
+Dialogue: 0,0:13:30.57,0:13:32.29,Sub,,0,0,0,,Guarding the border for 100 years
+Dialogue: 0,0:13:32.49,0:13:34.49,Sub,,0,0,0,,doesn't seem to have made you any stronger.
+Dialogue: 0,0:13:37.77,0:13:38.76,Sub,,0,0,0,,Outsider,
+Dialogue: 0,0:13:39.09,0:13:40.04,Sub,,0,0,0,,what's your name ?
+Dialogue: 0,0:13:40.69,0:13:41.81,Sub,,0,0,0,,His name is Wang Lin,
+Dialogue: 0,0:13:41.81,0:13:42.96,Sub,,0,0,0,,he's my Junior Brother.
+Dialogue: 0,0:13:44.29,0:13:45.92,Sub,,0,0,0,,It seems Junior Brother had good fortune,
+Dialogue: 0,0:13:46.45,0:13:48.00,Sub,,0,0,0,,your cultivation has improved.
+Dialogue: 0,0:13:51.85,0:13:54.24,Sub,,0,0,0,,Back then, Master helped Chen Tao conceal his Ascendant cultivation
+Dialogue: 0,0:13:54.77,0:13:56.53,Sub,,0,0,0,,in order to enter this place.
+Dialogue: 0,0:13:57.49,0:13:58.57,Sub,,0,0,0,,With his strength,
+Dialogue: 0,0:13:58.69,0:14:00.41,Sub,,0,0,0,,how could he be so severely injured ?
+Dialogue: 0,0:14:00.57,0:14:02.52,Sub,,0,0,0,,He even fell out of Ascendant.
+Dialogue: 0,0:14:02.97,0:14:04.81,Sub,,0,0,0,,Be careful of the Da Lou Sword Sect.
+Dialogue: 0,0:14:05.01,0:14:05.76,Sub,,0,0,0,,They're the ones
+Dialogue: 0,0:14:06.17,0:14:07.32,Sub,,0,0,0,,that injured me.
+Dialogue: 0,0:14:29.96,0:14:31.55,Sub,,0,0,0,,This person is named Mo Lihai
+Dialogue: 0,0:14:31.85,0:14:33.16,Sub,,0,0,0,,and has 3 powerful spells.
+Dialogue: 0,0:14:33.61,0:14:35.60,Sub,,0,0,0,,The first is the Ten Collapse Battle Intent,
+Dialogue: 0,0:14:36.37,0:14:38.20,Sub,,0,0,0,,the second is the Hundred Waves Demon Sea,
+Dialogue: 0,0:14:39.57,0:14:40.56,Sub,,0,0,0,,and the third...
+Dialogue: 0,0:14:40.93,0:14:42.77,Sub,,0,0,0,,was personally taught by the Demon Emperor
+Dialogue: 0,0:14:42.89,0:14:44.61,Sub,,0,0,0,,and is immeasurably powerful.
+Dialogue: 0,0:14:45.17,0:14:46.73,Sub,,0,0,0,,If I were at my prime,
+Dialogue: 0,0:14:46.73,0:14:47.73,Sub,,0,0,0,,I could've killed him.
+Dialogue: 0,0:14:48.97,0:14:50.57,Sub,,0,0,0,,What about your Junior Brother ?
+Dialogue: 0,0:14:51.97,0:14:52.60,Sub,,0,0,0,,He's strong.
+Dialogue: 0,0:14:53.65,0:14:55.16,Sub,,0,0,0,,At Middle stage Soul Transformation
+Dialogue: 0,0:14:55.61,0:14:57.57,Sub,,0,0,0,,he was able to fight Ascendant cultivators.
+Dialogue: 0,0:14:57.89,0:14:59.37,Sub,,0,0,0,,Now that his cultivation has increased,
+Dialogue: 0,0:15:00.05,0:15:01.64,Sub,,0,0,0,,I'd rather not provoke him.
+Dialogue: 0,0:15:02.89,0:15:04.77,Sub,,0,0,0,,We've known each other for a while now
+Dialogue: 0,0:15:05.09,0:15:07.57,Sub,,0,0,0,,but this is the first time I've heard you say something like this.
+Dialogue: 0,0:15:08.77,0:15:10.16,Sub,,0,0,0,,But even so,
+Dialogue: 0,0:15:11.29,0:15:13.20,Sub,,0,0,0,,they're no match for us.
+Dialogue: 0,0:15:20.69,0:15:22.77,Card Hard,,0,0,0,,{\pos(251,523)\fad(300,000)}Mo's Residence\NSky Demon City
+Dialogue: 0,0:15:21.37,0:15:24.16,Sub,,0,0,0,,You want a place where you can slaughter
+Dialogue: 0,0:15:24.77,0:15:26.64,Sub,,0,0,0,,that wouldn't cause trouble ?
+Dialogue: 0,0:15:27.69,0:15:29.25,Sub,,0,0,0,,What do you intend to do ?
+Dialogue: 0,0:15:35.45,0:15:36.92,Sub,,0,0,0,,I've seen this spell of yours before !
+Dialogue: 0,0:15:48.97,0:15:50.56,Sub,,0,0,0,,What exactly is this thing !?
+Dialogue: 0,0:15:51.21,0:15:52.48,Sub,,0,0,0,,It can actually shake my armor,
+Dialogue: 0,0:15:53.05,0:15:54.92,Sub,,0,0,0,,drain the vitality out of my body,
+Dialogue: 0,0:15:55.29,0:15:56.57,Sub,,0,0,0,,and disturb my soul !
+Dialogue: 0,0:16:00.77,0:16:03.61,Sub,,0,0,0,,5 strands of slaughter energy can already shake your soul.
+Dialogue: 0,0:16:04.77,0:16:05.96,Sub,,0,0,0,,If I master this spell,
+Dialogue: 0,0:16:06.65,0:16:08.28,Sub,,0,0,0,,and have 1000 strands,
+Dialogue: 0,0:16:09.37,0:16:11.45,Sub,,0,0,0,,how powerful do you think it will be ?
+Dialogue: 0,0:16:15.61,0:16:18.04,Sub,,0,0,0,,A place where you can slaughter...
+Dialogue: 0,0:16:19.01,0:16:20.24,Sub,,0,0,0,,I do have an idea !
+Dialogue: 0,0:16:21.33,0:16:24.09,Card,,0,0,0,,{\fad(300,000)\pos(248,492)}Hong Prison\NSky Demon City
+Dialogue: 0,0:16:21.61,0:16:22.36,Sub,,0,0,0,,The Hong Prison,
+Dialogue: 0,0:16:23.37,0:16:25.16,Sub,,0,0,0,,one of the capital's 4 great prisons
+Dialogue: 0,0:16:25.97,0:16:28.37,Sub,,0,0,0,,used to imprison felons and those sentenced to death.
+Dialogue: 0,0:16:28.77,0:16:30.60,Sub,,0,0,0,,But its guard is extremely strict,
+Dialogue: 0,0:16:31.01,0:16:34.00,Sub,,0,0,0,,I can only try to give you 7 days inside.
+Dialogue: 0,0:16:35.37,0:16:36.56,Sub,,0,0,0,,Tonight at midnight,
+Dialogue: 0,0:16:37.09,0:16:38.68,Sub,,0,0,0,,go to the entrance of the Hong Prison.
+Dialogue: 0,0:16:39.45,0:16:41.28,Sub,,0,0,0,,Someone will take you in.
+Dialogue: 0,0:16:44.21,0:16:44.80,Sub,,0,0,0,,General,
+Dialogue: 0,0:16:45.25,0:16:46.69,Sub,,0,0,0,,everything has been arranged.
+Dialogue: 0,0:16:46.97,0:16:49.00,Sub,,0,0,0,,Vice-General Wang will be able to enter the prison.
+Dialogue: 0,0:16:51.17,0:16:51.93,Sub,,0,0,0,,General...
+Dialogue: 0,0:16:52.37,0:16:54.28,Sub,,0,0,0,,The Hong prison is a really weird place.
+Dialogue: 0,0:16:55.29,0:16:57.01,Sub,,0,0,0,,Isn't sending Vice-General Wang
+Dialogue: 0,0:16:57.13,0:16:58.32,Sub,,0,0,0,,a bit too risky ?
+Dialogue: 0,0:16:59.57,0:17:01.20,Sub,,0,0,0,,Whether he can use this opportunity or not
+Dialogue: 0,0:17:01.77,0:17:03.08,Sub,,0,0,0,,depends on his fate.
+Dialogue: 0,0:17:04.57,0:17:07.41,Sub,,0,0,0,,The Demon General competition is too important.
+Dialogue: 0,0:17:07.65,0:17:09.49,Sub,,0,0,0,,I must gamble on this !
+Dialogue: 0,0:17:20.55,0:17:22.75,Prison,,0,0,0,,{\t(\fs80)\frz35\move(925,284,947,302)}Hong
+Dialogue: 0,0:17:20.55,0:17:22.75,Prison,,0,0,0,,{\t(\fs80)\frz35\move(1004,436,1023,475)}Prison
+Dialogue: 0,0:17:38.65,0:17:41.80,Sub,,0,0,0,,Are you the person Mo Lihai spoke of ?
+Dialogue: 0,0:17:38.73,0:17:41.69,Card,,0,0,0,,{\pos(384,497)\fad(300,300)}Xu Huichuan\NHuang Prison Warden\NRank 200 000 Demonic Energy\N(Peak Late stage Soul Transformation)
+Dialogue: 0,0:17:43.89,0:17:44.76,Sub,,0,0,0,,Yes I am.
+Dialogue: 0,0:17:47.49,0:17:49.88,Sub,,0,0,0,,Follow me.
+Dialogue: 0,0:18:03.67,0:20:07.97,Note,,0,0,0,,{\fad(1000,1000)}The Celestial Slaughter Art has 2 functions: both offensive and defensive. By killing and refining strands of slaughter energy, Wang Lin can create Life Seals that he can use defensively. The Life Seals can be converted at anytime back into strands of slaughter energy to be used offensively.\N\NDuring the interrogation, Yao Xixue's tried to kill herself. She had used life energy to form a needle in her throat that would've allowed her to kill herself. Wang Lin saw through it and opens her mouth to take the needle out.\NYao Xixue's hatred makes her enter a state of understanding of the Dao. To prevent her from having a breakthrough, Wang Lin strips her and places restrictions on her body to stimulate it and prevent her from having a clear mind. Obviously, that part was censored.
+Dialogue: 0,0:18:09.24,0:18:14.88,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:18:11.54,0:18:14.88,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:18:15.52,0:18:20.48,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:18:17.36,0:18:20.48,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:18:20.64,0:18:26.40,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:18:26.52,0:18:32.12,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:18:32.40,0:18:37.72,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:18:34.28,0:18:37.72,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:18:38.00,0:18:43.32,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:18:39.90,0:18:43.32,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:18:43.36,0:18:49.04,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:18:46.24,0:18:49.04,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:18:49.48,0:18:53.68,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:18:51.64,0:18:53.68,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:18:53.76,0:18:57.00,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:18:57.04,0:19:00.08,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:19:00.21,0:19:05.64,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:19:01.90,0:19:05.64,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:19:05.64,0:19:08.76,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:19:08.76,0:19:11.80,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:19:11.80,0:19:17.16,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:19:13.68,0:19:17.16,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:19:17.16,0:19:20.12,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:19:20.12,0:19:22.92,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:19:22.92,0:19:28.40,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:19:24.96,0:19:28.40,Music,,0,0,0,,{\fad(1500,700)}I'll still fight.
+Dialogue: 0,0:19:28.60,0:19:31.76,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:19:31.76,0:19:34.80,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:19:34.80,0:19:40.48,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:19:37.12,0:19:40.48,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

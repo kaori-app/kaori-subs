@@ -1,0 +1,298 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 87_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Ending77,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Water,Roboto,100,&H00FCE5D6,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Level,Roboto,100,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:52.29,0:01:53.16,Sub,,0,0,0,,Senior Sister,
+Dialogue: 0,0:01:53.49,0:01:56.13,Sub,,0,0,0,,Senior Brother Qian Mu forbade us from following him.
+Dialogue: 0,0:01:56.17,0:01:57.96,Sub,,0,0,0,,When he comes out and sees all this,
+Dialogue: 0,0:01:58.41,0:01:59.73,Sub,,0,0,0,,do you think he will scold us
+Dialogue: 0,0:01:59.73,0:02:01.00,Sub,,0,0,0,,for acting without his permission ?
+Dialogue: 0,0:02:02.45,0:02:04.76,Sub,,0,0,0,,We just built a residence near his cave,
+Dialogue: 0,0:02:04.97,0:02:06.05,Sub,,0,0,0,,it's nothing serious.
+Dialogue: 0,0:02:06.37,0:02:07.08,Sub,,0,0,0,,Besides,
+Dialogue: 0,0:02:07.37,0:02:09.12,Sub,,0,0,0,,cultivators like good environments.
+Dialogue: 0,0:02:09.77,0:02:12.33,Sub,,0,0,0,,We made this place this beautiful,
+Dialogue: 0,0:02:12.37,0:02:13.56,Sub,,0,0,0,,he won’t get angry.
+Dialogue: 0,0:02:15.05,0:02:15.96,Sub,,0,0,0,,Junior Sister Liu Wei,
+Dialogue: 0,0:02:16.09,0:02:17.08,Sub,,0,0,0,,you can relax.
+Dialogue: 0,0:02:17.53,0:02:20.45,Sub,,0,0,0,,After we spread rumors of Senior Brother Qian Mu,
+Dialogue: 0,0:02:20.49,0:02:24.24,Sub,,0,0,0,,I’ve collected a year's worth of souls in just a few months.
+Dialogue: 0,0:02:25.17,0:02:26.00,Sub,,0,0,0,,However...
+Dialogue: 0,0:02:26.49,0:02:27.32,Sub,,0,0,0,,Senior Sister,
+Dialogue: 0,0:02:28.09,0:02:30.16,Sub,,0,0,0,,visitors are getting more frequent.
+Dialogue: 0,0:02:30.93,0:02:32.56,Sub,,0,0,0,,If Senior Brother Qian Mu finds out
+Dialogue: 0,0:02:32.57,0:02:35.16,Sub,,0,0,0,,we’ve been using his reputation to collect souls,
+Dialogue: 0,0:02:35.69,0:02:36.84,Sub,,0,0,0,,he won’t forgive us !
+Dialogue: 0,0:02:37.41,0:02:38.28,Sub,,0,0,0,,I don't think so...
+Dialogue: 0,0:02:40.37,0:02:41.57,Sub,,0,0,0,,Junior Brother Qian Mu,
+Dialogue: 0,0:02:41.89,0:02:44.81,Card,,0,0,0,,{\pos(1562,564)\fad(300,300)}Guo Dongjian\NSoul Refining Sect Inner disciple\NEarly stage Nascent Soul
+Dialogue: 0,0:02:43.21,0:02:44.44,Sub,,0,0,0,,I am Guo Dongjian.
+Dialogue: 0,0:02:45.77,0:02:47.16,Sub,,0,0,0,,I hope we can talk.
+Dialogue: 0,0:02:52.57,0:02:53.64,Sub,,0,0,0,,Nascent Soul cultivation !
+Dialogue: 0,0:03:07.45,0:03:08.37,Sub,,0,0,0,,Damn it,
+Dialogue: 0,0:03:08.49,0:03:09.56,Sub,,0,0,0,,we're in big trouble !
+Dialogue: 0,0:03:11.57,0:03:12.25,Sub,,0,0,0,,Go !
+Dialogue: 0,0:03:50.89,0:03:52.53,Sub,,0,0,0,,A Thousand-Soul Flag illusion ?
+Dialogue: 0,0:03:54.77,0:03:57.69,Card,,0,0,0,,{\pos(335,446)\fad(300,000)}Thousand-Soul Flag
+Dialogue: 0,0:03:54.89,0:03:55.76,Sub,,0,0,0,,I also have
+Dialogue: 0,0:03:56.69,0:03:57.69,Sub,,0,0,0,,a Thousand-Soul Flag !
+Dialogue: 0,0:03:57.77,0:03:59.57,Sub,,0,0,0,,Surrender your Soul Flag
+Dialogue: 0,0:03:59.77,0:04:00.77,Sub,,0,0,0,,and I’ll let you leave.
+Dialogue: 0,0:04:01.65,0:04:02.93,Sub,,0,0,0,,If you can defeat me,
+Dialogue: 0,0:04:02.97,0:04:04.21,Sub,,0,0,0,,I’ll hand it over.
+Dialogue: 0,0:04:06.77,0:04:08.09,Sub,,0,0,0,,Senior Brother, be careful !
+Dialogue: 0,0:04:09.21,0:04:10.57,Sub,,0,0,0,,Vortex !
+Dialogue: 0,0:04:19.45,0:04:21.05,Sub,,0,0,0,,Among the Soul Refining Mountain disciples
+Dialogue: 0,0:04:21.05,0:04:23.04,Sub,,0,0,0,,only 2 have mastered the Soul Vortex...
+Dialogue: 0,0:04:23.45,0:04:24.49,Sub,,0,0,0,,How is this possible ?
+Dialogue: 0,0:04:27.49,0:04:30.49,Sub,,0,0,0,,{\pos(189,551)}3 months ago
+Dialogue: 0,0:04:29.77,0:04:30.36,Sub,,0,0,0,,Is this...
+Dialogue: 0,0:04:40.37,0:04:41.92,Sub,,0,0,0,,This beast is stronger than me,
+Dialogue: 0,0:04:42.45,0:04:44.01,Sub,,0,0,0,,I shouldn't act recklessly.
+Dialogue: 0,0:04:46.81,0:04:49.87,Sub,,0,0,0,,For now, I must focus on using the Spirit Vein to cultivate
+Dialogue: 0,0:04:49.97,0:04:51.53,Sub,,0,0,0,,and restore my Origin Soul.
+Dialogue: 0,0:05:17.89,0:05:20.13,Sub,,0,0,0,,Now that my cultivation is at Peak Nascent Soul,
+Dialogue: 0,0:05:20.61,0:05:21.76,Sub,,0,0,0,,it might be worth
+Dialogue: 0,0:05:22.49,0:05:24.32,Sub,,0,0,0,,studying Soul Flag spells.
+Dialogue: 0,0:05:25.57,0:05:27.61,Sub,,0,0,0,,The 3 Soul Refining Mountain spells are
+Dialogue: 0,0:05:27.65,0:05:28.84,Sub,,0,0,0,,Condense,
+Dialogue: 0,0:05:29.17,0:05:30.00,Sub,,0,0,0,,Soul Vortex
+Dialogue: 0,0:05:30.21,0:05:31.12,Sub,,0,0,0,,and Blood Sacrifice.
+Dialogue: 0,0:05:32.01,0:05:32.76,Sub,,0,0,0,,Condense
+Dialogue: 0,0:05:33.17,0:05:35.09,Sub,,0,0,0,,is the foundation of Soul Refining.
+Dialogue: 0,0:05:35.17,0:05:36.48,Sub,,0,0,0,,It shapes ethereal souls
+Dialogue: 0,0:05:36.65,0:05:38.29,Sub,,0,0,0,,into tangible forms
+Dialogue: 0,0:05:38.37,0:05:39.65,Sub,,0,0,0,,and puts them
+Dialogue: 0,0:05:39.69,0:05:41.37,Sub,,0,0,0,,inside a Soul Flag.
+Dialogue: 0,0:05:41.97,0:05:43.44,Sub,,0,0,0,,The Soul Vortex spell
+Dialogue: 0,0:05:43.85,0:05:45.41,Sub,,0,0,0,,is very rare.
+Dialogue: 0,0:05:45.49,0:05:46.97,Sub,,0,0,0,,Only at Nascent Soul
+Dialogue: 0,0:05:47.01,0:05:49.29,Sub,,0,0,0,,can one try to master it.
+Dialogue: 0,0:05:48.73,0:05:49.29,Second,,0,0,0,,Vortex
+Dialogue: 0,0:05:49.85,0:05:51.73,Sub,,0,0,0,,Once the Soul Vortex is activated
+Dialogue: 0,0:05:51.77,0:05:54.12,Sub,,0,0,0,,it can rapidly absorb large amounts of souls.
+Dialogue: 0,0:05:54.65,0:05:57.72,Sub,,0,0,0,,Whether it is used for fighting or stealing souls
+Dialogue: 0,0:05:58.09,0:06:00.20,Sub,,0,0,0,,it is extremely powerful.
+Dialogue: 0,0:06:03.81,0:06:06.21,Sub,,0,0,0,,Congratulations, Senior Brother Qian Mu, on mastering the Soul Vortex...
+Dialogue: 0,0:06:06.25,0:06:08.40,Sub,,0,0,0,,Junior offers this Thousand-Soul Flag as a gift.
+Dialogue: 0,0:06:11.77,0:06:12.85,Sub,,0,0,0,,This Junior
+Dialogue: 0,0:06:12.97,0:06:14.09,Sub,,0,0,0,,will take his leave.
+Dialogue: 0,0:06:15.05,0:06:15.57,Sub,,0,0,0,,Wait.
+Dialogue: 0,0:06:20.09,0:06:23.45,Sub,,0,0,0,,Do you know who in the Soul Extracting Mountain has the jade slip ?
+Dialogue: 0,0:06:23.61,0:06:25.09,Sub,,0,0,0,,Su Jinshi of the Soul Extracting Mountain,
+Dialogue: 0,0:06:25.17,0:06:26.65,Sub,,0,0,0,,you can trade with him.
+Dialogue: 0,0:07:00.09,0:07:02.12,Sub,,0,0,0,,I congratulate Brother Qian Mu
+Dialogue: 0,0:07:02.49,0:07:04.61,Sub,,0,0,0,,on recovering most of his cultivation.
+Dialogue: 0,0:07:08.97,0:07:09.89,Sub,,0,0,0,,Liu Mei,
+Dialogue: 0,0:07:10.29,0:07:11.68,Sub,,0,0,0,,what are you here for ?
+Dialogue: 0,0:07:12.57,0:07:14.05,Sub,,0,0,0,,Don't make things up.
+Dialogue: 0,0:07:15.45,0:07:16.33,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:07:16.37,0:07:17.69,Sub,,0,0,0,,you’re in grave danger.
+Dialogue: 0,0:07:17.77,0:07:18.65,Sub,,0,0,0,,You must leave.
+Dialogue: 0,0:07:18.97,0:07:20.05,Sub,,0,0,0,,Leave planet Suzaku.
+Dialogue: 0,0:07:20.61,0:07:21.52,Sub,,0,0,0,,You don't know
+Dialogue: 0,0:07:22.09,0:07:24.29,Sub,,0,0,0,,but Red Butterfly was killed by my Senior Brother.
+Dialogue: 0,0:07:28.37,0:07:30.53,Sub,,0,0,0,,It looks like my duel with Red Butterfly
+Dialogue: 0,0:07:30.69,0:07:33.60,Sub,,0,0,0,,was merely a dogfight for certain people...
+Dialogue: 0,0:07:40.85,0:07:41.44,Sub,,0,0,0,,Leave,
+Dialogue: 0,0:07:41.65,0:07:42.56,Sub,,0,0,0,,the sooner, the better.
+Dialogue: 0,0:07:42.97,0:07:44.37,Sub,,0,0,0,,I’m doing this for you.
+Dialogue: 0,0:07:57.37,0:07:58.72,Sub,,0,0,0,,Liu Mei appears kind
+Dialogue: 0,0:07:59.01,0:08:01.44,Sub,,0,0,0,,but I keep having this weird feeling about her...
+Dialogue: 0,0:08:06.81,0:08:08.49,Sub,,0,0,0,,The weak expressions of these two...
+Dialogue: 0,0:08:08.97,0:08:09.96,Sub,,0,0,0,,Senior Brother, be careful !
+Dialogue: 0,0:08:13.61,0:08:14.76,Sub,,0,0,0,,Now I understand...
+Dialogue: 0,0:08:16.21,0:08:18.36,Sub,,0,0,0,,Liu Mei is showing all those emotions
+Dialogue: 0,0:08:18.97,0:08:21.68,Sub,,0,0,0,,to keep her true ruthless nature
+Dialogue: 0,0:08:22.29,0:08:24.32,Sub,,0,0,0,,hidden deep in her heart.
+Dialogue: 0,0:08:26.81,0:08:29.77,Sub,,0,0,0,,Liu Mei didn’t attack me while my cultivation was weak.
+Dialogue: 0,0:08:29.97,0:08:31.61,Sub,,0,0,0,,Her goal isn't killing me
+Dialogue: 0,0:08:31.77,0:08:33.73,Sub,,0,0,0,,but she definitely doesn’t have any good intentions.
+Dialogue: 0,0:08:35.45,0:08:38.13,Sub,,0,0,0,,Since you two helped me see Liu Mei’s true nature,
+Dialogue: 0,0:08:38.29,0:08:39.40,Sub,,0,0,0,,I’ll spare your lives.
+Dialogue: 0,0:08:40.81,0:08:42.56,Sub,,0,0,0,,The most urgent matter now
+Dialogue: 0,0:08:42.73,0:08:44.33,Sub,,0,0,0,,is mending my Origin Soul.
+Dialogue: 0,0:08:51.97,0:08:53.36,Sub,,0,0,0,,If I absorb more energy
+Dialogue: 0,0:08:53.97,0:08:55.36,Sub,,0,0,0,,and increase the pressure,
+Dialogue: 0,0:08:56.17,0:08:58.25,Sub,,0,0,0,,it will further compress my Origin Soul
+Dialogue: 0,0:08:58.37,0:08:59.89,Sub,,0,0,0,,and speed up my recovery.
+Dialogue: 0,0:09:20.01,0:09:23.13,Card,,0,0,0,,{\pos(328,488)\fad(300,300)}Wang Lin's avatar\NEarly stage Soul Formation
+Dialogue: 0,0:09:19.49,0:09:21.24,Sub,,0,0,0,,I am back at Soul Formation
+Dialogue: 0,0:09:22.37,0:09:24.68,Sub,,0,0,0,,but my Origin Soul's healing has stopped.
+Dialogue: 0,0:09:24.77,0:09:26.25,Sub,,0,0,0,,Mending my Origin Soul
+Dialogue: 0,0:09:26.57,0:09:28.93,Sub,,0,0,0,,will require stronger spiritual energy pressure.
+Dialogue: 0,0:09:41.29,0:09:42.09,Sub,,0,0,0,,Damn animal !
+Dialogue: 0,0:09:43.01,0:09:44.89,Sub,,0,0,0,,The Ancestor has decreed that
+Dialogue: 0,0:09:44.93,0:09:47.12,Sub,,0,0,0,,the 3 Soul Flags beneath the 3 mountains
+Dialogue: 0,0:09:43.93,0:09:46.81,Card,,0,0,0,,{\pos(341,444)\fad(300,000)}Ten Thousand-Soul Flag
+Dialogue: 0,0:09:47.89,0:09:49.65,Sub,,0,0,0,,belong whoever who can refine them.
+Dialogue: 0,0:09:49.93,0:09:51.24,Sub,,0,0,0,,After my last failure,
+Dialogue: 0,0:09:51.81,0:09:54.08,Sub,,0,0,0,,I spent decades preparing.
+Dialogue: 0,0:09:54.81,0:09:55.56,Sub,,0,0,0,,This time
+Dialogue: 0,0:09:56.09,0:09:58.04,Sub,,0,0,0,,you will surely be mine !
+Dialogue: 0,0:10:14.85,0:10:15.80,Sub,,0,0,0,,Blood Sacrifice !
+Dialogue: 0,0:10:19.81,0:10:20.68,Sub,,0,0,0,,Blood Sacrifice,
+Dialogue: 0,0:10:21.37,0:10:23.21,Sub,,0,0,0,,the last of the 3 Soul Refining spells.
+Dialogue: 0,0:10:23.57,0:10:24.76,Sub,,0,0,0,,It can multiply the Soul Flag’s power
+Dialogue: 0,0:10:24.97,0:10:26.76,Sub,,0,0,0,,by several times.
+Dialogue: 0,0:10:42.61,0:10:43.44,Sub,,0,0,0,,There's one more ?
+Dialogue: 0,0:10:44.77,0:10:45.96,Sub,,0,0,0,,Finally, you're out.
+Dialogue: 0,0:10:45.37,0:10:47.93,Card,,0,0,0,,{\pos(338,445)\fad(300,300)}Soul Sealing Bell
+Dialogue: 0,0:10:46.69,0:10:49.20,Sub,,0,0,0,,I lost last time to this second primary soul.
+Dialogue: 0,0:10:49.85,0:10:51.44,Sub,,0,0,0,,This time, I’ll capture you !
+Dialogue: 0,0:10:58.61,0:10:59.57,Sub,,0,0,0,,It's working !
+Dialogue: 0,0:11:18.53,0:11:20.29,Sub,,0,0,0,,How come there's a third primary soul !?
+Dialogue: 0,0:11:20.37,0:11:21.29,Sub,,0,0,0,,Could there be
+Dialogue: 0,0:11:21.33,0:11:22.28,Sub,,0,0,0,,a fourth one ?
+Dialogue: 0,0:11:25.17,0:11:25.81,Sub,,0,0,0,,Enough,
+Dialogue: 0,0:11:25.85,0:11:26.96,Sub,,0,0,0,,I’ll return later.
+Dialogue: 0,0:11:35.49,0:11:36.33,Sub,,0,0,0,,It's weird,
+Dialogue: 0,0:11:37.61,0:11:39.80,Sub,,0,0,0,,a single Soul Flag can’t have so many primary souls.
+Dialogue: 0,0:11:42.41,0:11:44.09,Sub,,0,0,0,,There is only one possibility,
+Dialogue: 0,0:11:44.61,0:11:45.96,Sub,,0,0,0,,they’re all secondary souls.
+Dialogue: 0,0:11:51.09,0:11:53.13,Sub,,0,0,0,,I must keep taunting the secondary souls
+Dialogue: 0,0:11:53.17,0:11:55.21,Sub,,0,0,0,,to force the primary soul out.
+Dialogue: 0,0:11:56.97,0:11:58.77,Sub,,0,0,0,,Subduing this Soul Flag
+Dialogue: 0,0:11:59.21,0:12:00.61,Sub,,0,0,0,,is worth a try !
+Dialogue: 0,0:12:16.85,0:12:17.65,Sub,,0,0,0,,Is this
+Dialogue: 0,0:12:18.41,0:12:20.33,Sub,,0,0,0,,a Qilin soul fragment ?
+Dialogue: 0,0:12:31.49,0:12:32.76,Sub,,0,0,0,,This Qilin soul fragment
+Dialogue: 0,0:12:32.89,0:12:35.51,Sub,,0,0,0,,even if it's weaker than Ling Tianhou’s living Qilin,
+Dialogue: 0,0:12:35.57,0:12:37.09,Sub,,0,0,0,,has a memory inheritance
+Dialogue: 0,0:12:37.17,0:12:38.89,Sub,,0,0,0,,and can cast spells.
+Dialogue: 0,0:12:39.01,0:12:40.11,Sub,,0,0,0,,Its power
+Dialogue: 0,0:12:40.21,0:12:42.77,Sub,,0,0,0,,is comparable to Peak Late stage Soul Formation.
+Dialogue: 0,0:12:47.89,0:12:48.53,Sub,,0,0,0,,Vortex !
+Dialogue: 0,0:12:49.17,0:12:50.24,Sub,,0,0,0,,Let’s see
+Dialogue: 0,0:12:50.57,0:12:52.76,Sub,,0,0,0,,how long your soul energy can last !
+Dialogue: 0,0:13:23.97,0:13:24.97,Sub,,0,0,0,,Damn animal !
+Dialogue: 0,0:13:26.17,0:13:27.16,Sub,,0,0,0,,God Slaying Chariot,
+Dialogue: 0,0:13:28.33,0:13:29.05,Sub,,0,0,0,,activate !
+Dialogue: 0,0:13:41.25,0:13:43.00,Sub,,0,0,0,,If you were at full strength
+Dialogue: 0,0:13:43.09,0:13:45.17,Sub,,0,0,0,,you wouldn’t fear a beast soul.
+Dialogue: 0,0:13:45.37,0:13:46.73,Sub,,0,0,0,,But now,
+Dialogue: 0,0:13:46.89,0:13:48.16,Sub,,0,0,0,,you’re just a soul fragment.
+Dialogue: 0,0:13:58.89,0:14:01.45,Card,,0,0,0,,{\pos(1632,442)\fad(300,300)}Hundred Thousand-Soul Flag
+Dialogue: 0,0:14:07.41,0:14:08.56,Sub,,0,0,0,,A Hundred Thousand-Soul Flag !?
+Dialogue: 0,0:14:12.33,0:14:13.12,Sub,,0,0,0,,Rise !
+Dialogue: 0,0:14:28.25,0:14:29.57,Sub,,0,0,0,,Qilin primary soul,
+Dialogue: 0,0:14:30.37,0:14:31.25,Sub,,0,0,0,,return !
+Dialogue: 0,0:14:46.09,0:14:47.32,Sub,,0,0,0,,The energy fluctuations
+Dialogue: 0,0:14:47.45,0:14:50.61,Sub,,0,0,0,,didn’t attract the attention of the Soul Refining Sect’s Soul Formation Elders.
+Dialogue: 0,0:14:52.37,0:14:53.55,Sub,,0,0,0,,The top priority now
+Dialogue: 0,0:14:53.69,0:14:56.77,Sub,,0,0,0,,is to gather the 3 jade slips of spells for the Soul Flag.
+Dialogue: 0,0:15:01.37,0:15:03.29,Card,,0,0,0,,{\pos(1549,521)\fad(300,000)}Su Jinshi\NSoul Refining Sect Inner disciple
+Dialogue: 0,0:15:09.57,0:15:11.08,Sub,,0,0,0,,A Soul Refining Mountain disciple ?
+Dialogue: 0,0:15:11.69,0:15:13.49,Sub,,0,0,0,,Hand over the Soul Extracting jade slip.
+Dialogue: 0,0:15:15.61,0:15:17.56,Sub,,0,0,0,,I can’t see through his cultivation...
+Dialogue: 0,0:15:19.61,0:15:21.48,Sub,,0,0,0,,I can give you the Soul Extracting jade slip
+Dialogue: 0,0:15:22.41,0:15:24.40,Sub,,0,0,0,,but I have a Soul Flag
+Dialogue: 0,0:15:24.89,0:15:27.24,Sub,,0,0,0,,that is still missing 300 souls fragments
+Dialogue: 0,0:15:28.09,0:15:30.21,Sub,,0,0,0,,to become a Thousand-Soul Flag.
+Dialogue: 0,0:15:30.37,0:15:31.97,Sub,,0,0,0,,If you can give me 300 souls,
+Dialogue: 0,0:15:32.29,0:15:33.41,Sub,,0,0,0,,I’ll give it to you.
+Dialogue: 0,0:15:48.57,0:15:50.01,Sub,,0,0,0,,Senior Brother is decisive,
+Dialogue: 0,0:15:50.69,0:15:51.89,Sub,,0,0,0,,how should I address you ?
+Dialogue: 0,0:15:52.45,0:15:53.37,Sub,,0,0,0,,Qian Mu.
+Dialogue: 0,0:15:54.37,0:15:56.25,Sub,,0,0,0,,So it’s Senior Brother Qian Mu.
+Dialogue: 0,0:15:56.93,0:15:59.09,Card,,0,0,0,,{\pos(350,449)\fad(300,200)}Soul Extracting jade
+Dialogue: 0,0:15:59.69,0:16:01.01,Sub,,0,0,0,,This jade slip
+Dialogue: 0,0:16:01.17,0:16:02.73,Sub,,0,0,0,,records how to extract souls
+Dialogue: 0,0:16:04.21,0:16:04.88,Sub,,0,0,0,,and
+Dialogue: 0,0:16:05.45,0:16:08.21,Sub,,0,0,0,,the method to prevent them from dissipating.
+Dialogue: 0,0:16:13.65,0:16:14.40,Sub,,0,0,0,,Senior Brother Qian Mu,
+Dialogue: 0,0:16:16.57,0:16:19.12,Sub,,0,0,0,,do you plan to get the Soul Sealing jade next ?
+Dialogue: 0,0:16:22.49,0:16:24.13,Sub,,0,0,0,,Senior Brother, don’t bother.
+Dialogue: 0,0:16:24.21,0:16:25.65,Sub,,0,0,0,,The Soul Sealing jade slip
+Dialogue: 0,0:16:25.77,0:16:28.53,Sub,,0,0,0,,is only accessible to Soul Formation Elders.
+Dialogue: 0,0:16:28.61,0:16:30.04,Sub,,0,0,0,,Ordinary disciples
+Dialogue: 0,0:16:30.77,0:16:33.17,Sub,,0,0,0,,only use Soul Refining and Extracting.
+Dialogue: 0,0:16:35.09,0:16:37.07,Sub,,0,0,0,,The final Soul Flag spell
+Dialogue: 0,0:16:37.21,0:16:39.32,Sub,,0,0,0,,is only for Soul Formation Elders ?
+Dialogue: 0,0:16:39.89,0:16:41.32,Sub,,0,0,0,,My Origin Soul’s recovery
+Dialogue: 0,0:16:41.65,0:16:43.40,Sub,,0,0,0,,requires even greater pressure.
+Dialogue: 0,0:16:46.49,0:16:47.40,Sub,,0,0,0,,In that case,
+Dialogue: 0,0:16:48.41,0:16:48.96,Sub,,0,0,0,,why not.
+Dialogue: 0,0:17:04.05,0:17:06.25,Sub,,0,0,0,,Elders of the Soul Refining Sect,
+Dialogue: 0,0:17:06.53,0:17:08.53,Sub,,0,0,0,,come out and fight me !
+Dialogue: 0,0:17:28.63,0:17:31.93,Music,,0,0,0,,{\fad(300,300}To let go of the consequences of my actions
+Dialogue: 0,0:17:31.93,0:17:33.65,Music,,0,0,0,,{\fad(300,300}is to ignore the law of cause and effect
+Dialogue: 0,0:17:33.69,0:17:35.59,Music,,0,0,0,,{\fad(300,300}like scattered ink.
+Dialogue: 0,0:17:36.47,0:17:43.07,Ending77,,0,0,0,,{\fad(300,300}As destiny falls
+Dialogue: 0,0:17:39.31,0:17:43.07,Ending77,,0,0,0,,{\fad(300,300}in exchange for this moment of tainted dreams.
+Dialogue: 0,0:17:43.07,0:17:50.67,Ending77,,0,0,0,,{\fad(300,300}It makes the mountains lose their colors,
+Dialogue: 0,0:17:46.31,0:17:50.67,Ending77,,0,0,0,,{\fad(300,300}wither and melt into rivers.
+Dialogue: 0,0:17:51.11,0:17:58.23,Ending77,,0,0,0,,{\fad(300,300}Who can deceive
+Dialogue: 0,0:17:53.87,0:17:58.23,Ending77,,0,0,0,,{\fad(300,300}the law of the heavens ?
+Dialogue: 0,0:17:58.55,0:18:01.55,Ending77,,0,0,0,,{\fad(300,300}Countless generations
+Dialogue: 0,0:17:59.83,0:18:01.55,Ending77,,0,0,0,,{\fad(300,300}have tried before me.
+Dialogue: 0,0:18:01.84,0:18:05.27,Ending77,,0,0,0,,{\fad(300,300}But how could I not catch my dreams
+Dialogue: 0,0:18:03.67,0:18:05.27,Ending77,,0,0,0,,{\fad(300,300}within my warm fingers ?
+Dialogue: 0,0:18:05.83,0:18:09.35,Music,,0,0,0,,{\fad(300,300}You're at my side when I'm alone
+Dialogue: 0,0:18:09.35,0:18:12.67,Music,,0,0,0,,{\fad(300,300}giving me the strength to fight the will of the heavens.
+Dialogue: 0,0:18:13.43,0:18:16.63,Music,,0,0,0,,{\fad(300,300}Fortunately, my mind was open and honest.
+Dialogue: 0,0:18:16.99,0:18:20.83,Ending77,,0,0,0,,{\fad(300,300}I'm sorry we never got to see the fireworks
+Dialogue: 0,0:18:18.83,0:18:20.83,Ending77,,0,0,0,,{\fad(300,300}in the streets.
+Dialogue: 0,0:18:20.99,0:18:25.79,Ending77,,0,0,0,,{\fad(300,300}Can I break the vortex of our destiny ?
+Dialogue: 0,0:18:22.55,0:18:25.79,Ending77,,0,0,0,,{\fad(300,300}Can I break the rules ?
+Dialogue: 0,0:18:25.80,0:18:28.51,Music,,0,0,0,,{\fad(300,300}To run towards you !
+Dialogue: 0,0:18:28.55,0:18:31.83,Music,,0,0,0,,{\fad(300,300}I will fight the law of the heavens and the law of cause and effect
+Dialogue: 0,0:18:31.83,0:18:36.47,Music,,0,0,0,,{\fad(300,300}to cut down this tribulation with my own hands
+Dialogue: 0,0:18:36.47,0:18:39.87,Music,,0,0,0,,{\fad(300,300}and break through the reincarnation cycle.
+Dialogue: 0,0:18:39.91,0:18:44.55,Music,,0,0,0,,{\fad(300,300}All of that for the stars in your eyes.
+Dialogue: 0,0:18:45.00,0:18:50.23,Music,,0,0,0,,{\fad(300,300}I wish to bend this dream for the fire in my heart.
+Dialogue: 0,0:18:50.35,0:18:54.15,Music,,0,0,0,,{\fad(300,300}If your soul is willing to wander,
+Dialogue: 0,0:18:54.15,0:18:58.79,Ending77,,0,0,0,,{\fad(300,300}can I still take your hands
+Dialogue: 0,0:18:55.83,0:18:58.79,Ending77,,0,0,0,,{\fad(300,300}and hold them tight ?
+Dialogue: 0,0:18:58.95,0:19:01.87,Music,,0,0,0,,{\fad(300,300}I will defy the heavens and prevent the stars from falling.
+Dialogue: 0,0:19:01.87,0:19:06.75,Music,,0,0,0,,{\fad(300,300}I will overthrow the Immortals and the Demons in my heart.
+Dialogue: 0,0:19:06.76,0:19:10.03,Music,,0,0,0,,{\fad(300,300}I dream of destroying
+Dialogue: 0,0:19:10.19,0:19:14.75,Music,,0,0,0,,{\fad(300,300}the shackles of our fate.
+Dialogue: 0,0:19:14.75,0:19:18.71,Music,,0,0,0,,{\fad(300,300}You're the only one that can ignore the law of cause and effect.
+Dialogue: 0,0:19:18.71,0:19:21.51,Music,,0,0,0,,{\fad(300,300}You're the hardest to let go of.
+Dialogue: 0,0:19:21.59,0:19:25.39,Music,,0,0,0,,{\fad(300,300}I want to be with you again
+Dialogue: 0,0:19:25.47,0:19:28.75,Music,,0,0,0,,{\fad(300,300}so I can look in your eyes.
+Dialogue: 0,0:19:29.03,0:19:33.99,Music,,0,0,0,,{\fad(300,1500}Even for a moment, it's worth it.
+

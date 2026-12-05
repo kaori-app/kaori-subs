@@ -1,0 +1,391 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 114_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:53.09,0:01:54.68,Sub,,0,0,0,,The rank 1000 Demon Spirit Crystal
+Dialogue: 0,0:01:55.05,0:01:57.73,Card,,0,0,0,,{\fad(300,300)\pos(1690,518)}Rank 1000\NDemon Spirit Crystal
+Dialogue: 0,0:01:55.21,0:01:57.40,Sub,,0,0,0,,can be converted into celestial spiritual energy.
+Dialogue: 0,0:01:58.13,0:02:00.16,Sub,,0,0,0,,But even if I add all the celestial jades I have,
+Dialogue: 0,0:02:00.97,0:02:03.36,Sub,,0,0,0,,it would barely be enough to reach Late stage Soul Transformation.
+Dialogue: 0,0:02:07.77,0:02:08.64,Sub,,0,0,0,,Halt, intruder !
+Dialogue: 0,0:02:11.89,0:02:14.44,Sub,,0,0,0,,I have important matters to discuss with your Commander Wang.
+Dialogue: 0,0:02:14.73,0:02:16.21,Sub,,0,0,0,,The Ancestor is in seclusion,
+Dialogue: 0,0:02:16.25,0:02:17.49,Sub,,0,0,0,,please come back later.
+Dialogue: 0,0:02:23.13,0:02:25.37,Sub,,0,0,0,,Fellow cultivator Yao, barging in rudely like this
+Dialogue: 0,0:02:25.53,0:02:27.24,Sub,,0,0,0,,isn't very polite.
+Dialogue: 0,0:02:28.45,0:02:29.88,Sub,,0,0,0,,Sorry for being rude.
+Dialogue: 0,0:02:30.73,0:02:32.52,Sub,,0,0,0,,I hope fellow cultivator Wang will forgive me
+Dialogue: 0,0:02:32.65,0:02:35.12,Sub,,0,0,0,,but I really have an urgent request.
+Dialogue: 0,0:02:35.73,0:02:36.92,Sub,,0,0,0,,If it's not worth my time,
+Dialogue: 0,0:02:37.13,0:02:38.85,Sub,,0,0,0,,then don't blame me for being impolite too.
+Dialogue: 0,0:02:49.77,0:02:50.76,Sub,,0,0,0,,Fellow cultivator Wang,
+Dialogue: 0,0:02:51.25,0:02:52.84,Sub,,0,0,0,,this matter is extremely confidential
+Dialogue: 0,0:02:53.29,0:02:54.76,Sub,,0,0,0,,so I need to be on guard.
+Dialogue: 0,0:02:55.13,0:02:56.12,Sub,,0,0,0,,I hope you don't mind.
+Dialogue: 0,0:02:56.93,0:02:58.44,Sub,,0,0,0,,This whole Demon Spirit Land
+Dialogue: 0,0:02:58.45,0:03:00.64,Sub,,0,0,0,,used to be the cultivation cave of a Celestial.
+Dialogue: 0,0:03:01.09,0:03:02.85,Sub,,0,0,0,,After the collapse of the Celestial Realm,
+Dialogue: 0,0:03:02.89,0:03:04.24,Sub,,0,0,0,,it stopped being used.
+Dialogue: 0,0:03:04.57,0:03:07.17,Sub,,0,0,0,,I accidentally found a path to that celestial cave
+Dialogue: 0,0:03:07.37,0:03:10.52,Sub,,0,0,0,,but I can't break the restrictions outside it alone.
+Dialogue: 0,0:03:11.25,0:03:13.56,Sub,,0,0,0,,I heard fellow cultivator Wang is skilled in restrictions.
+Dialogue: 0,0:03:14.13,0:03:15.52,Sub,,0,0,0,,If we successfully enter,
+Dialogue: 0,0:03:15.97,0:03:18.96,Sub,,0,0,0,,we will split the celestial artifacts inside equally between us.
+Dialogue: 0,0:03:19.37,0:03:20.32,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:03:21.17,0:03:22.96,Sub,,0,0,0,,A celestial cave is indeed worth exploring.
+Dialogue: 0,0:03:23.77,0:03:25.28,Sub,,0,0,0,,But this person isn't trustworthy.
+Dialogue: 0,0:03:25.93,0:03:27.24,Sub,,0,0,0,,I need to inquire a bit more...
+Dialogue: 0,0:03:27.97,0:03:29.84,Sub,,0,0,0,,I'm at a critical point in my cultivation.
+Dialogue: 0,0:03:30.53,0:03:31.64,Sub,,0,0,0,,I can't help you.
+Dialogue: 0,0:03:32.33,0:03:33.12,Sub,,0,0,0,,I'm sorry.
+Dialogue: 0,0:03:34.09,0:03:36.96,Sub,,0,0,0,,I presume fellow cultivator Wang is trying to breakthrough to Late stage
+Dialogue: 0,0:03:38.37,0:03:40.48,Sub,,0,0,0,,but doesn't have enough celestial jades.
+Dialogue: 0,0:03:40.85,0:03:42.08,Sub,,0,0,0,,To show my sincerity,
+Dialogue: 0,0:03:42.25,0:03:43.72,Sub,,0,0,0,,I am willing to provide fellow cultivator Wang
+Dialogue: 0,0:03:43.73,0:03:46.64,Sub,,0,0,0,,with enough celestial jades to reach Early stage Ascendant.
+Dialogue: 0,0:03:47.25,0:03:48.44,Sub,,0,0,0,,This is the deposit,
+Dialogue: 0,0:03:48.85,0:03:51.69,Sub,,0,0,0,,it should be enough to help you reach Late stage Soul Transformation.
+Dialogue: 0,0:03:52.05,0:03:53.64,Sub,,0,0,0,,I will give you the rest
+Dialogue: 0,0:03:53.73,0:03:54.64,Sub,,0,0,0,,if we
+Dialogue: 0,0:03:54.89,0:03:57.08,Sub,,0,0,0,,succeed in entering the cave.
+Dialogue: 0,0:03:57.69,0:03:59.61,Sub,,0,0,0,,As expected of the Blood Ancestor's daughter...
+Dialogue: 0,0:03:59.65,0:04:00.92,Sub,,0,0,0,,She really is extravagant.
+Dialogue: 0,0:04:01.97,0:04:03.08,Sub,,0,0,0,,This is too dangerous,
+Dialogue: 0,0:04:03.65,0:04:05.57,Sub,,0,0,0,,I'm sorry but I'm not willing to take the risk.
+Dialogue: 0,0:04:07.97,0:04:10.08,Sub,,0,0,0,,If fellow cultivator Wang is worried about safety,
+Dialogue: 0,0:04:10.45,0:04:12.12,Sub,,0,0,0,,you can take this Blood Soul Pill.
+Dialogue: 0,0:04:12.65,0:04:13.92,Sub,,0,0,0,,It will ensure your safety.
+Dialogue: 0,0:04:14.49,0:04:15.64,Sub,,0,0,0,,A Blood Soul Pill !?
+Dialogue: 0,0:04:15.97,0:04:18.33,Sub,,0,0,0,,This pill is refined by the Blood Ancestor's secret technique.
+Dialogue: 0,0:04:18.33,0:04:20.12,Sub,,0,0,0,,I've heard that even your body is completely destroyed
+Dialogue: 0,0:04:20.13,0:04:21.28,Sub,,0,0,0,,and your Origin Soul crushed,
+Dialogue: 0,0:04:21.85,0:04:24.08,Sub,,0,0,0,,you can still use this pill to reconstruct them
+Dialogue: 0,0:04:24.57,0:04:26.29,Sub,,0,0,0,,and be completely unharmed.
+Dialogue: 0,0:04:26.85,0:04:28.81,Sub,,0,0,0,,If I obtain such a life-saving treasure,
+Dialogue: 0,0:04:28.85,0:04:30.52,Sub,,0,0,0,,I would be able to escape deadly situations.
+Dialogue: 0,0:04:31.93,0:04:34.52,Sub,,0,0,0,,I've heard of this, it's the Blood Planet's treasure...
+Dialogue: 0,0:04:35.05,0:04:37.24,Sub,,0,0,0,,How is this pill used ?
+Dialogue: 0,0:04:37.53,0:04:39.32,Sub,,0,0,0,,This is my Yao Family's secret,
+Dialogue: 0,0:04:39.45,0:04:41.08,Sub,,0,0,0,,I can't reveal it so easily
+Dialogue: 0,0:04:42.49,0:04:45.72,Sub,,0,0,0,,unless... you agree to come with me.
+Dialogue: 0,0:04:46.13,0:04:48.16,Sub,,0,0,0,,I'll even give you one more
+Dialogue: 0,0:04:48.45,0:04:49.64,Sub,,0,0,0,,as payment.
+Dialogue: 0,0:04:51.93,0:04:52.72,Sub,,0,0,0,,Agreed.
+Dialogue: 0,0:04:54.45,0:04:55.88,Sub,,0,0,0,,Use the method in this jade
+Dialogue: 0,0:04:56.05,0:04:57.96,Sub,,0,0,0,,to leave a mark on the Blood Soul Pill.
+Dialogue: 0,0:04:58.45,0:05:00.92,Sub,,0,0,0,,It will link your body and Origin Soul to the pill
+Dialogue: 0,0:05:01.33,0:05:04.48,Sub,,0,0,0,,to allow you to reconstruct your body and soul.
+Dialogue: 0,0:05:05.53,0:05:06.60,Sub,,0,0,0,,Let's meet in 3 days
+Dialogue: 0,0:05:06.89,0:05:09.16,Sub,,0,0,0,,at the hour the purple demon rises
+Dialogue: 0,0:05:09.89,0:05:11.28,Sub,,0,0,0,,on top of Drum Mountain.
+Dialogue: 0,0:05:14.73,0:05:16.04,Sub,,0,0,0,,When I hold this pill,
+Dialogue: 0,0:05:16.85,0:05:19.04,Sub,,0,0,0,,it feels like we share the same blood.
+Dialogue: 0,0:05:31.41,0:05:35.25,Sub,,0,0,0,,{\fad(1000,1000)\pos(960,504)}3 days later
+Dialogue: 0,0:05:38.25,0:05:39.49,Sub,,0,0,0,,I'm going out for a bit.
+Dialogue: 0,0:05:40.53,0:05:41.49,Sub,,0,0,0,,While I'm away,
+Dialogue: 0,0:05:42.09,0:05:44.41,Sub,,0,0,0,,you two will stay in the Black Armor Barracks and wait for me.
+Dialogue: 0,0:05:44.57,0:05:45.84,Sub,,0,0,0,,Remember to cultivate.
+Dialogue: 0,0:05:46.25,0:05:47.04,Sub,,0,0,0,,Understood !
+Dialogue: 0,0:05:48.81,0:05:51.65,Card,,0,0,0,,{\fad(300,300)\pos(1740,515)}Drum Mountain\NDemon Spirit Land
+Dialogue: 0,0:05:54.05,0:05:55.92,Sub,,0,0,0,,I've given him enough celestial jades
+Dialogue: 0,0:05:56.37,0:05:57.72,Sub,,0,0,0,,but after 3 days
+Dialogue: 0,0:05:57.73,0:05:59.96,Sub,,0,0,0,,he still hasn't reached Late stage Soul Transformation.
+Dialogue: 0,0:06:00.65,0:06:02.72,Sub,,0,0,0,,It seems he isn't very talented.
+Dialogue: 0,0:06:03.77,0:06:06.04,Sub,,0,0,0,,When the purple demon reaches its peak,
+Dialogue: 0,0:06:06.85,0:06:09.36,Sub,,0,0,0,,a ray of blood-colored light will come from the compass.
+Dialogue: 0,0:06:10.01,0:06:11.04,Sub,,0,0,0,,Follow me closely.
+Dialogue: 0,0:06:16.01,0:06:18.45,Card,,0,0,0,,{\fad(300,300)\pos(257,538)}Celestial Qing Lin's cave\NDemon Spirit Land
+Dialogue: 0,0:06:17.45,0:06:18.89,Sub,,0,0,0,,Focus your mind and sit here,
+Dialogue: 0,0:06:18.89,0:06:20.28,Sub,,0,0,0,,concentrate on your domain.
+Dialogue: 0,0:06:20.85,0:06:22.52,Sub,,0,0,0,,Once recognized by the golden symbol,
+Dialogue: 0,0:06:22.77,0:06:24.64,Sub,,0,0,0,,we will walk the Revered Dragon Path.
+Dialogue: 0,0:06:33.05,0:06:34.81,Sub,,0,0,0,,The golden energy entered her body ?
+Dialogue: 0,0:06:35.49,0:06:36.44,Sub,,0,0,0,,Your turn now.
+Dialogue: 0,0:06:36.77,0:06:38.24,Sub,,0,0,0,,Yao Xixue's body
+Dialogue: 0,0:06:38.49,0:06:40.64,Sub,,0,0,0,,now gives off the pressure of a Celestial.
+Dialogue: 0,0:07:05.85,0:07:07.68,Sub,,0,0,0,,I only got a 3-strokes golden symbol.
+Dialogue: 0,0:07:08.45,0:07:10.24,Sub,,0,0,0,,He actually obtained at least 6 !
+Dialogue: 0,0:07:10.85,0:07:12.88,Sub,,0,0,0,,Could it be that his domain is superior to mine ?
+Dialogue: 0,0:07:13.73,0:07:14.76,Sub,,0,0,0,,How is that possible ?
+Dialogue: 0,0:07:20.89,0:07:21.68,Sub,,0,0,0,,Let's go.
+Dialogue: 0,0:07:22.57,0:07:24.72,Sub,,0,0,0,,Yao Xixue is very familiar with this place,
+Dialogue: 0,0:07:25.37,0:07:27.16,Sub,,0,0,0,,it's clearly not her first time entering.
+Dialogue: 0,0:07:28.05,0:07:29.64,Sub,,0,0,0,,As the Blood Ancestor's beloved daughter,
+Dialogue: 0,0:07:29.97,0:07:32.09,Sub,,0,0,0,,she should have all the celestial artifacts she needs.
+Dialogue: 0,0:07:32.13,0:07:33.88,Sub,,0,0,0,,Why does she risk coming here ?
+Dialogue: 0,0:07:33.21,0:07:36.41,Card,,0,0,0,,{\fad(300,300)\pos(1655,536)}First platform\NRevered Dragon Path
+Dialogue: 0,0:07:34.85,0:07:36.85,Sub,,0,0,0,,Her obsession with this celestial cave
+Dialogue: 0,0:07:36.85,0:07:39.17,Sub,,0,0,0,,must be because of the Blood Ancestor's orders.
+Dialogue: 0,0:07:39.65,0:07:41.04,Sub,,0,0,0,,She must have other objectives.
+Dialogue: 0,0:07:42.53,0:07:44.48,Sub,,0,0,0,,This place has 12 layers of restrictions,
+Dialogue: 0,0:07:44.65,0:07:46.36,Sub,,0,0,0,,we will take turns breaking them.
+Dialogue: 0,0:07:46.73,0:07:48.84,Sub,,0,0,0,,I'll take the first layer.
+Dialogue: 0,0:07:53.69,0:07:54.48,Sub,,0,0,0,,Seal !
+Dialogue: 0,0:07:55.05,0:07:57.32,Sub,,0,0,0,,This statue's cultivation is no less than Soul Transformation.
+Dialogue: 0,0:07:58.17,0:08:00.89,Sub,,0,0,0,,Can Yao Xixue seal it so easily ?
+Dialogue: 0,0:08:04.05,0:08:08.04,Sub,,0,0,0,,Artifacts from the Blood Planet really are something...
+Dialogue: 0,0:08:12.25,0:08:13.04,Sub,,0,0,0,,This is...
+Dialogue: 0,0:08:14.45,0:08:15.44,Sub,,0,0,0,,A golden symbol ?
+Dialogue: 0,0:08:15.89,0:08:17.72,Sub,,0,0,0,,The golden symbol in the statue
+Dialogue: 0,0:08:17.85,0:08:20.24,Sub,,0,0,0,,is almost identical to the one I just gained from my domain.
+Dialogue: 0,0:08:21.05,0:08:24.08,Sub,,0,0,0,,Could it be that these golden symbols made of celestial spiritual energy
+Dialogue: 0,0:08:24.33,0:08:26.04,Sub,,0,0,0,,were sealed inside the statues ?
+Dialogue: 0,0:08:31.13,0:08:32.52,Sub,,0,0,0,,If that's true,
+Dialogue: 0,0:08:33.49,0:08:35.52,Sub,,0,0,0,,these 12 layers of restrictions aren't obstacles
+Dialogue: 0,0:08:36.45,0:08:38.48,Sub,,0,0,0,,but an incredible opportunity !
+Dialogue: 0,0:08:44.61,0:08:47.81,Card,,0,0,0,,{\pos(1691,533)\fad(300,300)}Second platform\NRevered Dragon Path
+Dialogue: 0,0:09:01.65,0:09:03.16,Sub,,0,0,0,,If it's really made of restrictions
+Dialogue: 0,0:09:04.37,0:09:06.12,Sub,,0,0,0,,then there must be a way to lift them !
+Dialogue: 0,0:09:16.77,0:09:19.52,Sub,,0,0,0,,With his skills in restrictions, he should be able to break it directly.
+Dialogue: 0,0:09:19.97,0:09:21.68,Sub,,0,0,0,,Why is he fighting with the statue ?
+Dialogue: 0,0:09:28.97,0:09:30.00,Sub,,0,0,0,,As I thought.
+Dialogue: 0,0:09:30.69,0:09:32.28,Sub,,0,0,0,,This is the restriction's core.
+Dialogue: 0,0:09:37.53,0:09:38.24,Sub,,0,0,0,,Release !
+Dialogue: 0,0:09:51.97,0:09:54.29,Sub,,0,0,0,,Why is there a golden symbol inside the statue !?
+Dialogue: 0,0:10:04.13,0:10:05.24,Sub,,0,0,0,,This golden symbol
+Dialogue: 0,0:10:05.65,0:10:08.36,Sub,,0,0,0,,seems to have one more stroke than the one on the first platform.
+Dialogue: 0,0:10:12.93,0:10:14.32,Sub,,0,0,0,,It was an accident.
+Dialogue: 0,0:10:14.65,0:10:15.96,Sub,,0,0,0,,He just got lucky, that's all.
+Dialogue: 0,0:10:18.17,0:10:20.85,Card,,0,0,0,,{\pos(1705,549)\fad(300,300)}Third platform\NRevered Dragon Path
+Dialogue: 0,0:10:17.97,0:10:19.52,Sub,,0,0,0,,I just need to smash the statue,
+Dialogue: 0,0:10:19.93,0:10:21.04,Sub,,0,0,0,,what's so difficult about it ?
+Dialogue: 0,0:10:24.57,0:10:26.28,Sub,,0,0,0,,This time it has 3 strokes.
+Dialogue: 0,0:10:32.57,0:10:34.32,Sub,,0,0,0,,How exactly did I fail ?
+Dialogue: 0,0:10:34.65,0:10:36.24,Sub,,0,0,0,,Why aren't there any golden symbols !?
+Dialogue: 0,0:10:36.69,0:10:39.41,Card,,0,0,0,,{\pos(1653,554)\fad(300,300)}Fourth platform\NRevered Dragon Path
+Dialogue: 0,0:10:42.05,0:10:43.85,Sub,,0,0,0,,A 4-strokes golden symbol...
+Dialogue: 0,0:10:44.37,0:10:45.24,Sub,,0,0,0,,As I thought.
+Dialogue: 0,0:10:45.45,0:10:47.77,Card,,0,0,0,,{\pos(1647,530)\fad(300,300)}Fifth platform\NRevered Dragon Path
+Dialogue: 0,0:10:49.77,0:10:51.48,Sub,,0,0,0,,How exactly did he do it ?
+Dialogue: 0,0:10:56.09,0:10:58.37,Card,,0,0,0,,{\pos(1647,530)\fad(300,300)}Sixth platform\NRevered Dragon Path
+Dialogue: 0,0:10:59.37,0:11:00.01,Card,,0,0,0,,{\pos(1647,530)\fad(300,000)}Seventh platform\NRevered Dragon Path
+Dialogue: 0,0:11:00.01,0:11:01.29,Card,,0,0,0,,{\pos(1647,530)}Eighth platform\NRevered Dragon Path
+Dialogue: 0,0:11:01.29,0:11:01.73,Card,,0,0,0,,{\pos(1647,530)}Ninth platform\NRevered Dragon Path
+Dialogue: 0,0:11:01.73,0:11:02.13,Card,,0,0,0,,{\pos(1647,530)}Tenth platform\NRevered Dragon Path
+Dialogue: 0,0:11:02.13,0:11:02.77,Card,,0,0,0,,{\fad(000,300)\pos(1647,530)}Eleventh platform\NRevered Dragon Path
+Dialogue: 0,0:11:10.17,0:11:11.24,Sub,,0,0,0,,This is the last one,
+Dialogue: 0,0:11:12.33,0:11:14.16,Sub,,0,0,0,,a 12-strokes golden symbol...
+Dialogue: 0,0:11:20.09,0:11:20.88,Sub,,0,0,0,,This is...
+Dialogue: 0,0:11:21.85,0:11:22.96,Sub,,0,0,0,,the character 'Lin' ?
+Dialogue: 0,0:11:23.73,0:11:26.16,Sub,,0,0,0,,I am Qing Lin.
+Dialogue: 0,0:11:26.81,0:11:29.68,Sub,,0,0,0,,It seems the former owner of this cave was named Qing Lin.
+Dialogue: 0,0:11:32.97,0:11:34.21,Sub,,0,0,0,,Something's wrong...
+Dialogue: 0,0:11:34.65,0:11:35.84,Sub,,0,0,0,,These 12 layers of restrictions...
+Dialogue: 0,0:11:36.09,0:11:37.92,Sub,,0,0,0,,kept increasing in difficulty.
+Dialogue: 0,0:11:38.85,0:11:40.28,Sub,,0,0,0,,But with Yao Xixue's strength,
+Dialogue: 0,0:11:40.65,0:11:43.53,Sub,,0,0,0,,she could easily pass through just by using her artifacts.
+Dialogue: 0,0:11:44.33,0:11:46.48,Sub,,0,0,0,,Why did she insist on inviting me then ?
+Dialogue: 0,0:11:47.85,0:11:49.96,Sub,,0,0,0,,The restriction statues aren't the final challenge.
+Dialogue: 0,0:11:50.85,0:11:51.81,Sub,,0,0,0,,This place...
+Dialogue: 0,0:11:52.81,0:11:54.24,Sub,,0,0,0,,has other dangers.
+Dialogue: 0,0:12:15.89,0:12:17.69,Sub,,0,0,0,,Ferocious wind blocks the path.
+Dialogue: 0,0:12:19.17,0:12:20.48,Sub,,0,0,0,,We have no way back.
+Dialogue: 0,0:12:21.65,0:12:22.84,Sub,,0,0,0,,If you can survive 3 strikes,
+Dialogue: 0,0:12:23.17,0:12:25.04,Sub,,0,0,0,,you qualify to enter the cave.
+Dialogue: 0,0:12:26.53,0:12:28.36,Sub,,0,0,0,,We'll each take a strike,
+Dialogue: 0,0:12:28.65,0:12:30.52,Sub,,0,0,0,,and survive the last one together.
+Dialogue: 0,0:12:31.09,0:12:31.92,Sub,,0,0,0,,Gentleman,
+Dialogue: 0,0:12:32.77,0:12:33.60,Sub,,0,0,0,,you're first.
+Dialogue: 0,0:12:33.85,0:12:35.04,Sub,,0,0,0,,Step forward now.
+Dialogue: 0,0:12:35.65,0:12:36.44,Sub,,0,0,0,,Fellow cultivator Wang,
+Dialogue: 0,0:12:36.89,0:12:37.64,Sub,,0,0,0,,please.
+Dialogue: 0,0:12:38.25,0:12:39.52,Sub,,0,0,0,,And if I refuse ?
+Dialogue: 0,0:12:40.57,0:12:41.96,Sub,,0,0,0,,As you can see,
+Dialogue: 0,0:12:42.09,0:12:43.48,Sub,,0,0,0,,the way back is blocked.
+Dialogue: 0,0:12:43.85,0:12:46.84,Sub,,0,0,0,,All who have obtained a golden symbol
+Dialogue: 0,0:12:47.17,0:12:49.76,Sub,,0,0,0,,must enter the celestial cave in order to survive.
+Dialogue: 0,0:12:51.33,0:12:52.12,Sub,,0,0,0,,So...
+Dialogue: 0,0:12:52.97,0:12:55.04,Sub,,0,0,0,,inviting me to break restrictions was just a pretense.
+Dialogue: 0,0:12:55.97,0:12:58.04,Sub,,0,0,0,,The real reason was to have me take the strikes for you ?
+Dialogue: 0,0:12:58.25,0:13:01.56,Sub,,0,0,0,,We just need to withstand these 3 Ascendant level sword strikes together
+Dialogue: 0,0:13:02.09,0:13:04.24,Sub,,0,0,0,,and we can enter the celestial cave.
+Dialogue: 0,0:13:04.45,0:13:05.68,Sub,,0,0,0,,Fellow cultivator Yao flatters me.
+Dialogue: 0,0:13:06.69,0:13:08.48,Sub,,0,0,0,,I'm only at Middle stage Soul Transformation,
+Dialogue: 0,0:13:09.25,0:13:11.52,Sub,,0,0,0,,how can I withstand Ascendant level sword strikes ?
+Dialogue: 0,0:13:13.17,0:13:14.04,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:13:14.45,0:13:16.24,Sub,,0,0,0,,blocking the strikes with me
+Dialogue: 0,0:13:16.25,0:13:17.96,Sub,,0,0,0,,is your only path to survival.
+Dialogue: 0,0:13:18.37,0:13:19.56,Sub,,0,0,0,,Succeed and live
+Dialogue: 0,0:13:19.85,0:13:21.24,Sub,,0,0,0,,or fail and die.
+Dialogue: 0,0:13:21.57,0:13:22.12,Sub,,0,0,0,,You...
+Dialogue: 0,0:13:22.45,0:13:23.84,Sub,,0,0,0,,have no choice.
+Dialogue: 0,0:13:25.65,0:13:26.64,Sub,,0,0,0,,Don't worry,
+Dialogue: 0,0:13:27.09,0:13:29.88,Sub,,0,0,0,,didn't you already take the Blood Soul Pill ?
+Dialogue: 0,0:13:30.05,0:13:31.84,Sub,,0,0,0,,Fellow cultivator Yao is quite the schemer.
+Dialogue: 0,0:13:33.65,0:13:35.24,Sub,,0,0,0,,Likewise.
+Dialogue: 0,0:13:35.85,0:13:37.04,Sub,,0,0,0,,I hope you will
+Dialogue: 0,0:13:37.65,0:13:39.04,Sub,,0,0,0,,keep your promise.
+Dialogue: 0,0:13:46.57,0:13:48.84,Sub,,0,0,0,,With your Middle stage Soul Transformation cultivation,
+Dialogue: 0,0:13:49.33,0:13:50.64,Sub,,0,0,0,,taking a sword strike
+Dialogue: 0,0:13:50.65,0:13:52.12,Sub,,0,0,0,,won't necessarily kill you.
+Dialogue: 0,0:13:58.45,0:13:59.64,Sub,,0,0,0,,Use the Blood Soul Pill's spell now !
+Dialogue: 0,0:13:59.65,0:14:01.32,Sub,,0,0,0,,You must survive fellow cultivator Wang !
+Dialogue: 0,0:14:04.21,0:14:06.92,Sub,,0,0,0,,But if you took the fake pill I gave you...
+Dialogue: 0,0:14:07.53,0:14:09.44,Sub,,0,0,0,,you will die for sure...
+Dialogue: 0,0:14:11.45,0:14:13.04,Sub,,0,0,0,,The location of this celestial cave
+Dialogue: 0,0:14:13.05,0:14:14.88,Sub,,0,0,0,,is the ultimate secret of my Yao Family.
+Dialogue: 0,0:14:15.69,0:14:17.76,Sub,,0,0,0,,How could I let you leave alive ?
+Dialogue: 0,0:14:18.69,0:14:19.68,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:14:20.33,0:14:23.24,Sub,,0,0,0,,it should be an honor to sacrifice yourself
+Dialogue: 0,0:14:23.65,0:14:25.44,Sub,,0,0,0,,for the Yao Family.
+Dialogue: 0,0:14:27.17,0:14:28.08,Sub,,0,0,0,,The first strike
+Dialogue: 0,0:14:28.45,0:14:29.84,Sub,,0,0,0,,can be considered blocked.
+Dialogue: 0,0:14:30.65,0:14:31.68,Sub,,0,0,0,,Are you ready
+Dialogue: 0,0:14:32.13,0:14:33.68,Sub,,0,0,0,,for the second strike ?
+Dialogue: 0,0:14:34.69,0:14:35.48,Sub,,0,0,0,,Bring it on !
+Dialogue: 0,0:14:37.05,0:14:38.68,Sub,,0,0,0,,I entered this place several times.
+Dialogue: 0,0:14:38.89,0:14:39.84,Sub,,0,0,0,,The statue restrictions
+Dialogue: 0,0:14:39.85,0:14:41.32,Sub,,0,0,0,,can be passed using artifacts.
+Dialogue: 0,0:14:41.77,0:14:43.16,Sub,,0,0,0,,But for these 3 sword strikes,
+Dialogue: 0,0:14:43.45,0:14:45.52,Sub,,0,0,0,,I could only block the first 2.
+Dialogue: 0,0:14:46.17,0:14:48.16,Sub,,0,0,0,,Now that Wang Lin blocked one for me,
+Dialogue: 0,0:14:48.65,0:14:50.16,Sub,,0,0,0,,I'm sure I can win.
+Dialogue: 0,0:14:52.53,0:14:54.08,Sub,,0,0,0,,The final strike.
+Dialogue: 0,0:15:06.77,0:15:07.68,Sub,,0,0,0,,Father...
+Dialogue: 0,0:15:08.09,0:15:10.21,Sub,,0,0,0,,I didn't fail to meet your expectations !
+Dialogue: 0,0:15:10.25,0:15:11.44,Sub,,0,0,0,,I did it !
+Dialogue: 0,0:15:12.13,0:15:13.49,Sub,,0,0,0,,The Yao Family
+Dialogue: 0,0:15:14.01,0:15:15.68,Sub,,0,0,0,,might finally ascend !
+Dialogue: 0,0:15:15.85,0:15:17.08,Sub,,0,0,0,,Thank you fellow cultivator Yao,
+Dialogue: 0,0:15:17.77,0:15:19.56,Sub,,0,0,0,,for blocking 2 strikes for me.
+Dialogue: 0,0:15:19.73,0:15:20.88,Sub,,0,0,0,,You're still alive !?
+Dialogue: 0,0:15:21.05,0:15:22.40,Sub,,0,0,0,,I suspected all along
+Dialogue: 0,0:15:22.77,0:15:24.84,Sub,,0,0,0,,that the Blood Soul Pill you gave me was fake.
+Dialogue: 0,0:15:25.65,0:15:27.16,Sub,,0,0,0,,How could you have given
+Dialogue: 0,0:15:28.09,0:15:30.57,Sub,,0,0,0,,such a precious treasure to me so easily ?
+Dialogue: 0,0:15:31.69,0:15:34.44,Sub,,0,0,0,,And you were so concerned about my safety
+Dialogue: 0,0:15:35.05,0:15:36.48,Sub,,0,0,0,,that you used your Divine Sense
+Dialogue: 0,0:15:36.81,0:15:38.96,Sub,,0,0,0,,to ensure I took the pill.
+Dialogue: 0,0:15:39.89,0:15:41.32,Sub,,0,0,0,,If the pill was fake,
+Dialogue: 0,0:15:41.65,0:15:43.84,Sub,,0,0,0,,then the celestial cave was most likely real.
+Dialogue: 0,0:15:44.37,0:15:47.52,Sub,,0,0,0,,So I didn't use the celestial jades you gave me to breakthrough.
+Dialogue: 0,0:15:47.97,0:15:51.17,Sub,,0,0,0,,Instead, I converted them into a celestial crystal and stored it within my body
+Dialogue: 0,0:15:51.17,0:15:52.88,Sub,,0,0,0,,to use it to save my life.
+Dialogue: 0,0:15:53.37,0:15:56.73,Sub,,0,0,0,,So you used this celestial crystal to withstand the Ascendant sword strike
+Dialogue: 0,0:15:56.73,0:15:58.88,Sub,,0,0,0,,and then used the impact to pretend falling in the abyss.
+Dialogue: 0,0:15:59.13,0:16:00.52,Sub,,0,0,0,,Then you waited for me to withstand 2 strikes
+Dialogue: 0,0:16:00.57,0:16:01.72,Sub,,0,0,0,,and be weakened
+Dialogue: 0,0:16:02.05,0:16:03.48,Sub,,0,0,0,,to strike back...
+Dialogue: 0,0:16:03.97,0:16:05.56,Sub,,0,0,0,,Zhou Wutai told me
+Dialogue: 0,0:16:05.93,0:16:09.88,Sub,,0,0,0,,that the true use of the straw hat is to conceal your aura.
+Dialogue: 0,0:16:10.97,0:16:12.24,Sub,,0,0,0,,Don't waste your energy,
+Dialogue: 0,0:16:13.05,0:16:14.76,Sub,,0,0,0,,I've already sealed your meridians.
+Dialogue: 0,0:16:15.25,0:16:16.44,Sub,,0,0,0,,Right now, you...
+Dialogue: 0,0:16:16.77,0:16:18.96,Sub,,0,0,0,,can't even use celestial spiritual energy.
+Dialogue: 0,0:16:19.65,0:16:20.48,Sub,,0,0,0,,Wang Lin !
+Dialogue: 0,0:16:21.21,0:16:22.72,Sub,,0,0,0,,You can just kill me !
+Dialogue: 0,0:16:22.77,0:16:23.56,Sub,,0,0,0,,Kill you ?
+Dialogue: 0,0:16:24.05,0:16:26.08,Sub,,0,0,0,,I'm sure you took a Blood Soul Pill.
+Dialogue: 0,0:16:26.69,0:16:29.85,Sub,,0,0,0,,Killing you would just let you return to some blood formation.
+Dialogue: 0,0:16:30.17,0:16:32.84,Sub,,0,0,0,,But if I use my Life and Death Domain to imprison you,
+Dialogue: 0,0:16:33.09,0:16:34.32,Sub,,0,0,0,,it won't kill you
+Dialogue: 0,0:16:34.65,0:16:37.52,Sub,,0,0,0,,and your Blood Soul Pill becomes completely useless...
+Dialogue: 0,0:16:37.61,0:16:38.24,Sub,,0,0,0,,You !
+Dialogue: 0,0:16:44.37,0:16:46.04,Sub,,0,0,0,,This woman laid a death trap for me
+Dialogue: 0,0:16:46.57,0:16:49.44,Sub,,0,0,0,,by using these Ascendant level sword strikes
+Dialogue: 0,0:16:50.05,0:16:51.88,Sub,,0,0,0,,and the fake Blood Soul Pill.
+Dialogue: 0,0:16:52.37,0:16:54.52,Sub,,0,0,0,,What kind of celestial treasure is in this cave
+Dialogue: 0,0:16:54.89,0:16:57.32,Sub,,0,0,0,,to make her go though so much effort ?
+Dialogue: 0,0:16:58.25,0:16:59.92,Sub,,0,0,0,,The remnant soul of the celestial cave
+Dialogue: 0,0:17:00.49,0:17:02.44,Sub,,0,0,0,,welcomes Master.
+Dialogue: 0,0:17:10.53,0:17:12.24,Sub,,0,0,0,,This is the celestial cave token.
+Dialogue: 0,0:17:12.77,0:17:15.64,Sub,,0,0,0,,Holding this token allows free entry and exit from the cave.
+Dialogue: 0,0:17:16.53,0:17:17.44,Sub,,0,0,0,,Master,
+Dialogue: 0,0:17:18.17,0:17:19.48,Sub,,0,0,0,,please enter the cave.
+Dialogue: 0,0:17:22.69,0:17:24.92,Sub,,0,0,0,,This token is almost identical
+Dialogue: 0,0:17:24.93,0:17:26.44,Sub,,0,0,0,,to the one I saw in the Tide Abyss...
+Dialogue: 0,0:17:28.13,0:17:29.68,Sub,,0,0,0,,Master of this celestial cave ?
+Dialogue: 0,0:17:31.09,0:17:32.04,Sub,,0,0,0,,No wonder.
+Dialogue: 0,0:17:34.89,0:17:38.05,Card Hard,,0,0,0,,{\pos(1615,513)\fad(300,300)}Inside Qing Lin's Celestial Cave\NDemon Spirit Land
+Dialogue: 0,0:17:36.93,0:17:39.33,Sub,,0,0,0,,It's similar to palaces of the Celestial Realm...
+Dialogue: 0,0:17:39.97,0:17:41.92,Sub,,0,0,0,,It's entirely made of celestial jades...
+Dialogue: 0,0:17:47.25,0:17:49.17,Sub,,0,0,0,,The restrictions here operate both as a whole
+Dialogue: 0,0:17:49.17,0:17:50.16,Sub,,0,0,0,,and individually.
+Dialogue: 0,0:17:51.33,0:17:53.12,Sub,,0,0,0,,It must be legendary celestial restrictions...
+Dialogue: 0,0:17:54.53,0:17:55.96,Sub,,0,0,0,,With my current knowledge,
+Dialogue: 0,0:17:56.65,0:17:58.72,Sub,,0,0,0,,I can't see through any of them.
+Dialogue: 0,0:18:06.57,0:18:10.04,Sub,,0,0,0,,It seems there was another Master of this place before me.
+Dialogue: 0,0:18:11.65,0:18:12.68,Sub,,0,0,0,,This technique...
+Dialogue: 0,0:18:13.25,0:18:16.73,Sub,,0,0,0,,Could it be the 18 Plum Blossom Restriction from the ancient cultivation world !?
+Dialogue: 0,0:18:29.25,0:18:31.80,Sub,,0,0,0,,Although my predecessor already drank most of the wine,
+Dialogue: 0,0:18:32.41,0:18:33.84,Sub,,0,0,0,,there are still 10 drops left.
+Dialogue: 0,0:18:34.69,0:18:36.04,Sub,,0,0,0,,This celestial wine
+Dialogue: 0,0:18:36.77,0:18:38.24,Sub,,0,0,0,,is definitely no ordinary thing.
+Dialogue: 0,0:18:47.49,0:18:48.92,Sub,,0,0,0,,The celestial wine is mellow...
+Dialogue: 0,0:18:49.49,0:18:51.24,Sub,,0,0,0,,It can even intoxicate the Origin Soul...
+Dialogue: 0,0:18:52.29,0:18:53.64,Sub,,0,0,0,,At the time, I didn't expect
+Dialogue: 0,0:18:54.41,0:18:55.56,Sub,,0,0,0,,that this intoxication
+Dialogue: 0,0:18:56.69,0:18:58.44,Sub,,0,0,0,,would last a full year.
+Dialogue: 0,0:19:08.20,0:19:13.84,Music,,0,0,0,,{\fad(1000,700)}I've been walking this path for endless years
+Dialogue: 0,0:19:10.50,0:19:13.84,Music,,0,0,0,,{\fad(1000,700)}just to catch a glimpse of your silhouette.
+Dialogue: 0,0:19:14.48,0:19:19.44,Music,,0,0,0,,{\fad(1000,700)}Is it the compass of fate
+Dialogue: 0,0:19:16.32,0:19:19.44,Music,,0,0,0,,{\fad(1000,700)}that wrote this outcome for us ?
+Dialogue: 0,0:19:19.60,0:19:25.36,Music,,0,0,0,,{\fad(1000,700)}The heavens want to erase your existence,
+Dialogue: 0,0:19:25.48,0:19:31.08,Music,,0,0,0,,{\fad(1000,700)}that's the obsession guiding me.
+Dialogue: 0,0:19:31.36,0:19:36.68,Music,,0,0,0,,{\fad(1000,700)}Is this the path to uncover
+Dialogue: 0,0:19:33.24,0:19:36.68,Music,,0,0,0,,{\fad(1000,700)}truths from falsehoods ?
+Dialogue: 0,0:19:36.96,0:19:42.28,Music,,0,0,0,,{\fad(1000,700)}In a world of murk and shadow,
+Dialogue: 0,0:19:38.86,0:19:42.28,Music,,0,0,0,,{\fad(1000,700)}only the flame of truth can light the way.
+Dialogue: 0,0:19:42.32,0:19:48.00,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:19:45.20,0:19:48.00,Music,,0,0,0,,{\fad(1000,500)}being carried by the waves.
+Dialogue: 0,0:19:48.44,0:19:52.64,Music,,0,0,0,,{\fad(1000,500)}Look at them all,
+Dialogue: 0,0:19:50.60,0:19:52.64,Music,,0,0,0,,{\fad(500,500)}being drowned.
+Dialogue: 0,0:19:52.72,0:19:55.96,Music,,0,0,0,,{\fad(800,500)}I don't want to believe in whoever decides fate,
+Dialogue: 0,0:19:56.00,0:19:59.04,Music,,0,0,0,,{\fad(800,300)}I will let the world refine my soul.
+Dialogue: 0,0:19:59.17,0:20:04.60,Music,,0,0,0,,{\fad(800,500)}So what if I become an Immortal and defy the heavens ?
+Dialogue: 0,0:20:00.86,0:20:04.60,Music,,0,0,0,,{\fad(1000,500)}I will fight.
+Dialogue: 0,0:20:04.60,0:20:07.72,Music,,0,0,0,,{\fad(500,500)}I'll break through the abyss of despair
+Dialogue: 0,0:20:07.72,0:20:10.76,Music,,0,0,0,,{\fad(500,500)}to finally learn who I really am.
+Dialogue: 0,0:20:10.76,0:20:16.12,Music,,0,0,0,,{\fad(500,300)}My body is stained by the bloody color of slaughter,
+Dialogue: 0,0:20:12.64,0:20:16.12,Music,,0,0,0,,{\fad(800,300)}I embrace this obsession.
+Dialogue: 0,0:20:16.12,0:20:19.08,Music,,0,0,0,,{\fad(500,300)}I won't glance back at the wasteland I left behind.
+Dialogue: 0,0:20:19.08,0:20:21.88,Music,,0,0,0,,{\fad(300,100)}Even if this suffering shatters my soul
+Dialogue: 0,0:20:21.88,0:20:27.36,Music,,0,0,0,,{\fad(500,700)}and I'm reborn countless times in hell,
+Dialogue: 0,0:20:23.92,0:20:27.36,Music,,0,0,0,,{\fad(500,700)}I'll still fight.
+Dialogue: 0,0:20:27.56,0:20:30.72,Music,,0,0,0,,{\fad(500,500)}It's hard to avoid loneliness
+Dialogue: 0,0:20:30.72,0:20:33.76,Music,,0,0,0,,{\fad(500,500)}when you are above everyone else.
+Dialogue: 0,0:20:33.76,0:20:39.44,Music,,0,0,0,,{\fad(500,500)}Can a moth that has witnessed the flames of a Suzaku
+Dialogue: 0,0:20:36.08,0:20:39.44,Music,,0,0,0,,{\fad(500,500)}be afraid of a firefly ?
+

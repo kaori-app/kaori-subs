@@ -1,0 +1,424 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Raw]Renegade Immortal - Xian Ni Episode 94_4k
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Ending77,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.41,0:00:07.18,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.18,0:00:11.13,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.61,0:00:15.86,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.86,0:00:21.02,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.29,0:00:25.01,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.41,0:00:28.26,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.26,0:00:33.53,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.73,0:00:37.49,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.85,0:00:40.49,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.89,0:00:44.86,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.86,0:00:47.85,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:48.01,0:00:50.70,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.72,0:00:54.05,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.29,0:00:57.22,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.22,0:01:00.30,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.46,0:01:03.18,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.18,0:01:06.62,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.70,0:01:19.06,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.22,0:01:22.14,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.30,0:01:25.26,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.38,0:01:28.22,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.22,0:01:32.86,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.61,0:01:43.49,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:49.53,0:01:52.29,Card,,0,0,0,,{\pos(1494,495)\fad(300,300)}Forbidden Area\NSoul Refining Sect
+Dialogue: 0,0:01:58.37,0:02:00.08,Sub,,0,0,0,,Little friend Ceng Niu,
+Dialogue: 0,0:02:01.01,0:02:02.40,Sub,,0,0,0,,you're finally back.
+Dialogue: 0,0:02:04.45,0:02:05.44,Sub,,0,0,0,,This place
+Dialogue: 0,0:02:06.13,0:02:08.81,Sub,,0,0,0,,is the Soul Refining Sect's forbidden area.
+Dialogue: 0,0:02:09.13,0:02:12.04,Sub,,0,0,0,,Only those who have mastered Soul Sealing
+Dialogue: 0,0:02:12.25,0:02:13.56,Sub,,0,0,0,,can enter it.
+Dialogue: 0,0:02:14.21,0:02:15.49,Sub,,0,0,0,,Death aura...
+Dialogue: 0,0:02:16.17,0:02:17.76,Sub,,0,0,0,,He's at the end of his lifespan...
+Dialogue: 0,0:02:18.49,0:02:19.85,Sub,,0,0,0,,Senior...you...
+Dialogue: 0,0:02:20.57,0:02:21.93,Sub,,0,0,0,,It's alright.
+Dialogue: 0,0:02:22.33,0:02:24.44,Sub,,0,0,0,,I still have a few years left.
+Dialogue: 0,0:02:25.13,0:02:26.72,Sub,,0,0,0,,I won’t die too soon.
+Dialogue: 0,0:02:27.93,0:02:29.53,Sub,,0,0,0,,I must thank Senior
+Dialogue: 0,0:02:29.89,0:02:31.09,Sub,,0,0,0,,regarding the Soul Flag.
+Dialogue: 0,0:02:31.09,0:02:32.92,Sub,,0,0,0,,It's fine as long as it helped you.
+Dialogue: 0,0:02:33.53,0:02:34.52,Sub,,0,0,0,,In these short years,
+Dialogue: 0,0:02:34.97,0:02:37.33,Sub,,0,0,0,,your cultivation level has increased a lot.
+Dialogue: 0,0:02:37.53,0:02:40.17,Sub,,0,0,0,,You're already at the point where you need to absorb
+Dialogue: 0,0:02:40.25,0:02:42.69,Sub,,0,0,0,,celestial spiritual energy to refine your body.
+Dialogue: 0,0:02:42.93,0:02:44.04,Sub,,0,0,0,,This old man
+Dialogue: 0,0:02:44.69,0:02:47.24,Sub,,0,0,0,,can lend you a hand with that.
+Dialogue: 0,0:02:53.05,0:02:54.88,Sub,,0,0,0,,But this help
+Dialogue: 0,0:02:55.45,0:02:57.04,Sub,,0,0,0,,comes with a price.
+Dialogue: 0,0:02:58.13,0:02:59.53,Sub,,0,0,0,,Senior, please speak.
+Dialogue: 0,0:03:01.97,0:03:06.61,Sub,,0,0,0,,These tablets are from all the past Soul Transformation cultivators of the sect.
+Dialogue: 0,0:03:06.77,0:03:08.92,Sub,,0,0,0,,I entrust the Soul Refining Sect to you
+Dialogue: 0,0:03:09.89,0:03:12.04,Sub,,0,0,0,,in front of all the ancestors.
+Dialogue: 0,0:03:13.05,0:03:15.44,Sub,,0,0,0,,And what I ask of you in return
+Dialogue: 0,0:03:16.49,0:03:19.32,Sub,,0,0,0,,is that you protect the Billion-Soul Flag.
+Dialogue: 0,0:03:19.69,0:03:21.33,Sub,,0,0,0,,As long as it exists,
+Dialogue: 0,0:03:21.41,0:03:23.68,Sub,,0,0,0,,the Soul Refining Sect will live.
+Dialogue: 0,0:03:24.25,0:03:25.96,Sub,,0,0,0,,This planet is too small
+Dialogue: 0,0:03:26.45,0:03:28.68,Sub,,0,0,0,,to hold someone like you, Ceng Niu.
+Dialogue: 0,0:03:29.21,0:03:31.45,Sub,,0,0,0,,When you leave this place one day,
+Dialogue: 0,0:03:31.45,0:03:33.04,Sub,,0,0,0,,you must find a place suitable
+Dialogue: 0,0:03:33.65,0:03:34.92,Sub,,0,0,0,,for our Soul Refining Sect.
+Dialogue: 0,0:03:35.37,0:03:38.00,Sub,,0,0,0,,You must also build 999 heaven-reaching towers
+Dialogue: 0,0:03:38.57,0:03:40.32,Sub,,0,0,0,,to fulfill our sect's dream
+Dialogue: 0,0:03:41.13,0:03:42.24,Sub,,0,0,0,,by making us
+Dialogue: 0,0:03:42.69,0:03:44.80,Sub,,0,0,0,,a rank 6 cultivation country !
+Dialogue: 0,0:03:49.05,0:03:50.33,Sub,,0,0,0,,I accept.
+Dialogue: 0,0:03:57.73,0:03:58.76,Sub,,0,0,0,,Senior Brother,
+Dialogue: 0,0:03:59.49,0:04:02.64,Sub,,0,0,0,,I have gambled everything on your divination.
+Dialogue: 0,0:04:03.17,0:04:04.44,Sub,,0,0,0,,I hope that
+Dialogue: 0,0:04:05.81,0:04:08.00,Sub,,0,0,0,,this gamble will pay off in the end.
+Dialogue: 0,0:04:09.85,0:04:11.52,Sub,,0,0,0,,Our reserves of celestial jades
+Dialogue: 0,0:04:11.73,0:04:13.64,Sub,,0,0,0,,aren't enough for your Soul Transformation.
+Dialogue: 0,0:04:14.49,0:04:16.56,Sub,,0,0,0,,I'll take you to gather more celestial jades.
+Dialogue: 0,0:04:17.45,0:04:18.93,Sub,,0,0,0,,Are there other places
+Dialogue: 0,0:04:18.97,0:04:20.93,Sub,,0,0,0,,besides the Celestial Realm ?
+Dialogue: 0,0:04:21.25,0:04:23.28,Sub,,0,0,0,,Friends will help us.
+Dialogue: 0,0:04:27.77,0:04:30.13,Card,,0,0,0,,{\fad(300,000)\pos(1554,469)}Demonic Insect Sect
+Dialogue: 0,0:04:30.49,0:04:32.72,Sub,,0,0,0,,Mice of the Demonic Insect Sect,
+Dialogue: 0,0:04:33.37,0:04:35.76,Sub,,0,0,0,,your grandfather Du Tian has come !
+Dialogue: 0,0:04:36.17,0:04:38.04,Sub,,0,0,0,,Quickly hand over the celestial jades !
+Dialogue: 0,0:04:42.93,0:04:44.81,Card,,0,0,0,,{\pos(1535,540)\fad(300,000)}Yan Hong\NDemonic Insect Sect Ancestor\NEarly stage Soul Transformation
+Dialogue: 0,0:04:45.08,0:04:47.97,Card,,0,0,0,,{\pos(1548,537)\fad(300,000)}Cha Zi\NDemonic Insect Sect Ancestor\NEarly stage Soul Transformation
+Dialogue: 0,0:04:45.37,0:04:46.85,Sub,,0,0,0,,Old ghost Du Tian,
+Dialogue: 0,0:04:46.85,0:04:48.20,Sub,,0,0,0,,there are no more celestial jades !
+Dialogue: 0,0:04:48.33,0:04:49.64,Sub,,0,0,0,,Really ?
+Dialogue: 0,0:04:54.85,0:04:56.44,Sub,,0,0,0,,Give me the celestial jades
+Dialogue: 0,0:04:56.77,0:04:57.92,Sub,,0,0,0,,and I'll leave.
+Dialogue: 0,0:04:58.25,0:04:59.28,Sub,,0,0,0,,If you don't,
+Dialogue: 0,0:04:59.81,0:05:01.56,Sub,,0,0,0,,I won't fight you,
+Dialogue: 0,0:05:01.89,0:05:04.36,Sub,,0,0,0,,but I'll kill all the insects of this swamp.
+Dialogue: 0,0:05:04.69,0:05:07.16,Sub,,0,0,0,,I'll exterminate them all !
+Dialogue: 0,0:05:08.49,0:05:10.37,Sub,,0,0,0,,The Soul Refining Sect are all crazy.
+Dialogue: 0,0:05:10.37,0:05:11.76,Sub,,0,0,0,,When their lifespan is almost up,
+Dialogue: 0,0:05:11.89,0:05:13.08,Sub,,0,0,0,,they fearlessly
+Dialogue: 0,0:05:13.57,0:05:14.77,Sub,,0,0,0,,use this Soul Flag
+Dialogue: 0,0:05:14.81,0:05:16.00,Sub,,0,0,0,,to steal celestial jades...
+Dialogue: 0,0:05:20.25,0:05:21.33,Sub,,0,0,0,,Old ghost,
+Dialogue: 0,0:05:21.37,0:05:22.78,Sub,,0,0,0,,if you dare attack,
+Dialogue: 0,0:05:22.85,0:05:24.38,Sub,,0,0,0,,the Junior beside you
+Dialogue: 0,0:05:24.41,0:05:25.32,Sub,,0,0,0,,will die for sure !
+Dialogue: 0,0:05:31.25,0:05:31.88,Sub,,0,0,0,,Do you
+Dialogue: 0,0:05:32.73,0:05:35.16,Sub,,0,0,0,,still think I will die today ?
+Dialogue: 0,0:05:40.21,0:05:42.92,Sub,,0,0,0,,How can a Soul Formation cultivator have a celestial artifact ?
+Dialogue: 0,0:05:43.69,0:05:45.00,Sub,,0,0,0,,Who the hell are you !?
+Dialogue: 0,0:05:45.29,0:05:45.92,Sub,,0,0,0,,I am
+Dialogue: 0,0:05:46.61,0:05:47.64,Sub,,0,0,0,,Ceng Niu.
+Dialogue: 0,0:05:48.65,0:05:51.49,Sub,,0,0,0,,He's the one that killed Li Yuanfeng and the Giant Demon Ancestor
+Dialogue: 0,0:05:51.49,0:05:53.36,Sub,,0,0,0,,while at Soul Formation, Ceng Niu !
+Dialogue: 0,0:05:53.85,0:05:54.64,Sub,,0,0,0,,Enough talk.
+Dialogue: 0,0:05:55.09,0:05:56.13,Sub,,0,0,0,,Same rules,
+Dialogue: 0,0:05:56.17,0:05:57.64,Sub,,0,0,0,,give me half of your celestial jades.
+Dialogue: 0,0:06:00.37,0:06:00.84,Sub,,0,0,0,,Take them
+Dialogue: 0,0:06:01.73,0:06:03.12,Sub,,0,0,0,,and don't ever come back !
+Dialogue: 0,0:06:05.01,0:06:05.81,Sub,,0,0,0,,See ?
+Dialogue: 0,0:06:05.97,0:06:08.48,Sub,,0,0,0,,I told you friends would help us.
+Dialogue: 0,0:06:12.05,0:06:14.44,Sub,,0,0,0,,Last time, my master stole a lot from them
+Dialogue: 0,0:06:15.09,0:06:16.48,Sub,,0,0,0,,yet they still have this many left !
+Dialogue: 0,0:06:17.05,0:06:18.21,Sub,,0,0,0,,However...
+Dialogue: 0,0:06:18.41,0:06:19.80,Sub,,0,0,0,,It's still not enough.
+Dialogue: 0,0:06:20.45,0:06:21.73,Sub,,0,0,0,,It doesn't matter.
+Dialogue: 0,0:06:21.78,0:06:23.61,Sub,,0,0,0,,If one isn't enough, rob two.
+Dialogue: 0,0:06:24.17,0:06:26.09,Sub,,0,0,0,,If two aren't enough, rob three !
+Dialogue: 0,0:06:26.45,0:06:28.32,Sub,,0,0,0,,With the Billion-Soul Flag in hand,
+Dialogue: 0,0:06:28.65,0:06:30.60,Sub,,0,0,0,,we can go all around the planet.
+Dialogue: 0,0:06:32.09,0:06:32.72,Sub,,0,0,0,,Let's go,
+Dialogue: 0,0:06:32.77,0:06:33.68,Sub,,0,0,0,,next target !
+Dialogue: 0,0:06:35.37,0:06:37.05,Sub,,0,0,0,,The Soul Refining Sect
+Dialogue: 0,0:06:37.13,0:06:38.52,Sub,,0,0,0,,really is something.
+Dialogue: 0,0:07:04.57,0:07:05.36,Sub,,0,0,0,,Alright,
+Dialogue: 0,0:07:05.85,0:07:07.76,Sub,,0,0,0,,these celestial jades should suffice.
+Dialogue: 0,0:07:08.45,0:07:10.64,Sub,,0,0,0,,If you need more later,
+Dialogue: 0,0:07:11.45,0:07:13.12,Sub,,0,0,0,,you must steal them yourself.
+Dialogue: 0,0:07:14.25,0:07:15.85,Sub,,0,0,0,,Little friend Ceng Niu,
+Dialogue: 0,0:07:16.33,0:07:17.08,Sub,,0,0,0,,remember this.
+Dialogue: 0,0:07:17.57,0:07:18.76,Sub,,0,0,0,,In the cultivation world,
+Dialogue: 0,0:07:19.25,0:07:21.56,Sub,,0,0,0,,the best way to get celestial jades is to steal them.
+Dialogue: 0,0:07:22.37,0:07:23.41,Sub,,0,0,0,,In the future,
+Dialogue: 0,0:07:23.45,0:07:26.12,Sub,,0,0,0,,you must take the Billion-Soul Flag and do the same.
+Dialogue: 0,0:07:26.69,0:07:29.64,Sub,,0,0,0,,Don't tarnish our Soul Refining Sect's reputation !
+Dialogue: 0,0:07:30.05,0:07:30.77,Sub,,0,0,0,,Okay.
+Dialogue: 0,0:07:31.21,0:07:32.77,Sub,,0,0,0,,But either you steal everything
+Dialogue: 0,0:07:32.89,0:07:34.29,Sub,,0,0,0,,or you steal nothing !
+Dialogue: 0,0:07:36.85,0:07:38.40,Sub,,0,0,0,,Good, good, good.
+Dialogue: 0,0:07:39.85,0:07:42.28,Sub,,0,0,0,,But planet Suzaku is too small.
+Dialogue: 0,0:07:43.41,0:07:44.64,Sub,,0,0,0,,In my youth,
+Dialogue: 0,0:07:44.77,0:07:46.76,Sub,,0,0,0,,I once visited Planet Tian Yun.
+Dialogue: 0,0:07:47.25,0:07:49.44,Sub,,0,0,0,,It's 10 times larger than planet Suzaku,
+Dialogue: 0,0:07:50.05,0:07:51.16,Sub,,0,0,0,,has many sects
+Dialogue: 0,0:07:51.49,0:07:52.80,Sub,,0,0,0,,and abundant resources.
+Dialogue: 0,0:07:53.93,0:07:55.72,Sub,,0,0,0,,If not for my lack of strength,
+Dialogue: 0,0:07:56.29,0:07:57.88,Sub,,0,0,0,,I'd have plundered it !
+Dialogue: 0,0:07:58.05,0:07:59.60,Sub,,0,0,0,,It would've been thrilling.
+Dialogue: 0,0:08:01.05,0:08:02.57,Sub,,0,0,0,,Planet Tian Yun...
+Dialogue: 0,0:08:03.57,0:08:06.29,Sub,,0,0,0,,The All-Seer lives on planet Tian Yun.
+Dialogue: 0,0:08:06.37,0:08:08.45,Sub,,0,0,0,,His cultivation is unfathomable
+Dialogue: 0,0:08:08.85,0:08:10.64,Sub,,0,0,0,,He is rumored to hold a position
+Dialogue: 0,0:08:11.09,0:08:12.84,Sub,,0,0,0,,in the Cultivation Alliance.
+Dialogue: 0,0:08:13.45,0:08:16.20,Sub,,0,0,0,,He is far beyond our insignificant Zhuque Zi.
+Dialogue: 0,0:08:17.93,0:08:19.88,Sub,,0,0,0,,I am the All-Seer.
+Dialogue: 0,0:08:20.69,0:08:23.68,Sub,,0,0,0,,If you can leave this waste of a planet,
+Dialogue: 0,0:08:24.13,0:08:25.85,Sub,,0,0,0,,then come find me on planet Tian Yun
+Dialogue: 0,0:08:25.85,0:08:27.60,Sub,,0,0,0,,to become my honorary disciple
+Dialogue: 0,0:08:28.05,0:08:30.00,Sub,,0,0,0,,and follow me for 100 years.
+Dialogue: 0,0:08:30.65,0:08:32.97,Sub,,0,0,0,,Once I have settled things on planet Suzaku,
+Dialogue: 0,0:08:33.65,0:08:35.24,Sub,,0,0,0,,I must go to Planet Tian Yun.
+Dialogue: 0,0:08:47.25,0:08:48.63,Sub,,0,0,0,,It's the Forsaken Immortal Clan,
+Dialogue: 0,0:08:48.69,0:08:50.65,Sub,,0,0,0,,they're heading for the Suzaku Continent.
+Dialogue: 0,0:08:51.57,0:08:54.48,Sub,,0,0,0,,I didn't expect a second attack so soon.
+Dialogue: 0,0:08:55.05,0:08:56.73,Sub,,0,0,0,,Let's not get involved
+Dialogue: 0,0:08:56.89,0:08:58.49,Sub,,0,0,0,,and quickly return to the sect.
+Dialogue: 0,0:09:06.49,0:09:07.88,Sub,,0,0,0,,The Soul Refining Sect...
+Dialogue: 0,0:09:09.33,0:09:10.04,Sub,,0,0,0,,Mu Ye,
+Dialogue: 0,0:09:10.77,0:09:12.64,Sub,,0,0,0,,go meet up with Junior Patriarch,
+Dialogue: 0,0:09:13.01,0:09:14.48,Sub,,0,0,0,,I'll catch up with you.
+Dialogue: 0,0:09:14.73,0:09:15.61,Sub,,0,0,0,,Understood.
+Dialogue: 0,0:09:30.45,0:09:32.48,Sub,,0,0,0,,You two from the Soul Refining Sect,
+Dialogue: 0,0:09:35.45,0:09:38.65,Card,,0,0,0,,{\pos(375,570)\fad(300,300)}Cui Zhi\NFifth Ancestor of the\NForsaken Immortal Clan \N9-Leaf Shaman
+Dialogue: 0,0:09:35.73,0:09:37.56,Sub,,0,0,0,,hand over your artifacts.
+Dialogue: 0,0:09:40.93,0:09:42.40,Sub,,0,0,0,,A 9-Leaf Shaman...
+Dialogue: 0,0:09:43.25,0:09:45.48,Sub,,0,0,0,,I heard that in the great war thousands of years ago,
+Dialogue: 0,0:09:45.85,0:09:50.21,Sub,,0,0,0,,your Soul Refining Sect dominated the battlefield with the Billion-Soul Flag.
+Dialogue: 0,0:09:51.49,0:09:52.84,Sub,,0,0,0,,Let me see
+Dialogue: 0,0:09:53.25,0:09:54.93,Sub,,0,0,0,,if the power of this artifact
+Dialogue: 0,0:09:54.93,0:09:56.01,Sub,,0,0,0,,is real
+Dialogue: 0,0:09:56.01,0:09:57.04,Sub,,0,0,0,,or not !
+Dialogue: 0,0:09:59.01,0:10:00.92,Sub,,0,0,0,,You aren't worthy of the Billion Soul Flag.
+Dialogue: 0,0:10:01.77,0:10:02.60,Sub,,0,0,0,,However...
+Dialogue: 0,0:10:03.29,0:10:04.52,Sub,,0,0,0,,Little friend Ceng Niu,
+Dialogue: 0,0:10:05.33,0:10:07.04,Sub,,0,0,0,,the sects we robbed before
+Dialogue: 0,0:10:07.29,0:10:08.48,Sub,,0,0,0,,were just small fry.
+Dialogue: 0,0:10:09.05,0:10:10.08,Sub,,0,0,0,,Take this chance
+Dialogue: 0,0:10:11.05,0:10:13.04,Sub,,0,0,0,,to witness the true power
+Dialogue: 0,0:10:13.25,0:10:15.32,Sub,,0,0,0,,of the Billion-Soul Flag.
+Dialogue: 0,0:10:16.45,0:10:17.72,Sub,,0,0,0,,Watch closely !
+Dialogue: 0,0:10:19.29,0:10:20.68,Sub,,0,0,0,,500 million souls,
+Dialogue: 0,0:10:21.41,0:10:22.80,Sub,,0,0,0,,13 primary souls,
+Dialogue: 0,0:10:23.21,0:10:23.68,Sub,,0,0,0,,come out !
+Dialogue: 0,0:10:24.93,0:10:25.64,Sub,,0,0,0,,Remember,
+Dialogue: 0,0:10:26.05,0:10:27.60,Sub,,0,0,0,,the essence
+Dialogue: 0,0:10:28.45,0:10:30.73,Sub,,0,0,0,,of the Billion-Soul Flag's power
+Dialogue: 0,0:10:31.29,0:10:32.44,Sub,,0,0,0,,is merging.
+Dialogue: 0,0:10:33.57,0:10:36.00,Sub,,0,0,0,,There is no fixed method of using it.
+Dialogue: 0,0:10:37.93,0:10:38.97,Sub,,0,0,0,,Formation,
+Dialogue: 0,0:10:39.13,0:10:39.64,Sub,,0,0,0,,activate !
+Dialogue: 0,0:10:40.57,0:10:43.28,Sub,,0,0,0,,The 6th generation ancestor excelled in formations.
+Dialogue: 0,0:10:43.93,0:10:45.44,Sub,,0,0,0,,In his hands, this flag
+Dialogue: 0,0:10:45.73,0:10:47.68,Sub,,0,0,0,,became a tool for formations.
+Dialogue: 0,0:10:47.85,0:10:49.20,Sub,,0,0,0,,Thirteen Souls Formation...
+Dialogue: 0,0:10:50.25,0:10:51.32,Sub,,0,0,0,,Soul Refining !
+Dialogue: 0,0:11:04.85,0:11:06.96,Sub,,0,0,0,,This formation can extract souls ?
+Dialogue: 0,0:11:07.57,0:11:08.52,Sub,,0,0,0,,Interesting.
+Dialogue: 0,0:11:11.33,0:11:11.89,Sub,,0,0,0,,Break !
+Dialogue: 0,0:11:20.17,0:11:21.72,Sub,,0,0,0,,Glass Cauldrons !
+Dialogue: 0,0:11:25.89,0:11:26.52,Sub,,0,0,0,,Refine !
+Dialogue: 0,0:11:29.05,0:11:30.36,Sub,,0,0,0,,A 9-Leaf Shaman
+Dialogue: 0,0:11:30.85,0:11:32.60,Sub,,0,0,0,,is equivalent to Early stage Ascendant.
+Dialogue: 0,0:11:33.57,0:11:35.24,Sub,,0,0,0,,He isn't weak.
+Dialogue: 0,0:11:35.93,0:11:37.56,Sub,,0,0,0,,Is this all
+Dialogue: 0,0:11:38.45,0:11:40.96,Sub,,0,0,0,,the Billion-Soul Flag can do ?
+Dialogue: 0,0:11:43.29,0:11:46.00,Sub,,0,0,0,,Do you know why the Billion-Soul Flag
+Dialogue: 0,0:11:46.73,0:11:49.76,Sub,,0,0,0,,is feared even by Ascendants ?
+Dialogue: 0,0:11:50.49,0:11:52.60,Sub,,0,0,0,,I will show it to you today !
+Dialogue: 0,0:11:55.41,0:11:58.08,Sub,,0,0,0,,The 10th ancestor's domain was devouring.
+Dialogue: 0,0:11:58.49,0:11:59.64,Sub,,0,0,0,,In his hands,
+Dialogue: 0,0:12:00.21,0:12:01.84,Sub,,0,0,0,,the flag devoured souls
+Dialogue: 0,0:12:02.33,0:12:04.20,Sub,,0,0,0,,to make him stronger.
+Dialogue: 0,0:12:05.01,0:12:06.52,Sub,,0,0,0,,500 million souls
+Dialogue: 0,0:12:07.49,0:12:09.77,Sub,,0,0,0,,and 13 primary souls merged together.
+Dialogue: 0,0:12:11.13,0:12:12.64,Sub,,0,0,0,,Senior Du Tian's cultivation
+Dialogue: 0,0:12:13.49,0:12:14.44,Sub,,0,0,0,,has reached
+Dialogue: 0,0:12:16.25,0:12:17.72,Sub,,0,0,0,,Middle stage Ascendant !
+Dialogue: 0,0:12:27.85,0:12:28.44,Sub,,0,0,0,,Scram !
+Dialogue: 0,0:12:29.29,0:12:31.52,Sub,,0,0,0,,This old man won't kill you today.
+Dialogue: 0,0:12:32.29,0:12:33.73,Sub,,0,0,0,,But you must remember
+Dialogue: 0,0:12:34.13,0:12:37.40,Sub,,0,0,0,,that our Soul Refining Sect won't participate
+Dialogue: 0,0:12:37.97,0:12:39.12,Sub,,0,0,0,,in your war
+Dialogue: 0,0:12:39.37,0:12:40.24,Sub,,0,0,0,,with Suzaku.
+Dialogue: 0,0:12:40.93,0:12:42.44,Sub,,0,0,0,,Thank you Senior for sparing me.
+Dialogue: 0,0:12:43.05,0:12:44.68,Sub,,0,0,0,,I'll inform our clan.
+Dialogue: 0,0:12:55.45,0:12:58.76,Sub,,0,0,0,,This is the power of our Billion-Soul Flag.
+Dialogue: 0,0:12:59.73,0:13:00.76,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:13:01.97,0:13:03.69,Sub,,0,0,0,,Thank you Senior for your guidance.
+Dialogue: 0,0:13:04.05,0:13:05.72,Sub,,0,0,0,,When my lifespan ends,
+Dialogue: 0,0:13:06.25,0:13:07.64,Sub,,0,0,0,,you will wield this flag
+Dialogue: 0,0:13:08.57,0:13:11.56,Sub,,0,0,0,,and explore its possibilities even further.
+Dialogue: 0,0:13:14.25,0:13:15.52,Sub,,0,0,0,,Senior Du Tian and I
+Dialogue: 0,0:13:16.01,0:13:17.32,Sub,,0,0,0,,aren't master and disciple.
+Dialogue: 0,0:13:18.05,0:13:20.33,Sub,,0,0,0,,But he still taught me the flag's secrets,
+Dialogue: 0,0:13:20.45,0:13:22.01,Sub,,0,0,0,,so he's my teacher now.
+Dialogue: 0,0:13:29.97,0:13:31.68,Sub,,0,0,0,,Kid, you're quite lucky.
+Dialogue: 0,0:13:32.41,0:13:33.72,Sub,,0,0,0,,I can sense
+Dialogue: 0,0:13:34.25,0:13:37.16,Sub,,0,0,0,,that the fourth primary soul is awakening.
+Dialogue: 0,0:13:38.05,0:13:39.33,Sub,,0,0,0,,The fourth primary soul ?
+Dialogue: 0,0:13:39.85,0:13:40.36,Sub,,0,0,0,,Yes.
+Dialogue: 0,0:13:41.13,0:13:44.16,Sub,,0,0,0,,It's the strongest among the 36 primary souls
+Dialogue: 0,0:13:44.77,0:13:46.33,Sub,,0,0,0,,and our Soul Refining Sect's
+Dialogue: 0,0:13:46.37,0:13:48.40,Sub,,0,0,0,,last Ascendant Ancestor.
+Dialogue: 0,0:13:48.77,0:13:50.01,Sub,,0,0,0,,Ascendant...
+Dialogue: 0,0:13:50.09,0:13:50.92,Sub,,0,0,0,,How did he fall ?
+Dialogue: 0,0:13:51.61,0:13:52.56,Sub,,0,0,0,,This matter
+Dialogue: 0,0:13:53.13,0:13:55.44,Sub,,0,0,0,,begins with the second Suzaku
+Dialogue: 0,0:13:56.45,0:13:57.12,Sub,,0,0,0,,Back then,
+Dialogue: 0,0:13:57.61,0:14:00.13,Sub,,0,0,0,,when Suzaku defeated the Forsaken Immortal Clan,
+Dialogue: 0,0:14:00.29,0:14:02.32,Sub,,0,0,0,,the first Suzaku sacrificed himself
+Dialogue: 0,0:14:02.85,0:14:04.00,Sub,,0,0,0,,to seal the Forsaken Immortal Clan
+Dialogue: 0,0:14:04.29,0:14:06.00,Sub,,0,0,0,,under the surface.
+Dialogue: 0,0:14:06.77,0:14:07.96,Sub,,0,0,0,,He appointed someone
+Dialogue: 0,0:14:08.25,0:14:09.64,Sub,,0,0,0,,as the second Suzaku.
+Dialogue: 0,0:14:11.65,0:14:13.89,Sub,,0,0,0,,He was a man of great talent
+Dialogue: 0,0:14:14.17,0:14:15.64,Sub,,0,0,0,,and the undisputed
+Dialogue: 0,0:14:15.85,0:14:17.80,Sub,,0,0,0,,strongest person on Suzaku.
+Dialogue: 0,0:14:18.41,0:14:19.97,Sub,,0,0,0,,I really am lucky.
+Dialogue: 0,0:14:19.97,0:14:21.12,Sub,,0,0,0,,I, Situ Nan,
+Dialogue: 0,0:14:21.53,0:14:23.01,Sub,,0,0,0,,the strongest person
+Dialogue: 0,0:14:23.01,0:14:24.60,Sub,,0,0,0,,on planet Suzaku,
+Dialogue: 0,0:14:25.21,0:14:26.08,Sub,,0,0,0,,will take your body !
+Dialogue: 0,0:14:26.65,0:14:27.57,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:14:27.97,0:14:30.13,Sub,,0,0,0,,what was the second Suzaku's name ?
+Dialogue: 0,0:14:31.49,0:14:32.60,Sub,,0,0,0,,I don't know.
+Dialogue: 0,0:14:33.25,0:14:34.32,Sub,,0,0,0,,His name
+Dialogue: 0,0:14:35.09,0:14:37.60,Sub,,0,0,0,,must only be known by its successors.
+Dialogue: 0,0:14:38.29,0:14:39.68,Sub,,0,0,0,,During his reign,
+Dialogue: 0,0:14:40.05,0:14:41.68,Sub,,0,0,0,,planet Suzaku flourished.
+Dialogue: 0,0:14:42.49,0:14:43.92,Sub,,0,0,0,,Our sect's fourth ancestor
+Dialogue: 0,0:14:44.29,0:14:45.44,Sub,,0,0,0,,reached Ascendant
+Dialogue: 0,0:14:45.81,0:14:47.00,Sub,,0,0,0,,during that time.
+Dialogue: 0,0:14:48.45,0:14:50.00,Sub,,0,0,0,,What became of him ?
+Dialogue: 0,0:14:52.97,0:14:54.73,Sub,,0,0,0,,Thousands of years ago,
+Dialogue: 0,0:14:54.85,0:14:57.68,Sub,,0,0,0,,4 foreign cultivators invaded Suzaku.
+Dialogue: 0,0:14:58.85,0:15:01.41,Sub,,0,0,0,,The fourth ancestor fought alongside the second Suzaku.
+Dialogue: 0,0:15:02.25,0:15:03.96,Sub,,0,0,0,,Even if he won his duel,
+Dialogue: 0,0:15:04.69,0:15:06.76,Sub,,0,0,0,,the fourth ancestor was badly wounded
+Dialogue: 0,0:15:07.13,0:15:08.76,Sub,,0,0,0,,and became the fourth primary soul.
+Dialogue: 0,0:15:09.17,0:15:10.36,Sub,,0,0,0,,And the second Suzaku
+Dialogue: 0,0:15:11.09,0:15:12.24,Sub,,0,0,0,,disappeared.
+Dialogue: 0,0:15:15.29,0:15:16.44,Sub,,0,0,0,,A mortal...
+Dialogue: 0,0:15:18.21,0:15:19.72,Sub,,0,0,0,,I waited thousands of years
+Dialogue: 0,0:15:20.17,0:15:22.08,Sub,,0,0,0,,just to get a mere mortal !
+Dialogue: 0,0:15:22.45,0:15:24.21,Sub,,0,0,0,,I can't even possess you !
+Dialogue: 0,0:15:24.29,0:15:25.96,Sub,,0,0,0,,According to Senior Du Tian,
+Dialogue: 0,0:15:26.85,0:15:27.85,Sub,,0,0,0,,this second Suzaku
+Dialogue: 0,0:15:28.37,0:15:29.92,Sub,,0,0,0,,sounds a lot like Situ Nan.
+Dialogue: 0,0:15:30.93,0:15:32.28,Sub,,0,0,0,,Is it really him ?
+Dialogue: 0,0:15:32.69,0:15:33.93,Sub,,0,0,0,,That's enough,
+Dialogue: 0,0:15:34.29,0:15:35.64,Sub,,0,0,0,,it's all in the past anyways.
+Dialogue: 0,0:15:36.85,0:15:38.48,Sub,,0,0,0,,The Suzaku Continent is ahead.
+Dialogue: 0,0:15:39.53,0:15:41.04,Sub,,0,0,0,,What matters now,
+Dialogue: 0,0:15:41.57,0:15:43.89,Sub,,0,0,0,,is that we return to the Soul Refining Sect
+Dialogue: 0,0:15:44.05,0:15:45.73,Sub,,0,0,0,,for your Soul Transformation.
+Dialogue: 0,0:15:54.93,0:15:56.41,Sub,,0,0,0,,This formation's size
+Dialogue: 0,0:15:56.49,0:15:57.40,Sub,,0,0,0,,is astonishing.
+Dialogue: 0,0:15:57.97,0:16:00.84,Sub,,0,0,0,,Planet Suzaku's strongest formation,
+Dialogue: 0,0:16:01.37,0:16:02.60,Sub,,0,0,0,,the Suzaku Formation.
+Dialogue: 0,0:16:03.33,0:16:04.48,Sub,,0,0,0,,When deployed
+Dialogue: 0,0:16:04.89,0:16:06.80,Sub,,0,0,0,,it can envelop the entire planet
+Dialogue: 0,0:16:07.73,0:16:09.81,Sub,,0,0,0,,or shrink to protect a single person.
+Dialogue: 0,0:16:09.85,0:16:11.45,Sub,,0,0,0,,It's incredibly powerful.
+Dialogue: 0,0:16:12.25,0:16:14.77,Sub,,0,0,0,,The amount of spirit stones needed to activate it
+Dialogue: 0,0:16:14.77,0:16:16.00,Sub,,0,0,0,,is unimaginable.
+Dialogue: 0,0:16:16.85,0:16:20.00,Sub,,0,0,0,,Zhuque Zi is sparing no expense in this war with
+Dialogue: 0,0:16:20.65,0:16:22.73,Sub,,0,0,0,,the Forsaken Immortal Clan.
+Dialogue: 0,0:16:34.37,0:16:35.45,Sub,,0,0,0,,This formation contains
+Dialogue: 0,0:16:35.45,0:16:36.84,Sub,,0,0,0,,Giant Demon blood !?
+Dialogue: 0,0:16:38.81,0:16:39.96,Sub,,0,0,0,,I remember now.
+Dialogue: 0,0:16:40.53,0:16:42.12,Sub,,0,0,0,,That Qian Feng kid
+Dialogue: 0,0:16:42.33,0:16:43.96,Sub,,0,0,0,,visited the Giant Demon Clan.
+Dialogue: 0,0:16:44.77,0:16:47.45,Sub,,0,0,0,,He broke your seal on their cultivation
+Dialogue: 0,0:16:47.49,0:16:49.60,Sub,,0,0,0,,and moved them to Suzaku.
+Dialogue: 0,0:16:51.61,0:16:54.24,Sub,,0,0,0,,I wondered why they were so generous
+Dialogue: 0,0:16:55.09,0:16:57.56,Sub,,0,0,0,,but they were after their blood
+Dialogue: 0,0:16:58.09,0:16:59.92,Sub,,0,0,0,,to strengthen the formation.
+Dialogue: 0,0:17:00.69,0:17:02.64,Sub,,0,0,0,,Qian Feng broke the seal
+Dialogue: 0,0:17:02.93,0:17:04.69,Sub,,0,0,0,,without me noticing ?
+Dialogue: 0,0:17:04.85,0:17:06.73,Sub,,0,0,0,,He's not to be underestimated...
+Dialogue: 0,0:17:06.85,0:17:08.33,Sub,,0,0,0,,Zhuque Zi,
+Dialogue: 0,0:17:08.69,0:17:10.72,Sub,,0,0,0,,open this formation for me !
+Dialogue: 0,0:17:11.73,0:17:13.77,Sub,,0,0,0,,Or I will risk my life
+Dialogue: 0,0:17:13.77,0:17:15.25,Sub,,0,0,0,,to blast open a gap
+Dialogue: 0,0:17:15.25,0:17:17.88,Sub,,0,0,0,,before the Forsaken Immortal Clan even arrives !
+Dialogue: 0,0:17:18.29,0:17:20.28,Sub,,0,0,0,,My patience is limited.
+Dialogue: 0,0:17:20.77,0:17:21.69,Sub,,0,0,0,,Three...
+Dialogue: 0,0:17:22.77,0:17:23.53,Sub,,0,0,0,,Two...
+Dialogue: 0,0:17:23.89,0:17:25.37,Sub,,0,0,0,,Senior, don't get angry.
+Dialogue: 0,0:17:26.37,0:17:27.84,Sub,,0,0,0,,Junior will open it.
+Dialogue: 0,0:17:32.17,0:17:33.52,Sub,,0,0,0,,The Suzaku Formation
+Dialogue: 0,0:17:33.89,0:17:36.84,Sub,,0,0,0,,is only taught to Suzaku successors.
+Dialogue: 0,0:17:37.53,0:17:39.68,Sub,,0,0,0,,Since Zhuque Zi taught you early,
+Dialogue: 0,0:17:40.73,0:17:43.16,Sub,,0,0,0,,he must have high hopes for you.
+Dialogue: 0,0:17:46.05,0:17:47.73,Sub,,0,0,0,,You flatter me, Senior.
+Dialogue: 0,0:17:56.89,0:17:57.84,Sub,,0,0,0,,Junior means no harm.
+Dialogue: 0,0:17:59.05,0:18:00.57,Sub,,0,0,0,,I merely wish to spar
+Dialogue: 0,0:18:00.65,0:18:02.40,Sub,,0,0,0,,with the famous Ceng Niu,
+Dialogue: 0,0:18:02.49,0:18:03.96,Sub,,0,0,0,,that's all.
+Dialogue: 0,0:18:05.73,0:18:06.40,Sub,,0,0,0,,Enough.
+Dialogue: 0,0:18:06.77,0:18:08.84,Sub,,0,0,0,,I don't have time to waste with you.
+Dialogue: 0,0:18:09.05,0:18:10.25,Sub,,0,0,0,,Could it be
+Dialogue: 0,0:18:10.49,0:18:12.24,Sub,,0,0,0,,that Senior's successor
+Dialogue: 0,0:18:13.65,0:18:15.92,Sub,,0,0,0,,lacks the courage to face me ?
+Dialogue: 0,0:18:16.05,0:18:16.88,Sub,,0,0,0,,Kid,
+Dialogue: 0,0:18:17.33,0:18:18.92,Sub,,0,0,0,,you're courting death !
+Dialogue: 0,0:18:19.49,0:18:20.24,Sub,,0,0,0,,Alright,
+Dialogue: 0,0:18:21.17,0:18:22.52,Sub,,0,0,0,,I'll fight you.
+Dialogue: 0,0:18:26.09,0:21:02.40,Note,,0,0,0,,{\fad(1000,1000)}After Du Tian told the story of the fourth ancestor and the second Suzaku fighting foreign cultivators, Wang Lin asks if he knows if any of these cultivators were by any chance named "Na Duo" (Wang Lin met Na Duo in episode 53).\N\N“That’s right, the ancestor recorded one of the names of the four foreign cultivators. That person said that he was from planet Five Elements and was called Na Duo. Yes, that should be correct. Once we go back, I’ll give you the jade with the records.”\N\N-> I think that the person that dueled the fourth ancestor was Na Duo. He was surprised by the Billion-Soul Flag combined with the fourth ancestor's Ascendant cultivation and was severely injured. That explains why he got hurt so badly and took thousands of years to recover 30% of his cultivation as a corpse in the War God Shrine.\N\NEven if this is the most likely scenario, it's also weird that someone as strong as Na Duo (whose cultivation at 100% is way past Ascendant) would lose to someone as weak as the fourth ancestor. Maybe he wasn't at 100% when he attacked planet Suzaku. Maybe I'm missing something. Maybe it's a plot hole.
+Dialogue: 0,0:18:43.34,0:18:46.64,Music,,0,0,0,,{\fad(300,300}To let go of the consequences of my actions
+Dialogue: 0,0:18:46.64,0:18:48.36,Music,,0,0,0,,{\fad(300,300}is to ignore the law of cause and effect
+Dialogue: 0,0:18:48.40,0:18:50.30,Music,,0,0,0,,{\fad(300,300}like scattered ink.
+Dialogue: 0,0:18:51.18,0:18:57.78,Ending77,,0,0,0,,{\fad(300,300}As destiny falls
+Dialogue: 0,0:18:54.02,0:18:57.78,Ending77,,0,0,0,,{\fad(300,300}in exchange for this moment of tainted dreams.
+Dialogue: 0,0:18:57.78,0:19:05.38,Ending77,,0,0,0,,{\fad(300,300}It makes the mountains lose their colors,
+Dialogue: 0,0:19:01.02,0:19:05.38,Ending77,,0,0,0,,{\fad(300,300}wither and melt into rivers.
+Dialogue: 0,0:19:05.82,0:19:12.94,Ending77,,0,0,0,,{\fad(300,300}Who can deceive
+Dialogue: 0,0:19:08.58,0:19:12.94,Ending77,,0,0,0,,{\fad(300,300}the law of the heavens ?
+Dialogue: 0,0:19:13.26,0:19:16.26,Ending77,,0,0,0,,{\fad(300,300}Countless generations
+Dialogue: 0,0:19:14.54,0:19:16.26,Ending77,,0,0,0,,{\fad(300,300}have tried before me.
+Dialogue: 0,0:19:16.55,0:19:19.98,Ending77,,0,0,0,,{\fad(300,300}But how could I not catch my dreams
+Dialogue: 0,0:19:18.38,0:19:19.98,Ending77,,0,0,0,,{\fad(300,300}within my warm fingers ?
+Dialogue: 0,0:19:20.54,0:19:24.06,Music,,0,0,0,,{\fad(300,300}You're at my side when I'm alone
+Dialogue: 0,0:19:24.06,0:19:27.38,Music,,0,0,0,,{\fad(300,300}giving me the strength to fight the will of the heavens.
+Dialogue: 0,0:19:28.14,0:19:31.34,Music,,0,0,0,,{\fad(300,300}Fortunately, my mind was open and honest.
+Dialogue: 0,0:19:31.70,0:19:35.54,Ending77,,0,0,0,,{\fad(300,300}I'm sorry we never got to see the fireworks
+Dialogue: 0,0:19:33.54,0:19:35.54,Ending77,,0,0,0,,{\fad(300,300}in the streets.
+Dialogue: 0,0:19:35.70,0:19:40.50,Ending77,,0,0,0,,{\fad(300,300}Can I break the vortex of our destiny ?
+Dialogue: 0,0:19:37.26,0:19:40.50,Ending77,,0,0,0,,{\fad(300,300}Can I break the rules ?
+Dialogue: 0,0:19:40.51,0:19:43.22,Music,,0,0,0,,{\fad(300,300}To run towards you !
+Dialogue: 0,0:19:43.26,0:19:46.54,Music,,0,0,0,,{\fad(300,300}I will fight the law of the heavens and the law of cause and effect
+Dialogue: 0,0:19:46.54,0:19:51.18,Music,,0,0,0,,{\fad(300,300}to cut down this tribulation with my own hands
+Dialogue: 0,0:19:51.18,0:19:54.58,Music,,0,0,0,,{\fad(300,300}and break through the reincarnation cycle.
+Dialogue: 0,0:19:54.62,0:19:59.26,Music,,0,0,0,,{\fad(300,300}All of that for the stars in your eyes.
+Dialogue: 0,0:19:59.71,0:20:04.94,Music,,0,0,0,,{\fad(300,300}I wish to bend this dream for the fire in my heart.
+Dialogue: 0,0:20:05.06,0:20:08.86,Music,,0,0,0,,{\fad(300,300}If your soul is willing to wander,
+Dialogue: 0,0:20:08.86,0:20:13.50,Ending77,,0,0,0,,{\fad(300,300}can I still take your hands
+Dialogue: 0,0:20:10.54,0:20:13.50,Ending77,,0,0,0,,{\fad(300,300}and hold them tight ?
+Dialogue: 0,0:20:13.66,0:20:16.58,Music,,0,0,0,,{\fad(300,300}I will defy the heavens and prevent the stars from falling.
+Dialogue: 0,0:20:16.58,0:20:21.46,Music,,0,0,0,,{\fad(300,300}I will overthrow the Immortals and the Demons in my heart.
+Dialogue: 0,0:20:21.47,0:20:24.74,Music,,0,0,0,,{\fad(300,300}I dream of destroying
+Dialogue: 0,0:20:24.90,0:20:29.46,Music,,0,0,0,,{\fad(300,300}the shackles of our fate.
+Dialogue: 0,0:20:29.46,0:20:33.42,Music,,0,0,0,,{\fad(300,300}You're the only one that can ignore the law of cause and effect.
+Dialogue: 0,0:20:33.42,0:20:36.22,Music,,0,0,0,,{\fad(300,300}You're the hardest to let go of.
+Dialogue: 0,0:20:36.30,0:20:40.10,Music,,0,0,0,,{\fad(300,300}I want to be with you again
+Dialogue: 0,0:20:40.18,0:20:43.46,Music,,0,0,0,,{\fad(300,300}so I can look in your eyes.
+Dialogue: 0,0:20:43.74,0:20:48.70,Music,,0,0,0,,{\fad(300,1500}Even for a moment, it's worth it.
+

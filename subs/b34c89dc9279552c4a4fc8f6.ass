@@ -1,0 +1,471 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: [Bonobosubs]Renegade Immortal - Xian Ni Episode 126
+ScriptType: v4.00+
+PlayDepth: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1920
+PlayResY: 816
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Music,Roboto,40,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,95,0,0,1,1,1,7,40,10,25,1
+Style: Second,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,110,1
+Style: Opening,Lucida Sans,40,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,0.5,2,2,10,10,5,1
+Style: Music bis,Roboto,35,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,-1,0,0,100,90.0,0,0,1,1,1,7,40,10,2,1
+Style: Note,Roboto,38,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,4.0,3.0,1,10,10,3,1
+Style: Card,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,1.0,1.0,2,10,10,5,1
+Style: Card Hard,Lucida Sans,40,&H00CEE5F0,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.5,1.5,2,10,10,5,1
+Style: Third,Roboto,55,&H00FFFFFF,&H0000FFFF,&H00000000,&H00000000,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,180,1
+Style: Stamp,Lucida Sans,100,&H00FFFFFF,&H000000FF,&H32000000,&H00000000,-1,0,0,0,100,100,0,0,1,3.0,2,2,10,10,5,1
+Style: Map,Lucida Sans,55,&H00000000,&H0000FFFF,&H00FFFFFF,&H00FFFFFF,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+Style: Map 2,Lucida Sans,55,&H0004C9E1,&H0000FFFF,&H000693D1,&H000693D1,-1,0,0,0,100,95,0,0,1,2.0,1,2,10,10,3,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.38,0:00:07.15,Opening,,0,0,0,,{\fad(800,0)}The radiance of the night shines through my window
+Dialogue: 0,0:00:07.15,0:00:11.10,Opening,,0,0,0,,but the path to immortality is long.
+Dialogue: 0,0:00:11.58,0:00:15.83,Opening,,0,0,0,,The Eight Views and Nine-Bend Streams are desolate.
+Dialogue: 0,0:00:15.83,0:00:20.99,Opening,,0,0,0,,Living beings question the miseries of the world over a jar of wine.
+Dialogue: 0,0:00:22.26,0:00:24.98,Opening,,0,0,0,,Forget about Nirvana and rebirth,
+Dialogue: 0,0:00:25.38,0:00:28.23,Opening,,0,0,0,,I will break through the waves with my own flesh and blood.
+Dialogue: 0,0:00:28.23,0:00:33.50,Opening,,0,0,0,,The heavens are vast, so what if I was born mediocre ?
+Dialogue: 0,0:00:34.70,0:00:37.46,Opening,,0,0,0,,I stare at the Dao in my moments of madness
+Dialogue: 0,0:00:37.82,0:00:40.46,Opening,,0,0,0,,as the storm rages just below.
+Dialogue: 0,0:00:40.86,0:00:44.83,Opening,,0,0,0,,I've been thinking about life and death in my dreams.
+Dialogue: 0,0:00:44.83,0:00:47.82,Opening,,0,0,0,,I've unsheathed my sword to ask the immortals
+Dialogue: 0,0:00:47.98,0:00:50.67,Opening,,0,0,0,,why the world is a-changing.
+Dialogue: 0,0:00:50.69,0:00:54.02,Opening,,0,0,0,,Heaven and earth reveals its poignant truths.
+Dialogue: 0,0:00:54.26,0:00:57.19,Opening,,0,0,0,,Swallow the Four Seas and the Eight Wastelands,
+Dialogue: 0,0:00:57.19,0:01:00.27,Opening,,0,0,0,,experience all the vicissitudes of life in an instant.
+Dialogue: 0,0:01:00.43,0:01:03.15,Opening,,0,0,0,,I will defy the light in the sky
+Dialogue: 0,0:01:03.15,0:01:06.59,Opening,,0,0,0,,to continue to write a new chapter for all things in the three realms of existence.
+Dialogue: 0,0:01:15.67,0:01:19.03,Opening,,0,0,0,,Just a thought separates mortal from immortal.
+Dialogue: 0,0:01:19.19,0:01:22.11,Opening,,0,0,0,,Transform your insignificant body into light.
+Dialogue: 0,0:01:22.27,0:01:25.23,Opening,,0,0,0,,The hardships of the journey
+Dialogue: 0,0:01:25.35,0:01:28.19,Opening,,0,0,0,,will temper this young man's heart.
+Dialogue: 0,0:01:28.19,0:01:32.83,Opening,,0,0,0,,If I become a Renegade Immortal, will I hesitate to fight the heavens ?
+Dialogue: 0,0:01:39.58,0:01:43.46,Opening,,0,0,0,,{\pos(960,690)\fad(1000,1000)}Renegade Immortal\NSubtitles by Bonobosubs\Nhttps://discord.gg/Ceckd4pdVA
+Dialogue: 0,0:01:50.74,0:01:53.22,Card Hard,,0,0,0,,{\pos(1635,441)\fad(300,300)}Cultivation Union
+Dialogue: 0,0:02:14.31,0:02:17.26,Sub,,0,0,0,,This dance has 30% of the charm of a Celestial's dance.
+Dialogue: 0,0:02:17.79,0:02:19.06,Sub,,0,0,0,,Very good,
+Dialogue: 0,0:02:19.55,0:02:21.06,Sub,,0,0,0,,you shall be rewarded.
+Dialogue: 0,0:02:22.43,0:02:23.94,Sub,,0,0,0,,Serving the Celestial Ancestor
+Dialogue: 0,0:02:24.27,0:02:25.87,Sub,,0,0,0,,is already a heavenly blessing.
+Dialogue: 0,0:02:26.03,0:02:27.74,Sub,,0,0,0,,Disciple doesn't dare to ask for more...
+Dialogue: 0,0:02:33.19,0:02:35.50,Sub,,0,0,0,,Since you are so sincere,
+Dialogue: 0,0:02:35.87,0:02:36.82,Sub,,0,0,0,,the Ancestor
+Dialogue: 0,0:02:37.15,0:02:39.30,Sub,,0,0,0,,shall reward you with bliss.
+Dialogue: 0,0:02:38.39,0:02:41.27,Card,,0,0,0,,{\pos(1695,546)\fad(300,300)}Huang Yu\NCelestial Ancestor\Nof the Cultivation Union\NMiddle stage Ascendant
+Dialogue: 0,0:02:49.91,0:02:51.54,Sub,,0,0,0,,Thank you, Celestial Ancestor...
+Dialogue: 0,0:02:53.51,0:02:55.14,Sub,,0,0,0,,for your blessing.
+Dialogue: 0,0:03:02.15,0:03:02.78,Sub,,0,0,0,,Fellow cultivator Feng.
+Dialogue: 0,0:03:02.91,0:03:03.62,Sub,,0,0,0,,Fellow cultivator Lin.
+Dialogue: 0,0:03:04.11,0:03:05.10,Sub,,0,0,0,,Today, regardless of your cultivation level...
+Dialogue: 0,0:03:05.11,0:03:06.50,Sub,,0,0,0,,They walk on clouds
+Dialogue: 0,0:03:06.95,0:03:08.25,Sub,,0,0,0,,and use jade as tiles.
+Dialogue: 0,0:03:09.91,0:03:11.78,Sub,,0,0,0,,This place looks like the Celestial Realm.
+Dialogue: 0,0:03:16.67,0:03:18.39,Sub,,0,0,0,,Why do these Celestial Seeds
+Dialogue: 0,0:03:19.15,0:03:20.70,Sub,,0,0,0,,feel so familiar ?
+Dialogue: 0,0:03:21.99,0:03:22.98,Sub,,0,0,0,,Junior Brother Wang Lin !
+Dialogue: 0,0:03:23.19,0:03:24.99,Card Hard,,0,0,0,,{\fad(300,000)\pos(1469,553)}Quyi Chang\NHeavenly Fate Sect Blue Division disciple\NLate stage Soul Transformation
+Dialogue: 0,0:03:24.03,0:03:24.62,Sub,,0,0,0,,Junior Brother Wang Lin,
+Dialogue: 0,0:03:24.99,0:03:27.38,Sub,,0,0,0,,I never thought we would meet again here.
+Dialogue: 0,0:03:28.63,0:03:30.14,Sub,,0,0,0,,I admired your demeanor from afar
+Dialogue: 0,0:03:30.31,0:03:32.23,Sub,,0,0,0,,during Master's birthday banquet back then.
+Dialogue: 0,0:03:32.27,0:03:34.10,Sub,,0,0,0,,I am Quyi Chang.
+Dialogue: 0,0:03:34.11,0:03:36.07,Sub,,0,0,0,,Senior Brother, why didn't you join an army for military merit
+Dialogue: 0,0:03:36.07,0:03:37.11,Sub,,0,0,0,,or try to seek opportunities
+Dialogue: 0,0:03:37.19,0:03:39.30,Sub,,0,0,0,,instead of leisurely idling here ?
+Dialogue: 0,0:03:41.39,0:03:43.42,Sub,,0,0,0,,Those are just facades to fool outsiders.
+Dialogue: 0,0:03:43.95,0:03:45.03,Sub,,0,0,0,,This place
+Dialogue: 0,0:03:45.03,0:03:47.79,Sub,,0,0,0,,is where the true opportunities of Demon Spirit Land are.
+Dialogue: 0,0:03:47.87,0:03:49.90,Sub,,0,0,0,,This is the true door to the Great Dao !
+Dialogue: 0,0:03:50.35,0:03:52.78,Sub,,0,0,0,,The Celestial Ancestor is a true celestial from the Celestial Realm !
+Dialogue: 0,0:03:53.15,0:03:53.78,Sub,,0,0,0,,And we,
+Dialogue: 0,0:03:53.91,0:03:56.30,Sub,,0,0,0,,when he uses his celestial spell on us,
+Dialogue: 0,0:03:56.51,0:03:59.14,Sub,,0,0,0,,can have a glimpse at the Great Dao
+Dialogue: 0,0:03:59.31,0:04:01.26,Sub,,0,0,0,,and follow the true path of celestials !
+Dialogue: 0,0:04:02.15,0:04:03.39,Sub,,0,0,0,,Junior Brother must be here
+Dialogue: 0,0:04:03.39,0:04:05.54,Sub,,0,0,0,,to pledge allegiance to the Celestial Ancestor too, right ?
+Dialogue: 0,0:04:06.99,0:04:07.50,Sub,,0,0,0,,Nowadays,
+Dialogue: 0,0:04:08.11,0:04:11.26,Sub,,0,0,0,,even demons and ghosts dare to call themselves Celestial Ancestors...
+Dialogue: 0,0:04:15.55,0:04:16.86,Sub,,0,0,0,,Those who insult the Celestial Ancestor
+Dialogue: 0,0:04:17.19,0:04:18.26,Sub,,0,0,0,,must die !
+Dialogue: 0,0:04:18.71,0:04:19.26,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:04:19.75,0:04:20.26,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:04:20.63,0:04:21.22,Sub,,0,0,0,,Kill !
+Dialogue: 0,0:04:39.67,0:04:41.66,Sub,,0,0,0,,Your blasphemy is considered a crime !
+Dialogue: 0,0:04:42.35,0:04:44.46,Sub,,0,0,0,,You deserve to die without a grave !
+Dialogue: 0,0:04:46.83,0:04:50.11,Card,,0,0,0,,{\pos(1640,511)\fad(300,300)}Celestial Guard\NCultivation Union member\NEarly stage Ascendant
+Dialogue: 0,0:04:47.27,0:04:48.78,Sub,,0,0,0,,Blasphemer...
+Dialogue: 0,0:04:50.07,0:04:50.98,Sub,,0,0,0,,Die !
+Dialogue: 0,0:04:53.27,0:04:54.38,Sub,,0,0,0,,Celestial Guards
+Dialogue: 0,0:04:54.71,0:04:56.58,Sub,,0,0,0,,are the personal guards created by the Celestial Ancestor.
+Dialogue: 0,0:04:57.27,0:04:59.02,Sub,,0,0,0,,They're all Ascendant cultivators.
+Dialogue: 0,0:05:00.79,0:05:02.13,Sub,,0,0,0,,You will die without a...
+Dialogue: 0,0:05:03.91,0:05:06.42,Sub,,0,0,0,,They're just puppets with an empty cultivation.
+Dialogue: 0,0:05:06.83,0:05:08.38,Sub,,0,0,0,,They don't even have domains.
+Dialogue: 0,0:05:09.07,0:05:11.46,Sub,,0,0,0,,How can they be as strong as an Ascendant ?
+Dialogue: 0,0:05:20.47,0:05:21.06,Sub,,0,0,0,,You
+Dialogue: 0,0:05:21.55,0:05:22.90,Sub,,0,0,0,,still won't show yourself ?
+Dialogue: 0,0:05:23.87,0:05:25.50,Sub,,0,0,0,,Who are you ?
+Dialogue: 0,0:05:26.51,0:05:29.50,Sub,,0,0,0,,How dare you trespass into my territory ?
+Dialogue: 0,0:05:30.71,0:05:32.06,Sub,,0,0,0,,You already attacked me once
+Dialogue: 0,0:05:32.67,0:05:33.98,Sub,,0,0,0,,in Sky Demon City.
+Dialogue: 0,0:05:34.35,0:05:35.71,Sub,,0,0,0,,You did it again yesterday
+Dialogue: 0,0:05:35.79,0:05:37.06,Sub,,0,0,0,,and have provoked me.
+Dialogue: 0,0:05:37.39,0:05:39.18,Sub,,0,0,0,,Now you pretend to not know me ?
+Dialogue: 0,0:05:40.19,0:05:42.30,Sub,,0,0,0,,The assassination atempt in Sky Demon City ?
+Dialogue: 0,0:05:43.67,0:05:44.50,Sub,,0,0,0,,Wang Lin ?
+Dialogue: 0,0:05:45.15,0:05:46.10,Sub,,0,0,0,,He is Wang Lin !
+Dialogue: 0,0:05:48.59,0:05:49.63,Sub,,0,0,0,,Fellow cultivator Wang,
+Dialogue: 0,0:05:50.03,0:05:51.90,Sub,,0,0,0,,it was a misunderstanding.
+Dialogue: 0,0:05:52.27,0:05:54.62,Sub,,0,0,0,,Since you killed two of my Celestial Guards,
+Dialogue: 0,0:05:54.79,0:05:56.34,Sub,,0,0,0,,that makes us even.
+Dialogue: 0,0:05:56.83,0:05:57.54,Sub,,0,0,0,,Let's...
+Dialogue: 0,0:05:57.95,0:05:59.86,Sub,,0,0,0,,write off our grievances !
+Dialogue: 0,0:06:00.19,0:06:02.06,Sub,,0,0,0,,We don't owe each other anything from now on.
+Dialogue: 0,0:06:02.35,0:06:03.62,Sub,,0,0,0,,What do you think ?
+Dialogue: 0,0:06:04.11,0:06:06.26,Sub,,0,0,0,,Celestial Ancestor is Middle stage Ascendant.
+Dialogue: 0,0:06:06.67,0:06:07.50,Sub,,0,0,0,,Why
+Dialogue: 0,0:06:07.83,0:06:08.90,Sub,,0,0,0,,are you avoiding him ?
+Dialogue: 0,0:06:12.83,0:06:14.07,Sub,,0,0,0,,The Celestial Guards
+Dialogue: 0,0:06:14.15,0:06:15.79,Sub,,0,0,0,,are just two pieces of broken jade.
+Dialogue: 0,0:06:15.79,0:06:17.30,Sub,,0,0,0,,How does that make us even ?
+Dialogue: 0,0:06:21.47,0:06:23.10,Sub,,0,0,0,,You're going too far...
+Dialogue: 0,0:06:23.71,0:06:25.06,Sub,,0,0,0,,Celestial Guards, appear
+Dialogue: 0,0:06:25.43,0:06:26.74,Sub,,0,0,0,,and summon the Emperor !
+Dialogue: 0,0:06:35.23,0:06:37.26,Sub,,0,0,0,,We pay respects to the Celestial Emperor.
+Dialogue: 0,0:06:38.51,0:06:40.46,Sub,,0,0,0,,We pay respects to the Celestial Emperor !
+Dialogue: 0,0:06:43.27,0:06:46.51,Sub,,0,0,0,,I come from the Celestial Realm !
+Dialogue: 0,0:06:46.71,0:06:49.54,Sub,,0,0,0,,After the Celestial Realm shattered, I descended to this place
+Dialogue: 0,0:06:49.63,0:06:51.58,Sub,,0,0,0,,to enlighten all living beings.
+Dialogue: 0,0:06:51.95,0:06:52.74,Sub,,0,0,0,,Wang Lin,
+Dialogue: 0,0:06:53.11,0:06:54.26,Sub,,0,0,0,,you can keep living
+Dialogue: 0,0:06:54.43,0:06:56.06,Sub,,0,0,0,,if you withdraw now.
+Dialogue: 0,0:06:56.47,0:06:57.90,Sub,,0,0,0,,If you insist on being arrogant,
+Dialogue: 0,0:06:58.47,0:07:00.86,Sub,,0,0,0,,celestial punishment will fall upon you !
+Dialogue: 0,0:07:01.79,0:07:02.78,Sub,,0,0,0,,Celestial punishment ?
+Dialogue: 0,0:07:03.23,0:07:04.70,Sub,,0,0,0,,Your illusion spell
+Dialogue: 0,0:07:05.67,0:07:06.82,Sub,,0,0,0,,is far too lacking.
+Dialogue: 0,0:07:41.11,0:07:42.38,Sub,,0,0,0,,The illusion was clever
+Dialogue: 0,0:07:43.47,0:07:44.98,Sub,,0,0,0,,but it's only a fake after all.
+Dialogue: 0,0:07:46.39,0:07:48.98,Sub,,0,0,0,,Your Ascendant cultivation was forcibly raised.
+Dialogue: 0,0:07:49.67,0:07:51.18,Sub,,0,0,0,,Just like those Celestial Guards,
+Dialogue: 0,0:07:51.75,0:07:53.71,Sub,,0,0,0,,your heart lacks any comprehension of the Dao
+Dialogue: 0,0:07:53.83,0:07:55.98,Sub,,0,0,0,,and there's no trace of origin energy in your body.
+Dialogue: 0,0:07:56.87,0:07:58.46,Sub,,0,0,0,,It's time to wake up
+Dialogue: 0,0:07:59.43,0:08:00.54,Sub,,0,0,0,,from your fantasy.
+Dialogue: 0,0:08:06.55,0:08:07.82,Sub,,0,0,0,,Wang Lin...
+Dialogue: 0,0:08:08.31,0:08:10.66,Sub,,0,0,0,,I, a celestial, consider your cultivation hard-earned !
+Dialogue: 0,0:08:10.95,0:08:12.30,Sub,,0,0,0,,But you're too arrogant
+Dialogue: 0,0:08:12.31,0:08:13.54,Sub,,0,0,0,,and keep harassing me !
+Dialogue: 0,0:08:14.15,0:08:15.71,Sub,,0,0,0,,Since it's come to this...
+Dialogue: 0,0:08:15.71,0:08:18.06,Sub,,0,0,0,,then I'll make you a slave with my Celestial Seeds,
+Dialogue: 0,0:08:18.23,0:08:19.58,Sub,,0,0,0,,unable to live
+Dialogue: 0,0:08:19.59,0:08:21.26,Sub,,0,0,0,,and unable to beg for death !
+Dialogue: 0,0:08:23.27,0:08:24.70,Sub,,0,0,0,,Celestial Seed...
+Dialogue: 0,0:08:25.07,0:08:26.02,Sub,,0,0,0,,Begin !
+Dialogue: 0,0:08:32.15,0:08:35.34,Sub,,0,0,0,,As long as the Celestial Seed can make him lose his senses for a moment,
+Dialogue: 0,0:08:35.99,0:08:39.66,Sub,,0,0,0,,I can refine him into a Celestial Guard with the celestial jade.
+Dialogue: 0,0:08:41.91,0:08:43.10,Sub,,0,0,0,,This aura...
+Dialogue: 0,0:08:45.11,0:08:46.67,Sub,,0,0,0,,Celestial Beast Feeds ?
+Dialogue: 0,0:08:55.83,0:08:56.46,Sub,,0,0,0,,Qi...
+Dialogue: 0,0:08:56.83,0:08:57.74,Sub,,0,0,0,,A Qilin !
+Dialogue: 0,0:08:59.51,0:09:00.06,Sub,,0,0,0,,Dig in.
+Dialogue: 0,0:09:10.27,0:09:13.14,Sub,,0,0,0,,These things have a deep connection to the Celestial Realm.
+Dialogue: 0,0:09:13.99,0:09:16.42,Sub,,0,0,0,,This person must have other treasures on him.
+Dialogue: 0,0:09:20.19,0:09:20.98,Sub,,0,0,0,,I...
+Dialogue: 0,0:09:21.55,0:09:23.86,Sub,,0,0,0,,What's happening to me ?
+Dialogue: 0,0:09:32.99,0:09:33.54,Sub,,0,0,0,,You !
+Dialogue: 0,0:09:33.91,0:09:36.42,Sub,,0,0,0,,You destroyed my centuries of work !
+Dialogue: 0,0:09:38.51,0:09:39.66,Sub,,0,0,0,,With such meager skill,
+Dialogue: 0,0:09:40.35,0:09:42.06,Sub,,0,0,0,,how dare you call yourself a celestial ?
+Dialogue: 0,0:09:42.75,0:09:43.39,Sub,,0,0,0,,You...
+Dialogue: 0,0:09:43.75,0:09:45.67,Sub,,0,0,0,,Don't you dare be so arrogant !
+Dialogue: 0,0:09:44.35,0:09:47.11,Card,,0,0,0,,{\fad(300,300)\pos(1597,435)}Celestial Brush
+Dialogue: 0,0:09:45.75,0:09:46.54,Sub,,0,0,0,,This brush
+Dialogue: 0,0:09:46.91,0:09:49.70,Sub,,0,0,0,,is how I enlighten all living beings !
+Dialogue: 0,0:09:52.15,0:09:53.43,Sub,,0,0,0,,Ignorant child,
+Dialogue: 0,0:09:53.55,0:09:54.94,Sub,,0,0,0,,it's time to die !
+Dialogue: 0,0:09:59.11,0:10:00.02,Sub,,0,0,0,,This symbol...
+Dialogue: 0,0:10:01.23,0:10:03.38,Sub,,0,0,0,,It's the same as the ones in the fourth fake cave !
+Dialogue: 0,0:10:05.51,0:10:06.26,Sub,,0,0,0,,This brush
+Dialogue: 0,0:10:07.23,0:10:10.07,Sub,,0,0,0,,can truly draw out the power of those golden symbols.
+Dialogue: 0,0:10:10.43,0:10:11.79,Sub,,0,0,0,,That look in his eyes
+Dialogue: 0,0:10:12.23,0:10:15.58,Sub,,0,0,0,,is exactly the same as when that Qilin saw the Celestial Beast Feeds.
+Dialogue: 0,0:10:17.39,0:10:18.62,Sub,,0,0,0,,Celestial Rune,
+Dialogue: 0,0:10:18.87,0:10:19.74,Sub,,0,0,0,,slash !
+Dialogue: 0,0:10:19.95,0:10:20.95,Sub,,0,0,0,,Thunder Beast,
+Dialogue: 0,0:10:21.31,0:10:21.71,Sub,,0,0,0,,break !
+Dialogue: 0,0:10:33.55,0:10:34.06,Sub,,0,0,0,,Let's go !
+Dialogue: 0,0:10:34.31,0:10:35.42,Sub,,0,0,0,,Celestial Beast Feeds,
+Dialogue: 0,0:10:36.19,0:10:38.10,Sub,,0,0,0,,Celestial jades, a Celestial Brush...
+Dialogue: 0,0:10:38.51,0:10:40.62,Sub,,0,0,0,,I must plunder this guy.
+Dialogue: 0,0:10:45.87,0:10:48.34,Sub,,0,0,0,,He used 6 different spells in 30 breaths.
+Dialogue: 0,0:10:49.27,0:10:51.62,Sub,,0,0,0,,This person's methods for fleeing are endless.
+Dialogue: 0,0:10:55.99,0:10:56.86,Sub,,0,0,0,,A Qilin...
+Dialogue: 0,0:10:57.15,0:10:58.02,Sub,,0,0,0,,A Thunder Beast !
+Dialogue: 0,0:10:58.67,0:11:00.30,Sub,,0,0,0,,What kind of monster is he !?
+Dialogue: 0,0:11:09.07,0:11:10.26,Sub,,0,0,0,,It's my fault... my fault...
+Dialogue: 0,0:11:10.87,0:11:12.86,Sub,,0,0,0,,If I weren't so greedy,
+Dialogue: 0,0:11:12.99,0:11:13.83,Sub,,0,0,0,,I...
+Dialogue: 0,0:11:13.99,0:11:15.62,Sub,,0,0,0,,I wouldn't be in such a situation !
+Dialogue: 0,0:11:18.27,0:11:19.38,Sub,,0,0,0,,I originally thought
+Dialogue: 0,0:11:19.39,0:11:22.26,Sub,,0,0,0,,that Wang Lin was just an ordinary cultivator.
+Dialogue: 0,0:11:22.47,0:11:24.94,Sub,,0,0,0,,That refining him into a guard was already showing mercy.
+Dialogue: 0,0:11:25.31,0:11:28.98,Sub,,0,0,0,,Who would have thought he was such a monster !
+Dialogue: 0,0:11:29.91,0:11:30.46,Sub,,0,0,0,,Enough,
+Dialogue: 0,0:11:30.75,0:11:32.50,Sub,,0,0,0,,if I can survive,
+Dialogue: 0,0:11:32.95,0:11:35.58,Sub,,0,0,0,,abandoning my artifact doesn't matter.
+Dialogue: 0,0:11:37.75,0:11:40.10,Sub,,0,0,0,,You have to choose: chase me or take the brush !
+Dialogue: 0,0:11:40.19,0:11:42.34,Sub,,0,0,0,,Wang Lin, think carefully !
+Dialogue: 0,0:11:43.59,0:11:45.94,Sub,,0,0,0,,I never liked making choices.
+Dialogue: 0,0:11:48.91,0:11:50.06,Sub,,0,0,0,,You can count on me to handle it,
+Dialogue: 0,0:11:50.27,0:11:51.74,Sub,,0,0,0,,I'll definitely bring the artifact back !
+Dialogue: 0,0:11:55.83,0:11:57.42,Sub,,0,0,0,,Damn it, damn it, damn it !
+Dialogue: 0,0:11:57.51,0:11:59.74,Sub,,0,0,0,,How could he be so shameless !?
+Dialogue: 0,0:12:02.07,0:12:03.58,Sub,,0,0,0,,If I can escape this calamity,
+Dialogue: 0,0:12:03.91,0:12:06.90,Sub,,0,0,0,,I swear I will never stir up trouble again.
+Dialogue: 0,0:12:08.75,0:12:09.43,Sub,,0,0,0,,No !
+Dialogue: 0,0:12:10.47,0:12:12.22,Sub,,0,0,0,,I have one last trick !
+Dialogue: 0,0:12:12.59,0:12:13.62,Sub,,0,0,0,,I beg you !
+Dialogue: 0,0:12:16.39,0:12:17.86,Sub,,0,0,0,,Celestial Capture Net...
+Dialogue: 0,0:12:16.99,0:12:19.91,Card,,0,0,0,,{\pos(1584,442)\fad(300,300)}Celestial Capture Net
+Dialogue: 0,0:12:18.43,0:12:19.78,Sub,,0,0,0,,Activate !
+Dialogue: 0,0:12:23.83,0:12:26.30,Sub,,0,0,0,,Although I haven't mastered you yet,
+Dialogue: 0,0:12:26.71,0:12:29.78,Sub,,0,0,0,,I believe you will definitely help me survive this calamity !
+Dialogue: 0,0:12:30.11,0:12:30.66,Sub,,0,0,0,,Trap him !
+Dialogue: 0,0:12:30.87,0:12:31.62,Sub,,0,0,0,,Trap him !!
+Dialogue: 0,0:12:31.83,0:12:33.94,Sub,,0,0,0,,Trap him !!!
+Dialogue: 0,0:12:33.95,0:12:34.62,Sub,,0,0,0,,This is...
+Dialogue: 0,0:12:51.63,0:12:52.50,Sub,,0,0,0,,Again !?
+Dialogue: 0,0:12:52.67,0:12:53.46,Sub,,0,0,0,,Celestial Capture Net,
+Dialogue: 0,0:12:53.47,0:12:54.38,Sub,,0,0,0,,your previous owner
+Dialogue: 0,0:12:54.39,0:12:56.46,Sub,,0,0,0,,must have died because of you !
+Dialogue: 0,0:13:06.15,0:13:07.54,Sub,,0,0,0,,Such a good celestial artifact...
+Dialogue: 0,0:13:12.23,0:13:13.03,Sub,,0,0,0,,Ruonan !
+Dialogue: 0,0:13:18.95,0:13:19.58,Sub,,0,0,0,,Brother...
+Dialogue: 0,0:13:20.47,0:13:21.39,Sub,,0,0,0,,Ruonan...
+Dialogue: 0,0:13:24.43,0:13:25.47,Sub,,0,0,0,,Thank you, Brother Wang
+Dialogue: 0,0:13:25.55,0:13:26.75,Sub,,0,0,0,,for saving our lives !
+Dialogue: 0,0:13:42.27,0:13:42.98,Sub,,0,0,0,,H...he... he...
+Dialogue: 0,0:13:42.99,0:13:44.06,Sub,,0,0,0,,wouldn't dare to kill me.
+Dialogue: 0,0:13:44.11,0:13:44.90,Sub,,0,0,0,,W...without...
+Dialogue: 0,0:13:44.91,0:13:45.46,Sub,,0,0,0,,Without me
+Dialogue: 0,0:13:45.47,0:13:46.50,Sub,,0,0,0,,the celestial artifacts...
+Dialogue: 0,0:13:46.67,0:13:47.22,Sub,,0,0,0,,H...he...he...
+Dialogue: 0,0:13:47.55,0:13:49.34,Sub,,0,0,0,,won't be able to use a single one of them.
+Dialogue: 0,0:13:54.27,0:13:54.74,Sub,,0,0,0,,Master,
+Dialogue: 0,0:13:55.39,0:13:57.46,Sub,,0,0,0,,Little Xu has retrieved this artifact for you.
+Dialogue: 0,0:13:57.95,0:13:58.82,Sub,,0,0,0,,Th...this...
+Dialogue: 0,0:13:59.59,0:14:00.78,Sub,,0,0,0,,I'm completely exhausted.
+Dialogue: 0,0:14:01.87,0:14:02.71,Sub,,0,0,0,,Not bad.
+Dialogue: 0,0:14:04.19,0:14:06.46,Sub,,0,0,0,,This Celestial Brush is useless in your hands !
+Dialogue: 0,0:14:06.95,0:14:07.86,Sub,,0,0,0,,Let me go
+Dialogue: 0,0:14:07.87,0:14:09.10,Sub,,0,0,0,,and I'll tell you
+Dialogue: 0,0:14:09.11,0:14:11.18,Sub,,0,0,0,,how to draw that golden symbol.
+Dialogue: 0,0:14:11.51,0:14:12.46,Sub,,0,0,0,,How about it ?
+Dialogue: 0,0:14:15.03,0:14:15.87,Sub,,0,0,0,,No need.
+Dialogue: 0,0:14:40.83,0:14:41.67,Sub,,0,0,0,,Spare me, Celestial Emperor !
+Dialogue: 0,0:14:41.91,0:14:42.55,Sub,,0,0,0,,Spare me, Celestial Emperor !
+Dialogue: 0,0:14:42.55,0:14:43.46,Sub,,0,0,0,,Have mercy, Celestial Emperor...
+Dialogue: 0,0:14:45.67,0:14:47.46,Sub,,0,0,0,,What's your true identity ?
+Dialogue: 0,0:14:49.31,0:14:49.82,Sub,,0,0,0,,Celest...
+Dialogue: 0,0:14:50.03,0:14:51.34,Sub,,0,0,0,,Your excellency, Celestial Emperor,
+Dialogue: 0,0:14:51.59,0:14:54.50,Sub,,0,0,0,,this humble one is from the Refining Feather Sect.
+Dialogue: 0,0:14:54.63,0:14:55.87,Sub,,0,0,0,,My name is Huang Yu.
+Dialogue: 0,0:14:56.35,0:14:56.97,Sub,,0,0,0,,I...I...
+Dialogue: 0,0:14:56.99,0:14:59.46,Sub,,0,0,0,,I accidentally entered a celestial cave years ago
+Dialogue: 0,0:15:00.23,0:15:03.66,Sub,,0,0,0,,and thus obtained various artifacts from the Celestial Realm.
+Dialogue: 0,0:15:03.79,0:15:05.03,Sub,,0,0,0,,After that... I...
+Dialogue: 0,0:15:05.15,0:15:07.50,Sub,,0,0,0,,I disguised myself as a celestial of the Celestial Realm.
+Dialogue: 0,0:15:08.67,0:15:10.47,Sub,,0,0,0,,Besides the Celestial Beast Feed and the Celestial Brush,
+Dialogue: 0,0:15:10.51,0:15:11.99,Sub,,0,0,0,,what else did you obtain ?
+Dialogue: 0,0:15:14.07,0:15:15.46,Sub,,0,0,0,,There were 2 bags of holding !
+Dialogue: 0,0:15:15.55,0:15:17.14,Sub,,0,0,0,,One bag contained
+Dialogue: 0,0:15:17.15,0:15:19.10,Sub,,0,0,0,,the Celestial Capture Net and a jade slip.
+Dialogue: 0,0:15:19.59,0:15:21.30,Sub,,0,0,0,,Th...The other bag
+Dialogue: 0,0:15:21.79,0:15:23.22,Sub,,0,0,0,,had a Divine Sense restriction.
+Dialogue: 0,0:15:24.27,0:15:25.98,Sub,,0,0,0,,I hadn't opened it yet
+Dialogue: 0,0:15:26.11,0:15:26.62,Sub,,0,0,0,,when... when...
+Dialogue: 0,0:15:26.75,0:15:29.14,Sub,,0,0,0,,when it was snatched away by a couple.
+Dialogue: 0,0:15:42.31,0:15:43.83,Sub,,0,0,0,,My daughter, Qing Shuang,
+Dialogue: 0,0:15:44.07,0:15:47.79,Sub,,0,0,0,,I congratulate you on becoming the Celestial King of the Rain Celestial Realm.
+Dialogue: 0,0:15:47.91,0:15:51.63,Sub,,0,0,0,,Father has forged a sword sheath for you out of Shuo Celestial Metal.
+Dialogue: 0,0:15:51.79,0:15:54.96,Sub,,0,0,0,,It can nourish the Sword Spirit within your Rain Celestial Sword.
+Dialogue: 0,0:15:55.31,0:15:56.10,Sub,,0,0,0,,This jade slip
+Dialogue: 0,0:15:56.63,0:15:57.82,Sub,,0,0,0,,has a restriction
+Dialogue: 0,0:15:58.19,0:15:59.67,Sub,,0,0,0,,that requires our bloodline.
+Dialogue: 0,0:16:00.15,0:16:02.66,Sub,,0,0,0,,You only need to use a drop of your blood to use it.
+Dialogue: 0,0:16:03.19,0:16:04.83,Sub,,0,0,0,,and the restriction will disappear on its own.
+Dialogue: 0,0:16:05.15,0:16:06.26,Sub,,0,0,0,,Only then
+Dialogue: 0,0:16:07.07,0:16:08.79,Sub,,0,0,0,,will its mysteries be revealed.
+Dialogue: 0,0:16:09.27,0:16:10.74,Sub,,0,0,0,,Judging by the tone of this jade slip,
+Dialogue: 0,0:16:11.67,0:16:14.47,Sub,,0,0,0,,this Qing Shuang was the ruler of the Rain Celestial Realm.
+Dialogue: 0,0:16:14.87,0:16:16.30,Sub,,0,0,0,,This woman had an artifact
+Dialogue: 0,0:16:16.99,0:16:18.58,Sub,,0,0,0,,called the Rain Celestial Sword.
+Dialogue: 0,0:16:20.39,0:16:21.54,Sub,,0,0,0,,Rain Celestial Sword...
+Dialogue: 0,0:16:22.75,0:16:24.14,Sub,,0,0,0,,Rain Celestial Realm...
+Dialogue: 0,0:16:24.83,0:16:26.94,Sub,,0,0,0,,There are no such things as coincidences in this world.
+Dialogue: 0,0:16:27.75,0:16:29.62,Sub,,0,0,0,,The woman Senior Zhou Yi fell in love with
+Dialogue: 0,0:16:31.31,0:16:34.02,Sub,,0,0,0,,is Qing Shuang, the daughter of Celestial Emperor Qing Lin !
+Dialogue: 0,0:16:40.47,0:16:40.94,Sub,,0,0,0,,Senior,
+Dialogue: 0,0:16:41.39,0:16:42.31,Sub,,0,0,0,,forgive me.
+Dialogue: 0,0:16:52.71,0:16:55.59,Sub,,0,0,0,,The first artifact is the Brush of Celestial Touch.
+Dialogue: 0,0:16:55.95,0:16:58.14,Sub,,0,0,0,,This brush condenses the essence of yin energy.
+Dialogue: 0,0:16:58.91,0:17:02.38,Sub,,0,0,0,,Father collected 12 suns to turn them into 12 symbols
+Dialogue: 0,0:17:02.87,0:17:04.14,Sub,,0,0,0,,that can be drawn by this brush.
+Dialogue: 0,0:17:05.07,0:17:06.98,Sub,,0,0,0,,In the future, when you use this brush,
+Dialogue: 0,0:17:07.59,0:17:09.22,Sub,,0,0,0,,you can perform myriads of transformations
+Dialogue: 0,0:17:09.43,0:17:11.18,Sub,,0,0,0,,to wield celestial spells.
+Dialogue: 0,0:17:13.15,0:17:14.78,Sub,,0,0,0,,The second is the Celestial Capture Net.
+Dialogue: 0,0:17:15.19,0:17:16.66,Sub,,0,0,0,,This artifact's spirit
+Dialogue: 0,0:17:16.79,0:17:17.82,Sub,,0,0,0,,has just awakened.
+Dialogue: 0,0:17:18.75,0:17:20.54,Sub,,0,0,0,,The artifact was lost to the mortal world
+Dialogue: 0,0:17:20.91,0:17:22.02,Sub,,0,0,0,,and used during past wars.
+Dialogue: 0,0:17:22.59,0:17:23.70,Sub,,0,0,0,,It is quite interesting.
+Dialogue: 0,0:17:24.83,0:17:26.54,Sub,,0,0,0,,It should suit your taste.
+Dialogue: 0,0:17:28.07,0:17:28.86,Sub,,0,0,0,,The third
+Dialogue: 0,0:17:29.47,0:17:31.79,Sub,,0,0,0,,needs to be paired with the Rain Celestial Sword.
+Dialogue: 0,0:17:32.07,0:17:33.86,Sub,,0,0,0,,It's called the Spirit Sheath.
+Dialogue: 0,0:17:35.31,0:17:38.11,Sub,,0,0,0,,Place the celestial sword within the sheath to strengthen it.
+Dialogue: 0,0:17:38.15,0:17:39.99,Sub,,0,0,0,,It can help the Sword Spirit to condense
+Dialogue: 0,0:17:40.43,0:17:42.03,Sub,,0,0,0,,and grow increasingly powerful.
+Dialogue: 0,0:17:43.43,0:17:45.31,Sub,,0,0,0,,Besides the method for refining Celestial Guards,
+Dialogue: 0,0:17:45.31,0:17:46.74,Sub,,0,0,0,,there is also the Stop spell.
+Dialogue: 0,0:17:47.71,0:17:49.43,Sub,,0,0,0,,Although it is a low quality celestial spell,
+Dialogue: 0,0:17:49.43,0:17:50.70,Sub,,0,0,0,,it's profound and mysterious.
+Dialogue: 0,0:17:51.27,0:17:52.98,Sub,,0,0,0,,Father obtained it by chance.
+Dialogue: 0,0:17:53.79,0:17:56.70,Sub,,0,0,0,,This spell may be the fragment of another ancient spell.
+Dialogue: 0,0:17:57.91,0:18:00.50,Sub,,0,0,0,,I leave it to you to study it.
+Dialogue: 0,0:18:04.15,0:18:06.78,Sub,,0,0,0,,This jade slip also contains a map.
+Dialogue: 0,0:18:07.51,0:18:10.02,Sub,,0,0,0,,It looks to be a map of the true celestial cave.
+Dialogue: 0,0:18:11.23,0:18:13.15,Sub,,0,0,0,,But we don't yet know where it is...
+Dialogue: 0,0:18:13.31,0:18:15.46,Sub,,0,0,0,,Celestial Guards are divided into iron, copper, silder and gold grades.
+Dialogue: 0,0:18:16.55,0:18:18.30,Sub,,0,0,0,,Even the weakest iron-grade Celestial Guard
+Dialogue: 0,0:18:19.27,0:18:21.79,Sub,,0,0,0,,is comparable to Peak Late stage Ascendant.
+Dialogue: 0,0:18:22.99,0:18:24.06,Sub,,0,0,0,,The ones Huang Yu refined
+Dialogue: 0,0:18:24.67,0:18:26.46,Sub,,0,0,0,,were clearly some failed attempts.
+Dialogue: 0,0:18:27.59,0:18:29.95,Sub,,0,0,0,,They would be of little use in the battle against the Fire Demon Spirit.
+Dialogue: 0,0:18:30.23,0:18:31.98,Sub,,0,0,0,,The best thing I obtained
+Dialogue: 0,0:18:31.23,0:18:34.31,Card,,0,0,0,,{\fad(300,300)\pos(1588,462)}Stop spell\NLow grade celestial spell
+Dialogue: 0,0:18:33.35,0:18:35.31,Sub,,0,0,0,,is this low quality celestial spell.
+Dialogue: 0,0:18:38.59,0:18:39.90,Sub,,0,0,0,,A true celestial spell
+Dialogue: 0,0:18:40.99,0:18:43.14,Sub,,0,0,0,,is something cultivators desperately seek.
+Dialogue: 0,0:18:44.75,0:18:46.14,Sub,,0,0,0,,If I master this Stop spell,
+Dialogue: 0,0:18:46.87,0:18:48.58,Sub,,0,0,0,,I might be able to turn the tide
+Dialogue: 0,0:18:48.95,0:18:50.67,Sub,,0,0,0,,in the battle against the Fire Demon Spirit.
+Dialogue: 0,0:18:51.23,0:18:52.11,Sub,,0,0,0,,In this battle...
+Dialogue: 0,0:18:52.31,0:18:54.34,Sub,,0,0,0,,the Fire Demon Spirit will surely be stronger than me.
+Dialogue: 0,0:18:55.11,0:18:56.90,Sub,,0,0,0,,Ordinary methods will be of little use.
+Dialogue: 0,0:18:58.63,0:19:00.54,Sub,,0,0,0,,Only by relying on spells and artifacts
+Dialogue: 0,0:19:01.27,0:19:03.02,Sub,,0,0,0,,will I have a slim chance.
+Dialogue: 0,0:19:03.87,0:19:05.14,Sub,,0,0,0,,The Scattered Devil Armor
+Dialogue: 0,0:19:05.79,0:19:07.18,Sub,,0,0,0,,and Ling Tianhou's sword energy
+Dialogue: 0,0:19:08.19,0:19:10.78,Sub,,0,0,0,,should be enough to stay alive at the beginning.
+Dialogue: 0,0:19:12.43,0:19:14.03,Sub,,0,0,0,,The Underworld River is powerful
+Dialogue: 0,0:19:14.35,0:19:16.87,Sub,,0,0,0,,but it will be hard to confront the Fire Demon Spirit head-on.
+Dialogue: 0,0:19:17.47,0:19:19.06,Sub,,0,0,0,,If I also use teleportation spells,
+Dialogue: 0,0:19:19.51,0:19:20.50,Sub,,0,0,0,,I might surprise it.
+Dialogue: 0,0:19:22.23,0:19:23.82,Sub,,0,0,0,,The Soul Flag and the celestial sword
+Dialogue: 0,0:19:24.35,0:19:25.34,Sub,,0,0,0,,if used properly
+Dialogue: 0,0:19:26.07,0:19:27.59,Sub,,0,0,0,,might be able to block one strike.
+Dialogue: 0,0:19:28.91,0:19:30.63,Sub,,0,0,0,,Although the God Slaying Chariot is powerful,
+Dialogue: 0,0:19:30.91,0:19:33.22,Sub,,0,0,0,,it likely isn't enough to injure the Fire Demon Spirit.
+Dialogue: 0,0:19:34.43,0:19:36.02,Sub,,0,0,0,,If it comes to this,
+Dialogue: 0,0:19:36.87,0:19:37.82,Sub,,0,0,0,,this Stop spell
+Dialogue: 0,0:19:38.59,0:19:39.50,Sub,,0,0,0,,might come in use.
+Dialogue: 0,0:20:00.47,0:20:02.59,Sub,,0,0,0,,{\fad(800,800)\pos(960,534)}70 years later
+Dialogue: 0,0:20:20.55,0:20:23.83,Sub,,0,0,0,,The Sky Demon Country and Fire Demon Country have been at war for decades.
+Dialogue: 0,0:20:22.63,0:20:25.79,Card,,0,0,0,,{\pos(1567,526)\fad(300,300)}Commander-in-Chief Lei\NFire Demon Country\NRank 300 000 Demonic Energy\N(Early stage Ascendant)
+Dialogue: 0,0:20:24.07,0:20:25.94,Sub,,0,0,0,,Gu Yundun still dares to keep attacking with his army ?
+Dialogue: 0,0:20:26.95,0:20:29.26,Sub,,0,0,0,,He clearly doesn't take us seriously.
+Dialogue: 0,0:20:30.27,0:20:30.90,Sub,,0,0,0,,Today
+Dialogue: 0,0:20:31.47,0:20:32.34,Sub,,0,0,0,,our two armies
+Dialogue: 0,0:20:32.79,0:20:34.46,Sub,,0,0,0,,will take his Sky Demon City
+Dialogue: 0,0:20:34.87,0:20:36.27,Sub,,0,0,0,,and destroy his capital !
+Dialogue: 0,0:20:37.43,0:20:40.02,Sub,,0,0,0,,Only by swiftly capturing Sky Demon City
+Dialogue: 0,0:20:40.59,0:20:43.46,Sub,,0,0,0,,can we put Gu Yundun in a dilemma.
+Dialogue: 0,0:20:42.63,0:20:45.59,Card,,0,0,0,,{\pos(1561,551)\fad(300,300)}Commander-in-Chief Shui\NFire Demon Country\NRank 300 000 Demonic Energy\N(Early stage Ascendant)
+Dialogue: 0,0:20:46.91,0:20:48.86,Sub,,0,0,0,,This barbarian tribe must also be eradicated
+Dialogue: 0,0:20:49.63,0:20:51.18,Sub,,0,0,0,,to avoid revealing our army's movements.
+Dialogue: 0,0:20:53.91,0:20:55.26,Sub,,0,0,0,,Barbarian scum,
+Dialogue: 0,0:20:55.75,0:20:56.38,Sub,,0,0,0,,die !
+Dialogue: 0,0:21:01.51,0:21:04.10,Sub,,0,0,0,,This formation is quite interesting.
+Dialogue: 0,0:21:04.79,0:21:06.06,Sub,,0,0,0,,Allow me to break it
+Dialogue: 0,0:21:06.67,0:21:08.06,Sub,,0,0,0,,and give it to the Emperor !
+Dialogue: 0,0:21:29.55,0:21:29.94,Sub,,0,0,0,,Go !
+Dialogue: 0,0:21:38.23,0:21:39.11,Sub,,0,0,0,,Stop !
+Dialogue: 0,0:22:28.95,0:22:29.86,Sub,,0,0,0,,What...
+Dialogue: 0,0:22:30.91,0:22:31.74,Sub,,0,0,0,,happened ?
+Dialogue: 0,0:22:38.67,0:22:39.66,Sub,,0,0,0,,The Stop spell
+Dialogue: 0,0:22:40.31,0:22:41.86,Sub,,0,0,0,,can only immobilize for 3 breaths.
+Dialogue: 0,0:22:43.31,0:22:45.26,Sub,,0,0,0,,I still haven't fully mastered this celestial spell
+Dialogue: 0,0:22:46.19,0:22:48.35,Sub,,0,0,0,,but I don't have time to keep studying it.
+Dialogue: 0,0:22:49.19,0:22:51.14,Sub,,0,0,0,,My deadline with the Demon Spirit is approaching.
+Dialogue: 0,0:22:52.31,0:22:53.50,Sub,,0,0,0,,It's time to set off.
+Dialogue: 0,0:22:54.31,0:22:57.39,Card,,0,0,0,,{\fad(300,300)\pos(1648,461)}Fire Demon City\NFire Demon Country
+Dialogue: 0,0:23:43.47,0:23:45.47,Sub,,0,0,0,,This demonic formation accumulated energy for millennia.
+Dialogue: 0,0:23:45.47,0:23:47.15,Sub,,0,0,0,,It's been this strong from the beginning.
+Dialogue: 0,0:23:47.47,0:23:48.74,Sub,,0,0,0,,We suffered heavy losses in this war
+Dialogue: 0,0:23:48.99,0:23:50.63,Sub,,0,0,0,,and the Ancestor orders us to continue the siege.
+Dialogue: 0,0:23:50.79,0:23:52.22,Sub,,0,0,0,,What are his true intentions ?
+Dialogue: 0,0:24:00.43,0:24:02.22,Sub,,0,0,0,,1 000 000 strands of slaughter energy...
+Dialogue: 0,0:24:03.51,0:24:03.94,Sub,,0,0,0,,Gather !
+Dialogue: 0,0:24:18.19,0:24:19.26,Sub,,0,0,0,,Leave it to me...
+Dialogue: 0,0:24:20.11,0:24:21.03,Sub,,0,0,0,,Break !
+Dialogue: 0,0:24:56.55,0:25:02.03,Music,,0,0,0,,{\fad(600,600)}Ask
+Dialogue: 0,0:24:58.07,0:24:59.87,Stamp,,0,0,0,,{\pos(1514,677)}Qi Condensation
+Dialogue: 0,0:24:58.99,0:25:02.03,Music,,0,0,0,,{\fad(600,600)}the perilous path filled with countless blades.
+Dialogue: 0,0:25:01.51,0:25:03.15,Stamp,,0,0,0,,{\pos(1299,685)}Foundation Establishment
+Dialogue: 0,0:25:02.67,0:25:08.83,Music,,0,0,0,,{\fad(600,600)}Can the mundane world be shattered
+Dialogue: 0,0:25:04.03,0:25:06.47,Stamp,,0,0,0,,{\pos(1557,705)\fad(800,000)}Core Formation
+Dialogue: 0,0:25:07.23,0:25:09.91,Stamp,,0,0,0,,{\fad(800,000)\pos(1557,705)}Nascent Soul
+Dialogue: 0,0:25:05.47,0:25:08.83,Music,,0,0,0,,{\fad(600,600)}by a child's steadfast heart ?
+Dialogue: 0,0:25:08.95,0:25:15.07,Music,,0,0,0,,{\fad(600,600)}If the laws of this world
+Dialogue: 0,0:25:10.79,0:25:13.35,Stamp,,0,0,0,,{\pos(368,638)\fad(800,300)}Soul Formation
+Dialogue: 0,0:25:13.67,0:25:16.55,Stamp,,0,0,0,,{\pos(1445,688)\fad(800,000)}Soul Transformation
+Dialogue: 0,0:25:11.75,0:25:15.07,Music,,0,0,0,,{\fad(600,600)}stand in the way,
+Dialogue: 0,0:25:16.03,0:25:21.87,Music,,0,0,0,,{\fad(600,600)}I'll defy the universe to tread the heavens
+Dialogue: 0,0:25:19.87,0:25:22.83,Stamp,,0,0,0,,{\pos(1574,688)\fad(800,000)}Ascendant
+Dialogue: 0,0:25:18.23,0:25:21.87,Music,,0,0,0,,{\fad(600,600)}and ask this question to the sky.
+Dialogue: 0,0:25:22.31,0:25:27.75,Music,,0,0,0,,{\fad(600,600)}My heart's deepest wish
+Dialogue: 0,0:25:24.69,0:25:27.75,Music,,0,0,0,,{\fad(600,600)}is to not kneel before these mountains and rivers.
+Dialogue: 0,0:25:28.91,0:25:34.83,Music,,0,0,0,,{\fad(600,600)}Don't accept your doomed fate,
+Dialogue: 0,0:25:31.47,0:25:34.83,Music,,0,0,0,,{\fad(600,600)}karma can be changed.
+Dialogue: 0,0:25:35.23,0:25:40.59,Music,,0,0,0,,{\fad(600,600)}Unwilling to let go,
+Dialogue: 0,0:25:37.75,0:25:40.59,Music,,0,0,0,,{\fad(600,600)}my obsessions propel me forward.
+Dialogue: 0,0:25:40.59,0:25:48.11,Music,,0,0,0,,{\fad(600,600)}Don't be afraid.
+Dialogue: 0,0:25:42.91,0:25:48.11,Music,,0,0,0,,{\fad(600,600)}Thunder rumbles as I dare to tread through the reincarnation cycle.
+Dialogue: 0,0:25:49.07,0:25:52.51,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:25:50.51,0:25:52.51,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:25:52.63,0:25:56.35,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:25:53.95,0:25:56.35,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:25:56.43,0:26:02.07,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:25:58.03,0:26:02.07,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:26:02.39,0:26:05.91,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:26:03.75,0:26:05.91,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:26:05.91,0:26:09.47,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:26:06.95,0:26:09.47,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:26:09.55,0:26:14.87,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:26:11.31,0:26:14.87,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:26:16.23,0:26:21.11,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:26:17.55,0:26:21.11,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+Dialogue: 0,0:26:35.67,0:26:39.35,Music,,0,0,0,,{\fad(600,300)}Accept your fate and stay mortal or defy it to become immortal.
+Dialogue: 0,0:26:37.31,0:26:39.35,Music,,0,0,0,,{\fad(600,300)}Hold fast to this resolve and break through the obstacles.
+Dialogue: 0,0:26:39.43,0:26:43.19,Music,,0,0,0,,{\fad(600,600)}I'll fight all those who dare to stand in my way.
+Dialogue: 0,0:26:40.71,0:26:43.19,Music,,0,0,0,,{\fad(600,600)}Let the winds of war heed my command.
+Dialogue: 0,0:26:43.19,0:26:48.87,Music,,0,0,0,,{\fad(600,600)}I sign this question with my heart.
+Dialogue: 0,0:26:44.87,0:26:48.87,Music,,0,0,0,,{\fad(600,600)}What is the Dao ?
+Dialogue: 0,0:26:49.15,0:26:52.71,Music,,0,0,0,,{\fad(600,600)}Defying the flow of heaven and earth,
+Dialogue: 0,0:26:50.51,0:26:52.71,Music,,0,0,0,,{\fad(600,600)}the heart I cultivate stays true.
+Dialogue: 0,0:26:52.70,0:26:56.31,Music,,0,0,0,,{\fad(600,600)}I contemplate the wisdom of heaven and earth.
+Dialogue: 0,0:26:53.67,0:26:56.31,Music,,0,0,0,,{\fad(600,600)}I shall choose my path between karma and fate.
+Dialogue: 0,0:26:56.31,0:27:01.91,Music,,0,0,0,,{\fad(600,600)}My unshakable Dao Heart
+Dialogue: 0,0:26:58.27,0:27:01.91,Music,,0,0,0,,{\fad(600,600)}aspires to ascend.
+Dialogue: 0,0:27:02.63,0:27:07.99,Music,,0,0,0,,{\fad(600,600)}Defying,
+Dialogue: 0,0:27:03.47,0:27:07.99,Music,,0,0,0,,{\fad(600,600)}this is what my journey to treading the heavens relies on.
+
