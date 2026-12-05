@@ -1,0 +1,959 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:30.35,0:00:32.30,BottomCenter,,0000,0000,0000,,My Loki!
+Dialogue: 0,0:00:32.38,0:00:34.30,BottomCenter,,0000,0000,0000,,Okay, next!
+Dialogue: 0,0:00:35.21,0:00:37.07,BottomCenter,,0000,0000,0000,,Rebuild our formation!
+Dialogue: 0,0:00:44.06,0:00:45.01,BottomCenter,,0000,0000,0000,,Akira!
+Dialogue: 0,0:00:50.27,0:00:51.89,BottomCenter,,0000,0000,0000,,Minami, go!
+Dialogue: 0,0:00:52.29,0:00:54.53,BottomCenter,,0000,0000,0000,,Leave it to me, Aoi!
+Dialogue: 0,0:01:26.36,0:01:27.42,BottomCenter,,0000,0000,0000,,Ready!
+Dialogue: 0,0:01:29.55,0:01:30.65,BottomCenter,,0000,0000,0000,,Fire!
+Dialogue: 0,0:01:34.98,0:01:36.34,BottomCenter,,0000,0000,0000,,There's one more!
+Dialogue: 0,0:01:36.42,0:01:37.77,BottomCenter,,0000,0000,0000,,Charge!
+Dialogue: 0,0:02:05.77,0:02:09.19,BottomCenter,,0000,0000,0000,,Akira, don't push yourself too hard!\NDon't worry about me!
+Dialogue: 0,0:02:20.31,0:02:21.74,BottomCenter,,0000,0000,0000,,I'll end it here!
+Dialogue: 0,0:02:29.49,0:02:31.57,BottomCenter,,0000,0000,0000,,Jun, get him!
+Dialogue: 0,0:02:37.16,0:02:38.69,BottomCenter,,0000,0000,0000,,I made it.
+Dialogue: 0,0:02:45.02,0:02:46.84,BottomCenter,,0000,0000,0000,,You lose.
+Dialogue: 0,0:02:52.70,0:02:55.31,BottomCenter,,0000,0000,0000,,Ren, that's not fair!\NYes!
+Dialogue: 0,0:02:55.39,0:02:56.76,BottomCenter,,0000,0000,0000,,Nice one, Ren!
+Dialogue: 0,0:02:58.27,0:03:00.01,BottomCenter,,0000,0000,0000,,That was so cool!
+Dialogue: 0,0:03:11.10,0:03:14.17,BottomCenter,,0000,0000,0000,,Dang, we were so close.
+Dialogue: 0,0:03:45.08,0:03:46.60,BottomCenter,,0000,0000,0000,,What's wrong, Akira?
+Dialogue: 0,0:03:46.68,0:03:47.57,BottomCenter,,0000,0000,0000,,Nothing.
+Dialogue: 0,0:03:47.65,0:03:49.86,BottomCenter,,0000,0000,0000,,Hey, wait, Akira.
+Dialogue: 0,0:03:51.42,0:03:52.86,BottomCenter,,0000,0000,0000,,Are they fighting?
+Dialogue: 0,0:03:55.85,0:03:56.97,BottomCenter,,0000,0000,0000,,Good work today!
+Dialogue: 0,0:03:57.05,0:03:58.66,BottomCenter,,0000,0000,0000,,Yeah, see you tomorrow.
+Dialogue: 0,0:03:59.19,0:04:01.34,BottomCenter,,0000,0000,0000,,What's up with Haruma?
+Dialogue: 0,0:04:01.42,0:04:04.93,BottomCenter,,0000,0000,0000,,He said his mom's sick and he has\Nto constantly take care of her.
+Dialogue: 0,0:04:08.52,0:04:10.04,BottomCenter,,0000,0000,0000,,Oh, it's lights out.
+Dialogue: 0,0:04:25.70,0:04:27.15,BottomCenter,,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:04:27.23,0:04:31.33,BottomCenter,,0000,0000,0000,,You know Haruma. He must be training\Nlike crazy with the Shibuya team.
+Dialogue: 0,0:04:31.72,0:04:32.77,BottomCenter,,0000,0000,0000,,Akira!
+Dialogue: 0,0:04:32.85,0:04:37.26,BottomCenter,,0000,0000,0000,,Let's do our best to win the\Nqualifiers so we can fight Haruma!
+Dialogue: 0,0:04:38.12,0:04:40.51,BottomCenter,,0000,0000,0000,,I'm leaving the team today.
+Dialogue: 0,0:04:41.97,0:04:43.16,BottomCenter,,0000,0000,0000,,What are you saying?
+Dialogue: 0,0:04:43.47,0:04:46.27,BottomCenter,,0000,0000,0000,,Your real teammate is Haruma.
+Dialogue: 0,0:04:46.35,0:04:47.65,BottomCenter,,0000,0000,0000,,Not me.
+Dialogue: 0,0:04:47.73,0:04:50.87,BottomCenter,,0000,0000,0000,,I don't have a Ring of Beginning, anyway.
+Dialogue: 0,0:04:50.95,0:04:52.49,BottomCenter,,0000,0000,0000,,Wait, Akira...
+Dialogue: 0,0:04:58.68,0:04:59.75,BottomCenter,,0000,0000,0000,,Why?
+Dialogue: 0,0:05:00.17,0:05:03.33,BottomCenter,,0000,0000,0000,,The main power should be down at this\Nhour.
+Dialogue: 0,0:05:04.96,0:05:07.56,BottomCenter,,0000,0000,0000,,Hey, isn't that room...
+Dialogue: 0,0:05:08.61,0:05:10.46,BottomCenter,,0000,0000,0000,,The Monster Summoning Room!
+Dialogue: 0,0:05:44.95,0:05:47.57,BottomCenter,,0000,0000,0000,,Please, help me!
+Dialogue: 0,0:05:47.65,0:05:49.40,BottomCenter,,0000,0000,0000,,Wh-Who are you?
+Dialogue: 0,0:05:51.89,0:05:53.11,BottomCenter,,0000,0000,0000,,You're in the way.
+Dialogue: 0,0:05:53.19,0:05:54.32,BottomCenter,,0000,0000,0000,,Get lost.
+Dialogue: 0,0:05:54.65,0:05:57.16,BottomCenter,,0000,0000,0000,,Hey, explain what's going on!
+Dialogue: 0,0:06:02.91,0:06:04.90,BottomCenter,,0000,0000,0000,,If that's what you want...
+Dialogue: 0,0:06:05.90,0:06:07.87,BottomCenter,,0000,0000,0000,,We'll fight, too!
+Dialogue: 0,0:06:12.10,0:06:14.35,BottomCenter,,0000,0000,0000,,I've seen him before...
+Dialogue: 0,0:06:14.62,0:06:15.56,BottomCenter,,0000,0000,0000,,Me, too!
+Dialogue: 0,0:06:15.64,0:06:16.76,BottomCenter,,0000,0000,0000,,I've seen him somewhere!
+Dialogue: 0,0:06:26.90,0:06:28.19,BottomCenter,,0000,0000,0000,,This guy...
+Dialogue: 0,0:06:36.54,0:06:37.79,BottomCenter,,0000,0000,0000,,I'll defeat him.
+Dialogue: 0,0:06:38.24,0:06:39.37,BottomCenter,,0000,0000,0000,,Akira!
+Dialogue: 0,0:06:39.45,0:06:41.57,BottomCenter,,0000,0000,0000,,I don't need your help!
+Dialogue: 0,0:06:41.65,0:06:43.29,BottomCenter,,0000,0000,0000,,It's dangerous to fight alone!
+Dialogue: 0,0:06:49.62,0:06:50.68,BottomCenter,,0000,0000,0000,,We got him!
+Dialogue: 0,0:06:54.73,0:06:55.98,BottomCenter,,0000,0000,0000,,You okay?
+Dialogue: 0,0:06:56.41,0:06:57.38,BottomCenter,,0000,0000,0000,,Thanks.
+Dialogue: 0,0:06:57.94,0:07:00.10,BottomCenter,,0000,0000,0000,,Who was that guy?
+Dialogue: 0,0:07:01.79,0:07:02.76,BottomCenter,,0000,0000,0000,,Genome.
+Dialogue: 0,0:07:03.27,0:07:06.75,BottomCenter,,0000,0000,0000,,They're trying to use the War Gods\Nto take over the world.
+Dialogue: 0,0:07:06.83,0:07:07.87,BottomCenter,,0000,0000,0000,,War Gods?
+Dialogue: 0,0:07:14.31,0:07:18.02,BottomCenter,,0000,0000,0000,,Now, open the Door of Time and Space.
+Dialogue: 0,0:07:39.45,0:07:40.46,BottomCenter,,0000,0000,0000,,No...
+Dialogue: 0,0:07:40.73,0:07:42.19,BottomCenter,,0000,0000,0000,,Don't let him get through!
+Dialogue: 0,0:07:52.85,0:07:53.75,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,0:08:10.83,0:08:12.16,BottomCenter,,0000,0000,0000,,Akira!
+Dialogue: 0,0:08:25.77,0:08:27.03,BottomCenter,,0000,0000,0000,,Akira?
+Dialogue: 0,0:08:27.47,0:08:28.75,BottomCenter,,0000,0000,0000,,Where did he go?
+Dialogue: 0,0:08:34.30,0:08:37.86,BottomCenter,,0000,0000,0000,,They're headed to four years ago.
+Dialogue: 0,0:08:38.34,0:08:39.83,BottomCenter,,0000,0000,0000,,Four years ago?
+Dialogue: 0,0:08:40.91,0:08:43.62,BottomCenter,,0000,0000,0000,,So the Door of Time and Space really...
+Dialogue: 0,0:08:44.31,0:08:47.90,BottomCenter,,0000,0000,0000,,Please, open that bag again!
+Dialogue: 0,0:08:47.98,0:08:49.91,BottomCenter,,0000,0000,0000,,We have to follow them!
+Dialogue: 0,0:08:50.56,0:08:51.93,BottomCenter,,0000,0000,0000,,It's broken.
+Dialogue: 0,0:08:52.51,0:08:57.39,BottomCenter,,0000,0000,0000,,My power is useless unless\Nthere's Gate energy close by.
+Dialogue: 0,0:08:58.31,0:09:00.08,BottomCenter,,0000,0000,0000,,Then what do we do?
+Dialogue: 0,0:09:00.82,0:09:01.77,BottomCenter,,0000,0000,0000,,Hey...
+Dialogue: 0,0:09:03.51,0:09:05.55,BottomCenter,,0000,0000,0000,,Aren't you guys remembering anything?
+Dialogue: 0,0:09:06.77,0:09:08.02,BottomCenter,,0000,0000,0000,,Four years ago...
+Dialogue: 0,0:09:08.29,0:09:09.73,BottomCenter,,0000,0000,0000,,Haruma was there, too.
+Dialogue: 0,0:09:10.25,0:09:11.52,BottomCenter,,0000,0000,0000,,We all...
+Dialogue: 0,0:09:12.81,0:09:16.58,BottomCenter,,0000,0000,0000,,The guy who just appeared out\Nof nowhere and helped us...
+Dialogue: 0,0:09:17.33,0:09:18.99,BottomCenter,,0000,0000,0000,,The one who was a little older?
+Dialogue: 0,0:09:19.07,0:09:21.94,BottomCenter,,0000,0000,0000,,You think that guy was...
+Dialogue: 0,0:09:22.55,0:09:23.44,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:09:23.89,0:09:26.70,BottomCenter,,0000,0000,0000,,Which means, if we go back there...
+Dialogue: 0,0:09:27.71,0:09:30.09,BottomCenter,,0000,0000,0000,,There'll be another Gate!
+Dialogue: 0,0:09:30.94,0:09:34.75,BottomCenter,,0000,0000,0000,,Yes... If there's a Gate, we can time\Ntravel.
+Dialogue: 0,0:09:34.83,0:09:35.79,BottomCenter,,0000,0000,0000,,Let's go.
+Dialogue: 0,0:09:35.87,0:09:37.92,BottomCenter,,0000,0000,0000,,Now it's our turn!
+Dialogue: 0,0:09:53.78,0:09:59.32,BottomCenter,,0000,0000,0000,,To The Place of Beginnings
+Dialogue: 0,0:10:22.54,0:10:25.77,BottomCenter,,0000,0000,0000,,{\i1}This... is what he's after?{\i0}
+Dialogue: 0,0:10:39.27,0:10:40.58,BottomCenter,,0000,0000,0000,,Daddy...
+Dialogue: 0,0:10:42.17,0:10:43.44,BottomCenter,,0000,0000,0000,,Daddy...
+Dialogue: 0,0:10:45.34,0:10:46.68,BottomCenter,,0000,0000,0000,,Daddy...
+Dialogue: 0,0:10:53.88,0:10:58.38,TopCenter,,0000,0000,0000,,{\c&H00000000&}The Animal{\c}\N{\c&H00000000&}Orchestra{\c}
+Dialogue: 0,0:11:43.10,0:11:44.00,BottomCenter,,0000,0000,0000,,Ren.
+Dialogue: 0,0:11:45.98,0:11:49.94,BottomCenter,,0000,0000,0000,,Once, humanity lived with red dragons.
+Dialogue: 0,0:11:53.06,0:11:56.93,BottomCenter,,0000,0000,0000,,The dragons weren't scary creatures at\Nall.
+Dialogue: 0,0:12:12.99,0:12:17.45,BottomCenter,,0000,0000,0000,,But at some point, humanity lost the\Nhearts they had that believed in dragons.
+Dialogue: 0,0:12:28.82,0:12:30.49,BottomCenter,,0000,0000,0000,,Don't leave me...
+Dialogue: 0,0:12:34.27,0:12:38.25,BottomCenter,,0000,0000,0000,,Don't leave me, Daddy.
+Dialogue: 0,0:13:26.40,0:13:27.32,BottomCenter,,0000,0000,0000,,Crap!
+Dialogue: 0,0:13:56.73,0:13:59.19,TopCenter,,0000,0000,0000,,Yoichiro Homura
+Dialogue: 0,0:14:14.49,0:14:15.56,BottomCenter,,0000,0000,0000,,Dad...
+Dialogue: 0,0:14:16.71,0:14:18.76,TopCenter,,0000,0000,0000,,{\c&H00000000&}The Animal{\c}\N{\c&H00000000&}Orchestra{\c}
+Dialogue: 0,0:14:18.84,0:14:21.40,BottomCenter,,0000,0000,0000,,Off to the lab again?\NYup.
+Dialogue: 0,0:14:23.23,0:14:24.43,BottomCenter,,0000,0000,0000,,See you later!
+Dialogue: 0,0:14:24.51,0:14:27.94,BottomCenter,,0000,0000,0000,,Ren, make sure you're back by dinner,\Nokay?
+Dialogue: 0,0:14:28.02,0:14:28.93,BottomCenter,,0000,0000,0000,,Okay!
+Dialogue: 0,0:14:31.22,0:14:34.39,BottomCenter,,0000,0000,0000,,Brother's been going to the lab every day.
+Dialogue: 0,0:14:35.98,0:14:38.73,TopCenter,,0000,0000,0000,,{\c&H00000000&}Kaminohara Elementary{\c}\N{\c&H00000000&}Class 4-2{\c}\N{\c&H00000000&}Ren Homura{\c}
+Dialogue: 0,0:15:09.74,0:15:10.87,BottomCenter,,0000,0000,0000,,See you there!
+Dialogue: 0,0:15:13.37,0:15:14.63,BottomCenter,,0000,0000,0000,,Hello!
+Dialogue: 0,0:15:26.31,0:15:29.46,BottomCenter,,0000,0000,0000,,I heard that place used to\Nbe a science museum.
+Dialogue: 0,0:15:29.54,0:15:30.53,BottomCenter,,0000,0000,0000,,Really?
+Dialogue: 0,0:15:30.94,0:15:33.83,BottomCenter,,0000,0000,0000,,I wonder why you can't go in anymore...
+Dialogue: 0,0:15:37.29,0:15:38.65,BottomCenter,,0000,0000,0000,,That's Grandpa.
+Dialogue: 0,0:15:39.12,0:15:41.79,BottomCenter,,0000,0000,0000,,And Haruma's mom and dad, too.
+Dialogue: 0,0:15:46.34,0:15:47.52,BottomCenter,,0000,0000,0000,,The Self-Defense Force?
+Dialogue: 0,0:15:47.60,0:15:51.13,BottomCenter,,0000,0000,0000,,That's the JSSDF. The Japan\NSpecial Self-Defense Force.
+Dialogue: 0,0:16:00.99,0:16:01.97,BottomCenter,,0000,0000,0000,,Let's go.
+Dialogue: 0,0:16:03.23,0:16:04.13,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:16:06.69,0:16:12.75,TopCenter,,0000,0000,0000,,{\c&H00000000&}No Entry{\c}
+Dialogue: 0,0:16:12.83,0:16:16.53,BottomCenter,,0000,0000,0000,,Ren, they told you not to do that!
+Dialogue: 0,0:16:16.90,0:16:18.79,BottomCenter,,0000,0000,0000,,Don't worry about it!
+Dialogue: 0,0:16:19.91,0:16:22.41,TopCenter,,0000,0000,0000,,{\c&H00000000&}Kaminohara Stadium{\c}
+Dialogue: 0,0:16:22.77,0:16:24.33,BottomCenter,,0000,0000,0000,,Hello!
+Dialogue: 0,0:16:24.84,0:16:26.09,BottomCenter,,0000,0000,0000,,Hi there.
+Dialogue: 0,0:16:26.17,0:16:27.85,BottomCenter,,0000,0000,0000,,Glad you made it.
+Dialogue: 0,0:16:50.91,0:16:51.87,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,0:16:53.09,0:16:54.42,BottomCenter,,0000,0000,0000,,Oh, right!
+Dialogue: 0,0:16:58.08,0:16:59.31,BottomCenter,,0000,0000,0000,,Kaminohara...
+Dialogue: 0,0:16:59.75,0:17:00.59,BottomCenter,,0000,0000,0000,,Fight!
+Dialogue: 0,0:17:00.67,0:17:02.29,BottomCenter,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:17:06.90,0:17:10.01,BottomCenter,,0000,0000,0000,,It's so powerful, I can't use it right.
+Dialogue: 0,0:17:10.09,0:17:11.58,BottomCenter,,0000,0000,0000,,Don't worry, Aoi.
+Dialogue: 0,0:17:13.78,0:17:14.94,BottomCenter,,0000,0000,0000,,Nice, Minami!
+Dialogue: 0,0:17:16.57,0:17:19.99,BottomCenter,,0000,0000,0000,,Ren, let's regroup.\NI'm not done yet!
+Dialogue: 0,0:17:20.07,0:17:20.97,BottomCenter,,0000,0000,0000,,This will finish it!
+Dialogue: 0,0:17:26.53,0:17:27.49,BottomCenter,,0000,0000,0000,,Yes!
+Dialogue: 0,0:17:27.89,0:17:29.58,BottomCenter,,0000,0000,0000,,Ren, you're too rough!
+Dialogue: 0,0:17:29.66,0:17:31.32,BottomCenter,,0000,0000,0000,,Someone's gonna get hurt!
+Dialogue: 0,0:17:31.59,0:17:33.89,BottomCenter,,0000,0000,0000,,We're all fighting together.
+Dialogue: 0,0:17:33.97,0:17:37.59,BottomCenter,,0000,0000,0000,,Don't try to do it all yourself.\NI won, so it's fine, right?
+Dialogue: 0,0:17:37.67,0:17:38.78,BottomCenter,,0000,0000,0000,,Let's play again!
+Dialogue: 0,0:17:45.16,0:17:47.28,BottomCenter,,0000,0000,0000,,He's a very energetic boy, isn't he?
+Dialogue: 0,0:17:47.62,0:17:51.79,BottomCenter,,0000,0000,0000,,Ren Homura. Your grandson, if I recall?
+Dialogue: 0,0:17:55.19,0:17:59.16,BottomCenter,,0000,0000,0000,,After the vast amount of money the state\Ndepartment has put into this project,
+Dialogue: 0,0:17:59.24,0:18:01.79,BottomCenter,,0000,0000,0000,,you're changing your attitude now?
+Dialogue: 0,0:18:02.25,0:18:04.82,BottomCenter,,0000,0000,0000,,You're quite the crafty fellow, aren't\Nyou?
+Dialogue: 0,0:18:04.90,0:18:07.60,BottomCenter,,0000,0000,0000,,We were both using one another.
+Dialogue: 0,0:18:09.14,0:18:10.18,BottomCenter,,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:18:11.21,0:18:13.90,BottomCenter,,0000,0000,0000,,Understood.\NSecure them immediately.
+Dialogue: 0,0:18:15.83,0:18:18.60,BottomCenter,,0000,0000,0000,,We've confirmed the existence of the boy.
+Dialogue: 0,0:18:19.10,0:18:21.58,BottomCenter,,0000,0000,0000,,We'll find out where he is soon.
+Dialogue: 0,0:18:26.31,0:18:29.86,BottomCenter,,0000,0000,0000,,So, today marks our last visit here.
+Dialogue: 0,0:18:32.62,0:18:36.21,BottomCenter,,0000,0000,0000,,Why don't you give us a look at it now?
+Dialogue: 0,0:18:51.88,0:18:54.28,BottomCenter,,0000,0000,0000,,I'm hungry!
+Dialogue: 0,0:18:54.36,0:18:55.96,BottomCenter,,0000,0000,0000,,Hey, Haruma,
+Dialogue: 0,0:18:56.04,0:18:59.01,BottomCenter,,0000,0000,0000,,are your parents not coming\Nhome again tonight?
+Dialogue: 0,0:18:59.65,0:19:00.55,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:19:04.06,0:19:06.21,BottomCenter,,0000,0000,0000,,Your grandpa too, right, Ren?
+Dialogue: 0,0:19:06.29,0:19:08.75,BottomCenter,,0000,0000,0000,,It must be tough, being a scientist.
+Dialogue: 0,0:19:09.52,0:19:10.58,BottomCenter,,0000,0000,0000,,Not really.
+Dialogue: 0,0:19:11.65,0:19:14.46,BottomCenter,,0000,0000,0000,,They're grown-ups, and they're\Ndoing what they love.
+Dialogue: 0,0:19:14.54,0:19:16.72,BottomCenter,,0000,0000,0000,,How is that tough at all?
+Dialogue: 0,0:19:18.80,0:19:20.34,BottomCenter,,0000,0000,0000,,Look! It's so pretty!
+Dialogue: 0,0:19:25.28,0:19:27.27,BottomCenter,,0000,0000,0000,,But that's a weird sound!
+Dialogue: 0,0:19:46.90,0:19:48.29,BottomCenter,,0000,0000,0000,,Morning!
+Dialogue: 0,0:19:49.93,0:19:51.01,BottomCenter,,0000,0000,0000,,Hey.
+Dialogue: 0,0:19:54.01,0:19:56.74,BottomCenter,,0000,0000,0000,,It showed up again!\NWhat did?
+Dialogue: 0,0:19:56.82,0:19:59.73,BottomCenter,,0000,0000,0000,,The ghost at the stadium! What else?
+Dialogue: 0,0:20:00.76,0:20:03.73,BottomCenter,,0000,0000,0000,,Ogawacchi saw it yesterday, he said!
+Dialogue: 0,0:20:09.60,0:20:12.06,BottomCenter,,0000,0000,0000,,That was dangerous, you jerks!
+Dialogue: 0,0:20:12.77,0:20:14.51,BottomCenter,,0000,0000,0000,,Jerks!
+Dialogue: 0,0:20:15.73,0:20:17.58,BottomCenter,,0000,0000,0000,,The JSSDF...
+Dialogue: 0,0:20:18.94,0:20:22.07,TopCenter,,0000,0000,0000,,{\c&H00000000&}Class 4-2's Goals{\c}
+Dialogue: 0,0:20:32.16,0:20:34.87,BottomCenter,,0000,0000,0000,,"Let's sneak into that stadium"?
+Dialogue: 0,0:20:36.43,0:20:40.23,BottomCenter,,0000,0000,0000,,To do what?\NTo take ghost photos!
+Dialogue: 0,0:20:40.31,0:20:44.38,BottomCenter,,0000,0000,0000,,I'm sure something horrible happened\Nthere!
+Dialogue: 0,0:20:44.46,0:20:47.37,BottomCenter,,0000,0000,0000,,What? What do you mean, "horrible"?
+Dialogue: 0,0:20:47.45,0:20:49.80,BottomCenter,,0000,0000,0000,,By "horrible," I mean...
+Dialogue: 0,0:20:50.54,0:20:52.18,BottomCenter,,0000,0000,0000,,You'll get cursed!
+Dialogue: 0,0:20:52.26,0:20:54.80,BottomCenter,,0000,0000,0000,,I'm going, too! I want to\Nsee the horrible stadium!
+Dialogue: 0,0:20:54.88,0:20:59.17,BottomCenter,,0000,0000,0000,,But you were crying during the test\Nof courage at the last sleepover.
+Dialogue: 0,0:20:59.48,0:21:02.18,BottomCenter,,0000,0000,0000,,You said you'd keep that a secret!
+Dialogue: 0,0:21:02.26,0:21:04.01,BottomCenter,,0000,0000,0000,,I'll never forgive you for—
+Dialogue: 0,0:21:07.37,0:21:09.24,BottomCenter,,0000,0000,0000,,Please forgive me.
+Dialogue: 0,0:21:15.07,0:21:17.30,BottomCenter,,0000,0000,0000,,Bye!
+Dialogue: 0,0:21:17.96,0:21:19.48,BottomCenter,,0000,0000,0000,,Hey, Ren!
+Dialogue: 0,0:21:19.78,0:21:21.26,BottomCenter,,0000,0000,0000,,Let's play a game at my place!
+Dialogue: 0,0:21:23.16,0:21:24.09,BottomCenter,,0000,0000,0000,,Sorry!
+Dialogue: 0,0:21:24.17,0:21:26.73,BottomCenter,,0000,0000,0000,,I've got something to do.
+Dialogue: 0,0:21:27.91,0:21:30.59,BottomCenter,,0000,0000,0000,,What are you doing after school lately?
+Dialogue: 0,0:21:30.67,0:21:33.76,BottomCenter,,0000,0000,0000,,Um... well...\NRen, let's go.
+Dialogue: 0,0:21:34.12,0:21:36.52,BottomCenter,,0000,0000,0000,,Where have you guys been going all the\Ntime?
+Dialogue: 0,0:21:36.60,0:21:38.30,BottomCenter,,0000,0000,0000,,Where else?
+Dialogue: 0,0:21:38.38,0:21:39.56,BottomCenter,,0000,0000,0000,,On a date!
+Dialogue: 0,0:21:40.20,0:21:40.65,BottomCenter,,0000,0000,0000,,Da—
+Dialogue: 0,0:21:40.73,0:21:42.51,BottomCenter,,0000,0000,0000,,I'm so jealous!
+Dialogue: 0,0:21:42.59,0:21:44.69,BottomCenter,,0000,0000,0000,,Yuji, you want to go on a date, too?
+Dialogue: 0,0:21:44.77,0:21:46.94,BottomCenter,,0000,0000,0000,,O-Of course not!
+Dialogue: 0,0:21:47.02,0:21:48.05,BottomCenter,,0000,0000,0000,,Let's go!
+Dialogue: 0,0:21:48.40,0:21:49.67,BottomCenter,,0000,0000,0000,,I want to go on a date—
+Dialogue: 0,0:21:49.75,0:21:50.95,BottomCenter,,0000,0000,0000,,Just come on!
+Dialogue: 0,0:21:51.61,0:21:52.76,BottomCenter,,0000,0000,0000,,Let's get going.
+Dialogue: 0,0:21:53.40,0:21:56.50,BottomCenter,,0000,0000,0000,,O-On a date?\NDummy.
+Dialogue: 0,0:21:57.91,0:22:01.76,BottomCenter,,0000,0000,0000,,You gonna play with Arthur again today?\NYeah, that's the plan.
+Dialogue: 0,0:22:01.84,0:22:04.26,BottomCenter,,0000,0000,0000,,She's too hard to use.
+Dialogue: 0,0:22:04.34,0:22:06.88,BottomCenter,,0000,0000,0000,,I can't use her right at all.
+Dialogue: 0,0:22:06.96,0:22:10.27,BottomCenter,,0000,0000,0000,,Well, even if you mess up,\NI'll still win for us.
+Dialogue: 0,0:22:16.40,0:22:21.16,BottomCenter,,0000,0000,0000,,Ren, I think you could stand to think\Nabout teamwork and stuff a little more.
+Dialogue: 0,0:22:21.24,0:22:23.01,BottomCenter,,0000,0000,0000,,Yeah, I know...
+Dialogue: 0,0:22:23.09,0:22:26.06,BottomCenter,,0000,0000,0000,,But if you don't get strong\Nyourself, there's no point.
+Dialogue: 0,0:22:26.14,0:22:27.66,BottomCenter,,0000,0000,0000,,Ow!
+Dialogue: 0,0:22:29.14,0:22:30.26,BottomCenter,,0000,0000,0000,,It landed upright!
+Dialogue: 0,0:22:30.34,0:22:32.09,BottomCenter,,0000,0000,0000,,It's going to rain tomorrow!
+Dialogue: 0,0:22:35.81,0:22:40.96,BottomCenter,,0000,0000,0000,,By the way, I heard there are rumors\Nabout a ghost appearing at the stadium.
+Dialogue: 0,0:22:41.04,0:22:42.53,BottomCenter,,0000,0000,0000,,I heard about that!
+Dialogue: 0,0:22:42.83,0:22:45.64,BottomCenter,,0000,0000,0000,,We're really just making a game, though!
+Dialogue: 0,0:22:45.72,0:22:49.58,BottomCenter,,0000,0000,0000,,That's right. Akemi said she's\Nso scared of the ghost,
+Dialogue: 0,0:22:49.66,0:22:51.43,BottomCenter,,0000,0000,0000,,- she can't sleep at night.\N- Is that true?
+Dialogue: 0,0:22:53.37,0:22:58.45,BottomCenter,,0000,0000,0000,,Is it true that Grandpa and the\Nothers are making a new game?
+Dialogue: 0,0:22:58.53,0:22:59.93,BottomCenter,,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:23:00.57,0:23:06.49,BottomCenter,,0000,0000,0000,,Listen, there was something like those\Nmonsters in the papers my dad collected...
+Dialogue: 0,0:23:07.14,0:23:10.81,BottomCenter,,0000,0000,0000,,You finally realized, huh?\NR-Realized what?
+Dialogue: 0,0:23:11.21,0:23:15.97,BottomCenter,,0000,0000,0000,,The grown-ups are hiding it,\Nbut those monsters are actually...
+Dialogue: 0,0:23:16.52,0:23:18.57,BottomCenter,,0000,0000,0000,,space aliens!
+Dialogue: 0,0:23:20.55,0:23:24.37,BottomCenter,,0000,0000,0000,,Then why are we playing the game?
+Dialogue: 0,0:23:24.45,0:23:28.48,BottomCenter,,0000,0000,0000,,To gather power to summon a UFO, of\Ncourse!
+Dialogue: 0,0:23:28.56,0:23:32.18,BottomCenter,,0000,0000,0000,,You just want to see a\NUFO, don't you, Minami?
+Dialogue: 0,0:23:32.26,0:23:35.56,BottomCenter,,0000,0000,0000,,Don't you, Aoi?\NI do, but...
+Dialogue: 0,0:23:35.64,0:23:38.56,BottomCenter,,0000,0000,0000,,That's got nothing to do with this.\NIt's here.
+Dialogue: 0,0:23:54.04,0:23:55.22,BottomCenter,,0000,0000,0000,,See you there!
+Dialogue: 0,0:23:58.29,0:24:00.21,BottomCenter,,0000,0000,0000,,Ren, wait!
+Dialogue: 0,0:24:00.79,0:24:02.29,BottomCenter,,0000,0000,0000,,Hello!
+Dialogue: 0,0:24:02.86,0:24:03.79,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:24:04.32,0:24:05.31,BottomCenter,,0000,0000,0000,,He's not here.
+Dialogue: 0,0:24:08.40,0:24:10.22,BottomCenter,,0000,0000,0000,,Maybe he had to pee?
+Dialogue: 0,0:24:23.50,0:24:25.37,BottomCenter,,0000,0000,0000,,Was this always broken?
+Dialogue: 0,0:24:51.43,0:24:53.29,BottomCenter,,0000,0000,0000,,Ren, what's wrong?
+Dialogue: 0,0:24:57.96,0:24:59.26,BottomCenter,,0000,0000,0000,,It's open.
+Dialogue: 0,0:25:08.13,0:25:09.68,BottomCenter,,0000,0000,0000,,Looks like nobody's here!
+Dialogue: 0,0:25:10.22,0:25:11.47,BottomCenter,,0000,0000,0000,,Let's go back.
+Dialogue: 0,0:25:11.55,0:25:14.35,BottomCenter,,0000,0000,0000,,They told us never to go in there.
+Dialogue: 0,0:25:14.43,0:25:16.68,BottomCenter,,0000,0000,0000,,Just a little bit won't hurt!
+Dialogue: 0,0:25:16.76,0:25:17.71,BottomCenter,,0000,0000,0000,,Come on!
+Dialogue: 0,0:25:18.40,0:25:21.42,BottomCenter,,0000,0000,0000,,What do we do?\NLet's wait here.
+Dialogue: 0,0:25:21.50,0:25:23.71,BottomCenter,,0000,0000,0000,,We can't let him go in there alone.
+Dialogue: 0,0:25:26.62,0:25:29.24,BottomCenter,,0000,0000,0000,,It'll be fine, okay?
+Dialogue: 0,0:25:36.17,0:25:37.61,BottomCenter,,0000,0000,0000,,Wow!
+Dialogue: 0,0:25:38.52,0:25:40.65,BottomCenter,,0000,0000,0000,,What kind of dinosaur is this?
+Dialogue: 0,0:25:41.07,0:25:42.71,BottomCenter,,0000,0000,0000,,A Chasmosaurus.
+Dialogue: 0,0:25:42.79,0:25:45.26,BottomCenter,,0000,0000,0000,,I think this one's a baby.
+Dialogue: 0,0:25:46.55,0:25:47.89,BottomCenter,,0000,0000,0000,,You're really smart!
+Dialogue: 0,0:25:48.28,0:25:52.14,BottomCenter,,0000,0000,0000,,So what's this monster called?\NA microraptor.
+Dialogue: 0,0:25:52.22,0:25:54.20,BottomCenter,,0000,0000,0000,,It's not a monster, it's a dinosaur.
+Dialogue: 0,0:25:54.28,0:25:57.23,BottomCenter,,0000,0000,0000,,Actually, it's a bird.\NThat's the same thing, isn't it?
+Dialogue: 0,0:26:00.92,0:26:02.99,BottomCenter,,0000,0000,0000,,It's so big!
+Dialogue: 0,0:26:04.47,0:26:06.89,BottomCenter,,0000,0000,0000,,What kind of dinosaur is this?
+Dialogue: 0,0:26:06.97,0:26:10.64,BottomCenter,,0000,0000,0000,,It's, uh... A Spinosaurus, I think?
+Dialogue: 0,0:26:10.72,0:26:11.86,BottomCenter,,0000,0000,0000,,A dragon...
+Dialogue: 0,0:26:14.75,0:26:16.06,BottomCenter,,0000,0000,0000,,It's that sound.
+Dialogue: 0,0:26:20.02,0:26:22.37,BottomCenter,,0000,0000,0000,,Anybody who's scared, stay here.
+Dialogue: 0,0:26:22.45,0:26:24.25,BottomCenter,,0000,0000,0000,,I'm fine, though.
+Dialogue: 0,0:26:29.55,0:26:30.93,BottomCenter,,0000,0000,0000,,I'll wait here!
+Dialogue: 0,0:26:34.20,0:26:36.41,BottomCenter,,0000,0000,0000,,Okay. We'll be right back.
+Dialogue: 0,0:26:50.28,0:26:54.11,BottomCenter,,0000,0000,0000,,I can't find the bathroom!
+Dialogue: 0,0:27:01.60,0:27:02.62,BottomCenter,,0000,0000,0000,,I'm opening it.
+Dialogue: 0,0:27:09.86,0:27:12.30,BottomCenter,,0000,0000,0000,,I can't hold it...
+Dialogue: 0,0:27:17.15,0:27:20.07,BottomCenter,,0000,0000,0000,,The toes are facing upwards,
+Dialogue: 0,0:27:20.15,0:27:22.15,BottomCenter,,0000,0000,0000,,so does that mean it'll snow tomorrow?
+Dialogue: 0,0:27:51.81,0:27:53.97,BottomCenter,,0000,0000,0000,,What is this?
+Dialogue: 0,0:27:55.17,0:27:58.50,BottomCenter,,0000,0000,0000,,I knew it wasn't just a game!
+Dialogue: 0,0:28:04.11,0:28:07.49,BottomCenter,,0000,0000,0000,,He's the guy who was with Grandpa\Nyesterday.
+Dialogue: 0,0:28:08.99,0:28:12.19,BottomCenter,,0000,0000,0000,,Hey, if they find us, they'll get really\Nmad...
+Dialogue: 0,0:28:15.00,0:28:16.60,BottomCenter,,0000,0000,0000,,Wait, Ren!
+Dialogue: 0,0:28:28.35,0:28:31.100,BottomCenter,,0000,0000,0000,,You guys! Big trouble!
+Dialogue: 0,0:28:32.08,0:28:34.11,BottomCenter,,0000,0000,0000,,This is no time for playing around!
+Dialogue: 0,0:28:34.19,0:28:35.92,BottomCenter,,0000,0000,0000,,There's big trouble!
+Dialogue: 0,0:28:36.00,0:28:38.39,BottomCenter,,0000,0000,0000,,I was going to pee, and there were people!
+Dialogue: 0,0:28:41.47,0:28:42.100,BottomCenter,,0000,0000,0000,,I was so scared!
+Dialogue: 0,0:28:43.08,0:28:46.05,BottomCenter,,0000,0000,0000,,Outside... outside...\NAre you okay?
+Dialogue: 0,0:28:46.13,0:28:47.52,BottomCenter,,0000,0000,0000,,Stay quiet!
+Dialogue: 0,0:28:47.60,0:28:50.32,BottomCenter,,0000,0000,0000,,They're gonna find us!\NBut I really had to pee,
+Dialogue: 0,0:28:50.40,0:28:52.92,BottomCenter,,0000,0000,0000,,and the boot was pointing up,\Nso I thought that meant snow,
+Dialogue: 0,0:28:53.00,0:28:56.30,BottomCenter,,0000,0000,0000,,but there was a leg attached, and...\NYou can tell us later!
+Dialogue: 0,0:28:56.38,0:28:57.28,BottomCenter,,0000,0000,0000,,Who's there?
+Dialogue: 0,0:28:57.64,0:28:58.54,BottomCenter,,0000,0000,0000,,Run!
+Dialogue: 0,0:28:59.03,0:28:59.92,BottomCenter,,0000,0000,0000,,Stop!
+Dialogue: 0,0:29:00.29,0:29:02.05,BottomCenter,,0000,0000,0000,,Why are there children here?
+Dialogue: 0,0:29:02.13,0:29:03.24,BottomCenter,,0000,0000,0000,,It's those kids!
+Dialogue: 0,0:29:03.32,0:29:04.87,BottomCenter,,0000,0000,0000,,Come in, HQ.
+Dialogue: 0,0:29:05.25,0:29:07.39,BottomCenter,,0000,0000,0000,,We have several intruders\Nthat appear to be childr—
+Dialogue: 0,0:29:07.47,0:29:09.02,BottomCenter,,0000,0000,0000,,Hey, they're just kids!
+Dialogue: 0,0:29:17.30,0:29:18.45,BottomCenter,,0000,0000,0000,,What are you thinking?
+Dialogue: 0,0:29:18.53,0:29:19.86,BottomCenter,,0000,0000,0000,,You can't shoot kids!
+Dialogue: 0,0:29:19.94,0:29:24.52,BottomCenter,,0000,0000,0000,,We were ordered to get rid of\Nany unnecessary witnesses.
+Dialogue: 0,0:29:24.60,0:29:26.75,BottomCenter,,0000,0000,0000,,Find them and eliminate them.
+Dialogue: 0,0:29:29.11,0:29:32.18,BottomCenter,,0000,0000,0000,,Not that I don't have other\Nways of handling them.
+Dialogue: 0,0:29:41.53,0:29:43.50,BottomCenter,,0000,0000,0000,,Who were those guys?
+Dialogue: 0,0:29:45.15,0:29:46.10,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,0:29:46.89,0:29:48.15,BottomCenter,,0000,0000,0000,,Your cheek...
+Dialogue: 0,0:29:53.63,0:29:56.40,BottomCenter,,0000,0000,0000,,So that was a real gun...
+Dialogue: 0,0:29:57.20,0:29:58.40,BottomCenter,,0000,0000,0000,,Let's get out of here.
+Dialogue: 0,0:29:59.21,0:30:00.32,BottomCenter,,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:30:00.40,0:30:04.61,BottomCenter,,0000,0000,0000,,- Yeah, I think it's just a scratch...\N- Um, I was outside and...
+Dialogue: 0,0:30:26.61,0:30:28.55,BottomCenter,,0000,0000,0000,,Now, you kids should know better.
+Dialogue: 0,0:30:29.11,0:30:31.49,BottomCenter,,0000,0000,0000,,This is no place for children to play.
+Dialogue: 0,0:30:31.57,0:30:33.30,BottomCenter,,0000,0000,0000,,Huh? Where's Minami?
+Dialogue: 0,0:30:34.23,0:30:36.56,BottomCenter,,0000,0000,0000,,Come over here.
+Dialogue: 0,0:30:38.41,0:30:40.63,BottomCenter,,0000,0000,0000,,Move, please!
+Dialogue: 0,0:30:42.47,0:30:43.39,BottomCenter,,0000,0000,0000,,What do I do?
+Dialogue: 0,0:30:43.47,0:30:44.97,BottomCenter,,0000,0000,0000,,I couldn't find the bathroom!
+Dialogue: 0,0:30:51.48,0:30:53.94,BottomCenter,,0000,0000,0000,,There's something really\Nwrong with this place!
+Dialogue: 0,0:30:54.02,0:30:55.72,BottomCenter,,0000,0000,0000,,There's no bathroom!
+Dialogue: 0,0:31:13.10,0:31:14.35,BottomCenter,,0000,0000,0000,,Hey! What did you do?!
+Dialogue: 0,0:31:32.19,0:31:33.09,BottomCenter,,0000,0000,0000,,It's stopping!
+Dialogue: 0,0:31:33.91,0:31:35.78,BottomCenter,,0000,0000,0000,,Ren, your butt!
+Dialogue: 0,0:31:40.13,0:31:42.37,BottomCenter,,0000,0000,0000,,This is Dad's...
+Dialogue: 0,0:31:56.22,0:31:57.90,BottomCenter,,0000,0000,0000,,Everybody stay put.
+Dialogue: 0,0:32:20.41,0:32:23.76,BottomCenter,,0000,0000,0000,,Wh-What was that?\NS-Some kind of creature?
+Dialogue: 0,0:32:24.79,0:32:25.99,BottomCenter,,0000,0000,0000,,It was big!
+Dialogue: 0,0:32:26.75,0:32:27.91,BottomCenter,,0000,0000,0000,,A monster!
+Dialogue: 0,0:32:27.99,0:32:31.00,BottomCenter,,0000,0000,0000,,Th-This is all a game too, right?
+Dialogue: 0,0:32:31.79,0:32:32.82,BottomCenter,,0000,0000,0000,,What do we do?
+Dialogue: 0,0:32:32.90,0:32:34.95,BottomCenter,,0000,0000,0000,,It's big!\NMonsters don't exist!
+Dialogue: 0,0:32:35.03,0:32:36.38,BottomCenter,,0000,0000,0000,,They do too!
+Dialogue: 0,0:32:38.32,0:32:39.75,BottomCenter,,0000,0000,0000,,I'm scared!
+Dialogue: 0,0:32:39.83,0:32:40.96,BottomCenter,,0000,0000,0000,,What do we do?
+Dialogue: 0,0:32:41.04,0:32:42.77,BottomCenter,,0000,0000,0000,,It's gonna eat us!
+Dialogue: 0,0:32:47.80,0:32:51.41,BottomCenter,,0000,0000,0000,,W-Wait, Ren!\NYou'll be safer here!
+Dialogue: 0,0:32:51.49,0:32:53.22,BottomCenter,,0000,0000,0000,,It's gonna eat you!
+Dialogue: 0,0:33:33.97,0:33:38.53,BottomCenter,,0000,0000,0000,,But at some point, humanity lost the\Nhearts they had that believed in dragons.
+Dialogue: 0,0:33:44.53,0:33:46.65,BottomCenter,,0000,0000,0000,,A red dragon...
+Dialogue: 0,0:34:14.66,0:34:15.69,BottomCenter,,0000,0000,0000,,It's okay!
+Dialogue: 0,0:34:15.77,0:34:17.69,BottomCenter,,0000,0000,0000,,He's not scary!
+Dialogue: 0,0:34:23.21,0:34:24.40,BottomCenter,,0000,0000,0000,,Idiots!
+Dialogue: 0,0:34:24.48,0:34:29.03,BottomCenter,,0000,0000,0000,,You released the limits on how much\Nenergy comes through the Gates?
+Dialogue: 0,0:34:33.68,0:34:35.67,BottomCenter,,0000,0000,0000,,Let's start with one.
+Dialogue: 0,0:35:08.80,0:35:09.99,BottomCenter,,0000,0000,0000,,What is this?
+Dialogue: 0,0:35:28.89,0:35:30.05,BottomCenter,,0000,0000,0000,,He...
+Dialogue: 0,0:35:30.13,0:35:32.28,BottomCenter,,0000,0000,0000,,...protected us?
+Dialogue: 0,0:35:37.53,0:35:40.19,BottomCenter,,0000,0000,0000,,It looks like he's suffering...
+Dialogue: 0,0:35:43.60,0:35:46.91,BottomCenter,,0000,0000,0000,,Hey, Haruma's dad is up there.
+Dialogue: 0,0:35:58.57,0:36:00.38,BottomCenter,,0000,0000,0000,,Keep quiet and watch.
+Dialogue: 0,0:36:24.84,0:36:28.01,BottomCenter,,0000,0000,0000,,Attack on Target A confirmed effective.
+Dialogue: 0,0:36:28.09,0:36:32.17,BottomCenter,,0000,0000,0000,,Target B, Target C, Target D, Target E.
+Dialogue: 0,0:36:32.25,0:36:34.45,BottomCenter,,0000,0000,0000,,All attacks confirmed effective.
+Dialogue: 0,0:36:34.53,0:36:36.17,BottomCenter,,0000,0000,0000,,How could you...
+Dialogue: 0,0:36:37.53,0:36:39.25,BottomCenter,,0000,0000,0000,,This is a wonderful power, isn't it?
+Dialogue: 0,0:36:39.53,0:36:42.72,BottomCenter,,0000,0000,0000,,Do you know what you're doing?
+Dialogue: 0,0:36:43.24,0:36:46.22,BottomCenter,,0000,0000,0000,,If it feeds off the energy\Ncoming from beyond the Gate,
+Dialogue: 0,0:36:46.30,0:36:48.43,BottomCenter,,0000,0000,0000,,it can become the ultimate weapon.
+Dialogue: 0,0:36:53.98,0:36:58.73,BottomCenter,,0000,0000,0000,,Its overwhelming power will\Nrid this world of all war.
+Dialogue: 0,0:37:03.36,0:37:05.37,BottomCenter,,0000,0000,0000,,Unknown intruder detected!
+Dialogue: 0,0:37:05.45,0:37:08.33,BottomCenter,,0000,0000,0000,,Repeat: Unknown intruder detected!
+Dialogue: 0,0:37:09.35,0:37:10.64,BottomCenter,,0000,0000,0000,,It's him.
+Dialogue: 0,0:37:15.79,0:37:17.48,BottomCenter,,0000,0000,0000,,It's no good!\NWe can't stop him!
+Dialogue: 0,0:37:17.56,0:37:19.89,BottomCenter,,0000,0000,0000,,Send the monster unit immediately.
+Dialogue: 0,0:37:20.64,0:37:22.28,BottomCenter,,0000,0000,0000,,We'll leave for now.
+Dialogue: 0,0:37:22.36,0:37:24.15,BottomCenter,,0000,0000,0000,,What's going on?
+Dialogue: 0,0:37:49.56,0:37:51.67,BottomCenter,,0000,0000,0000,,What happened to them?
+Dialogue: 0,0:37:51.75,0:37:53.48,BottomCenter,,0000,0000,0000,,Get the lock on the door for me.
+Dialogue: 0,0:37:57.97,0:38:00.08,BottomCenter,,0000,0000,0000,,Who are you?
+Dialogue: 0,0:38:19.94,0:38:21.03,BottomCenter,,0000,0000,0000,,In other words,
+Dialogue: 0,0:38:21.11,0:38:26.62,BottomCenter,,0000,0000,0000,,someone named "Genome" is trying to revive\Na monster called a "War God" here?
+Dialogue: 0,0:38:26.70,0:38:27.60,BottomCenter,,0000,0000,0000,,Yes.
+Dialogue: 0,0:38:28.10,0:38:31.06,BottomCenter,,0000,0000,0000,,The people outside surely have\Nsomething to do with them.
+Dialogue: 0,0:38:31.78,0:38:34.86,BottomCenter,,0000,0000,0000,,And this War God probably can't be\Ndefeated with Kamui, the monster I used
+Dialogue: 0,0:38:34.94,0:38:38.27,BottomCenter,,0000,0000,0000,,before.
+Dialogue: 0,0:38:38.35,0:38:41.77,BottomCenter,,0000,0000,0000,,So this time we have to deal with\Nsomething called a War God, huh?
+Dialogue: 0,0:38:41.85,0:38:42.75,BottomCenter,,0000,0000,0000,,This time?
+Dialogue: 0,0:38:43.30,0:38:47.12,BottomCenter,,0000,0000,0000,,That dragon came out of this Gate, too.
+Dialogue: 0,0:38:57.86,0:39:02.44,BottomCenter,,0000,0000,0000,,Several years ago, a mysterious\Nenergy signal was observed here.
+Dialogue: 0,0:39:02.80,0:39:09.29,BottomCenter,,0000,0000,0000,,We dug deep into the earth to\Nanalyze and retrieve this energy.
+Dialogue: 0,0:39:09.79,0:39:13.27,BottomCenter,,0000,0000,0000,,Of course, this was a Class-1\NClassified project.
+Dialogue: 0,0:39:13.54,0:39:16.89,BottomCenter,,0000,0000,0000,,What we found was this Gate.
+Dialogue: 0,0:39:17.43,0:39:21.72,BottomCenter,,0000,0000,0000,,And at the same time, a life\Nform came through the Gate.
+Dialogue: 0,0:39:21.80,0:39:23.76,BottomCenter,,0000,0000,0000,,And it was this...
+Dialogue: 0,0:39:25.84,0:39:28.00,BottomCenter,,0000,0000,0000,,The Oraternative Dragon.
+Dialogue: 0,0:39:28.71,0:39:31.54,BottomCenter,,0000,0000,0000,,I'm sorry I never told you, Ren.
+Dialogue: 0,0:39:31.91,0:39:33.16,BottomCenter,,0000,0000,0000,,That's right.
+Dialogue: 0,0:39:33.24,0:39:36.56,BottomCenter,,0000,0000,0000,,It's what your father spent\Nhis life searching for.
+Dialogue: 0,0:39:37.99,0:39:40.58,BottomCenter,,0000,0000,0000,,We were surprised at first, too.
+Dialogue: 0,0:39:41.04,0:39:44.38,BottomCenter,,0000,0000,0000,,I never thought I'd see a real dragon.
+Dialogue: 0,0:39:44.46,0:39:48.83,BottomCenter,,0000,0000,0000,,If what you say is true, we have\Nno choice but to close the Gate.
+Dialogue: 0,0:39:49.19,0:39:50.95,BottomCenter,,0000,0000,0000,,But that's impossible.
+Dialogue: 0,0:39:51.03,0:39:56.49,BottomCenter,,0000,0000,0000,,We can't alter the Gate\Nunless we move that dragon.
+Dialogue: 0,0:39:56.95,0:40:02.58,BottomCenter,,0000,0000,0000,,But we lack the technology\Nto move something that size.
+Dialogue: 0,0:40:03.86,0:40:05.59,BottomCenter,,0000,0000,0000,,Store it in this.
+Dialogue: 0,0:40:12.02,0:40:15.55,BottomCenter,,0000,0000,0000,,Monster Strike... It's a beta version?
+Dialogue: 0,0:40:15.63,0:40:17.33,BottomCenter,,0000,0000,0000,,Jigobytes of memory?
+Dialogue: 0,0:40:17.41,0:40:18.41,BottomCenter,,0000,0000,0000,,This is enough...
+Dialogue: 0,0:40:19.44,0:40:21.22,BottomCenter,,0000,0000,0000,,But who are you?
+Dialogue: 0,0:40:21.69,0:40:24.72,BottomCenter,,0000,0000,0000,,Someone's going to take the\Ndragon inside the Gate?
+Dialogue: 0,0:40:27.47,0:40:31.36,BottomCenter,,0000,0000,0000,,Basically, this Gate is a one-way street.
+Dialogue: 0,0:40:31.75,0:40:36.25,BottomCenter,,0000,0000,0000,,The energy continually\Npours out into this side.
+Dialogue: 0,0:40:36.33,0:40:39.99,BottomCenter,,0000,0000,0000,,It's difficult to move something from\Nthis side of the Gate to the other side.
+Dialogue: 0,0:40:40.29,0:40:42.63,BottomCenter,,0000,0000,0000,,The game you were playing
+Dialogue: 0,0:40:42.71,0:40:47.42,BottomCenter,,0000,0000,0000,,was developed to expend the energy\Nstored inside the dragon.
+Dialogue: 0,0:40:48.03,0:40:50.13,BottomCenter,,0000,0000,0000,,I'm sorry we got you involved.
+Dialogue: 0,0:40:51.65,0:40:54.79,BottomCenter,,0000,0000,0000,,So what do we do after we store it?
+Dialogue: 0,0:40:55.30,0:40:58.45,BottomCenter,,0000,0000,0000,,According to the documents\NRen's father left,
+Dialogue: 0,0:40:58.53,0:41:02.75,BottomCenter,,0000,0000,0000,,there is a single Gate we\Nknow of that goes both ways.
+Dialogue: 0,0:41:04.41,0:41:06.74,BottomCenter,,0000,0000,0000,,The place where he disappeared.
+Dialogue: 0,0:41:07.04,0:41:09.16,BottomCenter,,0000,0000,0000,,It's shut down now,
+Dialogue: 0,0:41:09.59,0:41:12.90,BottomCenter,,0000,0000,0000,,but with the energy of this\Ndragon, it's possible that...
+Dialogue: 0,0:41:14.00,0:41:16.40,BottomCenter,,0000,0000,0000,,Okay, it found the dragon.
+Dialogue: 0,0:41:20.02,0:41:21.10,BottomCenter,,0000,0000,0000,,Here we go.
+Dialogue: 0,0:41:57.92,0:42:00.09,BottomCenter,,0000,0000,0000,,We successfully stored it?
+Dialogue: 0,0:42:03.26,0:42:03.90,BottomCenter,,0000,0000,0000,,Hey!
+Dialogue: 0,0:42:03.98,0:42:05.66,BottomCenter,,0000,0000,0000,,Ren, what are you doing?
+Dialogue: 0,0:42:07.81,0:42:08.99,BottomCenter,,0000,0000,0000,,You're crazy, Ren!
+Dialogue: 0,0:42:09.32,0:42:11.66,BottomCenter,,0000,0000,0000,,But somebody has to go, right?
+Dialogue: 0,0:42:11.74,0:42:12.98,BottomCenter,,0000,0000,0000,,So I'll go!
+Dialogue: 0,0:42:17.09,0:42:18.18,BottomCenter,,0000,0000,0000,,I'll go, too!
+Dialogue: 0,0:42:18.48,0:42:20.95,BottomCenter,,0000,0000,0000,,Why do you always leave me?
+Dialogue: 0,0:42:29.05,0:42:30.06,BottomCenter,,0000,0000,0000,,Haruma!
+Dialogue: 0,0:42:31.45,0:42:34.14,BottomCenter,,0000,0000,0000,,It may be safer than staying here.
+Dialogue: 0,0:42:34.98,0:42:37.89,BottomCenter,,0000,0000,0000,,Use the auto-nav app to\Ngo to the parking lot.
+Dialogue: 0,0:42:38.48,0:42:41.17,BottomCenter,,0000,0000,0000,,There's a van with a self-driving system.
+Dialogue: 0,0:42:42.71,0:42:46.16,BottomCenter,,0000,0000,0000,,I'll set the destination from here.\NOkay.
+Dialogue: 0,0:42:46.59,0:42:48.87,BottomCenter,,0000,0000,0000,,Mom, don't worry.
+Dialogue: 0,0:42:55.67,0:43:00.19,BottomCenter,,0000,0000,0000,,With that dragon gone, I should\Nbe able to close the Gate!
+Dialogue: 0,0:43:09.55,0:43:10.45,BottomCenter,,0000,0000,0000,,Why?
+Dialogue: 0,0:43:10.91,0:43:12.42,BottomCenter,,0000,0000,0000,,Why won't it close?
+Dialogue: 0,0:43:41.36,0:43:42.22,BottomCenter,,0000,0000,0000,,It's okay.
+Dialogue: 0,0:43:42.30,0:43:45.46,BottomCenter,,0000,0000,0000,,I think I can use it.\NOkay, we'll run the whole way.
+Dialogue: 0,0:43:45.54,0:43:47.78,BottomCenter,,0000,0000,0000,,Wait. Let's be careful!
+Dialogue: 0,0:43:47.86,0:43:49.46,BottomCenter,,0000,0000,0000,,There's no point in staying here.
+Dialogue: 0,0:43:49.54,0:43:51.31,BottomCenter,,0000,0000,0000,,Let's chance it and go.
+Dialogue: 0,0:43:54.20,0:43:56.16,BottomCenter,,0000,0000,0000,,Fine, I'll go by myself!
+Dialogue: 0,0:44:00.72,0:44:02.83,BottomCenter,,0000,0000,0000,,Enough screwing around, Ren.
+Dialogue: 0,0:44:05.04,0:44:06.81,BottomCenter,,0000,0000,0000,,What's gotten into you?
+Dialogue: 0,0:44:06.89,0:44:09.49,BottomCenter,,0000,0000,0000,,If you're scared, stay here.\NWhat?
+Dialogue: 0,0:44:09.57,0:44:11.12,BottomCenter,,0000,0000,0000,,Hey, you two!
+Dialogue: 0,0:44:11.20,0:44:13.45,BottomCenter,,0000,0000,0000,,Is now the time to be fighting?
+Dialogue: 0,0:44:17.07,0:44:19.44,BottomCenter,,0000,0000,0000,,No sign of that monster.
+Dialogue: 0,0:44:19.52,0:44:21.26,BottomCenter,,0000,0000,0000,,Where's the boy?
+Dialogue: 0,0:44:21.34,0:44:22.46,BottomCenter,,0000,0000,0000,,No idea.
+Dialogue: 0,0:44:28.11,0:44:30.48,BottomCenter,,0000,0000,0000,,It was stored within his smartphone.
+Dialogue: 0,0:44:32.92,0:44:34.91,BottomCenter,,0000,0000,0000,,Deploy platoons 1 and 2.
+Dialogue: 0,0:44:34.99,0:44:37.23,BottomCenter,,0000,0000,0000,,Find the boy with the glasses!
+Dialogue: 0,0:44:37.86,0:44:41.39,BottomCenter,,0000,0000,0000,,They're after the smartphone you have.
+Dialogue: 0,0:44:44.39,0:44:45.29,BottomCenter,,0000,0000,0000,,Listen.
+Dialogue: 0,0:44:45.37,0:44:47.39,BottomCenter,,0000,0000,0000,,You guys need to save the world.
+Dialogue: 0,0:44:47.73,0:44:51.20,BottomCenter,,0000,0000,0000,,And you can't do it unless you work\Ntogether.
+Dialogue: 0,0:44:52.05,0:44:53.97,BottomCenter,,0000,0000,0000,,You're comrades.
+Dialogue: 0,0:44:58.00,0:45:00.42,BottomCenter,,0000,0000,0000,,If you forget that, you'll regret it.
+Dialogue: 0,0:45:00.96,0:45:03.34,BottomCenter,,0000,0000,0000,,Use this instead, okay?
+Dialogue: 0,0:45:06.82,0:45:08.96,BottomCenter,,0000,0000,0000,,The password is...\N0515.
+Dialogue: 0,0:45:10.32,0:45:13.30,BottomCenter,,0000,0000,0000,,Don't use your birthday as a password.
+Dialogue: 0,0:45:13.38,0:45:15.47,BottomCenter,,0000,0000,0000,,How did you know my birthday?
+Dialogue: 0,0:45:16.18,0:45:17.90,BottomCenter,,0000,0000,0000,,Make sure you pull it off.
+Dialogue: 0,0:45:23.46,0:45:25.43,BottomCenter,,0000,0000,0000,,There he is!\NThat's the boy!
+Dialogue: 0,0:45:41.59,0:45:43.42,BottomCenter,,0000,0000,0000,,Commander, we found him.
+Dialogue: 0,0:45:43.78,0:45:44.84,BottomCenter,,0000,0000,0000,,Did he have it?
+Dialogue: 0,0:45:44.92,0:45:48.04,BottomCenter,,0000,0000,0000,,This is all he had.
+Dialogue: 0,0:45:48.69,0:45:49.82,BottomCenter,,0000,0000,0000,,A beta version?
+Dialogue: 0,0:45:50.40,0:45:51.74,BottomCenter,,0000,0000,0000,,What's the meaning of this?
+Dialogue: 0,0:45:52.24,0:45:53.36,BottomCenter,,0000,0000,0000,,There's a moving vehicle!
+Dialogue: 0,0:45:54.72,0:45:56.89,BottomCenter,,0000,0000,0000,,A van is heading for the exit!
+Dialogue: 0,0:46:03.52,0:46:05.85,BottomCenter,,0000,0000,0000,,How do you like the van I made?
+Dialogue: 0,0:46:05.93,0:46:06.83,BottomCenter,,0000,0000,0000,,Hey!
+Dialogue: 0,0:46:12.02,0:46:14.91,BottomCenter,,0000,0000,0000,,Put together a pursuit force from platoon\N3.
+Dialogue: 0,0:46:14.99,0:46:17.59,BottomCenter,,0000,0000,0000,,The kids in the vehicle have the\Nsmartphone.
+Dialogue: 0,0:46:17.67,0:46:20.22,BottomCenter,,0000,0000,0000,,Professor.\NThere's no change to the plan.
+Dialogue: 0,0:46:20.30,0:46:23.25,BottomCenter,,0000,0000,0000,,But if we don't get that dragon...
+Dialogue: 0,0:46:29.28,0:46:31.20,BottomCenter,,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:46:31.28,0:46:32.18,BottomCenter,,0000,0000,0000,,The accelerators!
+Dialogue: 0,0:46:33.15,0:46:35.07,BottomCenter,,0000,0000,0000,,Didn't you close the Gate?
+Dialogue: 0,0:46:36.66,0:46:39.33,BottomCenter,,0000,0000,0000,,What do you think this Gate is?
+Dialogue: 0,0:46:39.96,0:46:45.31,BottomCenter,,0000,0000,0000,,The Oraternative Dragon could've\Nleft any time he wanted to.
+Dialogue: 0,0:46:46.38,0:46:48.81,BottomCenter,,0000,0000,0000,,No way... Is he...
+Dialogue: 0,0:46:49.66,0:46:54.30,BottomCenter,,0000,0000,0000,,I'll show you the real\Nreason he stayed here.
+Dialogue: 0,0:47:11.26,0:47:13.24,BottomCenter,,0000,0000,0000,,What is that?
+Dialogue: 0,0:47:13.93,0:47:15.52,BottomCenter,,0000,0000,0000,,It came from the lab.
+Dialogue: 0,0:47:26.41,0:47:27.48,BottomCenter,,0000,0000,0000,,Let's go!
+Dialogue: 0,0:47:36.62,0:47:38.08,BottomCenter,,0000,0000,0000,,Wow...
+Dialogue: 0,0:47:38.16,0:47:41.11,BottomCenter,,0000,0000,0000,,It's worth living a long life, huh?
+Dialogue: 0,0:47:41.19,0:47:43.07,BottomCenter,,0000,0000,0000,,Where are we going?
+Dialogue: 0,0:47:43.15,0:47:45.55,BottomCenter,,0000,0000,0000,,Haruma, let me try it, too.
+Dialogue: 0,0:47:45.63,0:47:47.19,BottomCenter,,0000,0000,0000,,No, I'll do it.
+Dialogue: 0,0:47:47.27,0:47:50.03,BottomCenter,,0000,0000,0000,,I saw Dad doing it before.
+Dialogue: 0,0:47:55.82,0:47:56.96,BottomCenter,,0000,0000,0000,,Shimane, it says.
+Dialogue: 0,0:47:57.04,0:48:00.25,BottomCenter,,0000,0000,0000,,Shimane... The home of\Nthe famous Shimanekko?
+Dialogue: 0,0:48:00.33,0:48:02.73,BottomCenter,,0000,0000,0000,,It'll take 25 hours to get there?
+Dialogue: 0,0:48:02.81,0:48:05.29,BottomCenter,,0000,0000,0000,,All we have to do is sleep. It's easy.
+Dialogue: 0,0:48:09.64,0:48:11.86,BottomCenter,,0000,0000,0000,,Hey, what's a cabaret?
+Dialogue: 0,0:48:12.29,0:48:14.36,BottomCenter,,0000,0000,0000,,Cabaret New World.
+Dialogue: 0,0:48:18.45,0:48:20.39,BottomCenter,,0000,0000,0000,,What's a cabaret?
+Dialogue: 0,0:48:20.47,0:48:23.24,BottomCenter,,0000,0000,0000,,H-Hey, let's listen to some music.
+Dialogue: 0,0:48:24.31,0:48:25.93,BottomCenter,,0000,0000,0000,,{\i1}Now for a news flash.{\i0}
+Dialogue: 0,0:48:26.01,0:48:28.93,BottomCenter,,0000,0000,0000,,{\i1}The full scale of the series{\i0}\N{\i1}of explosions and fires{\i0}
+Dialogue: 0,0:48:29.01,0:48:33.52,BottomCenter,,0000,0000,0000,,{\i1}that struck Kaminohara around{\i0}\N{\i1}4:00 PM is still unknown,{\i0}
+Dialogue: 0,0:48:33.60,0:48:36.44,BottomCenter,,0000,0000,0000,,{\i1}and we're waiting for a{\i0}\N{\i1}report from the police.{\i0}
+Dialogue: 0,0:48:36.52,0:48:37.20,BottomCenter,,0000,0000,0000,,Not good.
+Dialogue: 0,0:48:37.28,0:48:38.63,BottomCenter,,0000,0000,0000,,You there.
+Dialogue: 0,0:48:38.71,0:48:41.07,BottomCenter,,0000,0000,0000,,Pull over to the side of the road and\Nstop.
+Dialogue: 0,0:48:42.18,0:48:44.23,BottomCenter,,0000,0000,0000,,This car's still experimental.
+Dialogue: 0,0:48:44.31,0:48:47.11,BottomCenter,,0000,0000,0000,,It's actually not legal to use on public\Nroads.
+Dialogue: 0,0:48:47.61,0:48:51.08,BottomCenter,,0000,0000,0000,,If we're caught, the police\Nwill probably take us in.
+Dialogue: 0,0:48:51.16,0:48:54.41,BottomCenter,,0000,0000,0000,,Do you think they'd believe\Nwhat happened at the lab?
+Dialogue: 0,0:48:54.49,0:48:57.69,BottomCenter,,0000,0000,0000,,Driver, stop immediately.
+Dialogue: 0,0:48:58.69,0:49:00.56,BottomCenter,,0000,0000,0000,,And if they find that smartphone...
+Dialogue: 0,0:49:07.39,0:49:08.63,BottomCenter,,0000,0000,0000,,Stop!
+Dialogue: 0,0:49:08.71,0:49:10.96,BottomCenter,,0000,0000,0000,,Car in front of me, stop!
+Dialogue: 0,0:49:19.52,0:49:21.76,BottomCenter,,0000,0000,0000,,Where's your license plate?
+Dialogue: 0,0:49:22.77,0:49:23.67,BottomCenter,,0000,0000,0000,,Hey!
+Dialogue: 0,0:49:40.87,0:49:43.29,BottomCenter,,0000,0000,0000,,Aww, it crashed.
+Dialogue: 0,0:49:43.61,0:49:46.36,BottomCenter,,0000,0000,0000,,It would've been so much easier\Nif we could've ridden in it.
+Dialogue: 0,0:49:46.44,0:49:48.29,BottomCenter,,0000,0000,0000,,No sense in whining about it.
+Dialogue: 0,0:49:48.85,0:49:49.94,BottomCenter,,0000,0000,0000,,Let's go.
+Dialogue: 0,0:49:50.90,0:49:54.15,BottomCenter,,0000,0000,0000,,Hang on, did anybody write\Ndown where we're going?
+Dialogue: 0,0:49:54.23,0:49:56.06,BottomCenter,,0000,0000,0000,,Where are your bags, guys?
+Dialogue: 0,0:50:00.02,0:50:01.05,BottomCenter,,0000,0000,0000,,It's no good.
+Dialogue: 0,0:50:02.62,0:50:04.42,BottomCenter,,0000,0000,0000,,Mom and Dad aren't answering.
+Dialogue: 0,0:50:05.56,0:50:09.24,BottomCenter,,0000,0000,0000,,Jeez... I let you do it,\Nand this is how it turns out.
+Dialogue: 0,0:50:09.58,0:50:10.81,BottomCenter,,0000,0000,0000,,What does that mean?
+Dialogue: 0,0:50:11.20,0:50:14.52,BottomCenter,,0000,0000,0000,,You were messing with the navigator, so\Nyou should've memorized the destination.
+Dialogue: 0,0:50:14.60,0:50:17.35,BottomCenter,,0000,0000,0000,,You're the one who wasn't\Ntaking this seriously enough.
+Dialogue: 0,0:50:22.00,0:50:23.26,BottomCenter,,0000,0000,0000,,A message?
+Dialogue: 0,0:50:29.96,0:50:31.26,BottomCenter,,0000,0000,0000,,{\c&H00000000&}Shimane Prefecture Tashiro-gun Ishii-cho{\c}\N{\c&H00000000&}Ogawa-Higashi 195{\c}
+Dialogue: 0,0:50:31.72,0:50:32.99,BottomCenter,,0000,0000,0000,,Shimane...
+Dialogue: 0,0:50:33.07,0:50:34.75,BottomCenter,,0000,0000,0000,,This is our destination!
+Dialogue: 0,0:50:35.09,0:50:38.93,BottomCenter,,0000,0000,0000,,Who sent it?\NI don't recognize this address.
+Dialogue: 0,0:50:39.01,0:50:40.30,BottomCenter,,0000,0000,0000,,Grandpa, maybe?
+Dialogue: 0,0:50:40.38,0:50:43.41,BottomCenter,,0000,0000,0000,,So how do we get to Shimane?
+Dialogue: 0,0:51:06.67,0:51:09.42,BottomCenter,,0000,0000,0000,,Pub Minami
+Dialogue: 0,0:51:32.64,0:51:34.25,BottomCenter,,0000,0000,0000,,Wake up, please.
+Dialogue: 0,0:51:34.86,0:51:38.50,BottomCenter,,0000,0000,0000,,Sir, this is the last stop. Sir!
+Dialogue: 0,0:51:46.12,0:51:47.34,BottomCenter,,0000,0000,0000,,So cold...
+Dialogue: 0,0:51:48.80,0:51:51.27,BottomCenter,,0000,0000,0000,,You came to find me, huh?
+Dialogue: 0,0:51:51.35,0:51:53.74,BottomCenter,,0000,0000,0000,,- Thank you, Patrasche.\N- Hey, Minami,
+Dialogue: 0,0:51:53.82,0:51:55.55,BottomCenter,,0000,0000,0000,,come back to reality.
+Dialogue: 0,0:51:56.36,0:51:57.40,BottomCenter,,0000,0000,0000,,It's raining.
+Dialogue: 0,0:52:07.64,0:52:09.10,BottomCenter,,0000,0000,0000,,You must be cold, right?
+Dialogue: 0,0:52:09.18,0:52:12.07,BottomCenter,,0000,0000,0000,,Want to stay at my place?
+Dialogue: 0,0:52:14.93,0:52:16.51,BottomCenter,,0000,0000,0000,,I've got video games!
+Dialogue: 0,0:52:19.35,0:52:21.96,BottomCenter,,0000,0000,0000,,Thanks to this useless Gate,
+Dialogue: 0,0:52:22.04,0:52:25.08,BottomCenter,,0000,0000,0000,,it's going to take a while\Nlonger for it to grow, but...
+Dialogue: 0,0:52:25.16,0:52:27.51,BottomCenter,,0000,0000,0000,,In another 12 hours...
+Dialogue: 0,0:52:27.59,0:52:29.46,BottomCenter,,0000,0000,0000,,What's going on here?
+Dialogue: 0,0:52:29.54,0:52:34.36,BottomCenter,,0000,0000,0000,,My goal from the start\Nhas been to revive this.
+Dialogue: 0,0:52:34.44,0:52:36.21,BottomCenter,,0000,0000,0000,,The Oraternative Dragon, you see,
+Dialogue: 0,0:52:36.29,0:52:40.11,BottomCenter,,0000,0000,0000,,was stopping it from coming out of the\NGate.
+Dialogue: 0,0:52:42.33,0:52:44.97,BottomCenter,,0000,0000,0000,,I was planning on eliminating him,
+Dialogue: 0,0:52:45.05,0:52:49.30,BottomCenter,,0000,0000,0000,,but now that you've taken\Nhim away, I don't have to!
+Dialogue: 0,0:52:49.58,0:52:54.27,BottomCenter,,0000,0000,0000,,All that's left is to crush the\NOraternative Dragon, which is almost dead.
+Dialogue: 0,0:52:54.35,0:52:55.17,BottomCenter,,0000,0000,0000,,This is bad...
+Dialogue: 0,0:52:55.25,0:52:56.31,BottomCenter,,0000,0000,0000,,Haruma and the others are...
+Dialogue: 0,0:52:56.63,0:52:58.90,BottomCenter,,0000,0000,0000,,What are you plotting?
+Dialogue: 0,0:52:59.22,0:53:01.85,BottomCenter,,0000,0000,0000,,You are high-quality resources
+Dialogue: 0,0:53:01.93,0:53:05.35,BottomCenter,,0000,0000,0000,,to help us rule our world.
+Dialogue: 0,0:53:05.70,0:53:07.04,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,0:53:13.26,0:53:15.79,BottomCenter,,0000,0000,0000,,Hey, where are we?
+Dialogue: 0,0:53:16.38,0:53:19.05,BottomCenter,,0000,0000,0000,,Numano City, it says.
+Dialogue: 0,0:53:21.30,0:53:23.18,BottomCenter,,0000,0000,0000,,We're not even close!
+Dialogue: 0,0:53:23.60,0:53:25.79,BottomCenter,,0000,0000,0000,,We're never going to make it at this rate.
+Dialogue: 0,0:53:27.40,0:53:29.42,BottomCenter,,0000,0000,0000,,I wanna go home!
+Dialogue: 0,0:53:32.60,0:53:35.90,BottomCenter,,0000,0000,0000,,Hey, what are you doing there?
+Dialogue: 0,0:53:36.29,0:53:37.46,BottomCenter,,0000,0000,0000,,Nothing...
+Dialogue: 0,0:53:37.83,0:53:38.80,BottomCenter,,0000,0000,0000,,You run away?
+Dialogue: 0,0:53:39.70,0:53:41.38,BottomCenter,,0000,0000,0000,,Tell me your parents' number.
+Dialogue: 0,0:53:41.46,0:53:43.90,BottomCenter,,0000,0000,0000,,No. We're not running away.
+Dialogue: 0,0:53:45.02,0:53:46.59,BottomCenter,,0000,0000,0000,,Don't lie to me.
+Dialogue: 0,0:53:46.89,0:53:48.55,BottomCenter,,0000,0000,0000,,We're not lying!
+Dialogue: 0,0:53:49.20,0:53:52.36,BottomCenter,,0000,0000,0000,,Please let us stay here, just until\Nmorning.
+Dialogue: 0,0:53:52.44,0:53:55.16,BottomCenter,,0000,0000,0000,,We have something we need to do.
+Dialogue: 0,0:53:55.24,0:53:57.08,BottomCenter,,0000,0000,0000,,Please!\NRen...
+Dialogue: 0,0:54:23.89,0:54:25.86,BottomCenter,,0000,0000,0000,,Let's eat!
+Dialogue: 0,0:54:33.81,0:54:35.61,BottomCenter,,0000,0000,0000,,It's so good!
+Dialogue: 0,0:54:55.37,0:54:56.26,BottomCenter,,0000,0000,0000,,Um...
+Dialogue: 0,0:54:56.78,0:55:00.27,BottomCenter,,0000,0000,0000,,You're not going to tell the police about\Nus?
+Dialogue: 0,0:55:04.70,0:55:07.52,BottomCenter,,0000,0000,0000,,As soon as it's morning, get out of here.
+Dialogue: 0,0:55:10.37,0:55:12.15,BottomCenter,,0000,0000,0000,,Thank you for dinner!
+Dialogue: 0,0:55:16.40,0:55:17.78,BottomCenter,,0000,0000,0000,,What do we do tomorrow?
+Dialogue: 0,0:55:18.48,0:55:20.83,BottomCenter,,0000,0000,0000,,We'll just have to go as far as we can.
+Dialogue: 0,0:55:20.91,0:55:23.64,BottomCenter,,0000,0000,0000,,But how...\NWhere are you going?
+Dialogue: 0,0:55:25.35,0:55:26.79,BottomCenter,,0000,0000,0000,,Shimane.
+Dialogue: 0,0:55:27.35,0:55:28.93,BottomCenter,,0000,0000,0000,,That right?
+Dialogue: 0,0:55:29.45,0:55:32.55,BottomCenter,,0000,0000,0000,,I'm actually from Shimane.
+Dialogue: 0,0:55:35.67,0:55:38.57,BottomCenter,,0000,0000,0000,,What's Shimane like?
+Dialogue: 0,0:55:43.00,0:55:45.63,BottomCenter,,0000,0000,0000,,There're lots of things in Shimane.
+Dialogue: 0,0:55:45.71,0:55:48.50,BottomCenter,,0000,0000,0000,,Buildings, fields...
+Dialogue: 0,0:55:48.58,0:55:50.32,BottomCenter,,0000,0000,0000,,What about where you lived?
+Dialogue: 0,0:55:56.57,0:56:01.96,BottomCenter,,0000,0000,0000,,My house... sank.
+Dialogue: 0,0:56:02.28,0:56:04.96,BottomCenter,,0000,0000,0000,,What do you mean, "sank"?
+Dialogue: 0,0:56:05.49,0:56:09.86,BottomCenter,,0000,0000,0000,,I mean it's under the ocean now.
+Dialogue: 0,0:56:25.22,0:56:27.61,BottomCenter,,0000,0000,0000,,All the grown-ups we saw were scary,
+Dialogue: 0,0:56:27.69,0:56:29.90,BottomCenter,,0000,0000,0000,,but I guess some are nice, huh?
+Dialogue: 0,0:56:30.28,0:56:32.64,BottomCenter,,0000,0000,0000,,Yeah. Goodnight.
+Dialogue: 0,0:57:21.18,0:57:23.62,BottomCenter,,0000,0000,0000,,Good morning.\NMorning.
+Dialogue: 0,0:57:24.55,0:57:28.04,BottomCenter,,0000,0000,0000,,So you're in about third grade?
+Dialogue: 0,0:57:28.39,0:57:30.81,BottomCenter,,0000,0000,0000,,No, fourth grade.
+Dialogue: 0,0:57:31.14,0:57:33.40,BottomCenter,,0000,0000,0000,,I've got a kid, too.
+Dialogue: 0,0:57:33.48,0:57:35.05,BottomCenter,,0000,0000,0000,,I ain't seen 'em in forever.
+Dialogue: 0,0:57:39.20,0:57:41.00,BottomCenter,,0000,0000,0000,,Take this to keep yourselves safe.
+Dialogue: 0,0:57:42.31,0:57:44.18,BottomCenter,,0000,0000,0000,,Um, what's your name?
+Dialogue: 0,0:57:44.51,0:57:46.73,BottomCenter,,0000,0000,0000,,I'm nobody worth knowing.
+Dialogue: 0,0:57:48.12,0:57:50.05,BottomCenter,,0000,0000,0000,,Thank you!
+Dialogue: 0,0:57:50.31,0:57:53.20,BottomCenter,,0000,0000,0000,,Don't get lost!\NOkay!
+Dialogue: 0,0:57:54.62,0:57:57.85,BottomCenter,,0000,0000,0000,,Is this really the right way?
+Dialogue: 0,0:57:57.93,0:58:00.88,BottomCenter,,0000,0000,0000,,I can't walk another step!
+Dialogue: 0,0:58:01.24,0:58:03.53,BottomCenter,,0000,0000,0000,,We just took a break.
+Dialogue: 0,0:58:04.10,0:58:07.96,BottomCenter,,0000,0000,0000,,Hey, guys, what is this?
+Dialogue: 0,0:58:16.21,0:58:19.71,BottomCenter,,0000,0000,0000,,This is so nice.\NMake sure you look straight ahead.
+Dialogue: 0,0:58:19.79,0:58:21.37,BottomCenter,,0000,0000,0000,,I know, I know.
+Dialogue: 0,0:58:21.45,0:58:23.43,BottomCenter,,0000,0000,0000,,Do you know how to use the brakes?
+Dialogue: 0,0:58:23.51,0:58:25.49,BottomCenter,,0000,0000,0000,,I said I know!
+Dialogue: 0,0:58:30.32,0:58:32.10,BottomCenter,,0000,0000,0000,,Ren, stop the car.
+Dialogue: 0,0:58:32.56,0:58:33.74,BottomCenter,,0000,0000,0000,,Why?
+Dialogue: 0,0:58:34.21,0:58:35.28,BottomCenter,,0000,0000,0000,,This sound...
+Dialogue: 0,0:58:35.36,0:58:38.83,BottomCenter,,0000,0000,0000,,We should check it out.\NIt's probably just a helicopter.
+Dialogue: 0,0:58:38.91,0:58:42.42,BottomCenter,,0000,0000,0000,,If we worry about every\Nlittle thing, we'll never—\NJust stop the car!
+Dialogue: 0,0:58:42.50,0:58:43.60,BottomCenter,,0000,0000,0000,,No!
+Dialogue: 0,0:58:46.54,0:58:48.10,BottomCenter,,0000,0000,0000,,See, it's just a helicopter!
+Dialogue: 0,0:58:48.18,0:58:50.66,BottomCenter,,0000,0000,0000,,You worry too much about everything.
+Dialogue: 0,0:59:06.36,0:59:07.67,BottomCenter,,0000,0000,0000,,Kagutsuchi!
+Dialogue: 0,0:59:08.29,0:59:10.06,BottomCenter,,0000,0000,0000,,I've been saving this monster.
+Dialogue: 0,0:59:16.03,0:59:18.59,BottomCenter,,0000,0000,0000,,Then I'll use Amakusa!\NGabriel!
+Dialogue: 0,0:59:29.21,0:59:30.08,BottomCenter,,0000,0000,0000,,It's not enough!
+Dialogue: 0,0:59:30.16,0:59:32.27,BottomCenter,,0000,0000,0000,,Aoi, move Amakusa in front of the car!
+Dialogue: 0,0:59:44.12,0:59:45.68,BottomCenter,,0000,0000,0000,,Hang on tight, everyone!
+Dialogue: 0,0:59:57.87,0:59:58.94,BottomCenter,,0000,0000,0000,,{\i1}Dad!{\i0}
+Dialogue: 0,1:00:07.14,1:00:09.52,BottomCenter,,0000,0000,0000,,Wow! This is amazing!
+Dialogue: 0,1:00:22.91,1:00:24.34,BottomCenter,,0000,0000,0000,,It's beautiful!
+Dialogue: 0,1:00:30.57,1:00:33.36,BottomCenter,,0000,0000,0000,,Wait, does he know where we're going?
+Dialogue: 0,1:00:34.57,1:00:35.78,BottomCenter,,0000,0000,0000,,That's it...
+Dialogue: 0,1:00:35.86,1:00:39.15,BottomCenter,,0000,0000,0000,,You were the one who told us\Nwhere to go, weren't you?
+Dialogue: 0,1:00:40.69,1:00:41.59,BottomCenter,,0000,0000,0000,,Ren.
+Dialogue: 0,1:00:42.91,1:00:45.31,BottomCenter,,0000,0000,0000,,You have something to say\Nto all of us, don't you?
+Dialogue: 0,1:00:46.66,1:00:48.36,BottomCenter,,0000,0000,0000,,What are you talking about?
+Dialogue: 0,1:00:48.70,1:00:53.55,BottomCenter,,0000,0000,0000,,If you'd stopped the car,\Nwe wouldn't have been in danger.
+Dialogue: 0,1:00:55.35,1:00:58.98,BottomCenter,,0000,0000,0000,,But because of that, we got\Nhim to carry us the whole way.
+Dialogue: 0,1:00:59.06,1:01:00.73,BottomCenter,,0000,0000,0000,,Enough!
+Dialogue: 0,1:01:00.81,1:01:02.47,BottomCenter,,0000,0000,0000,,You're too selfish!
+Dialogue: 0,1:01:05.08,1:01:07.87,BottomCenter,,0000,0000,0000,,Nobody asked you to come.\NWhat?
+Dialogue: 0,1:01:08.35,1:01:11.73,BottomCenter,,0000,0000,0000,,It was your choice to follow\Nme, so stop whining.
+Dialogue: 0,1:01:12.17,1:01:14.40,BottomCenter,,0000,0000,0000,,I can do this on my own.
+Dialogue: 0,1:01:14.48,1:01:16.10,BottomCenter,,0000,0000,0000,,Without any of you.
+Dialogue: 0,1:01:20.26,1:01:22.98,BottomCenter,,0000,0000,0000,,Ren, you're being a spoiled brat.
+Dialogue: 0,1:01:25.26,1:01:26.74,BottomCenter,,0000,0000,0000,,What do you mean by that?
+Dialogue: 0,1:01:27.91,1:01:31.38,BottomCenter,,0000,0000,0000,,Does not having a dad make you that\Nspecial?
+Dialogue: 0,1:01:36.26,1:01:37.54,BottomCenter,,0000,0000,0000,,Stop it!
+Dialogue: 0,1:02:04.57,1:02:05.76,BottomCenter,,0000,0000,0000,,What do I do?
+Dialogue: 0,1:02:06.49,1:02:07.99,BottomCenter,,0000,0000,0000,,I've gotta go!
+Dialogue: 0,1:02:10.09,1:02:11.82,BottomCenter,,0000,0000,0000,,Huh? That's not me!
+Dialogue: 0,1:02:12.82,1:02:13.94,BottomCenter,,0000,0000,0000,,Don't touch it!
+Dialogue: 0,1:02:29.61,1:02:30.80,BottomCenter,,0000,0000,0000,,It's no use.
+Dialogue: 0,1:02:31.08,1:02:32.91,BottomCenter,,0000,0000,0000,,We just can't do it fast enough.
+Dialogue: 0,1:02:32.99,1:02:36.27,BottomCenter,,0000,0000,0000,,We worked him too hard, didn't we?\NI'm sorry.
+Dialogue: 0,1:02:36.35,1:02:38.12,BottomCenter,,0000,0000,0000,,You did this for us...
+Dialogue: 0,1:02:41.08,1:02:43.69,BottomCenter,,0000,0000,0000,,It's so cold, huh?\NYeah.
+Dialogue: 0,1:02:47.20,1:02:49.56,BottomCenter,,0000,0000,0000,,The cabaret thing from the car!
+Dialogue: 0,1:02:52.86,1:02:55.34,BottomCenter,,0000,0000,0000,,I hope morning comes soon.
+Dialogue: 0,1:02:55.42,1:02:57.98,BottomCenter,,0000,0000,0000,,I want to sleep in a bed.
+Dialogue: 0,1:03:02.51,1:03:05.04,BottomCenter,,0000,0000,0000,,It's warm...\NYeah!
+Dialogue: 0,1:03:08.40,1:03:09.60,BottomCenter,,0000,0000,0000,,Oragon!
+Dialogue: 0,1:03:11.56,1:03:14.77,BottomCenter,,0000,0000,0000,,His name's Oraternative Dragon, right?
+Dialogue: 0,1:03:15.09,1:03:16.62,BottomCenter,,0000,0000,0000,,So Oragon for short!
+Dialogue: 0,1:03:16.70,1:03:17.77,BottomCenter,,0000,0000,0000,,You just used it as is!
+Dialogue: 0,1:03:18.20,1:03:20.92,BottomCenter,,0000,0000,0000,,I think it works, though.
+Dialogue: 0,1:03:21.00,1:03:23.02,BottomCenter,,0000,0000,0000,,Thanks, Oragon.
+Dialogue: 0,1:03:50.02,1:03:51.17,BottomCenter,,0000,0000,0000,,Oragon,
+Dialogue: 0,1:03:51.25,1:03:54.14,BottomCenter,,0000,0000,0000,,did you ever meet my dad?
+Dialogue: 0,1:03:54.96,1:03:58.06,BottomCenter,,0000,0000,0000,,He studies ancient biology.\NHis name's Yoichiro Homura.
+Dialogue: 0,1:04:02.44,1:04:06.04,BottomCenter,,0000,0000,0000,,He believed dragons were real.
+Dialogue: 0,1:04:07.00,1:04:10.26,BottomCenter,,0000,0000,0000,,So when I met you, I was really happy.
+Dialogue: 0,1:04:10.62,1:04:12.81,BottomCenter,,0000,0000,0000,,My dad wasn't a liar.
+Dialogue: 0,1:04:15.32,1:04:19.86,BottomCenter,,0000,0000,0000,,Three years ago, he left on a\Njourney and didn't come back.
+Dialogue: 0,1:04:20.60,1:04:23.75,BottomCenter,,0000,0000,0000,,But I wasn't lonely at all!
+Dialogue: 0,1:04:25.59,1:04:29.72,BottomCenter,,0000,0000,0000,,Dad wanted to research dragons,\Nso he couldn't help it, right?
+Dialogue: 0,1:04:30.23,1:04:33.14,BottomCenter,,0000,0000,0000,,But I'm worried about my little sister.
+Dialogue: 0,1:04:33.91,1:04:36.11,BottomCenter,,0000,0000,0000,,She's still young.
+Dialogue: 0,1:04:36.59,1:04:40.34,BottomCenter,,0000,0000,0000,,She doesn't know that Dad's dead.\NI'm sure he's alive.
+Dialogue: 0,1:04:44.28,1:04:45.36,BottomCenter,,0000,0000,0000,,Haruma...
+Dialogue: 0,1:04:46.02,1:04:48.41,BottomCenter,,0000,0000,0000,,Your dad's alive. I know it.
+Dialogue: 0,1:04:50.57,1:04:53.38,BottomCenter,,0000,0000,0000,,No, I didn't...
+Dialogue: 0,1:04:54.22,1:04:57.87,BottomCenter,,0000,0000,0000,,We all know how hard you've been trying.
+Dialogue: 0,1:04:59.88,1:05:01.63,BottomCenter,,0000,0000,0000,,I didn't...
+Dialogue: 0,1:05:02.71,1:05:04.15,BottomCenter,,0000,0000,0000,,We know!
+Dialogue: 0,1:05:06.06,1:05:08.13,BottomCenter,,0000,0000,0000,,We all know!
+Dialogue: 0,1:05:09.79,1:05:11.76,BottomCenter,,0000,0000,0000,,You're wrong! I'm...
+Dialogue: 0,1:05:12.25,1:05:14.88,BottomCenter,,0000,0000,0000,,It's okay to be weak sometimes.
+Dialogue: 0,1:05:15.44,1:05:17.78,BottomCenter,,0000,0000,0000,,When you're sad, you can say you're sad,
+Dialogue: 0,1:05:18.09,1:05:20.78,BottomCenter,,0000,0000,0000,,and when you're lonely,\Nyou can say you're lonely.
+Dialogue: 0,1:05:22.49,1:05:24.27,BottomCenter,,0000,0000,0000,,It's okay!
+Dialogue: 0,1:05:39.16,1:05:40.22,BottomCenter,,0000,0000,0000,,I'm sorry...
+Dialogue: 0,1:05:40.92,1:05:43.55,BottomCenter,,0000,0000,0000,,The truth is, I thought that if we\Nwent into the science museum,
+Dialogue: 0,1:05:43.63,1:05:45.93,BottomCenter,,0000,0000,0000,,I might learn something about my dad.
+Dialogue: 0,1:05:46.50,1:05:50.04,BottomCenter,,0000,0000,0000,,So I got all of you caught up in this...
+Dialogue: 0,1:05:51.61,1:05:53.29,BottomCenter,,0000,0000,0000,,I want to see my dad.
+Dialogue: 0,1:05:53.81,1:05:56.74,BottomCenter,,0000,0000,0000,,Dad... come home...
+Dialogue: 0,1:06:08.25,1:06:13.82,BottomCenter,,0000,0000,0000,,Now, awaken! Great War God Akasha!
+Dialogue: 0,1:06:27.60,1:06:29.58,BottomCenter,,0000,0000,0000,,M-Monster!
+Dialogue: 0,1:06:29.91,1:06:33.50,BottomCenter,,0000,0000,0000,,The Oraternative Dragon headed for the\NGate!
+Dialogue: 0,1:06:33.58,1:06:37.92,BottomCenter,,0000,0000,0000,,Go, and destroy everything!
+Dialogue: 0,1:06:43.78,1:06:44.78,BottomCenter,,0000,0000,0000,,Yuri!
+Dialogue: 0,1:06:44.86,1:06:48.11,BottomCenter,,0000,0000,0000,,Human memories are an important resource,\Ntoo!
+Dialogue: 0,1:06:48.49,1:06:49.67,BottomCenter,,0000,0000,0000,,Wake up!
+Dialogue: 0,1:06:49.75,1:06:54.94,BottomCenter,,0000,0000,0000,,She will never again remember you or her\Nson.
+Dialogue: 0,1:06:58.26,1:06:59.98,BottomCenter,,0000,0000,0000,,Who are you?!
+Dialogue: 0,1:07:12.88,1:07:14.09,BottomCenter,,0000,0000,0000,,Genome!
+Dialogue: 0,1:07:14.75,1:07:15.93,BottomCenter,,0000,0000,0000,,Fire!
+Dialogue: 0,1:07:40.77,1:07:45.11,BottomCenter,,0000,0000,0000,,Akira, I put in the\Nstrongest monster we have!
+Dialogue: 0,1:07:45.19,1:07:46.78,BottomCenter,,0000,0000,0000,,Take care of Ren and the others!
+Dialogue: 0,1:07:48.10,1:07:49.54,BottomCenter,,0000,0000,0000,,And this, too.
+Dialogue: 0,1:07:49.81,1:07:51.95,BottomCenter,,0000,0000,0000,,This is one of the Rings of Beginning.
+Dialogue: 0,1:07:52.03,1:07:53.48,BottomCenter,,0000,0000,0000,,The Ring of Light.
+Dialogue: 0,1:07:53.56,1:07:55.02,BottomCenter,,0000,0000,0000,,I entrust it to you!
+Dialogue: 0,1:07:55.74,1:07:58.04,BottomCenter,,0000,0000,0000,,I swear I'll protect them!
+Dialogue: 0,1:08:01.08,1:08:04.19,BottomCenter,,0000,0000,0000,,From now on, I give the orders.
+Dialogue: 0,1:08:04.27,1:08:06.73,BottomCenter,,0000,0000,0000,,You only need to obey them.
+Dialogue: 0,1:08:24.48,1:08:27.50,BottomCenter,,0000,0000,0000,,Is this really the right way?
+Dialogue: 0,1:08:27.58,1:08:31.22,BottomCenter,,0000,0000,0000,,Probably.\NProbably isn't good enough...
+Dialogue: 0,1:08:35.03,1:08:37.92,BottomCenter,,0000,0000,0000,,No helicopters, but...\NWhat do we do?
+Dialogue: 0,1:08:38.00,1:08:41.42,BottomCenter,,0000,0000,0000,,Our phone batteries are already dead.\NThis way!
+Dialogue: 0,1:08:49.05,1:08:49.95,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,1:08:58.99,1:09:00.11,BottomCenter,,0000,0000,0000,,Train tracks!
+Dialogue: 0,1:09:01.25,1:09:03.03,BottomCenter,,0000,0000,0000,,This is probably the Kisuki line.
+Dialogue: 0,1:09:03.11,1:09:05.67,BottomCenter,,0000,0000,0000,,The golf course we stayed\Nat last night was in Yuki,
+Dialogue: 0,1:09:06.22,1:09:08.40,BottomCenter,,0000,0000,0000,,so I think we're probably near Miinohara.
+Dialogue: 0,1:09:08.48,1:09:11.07,BottomCenter,,0000,0000,0000,,Which way do we go?
+Dialogue: 0,1:09:11.38,1:09:14.42,BottomCenter,,0000,0000,0000,,It's still morning, so the sun's in the\Neast.
+Dialogue: 0,1:09:14.50,1:09:17.01,BottomCenter,,0000,0000,0000,,And our shadows are pointing west, so...
+Dialogue: 0,1:09:17.56,1:09:19.52,BottomCenter,,0000,0000,0000,,This way.\NAmazing!
+Dialogue: 0,1:09:19.60,1:09:22.01,BottomCenter,,0000,0000,0000,,You're a genius, Haruma!\NLet's go.
+Dialogue: 0,1:09:29.04,1:09:32.95,BottomCenter,,0000,0000,0000,,I hope the people at the lab are okay.
+Dialogue: 0,1:09:46.39,1:09:50.63,BottomCenter,,0000,0000,0000,,{\i1}Will you take us...{\i0}
+Dialogue: 0,1:09:51.51,1:09:53.62,BottomCenter,,0000,0000,0000,,Wait, what comes next?
+Dialogue: 0,1:09:53.70,1:09:57.93,BottomCenter,,0000,0000,0000,,{\i1}Somewhere far away?{\i0}
+Dialogue: 0,1:09:58.01,1:10:02.34,BottomCenter,,0000,0000,0000,,{\i1}You are... You alone are...{\i0}
+Dialogue: 0,1:10:02.42,1:10:07.07,BottomCenter,,0000,0000,0000,,{\i1}The messenger from Sunday!{\i0}
+Dialogue: 0,1:10:42.73,1:10:44.00,BottomCenter,,0000,0000,0000,,Say cheese!
+Dialogue: 0,1:10:44.31,1:10:46.21,BottomCenter,,0000,0000,0000,,Are you a photographer?
+Dialogue: 0,1:10:46.29,1:10:48.32,BottomCenter,,0000,0000,0000,,Nope, just a traveler.
+Dialogue: 0,1:11:02.75,1:11:03.99,BottomCenter,,0000,0000,0000,,Bye-bye!
+Dialogue: 0,1:11:09.08,1:11:12.40,BottomCenter,,0000,0000,0000,,I'm hungry...\NWe take a bus from here.
+Dialogue: 0,1:11:12.48,1:11:14.53,BottomCenter,,0000,0000,0000,,We should arrive in an hour.
+Dialogue: 0,1:11:16.54,1:11:19.79,BottomCenter,,0000,0000,0000,,It was nice of them to\Nlend us chargers, wasn't it?
+Dialogue: 0,1:11:20.14,1:11:24.31,BottomCenter,,0000,0000,0000,,But we can't charge Ren's phone,\Nthe most important one.
+Dialogue: 0,1:11:24.39,1:11:26.30,BottomCenter,,0000,0000,0000,,How much battery do you have left?
+Dialogue: 0,1:11:26.95,1:11:29.25,BottomCenter,,0000,0000,0000,,I think I'm on my last bar...
+Dialogue: 0,1:11:44.44,1:11:45.33,BottomCenter,,0000,0000,0000,,Run!
+Dialogue: 0,1:11:47.42,1:11:48.32,BottomCenter,,0000,0000,0000,,Don't move!
+Dialogue: 0,1:12:04.41,1:12:08.18,BottomCenter,,0000,0000,0000,,Which of you has the smartphone\Nwith the Oraternative Dragon on it?
+Dialogue: 0,1:12:10.50,1:12:11.48,BottomCenter,,0000,0000,0000,,You.
+Dialogue: 0,1:12:11.84,1:12:12.92,BottomCenter,,0000,0000,0000,,Step forward.
+Dialogue: 0,1:12:14.49,1:12:15.66,BottomCenter,,0000,0000,0000,,Now.
+Dialogue: 0,1:12:20.16,1:12:21.29,BottomCenter,,0000,0000,0000,,Haruma!
+Dialogue: 0,1:12:25.43,1:12:26.66,BottomCenter,,0000,0000,0000,,Hands up.
+Dialogue: 0,1:12:38.39,1:12:40.48,BottomCenter,,0000,0000,0000,,Give us the smartphone right now.
+Dialogue: 0,1:12:41.18,1:12:42.92,BottomCenter,,0000,0000,0000,,Do you think I'm bluffing?
+Dialogue: 0,1:12:43.00,1:12:43.99,BottomCenter,,0000,0000,0000,,Do it.
+Dialogue: 0,1:12:47.02,1:12:47.92,BottomCenter,,0000,0000,0000,,Wait!
+Dialogue: 0,1:12:57.02,1:12:59.52,BottomCenter,,0000,0000,0000,,Monster Strike
+Dialogue: 0,1:13:00.08,1:13:01.22,BottomCenter,,0000,0000,0000,,This is it.
+Dialogue: 0,1:13:02.47,1:13:04.12,BottomCenter,,0000,0000,0000,,I'll get you for this.
+Dialogue: 0,1:13:04.20,1:13:05.30,BottomCenter,,0000,0000,0000,,You guys—
+Dialogue: 0,1:13:06.06,1:13:07.82,BottomCenter,,0000,0000,0000,,Ren!\NLet's go.
+Dialogue: 0,1:13:11.28,1:13:12.30,BottomCenter,,0000,0000,0000,,Are you okay?
+Dialogue: 0,1:13:14.50,1:13:15.39,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,1:13:15.98,1:13:17.60,BottomCenter,,0000,0000,0000,,We have the smartphone.
+Dialogue: 0,1:13:17.95,1:13:21.57,BottomCenter,,0000,0000,0000,,We'll be arriving at your\Nlocation at 1730 hours.
+Dialogue: 0,1:13:21.65,1:13:22.47,BottomCenter,,0000,0000,0000,,{\i1}I see.{\i0}
+Dialogue: 0,1:13:22.55,1:13:23.65,BottomCenter,,0000,0000,0000,,{\i1}Well done.{\i0}
+Dialogue: 0,1:13:26.33,1:13:28.81,BottomCenter,,0000,0000,0000,,I won't let things go your way.
+Dialogue: 0,1:13:29.67,1:13:32.73,BottomCenter,,0000,0000,0000,,{\i1}Come in. Repeat: Come in.{\i0}
+Dialogue: 0,1:13:32.81,1:13:34.80,BottomCenter,,0000,0000,0000,,{\i1}We can't verify your clearance to fly.{\i0}
+Dialogue: 0,1:13:34.88,1:13:37.68,BottomCenter,,0000,0000,0000,,{\i1}Repeat: We can't verify...{\i0}
+Dialogue: 0,1:13:40.44,1:13:44.69,TopCenter,,0000,0000,0000,,Farm to Table
+Dialogue: 0,1:13:46.40,1:13:48.28,BottomCenter,,0000,0000,0000,,We couldn't help it.
+Dialogue: 0,1:13:48.36,1:13:50.56,BottomCenter,,0000,0000,0000,,Let's tell the police.
+Dialogue: 0,1:13:50.88,1:13:53.20,BottomCenter,,0000,0000,0000,,I don't know if they'll listen,
+Dialogue: 0,1:13:53.55,1:13:55.39,BottomCenter,,0000,0000,0000,,but it's our only hope now.
+Dialogue: 0,1:14:04.91,1:14:07.38,BottomCenter,,0000,0000,0000,,What's your problem, brats?
+Dialogue: 0,1:14:08.50,1:14:09.85,BottomCenter,,0000,0000,0000,,Did you do that?
+Dialogue: 0,1:14:12.29,1:14:14.56,BottomCenter,,0000,0000,0000,,Don't you have something to say?
+Dialogue: 0,1:14:22.69,1:14:24.05,BottomCenter,,0000,0000,0000,,We're sorry! We're sorry!
+Dialogue: 0,1:14:25.20,1:14:26.90,BottomCenter,,0000,0000,0000,,Kids these days.
+Dialogue: 0,1:14:26.98,1:14:28.94,BottomCenter,,0000,0000,0000,,You don't even know how to apologize?
+Dialogue: 0,1:14:29.43,1:14:32.70,BottomCenter,,0000,0000,0000,,I bet your dad's disappointed in you!
+Dialogue: 0,1:14:33.47,1:14:35.00,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,1:14:38.09,1:14:39.45,BottomCenter,,0000,0000,0000,,What's with you?!
+Dialogue: 0,1:14:42.85,1:14:45.24,BottomCenter,,0000,0000,0000,,You want to fight?!\NStop it, Ren!
+Dialogue: 0,1:14:48.00,1:14:51.00,BottomCenter,,0000,0000,0000,,We're sorry! We're sorry! We're sorry!
+Dialogue: 0,1:15:35.40,1:15:38.51,BottomCenter,,0000,0000,0000,,Did you learn your lesson, monster?
+Dialogue: 0,1:15:47.09,1:15:48.72,BottomCenter,,0000,0000,0000,,Give me the smartphone.
+Dialogue: 0,1:16:18.06,1:16:21.63,BottomCenter,,0000,0000,0000,,Come forth, War God Akasha!
+Dialogue: 0,1:16:25.57,1:16:29.41,BottomCenter,,0000,0000,0000,,What's wrong with you brats?\NRen! Haruma!
+Dialogue: 0,1:16:31.88,1:16:34.90,BottomCenter,,0000,0000,0000,,Where'd you get that talisman?
+Dialogue: 0,1:16:35.82,1:16:36.82,BottomCenter,,0000,0000,0000,,None of your business!
+Dialogue: 0,1:16:37.69,1:16:39.00,BottomCenter,,0000,0000,0000,,Fine.
+Dialogue: 0,1:16:39.41,1:16:42.97,BottomCenter,,0000,0000,0000,,Just go home!\NNo! I'm not going home!
+Dialogue: 0,1:16:43.31,1:16:45.00,BottomCenter,,0000,0000,0000,,I'm going to the Gate.
+Dialogue: 0,1:16:45.32,1:16:48.24,BottomCenter,,0000,0000,0000,,I'm going to save Oragon from them.
+Dialogue: 0,1:16:48.66,1:16:50.95,BottomCenter,,0000,0000,0000,,I'm sure that's what Dad...
+Dialogue: 0,1:17:11.34,1:17:12.95,BottomCenter,,0000,0000,0000,,The hell is that?
+Dialogue: 0,1:17:13.03,1:17:17.51,BottomCenter,,0000,0000,0000,,Is that the War God that\Nolder boy was talking about?
+Dialogue: 0,1:17:17.96,1:17:18.92,BottomCenter,,0000,0000,0000,,Let's go.
+Dialogue: 0,1:17:19.00,1:17:21.74,BottomCenter,,0000,0000,0000,,I'm sure Oragon is there.\NHey, Ren!
+Dialogue: 0,1:17:21.82,1:17:24.25,BottomCenter,,0000,0000,0000,,You can't beat that thing!
+Dialogue: 0,1:17:26.81,1:17:29.45,BottomCenter,,0000,0000,0000,,I can't beat it alone.
+Dialogue: 0,1:17:30.29,1:17:31.30,BottomCenter,,0000,0000,0000,,So...
+Dialogue: 0,1:17:31.77,1:17:32.80,BottomCenter,,0000,0000,0000,,Everyone.
+Dialogue: 0,1:17:33.19,1:17:35.76,BottomCenter,,0000,0000,0000,,Please help me, just a little more.
+Dialogue: 0,1:17:36.69,1:17:37.62,BottomCenter,,0000,0000,0000,,Please.
+Dialogue: 0,1:17:38.30,1:17:39.48,BottomCenter,,0000,0000,0000,,Ren...
+Dialogue: 0,1:17:41.36,1:17:43.02,BottomCenter,,0000,0000,0000,,I guess we don't have a choice.
+Dialogue: 0,1:17:43.10,1:17:45.19,BottomCenter,,0000,0000,0000,,Let's do it!
+Dialogue: 0,1:17:46.24,1:17:47.24,BottomCenter,,0000,0000,0000,,Guys...
+Dialogue: 0,1:17:49.82,1:17:51.13,BottomCenter,,0000,0000,0000,,Get on.
+Dialogue: 0,1:17:52.02,1:17:53.77,BottomCenter,,0000,0000,0000,,Just get on!
+Dialogue: 0,1:18:14.07,1:18:16.04,BottomCenter,,0000,0000,0000,,Give up.
+Dialogue: 0,1:18:16.82,1:18:20.30,BottomCenter,,0000,0000,0000,,Now, give me the smartphone.
+Dialogue: 0,1:18:30.22,1:18:31.30,BottomCenter,,0000,0000,0000,,Mister!
+Dialogue: 0,1:18:31.83,1:18:32.72,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,1:18:35.76,1:18:38.39,BottomCenter,,0000,0000,0000,,Ren! Keep going!
+Dialogue: 0,1:18:59.04,1:19:01.70,BottomCenter,,0000,0000,0000,,Your fight is with me.
+Dialogue: 0,1:19:03.30,1:19:05.55,BottomCenter,,0000,0000,0000,,Sheesh, what a night.
+Dialogue: 0,1:19:05.97,1:19:08.73,BottomCenter,,0000,0000,0000,,This is the right address, right?\NProbably.
+Dialogue: 0,1:19:08.81,1:19:12.22,BottomCenter,,0000,0000,0000,,You know the way?\NYeah. It's been a while, though.
+Dialogue: 0,1:19:13.24,1:19:16.81,BottomCenter,,0000,0000,0000,,That address is Ryugamon Shrine.
+Dialogue: 0,1:19:17.51,1:19:19.19,BottomCenter,,0000,0000,0000,,The same talisman?
+Dialogue: 0,1:19:48.53,1:19:51.72,BottomCenter,,0000,0000,0000,,You'll find the shrine\Nat the top of the stairs.
+Dialogue: 0,1:19:52.87,1:19:54.39,BottomCenter,,0000,0000,0000,,Thanks for everything.
+Dialogue: 0,1:19:54.47,1:19:57.47,BottomCenter,,0000,0000,0000,,I don't know what that was all about,
+Dialogue: 0,1:19:57.55,1:19:58.62,BottomCenter,,0000,0000,0000,,but it was fun.
+Dialogue: 0,1:19:59.13,1:20:00.95,BottomCenter,,0000,0000,0000,,Sorry about earlier.
+Dialogue: 0,1:20:01.03,1:20:04.47,BottomCenter,,0000,0000,0000,,I got in a fight with my dad,\Nand I've been in a bad mood.
+Dialogue: 0,1:20:08.64,1:20:11.60,BottomCenter,,0000,0000,0000,,I'll be going, I guess.\NUm, what's your name?
+Dialogue: 0,1:20:12.33,1:20:14.13,BottomCenter,,0000,0000,0000,,I'm nobody worth knowing.
+Dialogue: 0,1:20:58.59,1:21:01.53,BottomCenter,,0000,0000,0000,,The blessing of the gods upon all the\Nlands.
+Dialogue: 0,1:21:03.03,1:21:04.78,BottomCenter,,0000,0000,0000,,Take this!
+Dialogue: 0,1:21:09.97,1:21:12.96,BottomCenter,,0000,0000,0000,,We're here!\NLet us fight with you!
+Dialogue: 0,1:21:49.25,1:21:53.01,BottomCenter,,0000,0000,0000,,Wow! He's totally mastered Arthur!
+Dialogue: 0,1:22:02.62,1:22:04.02,BottomCenter,,0000,0000,0000,,What is that?
+Dialogue: 0,1:22:16.57,1:22:20.28,BottomCenter,,0000,0000,0000,,That laser's effective against all types?
+Dialogue: 0,1:22:20.76,1:22:23.73,BottomCenter,,0000,0000,0000,,Everyone, hang in there!
+Dialogue: 0,1:23:12.06,1:23:14.99,BottomCenter,,0000,0000,0000,,I was here once, a long time ago.
+Dialogue: 0,1:23:16.04,1:23:17.63,BottomCenter,,0000,0000,0000,,With Dad...
+Dialogue: 0,1:23:51.76,1:23:56.92,BottomCenter,,0000,0000,0000,,My house... sank.
+Dialogue: 0,1:23:57.40,1:23:59.05,BottomCenter,,0000,0000,0000,,That address is Ryugamon Shrine.
+Dialogue: 0,1:24:33.47,1:24:34.51,BottomCenter,,0000,0000,0000,,Oragon!
+Dialogue: 0,1:24:57.02,1:24:58.61,BottomCenter,,0000,0000,0000,,Jeez...
+Dialogue: 0,1:24:58.69,1:25:01.74,BottomCenter,,0000,0000,0000,,I really don't know any kid like that!
+Dialogue: 0,1:25:41.74,1:25:44.74,BottomCenter,,0000,0000,0000,,This is Dad's village...
+Dialogue: 0,1:26:08.55,1:26:09.74,BottomCenter,,0000,0000,0000,,That's the Gate...
+Dialogue: 0,1:26:44.90,1:26:45.84,BottomCenter,,0000,0000,0000,,Guys!
+Dialogue: 0,1:26:59.83,1:27:00.77,BottomCenter,,0000,0000,0000,,Go!
+Dialogue: 0,1:27:00.85,1:27:04.33,BottomCenter,,0000,0000,0000,,Faith is our weapon. Advance.
+Dialogue: 0,1:27:09.28,1:27:10.93,BottomCenter,,0000,0000,0000,,Now!\NYeah!
+Dialogue: 0,1:27:11.30,1:27:14.92,BottomCenter,,0000,0000,0000,,I'm here to proclaim the good news!
+Dialogue: 0,1:27:19.91,1:27:20.83,BottomCenter,,0000,0000,0000,,Haruma!
+Dialogue: 0,1:27:35.37,1:27:36.64,BottomCenter,,0000,0000,0000,,Burn, flames!
+Dialogue: 0,1:27:36.72,1:27:39.28,BottomCenter,,0000,0000,0000,,Dwell in my sword and annihilate my foe!
+Dialogue: 0,1:28:37.50,1:28:42.66,BottomCenter,,0000,0000,0000,,I am he who commands the\Nmemories of all worlds.
+Dialogue: 0,1:29:33.50,1:29:36.23,BottomCenter,,0000,0000,0000,,Ren, I'll keep him in one place.
+Dialogue: 0,1:29:37.05,1:29:38.64,BottomCenter,,0000,0000,0000,,Aim for that moment!
+Dialogue: 0,1:29:40.34,1:29:41.24,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,1:29:42.50,1:29:44.44,BottomCenter,,0000,0000,0000,,Pay me back in the future!
+Dialogue: 0,1:29:51.37,1:29:53.21,BottomCenter,,0000,0000,0000,,Knights of the Round!
+Dialogue: 0,1:29:59.15,1:30:01.38,BottomCenter,,0000,0000,0000,,With the protection of the\NKnights of the Round Table!
+Dialogue: 0,1:30:01.99,1:30:04.67,BottomCenter,,0000,0000,0000,,Holy sword Excalibur!
+Dialogue: 0,1:30:12.42,1:30:13.42,BottomCenter,,0000,0000,0000,,Now!
+Dialogue: 0,1:31:02.18,1:31:05.10,BottomCenter,,0000,0000,0000,,Now, devour me.
+Dialogue: 0,1:31:05.42,1:31:08.70,BottomCenter,,0000,0000,0000,,I give you my life.
+Dialogue: 0,1:31:29.21,1:31:32.68,BottomCenter,,0000,0000,0000,,All traces of souls within this world...
+Dialogue: 0,1:31:32.76,1:31:35.40,BottomCenter,,0000,0000,0000,,Past, future... even memories...
+Dialogue: 0,1:31:35.48,1:31:38.48,BottomCenter,,0000,0000,0000,,I will devour them all.
+Dialogue: 0,1:31:43.02,1:31:46.98,BottomCenter,,0000,0000,0000,,- I shall show you despair!\N- Run!
+Dialogue: 0,1:32:12.50,1:32:14.08,BottomCenter,,0000,0000,0000,,Ren.
+Dialogue: 0,1:32:23.52,1:32:24.76,BottomCenter,,0000,0000,0000,,Ren!
+Dialogue: 0,1:32:32.73,1:32:33.62,BottomCenter,,0000,0000,0000,,Ren.
+Dialogue: 0,1:32:35.02,1:32:36.34,BottomCenter,,0000,0000,0000,,Dad?
+Dialogue: 0,1:32:50.47,1:32:51.66,BottomCenter,,0000,0000,0000,,Oragon...
+Dialogue: 0,1:32:56.54,1:32:57.44,BottomCenter,,0000,0000,0000,,Ren.
+Dialogue: 0,1:32:57.86,1:33:03.10,BottomCenter,,0000,0000,0000,,Use all the power remaining\Nwithin me for a Strike Shot.
+Dialogue: 0,1:33:03.18,1:33:04.78,BottomCenter,,0000,0000,0000,,If I do that...
+Dialogue: 0,1:33:04.86,1:33:07.44,BottomCenter,,0000,0000,0000,,You are a strong boy.
+Dialogue: 0,1:33:09.50,1:33:13.29,BottomCenter,,0000,0000,0000,,I enjoyed my journey with you.
+Dialogue: 0,1:33:17.94,1:33:19.27,BottomCenter,,0000,0000,0000,,Here we go, Oragon!
+Dialogue: 0,1:33:28.86,1:33:30.66,BottomCenter,,0000,0000,0000,,Strike Shot!
+Dialogue: 0,1:33:56.65,1:33:57.90,BottomCenter,,0000,0000,0000,,Oragon!
+Dialogue: 0,1:33:58.68,1:34:00.64,BottomCenter,,0000,0000,0000,,There's nothing to be sad about.
+Dialogue: 0,1:34:01.51,1:34:04.52,BottomCenter,,0000,0000,0000,,I will see all of you again.
+Dialogue: 0,1:34:24.87,1:34:25.83,BottomCenter,,0000,0000,0000,,Akira.
+Dialogue: 0,1:34:26.90,1:34:30.12,BottomCenter,,0000,0000,0000,,Ren... Guys...\NDon't worry.
+Dialogue: 0,1:34:30.20,1:34:33.68,BottomCenter,,0000,0000,0000,,The fact that we're here from the future
+Dialogue: 0,1:34:34.00,1:34:36.32,BottomCenter,,0000,0000,0000,,means you don't need to worry about them.
+Dialogue: 0,1:34:37.18,1:34:39.15,BottomCenter,,0000,0000,0000,,But their memories...
+Dialogue: 0,1:34:39.84,1:34:41.95,BottomCenter,,0000,0000,0000,,You really don't get it.
+Dialogue: 0,1:34:42.47,1:34:45.12,BottomCenter,,0000,0000,0000,,If you have someone to fight with you,
+Dialogue: 0,1:34:45.50,1:34:48.09,BottomCenter,,0000,0000,0000,,you can make precious memories\Nas many times as you need to.
+Dialogue: 0,1:34:48.45,1:34:53.57,BottomCenter,,0000,0000,0000,,Akira, no matter what anyone\Nsays, you're one of us.
+Dialogue: 0,1:34:55.14,1:34:56.67,BottomCenter,,0000,0000,0000,,Don't try to show off.
+Dialogue: 0,1:34:57.88,1:34:59.95,BottomCenter,,0000,0000,0000,,Well, let's go.
+Dialogue: 0,1:35:00.03,1:35:04.58,BottomCenter,,0000,0000,0000,,Epoca told us to make sure\Nwe don't meet our past selves.
+Dialogue: 0,1:35:04.85,1:35:08.58,BottomCenter,,0000,0000,0000,,Aww, but we just got here.\NNo complaining!
+Dialogue: 0,1:35:15.28,1:35:16.61,BottomCenter,,0000,0000,0000,,You worked really hard.
+Dialogue: 0,1:35:17.42,1:35:18.91,BottomCenter,,0000,0000,0000,,You were awesome.
+Dialogue: 0,1:35:54.30,1:35:55.89,BottomCenter,,0000,0000,0000,,Ren, this way.
+Dialogue: 0,1:36:18.23,1:36:21.93,BottomCenter,,0000,0000,0000,,This was once an entrance to another\Nworld.
+Dialogue: 0,1:36:22.30,1:36:23.47,BottomCenter,,0000,0000,0000,,But at some point,
+Dialogue: 0,1:36:23.55,1:36:26.55,BottomCenter,,0000,0000,0000,,humanity lost the hearts they\Nhad that believed in dragons,
+Dialogue: 0,1:36:26.85,1:36:30.14,BottomCenter,,0000,0000,0000,,and the key to open the door was lost.
+Dialogue: 0,1:36:33.48,1:36:36.39,BottomCenter,,0000,0000,0000,,The real one is under the water now.
+Dialogue: 0,1:36:39.69,1:36:40.58,BottomCenter,,0000,0000,0000,,I know.
+Dialogue: 0,1:36:41.50,1:36:43.25,BottomCenter,,0000,0000,0000,,Let's take a picture outside.
+Dialogue: 0,1:36:47.98,1:36:49.12,BottomCenter,,0000,0000,0000,,Okay.
+Dialogue: 0,1:36:58.66,1:37:01.05,BottomCenter,,0000,0000,0000,,Dad, that's scary!
+Dialogue: 0,1:37:01.49,1:37:02.96,BottomCenter,,0000,0000,0000,,Sorry, sorry.
+Dialogue: 0,1:37:12.04,1:37:15.98,BottomCenter,,0000,0000,0000,,Ren, let's go on a journey again someday.
+Dialogue: 0,1:37:16.43,1:37:17.33,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,1:37:20.63,1:37:21.98,BottomCenter,,0000,0000,0000,,Dad?
+Dialogue: 0,1:37:22.86,1:37:23.88,BottomCenter,,0000,0000,0000,,What's wrong?
+Dialogue: 0,1:37:29.06,1:37:32.03,BottomCenter,,0000,0000,0000,,Live strong.
+Dialogue: 0,1:37:53.20,1:38:00.20,BottomCenter,,0000,0000,0000,,{\i1}Dad... I learned on that journey that{\i0}\N{\i1}the things you can't do by yourself,{\i0}
+Dialogue: 0,1:38:01.03,1:38:04.81,BottomCenter,,0000,0000,0000,,{\i1}you can do with your friends.{\i0}
+Dialogue: 0,1:38:06.31,1:38:08.62,BottomCenter,,0000,0000,0000,,Huh? Where's Epoca?
+Dialogue: 0,1:38:10.47,1:38:11.76,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,1:38:11.84,1:38:14.77,BottomCenter,,0000,0000,0000,,She was just next to me...
+Dialogue: 0,1:38:21.55,1:38:23.19,BottomCenter,,0000,0000,0000,,Epoca?
+Dialogue: 0,1:38:30.94,1:38:32.23,BottomCenter,,0000,0000,0000,,Ren?
+Dialogue: 0,1:38:37.66,1:38:38.87,BottomCenter,,0000,0000,0000,,Nice catch.

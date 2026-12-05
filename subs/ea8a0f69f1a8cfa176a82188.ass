@@ -1,0 +1,1620 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: pmk-main,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: pmk-italics,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: pmk-flashback,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: pmk-main-top,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: pmk-overlap,Trebuchet MS,25,&H00D2F0FF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0018,0
+Style: pmk-title,Times New Roman,35,&H00FFFFFF,&H000000FF,&H00E8E8E8,&H00CAC9C8,-1,0,0,0,100,100,0,0,1,0,0,3,0020,0130,0045,0
+Style: pmk-title2,Times New Roman,35,&H00000000,&H000000FF,&H00E8E8E8,&H00CAC9C8,-1,0,0,0,100,100,0,0,1,0,0,3,0020,0130,0045,0
+Style: pmk-screen-left,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00F9FDFA,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,5,0020,0350,0060,0
+Style: pmk-screen-right,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00F9FDFA,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,5,0350,0020,0060,0
+Style: pmk-white-top-left,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00FFFDFB,&H00DED8FA,-1,0,0,0,100,100,0,0,1,0,0,7,0040,0040,0040,0
+Style: pmk-white-top-left2,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00FFFDFB,&H00DED8FA,-1,0,0,0,100,100,0,0,1,0,0,7,0040,0040,0030,0
+Style: dead,Times New Roman,18,&H00000000,&H000000FF,&H007A7A7A,&H00101011,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,0
+Style: grave,Times New Roman,20,&H00000000,&H000000FF,&H00795D3C,&H00101011,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,0
+Style: name,Times New Roman,30,&H00000000,&H000000FF,&H00000000,&H00535354,-1,0,0,0,100,100,0,0,1,0,2,7,0150,0020,0020,0
+Style: grave2,Times New Roman,17,&H003C342E,&H000000FF,&H00B5BBB8,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: name2,Times New Roman,30,&H00000000,&H000000FF,&H00000000,&H00535354,-1,0,0,0,100,100,0,0,1,0,2,7,0035,0020,0020,0
+Style: dead2,Times New Roman,18,&H00000000,&H000000FF,&H007A7A7A,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0020,0
+Style: scroll,Times New Roman,18,&H00000000,&H000000FF,&H00AEB7B6,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: lantern,Arial,25,&H00606A69,&H000000FF,&H00E3E7E7,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: target,Arial,17,&H00000000,&H000000FF,&H00F1F4F3,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,5,0020,0020,0020,0
+Style: map1,Arial,12,&H00000000,&H000000FF,&H00B7C0C0,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,4,0020,0020,0020,0
+Style: map2,Arial,17,&H00000000,&H000000FF,&H0065787C,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,7,0100,0020,0050,0
+Style: map3,Arial,12,&H00000000,&H000000FF,&H00B7C0C0,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,5,0020,0020,0020,0
+Style: map4,Arial,15,&H00000000,&H000000FF,&H00B7C0C0,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,9,0020,0020,0020,0
+Style: map5,Arial,15,&H00000000,&H000000FF,&H00B7C0C0,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,3,0020,0020,0090,0
+Style: map6,Arial,17,&H00000000,&H000000FF,&H00B7C0C0,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,1,0100,0020,0090,0
+Style: map7,Arial,17,&H006D7576,&H000000FF,&H00DCE0E0,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0070,0050,0
+Style: letters,Times New Roman,18,&H00000000,&H000000FF,&H00C7CBCB,&H00101011,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: pmk-screen-center,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00F9FDFA,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,7,0226,0020,0120,0
+Style: pmk-screen-center2,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00F9FDFA,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,8,0020,0020,0090,0
+Style: pmk-screen-right2,Times New Roman,35,&H00FFFFFF,&H000000FF,&H00F9FDFA,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,6,0029,0030,0070,0
+Style: pmk-screen-center-bottom,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00F9FDFA,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,2,0020,0020,0090,0
+Style: pmk-white-bottom-left,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00FFFDFB,&H00DED8FA,-1,0,0,0,100,100,0,0,1,0,0,1,0040,0040,0060,0
+Style: pmk-white-bottom-left2,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00FFFDFB,&H00282828,-1,0,0,0,100,100,0,0,1,0,1,1,0040,0040,0020,0
+Style: name3,Times New Roman,30,&H00000000,&H000000FF,&H00000000,&H00C4D5DE,-1,0,0,0,100,100,0,0,1,0,2,9,0035,0020,0020,0
+Style: name4,Times New Roman,30,&H00000000,&H000000FF,&H00000000,&H008F938D,-1,0,0,0,100,100,0,0,1,0,2,9,0035,0020,0020,0
+Style: name5,Times New Roman,30,&H00000000,&H000000FF,&H00000000,&H008F938D,-1,0,0,0,100,100,0,0,1,0,2,7,0150,0020,0020,0
+Style: map2-1,Arial,12,&H000B1B28,&H000000FF,&H005A727C,&H00101011,-1,0,0,0,100,100,0,0,1,2,0,4,0025,0020,0020,0
+Style: map2-2,Arial,12,&H000B1B28,&H000000FF,&H00566E7A,&H00101011,-1,0,0,0,100,100,0,0,1,2,0,9,0025,0150,0050,0
+Style: battle,Times New Roman,35,&H00FFFFFF,&H000000FF,&H00000000,&H00282828,-1,0,0,0,100,100,0,0,1,4,0,9,0040,0040,0020,0
+Style: pmk-white-top-right-lower,Times New Roman,25,&H00FFFFFF,&H000000FF,&H00FFFDFB,&H00DED8FA,-1,0,0,0,100,100,0,0,1,0,0,9,0040,0040,0060,0
+Style: name6,Times New Roman,30,&H00000000,&H000000FF,&H00000000,&H00676675,-1,0,0,0,100,100,0,0,1,0,2,7,0035,0020,0020,0
+Style: map2-3,Arial,12,&H000C3F5E,&H000000FF,&H00A2D8DF,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,3,0020,0020,0090,0
+Style: map2-4,Arial,12,&H000C3F5E,&H000000FF,&H00A2D8DF,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,6,0020,0200,0090,0
+Style: map2-5,Arial,10,&H0051788A,&H000000FF,&H00A2D8DF,&H00101011,-1,0,0,0,100,100,0,0,1,0,0,7,0150,0200,0120,0
+Style: friend,Times New Roman,15,&H0086A7A1,&H000000FF,&H00FFFFFF,&H00101011,-1,0,0,0,100,100,0,0,1,3,0,1,0250,0020,0090,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:30.57,0:00:33.49,pmk-screen-left,Screen,0000,0000,0000,,{\fad(1000,1)}Genji\NYear 1\N(1864)
+Dialogue: 0,0:00:30.57,0:00:33.49,pmk-screen-right,Screen,0000,0000,0000,,{\fad(1000,1)}September\N9th
+Dialogue: 0,0:00:33.67,0:00:37.71,pmk-main,Yamazaki,0000,0000,0000,,So, you still believe in \Nfortune telling at your age?
+Dialogue: 0,0:00:37.71,0:00:38.91,pmk-main,Yamazaki,0000,0000,0000,,How stupid.
+Dialogue: 0,0:00:39.55,0:00:41.38,pmk-main,Tetsunosuke,0000,0000,0000,,They seriously come true, though!
+Dialogue: 0,0:00:41.38,0:00:42.78,pmk-main,Tetsunosuke,0000,0000,0000,,He's incredible at it!
+Dialogue: 0,0:00:42.78,0:00:44.02,pmk-main,Tetsunosuke,0000,0000,0000,,Don't make fun of it!
+Dialogue: 0,0:00:44.02,0:00:47.37,pmk-main,Tatsunosuke,0000,0000,0000,,Look, you're probably just getting \Nhoodwinked by the way he talks.
+Dialogue: 0,0:00:47.73,0:00:49.12,pmk-main,Tatsunosuke,0000,0000,0000,,Besides,
+Dialogue: 0,0:00:49.12,0:00:51.35,pmk-main,Tatsunosuke,0000,0000,0000,,why is he telling \Nfortunes in a soba shop?
+Dialogue: 0,0:00:51.35,0:00:53.00,pmk-main,Tatsunosuke,0000,0000,0000,,That couldn't be any more fishy.
+Dialogue: 0,0:00:53.00,0:00:55.26,pmk-main,Saitou,0000,0000,0000,,Tetsunosuke said he'd treat me,
+Dialogue: 0,0:00:55.26,0:00:58.31,pmk-main,Saitou,0000,0000,0000,,so what's wrong with\N taking him up on his offer?
+Dialogue: 0,0:00:58.31,0:00:59.10,pmk-main,Tatsunosuke,0000,0000,0000,,Hmm?
+Dialogue: 0,0:01:00.53,0:01:02.05,pmk-main,Tatsunosuke,0000,0000,0000,,S-Saitou-san!
+Dialogue: 0,0:01:02.05,0:01:03.84,pmk-main,Tatsunosuke,0000,0000,0000,,What are you doing here?!
+Dialogue: 0,0:01:04.28,0:01:05.16,pmk-main,Yamazaki,0000,0000,0000,,Ow.
+Dialogue: 0,0:01:05.61,0:01:07.85,pmk-main,Saitou,0000,0000,0000,,Well, Tetsunosuke requested a stupid,
+Dialogue: 0,0:01:07.85,0:01:10.17,pmk-main,Saitou,0000,0000,0000,,inaccurate fortune telling \Nin exchange for soba.
+Dialogue: 0,0:01:10.56,0:01:14.07,pmk-main,Tatsunosuke,0000,0000,0000,,Hey, if it was Saitou-san, \Nyou should've said so!
+Dialogue: 0,0:01:11.23,0:01:13.52,pmk-main-top,Saitou,0000,0000,0000,,So, what would you like to know?
+Dialogue: 0,0:01:13.12,0:01:14.05,pmk-overlap,Yamazaki,0000,0000,0000,,You're crowding me!
+Dialogue: 0,0:01:14.25,0:01:16.50,pmk-main,Tetsunosuke,0000,0000,0000,,What'll we be doing \Nfive years from now?!
+Dialogue: 0,0:01:19.07,0:01:22.66,pmk-main,Saitou,0000,0000,0000,,Sorry, but it's my policy not to \Ndiscuss the future of individuals.
+Dialogue: 0,0:01:22.66,0:01:25.23,pmk-main,Tetsunosuke,0000,0000,0000,,Why not? What's the point of\N fortune telling, then?
+Dialogue: 0,0:01:25.56,0:01:28.37,pmk-main,Saitou,0000,0000,0000,,If I were to give you a special \Nreading about the near future,
+Dialogue: 0,0:01:28.78,0:01:31.62,pmk-main,Saitou,0000,0000,0000,,then know that a new leader will \Nsoon be joining the squad.
+Dialogue: 0,0:01:31.62,0:01:33.57,pmk-main,Saitou,0000,0000,0000,,A man named Itou.
+Dialogue: 0,0:01:33.57,0:01:34.65,pmk-main,Yamazaki,0000,0000,0000,,Itou?
+Dialogue: 0,0:01:34.65,0:01:36.85,pmk-main,Tetsunosuke,0000,0000,0000,,You know him, Susumu?
+Dialogue: 0,0:01:36.85,0:01:39.26,pmk-main,Yamazaki,0000,0000,0000,,He's somewhat famous.
+Dialogue: 0,0:01:39.65,0:01:42.67,pmk-main,Yamazaki,0000,0000,0000,,He's a playboy well-trained\N in both academics and the sword.
+Dialogue: 0,0:01:42.67,0:01:44.71,pmk-main,Yamazaki,0000,0000,0000,,He reveres the emperor and hates foreigners.
+Dialogue: 0,0:01:44.71,0:01:46.71,pmk-main,Tatsunosuke,0000,0000,0000,,Reveres the emperor and hates foreigners?
+Dialogue: 0,0:01:46.71,0:01:49.10,pmk-main,Tatsunosuke,0000,0000,0000,,Is our leadership going \Nto get more convoluted?
+Dialogue: 0,0:01:49.10,0:01:53.40,pmk-main,Tetsunosuke,0000,0000,0000,,Well, I've got no problem with him\Nas long as I can stick with Hijikata-san.
+Dialogue: 0,0:01:54.23,0:01:55.28,pmk-main,Saitou,0000,0000,0000,,Anyway...
+Dialogue: 0,0:01:55.28,0:01:58.78,pmk-main,Saitou,0000,0000,0000,,The three of you should cherish \Nthis time you have now.
+Dialogue: 0,0:01:58.78,0:02:02.85,pmk-main,Saitou,0000,0000,0000,,Eventually, you'll grow to miss these days.
+Dialogue: 0,0:02:16.80,0:02:19.26,pmk-screen-left,Screen,0000,0000,0000,,{\fad(500,1)}Keiou\NYear 3\N(1867)
+Dialogue: 0,0:02:16.80,0:02:19.26,pmk-screen-right,Screen,0000,0000,0000,,{\fad(500,1)}November\N18th
+Dialogue: 0,0:02:19.26,0:02:21.72,pmk-white-top-left,Screen,0000,0000,0000,,{\fad(1,1000)}Aburano Koji\NIncident
+Dialogue: 0,0:02:24.80,0:02:26.34,pmk-main,Shimpachi,0000,0000,0000,,It wasn't us.
+Dialogue: 0,0:02:26.34,0:02:29.23,pmk-main,Shimpachi,0000,0000,0000,,It was these guys!
+Dialogue: 0,0:02:29.23,0:02:32.78,pmk-main,Shimpachi,0000,0000,0000,,They're planning to crush the Shinsengumi!
+Dialogue: 0,0:02:32.78,0:02:35.03,pmk-main,Kondou,0000,0000,0000,,Wake the soldiers!
+Dialogue: 0,0:02:35.03,0:02:36.27,pmk-main,Kondou,0000,0000,0000,,Prepare for battle!
+Dialogue: 0,0:02:38.52,0:02:39.39,pmk-main,Itou,0000,0000,0000,,Oh, my.
+Dialogue: 0,0:02:39.82,0:02:42.58,pmk-main,Itou,0000,0000,0000,,Your look of surprise is quite lovely, too.
+Dialogue: 0,0:02:43.32,0:02:44.58,pmk-main,Hijikata,0000,0000,0000,,Itou!
+Dialogue: 0,0:02:47.20,0:02:49.03,pmk-main,Mercenary,0000,0000,0000,,Drop dead, you Mibu ronin!
+Dialogue: 0,0:02:52.92,0:02:54.96,pmk-main,Mercenary,0000,0000,0000,,Damn Mibu ronin!
+Dialogue: 0,0:02:59.61,0:03:01.60,pmk-main,Soldier,0000,0000,0000,,I-Ichimura!
+Dialogue: 0,0:03:04.45,0:03:05.80,pmk-main,Soldier,0000,0000,0000,,Yamazaki-sensei!
+Dialogue: 0,0:03:05.80,0:03:07.40,pmk-main,Soldier,0000,0000,0000,,Over here, please!
+Dialogue: 0,0:03:07.40,0:03:09.34,pmk-main,KET,0000,0000,0000,,A redheaded young man...
+Dialogue: 0,0:03:09.34,0:03:11.18,pmk-main,KET,0000,0000,0000,,Ichimura Tetsunosuke, right?
+Dialogue: 0,0:03:12.29,0:03:14.08,pmk-main,KET,0000,0000,0000,,We are the Kaientai.
+Dialogue: 0,0:03:14.08,0:03:16.53,pmk-main,KET,0000,0000,0000,,Please let no one interfere with us.
+Dialogue: 0,0:03:16.89,0:03:21.40,pmk-main,Rikuou,0000,0000,0000,,We have but one objective, \NIchimura Tetsunosuke.
+Dialogue: 0,0:03:21.40,0:03:22.90,pmk-main,Rikuou,0000,0000,0000,,We will kill you.
+Dialogue: 0,0:03:46.93,0:03:47.63,pmk-main,Suzu,0000,0000,0000,,Hey,
+Dialogue: 0,0:03:48.16,0:03:50.41,pmk-main,Suzu,0000,0000,0000,,what are you feeling right now?
+Dialogue: 0,0:03:51.59,0:03:54.89,pmk-main,Suzu,0000,0000,0000,,As you betray every one of your friends,
+Dialogue: 0,0:03:54.89,0:03:58.48,pmk-main,Suzu,0000,0000,0000,,and watch over it all from up high?
+Dialogue: 0,0:04:00.40,0:04:01.46,pmk-main,Tatsunosuke,0000,0000,0000,,Tetsu!
+Dialogue: 0,0:04:01.46,0:04:03.85,pmk-main,Tatsunosuke,0000,0000,0000,,It's your brother! I'm here to save you.
+Dialogue: 0,0:04:03.85,0:04:04.91,pmk-main,Tatsunosuke,0000,0000,0000,,Tetsu!
+Dialogue: 0,0:04:05.59,0:04:07.35,pmk-main,Yamazaki,0000,0000,0000,,Don't die, Tetsunosuke.
+Dialogue: 0,0:04:07.35,0:04:09.40,pmk-main,Tetsunosuke,0000,0000,0000,,No way, no way.
+Dialogue: 0,0:04:09.67,0:04:11.27,pmk-main,Tetsunosuke,0000,0000,0000,,No way!
+Dialogue: 0,0:04:12.11,0:04:16.13,pmk-main,Tetsunosuke,0000,0000,0000,,There's no way old Ryouma would die, right?
+Dialogue: 0,0:04:18.74,0:04:20.93,pmk-main,Suzu,0000,0000,0000,,All of them can suffer.
+Dialogue: 0,0:04:21.38,0:04:26.39,pmk-main,Heisuke,0000,0000,0000,,Why should I have to stick \Nwith you all forever?
+Dialogue: 0,0:04:26.79,0:04:27.81,pmk-main,Sanosuke,0000,0000,0000,,Because we're friends!
+Dialogue: 0,0:04:27.81,0:04:31.73,pmk-main,Shimpachi,0000,0000,0000,,Heisuke, how many days did it \Ntake to reach your answer?
+Dialogue: 0,0:04:33.21,0:04:34.92,pmk-main,Heisuke,0000,0000,0000,,Shinpachi-san...
+Dialogue: 0,0:04:34.92,0:04:37.61,pmk-main,Heisuke,0000,0000,0000,,At least ask me how many years.
+Dialogue: 0,0:05:00.96,0:05:02.88,pmk-main,Saitou,0000,0000,0000,,Is truly that difficult \Nto change whether or not
+Dialogue: 0,0:05:01.13,0:05:06.93,dead,Screen,0000,0000,0000,,{\fad(500,1)}Keiou Year 3 -  November 18th\N Itou Kashitarou, Dead,  Toudou Heisuke, Dead,\NMounai Arinosuke, Dead
+Dialogue: 0,0:05:03.44,0:05:06.93,pmk-main,Saitou,0000,0000,0000,,someone lives or dies?
+Dialogue: 0,0:05:06.93,0:05:10.52,pmk-main,Suzu,0000,0000,0000,,There's no need to feel guilty.
+Dialogue: 0,0:05:10.52,0:05:13.23,pmk-main,Suzu,0000,0000,0000,,After all, the results won't change, right?
+Dialogue: 0,0:05:13.77,0:05:16.89,pmk-main,Suzu,0000,0000,0000,,Tetsunosuke won't die anyway.
+Dialogue: 0,0:05:16.89,0:05:21.26,pmk-main,Suzu,0000,0000,0000,,And you can learn of everyone's suffering,
+Dialogue: 0,0:05:17.48,0:05:19.48,grave,Grave,0000,0000,0000,,Spirit of Sakamoto Ryouma Naonari
+Dialogue: 0,0:05:21.26,0:05:24.42,pmk-main,Suzu,0000,0000,0000,,and suffer even more,
+Dialogue: 0,0:05:24.42,0:05:25.68,pmk-main,Suzu,0000,0000,0000,,Tetsu!
+Dialogue: 0,0:05:27.51,0:05:30.99,pmk-main,Heisuke,0000,0000,0000,,I was the one who placed \Nthe Shinsengumi in danger.
+Dialogue: 0,0:05:31.54,0:05:34.44,pmk-main,Heisuke,0000,0000,0000,,Could you put to an end to this \Nwith your own hands for me?
+Dialogue: 0,0:05:40.25,0:05:43.08,pmk-main,Okita,0000,0000,0000,,Hijikata-san, don't look...
+Dialogue: 0,0:05:43.70,0:05:45.47,pmk-main,Tetsunosuke,0000,0000,0000,,You knew it all: when I would die,
+Dialogue: 0,0:05:45.47,0:05:47.60,pmk-main,Tetsunosuke,0000,0000,0000,,when the group would die,
+Dialogue: 0,0:05:47.60,0:05:50.81,pmk-main,Tetsunosuke,0000,0000,0000,,and that this was going to happen tonight!
+Dialogue: 0,0:05:52.27,0:05:54.77,pmk-main,Saitou,0000,0000,0000,,Whether I do anything or not,
+Dialogue: 0,0:05:54.77,0:05:56.80,pmk-main,Saitou,0000,0000,0000,,the progress of history...
+Dialogue: 0,0:05:57.51,0:05:59.48,pmk-main,Tetsunosuke,0000,0000,0000,,I don't care about that!
+Dialogue: 0,0:05:59.48,0:06:01.85,pmk-main,Tetsunosuke,0000,0000,0000,,This is reality for you and me right now!
+Dialogue: 0,0:06:01.85,0:06:05.02,pmk-main,Tetsunosuke,0000,0000,0000,,If you refuse to act, then \NI won't have any future!
+Dialogue: 0,0:06:06.18,0:06:08.19,pmk-main,Tetsunosuke,0000,0000,0000,,There's only you!
+Dialogue: 0,0:06:10.67,0:06:13.65,pmk-main,Saitou,0000,0000,0000,,I'm going to save Ichimura Tetsunosuke.
+Dialogue: 0,0:06:14.80,0:06:18.11,pmk-main,Saitou,0000,0000,0000,,Only I can do that, \Nbecause I'm here right now!
+Dialogue: 0,0:06:18.11,0:06:20.08,pmk-main,Suzu,0000,0000,0000,,Kill him, Hikagami.
+Dialogue: 0,0:06:27.84,0:06:29.80,pmk-main,Suzu,0000,0000,0000,,Sensei!
+Dialogue: 0,0:06:29.80,0:06:30.90,pmk-main,Tetsunosuke,0000,0000,0000,,Where?
+Dialogue: 0,0:06:30.90,0:06:32.16,pmk-main,Tetsunosuke,0000,0000,0000,,Where are you, Suzu?
+Dialogue: 0,0:06:32.72,0:06:34.23,pmk-main,Tetsunosuke,0000,0000,0000,,You're watching me, aren't you?!
+Dialogue: 0,0:06:41.70,0:06:45.61,pmk-main,Tetsunosuke,0000,0000,0000,,We're trying to hate each other without \Nknowing anything about the other!
+Dialogue: 0,0:06:46.31,0:06:50.14,pmk-main,Tetsunosuke,0000,0000,0000,,I don't want that, Suzu!
+Dialogue: 0,0:06:50.40,0:06:57.24,pmk-title,Screen,0000,0000,0000,,{\fad(2000,1)}Kurogane
+Dialogue: 0,0:06:58.57,0:07:01.37,pmk-main,Tetsunosuke,0000,0000,0000,,Listen, don't quit the Shinsengumi.
+Dialogue: 0,0:07:02.22,0:07:04.27,pmk-main,Tetsunosuke,0000,0000,0000,,Even if that organization \Nbecomes hell in the future,
+Dialogue: 0,0:07:04.27,0:07:07.25,pmk-main,Tetsunosuke,0000,0000,0000,,so long as you and your knowledge \Nof the future are there with me,
+Dialogue: 0,0:07:07.82,0:07:10.84,pmk-main,Tetsunosuke,0000,0000,0000,,then I plan to stay there, too.
+Dialogue: 0,0:07:11.49,0:07:12.25,pmk-main,Tetsunosuke,0000,0000,0000,,Thank you.
+Dialogue: 0,0:07:12.86,0:07:14.04,pmk-main,Tetsunosuke,0000,0000,0000,,For saving me.
+Dialogue: 0,0:07:16.56,0:07:17.65,pmk-main,Saitou,0000,0000,0000,,That's...
+Dialogue: 0,0:07:18.34,0:07:21.10,pmk-main,Saitou,0000,0000,0000,,That's my line.
+Dialogue: 0,0:07:33.28,0:07:37.74,pmk-screen-left,Screen,0000,0000,0000,,{\fad(1000,500)}Keiou\NYear 3
+Dialogue: 0,0:07:33.28,0:07:37.74,pmk-screen-right,Screen,0000,0000,0000,,{\fad(1000,500)}December
+Dialogue: 0,0:07:37.78,0:07:41.00,pmk-white-top-left2,Screen,0000,0000,0000,,{\fad(500,500)}Kyoto
+Dialogue: 0,0:07:43.67,0:07:46.59,pmk-white-top-left,Screen,0000,0000,0000,,{\fad(500,500)}Shinsengumi's Fudou-dou\NVillage Headquarters
+Dialogue: 0,0:08:02.83,0:08:03.94,pmk-main,Tetsunosuke,0000,0000,0000,,Okay!
+Dialogue: 0,0:08:02.98,0:08:05.10,name,Screen,0000,0000,0000,,{\fad(500,1)}Ichimura Tetsunosuke
+Dialogue: 0,0:08:14.61,0:08:16.04,pmk-main,Yamazaki,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:08:18.84,0:08:20.99,pmk-main,Yamazaki,0000,0000,0000,,Good morning, Okita-san.
+Dialogue: 0,0:08:21.54,0:08:23.96,name,Screen,0000,0000,0000,,{\fad(500,1)}Yamazaki Susumu
+Dialogue: 0,0:08:21.68,0:08:23.53,pmk-main,Yamazaki,0000,0000,0000,,I've brought the coals.
+Dialogue: 0,0:08:27.53,0:08:30.92,pmk-main,Okita,0000,0000,0000,,Yeah, thank you very much, Yamazaki-san.
+Dialogue: 0,0:08:28.09,0:08:30.92,name,Screen,0000,0000,0000,,{\fad(500,1)}Okita Souji
+Dialogue: 0,0:08:40.55,0:08:42.35,pmk-main,Okita,0000,0000,0000,,It's cold again this morning.
+Dialogue: 0,0:08:42.86,0:08:43.89,pmk-main,Yamazaki,0000,0000,0000,,Yes.
+Dialogue: 0,0:08:51.42,0:08:53.77,pmk-main,Yamazaki,0000,0000,0000,,Did you sneak in on your own again?!
+Dialogue: 0,0:08:53.77,0:08:54.73,pmk-main,Yamazaki,0000,0000,0000,,Damn pig!
+Dialogue: 0,0:08:54.73,0:08:55.66,pmk-main,Okita,0000,0000,0000,,Pig?!
+Dialogue: 0,0:08:56.50,0:08:58.87,pmk-main,Yamazaki,0000,0000,0000,,My apologies, I didn't mean...
+Dialogue: 0,0:08:59.40,0:09:00.99,pmk-main,Yamazaki,0000,0000,0000,,Still,
+Dialogue: 0,0:09:00.99,0:09:03.53,pmk-main,Yamazaki,0000,0000,0000,,when he's slipping through our \Ntraps day after day like this,
+Dialogue: 0,0:09:03.53,0:09:07.88,pmk-main,Yamazaki,0000,0000,0000,,it makes me hate the inferiority of \Nmy ninjutsu, though I'm retired.
+Dialogue: 0,0:09:08.40,0:09:10.18,pmk-main,Okita,0000,0000,0000,,Oh, I'm sorry.
+Dialogue: 0,0:09:10.18,0:09:12.49,pmk-main,Okita,0000,0000,0000,,I disarmed those.
+Dialogue: 0,0:09:13.04,0:09:14.05,pmk-main,Yamazaki,0000,0000,0000,,Okita-san.
+Dialogue: 0,0:09:16.03,0:09:18.71,pmk-main,Okita,0000,0000,0000,,It's warm when I hold him while I sleep.
+Dialogue: 0,0:09:24.45,0:09:26.73,pmk-main,Okita,0000,0000,0000,,It's already the end of the year, huh?
+Dialogue: 0,0:09:26.73,0:09:27.74,pmk-main,Yamazaki,0000,0000,0000,,Yes.
+Dialogue: 0,0:09:27.74,0:09:30.19,pmk-main,Yamazaki,0000,0000,0000,,A lot has happened this year.
+Dialogue: 0,0:09:30.57,0:09:32.57,pmk-main,Yamazaki,0000,0000,0000,,That must be why it feels so short.
+Dialogue: 0,0:09:45.13,0:09:49.62,pmk-main,Okita,0000,0000,0000,,It's been well over ten days \Nsince then, hasn't it?
+Dialogue: 0,0:09:50.15,0:09:50.91,pmk-main,Yamazaki,0000,0000,0000,,Yes.
+Dialogue: 0,0:09:52.26,0:09:53.74,pmk-main,Okita,0000,0000,0000,,Time goes so fast.
+Dialogue: 0,0:10:05.56,0:10:10.10,grave2,Grave,0000,0000,0000,,Toudou Heisuke's Grave
+Dialogue: 0,0:10:14.98,0:10:16.54,pmk-main,Merchant,0000,0000,0000,,Welcome!
+Dialogue: 0,0:10:16.54,0:10:18.29,pmk-main,Soldier,0000,0000,0000,,All right, I'll have some of that tofu.
+Dialogue: 0,0:10:18.29,0:10:18.99,pmk-main,Merchant,0000,0000,0000,,Sure!
+Dialogue: 0,0:10:18.99,0:10:21.29,pmk-main,Soldier,0000,0000,0000,,Also, some of that.
+Dialogue: 0,0:10:23.43,0:10:26.24,pmk-main,Tetsunosuke,0000,0000,0000,,Shinpachi-san! Sano!
+Dialogue: 0,0:10:26.49,0:10:28.23,pmk-main,Tetsunosuke,0000,0000,0000,,Morning!
+Dialogue: 0,0:10:28.67,0:10:31.64,pmk-main,Shimpachi,0000,0000,0000,,Oh, Tetsu-chan! Morning!
+Dialogue: 0,0:10:29.04,0:10:31.21,name2,Screen,0000,0000,0000,,{\fad(500,500)}Nagakura Shinpachi
+Dialogue: 0,0:10:31.64,0:10:33.81,pmk-main,Sanosuke,0000,0000,0000,,Morning practice while it's cold out?
+Dialogue: 0,0:10:32.08,0:10:34.63,name2,Screen,0000,0000,0000,,{\fad(500,500)}Harada Sanosuke
+Dialogue: 0,0:10:33.81,0:10:34.63,pmk-main,Sanosuke,0000,0000,0000,,You're sure working hard.
+Dialogue: 0,0:10:34.99,0:10:36.72,pmk-main,Tetsunosuke,0000,0000,0000,,You're early today!
+Dialogue: 0,0:10:36.72,0:10:37.77,pmk-main,Tetsunosuke,0000,0000,0000,,Is something up?
+Dialogue: 0,0:10:40.48,0:10:43.42,pmk-main,Shimpachi,0000,0000,0000,,Just a little business.
+Dialogue: 0,0:10:43.42,0:10:45.00,pmk-main,Shimpachi,0000,0000,0000,,By the way, how about it?
+Dialogue: 0,0:10:45.00,0:10:48.50,pmk-main,Shimpachi,0000,0000,0000,,Want some training after \Nall this time, Tetsu-chan?
+Dialogue: 0,0:10:49.13,0:10:54.59,pmk-main,Tetsunosuke,0000,0000,0000,,Oh, uh, as much as I'd \Nlove for you to do that,
+Dialogue: 0,0:10:54.59,0:10:57.40,pmk-main,Tetsunosuke,0000,0000,0000,,I'm in the middle of helping \Nwith the wood chopping.
+Dialogue: 0,0:10:57.40,0:10:58.60,pmk-main,Shimpachi,0000,0000,0000,,Huh?
+Dialogue: 0,0:10:58.60,0:11:00.52,pmk-main,Shimpachi,0000,0000,0000,,Why are you doing something like that?
+Dialogue: 0,0:11:01.22,0:11:04.78,pmk-main,Tetsunosuke,0000,0000,0000,,I'm having them set aside \Nfood for Tatsu-nii, so...
+Dialogue: 0,0:11:04.78,0:11:06.73,pmk-main,Sanosuke,0000,0000,0000,,Oh, I heard about that.
+Dialogue: 0,0:11:06.73,0:11:09.30,pmk-main,Sanosuke,0000,0000,0000,,He's shut himself in ever \Nsince the incident?
+Dialogue: 0,0:11:09.30,0:11:14.13,pmk-main,Sanosuke,0000,0000,0000,,I can't blame him when his precious \Nyounger brother nearly got killed.
+Dialogue: 0,0:11:14.98,0:11:15.82,pmk-main,Tetsunosuke,0000,0000,0000,,Yeah.
+Dialogue: 0,0:11:16.73,0:11:19.08,pmk-main,Tetsunosuke,0000,0000,0000,,Lately, he's been doing a lot better,
+Dialogue: 0,0:11:19.08,0:11:21.21,pmk-main,Tetsunosuke,0000,0000,0000,,and he's able to work again.
+Dialogue: 0,0:11:21.95,0:11:23.67,pmk-main,Tetsunosuke,0000,0000,0000,,Though he's still a night owl.
+Dialogue: 0,0:11:25.44,0:11:26.37,pmk-main,Tetsunosuke,0000,0000,0000,,Even so...
+Dialogue: 0,0:11:30.74,0:11:32.08,pmk-main,Shimpachi,0000,0000,0000,,Don't worry!
+Dialogue: 0,0:11:32.08,0:11:35.11,pmk-main,Sanosuke,0000,0000,0000,,So long as you're healthy and smiling, \Nthere won't be any problem!
+Dialogue: 0,0:11:36.79,0:11:37.85,pmk-main,Tetsunosuke,0000,0000,0000,,Yeah!
+Dialogue: 0,0:11:37.85,0:11:39.28,pmk-main,Soldier,0000,0000,0000,,Ichimura!
+Dialogue: 0,0:11:39.28,0:11:40.73,pmk-main,Soldier,0000,0000,0000,,Where's our firewood?!
+Dialogue: 0,0:11:41.73,0:11:43.69,pmk-main,Shimpachi,0000,0000,0000,,See you later, then!
+Dialogue: 0,0:11:43.69,0:11:44.99,pmk-main,Sanosuke,0000,0000,0000,,Work hard!
+Dialogue: 0,0:11:45.29,0:11:46.43,pmk-main,Tetsunosuke,0000,0000,0000,,Yeah!
+Dialogue: 0,0:11:48.78,0:11:50.67,pmk-main,Tetsunosuke,0000,0000,0000,,The smell of incense?
+Dialogue: 0,0:11:51.72,0:11:52.63,pmk-main,Tetsunosuke,0000,0000,0000,,Right.
+Dialogue: 0,0:12:00.28,0:12:01.50,pmk-main,Tetsunosuke,0000,0000,0000,,Miura-san.
+Dialogue: 0,0:12:15.27,0:12:19.16,pmk-main,Miura,0000,0000,0000,,Are you planning to stab the \Nsquad leaders in the back?!
+Dialogue: 0,0:12:28.20,0:12:29.02,pmk-main,Shimpachi,0000,0000,0000,,Heisuke.
+Dialogue: 0,0:12:29.14,0:12:30.00,pmk-main,Sanosuke,0000,0000,0000,,Heisuke.
+Dialogue: 0,0:12:30.00,0:12:31.53,pmk-main,Shimpachi,0000,0000,0000,,It's all right, Heisuke.
+Dialogue: 0,0:12:31.53,0:12:33.51,pmk-main,Sanosuke,0000,0000,0000,,We'll stop the bleeding now, okay?
+Dialogue: 0,0:12:37.00,0:12:41.18,pmk-main,Miura,0000,0000,0000,,Captain, have I made a mistake?
+Dialogue: 0,0:12:42.12,0:12:43.17,pmk-main,Sanosuke,0000,0000,0000,,No.
+Dialogue: 0,0:12:43.78,0:12:46.38,pmk-main,Sanosuke,0000,0000,0000,,You tried to save our lives.
+Dialogue: 0,0:12:46.79,0:12:48.56,pmk-main,Sanosuke,0000,0000,0000,,You've done nothing wrong.
+Dialogue: 0,0:12:48.56,0:12:49.55,pmk-main,Miura,0000,0000,0000,,But...
+Dialogue: 0,0:12:50.82,0:12:51.86,pmk-main,Shimpachi,0000,0000,0000,,Miura.
+Dialogue: 0,0:12:52.24,0:12:54.14,pmk-main,Shimpachi,0000,0000,0000,,If you're able to return \Nto headquarters safely,
+Dialogue: 0,0:12:54.14,0:12:55.73,pmk-main,Shimpachi,0000,0000,0000,,then send Yamazaki to us.
+Dialogue: 0,0:12:56.69,0:12:59.83,pmk-main,Shimpachi,0000,0000,0000,,We'll be here until morning.
+Dialogue: 0,0:13:07.90,0:13:11.92,pmk-main,Saitou,0000,0000,0000,,You shouldn't focus too much \Non the wounds of others.
+Dialogue: 0,0:13:11.92,0:13:12.61,pmk-main,Tetsunosuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:12.61,0:13:17.05,pmk-main,Saitou,0000,0000,0000,,You often tend to ignore your own wounds,
+Dialogue: 0,0:13:14.66,0:13:18.08,name,,0000,0000,0000,,{\fad(500,500)}Saitou Hajime
+Dialogue: 0,0:13:17.53,0:13:19.22,pmk-main,Saitou,0000,0000,0000,,Ichimura Tetsunosuke.
+Dialogue: 0,0:13:29.47,0:13:30.44,pmk-main,Tetsunosuke,0000,0000,0000,,So good!
+Dialogue: 0,0:13:32.98,0:13:36.59,pmk-main,Saitou,0000,0000,0000,,So, have you managed to sort \Nthrough your feelings since then?
+Dialogue: 0,0:13:37.87,0:13:39.18,pmk-main,Tetsunosuke,0000,0000,0000,,Basically.
+Dialogue: 0,0:13:39.54,0:13:42.94,pmk-main,Tetsunosuke,0000,0000,0000,,There are many more people \Nsuffering a lot more than I am.
+Dialogue: 0,0:13:43.56,0:13:47.32,pmk-main,Tetsunosuke,0000,0000,0000,,Yet I see those people completing \Ntheir jobs as usual.
+Dialogue: 0,0:13:47.79,0:13:49.76,pmk-main,Tetsunosuke,0000,0000,0000,,And I think that's amazing.
+Dialogue: 0,0:13:51.09,0:13:54.75,pmk-main,Tetsunosuke,0000,0000,0000,,But I feel like I understand now...
+Dialogue: 0,0:13:55.19,0:13:57.29,pmk-main,Tetsunosuke,0000,0000,0000,,what it means to make an effort to smile.
+Dialogue: 0,0:13:58.36,0:14:00.55,pmk-main,Tetsunosuke,0000,0000,0000,,I'm not really pushing myself too much,
+Dialogue: 0,0:14:00.55,0:14:02.25,pmk-main,Tetsunosuke,0000,0000,0000,,but I'm intentionally being cheerful.
+Dialogue: 0,0:14:02.91,0:14:07.09,pmk-main,Tetsunosuke,0000,0000,0000,,When I think about that, I realize I've \Nseen that face several times before.
+Dialogue: 0,0:14:08.28,0:14:12.59,pmk-main,Saitou,0000,0000,0000,,That's probably because you've \Ngrown to make the same face.
+Dialogue: 0,0:14:14.02,0:14:16.65,pmk-main,Saitou,0000,0000,0000,,You don't need to make an \Neffort to act cheerful.
+Dialogue: 0,0:14:16.65,0:14:20.68,pmk-main,Saitou,0000,0000,0000,,The death of those who passed \Ncouldn't have been easy on you.
+Dialogue: 0,0:14:22.15,0:14:23.98,pmk-main,Tetsunosuke,0000,0000,0000,,That reminds me, Saitou-san!
+Dialogue: 0,0:14:23.98,0:14:25.52,pmk-main,Tetsunosuke,0000,0000,0000,,I heard you changed your name?
+Dialogue: 0,0:14:27.14,0:14:29.49,pmk-main,Saitou,0000,0000,0000,,Yeah, it's now Yamaguchi Jirou.
+Dialogue: 0,0:14:29.49,0:14:32.75,pmk-main,Tetsunosuke,0000,0000,0000,,Does that have anything \Nto do with that calendar?
+Dialogue: 0,0:14:32.49,0:14:37.58,dead2,Screen,0000,0000,0000,,{\fad(500,1)}Keiou Year 3,  December 7th -  Miyakawa Shingo, Dead\N Keiou Year 4,  January 3rd -  Miyakawa Kazuma,  Dead\N Keiou Year 4,  January 4th -  Wada Juurou, Dead
+Dialogue: 0,0:14:32.75,0:14:34.34,pmk-main,Tetsunosuke,0000,0000,0000,,You can still see them now, right?
+Dialogue: 0,0:14:34.34,0:14:37.58,pmk-main,Tetsunosuke,0000,0000,0000,,The names and dates of when \Nthose close to you will die.
+Dialogue: 0,0:14:37.58,0:14:39.08,dead2,Screen,0000,0000,0000,,{\fad(1,500)}Keiou Year 4,  January 4th\N Wada Juurou, Dead,  Inoue Genzaburou, Dead,  Imai Yuujirou
+Dialogue: 0,0:14:40.46,0:14:42.37,pmk-main,Saitou,0000,0000,0000,,No, it's not related to that.
+Dialogue: 0,0:14:42.85,0:14:45.70,pmk-main,Saitou,0000,0000,0000,,Even if I saw my own name on that calendar,
+Dialogue: 0,0:14:46.08,0:14:48.55,pmk-main,Saitou,0000,0000,0000,,changing my name wouldn't change the future.
+Dialogue: 0,0:14:49.12,0:14:50.38,pmk-main,Tetsunosuke,0000,0000,0000,,I see.
+Dialogue: 0,0:14:50.38,0:14:57.34,pmk-main,Saitou,0000,0000,0000,,It's actually a reflection of my desire \Nto start living as new person.
+Dialogue: 0,0:14:57.35,0:15:04.73,scroll,Paper,0000,0000,0000,,Commander -  Kondou Isami\NVice Commander -  Hijikata Toshizou\N Vice Commander Adjutants -  Okita Souji,\NNagakura Shinpachi, \NYamaguchi Jirou,  Harada Sanosuke
+Dialogue: 0,0:14:57.89,0:15:00.86,pmk-main,Saitou,0000,0000,0000,,Even though I left the Shinsengumi to \Nlook into Itou and the Goryou Eiji,
+Dialogue: 0,0:15:00.86,0:15:05.14,pmk-main,Saitou,0000,0000,0000,,I knew they couldn't \Nsimply let me back in,
+Dialogue: 0,0:15:04.73,0:15:08.57,scroll,PaperZoom,0000,0000,0000,,{\fs25}Yamaguchi Jirou
+Dialogue: 0,0:15:05.59,0:15:08.56,pmk-main,Saitou,0000,0000,0000,,so I changed my name for \Ntheir records as well.
+Dialogue: 0,0:15:08.94,0:15:12.05,pmk-main,Saitou,0000,0000,0000,,Besides, there are still a few \Nsurvivors of the Goryou Eiji.
+Dialogue: 0,0:15:12.43,0:15:14.31,pmk-main,Saitou,0000,0000,0000,,If I didn't hide my name,
+Dialogue: 0,0:15:14.76,0:15:17.68,pmk-main,Saitou,0000,0000,0000,,my life would be in danger \Nsince I betrayed them all.
+Dialogue: 0,0:15:17.68,0:15:19.20,pmk-main,Tetsunosuke,0000,0000,0000,,Revenge, huh?
+Dialogue: 0,0:15:23.95,0:15:25.70,pmk-main,Tetsunosuke,0000,0000,0000,,Old Ryouma...
+Dialogue: 0,0:15:26.69,0:15:28.71,pmk-main,Tetsunosuke,0000,0000,0000,,was killed by Suzu.
+Dialogue: 0,0:15:31.92,0:15:32.85,pmk-main,Tetsunosuke,0000,0000,0000,,I...
+Dialogue: 0,0:15:33.50,0:15:35.58,pmk-main,Tetsunosuke,0000,0000,0000,,I still don't understand it well.
+Dialogue: 0,0:15:37.48,0:15:38.36,pmk-main,Tetsunosuke,0000,0000,0000,,I...
+Dialogue: 0,0:15:39.14,0:15:42.10,pmk-main,Tetsunosuke,0000,0000,0000,,Should I hate Suzu?
+Dialogue: 0,0:15:44.10,0:15:45.35,pmk-main,Tetsunosuke,0000,0000,0000,,Hate?
+Dialogue: 0,0:15:45.35,0:15:48.69,pmk-main,Tetsunosuke,0000,0000,0000,,No, hatred's probably \Nall that's left, but...
+Dialogue: 0,0:15:50.36,0:15:51.94,pmk-main,Saitou,0000,0000,0000,,You need to be careful yourself.
+Dialogue: 0,0:15:52.53,0:15:54.62,pmk-main,Saitou,0000,0000,0000,,There's the Goryou Eiji to worry about, too,
+Dialogue: 0,0:15:54.62,0:15:58.36,pmk-main,Saitou,0000,0000,0000,,but the man who was wounded that night,
+Dialogue: 0,0:15:58.36,0:16:01.22,pmk-main,Saitou,0000,0000,0000,,Yamatoya Suzu, will likely \Nappear before you again.
+Dialogue: 0,0:16:03.64,0:16:05.37,pmk-main,Tatsunosuke,0000,0000,0000,,I beg of you, please!
+Dialogue: 0,0:16:05.92,0:16:07.84,name2,Screen,0000,0000,0000,,{\fad(500,1)\an6}Shinsengumi\NCommander\N Kondou Isami
+Dialogue: 0,0:16:05.97,0:16:07.84,pmk-main,Tatsunosuke,0000,0000,0000,,Please, please...
+Dialogue: 0,0:16:07.84,0:16:09.77,pmk-main,Tatsunosuke,0000,0000,0000,,Please accept this request!
+Dialogue: 0,0:16:08.30,0:16:10.26,name2,Screen,0000,0000,0000,,{\fad(500,1)\an4}Shinsengumi\NVice Commander\N Hijikata Toshizou
+Dialogue: 0,0:16:10.25,0:16:15.84,pmk-main,Tatsunosuke,0000,0000,0000,,Please allow me to design \Nand produce this pistol!
+Dialogue: 0,0:16:14.05,0:16:15.84,name2,Screen,0000,0000,0000,,{\fad(500,1)\an6}Ichimura\NTatsunosuke
+Dialogue: 0,0:16:17.73,0:16:20.67,pmk-main,Kondou,0000,0000,0000,,I heard you possessed your own gun,
+Dialogue: 0,0:16:20.67,0:16:23.90,pmk-main,Kondou,0000,0000,0000,,but I never thought it was one \Nyou had designed your own.
+Dialogue: 0,0:16:23.90,0:16:25.99,pmk-main,Tatsunosuke,0000,0000,0000,,I started working on the design as a hobby.
+Dialogue: 0,0:16:25.99,0:16:30.74,pmk-main,Tatsunosuke,0000,0000,0000,,However, I believe this weapon will \Nbe useful to the Shinsengumi.
+Dialogue: 0,0:16:32.62,0:16:34.48,pmk-main,Hijikata,0000,0000,0000,,What do you think, Kondou-san?
+Dialogue: 0,0:16:34.94,0:16:35.78,pmk-main,Kondou,0000,0000,0000,,Hmm?
+Dialogue: 0,0:16:36.20,0:16:37.21,pmk-main,Kondou,0000,0000,0000,,Hmm...
+Dialogue: 0,0:16:37.21,0:16:39.98,pmk-main,Hijikata,0000,0000,0000,,Even if it's just for show,
+Dialogue: 0,0:16:39.98,0:16:42.54,pmk-main,Hijikata,0000,0000,0000,,carrying a few of these will make us \Nlook like a proper modern army.
+Dialogue: 0,0:16:42.54,0:16:45.33,pmk-main,Hijikata,0000,0000,0000,,I think it'll help stop \Npeople making fun of us
+Dialogue: 0,0:16:45.33,0:16:48.34,pmk-main,Hijikata,0000,0000,0000,,for being a squad without a firearm unit.
+Dialogue: 0,0:16:49.18,0:16:50.75,pmk-main,Kondou,0000,0000,0000,,A firearm unit...
+Dialogue: 0,0:16:54.72,0:16:55.74,pmk-main,Kondou,0000,0000,0000,,No.
+Dialogue: 0,0:16:55.74,0:16:59.54,pmk-main,Kondou,0000,0000,0000,,True warriors must settle the \Nscore with their swords!
+Dialogue: 0,0:17:01.08,0:17:03.16,pmk-main,Kondou,0000,0000,0000,,It doesn't matter if our enemies \Nlike Satsuma, Choushuu,
+Dialogue: 0,0:17:03.16,0:17:06.36,pmk-main,Kondou,0000,0000,0000,,or even the emperor\Nuse squads with guns!
+Dialogue: 0,0:17:06.75,0:17:09.85,pmk-main,Kondou,0000,0000,0000,,As a group of swordsmen, \Nthe Shinsengumi at least
+Dialogue: 0,0:17:09.85,0:17:14.03,pmk-main,Kondou,0000,0000,0000,,must continue to maintain our \Nstrong refusal to use firearms!
+Dialogue: 0,0:17:14.67,0:17:16.15,pmk-main,Tatsunosuke,0000,0000,0000,,N-No way...
+Dialogue: 0,0:17:16.98,0:17:18.42,pmk-main,Hijikata,0000,0000,0000,,There you have it.
+Dialogue: 0,0:17:18.42,0:17:20.84,pmk-main,Hijikata,0000,0000,0000,,As a special exception, we will allow you
+Dialogue: 0,0:17:20.84,0:17:23.37,pmk-main,Hijikata,0000,0000,0000,,to keep that gun for your \Npersonal protection.
+Dialogue: 0,0:17:23.37,0:17:24.26,pmk-main,Tatsunosuke,0000,0000,0000,,But...
+Dialogue: 0,0:17:24.26,0:17:26.83,pmk-main,Hijikata,0000,0000,0000,,You said you designed it as a hobby,
+Dialogue: 0,0:17:26.83,0:17:29.27,pmk-main,Hijikata,0000,0000,0000,,but the moment gunpowder and \Nbullets become involved,
+Dialogue: 0,0:17:29.27,0:17:31.62,pmk-main,Hijikata,0000,0000,0000,,we are obligated to report it.
+Dialogue: 0,0:17:33.89,0:17:35.56,pmk-main,Hijikata,0000,0000,0000,,Use it with care.
+Dialogue: 0,0:17:38.66,0:17:41.46,pmk-main,Tatsunosuke,0000,0000,0000,,Th-That's...
+Dialogue: 0,0:17:41.87,0:17:44.40,pmk-main,Tatsunosuke,0000,0000,0000,,That's not enough.
+Dialogue: 0,0:17:44.40,0:17:45.43,pmk-main,Hijikata,0000,0000,0000,,Huh?
+Dialogue: 0,0:17:45.98,0:17:47.43,pmk-main,Yamazaki,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:17:47.84,0:17:51.77,pmk-main,Yamazaki,0000,0000,0000,,With all due respect, please forgive \Nmy rudeness for interjecting.
+Dialogue: 0,0:17:52.32,0:17:54.77,pmk-main,Yamazaki,0000,0000,0000,,Please grant Ichimura your permission.
+Dialogue: 0,0:17:54.77,0:17:57.24,pmk-main,Yamazaki,0000,0000,0000,,I, too, beg of you to do this.
+Dialogue: 0,0:17:58.63,0:18:02.70,pmk-main,Yamazaki,0000,0000,0000,,Oddly enough, I, too, wish to \Npossess a gun as your medic.
+Dialogue: 0,0:18:03.19,0:18:03.94,pmk-main,Yamazaki,0000,0000,0000,,In addition...
+Dialogue: 0,0:18:13.47,0:18:14.51,pmk-main,Kondou,0000,0000,0000,,Yamazaki-kun?
+Dialogue: 0,0:18:15.67,0:18:17.51,pmk-main,Yamazaki,0000,0000,0000,,No, on the battlefield,
+Dialogue: 0,0:18:18.63,0:18:23.56,pmk-main,Yamazaki,0000,0000,0000,,I must reach my patients \Nas quickly as possible.
+Dialogue: 0,0:18:24.17,0:18:28.13,pmk-main,Yamazaki,0000,0000,0000,,A gun, which would allow me to attack \Nwhile maintaining my distance,
+Dialogue: 0,0:18:28.13,0:18:30.47,pmk-main,Yamazaki,0000,0000,0000,,is well suited for my mission.
+Dialogue: 0,0:18:30.47,0:18:33.95,pmk-main,Yamazaki,0000,0000,0000,,Furthermore, I am not a samurai myself.
+Dialogue: 0,0:18:34.35,0:18:35.93,pmk-main,Yamazaki,0000,0000,0000,,Please give this more consideration!
+Dialogue: 0,0:18:36.32,0:18:37.28,pmk-main,Kondou,0000,0000,0000,,Hmm...
+Dialogue: 0,0:18:38.36,0:18:39.72,pmk-main,Kondou,0000,0000,0000,,I see.
+Dialogue: 0,0:18:39.72,0:18:42.44,pmk-main,Kondou,0000,0000,0000,,If that's the case, then\NI have no reason to refuse.
+Dialogue: 0,0:18:42.77,0:18:44.77,pmk-main,Kondou,0000,0000,0000,,Good for you, Ichimura.
+Dialogue: 0,0:18:46.41,0:18:49.39,pmk-main,Tatsunosuke,0000,0000,0000,,Susumu, thank you!
+Dialogue: 0,0:18:49.72,0:18:51.24,pmk-main,Yamazaki,0000,0000,0000,,Don't cry. It's annoying.
+Dialogue: 0,0:18:51.24,0:18:54.35,pmk-main-top,Tatsunosuke,0000,0000,0000,,Thank you! Thank you!
+Dialogue: 0,0:18:51.56,0:18:53.62,pmk-main,Yamazaki,0000,0000,0000,,It's true that I wanted my own gun anyway.
+Dialogue: 0,0:18:54.20,0:18:56.57,pmk-main,Yamazaki,0000,0000,0000,,Now that you don't have to go \Naround producing them in secret,
+Dialogue: 0,0:18:56.57,0:18:58.96,pmk-main,Yamazaki,0000,0000,0000,,start showing your face around us tomorrow.
+Dialogue: 0,0:18:59.31,0:19:01.60,pmk-main,Tatsunosuke,0000,0000,0000,,Yeah, yeah!
+Dialogue: 0,0:19:01.97,0:19:03.93,lantern,Lantern,0000,0000,0000,,Shimabara
+Dialogue: 0,0:19:07.33,0:19:10.09,pmk-main,Tetsunosuke,0000,0000,0000,,Hey, Saya!
+Dialogue: 0,0:19:10.50,0:19:11.77,pmk-main,Tetsunosuke,0000,0000,0000,,Sorry, sorry.
+Dialogue: 0,0:19:11.77,0:19:13.09,pmk-main,Tetsunosuke,0000,0000,0000,,I didn't mean to worry you!
+Dialogue: 0,0:19:17.70,0:19:20.49,pmk-main,Tetsunosuke,0000,0000,0000,,Ah, I knew you'd be mad.
+Dialogue: 0,0:19:20.49,0:19:22.03,pmk-main,Tetsunosuke,0000,0000,0000,,I couldn't help it.
+Dialogue: 0,0:19:22.44,0:19:25.29,pmk-main,Tetsunosuke,0000,0000,0000,,I didn't have any spare \Ntime to write a letter.
+Dialogue: 0,0:19:25.29,0:19:29.33,pmk-main,Tetsunosuke,0000,0000,0000,,Hey, Saya, don't be so upset.
+Dialogue: 0,0:19:34.60,0:19:36.25,pmk-main,Tetsunosuke,0000,0000,0000,,I'm sorry!
+Dialogue: 0,0:19:36.63,0:19:39.21,pmk-main,Tetsunosuke,0000,0000,0000,,I'll go shopping with you sometime, \Nso please forgive me!
+Dialogue: 0,0:19:44.24,0:19:45.31,pmk-main,Tetsunosuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:19:45.31,0:19:46.80,pmk-main,Tetsunosuke,0000,0000,0000,,D-Don't cry!
+Dialogue: 0,0:19:46.80,0:19:49.28,pmk-main,Tetsunosuke,0000,0000,0000,,What is it?
+Dialogue: 0,0:19:53.35,0:19:55.33,pmk-main,Tetsunosuke,0000,0000,0000,,I'm really sorry.
+Dialogue: 0,0:19:55.33,0:19:57.99,pmk-main,Tetsunosuke,0000,0000,0000,,I really made you worry, didn't I?
+Dialogue: 0,0:19:57.99,0:20:00.82,pmk-main,Townie,0000,0000,0000,,Yes, yes! So passionate, you two!
+Dialogue: 0,0:20:01.14,0:20:03.61,pmk-main,Townie,0000,0000,0000,,That's quite bold of you to do in public.
+Dialogue: 0,0:20:04.14,0:20:06.06,pmk-main,Tetsunosuke,0000,0000,0000,,Huh? Uh...
+Dialogue: 0,0:20:07.78,0:20:09.32,pmk-main,Tetsunosuke,0000,0000,0000,,Well, shall we go?
+Dialogue: 0,0:20:18.25,0:20:19.22,pmk-main,Guest,0000,0000,0000,,Oh?
+Dialogue: 0,0:20:19.54,0:20:22.32,pmk-main,Guest,0000,0000,0000,,If it isn't the virgin couple \Npeople are talking about.
+Dialogue: 0,0:20:23.18,0:20:24.25,pmk-main,Guest,0000,0000,0000,,Oh?
+Dialogue: 0,0:20:24.25,0:20:25.43,pmk-main,Guest,0000,0000,0000,,Listen to this!
+Dialogue: 0,0:20:25.77,0:20:28.86,pmk-main,Guest,0000,0000,0000,,Those two still insist \Nthey're just friends!
+Dialogue: 0,0:20:28.86,0:20:29.77,pmk-main,Guest,0000,0000,0000,,Huh?
+Dialogue: 0,0:20:29.77,0:20:31.64,pmk-main,Guest,0000,0000,0000,,They've been together an \Nawfully long time, right?
+Dialogue: 0,0:20:31.64,0:20:32.76,pmk-main,Guest,0000,0000,0000,,I totally thought they were...
+Dialogue: 0,0:20:32.76,0:20:33.68,pmk-main,Ohana,0000,0000,0000,,I know, right?
+Dialogue: 0,0:20:33.68,0:20:34.56,pmk-main,Both,0000,0000,0000,,Hmm?
+Dialogue: 0,0:20:34.56,0:20:37.54,pmk-main,Ohana,0000,0000,0000,,You two both think so too, don't you?
+Dialogue: 0,0:20:37.54,0:20:41.33,pmk-main,Ohana,0000,0000,0000,,Good grief, just watching those \Ntwo together makes me jealous.
+Dialogue: 0,0:20:40.16,0:20:41.63,pmk-main-top,Guest,0000,0000,0000,,Hey, Ohana-chan?
+Dialogue: 0,0:20:41.63,0:20:42.69,pmk-main,Guest,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:20:42.69,0:20:46.65,pmk-main,Ohana,0000,0000,0000,,Oh, it's nothing.
+Dialogue: 0,0:20:54.48,0:20:57.84,pmk-main,Tetsunosuke,0000,0000,0000,,You sure are great with the shamisen.
+Dialogue: 0,0:20:59.24,0:21:00.82,pmk-main,Tetsunosuke,0000,0000,0000,,I heard from Ohana.
+Dialogue: 0,0:21:01.63,0:21:04.80,pmk-main,Tetsunosuke,0000,0000,0000,,You'll be visiting the mansion \Nas a performer, right?
+Dialogue: 0,0:21:04.80,0:21:06.10,pmk-main,Tetsunosuke,0000,0000,0000,,That's amazing!
+Dialogue: 0,0:21:06.52,0:21:07.33,pmk-main,Tetsunosuke,0000,0000,0000,,Oh...
+Dialogue: 0,0:21:07.89,0:21:11.48,pmk-main,Tetsunosuke,0000,0000,0000,,Wh-When you do, uh...
+Dialogue: 0,0:21:12.27,0:21:14.77,pmk-main,Tetsunosuke,0000,0000,0000,,Will you be wearing the hairpin I gave you?
+Dialogue: 0,0:21:18.74,0:21:20.35,pmk-main,Tetsunosuke,0000,0000,0000,,Oh, this one?
+Dialogue: 0,0:21:20.35,0:21:21.69,pmk-main,Tetsunosuke,0000,0000,0000,,I see.
+Dialogue: 0,0:21:21.69,0:21:23.24,pmk-main,Tetsunosuke,0000,0000,0000,,It's decided for you, huh?
+Dialogue: 0,0:21:25.52,0:21:27.02,pmk-main,Tetsunosuke,0000,0000,0000,,Oh well.
+Dialogue: 0,0:21:27.02,0:21:29.45,pmk-main,Tetsunosuke,0000,0000,0000,,I guess it'd be a problem if \Nthe performer was prettier
+Dialogue: 0,0:21:29.45,0:21:31.40,pmk-main,Tetsunosuke,0000,0000,0000,,than the courtesan and \Ndrawing attention away.
+Dialogue: 0,0:21:49.83,0:21:53.40,pmk-main,Okita,0000,0000,0000,,It's so like Tatsunosuke-san \Nto be so happy he cried.
+Dialogue: 0,0:21:54.05,0:21:57.09,pmk-main,Okita,0000,0000,0000,,I bet you didn't really want \Nto permit any guns, though.
+Dialogue: 0,0:21:58.13,0:21:59.61,pmk-main,Hijikata,0000,0000,0000,,Who knows?
+Dialogue: 0,0:21:59.61,0:22:01.77,pmk-main,Hijikata,0000,0000,0000,,Well, Kondou-san approved it,
+Dialogue: 0,0:22:01.77,0:22:03.56,pmk-main,Hijikata,0000,0000,0000,,so I'll abide by his decision.
+Dialogue: 0,0:22:03.56,0:22:04.94,pmk-main,Okita,0000,0000,0000,,Oh?
+Dialogue: 0,0:22:06.35,0:22:08.33,pmk-main,Okita,0000,0000,0000,,Hey, Hijikata-san.
+Dialogue: 0,0:22:09.00,0:22:11.45,pmk-main,Okita,0000,0000,0000,,If we happen to produce a lot of guns,
+Dialogue: 0,0:22:12.15,0:22:14.62,pmk-main,Okita,0000,0000,0000,,could you give me one, too?
+Dialogue: 0,0:22:16.29,0:22:17.58,pmk-main,Hijikata,0000,0000,0000,,What are you planning to do?
+Dialogue: 0,0:22:17.58,0:22:18.48,pmk-main,Okita,0000,0000,0000,,Huh?
+Dialogue: 0,0:22:20.16,0:22:21.06,pmk-main,Okita,0000,0000,0000,,No,
+Dialogue: 0,0:22:21.70,0:22:25.03,pmk-main,Okita,0000,0000,0000,,I just wanted to try holding one.
+Dialogue: 0,0:22:31.16,0:22:32.28,pmk-main,Hijikata,0000,0000,0000,,Souji!
+Dialogue: 0,0:22:32.28,0:22:34.34,pmk-main,Okita,0000,0000,0000,,I'm all right.
+Dialogue: 0,0:22:34.34,0:22:35.81,pmk-main,Okita,0000,0000,0000,,Please forget about it.
+Dialogue: 0,0:22:45.38,0:22:48.16,pmk-main,Kondou,0000,0000,0000,,Toshi, are you okay?
+Dialogue: 0,0:22:48.52,0:22:49.58,pmk-main,Hijikata,0000,0000,0000,,Kondou-san.
+Dialogue: 0,0:22:51.60,0:22:52.87,pmk-main,Kondou,0000,0000,0000,,Come with me for a bit.
+Dialogue: 0,0:22:52.87,0:22:54.32,pmk-main,Kondou,0000,0000,0000,,We need to talk.
+Dialogue: 0,0:22:57.05,0:22:59.78,pmk-main,Hijikata,0000,0000,0000,,So, what do we need to talk about?
+Dialogue: 0,0:23:00.53,0:23:02.47,pmk-main,Kondou,0000,0000,0000,,It's about Souji.
+Dialogue: 0,0:23:02.90,0:23:06.63,pmk-main,Kondou,0000,0000,0000,,I've been debating whether or not \Nwe should send him elsewhere soon.
+Dialogue: 0,0:23:06.63,0:23:08.96,pmk-main,Hijikata,0000,0000,0000,,P-Please wait.
+Dialogue: 0,0:23:08.96,0:23:10.78,pmk-main,Hijikata,0000,0000,0000,,There's no need to isolate him.
+Dialogue: 0,0:23:10.78,0:23:12.28,pmk-main,Kondou,0000,0000,0000,,It's not just Souji.
+Dialogue: 0,0:23:12.28,0:23:15.43,pmk-main,Kondou,0000,0000,0000,,I think we should move him, \Nour sick, our injured,
+Dialogue: 0,0:23:15.43,0:23:18.30,pmk-main,Kondou,0000,0000,0000,,our families, and our \Nconcubines someplace safer.
+Dialogue: 0,0:23:18.30,0:23:19.39,pmk-main,Hijikata,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:23:20.26,0:23:22.89,pmk-main,Kondou,0000,0000,0000,,Kyoto may become a war zone.
+Dialogue: 0,0:23:24.26,0:23:26.35,pmk-main,Kondou,0000,0000,0000,,Ever since the restoration of imperial rule,
+Dialogue: 0,0:23:26.35,0:23:29.11,pmk-main,Kondou,0000,0000,0000,,the Tokugawa government \Nhas formally collapsed.
+Dialogue: 0,0:23:29.11,0:23:33.19,pmk-main,Kondou,0000,0000,0000,,It sounds like the government's \N functions will remain in place.
+Dialogue: 0,0:23:33.79,0:23:37.07,pmk-main,Kondou,0000,0000,0000,,However, Satsuma and \NChoushuu are adamant about
+Dialogue: 0,0:23:37.07,0:23:39.70,pmk-main,Kondou,0000,0000,0000,,putting an end to the \NTokugawa and their clans.
+Dialogue: 0,0:23:40.11,0:23:43.21,pmk-main,Kondou,0000,0000,0000,,They're conspiring together and \Nclaim to be under secret orders
+Dialogue: 0,0:23:43.21,0:23:45.20,pmk-main,Kondou,0000,0000,0000,,from the emperor to destroy the shogunate.
+Dialogue: 0,0:23:45.20,0:23:45.98,pmk-main,Hijikata,0000,0000,0000,,What?!
+Dialogue: 0,0:23:46.53,0:23:48.56,pmk-main,Hijikata,0000,0000,0000,,What kind of secret order is that?!
+Dialogue: 0,0:23:48.56,0:23:51.09,pmk-main,Hijikata,0000,0000,0000,,That means this order isn't \Na public command, right?
+Dialogue: 0,0:23:51.09,0:23:52.04,pmk-main,Hijikata,0000,0000,0000,,That sounds suspicious!
+Dialogue: 0,0:23:52.35,0:23:53.87,pmk-main,Hijikata,0000,0000,0000,,Besides, take down the shogunate?
+Dialogue: 0,0:23:53.87,0:23:55.36,pmk-main,Hijikata,0000,0000,0000,,The Tokugawa government's already...
+Dialogue: 0,0:23:55.36,0:23:56.46,pmk-main,Kondou,0000,0000,0000,,Yeah, it's gone!
+Dialogue: 0,0:23:56.46,0:23:57.48,pmk-main,Kondou,0000,0000,0000,,Effectively, it's gone!
+Dialogue: 0,0:23:57.94,0:24:01.27,pmk-main,Kondou,0000,0000,0000,,Even so, an imperial order \Ncarries powerful effect.
+Dialogue: 0,0:24:01.78,0:24:06.23,pmk-main,Kondou,0000,0000,0000,,Enough to grant them cause \Nto send troops into Kyoto!
+Dialogue: 0,0:24:15.37,0:24:17.24,pmk-main,Hijikata,0000,0000,0000,,If that's true,
+Dialogue: 0,0:24:17.24,0:24:18.99,pmk-main,Hijikata,0000,0000,0000,,then this is going to be bad.
+Dialogue: 0,0:24:18.99,0:24:22.31,pmk-main,Kondou,0000,0000,0000,,Yeah, and that infuriates me.
+Dialogue: 0,0:24:22.31,0:24:24.09,pmk-main,Kondou,0000,0000,0000,,But what vexes me more than that
+Dialogue: 0,0:24:24.09,0:24:26.69,pmk-main,Kondou,0000,0000,0000,,is that Tokugawa Yoshinobu-kou does nothing
+Dialogue: 0,0:24:26.69,0:24:29.95,pmk-main,Kondou,0000,0000,0000,,when he's so certain of their revolt!
+Dialogue: 0,0:24:30.50,0:24:33.97,pmk-main,Kondou,0000,0000,0000,,If we continue to sit here and do nothing, \Nthen we're playing into our enemy's hands!
+Dialogue: 0,0:24:36.47,0:24:38.79,pmk-main,Hijikata,0000,0000,0000,,Things are going to get quite busy.
+Dialogue: 0,0:24:39.54,0:24:40.94,pmk-main,Hijikata,0000,0000,0000,,Kondou-san.
+Dialogue: 0,0:24:40.94,0:24:42.52,pmk-main,Hijikata,0000,0000,0000,,About Souji,
+Dialogue: 0,0:24:42.52,0:24:46.01,pmk-main,Hijikata,0000,0000,0000,,do you think you could hide him \Naway in your vacation home?
+Dialogue: 0,0:24:46.01,0:24:49.02,pmk-main,Kondou,0000,0000,0000,,True, if we use that...
+Dialogue: 0,0:24:49.74,0:24:50.81,pmk-main,Kondou,0000,0000,0000,,Then tomorrow, I'll...
+Dialogue: 0,0:24:50.81,0:24:51.83,pmk-main,Hijikata,0000,0000,0000,,No,
+Dialogue: 0,0:24:53.00,0:24:55.36,pmk-main,Hijikata,0000,0000,0000,,I'll find a moment to tell him myself.
+Dialogue: 0,0:25:16.35,0:25:18.06,pmk-main,Tetsunosuke,0000,0000,0000,,Whoa, dead center!
+Dialogue: 0,0:25:18.06,0:25:20.18,pmk-main,Tetsunosuke,0000,0000,0000,,That's amazing, Tatsu-nii!
+Dialogue: 0,0:25:24.68,0:25:27.77,pmk-main,Tatsunosuke,0000,0000,0000,,Loading mechanism 2-3 receded one tenth.
+Dialogue: 0,0:25:27.77,0:25:30.65,pmk-main,Tatsunosuke,0000,0000,0000,,There's a slight looseness \Nin the targeting sight.
+Dialogue: 0,0:25:30.65,0:25:32.78,pmk-main,Tetsunosuke,0000,0000,0000,,He's not listening!
+Dialogue: 0,0:25:32.78,0:25:35.60,pmk-main,Yamazaki,0000,0000,0000,,He's so lively, it's like \Nhe's a different person.
+Dialogue: 0,0:25:35.60,0:25:39.38,pmk-main,Tetsunosuke,0000,0000,0000,,Well, he's always been the type \Nto enjoy detailed work like that,
+Dialogue: 0,0:25:39.38,0:25:42.46,pmk-main,Tetsunosuke,0000,0000,0000,,and at least now he actually \Neats his food as well.
+Dialogue: 0,0:25:43.29,0:25:45.95,pmk-main,Tatsunosuke,0000,0000,0000,,You there, please prepare \Nthe second row of targets.
+Dialogue: 0,0:25:46.40,0:25:49.81,pmk-main,Tatsunosuke,0000,0000,0000,,I'm going to test how well it can \Nfire multiple shots in this state.
+Dialogue: 0,0:25:49.81,0:25:50.56,pmk-main,Soldier,0000,0000,0000,,Yes.
+Dialogue: 0,0:25:51.31,0:25:52.75,pmk-main,Tetsunosuke,0000,0000,0000,,He's okay, right?
+Dialogue: 0,0:25:53.37,0:25:55.89,pmk-main,Tetsunosuke,0000,0000,0000,,Tatsu-nii is okay now too, right?
+Dialogue: 0,0:25:58.85,0:26:01.96,pmk-main,Tetsunosuke,0000,0000,0000,,All right! Susumu, help me out a bit.
+Dialogue: 0,0:26:01.96,0:26:02.62,pmk-main,Yamazaki,0000,0000,0000,,Oh?
+Dialogue: 0,0:26:02.62,0:26:05.33,pmk-main,Tetsunosuke,0000,0000,0000,,I've thought up something interesting!
+Dialogue: 0,0:26:05.33,0:26:05.74,pmk-main,Tetsunosuke,0000,0000,0000,,Hey!
+Dialogue: 0,0:26:08.78,0:26:11.83,pmk-main,Tatsunosuke,0000,0000,0000,,Even taking the wind into account, \Nit's still off to the right.
+Dialogue: 0,0:26:12.36,0:26:13.54,pmk-main,Tatsunosuke,0000,0000,0000,,I need to make it more precise.
+Dialogue: 0,0:26:16.03,0:26:17.16,pmk-main,Tatsunosuke,0000,0000,0000,,Hmm?
+Dialogue: 0,0:26:17.15,0:26:20.70,target,Cloth,0000,0000,0000,,{\fad(500,1)}Ichimura Tatsunosuke
+Dialogue: 0,0:26:17.16,0:26:19.57,pmk-main,Tatsunosuke,0000,0000,0000,,What's with that target?
+Dialogue: 0,0:26:20.70,0:26:23.57,pmk-main,Tatsunosuke,0000,0000,0000,,Tetsu!
+Dialogue: 0,0:26:23.57,0:26:26.95,pmk-main,Tatsunosuke,0000,0000,0000,,What have you done to my fundoshi?!
+Dialogue: 0,0:26:27.38,0:26:28.32,pmk-main,Tatsunosuke,0000,0000,0000,,Hey!
+Dialogue: 0,0:26:28.34,0:26:30.23,pmk-main,Tatsunosuke,0000,0000,0000,,Get back here, Tetsu!
+Dialogue: 0,0:26:30.23,0:26:31.21,pmk-main,Tetsunosuke,0000,0000,0000,,No way!
+Dialogue: 0,0:26:32.59,0:26:35.15,pmk-main,Tetsunosuke,0000,0000,0000,,You sure have good eyes, Tatsu-nii!
+Dialogue: 0,0:26:35.15,0:26:36.13,pmk-main,Tatsunosuke,0000,0000,0000,,You idiot!
+Dialogue: 0,0:26:36.58,0:26:37.56,pmk-main,Tatsunosuke,0000,0000,0000,,I'd figure that out right away!
+Dialogue: 0,0:26:37.56,0:26:38.64,pmk-main,Tetsunosuke,0000,0000,0000,,Now, now.
+Dialogue: 0,0:26:37.83,0:26:38.64,pmk-italics,Saitou,0000,0000,0000,,Yes.
+Dialogue: 0,0:26:39.58,0:26:41.56,pmk-italics,Saitou,0000,0000,0000,,{\i1}This is a good day.{\i0}
+Dialogue: 0,0:26:41.96,0:26:43.85,pmk-main,Tatsunosuke,0000,0000,0000,,Make sure you wash it!
+Dialogue: 0,0:26:47.80,0:26:49.90,pmk-main,Tetsunosuke,0000,0000,0000,,It worked well.
+Dialogue: 0,0:26:50.32,0:26:51.01,pmk-main,Tatsunosuke,0000,0000,0000,,Bye!
+Dialogue: 0,0:26:51.01,0:26:52.44,pmk-main,Tatsunosuke,0000,0000,0000,,What have you done?!
+Dialogue: 0,0:26:52.44,0:26:54.93,pmk-main,Tatsunosuke,0000,0000,0000,,Hold up! Come back!
+Dialogue: 0,0:26:57.02,0:27:00.09,pmk-italics,Saitou,0000,0000,0000,,I must maintain a strong heart.
+Dialogue: 0,0:27:08.11,0:27:10.16,pmk-main,Yamazaki,0000,0000,0000,,Tetsunosuke, where are you going?
+Dialogue: 0,0:27:10.16,0:27:13.11,pmk-main,Tetsunosuke,0000,0000,0000,,To see Saya before evening practice!
+Dialogue: 0,0:27:14.20,0:27:15.67,pmk-main,Tetsunosuke,0000,0000,0000,,Did something happen?
+Dialogue: 0,0:27:16.30,0:27:17.76,pmk-screen-left,Screen,0000,0000,0000,,Keiou\NYear 3
+Dialogue: 0,0:27:16.30,0:27:17.76,pmk-screen-right,Screen,0000,0000,0000,,December 9th
+Dialogue: 0,0:27:19.22,0:27:20.68,pmk-screen-left,Screen,0000,0000,0000,,Imperial\NDeclaration
+Dialogue: 0,0:27:19.22,0:27:20.68,pmk-screen-right,Screen,0000,0000,0000,,Restoring\NImperial Rule
+Dialogue: 0,0:27:20.68,0:27:23.67,pmk-main,Tetsunosuke,0000,0000,0000,,Sorry, I don't understand at all.
+Dialogue: 0,0:27:24.85,0:27:28.02,pmk-main,Hijikata,0000,0000,0000,,In short, they want to completely \Nabolish the Tokugawa government
+Dialogue: 0,0:27:28.02,0:27:31.68,pmk-main,Hijikata,0000,0000,0000,,and run the new government \Nwith brand new officials.
+Dialogue: 0,0:27:31.68,0:27:34.45,pmk-main,Tetsunosuke,0000,0000,0000,,Meaning the Edo period's over?
+Dialogue: 0,0:27:34.45,0:27:37.59,pmk-main,Sanosuke,0000,0000,0000,,Hey, hey, how can you be so calm about it?
+Dialogue: 0,0:27:37.59,0:27:41.33,pmk-main,Sanosuke,0000,0000,0000,,They're talking about cutting out \Nour supreme commander, you know!
+Dialogue: 0,0:27:41.33,0:27:45.27,pmk-main,Shimpachi,0000,0000,0000,,Those other guys have just decided on \Ntheir own that the Tokugawa family's lands
+Dialogue: 0,0:27:45.27,0:27:49.28,pmk-main,Shimpachi,0000,0000,0000,,and all of those living there should \Nbe handed over to the new government.
+Dialogue: 0,0:27:49.28,0:27:51.30,pmk-main,Sanosuke,0000,0000,0000,,Do they think they can get away with that?!
+Dialogue: 0,0:27:51.30,0:27:52.56,pmk-main,Hijikata,0000,0000,0000,,Calm down, Harada.
+Dialogue: 0,0:27:52.56,0:27:54.38,pmk-main,Hijikata,0000,0000,0000,,Our enemy's provoking us.
+Dialogue: 0,0:27:54.38,0:27:57.87,pmk-main,Hijikata,0000,0000,0000,,Tokugawa Yoshinobu-kou \Nhas consented to this!
+Dialogue: 0,0:27:57.88,0:28:02.84,map1,MapLeftbox,0000,0000,0000,,Western\NProvince\NRoad
+Dialogue: 0,0:27:57.88,0:28:02.84,map2,MapLeft,0000,0000,0000,,Settsu
+Dialogue: 0,0:27:57.88,0:28:02.84,map3,MapCentercircle,0000,0000,0000,,Takatsuki
+Dialogue: 0,0:27:57.88,0:28:02.84,map4,MapRighttop,0000,0000,0000,,Kyoto\N\N Fushimi\N\N Yodo
+Dialogue: 0,0:27:57.88,0:28:02.84,map5,MapRightbottombox,0000,0000,0000,,Kawachi                                 Eastern Plains Road
+Dialogue: 0,0:27:58.22,0:28:02.84,pmk-main,Hijikata,0000,0000,0000,,He's going to withdraw back to Osaka Castle \Nto avoid any unnecessary conflicts.
+Dialogue: 0,0:27:59.92,0:28:02.84,map6,MapBottomleft,0000,0000,0000,,Osaka
+Dialogue: 0,0:28:02.84,0:28:06.76,pmk-main,Hijikata,0000,0000,0000,,However, under that guise, he's \Nsummoning the Tokugawa army
+Dialogue: 0,0:28:06.76,0:28:09.26,pmk-main,Hijikata,0000,0000,0000,,and navy stationed in Edo to the west!
+Dialogue: 0,0:28:08.54,0:28:09.81,pmk-main-top,Soldiers,0000,0000,0000,,Oh!
+Dialogue: 0,0:28:15.23,0:28:16.86,pmk-main,Kondou,0000,0000,0000,,Listen, all of you!
+Dialogue: 0,0:28:16.86,0:28:19.73,pmk-main,Kondou,0000,0000,0000,,We are no longer an organization of ronin.
+Dialogue: 0,0:28:19.73,0:28:22.72,pmk-main,Kondou,0000,0000,0000,,We're proper vassals of the shogunate \Nrecognized by the public!
+Dialogue: 0,0:28:22.72,0:28:23.82,pmk-main,Kondou,0000,0000,0000,,Therefore...
+Dialogue: 0,0:28:23.82,0:28:26.33,pmk-main,Kondou,0000,0000,0000,,The Shinsengumi shall \Nalso move down to Osaka,
+Dialogue: 0,0:28:26.33,0:28:28.83,pmk-main,Kondou,0000,0000,0000,,and demonstrate our loyalty \Nto Tokugawa Yoshinobu-kou!
+Dialogue: 0,0:28:32.60,0:28:35.29,pmk-italics,Tetsunosuke,0000,0000,0000,,It's just as Old Ryouma said.
+Dialogue: 0,0:28:36.85,0:28:39.76,pmk-italics,Tetsunosuke,0000,0000,0000,,War is starting.
+Dialogue: 0,0:28:44.50,0:28:45.78,pmk-main,Hijikata,0000,0000,0000,,So there you have it.
+Dialogue: 0,0:28:47.49,0:28:51.15,pmk-main,Hijikata,0000,0000,0000,,For now, you'll be relocating \Nto Kondou-san's vacation home.
+Dialogue: 0,0:28:52.56,0:28:56.18,pmk-main,Okita,0000,0000,0000,,Are you having me stay behind in Kyoto?
+Dialogue: 0,0:29:01.56,0:29:02.58,pmk-main,Okita,0000,0000,0000,,Ow!
+Dialogue: 0,0:29:02.94,0:29:03.99,pmk-main,Hijikata,0000,0000,0000,,Fool.
+Dialogue: 0,0:29:03.99,0:29:07.45,pmk-main,Hijikata,0000,0000,0000,,Kondou-san's going to \Nstir things up in Osaka.
+Dialogue: 0,0:29:07.45,0:29:10.57,pmk-main,Hijikata,0000,0000,0000,,We still don't know what city \Nwe'll be ordered to police.
+Dialogue: 0,0:29:11.04,0:29:12.55,pmk-main,Hijikata,0000,0000,0000,,Once that's decided, then come.
+Dialogue: 0,0:29:13.05,0:29:15.03,pmk-main,Hijikata,0000,0000,0000,,We still need you to work for us.
+Dialogue: 0,0:29:16.16,0:29:17.93,pmk-main,Okita,0000,0000,0000,,You sure are hard on people.
+Dialogue: 0,0:29:18.73,0:29:20.16,pmk-main,Hijikata,0000,0000,0000,,That's nothing new.
+Dialogue: 0,0:29:32.06,0:29:33.62,pmk-main,Guard,0000,0000,0000,,Still no action?
+Dialogue: 0,0:29:33.62,0:29:35.18,pmk-main,Guard,0000,0000,0000,,Wait until we get the order.
+Dialogue: 0,0:29:35.62,0:29:39.15,pmk-main,Guard,0000,0000,0000,,If we act carelessly and put our main target \Non guard, then it's all for nothing.
+Dialogue: 0,0:29:40.42,0:29:41.50,pmk-main,Guard,0000,0000,0000,,It's almost time.
+Dialogue: 0,0:29:42.09,0:29:44.82,pmk-main,Guard,0000,0000,0000,,Soon we should have our opportunity.
+Dialogue: 0,0:29:44.82,0:29:49.16,pmk-main,Guard,0000,0000,0000,,When that moment comes, we will \Ntake revenge for Itou-sensei.
+Dialogue: 0,0:30:07.42,0:30:09.13,pmk-main,Suetsumu,0000,0000,0000,,Here, sir.
+Dialogue: 0,0:30:09.42,0:30:10.63,pmk-main,Man,0000,0000,0000,,Whoa.
+Dialogue: 0,0:30:12.21,0:30:15.18,pmk-main,Man,0000,0000,0000,,Is that girl the new performer \Npeople are talking about?
+Dialogue: 0,0:30:15.18,0:30:15.86,pmk-main,Lord,0000,0000,0000,,Yes.
+Dialogue: 0,0:30:17.42,0:30:18.18,pmk-main,Man,0000,0000,0000,,Indeed.
+Dialogue: 0,0:30:19.43,0:30:23.62,pmk-main,Man,0000,0000,0000,,She's too beautiful to \Nleave as just a performer.
+Dialogue: 0,0:30:24.66,0:30:26.20,pmk-main,Suetsumu,0000,0000,0000,,My! Cheating on me?!
+Dialogue: 0,0:30:27.15,0:30:30.63,pmk-main,Man,0000,0000,0000,,Ow. Stop that, Suetsumu.
+Dialogue: 0,0:30:30.63,0:30:33.09,pmk-main,Man,0000,0000,0000,,I never said she was more \Nbeautiful than you.
+Dialogue: 0,0:30:33.09,0:30:34.37,pmk-main,Suetsumu,0000,0000,0000,,I don't care!
+Dialogue: 0,0:30:34.78,0:30:36.62,pmk-main,Man,0000,0000,0000,,Now, now, Suetsumu.
+Dialogue: 0,0:30:37.26,0:30:39.83,pmk-main,Suetsumu,0000,0000,0000,,Huh? My, sir...
+Dialogue: 0,0:30:42.78,0:30:43.70,pmk-main,Tetsunosuke,0000,0000,0000,,Saya...
+Dialogue: 0,0:30:44.85,0:30:45.76,pmk-main,Tetsunosuke,0000,0000,0000,,Saya...
+Dialogue: 0,0:30:46.68,0:30:47.46,pmk-main,Tetsunosuke,0000,0000,0000,,Saya!
+Dialogue: 0,0:30:51.31,0:30:52.71,pmk-main,Tetsunosuke,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:30:52.71,0:30:53.88,pmk-main,Tetsunosuke,0000,0000,0000,,You were spacing out.
+Dialogue: 0,0:30:53.88,0:30:55.46,pmk-main,Tetsunosuke,0000,0000,0000,,You went to the mansion yesterday, right?
+Dialogue: 0,0:30:56.09,0:30:57.59,pmk-main,Tetsunosuke,0000,0000,0000,,Are you worn out from that?
+Dialogue: 0,0:30:59.37,0:31:02.28,pmk-main,Tetsunosuke,0000,0000,0000,,But you weren't listening to me, right?
+Dialogue: 0,0:31:06.33,0:31:11.05,pmk-main,Tetsunosuke,0000,0000,0000,,So, the Shinsengumi is going \Nto be moving to Osaka.
+Dialogue: 0,0:31:11.05,0:31:15.14,pmk-main,Tetsunosuke,0000,0000,0000,,Well, first we'll be charged with \Npolicing a place called Fushimi,
+Dialogue: 0,0:31:15.14,0:31:18.49,pmk-main,Tetsunosuke,0000,0000,0000,,but honestly, I don't know when \NI'll be able to come back.
+Dialogue: 0,0:31:18.49,0:31:20.83,pmk-main,Tetsunosuke,0000,0000,0000,,Plus, there's probably...
+Dialogue: 0,0:31:21.51,0:31:23.04,pmk-main,Tetsunosuke,0000,0000,0000,,going to be war.
+Dialogue: 0,0:31:35.81,0:31:38.24,pmk-main,Tetsunosuke,0000,0000,0000,,Saya, listen...
+Dialogue: 0,0:31:38.99,0:31:39.47,pmk-main,Tetsunosuke,0000,0000,0000,,Ifー
+Dialogue: 0,0:31:39.47,0:31:42.27,pmk-main,Woman,0000,0000,0000,,Osaya... I mean Sachiyo-han.
+Dialogue: 0,0:31:42.60,0:31:43.70,pmk-main,Woman,0000,0000,0000,,Come with me.
+Dialogue: 0,0:31:46.29,0:31:47.90,pmk-main,Tetsunosuke,0000,0000,0000,,Oh, yeah.
+Dialogue: 0,0:31:50.61,0:31:51.19,pmk-main,Tetsunosuke,0000,0000,0000,,Saya!
+Dialogue: 0,0:31:51.98,0:31:54.52,pmk-main,Tetsunosuke,0000,0000,0000,,Listen, this is hypothetical,
+Dialogue: 0,0:31:55.08,0:31:57.28,pmk-main,Tetsunosuke,0000,0000,0000,,but would it be possible for \Nyou to flee from Kyoto?!
+Dialogue: 0,0:32:06.93,0:32:09.50,pmk-main,Lord,0000,0000,0000,,Oh, I'm sorry, Sachiyo-han,
+Dialogue: 0,0:32:10.15,0:32:12.18,pmk-main,Lord,0000,0000,0000,,for making such a sudden request.
+Dialogue: 0,0:32:14.67,0:32:19.26,pmk-main,Lord,0000,0000,0000,,That man from before told me \Nhe would like to eat with you.
+Dialogue: 0,0:32:19.26,0:32:23.36,pmk-main,Woman,0000,0000,0000,,Our business couldn't afford \Nto refuse his request.
+Dialogue: 0,0:32:42.31,0:32:46.80,pmk-italics,Tetsunosuke,0000,0000,0000,,Why didn't I take her hand back back then?
+Dialogue: 0,0:32:59.20,0:33:01.73,pmk-main,Yamazaki,0000,0000,0000,,This is a surprisingly nice headquarters.
+Dialogue: 0,0:33:01.73,0:33:02.55,pmk-main,Tatsunosuke,0000,0000,0000,,Hm?
+Dialogue: 0,0:33:02.55,0:33:05.14,pmk-main,Yamazaki,0000,0000,0000,,I have no complaints about \Nour new headquarters.
+Dialogue: 0,0:33:06.09,0:33:07.10,pmk-main,Tatsunosuke,0000,0000,0000,,Yeah.
+Dialogue: 0,0:33:08.14,0:33:09.68,pmk-main,Yamazaki,0000,0000,0000,,Tetsunosuke!
+Dialogue: 0,0:33:11.31,0:33:12.65,pmk-main,Yamazaki,0000,0000,0000,,What's the matter?
+Dialogue: 0,0:33:12.65,0:33:14.76,pmk-main,Tetsunosuke,0000,0000,0000,,Huh? Uh, well...
+Dialogue: 0,0:33:14.76,0:33:19.87,pmk-main,Tetsunosuke,0000,0000,0000,,Do you think I can make it to \NShimabara and back on my days off?
+Dialogue: 0,0:33:19.87,0:33:22.18,pmk-main,Tatsunosuke,0000,0000,0000,,Thinking about Osaya-chan again?
+Dialogue: 0,0:33:22.18,0:33:24.40,pmk-main,Yamazaki,0000,0000,0000,,I thought you went and bid your farewells.
+Dialogue: 0,0:33:24.40,0:33:27.62,pmk-main,Tetsunosuke,0000,0000,0000,,I did, but I'm worried.
+Dialogue: 0,0:33:30.11,0:33:34.04,pmk-main,Yamazaki,0000,0000,0000,,In that case, you should marry Osaya.
+Dialogue: 0,0:33:34.04,0:33:35.21,pmk-main,Both,0000,0000,0000,,Mar—
+Dialogue: 0,0:33:35.21,0:33:37.26,pmk-main,Tetsunosuke,0000,0000,0000,,Wh-What are you suggesting all of a sudden?!
+Dialogue: 0,0:33:37.26,0:33:39.73,pmk-main,Tatsunosuke,0000,0000,0000,,That's way too sudden!
+Dialogue: 0,0:33:39.73,0:33:42.69,pmk-main,Yamazaki,0000,0000,0000,,It's not really sudden at all.
+Dialogue: 0,0:33:42.69,0:33:47.43,pmk-main,Yamazaki,0000,0000,0000,,You peaceful fools don't realize \Njust how tense the situation is!
+Dialogue: 0,0:33:47.92,0:33:51.16,pmk-main,Yamazaki,0000,0000,0000,,Lately, Kondou-san keeps getting summoned \Nto the castle for military meetings.
+Dialogue: 0,0:33:51.91,0:33:55.10,pmk-main,Yamazaki,0000,0000,0000,,War could break out tomorrow, even today.
+Dialogue: 0,0:33:55.71,0:33:58.35,pmk-main,Yamazaki,0000,0000,0000,,No one can guarantee anyone's life.
+Dialogue: 0,0:33:58.35,0:34:01.03,pmk-main,Tetsunosuke,0000,0000,0000,,I-I know that.
+Dialogue: 0,0:34:01.03,0:34:02.49,pmk-main,Tetsunosuke,0000,0000,0000,,But it's so sudden.
+Dialogue: 0,0:34:02.49,0:34:03.70,pmk-main,Yamazaki,0000,0000,0000,,Tetsunosuke!
+Dialogue: 0,0:34:06.20,0:34:09.09,pmk-main,Yamazaki,0000,0000,0000,,You should do what you can \Nwhile you're still alive.
+Dialogue: 0,0:34:10.00,0:34:13.99,pmk-main,Yamazaki,0000,0000,0000,,Go make your feelings clear \Nto her, you irritating fool!
+Dialogue: 0,0:34:13.99,0:34:15.84,pmk-main,Tetsunosuke,0000,0000,0000,,What do you mean, my feelings?
+Dialogue: 0,0:34:16.26,0:34:19.49,pmk-main,Tetsunosuke,0000,0000,0000,,Saya's my precious friend.
+Dialogue: 0,0:34:19.49,0:34:21.68,pmk-main,Yamazaki,0000,0000,0000,,In that case, you wouldn't mind, would you?
+Dialogue: 0,0:34:21.68,0:34:22.34,pmk-main,Tetsunosuke,0000,0000,0000,,Mind what?
+Dialogue: 0,0:34:22.79,0:34:26.99,pmk-main,Yamazaki,0000,0000,0000,,You wouldn't mind it if Osaya \Ngot married to someone else?
+Dialogue: 0,0:34:39.91,0:34:43.04,pmk-white-top-left,Screen,0000,0000,0000,,Kondou's Vacation Home
+Dialogue: 0,0:34:43.36,0:34:45.68,pmk-main,Woman,0000,0000,0000,,Hang in there, Okita-sensei.
+Dialogue: 0,0:34:45.68,0:34:46.87,pmk-main,Woman,0000,0000,0000,,Somebody!
+Dialogue: 0,0:34:54.18,0:34:56.85,pmk-italics,Okita,0000,0000,0000,,There are people who need me.
+Dialogue: 0,0:34:57.60,0:35:00.11,pmk-italics,Okita,0000,0000,0000,,For their sake, I...
+Dialogue: 0,0:35:07.96,0:35:09.73,pmk-main,Woman,0000,0000,0000,,Okita-sensei!
+Dialogue: 0,0:35:09.73,0:35:12.23,pmk-main,Woman,0000,0000,0000,,What are you doing?!
+Dialogue: 0,0:35:12.23,0:35:15.51,pmk-main,Okita,0000,0000,0000,,I need to head to Fushimi as well.
+Dialogue: 0,0:35:16.38,0:35:19.73,pmk-main,Okita,0000,0000,0000,,Could you hurry and procure a litter?
+Dialogue: 0,0:35:19.73,0:35:21.82,pmk-main,Woman,0000,0000,0000,,You can't do that!
+Dialogue: 0,0:35:21.82,0:35:25.30,pmk-main,Okita,0000,0000,0000,,There's no point if I'm no help in the war.
+Dialogue: 0,0:35:33.64,0:35:38.88,pmk-main,Shimada,0000,0000,0000,,My, oh my. It's quite nerve-racking \Nto ascend into the castle, isn't it?
+Dialogue: 0,0:35:34.21,0:35:38.80,name2,Screen,0000,0000,0000,,{\an9}{\fad(500,500)}Shimada Kai
+Dialogue: 0,0:35:38.88,0:35:44.07,pmk-main,Kondou,0000,0000,0000,,Oh, right. It's your first time \Nentering it, isn't it, Shimada?
+Dialogue: 0,0:35:44.46,0:35:48.90,pmk-main,Kondou,0000,0000,0000,,Well, since there's a military council today, \Nthe atmosphere's a bit more tense than usual.
+Dialogue: 0,0:35:49.33,0:35:52.14,pmk-main,Kondou,0000,0000,0000,,Still, it's all about getting used to it!
+Dialogue: 0,0:36:00.22,0:36:04.31,pmk-main,Soldier,0000,0000,0000,,Revenge for Itou-sensei!
+Dialogue: 0,0:36:18.92,0:36:20.17,pmk-main,Shimada,0000,0000,0000,,Enemy attack!
+Dialogue: 0,0:36:20.17,0:36:21.92,pmk-main,Shimada,0000,0000,0000,,Protect the commander!
+Dialogue: 0,0:36:29.80,0:36:31.01,pmk-italics,Kondou,0000,0000,0000,,It's hot.
+Dialogue: 0,0:36:31.01,0:36:32.33,pmk-italics,Kondou,0000,0000,0000,,What happened?
+Dialogue: 0,0:36:32.83,0:36:33.86,pmk-italics,Kondou,0000,0000,0000,,An arrow?
+Dialogue: 0,0:36:36.73,0:36:39.15,pmk-italics,Kondou,0000,0000,0000,,No, rifles!
+Dialogue: 0,0:36:46.97,0:36:48.79,pmk-main,Shimada,0000,0000,0000,,I won't let you!
+Dialogue: 0,0:36:51.07,0:36:51.95,pmk-main,Shimada,0000,0000,0000,,Commander!
+Dialogue: 0,0:36:51.95,0:36:54.16,pmk-main,Shimada,0000,0000,0000,,Hold on tight, please!
+Dialogue: 0,0:36:57.42,0:36:58.29,pmk-main,Soldier,0000,0000,0000,,Don't let him escape!
+Dialogue: 0,0:36:58.29,0:36:59.40,pmk-main,Soldier,0000,0000,0000,,Shoot!
+Dialogue: 0,0:37:03.64,0:37:06.33,pmk-main,Soldier,0000,0000,0000,,Damn it! Move, move!
+Dialogue: 0,0:37:13.43,0:37:14.70,pmk-main,Hijikata,0000,0000,0000,,Kondou-san!
+Dialogue: 0,0:37:14.70,0:37:15.96,pmk-main,Hijikata,0000,0000,0000,,You were shot?!
+Dialogue: 0,0:37:15.96,0:37:17.44,pmk-main,Hijikata,0000,0000,0000,,How's the wound?!
+Dialogue: 0,0:37:17.44,0:37:19.40,pmk-main,Yamazaki,0000,0000,0000,,Please rest assured, Vice Commander.
+Dialogue: 0,0:37:20.01,0:37:24.07,pmk-main,Yamazaki,0000,0000,0000,,He's been shot in the right shoulder, \Nbut fortunately it missed his vitals.
+Dialogue: 0,0:37:24.07,0:37:26.11,pmk-main,Yamazaki,0000,0000,0000,,His life's not in danger.
+Dialogue: 0,0:37:26.51,0:37:27.46,pmk-main,Yamazaki,0000,0000,0000,,Just...
+Dialogue: 0,0:37:27.85,0:37:28.70,pmk-main,Hijikata,0000,0000,0000,,Just?
+Dialogue: 0,0:37:32.05,0:37:33.19,pmk-main,Okita,0000,0000,0000,,Kondou-san...
+Dialogue: 0,0:37:33.84,0:37:34.79,pmk-main,Yamazaki,0000,0000,0000,,Okita-san?
+Dialogue: 0,0:37:35.50,0:37:37.66,pmk-main,Hijikata,0000,0000,0000,,Souji! Why did you...
+Dialogue: 0,0:37:37.66,0:37:38.33,pmk-main,Okita,0000,0000,0000,,Kondou-san!
+Dialogue: 0,0:37:38.62,0:37:40.86,pmk-main,Okita,0000,0000,0000,,Kondou-san, Kondou-san!
+Dialogue: 0,0:37:49.95,0:37:53.22,pmk-main,Yamazaki,0000,0000,0000,,I'm sorry I couldn't do more for you.
+Dialogue: 0,0:37:53.68,0:37:58.31,pmk-main,Kondou,0000,0000,0000,,You mean you can't extract \Nthe bullet that's in me?
+Dialogue: 0,0:37:58.31,0:37:59.09,pmk-main,Yamazaki,0000,0000,0000,,No.
+Dialogue: 0,0:37:59.76,0:38:05.46,pmk-main,Yamazaki,0000,0000,0000,,It's entered one of your body's joints, \Nwhere several nerves are clustered.
+Dialogue: 0,0:38:06.16,0:38:07.73,pmk-main,Yamazaki,0000,0000,0000,,If I try to remove it,
+Dialogue: 0,0:38:08.16,0:38:10.42,pmk-main,Yamazaki,0000,0000,0000,,you might face impairment in \Nmore than your right arm.
+Dialogue: 0,0:38:12.75,0:38:14.03,pmk-main,Kondou,0000,0000,0000,,Yamazaki-kun.
+Dialogue: 0,0:38:14.44,0:38:16.96,pmk-main,Kondou,0000,0000,0000,,I don't know anything \Nwhen it comes to rifles.
+Dialogue: 0,0:38:16.96,0:38:21.24,pmk-main,Kondou,0000,0000,0000,,Could you tell me what kind \Nof object is in my body?
+Dialogue: 0,0:38:23.69,0:38:28.54,pmk-main,Yamazaki,0000,0000,0000,,This is a bullet we found on the scene \Nthat we believe came from the same rifle.
+Dialogue: 0,0:38:31.85,0:38:32.43,pmk-main,Kondou,0000,0000,0000,,This?
+Dialogue: 0,0:38:32.95,0:38:36.04,pmk-main,Kondou,0000,0000,0000,,That's incredibly small.
+Dialogue: 0,0:38:47.24,0:38:48.29,pmk-main,Yamazaki,0000,0000,0000,,To Osaka Castle?
+Dialogue: 0,0:38:48.29,0:38:49.40,pmk-main,Hijikata,0000,0000,0000,,Yeah.
+Dialogue: 0,0:38:49.40,0:38:54.09,pmk-main,Hijikata,0000,0000,0000,,Out of concern for Kondou-san, the \Nshogun has advised that we treat him,
+Dialogue: 0,0:38:54.09,0:38:57.68,pmk-main,Hijikata,0000,0000,0000,,the other wounded, \Nand the ill in the castle.
+Dialogue: 0,0:38:59.26,0:39:00.01,pmk-main,Hijikata,0000,0000,0000,,Souji!
+Dialogue: 0,0:39:01.22,0:39:02.96,pmk-main,Hijikata,0000,0000,0000,,You go with them, too.
+Dialogue: 0,0:39:03.41,0:39:05.19,pmk-main,Okita,0000,0000,0000,,Hijikata-san, I'm—
+Dialogue: 0,0:39:05.19,0:39:06.29,pmk-main,Hijikata,0000,0000,0000,,It's your job.
+Dialogue: 0,0:39:06.29,0:39:10.32,pmk-main,Hijikata,0000,0000,0000,,Please make sure Kondou-san doesn't \Ndo anything else reckless.
+Dialogue: 0,0:39:11.57,0:39:12.71,pmk-main,Hijikata,0000,0000,0000,,I'm counting on you.
+Dialogue: 0,0:39:17.15,0:39:17.94,pmk-main,Okita,0000,0000,0000,,Yes.
+Dialogue: 0,0:39:25.03,0:39:26.10,pmk-main,Kondou,0000,0000,0000,,Toshi...
+Dialogue: 0,0:39:27.23,0:39:27.91,pmk-main,Hijikata,0000,0000,0000,,Yes?
+Dialogue: 0,0:39:28.43,0:39:31.00,pmk-main,Kondou,0000,0000,0000,,I'm leaving the matter \Nwe discussed about guns,
+Dialogue: 0,0:39:31.00,0:39:34.57,pmk-main,Kondou,0000,0000,0000,,as well as everything else, \Nup to your judgment.
+Dialogue: 0,0:39:35.07,0:39:38.25,pmk-main,Kondou,0000,0000,0000,,Take care of the Shinsengumi.
+Dialogue: 0,0:39:38.64,0:39:39.62,pmk-main,Hijikata,0000,0000,0000,,Sure.
+Dialogue: 0,0:40:16.55,0:40:18.25,pmk-main,Tatsunosuke,0000,0000,0000,,Here's the gun I promised,
+Dialogue: 0,0:40:18.25,0:40:20.04,pmk-main,Tatsunosuke,0000,0000,0000,,though it's a prototype.
+Dialogue: 0,0:40:20.57,0:40:22.16,pmk-main,Yamazaki,0000,0000,0000,,It's lighter than I expected.
+Dialogue: 0,0:40:22.49,0:40:26.28,pmk-main,Tatsunosuke,0000,0000,0000,,Are you sure about not going \Nwith the commander?
+Dialogue: 0,0:40:26.87,0:40:30.16,pmk-main,Yamazaki,0000,0000,0000,,My master, Matsumoto-sensei, \Nwill be there in Osaka.
+Dialogue: 0,0:40:30.64,0:40:32.50,pmk-main,Yamazaki,0000,0000,0000,,I'm worried about the commander and others,
+Dialogue: 0,0:40:32.50,0:40:35.79,pmk-main,Yamazaki,0000,0000,0000,,but it's better if I remain \Nhere in case of emergencies.
+Dialogue: 0,0:40:36.22,0:40:37.18,pmk-main,Yamazaki,0000,0000,0000,,Besides...
+Dialogue: 0,0:40:37.64,0:40:39.12,pmk-flashback,Saitou,0000,0000,0000,,Yamazaki-kun,
+Dialogue: 0,0:40:39.12,0:40:40.98,pmk-flashback,Saitou,0000,0000,0000,,I know I'm prying a bit,
+Dialogue: 0,0:40:40.98,0:40:44.06,pmk-flashback,Saitou,0000,0000,0000,,but I heard you'll be staying in \NOsaka for a few days as well?
+Dialogue: 0,0:40:44.06,0:40:47.51,pmk-flashback,Yamazaki,0000,0000,0000,,I was planning to, but \Nwill that be a problem?
+Dialogue: 0,0:40:47.51,0:40:49.94,pmk-flashback,Saitou,0000,0000,0000,,No, there's nothing wrong with that.
+Dialogue: 0,0:40:49.94,0:40:53.94,pmk-flashback,Saitou,0000,0000,0000,,But if possible, I'd prefer you were here.
+Dialogue: 0,0:40:53.94,0:40:58.53,pmk-flashback,Saitou,0000,0000,0000,,Also, it would be even better if you \Nwere with the Ichimura brothers.
+Dialogue: 0,0:40:59.60,0:41:05.64,pmk-flashback,Saitou,0000,0000,0000,,Eventually, you'll grow to miss these days.
+Dialogue: 0,0:41:11.32,0:41:12.39,pmk-main,Yamazaki,0000,0000,0000,,Look!
+Dialogue: 0,0:41:12.39,0:41:13.71,pmk-main,Yamazaki,0000,0000,0000,,Nice, isn't it?
+Dialogue: 0,0:41:13.71,0:41:15.18,pmk-main,Yamazaki,0000,0000,0000,,It's my gun!
+Dialogue: 0,0:41:15.18,0:41:16.35,pmk-main,Tetsunosuke,0000,0000,0000,,Susumu...
+Dialogue: 0,0:41:16.35,0:41:17.33,pmk-main,Yamazaki,0000,0000,0000,,What?
+Dialogue: 0,0:41:17.33,0:41:18.56,pmk-main,Tetsunosuke,0000,0000,0000,,It's not good!
+Dialogue: 0,0:41:18.56,0:41:19.21,pmk-main,Yamazaki,0000,0000,0000,,Huh?
+Dialogue: 0,0:41:19.21,0:41:22.43,pmk-main,Tetsunosuke,0000,0000,0000,,There's no way it would be \Ngood if Saya got married to
+Dialogue: 0,0:41:22.43,0:41:25.85,pmk-main,Tetsunosuke,0000,0000,0000,,someone else and I never \Nsaw her again after that!
+Dialogue: 0,0:41:26.89,0:41:28.04,pmk-main,Yamazaki,0000,0000,0000,,That so?
+Dialogue: 0,0:41:28.04,0:41:29.11,pmk-main,Tatsunosuke,0000,0000,0000,,Do you—
+Dialogue: 0,0:41:29.61,0:41:30.75,pmk-main,Tetsunosuke,0000,0000,0000,,I've made up my mind!
+Dialogue: 0,0:41:30.75,0:41:32.73,pmk-main,Tetsunosuke,0000,0000,0000,,I'm going to buy out Saya!
+Dialogue: 0,0:41:33.20,0:41:34.66,map7,MapCenter,0000,0000,0000,,Nijou Castle
+Dialogue: 0,0:41:33.56,0:41:34.67,pmk-main,Hijikata,0000,0000,0000,,What?!
+Dialogue: 0,0:41:34.67,0:41:39.29,pmk-main,Hijikata,0000,0000,0000,,Ichimura, do you have any \Nidea what you're saying?
+Dialogue: 0,0:41:39.29,0:41:42.25,pmk-main,Tetsunosuke,0000,0000,0000,,I'm sorry, I know this \Nis a dangerous time...
+Dialogue: 0,0:41:42.25,0:41:44.95,pmk-main,Tetsunosuke,0000,0000,0000,,But because of what's going on, I...
+Dialogue: 0,0:41:44.95,0:41:46.75,pmk-main,Hijikata,0000,0000,0000,,That's not it.
+Dialogue: 0,0:41:47.89,0:41:52.76,pmk-main,Hijikata,0000,0000,0000,,I know you've been friends with the \NShimabara girl for several years now.
+Dialogue: 0,0:41:53.18,0:41:56.48,pmk-main,Hijikata,0000,0000,0000,,The fact that you've fallen in love \Nwith her isn't a problem, either.
+Dialogue: 0,0:41:56.48,0:41:59.93,pmk-main,Hijikata,0000,0000,0000,,But it's a different matter when \Nyou're talking about buying her!
+Dialogue: 0,0:42:00.47,0:42:02.79,pmk-main,Hijikata,0000,0000,0000,,First of all, you need a huge sum of money.
+Dialogue: 0,0:42:02.79,0:42:05.44,pmk-main,Hijikata,0000,0000,0000,,It all depends on that girl's circumstances,
+Dialogue: 0,0:42:05.44,0:42:08.97,pmk-main,Hijikata,0000,0000,0000,,but you'll need to pay at least thirty ryou.
+Dialogue: 0,0:42:08.97,0:42:10.73,pmk-main,Tetsunosuke,0000,0000,0000,,Th-Thirty ryou?!
+Dialogue: 0,0:42:10.73,0:42:11.97,pmk-main,Hijikata,0000,0000,0000,,Plus,
+Dialogue: 0,0:42:11.97,0:42:14.77,pmk-main,Hijikata,0000,0000,0000,,you need to prove that you'll \Nlove that girl for eternity,
+Dialogue: 0,0:42:14.77,0:42:16.97,pmk-main,Hijikata,0000,0000,0000,,that you won't ever sell \Nher to another place,
+Dialogue: 0,0:42:16.97,0:42:21.04,pmk-main,Hijikata,0000,0000,0000,,and that you can provide enough money \Nfor her to live off of if you divorce.
+Dialogue: 0,0:42:21.04,0:42:21.83,pmk-main,Hijikata,0000,0000,0000,,In other words,
+Dialogue: 0,0:42:21.83,0:42:27.36,pmk-main,Hijikata,0000,0000,0000,,if that girl's employer doesn't believe \Nthat they can entrust her to you,
+Dialogue: 0,0:42:27.36,0:42:29.79,pmk-main,Hijikata,0000,0000,0000,,then you'll never be able to buy her.
+Dialogue: 0,0:42:29.79,0:42:31.28,pmk-main,Hijikata,0000,0000,0000,,Plus, above all,
+Dialogue: 0,0:42:31.28,0:42:35.54,pmk-main,Hijikata,0000,0000,0000,,the only ones allowed to set up homes \Noutside of the Shinsengumi are its leaders.
+Dialogue: 0,0:42:35.54,0:42:40.50,pmk-main,Hijikata,0000,0000,0000,,There's no way a servant like you \Nwould be allowed to do that!
+Dialogue: 0,0:42:41.24,0:42:44.11,pmk-main,Hijikata,0000,0000,0000,,I don't know how serious you are about this,
+Dialogue: 0,0:42:44.11,0:42:45.36,pmk-main,Hijikata,0000,0000,0000,,but if you insist on doing this,
+Dialogue: 0,0:42:45.36,0:42:48.87,pmk-main,Hijikata,0000,0000,0000,,then you'll need to be prepared \Nto quit the Shinsengumi.
+Dialogue: 0,0:42:57.15,0:42:58.23,pmk-main,Yamazaki,0000,0000,0000,,Vice Commander,
+Dialogue: 0,0:42:58.70,0:43:01.40,pmk-main,Yamazaki,0000,0000,0000,,I believe what you said was right,
+Dialogue: 0,0:43:01.40,0:43:03.24,pmk-main,Yamazaki,0000,0000,0000,,but if I may say so...
+Dialogue: 0,0:43:03.24,0:43:05.49,pmk-main,Hijikata,0000,0000,0000,,Satsuma's on the move.
+Dialogue: 0,0:43:05.99,0:43:09.37,pmk-main,Hijikata,0000,0000,0000,,I wouldn't be surprised if \Nwar started at any moment.
+Dialogue: 0,0:43:09.65,0:43:13.34,pmk-main,Hijikata,0000,0000,0000,,We don't need to live with \Nplans for the future.
+Dialogue: 0,0:43:13.90,0:43:15.04,pmk-main,Hijikata,0000,0000,0000,,Besides,
+Dialogue: 0,0:43:15.04,0:43:18.80,pmk-main,Hijikata,0000,0000,0000,,if that was enough to make him \Ngive up, then he wasn't ready.
+Dialogue: 0,0:43:20.47,0:43:21.91,pmk-main,Hijikata,0000,0000,0000,,Shimada-kun...
+Dialogue: 0,0:43:21.91,0:43:27.02,pmk-main,Hijikata,0000,0000,0000,,Sorry, but could you look into the history \Nof Ichimura's girl, as well as her employer?
+Dialogue: 0,0:43:29.44,0:43:31.23,pmk-main,Shimada,0000,0000,0000,,Understood.
+Dialogue: 0,0:43:31.23,0:43:34.81,pmk-main,Hijikata,0000,0000,0000,,Damn brat making more \Nwork for his superiors.
+Dialogue: 0,0:43:35.21,0:43:37.75,pmk-main,Hijikata,0000,0000,0000,,What a troublesome page.
+Dialogue: 0,0:43:41.48,0:43:42.87,pmk-main,Man,0000,0000,0000,,How about it?
+Dialogue: 0,0:43:42.87,0:43:46.57,pmk-main,Man,0000,0000,0000,,Do you think you'll give me a \Nfavorable reply, Sachiyo-san?
+Dialogue: 0,0:43:48.32,0:43:50.50,pmk-main,Man,0000,0000,0000,,Oh, it's fine.
+Dialogue: 0,0:43:50.50,0:43:52.17,pmk-main,Man,0000,0000,0000,,It's an important matter after all,
+Dialogue: 0,0:43:52.17,0:43:53.81,pmk-main,Man,0000,0000,0000,,so take time to consider it.
+Dialogue: 0,0:43:53.81,0:43:54.80,pmk-main,Man,0000,0000,0000,,It's just...
+Dialogue: 0,0:43:55.38,0:43:57.42,pmk-main,Man,0000,0000,0000,,You've heard the rumors \Nas well, haven't you?
+Dialogue: 0,0:43:58.26,0:44:00.90,pmk-main,Man,0000,0000,0000,,A war might break out here in Kyoto.
+Dialogue: 0,0:44:01.85,0:44:05.63,pmk-main,Man,0000,0000,0000,,I've been thinking of moving\Nmy home closer to Fushimi soon.
+Dialogue: 0,0:44:05.63,0:44:09.42,pmk-main,Man,0000,0000,0000,,I don't care if you're \Ndoing it to escape Kyoto.
+Dialogue: 0,0:44:09.88,0:44:11.92,pmk-main,Man,0000,0000,0000,,Will you leave Kyoto with me?
+Dialogue: 0,0:44:13.43,0:44:15.86,pmk-flashback,Tetsunosuke,0000,0000,0000,,Would it be possible for \Nyou to flee from Kyoto?!
+Dialogue: 0,0:44:19.08,0:44:20.75,pmk-main,Man,0000,0000,0000,,Curious about Fushimi?
+Dialogue: 0,0:44:21.55,0:44:23.77,pmk-main,Man,0000,0000,0000,,It's a very nice place!
+Dialogue: 0,0:44:24.09,0:44:24.91,pmk-main,Man,0000,0000,0000,,Of course,
+Dialogue: 0,0:44:24.91,0:44:27.53,pmk-main,Man,0000,0000,0000,,there's no need to become my concubine.
+Dialogue: 0,0:44:27.53,0:44:29.31,pmk-main,Man,0000,0000,0000,,If you can't bring yourself to like me,
+Dialogue: 0,0:44:29.31,0:44:30.29,pmk-main,Man,0000,0000,0000,,then I won't force you.
+Dialogue: 0,0:44:30.61,0:44:34.74,pmk-main,Man,0000,0000,0000,,I just want to guarantee your \Nsafety and get you out of here.
+Dialogue: 0,0:44:37.31,0:44:39.07,pmk-main,Woman,0000,0000,0000,,What do you think, Sachiyo-han?
+Dialogue: 0,0:44:39.84,0:44:42.31,pmk-main,Woman,0000,0000,0000,,He's really a nice person, isn't he?
+Dialogue: 0,0:44:42.81,0:44:46.17,pmk-main,Woman,0000,0000,0000,,You don't see such \Ngracious offers very often.
+Dialogue: 0,0:44:46.54,0:44:47.52,pmk-main,Woman,0000,0000,0000,,Well,
+Dialogue: 0,0:44:47.52,0:44:50.17,pmk-main,Woman,0000,0000,0000,,I imagine you may have your own feelings.
+Dialogue: 0,0:44:50.17,0:44:52.63,pmk-main,Woman,0000,0000,0000,,Though you should consider \Nyour situation
+Dialogue: 0,0:44:52.63,0:44:54.93,pmk-main,Woman,0000,0000,0000,,and make a good decision.
+Dialogue: 0,0:45:02.37,0:45:04.49,pmk-main,Ohana,0000,0000,0000,,Why are you thinking about it?
+Dialogue: 0,0:45:04.94,0:45:07.95,pmk-main,Ohana,0000,0000,0000,,You were looking bored the entire time.
+Dialogue: 0,0:45:10.66,0:45:14.25,pmk-main,Ohana,0000,0000,0000,,You never make that face when \Nyou're with Tetsu-chan.
+Dialogue: 0,0:45:15.13,0:45:18.29,pmk-main,Ohana,0000,0000,0000,,Fushimi is where Tetsu-chan \Nis right now, right?
+Dialogue: 0,0:45:22.41,0:45:23.51,pmk-main,Ohana,0000,0000,0000,,Osaya...
+Dialogue: 0,0:45:24.21,0:45:28.29,pmk-main,Ohana,0000,0000,0000,,I like who you are when \Nyou're with Tetsu-chan.
+Dialogue: 0,0:45:33.64,0:45:34.88,pmk-flashback,Akesato,0000,0000,0000,,Osaya.
+Dialogue: 0,0:45:35.81,0:45:39.06,pmk-flashback,Akesato,0000,0000,0000,,Osaya, is there someone you love right now?
+Dialogue: 0,0:45:39.57,0:45:41.01,pmk-flashback,Akesato,0000,0000,0000,,If there is,
+Dialogue: 0,0:45:41.01,0:45:43.19,pmk-flashback,Akesato,0000,0000,0000,,then you should love them \Nwith all your heart.
+Dialogue: 0,0:45:43.68,0:45:45.75,pmk-flashback,Akesato,0000,0000,0000,,Don't wait for him to get you.
+Dialogue: 0,0:45:46.22,0:45:50.87,pmk-flashback,Akesato,0000,0000,0000,,Forget about honor and \Npride, and go see him.
+Dialogue: 0,0:45:59.65,0:46:01.39,pmk-flashback,Hijikata,0000,0000,0000,,If you insist on doing this,
+Dialogue: 0,0:46:01.39,0:46:04.55,pmk-flashback,Hijikata,0000,0000,0000,,then you'll need to be prepared \Nto quit the Shinsengumi.
+Dialogue: 0,0:46:11.39,0:46:13.35,pmk-screen-left,Screen,0000,0000,0000,,Keiou, Year 4
+Dialogue: 0,0:46:14.14,0:46:16.10,pmk-screen-right,Screen,0000,0000,0000,,January 3rd
+Dialogue: 0,0:46:27.48,0:46:28.52,pmk-main,Shimada,0000,0000,0000,,Vice Commander,
+Dialogue: 0,0:46:28.52,0:46:31.12,pmk-main,Shimada,0000,0000,0000,,all the men are prepared to move out.
+Dialogue: 0,0:46:31.78,0:46:32.99,pmk-main,Hijikata,0000,0000,0000,,Good work.
+Dialogue: 0,0:46:33.36,0:46:34.83,pmk-main,Hijikata,0000,0000,0000,,What about the Satsuma?
+Dialogue: 0,0:46:35.40,0:46:37.02,pmk-main,Shimada,0000,0000,0000,,They've sealed off Toba Road,
+Dialogue: 0,0:46:37.02,0:46:39.10,pmk-main,Shimada,0000,0000,0000,,and they're lying in wait \Nfor the shogun's army.
+Dialogue: 0,0:46:39.10,0:46:40.89,pmk-main,Shimada,0000,0000,0000,,We've received reports \Nthat they've placed men
+Dialogue: 0,0:46:40.89,0:46:43.03,pmk-main,Shimada,0000,0000,0000,,on all the other roads \Nleading into Kyoto as well.
+Dialogue: 0,0:46:43.67,0:46:46.66,pmk-main,Hijikata,0000,0000,0000,,What about the guns\NI asked for five days ago?
+Dialogue: 0,0:46:47.06,0:46:50.42,pmk-main,Shimada,0000,0000,0000,,Unfortunately, we couldn't \Narrange for enough.
+Dialogue: 0,0:46:51.09,0:46:52.04,pmk-main,Hijikata,0000,0000,0000,,I see.
+Dialogue: 0,0:46:52.50,0:46:53.77,pmk-main,Shimada,0000,0000,0000,,By the way, Vice Commander...
+Dialogue: 0,0:46:53.77,0:46:57.78,pmk-main,Shimada,0000,0000,0000,,I haven't seen Ichimura Tetsunosuke \Naround since morning.
+Dialogue: 0,0:46:57.78,0:46:58.92,pmk-main,Hijikata,0000,0000,0000,,Yeah.
+Dialogue: 0,0:46:58.92,0:47:02.56,pmk-main,Hijikata,0000,0000,0000,,I have him running a different \Nerrand for me right now.
+Dialogue: 0,0:47:02.56,0:47:03.30,pmk-main,Shimada,0000,0000,0000,,Huh?
+Dialogue: 0,0:47:03.30,0:47:05.70,pmk-main,Hijikata,0000,0000,0000,,His older brother's with him, too.
+Dialogue: 0,0:47:05.70,0:47:06.79,pmk-main,Hijikata,0000,0000,0000,,They'll be fine.
+Dialogue: 0,0:47:09.15,0:47:12.00,pmk-main,Shimada,0000,0000,0000,,I see. So that's how it is.
+Dialogue: 0,0:47:12.52,0:47:14.16,pmk-main,Shimada,0000,0000,0000,,Even so, Vice Commander,
+Dialogue: 0,0:47:14.16,0:47:17.86,pmk-main,Shimada,0000,0000,0000,,once war breaks out, this place \Nwill be thrown into chaos.
+Dialogue: 0,0:47:17.86,0:47:20.08,pmk-main,Shimada,0000,0000,0000,,If those two end up going missing,
+Dialogue: 0,0:47:20.45,0:47:24.37,pmk-main,Shimada,0000,0000,0000,,it'll be difficult to find them,\Neven for observers like us.
+Dialogue: 0,0:47:24.85,0:47:28.67,pmk-main,Shimada,0000,0000,0000,,Could I get your acknowledgment \Nof that ahead of time?
+Dialogue: 0,0:47:28.67,0:47:31.08,pmk-main,Hijikata,0000,0000,0000,,Yes. I owe you.
+Dialogue: 0,0:47:31.82,0:47:35.58,pmk-italics,Yamazaki,0000,0000,0000,,Please find some way to slip \Nout of here, Tetsunosuke!
+Dialogue: 0,0:47:47.36,0:47:48.85,pmk-main,Tetsunosuke,0000,0000,0000,,That was close!
+Dialogue: 0,0:47:48.85,0:47:51.33,pmk-main,Tetsunosuke,0000,0000,0000,,They were just about to seal it off.
+Dialogue: 0,0:47:51.33,0:47:53.36,pmk-main,Tetsunosuke,0000,0000,0000,,It's because you're slow, Tatsu-nii!
+Dialogue: 0,0:47:56.03,0:47:57.37,pmk-main,Tatsunosuke,0000,0000,0000,,Shut up!
+Dialogue: 0,0:47:57.37,0:47:59.94,pmk-main,Tatsunosuke,0000,0000,0000,,You're just unnaturally fast!
+Dialogue: 0,0:47:59.94,0:48:03.93,pmk-main,Tatsunosuke,0000,0000,0000,,Besides, don't run so much\Nin such expensive clothes!
+Dialogue: 0,0:48:03.93,0:48:06.84,pmk-main,Tatsunosuke,0000,0000,0000,,You're wearing out your nice hakama!
+Dialogue: 0,0:48:14.78,0:48:18.60,pmk-italics,Tatsunosuke,0000,0000,0000,,Wow, the City of Flowers is really in chaos.
+Dialogue: 0,0:48:19.05,0:48:23.43,pmk-italics,Tatsunosuke,0000,0000,0000,,I thought I had joined a peaceful \Norganization in service to the nation.
+Dialogue: 0,0:48:23.71,0:48:25.99,pmk-italics,Tatsunosuke,0000,0000,0000,,I never imagined it would \Nturn out like this...
+Dialogue: 0,0:48:26.70,0:48:28.46,pmk-italics,Tatsunosuke,0000,0000,0000,,The one saving grace...
+Dialogue: 0,0:48:29.96,0:48:36.09,pmk-italics,Tatsunosuke,0000,0000,0000,,is that we were given a reason to \Navoid blame for running from the war.
+Dialogue: 0,0:48:36.09,0:48:39.40,pmk-main,Tetsunosuke,0000,0000,0000,,Damn it, we need to hurry!
+Dialogue: 0,0:48:39.40,0:48:40.08,pmk-main,Tatsunosuke,0000,0000,0000,,Tetsu!
+Dialogue: 0,0:48:40.08,0:48:41.12,pmk-main,Tatsunosuke,0000,0000,0000,,Hey, Tetsu!
+Dialogue: 0,0:48:41.12,0:48:42.45,pmk-main,Tetsunosuke,0000,0000,0000,,What is it, Tatsu-nii?
+Dialogue: 0,0:48:42.45,0:48:43.61,pmk-main,Tetsunosuke,0000,0000,0000,,We need to hurry!
+Dialogue: 0,0:48:43.61,0:48:44.58,pmk-main,Tatsunosuke,0000,0000,0000,,Listen!
+Dialogue: 0,0:48:45.10,0:48:48.84,pmk-main,Tatsunosuke,0000,0000,0000,,Once we finish dealing with Hijikata-san's \Nerrand and your business,
+Dialogue: 0,0:48:48.84,0:48:50.80,pmk-main,Tatsunosuke,0000,0000,0000,,then we're getting out of Kyoto.
+Dialogue: 0,0:48:50.80,0:48:51.88,pmk-main,Tetsunosuke,0000,0000,0000,,My business?
+Dialogue: 0,0:48:51.88,0:48:53.00,pmk-main,Tatsunosuke,0000,0000,0000,,Listen up,
+Dialogue: 0,0:48:53.00,0:48:55.25,pmk-main,Tatsunosuke,0000,0000,0000,,we'll meet up back here at four.
+Dialogue: 0,0:48:55.25,0:48:56.52,pmk-main,Tetsunosuke,0000,0000,0000,,Meet up?
+Dialogue: 0,0:48:56.52,0:48:57.38,pmk-main,Tatsunosuke,0000,0000,0000,,Yeah.
+Dialogue: 0,0:48:57.87,0:49:00.81,pmk-main,Tatsunosuke,0000,0000,0000,,I'll take care of Hijikata-san's \Nerrand for us.
+Dialogue: 0,0:49:00.81,0:49:04.89,pmk-main,Tatsunosuke,0000,0000,0000,,You go to Osaya-chan's place and \Nmake your offer to buy her.
+Dialogue: 0,0:49:04.89,0:49:06.01,pmk-main,Tetsunosuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:49:06.01,0:49:09.45,pmk-main,Tatsunosuke,0000,0000,0000,,This is an advance on your \Nwages from Hijikata-san,
+Dialogue: 0,0:49:09.45,0:49:11.29,pmk-main,Tatsunosuke,0000,0000,0000,,as well as his recommendation \Nletter for you.
+Dialogue: 0,0:49:12.59,0:49:14.07,pmk-flashback,Hijikata,0000,0000,0000,,You know our situation.
+Dialogue: 0,0:49:14.07,0:49:17.57,pmk-flashback,Hijikata,0000,0000,0000,,He would never propose to leave \Nthe organization on his own.
+Dialogue: 0,0:49:19.66,0:49:20.81,pmk-flashback,Hijikata,0000,0000,0000,,I'm counting on you.
+Dialogue: 0,0:49:25.32,0:49:28.82,pmk-main,Tatsunosuke,0000,0000,0000,,I don't know if this'll be enough \Nfor her employer to accept you,
+Dialogue: 0,0:49:28.82,0:49:32.11,pmk-main,Tatsunosuke,0000,0000,0000,,but you at least make sure you \Nshow them that you're serious.
+Dialogue: 0,0:49:32.11,0:49:33.43,pmk-main,Tetsunosuke,0000,0000,0000,,Hold on.
+Dialogue: 0,0:49:33.43,0:49:35.59,pmk-main,Tetsunosuke,0000,0000,0000,,I wasn't planning on \Nquitting the Shinsengumi.
+Dialogue: 0,0:49:35.59,0:49:37.45,pmk-main,Tatsunosuke,0000,0000,0000,,He said they'll ignore it.
+Dialogue: 0,0:49:38.44,0:49:42.69,pmk-main,Tatsunosuke,0000,0000,0000,,That having people come and go during \Nsuch a busy time is a hassle.
+Dialogue: 0,0:49:42.69,0:49:43.48,pmk-main,Tatsunosuke,0000,0000,0000,,So...
+Dialogue: 0,0:49:44.94,0:49:48.31,pmk-flashback,Hijikata,0000,0000,0000,,I don't know how serious \Nyou are about this, but...
+Dialogue: 0,0:49:48.31,0:49:51.73,pmk-flashback,Yamazaki,0000,0000,0000,,You should do what you can \Nwhile you're still alive.
+Dialogue: 0,0:50:02.35,0:50:03.49,pmk-main,Tetsunosuke,0000,0000,0000,,Tatsu-nii,
+Dialogue: 0,0:50:04.31,0:50:05.40,pmk-main,Tetsunosuke,0000,0000,0000,,thank you!
+Dialogue: 0,0:50:14.54,0:50:19.45,pmk-main,Tatsunosuke,0000,0000,0000,,Listen, I haven't completely accepted \Nthis yet as your brother, okay?!
+Dialogue: 0,0:50:19.45,0:50:22.60,pmk-main,Tatsunosuke,0000,0000,0000,,So let me give you a good \Ntalking to when this over.
+Dialogue: 0,0:50:28.26,0:50:30.72,pmk-main,Lord,0000,0000,0000,,Sachiyo-han, the litter's arrived.
+Dialogue: 0,0:50:33.69,0:50:35.40,letters,LetterRight,0000,0000,0000,,To The Proprietress                              To The Proprietor
+Dialogue: 0,0:50:43.90,0:50:45.25,pmk-main,Lord,0000,0000,0000,,Sachiyo-han.
+Dialogue: 0,0:50:45.25,0:50:46.78,pmk-main,Lord,0000,0000,0000,,No, Osaya,
+Dialogue: 0,0:50:46.78,0:50:51.40,pmk-main,Lord,0000,0000,0000,,I'm sure you'll face a lot of \Nhardship because you're mute,
+Dialogue: 0,0:50:51.40,0:50:52.97,pmk-main,Lord,0000,0000,0000,,but please stay well.
+Dialogue: 0,0:50:54.62,0:50:55.83,pmk-main,Owner,0000,0000,0000,,Osaya!
+Dialogue: 0,0:50:56.60,0:50:59.72,pmk-main,Owner,0000,0000,0000,,No matter where you go \Nor what shape they take,
+Dialogue: 0,0:50:59.72,0:51:02.54,pmk-main,Owner,0000,0000,0000,,happiness and misfortune \Ncome in equal measure.
+Dialogue: 0,0:51:03.01,0:51:05.64,pmk-main,Owner,0000,0000,0000,,So no matter how you \Nend up living your life,
+Dialogue: 0,0:51:05.64,0:51:07.78,pmk-main,Owner,0000,0000,0000,,at least keep your mind positive.
+Dialogue: 0,0:51:26.81,0:51:29.43,pmk-flashback,Tetsunosuke,0000,0000,0000,,Saya, jump in! It feels great!
+Dialogue: 0,0:51:45.52,0:51:48.54,pmk-italics,Tetsunosuke,0000,0000,0000,,The war's about to start, \Nand yet here I am...
+Dialogue: 0,0:51:48.54,0:51:49.99,pmk-flashback,Tetsunosuke,0000,0000,0000,,I'm giving this to you, Saya.
+Dialogue: 0,0:51:50.30,0:51:53.47,pmk-flashback,Tetsunosuke,0000,0000,0000,,Uh, I found it just now \Nwhile I was under...
+Dialogue: 0,0:51:56.28,0:51:57.68,pmk-italics,Tetsunosuke,0000,0000,0000,,You're amazing, Saya.
+Dialogue: 0,0:51:58.16,0:51:59.34,pmk-italics,Tetsunosuke,0000,0000,0000,,Listen to me.
+Dialogue: 0,0:51:59.34,0:52:01.99,pmk-italics,Tetsunosuke,0000,0000,0000,,I love you, Saya.
+Dialogue: 0,0:52:02.25,0:52:02.87,pmk-italics,Tetsunosuke,0000,0000,0000,,I love you.
+Dialogue: 0,0:52:03.27,0:52:04.32,pmk-italics,Tetsunosuke,0000,0000,0000,,I love you.
+Dialogue: 0,0:52:04.67,0:52:06.79,pmk-italics,Tetsunosuke,0000,0000,0000,,I don't want to let anyone else have you.
+Dialogue: 0,0:52:08.16,0:52:10.82,pmk-italics,Tetsunosuke,0000,0000,0000,,So I'm coming to get you now!
+Dialogue: 0,0:53:05.76,0:53:12.73,pmk-screen-center,Screen,0000,0000,0000,,{\fad(1,3000)}Path of the Heart
+Dialogue: 0,0:53:12.90,0:53:16.27,pmk-screen-left,Screen,0000,0000,0000,,{\fad(1000,1)}Genji, Year 0
+Dialogue: 0,0:53:16.86,0:53:20.49,pmk-white-bottom-left,Screen,0000,0000,0000,,{\fad(400,1000)}Sanjou Riverbed
+Dialogue: 0,0:53:25.87,0:53:27.62,pmk-white-top-left,Screen,0000,0000,0000,,{\fad(400,1)}Masuya
+Dialogue: 0,0:53:30.71,0:53:35.86,pmk-flashback,Hijikata,0000,0000,0000,,Infiltrating the Masuya now \Nwill be the height of danger.
+Dialogue: 0,0:53:36.22,0:53:37.75,pmk-flashback,Yamazaki,0000,0000,0000,,I understand that.
+Dialogue: 0,0:53:37.75,0:53:40.86,pmk-flashback,Yamazaki,0000,0000,0000,,However, we're getting nowhere at this rate.
+Dialogue: 0,0:53:41.25,0:53:43.38,pmk-flashback,Hijikata,0000,0000,0000,,That doesn't mean you should act in haste.
+Dialogue: 0,0:53:43.38,0:53:48.71,pmk-flashback,Hijikata,0000,0000,0000,,Besides, if this won't work, then we \Ncan have the hairdresser's bow act.
+Dialogue: 0,0:53:51.27,0:53:53.00,pmk-italics,Yamazaki,0000,0000,0000,,This is the last time.
+Dialogue: 0,0:53:53.87,0:53:55.74,pmk-italics,Yamazaki,0000,0000,0000,,Failure is not an option.
+Dialogue: 0,0:54:02.01,0:54:03.28,pmk-main,Yamazaki,0000,0000,0000,,The Fuuma?!
+Dialogue: 0,0:54:25.62,0:54:28.34,pmk-main,Sara,0000,0000,0000,,Go home and tell the shogunate dogs this:
+Dialogue: 0,0:54:28.98,0:54:32.18,pmk-main,Sara,0000,0000,0000,,Boorish peeping will get you burned.
+Dialogue: 0,0:55:01.18,0:55:02.76,pmk-main,Yamazaki,0000,0000,0000,,I got it while escaping.
+Dialogue: 0,0:55:03.11,0:55:04.71,pmk-main,Yamazaki,0000,0000,0000,,You don't need to treat it.
+Dialogue: 0,0:55:05.57,0:55:07.60,pmk-main,Yamazaki,0000,0000,0000,,I'm sorry my will wasn't strong \Nenough to follow the code.
+Dialogue: 0,0:55:07.60,0:55:08.84,pmk-main,Ayu-nee,0000,0000,0000,,Forget the code.
+Dialogue: 0,0:55:09.47,0:55:12.81,pmk-main,Ayu-nee,0000,0000,0000,,There's nothing more pathetic than \Nabandoning your job halfway through
+Dialogue: 0,0:55:12.81,0:55:15.14,pmk-main,Ayu-nee,0000,0000,0000,,to go slit your stomach.
+Dialogue: 0,0:55:16.85,0:55:21.07,pmk-main,Ayu-nee,0000,0000,0000,,If you're going to die, then you \Ncan die after you've done a hundred
+Dialogue: 0,0:55:21.07,0:55:23.94,pmk-main,Ayu-nee,0000,0000,0000,,or two hundred jobs and gone \Nthrough real hardships.
+Dialogue: 0,0:55:24.42,0:55:26.79,pmk-main,Ayu-nee,0000,0000,0000,,You aren't a samurai.
+Dialogue: 0,0:55:31.24,0:55:34.99,pmk-main,Ayu-nee,0000,0000,0000,,You're a shinobi, and you \Nshouldn't confuse the two.
+Dialogue: 0,0:56:13.14,0:56:14.28,pmk-main,Yamazaki,0000,0000,0000,,Go away.
+Dialogue: 0,0:56:40.19,0:56:47.15,pmk-title2,Screen,0000,0000,0000,,{\fad(1000,1)}Kurogane
+Dialogue: 0,0:56:47.15,0:56:50.19,pmk-screen-left,Screen,0000,0000,0000,,{\fad(1,1000)}Keiou\NYear 4
+Dialogue: 0,0:56:47.15,0:56:50.19,pmk-screen-right,Screen,0000,0000,0000,,{\fad(1,1000)}January\N27th
+Dialogue: 0,0:56:53.24,0:56:56.16,pmk-white-bottom-left2,Screen,0000,0000,0000,,{\fad(150,600)}Fushimi Magistrate's Office
+Dialogue: 0,0:56:59.83,0:57:02.50,name2,Screen,0000,0000,0000,,{\fad(1,500)}Shinsengumi Vice Captain\N Hijikata Toshizou
+Dialogue: 0,0:57:05.92,0:57:09.05,name3,Screen,0000,0000,0000,,{\fad(300,150)}Yamazaki Susumu
+Dialogue: 0,0:57:07.57,0:57:09.71,pmk-main,Saitou,0000,0000,0000,,You certainly get tired of this, huh?
+Dialogue: 0,0:57:09.71,0:57:12.38,pmk-main,Saitou,0000,0000,0000,,When it goes on for over four hours.
+Dialogue: 0,0:57:10.80,0:57:13.89,name2,Screen,0000,0000,0000,,{\fad(300,150)}Yamaguchi Jirou{\fs22} (Saitou Hajime)
+Dialogue: 0,0:57:12.38,0:57:15.47,pmk-main,Yamazaki,0000,0000,0000,,Yeah. It's already the twilight hour.
+Dialogue: 0,0:57:16.15,0:57:21.19,pmk-main,Yamazaki,0000,0000,0000,,The sun's gone down, but it doesn't seem \Nlike they're breaking up for today either.
+Dialogue: 0,0:57:21.48,0:57:24.90,pmk-main,Yamazaki,0000,0000,0000,,I hear it's the same for \Nthe other squads too.
+Dialogue: 0,0:57:25.26,0:57:30.15,pmk-main,Saitou,0000,0000,0000,,I guess they're doing whatever they can \Nto keep us from going to the capital.
+Dialogue: 0,0:57:30.15,0:57:32.36,pmk-main,Sanosuke,0000,0000,0000,,Good grief.
+Dialogue: 0,0:57:32.36,0:57:34.82,pmk-main,Sanosuke,0000,0000,0000,,How long is this going to keep up?
+Dialogue: 0,0:57:34.82,0:57:36.59,pmk-main,Shinpachi,0000,0000,0000,,Calm down, Sano.
+Dialogue: 0,0:57:36.58,0:57:39.16,name4,Screen,0000,0000,0000,,{\fad(1,500)}Nagakura Shinpachi
+Dialogue: 0,0:57:36.95,0:57:40.77,pmk-main,Shinpachi,0000,0000,0000,,All the squads are being held \Nback and staring each other down.
+Dialogue: 0,0:57:40.77,0:57:43.37,pmk-main,Shinpachi,0000,0000,0000,,Whichever side decides \Nto start something first
+Dialogue: 0,0:57:41.91,0:57:44.54,name5,Screen,0000,0000,0000,,{\fad(1,500)}Harada Sanosuke
+Dialogue: 0,0:57:43.37,0:57:46.62,pmk-main,Shinpachi,0000,0000,0000,,will be setting off the signal fires for war.
+Dialogue: 0,0:57:47.70,0:57:50.29,pmk-main,Army,0000,0000,0000,,We're honored to have the reinforcements!
+Dialogue: 0,0:57:50.29,0:57:53.19,pmk-main,Hijikata,0000,0000,0000,,When is the firearm unit arriving?
+Dialogue: 0,0:57:54.19,0:57:57.97,pmk-main,Army,0000,0000,0000,,Worry not, Hijikata.\NThose Satsuma peasant samurai
+Dialogue: 0,0:57:57.97,0:58:01.05,pmk-main,Army,0000,0000,0000,,don't have the guts to oppose the Tokugawa.
+Dialogue: 0,0:58:01.76,0:58:06.88,pmk-main,Army,0000,0000,0000,,By tomorrow, Tokugawa's forces will \Nbe calmly marching on the capital.
+Dialogue: 0,0:58:07.19,0:58:11.15,map2-1,MapTopScreenLeft,0000,0000,0000,,Gokounomiya Shrine
+Dialogue: 0,0:58:07.19,0:58:11.15,map2-2,MapBottomScreenRight,0000,0000,0000,,Fushimi Magistrate's Office
+Dialogue: 0,0:58:07.58,0:58:11.16,pmk-main,Shimada,0000,0000,0000,,Apparently the Satsuma Army's \Ndrawing their lines at Gokounomiya.
+Dialogue: 0,0:58:11.16,0:58:14.44,pmk-main,Hijikata,0000,0000,0000,,The fact they've secured the \Nnorthern high ground will hurt.
+Dialogue: 0,0:58:14.44,0:58:15.37,pmk-main,Shimada,0000,0000,0000,,Yes.
+Dialogue: 0,0:58:15.36,0:58:18.03,name2,Screen,0000,0000,0000,,{\fad(1,500)}Shimada Kai
+Dialogue: 0,0:58:15.69,0:58:18.49,pmk-main,Shimada,0000,0000,0000,,With our Shinsengumi, the Aizu clan,
+Dialogue: 0,0:58:18.49,0:58:21.46,pmk-main,Shimada,0000,0000,0000,,and the Tokugawa Army, \Nwe'll have roughly 15,000.
+Dialogue: 0,0:58:21.83,0:58:25.94,pmk-main,Shimada,0000,0000,0000,,Even with the Tosa clan, the Satchou army\N has about four to five thousand.
+Dialogue: 0,0:58:26.80,0:58:29.88,pmk-main,Shimada,0000,0000,0000,,Even though we have more soldiers,
+Dialogue: 0,0:58:29.88,0:58:34.11,pmk-main,Shimada,0000,0000,0000,,I'm worried about the Tokugawa's naivety.
+Dialogue: 0,0:58:34.11,0:58:38.10,pmk-main,Hijikata,0000,0000,0000,,Looks like they fully expect\Nthere won't be any battle.
+Dialogue: 0,0:58:39.24,0:58:43.39,pmk-main,Saitou,0000,0000,0000,,The Satsuma are likely \Nto stick to their gunfire.
+Dialogue: 0,0:58:45.36,0:58:47.10,pmk-main,Saitou,0000,0000,0000,,That reminds me...
+Dialogue: 0,0:58:47.10,0:58:48.77,pmk-main,Saitou,0000,0000,0000,,You own one too, don't you?
+Dialogue: 0,0:58:49.12,0:58:50.02,pmk-main,Yamazaki,0000,0000,0000,,Yes.
+Dialogue: 0,0:58:53.86,0:58:55.62,pmk-flashback,Tatsunosuke,0000,0000,0000,,Here's the gun I promised,
+Dialogue: 0,0:58:55.62,0:58:57.34,pmk-flashback,Tatsunosuke,0000,0000,0000,,though it's a prototype.
+Dialogue: 0,0:58:57.82,0:58:59.53,pmk-flashback,Yamazaki,0000,0000,0000,,It's lighter than I expected.
+Dialogue: 0,0:59:00.28,0:59:01.81,pmk-main,Yamazaki,0000,0000,0000,,If this is going to happen,
+Dialogue: 0,0:59:01.81,0:59:06.17,pmk-main,Yamazaki,0000,0000,0000,,it needs to happen soon or \Nthey'll come back on us.
+Dialogue: 0,0:59:06.94,0:59:08.73,pmk-main,Saitou,0000,0000,0000,,The Ichimura brothers?
+Dialogue: 0,0:59:13.09,0:59:15.98,pmk-main,Saitou,0000,0000,0000,,I'll make one prediction.
+Dialogue: 0,0:59:16.76,0:59:20.72,pmk-main,Saitou,0000,0000,0000,,We will see them once \Nagain on the battlefield.
+Dialogue: 0,0:59:20.72,0:59:24.90,pmk-main,Saitou,0000,0000,0000,,But if they happen to be in \Ndanger when that time comes...
+Dialogue: 0,0:59:24.90,0:59:26.53,pmk-main,Saitou,0000,0000,0000,,you won't need to worry about them.
+Dialogue: 0,0:59:27.94,0:59:33.35,pmk-main,Saitou,0000,0000,0000,,I'll protect Ichimura Tetsunosuke and \NIchimura Tatsunosuke with my life.
+Dialogue: 0,0:59:33.69,0:59:38.68,pmk-main,Saitou,0000,0000,0000,,You just focus on your \Nmission and your own safety.
+Dialogue: 0,0:59:39.95,0:59:43.32,pmk-main,Yamazaki,0000,0000,0000,,I'll take your advice to heart.
+Dialogue: 0,0:59:43.81,0:59:46.35,pmk-main,Yamazaki,0000,0000,0000,,Can I say one thing as well?
+Dialogue: 0,0:59:48.15,0:59:53.39,pmk-main,Yamazaki,0000,0000,0000,,It used to be your policy not to talk \Nabout the future of individuals.
+Dialogue: 0,0:59:53.39,0:59:56.33,pmk-main,Yamazaki,0000,0000,0000,,Yet here you are giving me \Na prediction and advice.
+Dialogue: 0,0:59:56.71,0:59:58.35,pmk-main,Yamazaki,0000,0000,0000,,You've changed a lot.
+Dialogue: 0,1:00:00.55,1:00:04.52,pmk-main,Yamazaki,0000,0000,0000,,Was Ichimura Tetsunosuke \Nthe one to change you?
+Dialogue: 0,1:00:11.81,1:00:15.73,pmk-flashback,Saitou,0000,0000,0000,,Whether I do anything or not, \Nthe progress of history...
+Dialogue: 0,1:00:15.73,1:00:17.70,pmk-flashback,Tetsunosuke,0000,0000,0000,,I don't care about that!
+Dialogue: 0,1:00:17.70,1:00:20.06,pmk-flashback,Tetsunosuke,0000,0000,0000,,This is reality for you and me right now!
+Dialogue: 0,1:00:20.06,1:00:23.25,pmk-flashback,Tetsunosuke,0000,0000,0000,,If you refuse to act, then \NI won't have any future!
+Dialogue: 0,1:00:24.63,1:00:27.52,pmk-flashback,Tetsunosuke,0000,0000,0000,,Listen, don't quit the Shinsengumi.
+Dialogue: 0,1:00:28.13,1:00:30.16,pmk-flashback,Tetsunosuke,0000,0000,0000,,Even if that organization \Nbecomes hell in the future,
+Dialogue: 0,1:00:30.16,1:00:33.23,pmk-flashback,Tetsunosuke,0000,0000,0000,,so long as you and your knowledge \Nof the future are there with me,
+Dialogue: 0,1:00:33.83,1:00:36.89,pmk-flashback,Tetsunosuke,0000,0000,0000,,then I plan to stay there, too.
+Dialogue: 0,1:00:37.54,1:00:38.29,pmk-flashback,Tetsunosuke,0000,0000,0000,,Thank you.
+Dialogue: 0,1:00:38.87,1:00:40.09,pmk-flashback,Tetsunosuke,0000,0000,0000,,For saving me.
+Dialogue: 0,1:00:42.59,1:00:43.67,pmk-flashback,Saitou,0000,0000,0000,,That's...
+Dialogue: 0,1:00:44.34,1:00:47.12,pmk-flashback,Saitou,0000,0000,0000,,That's my line.
+Dialogue: 0,1:00:51.70,1:00:53.06,pmk-main,Saitou,0000,0000,0000,,Good guess.
+Dialogue: 0,1:00:55.23,1:00:58.23,pmk-main,Yamazaki,0000,0000,0000,,It's the same for me.
+Dialogue: 0,1:00:58.62,1:01:03.11,pmk-main,Yamazaki,0000,0000,0000,,Which is why I'll probably take the \Nsame action as Captain Yamaguchi.
+Dialogue: 0,1:01:05.06,1:01:07.55,pmk-main,Saitou,0000,0000,0000,,Yeah, you're already...
+Dialogue: 0,1:01:12.19,1:01:13.67,pmk-italics,Hijikata,0000,0000,0000,,It's started?!
+Dialogue: 0,1:01:13.67,1:01:15.13,battle,Screen,0000,0000,0000,,Battle of Toba-Fushimi
+Dialogue: 0,1:01:15.13,1:01:17.34,pmk-white-top-right-lower,Screen,0000,0000,0000,,{\fad(1,50)}Toba\N Highway
+Dialogue: 0,1:01:22.01,1:01:23.72,pmk-white-top-right-lower,Screen,0000,0000,0000,,{\fad(1,50)}Fushimi\NHighway
+Dialogue: 0,1:01:31.29,1:01:36.43,pmk-main,Sanosuke,0000,0000,0000,,Shinsengumi, squad captain \Nof unit ten, Harada Sanosuke!
+Dialogue: 0,1:01:38.38,1:01:40.65,pmk-main,Shinpachi,0000,0000,0000,,Same, squad captain of unit two,
+Dialogue: 0,1:01:41.77,1:01:43.61,pmk-main,Shinpachi,0000,0000,0000,,Nagakura Shinpachi.
+Dialogue: 0,1:01:47.58,1:01:50.64,pmk-main,Shinpachi,0000,0000,0000,,My spear does more than just thrust!
+Dialogue: 0,1:02:04.31,1:02:07.92,pmk-main,Sanosuke,0000,0000,0000,,Damn it! The tables have turned this fast?!
+Dialogue: 0,1:02:07.92,1:02:11.59,pmk-main,Shinpachi,0000,0000,0000,,Yeah, there's no contest \Nbetween a sword and a gun.
+Dialogue: 0,1:02:12.31,1:02:15.85,pmk-main,Shinpachi,0000,0000,0000,,Maybe the age of these \Nthings is already over.
+Dialogue: 0,1:02:19.02,1:02:21.86,pmk-main,Man,0000,0000,0000,,Battle's broken out in the south!
+Dialogue: 0,1:02:21.86,1:02:23.45,pmk-main,Woman,0000,0000,0000,,At this hour?!
+Dialogue: 0,1:02:23.45,1:02:26.61,pmk-main,Man,0000,0000,0000,,If they break through at night, \Nit'll be too terrible to watch!
+Dialogue: 0,1:02:26.62,1:02:28.53,name6,Screen,0000,0000,0000,,Ichimura Tatsunosuke
+Dialogue: 0,1:02:27.02,1:02:28.53,pmk-italics,Tatsunosuke,0000,0000,0000,,It's started.
+Dialogue: 0,1:02:31.72,1:02:32.82,pmk-main,Tatsunosuke,0000,0000,0000,,Tetsu!
+Dialogue: 0,1:02:33.64,1:02:35.52,pmk-main,Tatsunosuke,0000,0000,0000,,You're late!
+Dialogue: 0,1:02:35.52,1:02:36.49,pmk-main,Tatsunosuke,0000,0000,0000,,Wh-What happened?
+Dialogue: 0,1:02:39.32,1:02:42.34,pmk-main,Tatsunosuke,0000,0000,0000,,What happened to buying her out?
+Dialogue: 0,1:02:42.34,1:02:44.84,pmk-main,Tetsunosuke,0000,0000,0000,,I need to find... the litter.
+Dialogue: 0,1:02:45.22,1:02:48.43,pmk-main,Tetsunosuke,0000,0000,0000,,I need to go after it, the litter...
+Dialogue: 0,1:02:47.59,1:02:50.47,name6,Screen,0000,0000,0000,,{\fad(150,1000)}Ichimura Tetsunosuke
+Dialogue: 0,1:02:48.87,1:02:49.89,pmk-main,Tetsu,0000,0000,0000,,Saya...
+Dialogue: 0,1:02:51.78,1:02:53.03,pmk-main,Tetsu,0000,0000,0000,,Saya's...
+Dialogue: 0,1:02:53.03,1:02:56.27,pmk-flashback,Tetsu,0000,0000,0000,,Saya's been bought out?
+Dialogue: 0,1:02:56.60,1:02:57.57,pmk-flashback,Owner,0000,0000,0000,,Yeah.
+Dialogue: 0,1:02:57.57,1:02:59.98,pmk-flashback,Tetsunosuke,0000,0000,0000,,Wh-When?!
+Dialogue: 0,1:03:00.40,1:03:01.33,pmk-flashback,Tetsunosuke,0000,0000,0000,,By who?!
+Dialogue: 0,1:03:01.33,1:03:03.53,pmk-flashback,Owner,0000,0000,0000,,I can't tell you that.
+Dialogue: 0,1:03:03.53,1:03:07.40,pmk-flashback,Owner,0000,0000,0000,,That would cause trouble for \Nthe family she's marrying into.
+Dialogue: 0,1:03:08.23,1:03:10.91,pmk-flashback,Tetsunosuke,0000,0000,0000,,Marrying into?
+Dialogue: 0,1:03:12.33,1:03:15.91,pmk-flashback,Tetsunosuke,0000,0000,0000,,Are you saying Saya is getting married?
+Dialogue: 0,1:03:15.91,1:03:20.61,pmk-flashback,Owner,0000,0000,0000,,Tetsunosuke-han, I know how things \Nwere between you and Saya.
+Dialogue: 0,1:03:20.61,1:03:25.96,pmk-flashback,Owner,0000,0000,0000,,But that girl chose realistic \Nhappiness after agonizing over it.
+Dialogue: 0,1:03:27.36,1:03:31.47,pmk-flashback,Owner,0000,0000,0000,,So please, don't stir things \Nup any further than this.
+Dialogue: 0,1:03:36.22,1:03:39.71,pmk-flashback,Owner,0000,0000,0000,,The next time you fall \Nin love with someone...
+Dialogue: 0,1:03:39.71,1:03:43.89,pmk-flashback,Owner,0000,0000,0000,,you shouldn't wait to make her yours.
+Dialogue: 0,1:03:50.31,1:03:53.68,pmk-flashback,Tetsunosuke,0000,0000,0000,,Saya, are you there?
+Dialogue: 0,1:03:54.81,1:03:55.90,pmk-flashback,Tetsunosuke,0000,0000,0000,,It's me.
+Dialogue: 0,1:03:56.53,1:03:58.38,pmk-flashback,Tetsunosuke,0000,0000,0000,,Are you really gone already?
+Dialogue: 0,1:03:59.37,1:04:01.47,pmk-flashback,Tetsunosuke,0000,0000,0000,,Will I never see you again?
+Dialogue: 0,1:04:01.47,1:04:02.52,pmk-flashback,Tetsunosuke,0000,0000,0000,,Saya...
+Dialogue: 0,1:04:02.95,1:04:04.02,pmk-flashback,Tetsunosuke,0000,0000,0000,,Saya!
+Dialogue: 0,1:04:04.02,1:04:05.84,pmk-flashback,Ohana,0000,0000,0000,,The litter! Go after the litter!
+Dialogue: 0,1:04:09.53,1:04:11.51,pmk-flashback,Ohana,0000,0000,0000,,Osaya only just left!
+Dialogue: 0,1:04:11.51,1:04:13.90,pmk-flashback,Ohana,0000,0000,0000,,If you go after her, you \Nmight still make it in time!
+Dialogue: 0,1:04:14.49,1:04:15.50,pmk-flashback,Tetsunosuke,0000,0000,0000,,Ohana?
+Dialogue: 0,1:04:15.50,1:04:16.73,pmk-flashback,Okami,0000,0000,0000,,Hey, stop.
+Dialogue: 0,1:04:16.73,1:04:17.89,pmk-flashback,Okami,0000,0000,0000,,Ohana!
+Dialogue: 0,1:04:16.73,1:04:17.89,pmk-flashback,Ohana,0000,0000,0000,,South!
+Dialogue: 0,1:04:17.89,1:04:20.98,pmk-flashback,Ohana,0000,0000,0000,,Go after the litter heading south!
+Dialogue: 0,1:04:24.76,1:04:25.97,pmk-flashback,Ohana,0000,0000,0000,,You idiot.
+Dialogue: 0,1:04:27.52,1:04:30.25,pmk-flashback,Ohana,0000,0000,0000,,You were too late in coming to get her...
+Dialogue: 0,1:04:30.78,1:04:32.05,pmk-flashback,Ohana,0000,0000,0000,,Idiot.
+Dialogue: 0,1:04:33.84,1:04:38.94,pmk-main,Tatsunosuke,0000,0000,0000,,So then you've been searching around \Nfor that litter until it got this late?
+Dialogue: 0,1:04:39.34,1:04:41.34,pmk-main,Tetsunosuke,0000,0000,0000,,But I couldn't find it...
+Dialogue: 0,1:04:41.92,1:04:44.08,pmk-main,Tetsunosuke,0000,0000,0000,,I need to search further south...
+Dialogue: 0,1:04:44.08,1:04:45.59,pmk-main,Tatsunosuke,0000,0000,0000,,What are you saying?!
+Dialogue: 0,1:04:45.59,1:04:47.91,pmk-main,Tatsunosuke,0000,0000,0000,,The battle's already started to the south!
+Dialogue: 0,1:04:47.91,1:04:49.34,pmk-main,Tetsunosuke,0000,0000,0000,,That's all the more reason!
+Dialogue: 0,1:04:49.34,1:04:51.86,pmk-main,Tetsunosuke,0000,0000,0000,,I have to stop her!
+Dialogue: 0,1:04:52.47,1:04:53.82,pmk-main,Tetsunosuke,0000,0000,0000,,From heading south!
+Dialogue: 0,1:04:54.49,1:04:56.27,pmk-main,Tetsunosuke,0000,0000,0000,,And from getting married!
+Dialogue: 0,1:05:00.51,1:05:02.95,pmk-main,Tatsunosuke,0000,0000,0000,,All right, let's go look for her.
+Dialogue: 0,1:05:11.67,1:05:14.36,pmk-main,Shinpachi,0000,0000,0000,,We're completely surrounded.
+Dialogue: 0,1:05:14.36,1:05:16.30,pmk-main,Shinpachi,0000,0000,0000,,I don't care if it's a storm \Nshutter or a tatami mat,
+Dialogue: 0,1:05:16.30,1:05:18.50,pmk-main,Shinpachi,0000,0000,0000,,just bring us something to deflect bullets!
+Dialogue: 0,1:05:18.73,1:05:19.50,pmk-main,Shinpachi,0000,0000,0000,,Yes, sir!
+Dialogue: 0,1:05:21.57,1:05:23.05,pmk-main,Sanosuke,0000,0000,0000,,Damn it!
+Dialogue: 0,1:05:23.05,1:05:27.10,pmk-main,Sanosuke,0000,0000,0000,,Come face my long weapon \Ndirectly, you Satsuma bumpkins!
+Dialogue: 0,1:05:29.02,1:05:30.21,pmk-main,Sanosuke,0000,0000,0000,,What?!
+Dialogue: 0,1:05:35.22,1:05:36.27,pmk-main,Soldier,0000,0000,0000,,Cannons!
+Dialogue: 0,1:05:36.27,1:05:37.48,pmk-main,Soldier,0000,0000,0000,,Where did they get those?!
+Dialogue: 0,1:05:38.20,1:05:41.68,pmk-main,Shimada,0000,0000,0000,,They're bombarding us from Gokounomiya \Non the northern high ground!
+Dialogue: 0,1:05:52.51,1:05:53.94,pmk-main,Soldier,0000,0000,0000,,Captain Yamaguchi,
+Dialogue: 0,1:05:54.33,1:05:58.02,pmk-main,Soldier,0000,0000,0000,,we've fortified the rear of Gokounomiya \Nwith firearm units as well.
+Dialogue: 0,1:05:58.02,1:06:00.28,pmk-main,Soldier,0000,0000,0000,,I don't think there's anywhere \Nthey could cut through.
+Dialogue: 0,1:06:00.77,1:06:01.73,pmk-main,Yamazaki,0000,0000,0000,,Captain!
+Dialogue: 0,1:06:03.67,1:06:05.75,pmk-main,Saitou,0000,0000,0000,,What is it, Yamazaki-kun?
+Dialogue: 0,1:06:05.75,1:06:09.29,pmk-main,Yamazaki,0000,0000,0000,,It looks like some farmers were \Nleft behind under that cliff.
+Dialogue: 0,1:06:09.80,1:06:13.35,pmk-main,Yamazaki,0000,0000,0000,,They can't go anywhere since they're \Nin the enemy's firing range.
+Dialogue: 0,1:06:13.35,1:06:15.40,pmk-main,Soldier,0000,0000,0000,,That's Mutou, isn't it?
+Dialogue: 0,1:06:15.40,1:06:17.19,pmk-main,Soldier,0000,0000,0000,,He was late getting out?!
+Dialogue: 0,1:06:17.19,1:06:17.79,pmk-main,Yamazaki,0000,0000,0000,,In that case...
+Dialogue: 0,1:06:19.16,1:06:20.73,pmk-main,Yamazaki,0000,0000,0000,,let's go rescue him.
+Dialogue: 0,1:06:28.08,1:06:29.60,pmk-main,Mutou,0000,0000,0000,,Yamazaki-sensei.
+Dialogue: 0,1:06:32.00,1:06:33.72,pmk-main,Yamazaki,0000,0000,0000,,Please show me your wounds.
+Dialogue: 0,1:06:35.07,1:06:38.63,pmk-main,Yamazaki,0000,0000,0000,,Thanks to your armor, the bullet \Nstopped before before going too deep.
+Dialogue: 0,1:06:39.02,1:06:41.48,pmk-main,Yamazaki,0000,0000,0000,,All that's left now is to stop the bleeding.
+Dialogue: 0,1:06:42.56,1:06:43.84,pmk-main,Yamazaki,0000,0000,0000,,Can you move?
+Dialogue: 0,1:06:43.84,1:06:44.96,pmk-main,Mutou,0000,0000,0000,,Yes.
+Dialogue: 0,1:06:49.84,1:06:51.59,pmk-main,Satsuma,0000,0000,0000,,Huh? A smoke screen?
+Dialogue: 0,1:06:51.59,1:06:53.42,pmk-main,Satsuma,0000,0000,0000,,What an old school tactic.
+Dialogue: 0,1:06:55.26,1:06:55.98,pmk-main,Satsuma,0000,0000,0000,,Fire!
+Dialogue: 0,1:06:55.98,1:06:57.30,pmk-main,Satsuma,0000,0000,0000,,Fire back!
+Dialogue: 0,1:07:00.56,1:07:02.26,pmk-main,Soldier,0000,0000,0000,,Are you all right, Mutou?
+Dialogue: 0,1:07:02.26,1:07:03.23,pmk-main,Mutou,0000,0000,0000,,Yes.
+Dialogue: 0,1:07:03.23,1:07:04.77,pmk-main,Soldier,0000,0000,0000,,That's Yamazaki-sensei for you!
+Dialogue: 0,1:07:05.57,1:07:07.39,pmk-main,Mutou,0000,0000,0000,,Thank you very much.
+Dialogue: 0,1:07:06.27,1:07:09.15,dead2,Screen,0000,0000,0000,,{\fad(150,150)}Keiou Year 4, January 31st - Mutou Kazunoshin, Dead\N Keiou, Year 4, February 4th - Yamazaki Susumu, Dead
+Dialogue: 0,1:07:09.10,1:07:11.51,pmk-main,Soldier,0000,0000,0000,,Come on, Mutou. This way.
+Dialogue: 0,1:07:11.51,1:07:12.90,pmk-main,Soldier,0000,0000,0000,,Careful.
+Dialogue: 0,1:07:17.87,1:07:19.58,pmk-main,Army,0000,0000,0000,,Hurry up and put out the fire!
+Dialogue: 0,1:07:19.58,1:07:23.17,pmk-main,Army,0000,0000,0000,,Regroup the spear troops and cut \Nthrough the Satsuma at once!
+Dialogue: 0,1:07:23.57,1:07:26.92,pmk-main,Hijikata,0000,0000,0000,,Shimada, send a messenger! Retreat!
+Dialogue: 0,1:07:26.92,1:07:27.86,pmk-main,Shimada,0000,0000,0000,,Huh?
+Dialogue: 0,1:07:27.86,1:07:29.60,pmk-main,Army,0000,0000,0000,,Have you turned coward, Hijikata?!
+Dialogue: 0,1:07:29.60,1:07:32.77,pmk-main,Army,0000,0000,0000,,Once we break through the dozen \Nor so firearms in front, we'll—
+Dialogue: 0,1:07:32.77,1:07:33.87,pmk-main,Hijikata,0000,0000,0000,,A firearm...
+Dialogue: 0,1:07:34.31,1:07:38.96,pmk-main,Hijikata,0000,0000,0000,,can be used to take a soldier out of \Nthe fight with a single bullet!
+Dialogue: 0,1:07:39.47,1:07:44.52,pmk-main,Hijikata,0000,0000,0000,,If you rush in with swords and spears and \Nno plan, you might as well be going unarmed!
+Dialogue: 0,1:07:45.02,1:07:46.35,pmk-main,Army,0000,0000,0000,,Unarmed...
+Dialogue: 0,1:07:46.72,1:07:48.21,pmk-main,Yamazaki,0000,0000,0000,,Do we fall back south?
+Dialogue: 0,1:07:48.73,1:07:49.56,pmk-main,Saitou,0000,0000,0000,,To Yodo, huh?
+Dialogue: 0,1:07:49.89,1:07:50.60,pmk-main,Yamazaki,0000,0000,0000,,Huh?
+Dialogue: 0,1:07:51.21,1:07:54.13,pmk-main,Saitou,0000,0000,0000,,Yodo Castle is an impenetrable fortress.
+Dialogue: 0,1:07:54.13,1:07:58.38,pmk-main,Saitou,0000,0000,0000,,If we regroup our ranks there and \Nwait for reinforcements from Osaka,
+Dialogue: 0,1:07:59.34,1:08:00.75,pmk-main,Saitou,0000,0000,0000,,we might have a chance.
+Dialogue: 0,1:08:07.33,1:08:09.25,pmk-screen-right,Screen,0000,0000,0000,,{\fad(500,1)}January\N28th
+Dialogue: 0,1:08:14.87,1:08:18.26,pmk-flashback,Tetsunosuke,0000,0000,0000,,Saya's my precious friend.
+Dialogue: 0,1:08:18.26,1:08:20.48,pmk-flashback,Yamazaki,0000,0000,0000,,In that case, you wouldn't mind, would you?
+Dialogue: 0,1:08:20.48,1:08:21.14,pmk-flashback,Tetsunosuke,0000,0000,0000,,Mind what?
+Dialogue: 0,1:08:21.52,1:08:25.90,pmk-flashback,Yamazaki,0000,0000,0000,,You wouldn't mind it if Osaya \Ngot married to someone else?
+Dialogue: 0,1:08:30.47,1:08:32.27,pmk-main,Tatsunosuke,0000,0000,0000,,Hey! Are you okay?!
+Dialogue: 0,1:08:36.16,1:08:37.41,pmk-main,Tatsunosuke,0000,0000,0000,,Tetsu...
+Dialogue: 0,1:08:38.11,1:08:42.85,pmk-main,Tetsunosuke,0000,0000,0000,,What have I been doing all this time?
+Dialogue: 0,1:08:43.28,1:08:45.49,pmk-main,Tetsunosuke,0000,0000,0000,,I had plenty of time.
+Dialogue: 0,1:08:45.49,1:08:48.57,pmk-main,Tetsunosuke,0000,0000,0000,,Everyone even gave me the push I needed.
+Dialogue: 0,1:08:50.26,1:08:52.38,pmk-main,Tetsunosuke,0000,0000,0000,,I thought I could always see \Nher whenever I wanted to.
+Dialogue: 0,1:08:53.08,1:08:55.64,pmk-main,Tetsunosuke,0000,0000,0000,,I thought things with Saya \Nwould stay that way forever...
+Dialogue: 0,1:08:57.64,1:08:59.04,pmk-main,Tetsunosuke,0000,0000,0000,,I want to hit someone...
+Dialogue: 0,1:09:14.16,1:09:18.68,pmk-main,Sanosuke,0000,0000,0000,,Oh, that's the Saitou—no, the Yamaguchi squad.
+Dialogue: 0,1:09:18.68,1:09:20.37,pmk-main,Shinpachi,0000,0000,0000,,Looks like they're safe.
+Dialogue: 0,1:09:21.19,1:09:24.78,pmk-main,Saitou,0000,0000,0000,,I thought you'd already be \Ninside Yodo Castle a while ago.
+Dialogue: 0,1:09:24.78,1:09:29.28,pmk-main,Hijikata,0000,0000,0000,,An army magistrate's already gone ahead \Nto request entry into the castle.
+Dialogue: 0,1:09:29.28,1:09:31.94,pmk-main,Hijikata,0000,0000,0000,,Our Shinsengumi's the rear guard.
+Dialogue: 0,1:09:31.94,1:09:37.17,pmk-main,Hijikata,0000,0000,0000,,The Satchou bastards are attacking \Nfrom Toba as well as Fushimi.
+Dialogue: 0,1:09:37.17,1:09:40.84,pmk-main,Hijikata,0000,0000,0000,,On top of that, we've lost many comrades.
+Dialogue: 0,1:09:40.84,1:09:44.70,pmk-main,Hijikata,0000,0000,0000,,I doubt we'll have an easy \Ntime in Yodo Castle either.
+Dialogue: 0,1:09:48.47,1:09:51.60,pmk-main,Shinpachi,0000,0000,0000,,The gunshot wound's festering, huh?
+Dialogue: 0,1:09:51.60,1:09:53.51,pmk-main,Sanosuke,0000,0000,0000,,Looks awfully painful.
+Dialogue: 0,1:09:53.80,1:09:56.87,pmk-main,Yamazaki,0000,0000,0000,,I can't treat it well enough here,
+Dialogue: 0,1:09:56.87,1:10:00.39,pmk-main,Yamazaki,0000,0000,0000,,but once we get inside Yodo Castle, \Nthey should have the necessary supplies.
+Dialogue: 0,1:10:01.51,1:10:04.17,pmk-main,Yamazaki,0000,0000,0000,,I'll keep Mutou-san going until then.
+Dialogue: 0,1:10:04.50,1:10:06.83,pmk-main,Sanosuke,0000,0000,0000,,We're counting on you, Yamazaki-sensei.
+Dialogue: 0,1:10:08.12,1:10:10.08,pmk-screen-left,Screen,0000,0000,0000,,Keiou \NYear 4
+Dialogue: 0,1:10:08.12,1:10:10.08,pmk-screen-right,Screen,0000,0000,0000,,January \N29th
+Dialogue: 0,1:10:10.07,1:10:12.70,pmk-main,Hijikata,0000,0000,0000,,What do you mean we can't enter the castle?!
+Dialogue: 0,1:10:13.32,1:10:18.00,pmk-main,Army,0000,0000,0000,,The clan leader, Inaba, \Nrefused to grant us entry.
+Dialogue: 0,1:10:18.00,1:10:21.34,pmk-main,Hijikata,0000,0000,0000,,Why? The Yodo domain is \Non Tokugawa's side, right?
+Dialogue: 0,1:10:21.34,1:10:22.98,pmk-main,Hijikata,0000,0000,0000,,Did they betray us?
+Dialogue: 0,1:10:22.98,1:10:24.58,pmk-main,Army,0000,0000,0000,,The brocade flag...
+Dialogue: 0,1:10:24.58,1:10:28.42,pmk-main,Army,0000,0000,0000,,The Satsuma have raised \Nthe brocade flag.
+Dialogue: 0,1:10:34.34,1:10:35.60,pmk-main,Sanosuke,0000,0000,0000,,Flag?
+Dialogue: 0,1:10:35.60,1:10:38.14,pmk-main,Shinpachi,0000,0000,0000,,Proof they're the emperor's army.
+Dialogue: 0,1:10:38.14,1:10:41.28,pmk-main,Shinpachi,0000,0000,0000,,Which makes us the villains for opposing them.
+Dialogue: 0,1:10:41.93,1:10:44.15,pmk-main,Sanosuke,0000,0000,0000,,Why are we the villains?
+Dialogue: 0,1:10:46.41,1:10:48.51,pmk-main,Solder,0000,0000,0000,,Th-This isn't funny!
+Dialogue: 0,1:10:48.51,1:10:51.15,pmk-main,Solder,0000,0000,0000,,Can we survive if we've made \Nan enemy of the emperor?
+Dialogue: 0,1:10:51.15,1:10:54.12,pmk-main,Solder,0000,0000,0000,,I only became a soldier to feed myself!
+Dialogue: 0,1:10:54.12,1:10:55.07,pmk-main,Solder,0000,0000,0000,,Me too, me too!
+Dialogue: 0,1:10:59.47,1:11:01.34,pmk-main,Hijikata,0000,0000,0000,,Where are you going?
+Dialogue: 0,1:11:01.66,1:11:03.48,pmk-main,Army,0000,0000,0000,,I'm heading back to my homeland.
+Dialogue: 0,1:11:03.48,1:11:05.29,pmk-main,Army,0000,0000,0000,,This battle's finished.
+Dialogue: 0,1:11:06.88,1:11:09.65,pmk-main,Hijikata,0000,0000,0000,,There's nothing we can do about \Nthe scrounged-up foot soldiers.
+Dialogue: 0,1:11:09.97,1:11:14.07,pmk-main,Hijikata,0000,0000,0000,,However, you are a vassal of the shogun,
+Dialogue: 0,1:11:14.07,1:11:17.64,pmk-main,Hijikata,0000,0000,0000,,so is it not your duty to fight for the Tokugawa \Neven if you're the last soldier remaining?!
+Dialogue: 0,1:11:18.93,1:11:19.98,pmk-main,Army,0000,0000,0000,,Duty...
+Dialogue: 0,1:11:20.88,1:11:24.19,pmk-main,Army,0000,0000,0000,,I see you quite enjoy samurai skits.
+Dialogue: 0,1:11:24.19,1:11:26.20,pmk-main,Army,0000,0000,0000,,You base-bred stray dogs.
+Dialogue: 0,1:11:27.25,1:11:29.16,pmk-main,Sanosuke,0000,0000,0000,,Stray dogs?!
+Dialogue: 0,1:11:30.14,1:11:33.97,pmk-main,Sanosuke,0000,0000,0000,,If the imperial flag's been raised, then \Nvarious clans will side with the Satchou.
+Dialogue: 0,1:11:34.37,1:11:36.51,pmk-main,Sanosuke,0000,0000,0000,,However, that's not betrayal.
+Dialogue: 0,1:11:36.82,1:11:39.30,pmk-main,Sanosuke,0000,0000,0000,,Unlike you base-bred stray dogs,
+Dialogue: 0,1:11:39.30,1:11:42.27,pmk-main,Sanosuke,0000,0000,0000,,we cannot afford to be labeled \Nrebels and disgrace our families!
+Dialogue: 0,1:11:44.96,1:11:46.22,pmk-main,Hijikata,0000,0000,0000,,In that case,
+Dialogue: 0,1:11:46.22,1:11:49.29,pmk-main,Hijikata,0000,0000,0000,,we'll just do as we please.
+Dialogue: 0,1:11:50.53,1:11:52.47,pmk-main,Army,0000,0000,0000,,D-Do what you want!
+Dialogue: 0,1:12:15.73,1:12:17.03,pmk-main,Shimada,0000,0000,0000,,Vice Captain.
+Dialogue: 0,1:12:17.68,1:12:20.24,pmk-main,Hijikata,0000,0000,0000,,We'll have to head to Osaka.
+Dialogue: 0,1:12:20.65,1:12:24.15,pmk-main,Hijikata,0000,0000,0000,,Tokugawa Yoshinobu should \Nbe in that castle, too.
+Dialogue: 0,1:12:24.15,1:12:29.29,pmk-main,Hijikata,0000,0000,0000,,Our soldiers will be at peak morale \Nonce they're with their shogun again.
+Dialogue: 0,1:12:29.29,1:12:32.88,pmk-main,Hijikata,0000,0000,0000,,Besides, Kondou-san and \NSouji-san are both there too.
+Dialogue: 0,1:12:32.88,1:12:37.51,pmk-main,Hijikata,0000,0000,0000,,Whatever's going on with the imperial flag, \Nhonor is on our side in this battle.
+Dialogue: 0,1:12:38.16,1:12:40.41,pmk-main,Hijikata,0000,0000,0000,,So we can't afford to lose.
+Dialogue: 0,1:12:44.36,1:12:45.76,pmk-main,Kondou,0000,0000,0000,,Did you hear?
+Dialogue: 0,1:12:45.76,1:12:48.90,pmk-main,Okita,0000,0000,0000,,Yes, just now. From Matsumoto-sensei.
+Dialogue: 0,1:12:49.26,1:12:52.46,pmk-main,Okita,0000,0000,0000,,Apparently the Satchou army \Nhas raised the imperial flag.
+Dialogue: 0,1:12:52.46,1:12:57.06,pmk-main,Matsumoto,0000,0000,0000,,Sorry, but the people in the castle \Nweren't able to give me an idea of
+Dialogue: 0,1:12:57.06,1:12:59.69,pmk-main,Matsumoto,0000,0000,0000,,how the Shinsengumi are faring right now.
+Dialogue: 0,1:12:59.69,1:13:01.41,pmk-main,Okita,0000,0000,0000,,No, it's fine.
+Dialogue: 0,1:13:02.14,1:13:06.91,pmk-main,Okita,0000,0000,0000,,Still, this means... we're \Nbeing made into rebels.
+Dialogue: 0,1:13:07.55,1:13:08.67,pmk-main,Kondou,0000,0000,0000,,Yeah.
+Dialogue: 0,1:13:08.67,1:13:12.93,pmk-main,Kondou,0000,0000,0000,,There's a good chance some of the \NTokugawa clans will turn over this.
+Dialogue: 0,1:13:13.43,1:13:16.68,pmk-main,Kondou,0000,0000,0000,,I hate being so useless \Nat such a crucial time...
+Dialogue: 0,1:13:16.68,1:13:18.07,pmk-main,Matsumoto,0000,0000,0000,,Kondou-dono.
+Dialogue: 0,1:13:21.81,1:13:22.91,pmk-main,Kondou,0000,0000,0000,,Souji!
+Dialogue: 0,1:13:24.39,1:13:25.72,pmk-main,Okita,0000,0000,0000,,I'm okay.
+Dialogue: 0,1:13:26.28,1:13:29.75,pmk-main,Okita,0000,0000,0000,,We can't have my illness \Nspreading any further.
+Dialogue: 0,1:13:34.58,1:13:38.82,pmk-main,Kondou,0000,0000,0000,,Souji! Don't say such stupid things!
+Dialogue: 0,1:13:38.82,1:13:41.74,pmk-main,Kondou,0000,0000,0000,,You're my cute, cute little brother,
+Dialogue: 0,1:13:41.74,1:13:44.70,pmk-main,Kondou,0000,0000,0000,,so I'd gladly accept anything from you!
+Dialogue: 0,1:13:44.70,1:13:46.23,pmk-main,Kondou,0000,0000,0000,,How's that for you?
+Dialogue: 0,1:13:47.43,1:13:48.36,pmk-italics,Okita,0000,0000,0000,,Please...
+Dialogue: 0,1:13:48.96,1:13:51.21,pmk-italics,Okita,0000,0000,0000,,Please let everyone be safe.
+Dialogue: 0,1:13:56.98,1:14:01.36,pmk-main,Tatsunosuke,0000,0000,0000,,Come on, if you don't eat something, \Nyou're going to collapse.
+Dialogue: 0,1:14:02.07,1:14:04.03,pmk-main,Tatsunosuke,0000,0000,0000,,You're already collapsing a bit though.
+Dialogue: 0,1:14:06.69,1:14:08.78,pmk-main,Town,0000,0000,0000,,The Tokugawa were defeated?!
+Dialogue: 0,1:14:08.78,1:14:10.93,pmk-main,Town,0000,0000,0000,,Apparently, they fled back to Osaka.
+Dialogue: 0,1:14:10.93,1:14:14.63,pmk-main,Town,0000,0000,0000,,I heard the Satsuma raised the imperial flag.
+Dialogue: 0,1:14:14.63,1:14:16.00,pmk-main,Town,0000,0000,0000,,What's that supposed to mean?
+Dialogue: 0,1:14:16.00,1:14:18.93,pmk-main,Town,0000,0000,0000,,It means Tokugawa's an \Nenemy of the emperor.
+Dialogue: 0,1:14:18.93,1:14:20.51,pmk-main,Town,0000,0000,0000,,Then what about the Shinsengumi?
+Dialogue: 0,1:14:20.51,1:14:23.95,pmk-main,Town,0000,0000,0000,,I heard they're running away \Nfrom Satsuma's firearm units.
+Dialogue: 0,1:14:23.95,1:14:25.31,pmk-main,Town,0000,0000,0000,,How uncouth.
+Dialogue: 0,1:14:25.31,1:14:27.93,pmk-main,Town,0000,0000,0000,,Look at them now, after \Nacting big all the time.
+Dialogue: 0,1:14:30.21,1:14:34.17,pmk-flashback,Yamazaki,0000,0000,0000,,They've all gone off to \Ngo crush that gathering
+Dialogue: 0,1:14:34.17,1:14:36.34,pmk-flashback,Yamazaki,0000,0000,0000,,of the old men you hate.
+Dialogue: 0,1:14:36.70,1:14:39.68,pmk-flashback,Yamazaki,0000,0000,0000,,You never even said a word \Nabout going with them though.
+Dialogue: 0,1:14:40.11,1:14:42.96,pmk-flashback,Yamazaki,0000,0000,0000,,You worked up their sympathy \Ntalking about getting revenge,
+Dialogue: 0,1:14:42.96,1:14:46.10,pmk-flashback,Yamazaki,0000,0000,0000,,and joined the Shinsengumi begging \Nthem to make you a demon,
+Dialogue: 0,1:14:46.10,1:14:48.71,pmk-flashback,Yamazaki,0000,0000,0000,,but when it comes down to \Nit, you're staying behind.
+Dialogue: 0,1:14:48.98,1:14:51.73,pmk-flashback,Yamazaki,0000,0000,0000,,Quit screwing around, you damn brat!
+Dialogue: 0,1:14:52.06,1:14:56.15,pmk-flashback,Yamazaki,0000,0000,0000,,If you're going to be like that, \Nthen don't join the Shinsengumi!
+Dialogue: 0,1:14:59.91,1:15:02.85,pmk-flashback,Yamazaki,0000,0000,0000,,Here's your burial clothes and \Nsword from the vice captain.
+Dialogue: 0,1:15:02.85,1:15:04.51,pmk-flashback,Yamazaki,0000,0000,0000,,If you're going to die,
+Dialogue: 0,1:15:04.51,1:15:09.09,pmk-flashback,Yamazaki,0000,0000,0000,,then why don't you die fighting \Nlike a real Shinsengumi?
+Dialogue: 0,1:15:17.77,1:15:20.15,pmk-main,Tetsu,0000,0000,0000,,Tatsu-nii, I want food.
+Dialogue: 0,1:15:20.15,1:15:22.10,pmk-main,Tatsunosuke,0000,0000,0000,,Y-Yeah!
+Dialogue: 0,1:15:25.90,1:15:30.01,pmk-main,Tetsunosuke,0000,0000,0000,,It might be best to give up on Saya for now.
+Dialogue: 0,1:15:32.37,1:15:36.12,pmk-main,Tetsunosuke,0000,0000,0000,,I'm going to head to Osaka and \Nfight alongside the Shinsengumi.
+Dialogue: 0,1:15:36.12,1:15:37.31,pmk-main,Tatsunosuke,0000,0000,0000,,No!
+Dialogue: 0,1:15:39.30,1:15:42.59,pmk-main,Tatsunosuke,0000,0000,0000,,Hey, Tetsu, I know you're strong.
+Dialogue: 0,1:15:43.10,1:15:44.64,pmk-main,Tatsunosuke,0000,0000,0000,,I recognize that.
+Dialogue: 0,1:15:45.42,1:15:50.35,pmk-main,Tatsunosuke,0000,0000,0000,,But that only applies in swordfights.
+Dialogue: 0,1:15:52.20,1:15:55.55,pmk-main,Tatsunosuke,0000,0000,0000,,Swords and spears can't stand up to guns.
+Dialogue: 0,1:15:55.55,1:15:59.46,pmk-main,Tatsunosuke,0000,0000,0000,,You can be a master of the sword, \Nbut it won't do you any good.
+Dialogue: 0,1:16:06.43,1:16:09.00,pmk-main,Tatsunosuke,0000,0000,0000,,So even if you go back...
+Dialogue: 0,1:16:09.00,1:16:10.19,pmk-main,Tetsunosuke,0000,0000,0000,,The vice captain...
+Dialogue: 0,1:16:11.22,1:16:13.89,pmk-main,Tetsunosuke,0000,0000,0000,,Vice Captain Hijikata \Nis undoubtedly aware of that.
+Dialogue: 0,1:16:14.72,1:16:17.15,pmk-main,Tetsunosuke,0000,0000,0000,,He'll procure guns in no time at all.
+Dialogue: 0,1:16:18.20,1:16:20.15,pmk-main,Tetsunosuke,0000,0000,0000,,I might only be able to shoot poorly,
+Dialogue: 0,1:16:20.82,1:16:24.13,pmk-main,Tetsunosuke,0000,0000,0000,,but so long as I have these hands, \Nthere has to be something I can do.
+Dialogue: 0,1:16:24.13,1:16:27.62,pmk-main,Tatsunosuke,0000,0000,0000,,Then what about once those \Nhands get blown off?
+Dialogue: 0,1:16:28.75,1:16:29.86,pmk-main,Tetsunosuke,0000,0000,0000,,Tatsu-nii?
+Dialogue: 0,1:16:29.86,1:16:32.21,pmk-main,Tatsunosuke,0000,0000,0000,,Hmm? What'll you do then?
+Dialogue: 0,1:16:32.60,1:16:34.37,pmk-main,Tatsunosuke,0000,0000,0000,,When your blood's running everywhere.
+Dialogue: 0,1:16:34.81,1:16:38.64,pmk-main,Tatsunosuke,0000,0000,0000,,Crying won't get you anywhere \Nwhen bullets are flying.
+Dialogue: 0,1:16:39.32,1:16:42.30,pmk-main,Tatsunosuke,0000,0000,0000,,You'll just find yourself lying \Nin the dirt unable to move.
+Dialogue: 0,1:16:42.30,1:16:44.00,pmk-main,Tatsunosuke,0000,0000,0000,,That kind of thing
+Dialogue: 0,1:16:44.00,1:16:47.11,pmk-main,Tatsunosuke,0000,0000,0000,,happens all too easily on the battlefield!
+Dialogue: 0,1:16:47.38,1:16:49.48,pmk-main,Tatsunosuke,0000,0000,0000,,"There has to be something you can do"?
+Dialogue: 0,1:16:49.48,1:16:51.04,pmk-main,Tatsunosuke,0000,0000,0000,,Don't try to act tough!
+Dialogue: 0,1:16:54.65,1:16:56.34,pmk-main,Tatsunosuke,0000,0000,0000,,Hey, Tetsu.
+Dialogue: 0,1:16:58.66,1:17:03.37,pmk-main,Tatsunosuke,0000,0000,0000,,Let's live on with the hope that \Nwe'll see Saya-chan again someday.
+Dialogue: 0,1:17:03.98,1:17:09.12,pmk-main,Tatsunosuke,0000,0000,0000,,If you die apart like this, \Nyou'll only regret it, right?
+Dialogue: 0,1:17:10.20,1:17:11.36,pmk-main,Tetsunosuke,0000,0000,0000,,Regret...
+Dialogue: 0,1:17:12.50,1:17:13.66,pmk-main,Tetsunosuke,0000,0000,0000,,That's why.
+Dialogue: 0,1:17:14.51,1:17:17.20,pmk-main,Tetsunosuke,0000,0000,0000,,I'm going to fight because\NI don't want any more regrets.
+Dialogue: 0,1:17:18.75,1:17:21.51,pmk-main,Tetsunosuke,0000,0000,0000,,If I keep stubbornly looking for Saya
+Dialogue: 0,1:17:21.51,1:17:24.41,pmk-main,Tetsunosuke,0000,0000,0000,,and end up abandoning the \Ncomrades I haven't lost yet,
+Dialogue: 0,1:17:25.08,1:17:27.60,pmk-main,Tetsunosuke,0000,0000,0000,,then I'll have even more regrets.
+Dialogue: 0,1:17:32.00,1:17:33.36,pmk-main,Tatsunosuke,0000,0000,0000,,All right.
+Dialogue: 0,1:17:34.77,1:17:36.99,pmk-italics,Tatsunosuke,0000,0000,0000,,I know Tetsu's life is at stake.
+Dialogue: 0,1:17:37.38,1:17:39.58,pmk-italics,Tatsunosuke,0000,0000,0000,,I know we'll regret this.
+Dialogue: 0,1:17:39.94,1:17:44.58,pmk-italics,Tatsunosuke,0000,0000,0000,,But even now, I can't force him to stop.
+Dialogue: 0,1:17:48.09,1:17:50.83,pmk-main,Tatsunosuke,0000,0000,0000,,Let's go back to the Shinsengumi.
+Dialogue: 0,1:18:14.03,1:18:16.19,pmk-main,Woman,0000,0000,0000,,Now, right this way, please.
+Dialogue: 0,1:18:23.44,1:18:26.21,pmk-main,Man,0000,0000,0000,,Hey, looks like we're finally here.
+Dialogue: 0,1:18:26.57,1:18:30.09,pmk-main,Man,0000,0000,0000,,I'm glad we made it safely.\NYou must be tired from the long trip.
+Dialogue: 0,1:18:31.60,1:18:34.53,pmk-main,Man,0000,0000,0000,,Welcome to the estate, Sachiyo-san.
+Dialogue: 0,1:18:38.96,1:18:42.84,pmk-main,Man,0000,0000,0000,,I'm sorry for dragging you around \Nhere and there for almost two days.
+Dialogue: 0,1:18:43.33,1:18:45.30,pmk-main,Man,0000,0000,0000,,There were reasons for that.
+Dialogue: 0,1:18:45.72,1:18:50.27,pmk-main,Man,0000,0000,0000,,I wanted to be certain that you didn't \Nknow the location of this estate.
+Dialogue: 0,1:18:54.44,1:18:56.24,pmk-main,Man,0000,0000,0000,,We're not in Fushimi.
+Dialogue: 0,1:18:59.40,1:19:03.02,pmk-main,Man,0000,0000,0000,,If hating me makes you feel any better,
+Dialogue: 0,1:19:03.02,1:19:04.99,pmk-main,Man,0000,0000,0000,,then hate me all you'd like.
+Dialogue: 0,1:19:05.56,1:19:09.11,pmk-main,Man,0000,0000,0000,,But I'm not the one who bought you.
+Dialogue: 0,1:19:12.17,1:19:14.11,pmk-main,Man,0000,0000,0000,,I've brought her here.
+Dialogue: 0,1:19:33.72,1:19:35.70,pmk-main,Suzu,0000,0000,0000,,You don't remember me?
+Dialogue: 0,1:19:35.70,1:19:37.47,pmk-main,Suzu,0000,0000,0000,,I don't blame you.
+Dialogue: 0,1:19:37.47,1:19:41.48,pmk-main,Suzu,0000,0000,0000,,We only played together for a \Nlittle bit several years back.
+Dialogue: 0,1:19:43.44,1:19:46.27,pmk-main,Suzu,0000,0000,0000,,Yes, but still,
+Dialogue: 0,1:19:48.37,1:19:50.70,pmk-main,Suzu,0000,0000,0000,,you really have become pretty.
+Dialogue: 0,1:20:05.27,1:20:06.75,pmk-main,Suetsumu,0000,0000,0000,,My dear!
+Dialogue: 0,1:20:06.75,1:20:08.26,pmk-main,Man,0000,0000,0000,,Suetsumu!
+Dialogue: 0,1:20:10.32,1:20:11.90,pmk-main,Suetsumu,0000,0000,0000,,My dear!
+Dialogue: 0,1:20:15.57,1:20:17.52,pmk-main,Man,0000,0000,0000,,You can see my reason, Sachiyo-san.
+Dialogue: 0,1:20:17.97,1:20:19.53,pmk-main,Man,0000,0000,0000,,Please forgive me.
+Dialogue: 0,1:20:20.54,1:20:23.64,pmk-main,Suzu,0000,0000,0000,,Go on. The exchange of goods is finished.
+Dialogue: 0,1:20:23.95,1:20:26.01,pmk-main,Suzu,0000,0000,0000,,Hurry up and begone.
+Dialogue: 0,1:20:26.01,1:20:28.40,pmk-main,Suzu,0000,0000,0000,,I want to talk to Saya.
+Dialogue: 0,1:20:31.71,1:20:34.25,pmk-main,Suzu,0000,0000,0000,,Now, come relax.
+Dialogue: 0,1:20:34.25,1:20:37.71,pmk-main,Suzu,0000,0000,0000,,Starting today, you'll be living here.
+Dialogue: 0,1:20:38.37,1:20:42.41,pmk-main,Suzu,0000,0000,0000,,You, me, and these two.
+Dialogue: 0,1:20:47.67,1:20:49.52,pmk-main,Suzu,0000,0000,0000,,Did you remember?
+Dialogue: 0,1:20:54.24,1:20:59.51,pmk-main,Suzu,0000,0000,0000,,Did that man tell you that you \Nwouldn't need to be a mistress,
+Dialogue: 0,1:20:59.51,1:21:02.78,pmk-main,Suzu,0000,0000,0000,,that he'd take you out to \NFushimi where Tetsu is?
+Dialogue: 0,1:21:02.78,1:21:07.04,pmk-main,Suzu,0000,0000,0000,,You know there's no way such \Nconvenient things would be true.
+Dialogue: 0,1:21:08.48,1:21:15.07,pmk-main,Suzu,0000,0000,0000,,I wonder how Tetsu will feel when \Nhe learns that I've obtained you?
+Dialogue: 0,1:21:34.15,1:21:36.11,pmk-main,Suzu,0000,0000,0000,,That's enough for today.
+Dialogue: 0,1:21:36.11,1:21:39.12,pmk-main,Suzu,0000,0000,0000,,Make sure you get some rest.
+Dialogue: 0,1:21:39.60,1:21:45.56,pmk-main,Suzu,0000,0000,0000,,That way you can watch Tetsu \Nstruggle and suffer with me.
+Dialogue: 0,1:21:50.86,1:21:53.78,pmk-screen-left,Screen,0000,0000,0000,,{\fad(1000,1)}Keiou\NYear 4
+Dialogue: 0,1:21:50.86,1:21:53.78,pmk-screen-right,Screen,0000,0000,0000,,{\fad(1000,1)}January\N31st
+Dialogue: 0,1:21:57.81,1:21:59.20,pmk-main,Kondou,0000,0000,0000,,Toshi!
+Dialogue: 0,1:21:59.20,1:22:01.40,pmk-main,Kondou,0000,0000,0000,,Hijikata Toshizou's here?!
+Dialogue: 0,1:22:01.90,1:22:03.78,pmk-main,Kondou,0000,0000,0000,,How's our Shinsengumi?!
+Dialogue: 0,1:22:04.17,1:22:05.49,pmk-main,Hijikata,0000,0000,0000,,Kondou-san.
+Dialogue: 0,1:22:07.80,1:22:10.72,pmk-main,Hijikata,0000,0000,0000,,Sorry, Kondou-san.
+Dialogue: 0,1:22:10.72,1:22:12.87,pmk-main,Hijikata,0000,0000,0000,,You heard the report, right?
+Dialogue: 0,1:22:12.87,1:22:14.96,pmk-main,Hijikata,0000,0000,0000,,Our loss was pathetic.
+Dialogue: 0,1:22:14.96,1:22:16.29,pmk-main,Kondou,0000,0000,0000,,That's fine! That's fine!
+Dialogue: 0,1:22:16.29,1:22:19.18,pmk-main,Kondou,0000,0000,0000,,You did well surviving and making it here!
+Dialogue: 0,1:22:23.60,1:22:25.06,pmk-main,Hijikata,0000,0000,0000,,Souji.
+Dialogue: 0,1:22:25.60,1:22:26.94,pmk-main,Sanosuke,0000,0000,0000,,Souji!
+Dialogue: 0,1:22:26.94,1:22:28.25,pmk-main,Yamazaki,0000,0000,0000,,Okita-san.
+Dialogue: 0,1:22:31.05,1:22:34.90,pmk-main,Hijikata,0000,0000,0000,,We can't fight with swords \Nand spears anymore.
+Dialogue: 0,1:22:34.90,1:22:38.04,pmk-main,Hijikata,0000,0000,0000,,The enemy's completely armed with guns.
+Dialogue: 0,1:22:38.33,1:22:43.01,pmk-main,Hijikata,0000,0000,0000,,Many of our comrades were riddled with holes \Nbefore they could even display their skills.
+Dialogue: 0,1:22:43.01,1:22:46.66,pmk-main,Hijikata,0000,0000,0000,,However, the real battle starts now!
+Dialogue: 0,1:22:46.66,1:22:51.92,pmk-main,Hijikata,0000,0000,0000,,If we vassals unite under our shogun,\N we can defend his reign!
+Dialogue: 0,1:22:51.92,1:22:53.63,pmk-main,Sanosuke,0000,0000,0000,,That's right, Vice Captain!
+Dialogue: 0,1:22:55.43,1:22:57.36,pmk-main,Hijikata,0000,0000,0000,,But for that, Kondou-san,
+Dialogue: 0,1:22:57.36,1:23:01.11,pmk-main,Hijikata,0000,0000,0000,,we'll need you and your ability to \Nget an audience with the shogun.
+Dialogue: 0,1:23:01.59,1:23:04.49,pmk-main,Hijikata,0000,0000,0000,,I know it's a lot to ask of you...
+Dialogue: 0,1:23:06.36,1:23:07.46,pmk-main,Hijikata,0000,0000,0000,,What's the matter?
+Dialogue: 0,1:23:07.80,1:23:10.46,pmk-main,Hijikata,0000,0000,0000,,The shogun's in the castle, isn't he?
+Dialogue: 0,1:23:12.60,1:23:14.81,pmk-main,Kondou,0000,0000,0000,,Everyone, I want you to listen calmly.
+Dialogue: 0,1:23:15.23,1:23:19.57,pmk-main,Kondou,0000,0000,0000,,Right now, the whereabouts of \NTokugawa Yoshinobu are unknown.
+Dialogue: 0,1:23:23.00,1:23:26.13,map2-3,MapRight,0000,0000,0000,,Kizu River
+Dialogue: 0,1:23:23.00,1:23:26.13,map2-4,MapCenter,0000,0000,0000,,Mizu Village
+Dialogue: 0,1:23:23.00,1:23:26.13,map2-5,MapTop,0000,0000,0000,,Yodo River
+Dialogue: 0,1:23:23.17,1:23:25.62,pmk-main,Aizu,0000,0000,0000,,The shogun returned to \NEdo on the Kaiyoumaru?!
+Dialogue: 0,1:23:26.11,1:23:27.82,pmk-main,Aizu,0000,0000,0000,,That doesn't make sense!
+Dialogue: 0,1:23:27.82,1:23:30.31,pmk-main,Aizu,0000,0000,0000,,What is the shogun thinking,
+Dialogue: 0,1:23:30.31,1:23:32.21,pmk-main,Aizu,0000,0000,0000,,fleeing before the enemy \Nwhen he's our commander?!
+Dialogue: 0,1:23:32.21,1:23:33.86,pmk-main,Tokugawa,0000,0000,0000,,Hey, calm down!
+Dialogue: 0,1:23:33.86,1:23:36.76,pmk-main,Tokugawa,0000,0000,0000,,I won't allow any further \Ninsult of the shogun!
+Dialogue: 0,1:23:37.07,1:23:39.37,pmk-main,Tokugawa,0000,0000,0000,,I know this is very sudden,
+Dialogue: 0,1:23:39.37,1:23:42.36,pmk-main,Tokugawa,0000,0000,0000,,but the cause lies with you and your clans
+Dialogue: 0,1:23:42.36,1:23:45.97,pmk-main,Tokugawa,0000,0000,0000,,who pathetically ran away \Nas the Satchou chased you!
+Dialogue: 0,1:23:46.64,1:23:48.32,pmk-main,Tokugawa,0000,0000,0000,,Don't you all misunderstand!
+Dialogue: 0,1:23:48.32,1:23:51.06,pmk-main,Tokugawa,0000,0000,0000,,The shogun has not betrayed you!
+Dialogue: 0,1:23:51.06,1:23:54.18,pmk-main,Tokugawa,0000,0000,0000,,You have betrayed the shogun's faith in you!
+Dialogue: 0,1:23:55.74,1:23:58.74,pmk-main,Tokugawa,0000,0000,0000,,I am captain of the \NShinsengumi, Kondou Isami!
+Dialogue: 0,1:23:59.18,1:24:02.70,pmk-main,Tokugawa,0000,0000,0000,,I would like to have three thousand troops!
+Dialogue: 0,1:24:03.00,1:24:06.63,pmk-main,Tokugawa,0000,0000,0000,,With those men, I shall defend this castle,
+Dialogue: 0,1:24:06.04,1:24:08.41,pmk-main-top,Hijikata,0000,0000,0000,,Stop, Kondou-san.
+Dialogue: 0,1:24:06.63,1:24:09.22,pmk-main,Tokugawa,0000,0000,0000,,silence the Satchou, and live \Nup to our shogun's faith!
+Dialogue: 0,1:24:09.83,1:24:10.83,pmk-main,Hijikata,0000,0000,0000,,Kondou-san?!
+Dialogue: 0,1:24:13.64,1:24:16.30,pmk-main,Tokugawa,0000,0000,0000,,I wondered who was shouting so loudly.
+Dialogue: 0,1:24:16.30,1:24:18.55,pmk-main,Tokugawa,0000,0000,0000,,What are you saying with \Nyour body in such a state?
+Dialogue: 0,1:24:19.13,1:24:20.45,pmk-main,Tokugawa,0000,0000,0000,,That's enough talk.
+Dialogue: 0,1:24:20.45,1:24:22.23,pmk-main,Tokugawa,0000,0000,0000,,We're heading to Edo.
+Dialogue: 0,1:24:22.75,1:24:25.52,pmk-main,Tokugawa,0000,0000,0000,,You all are to prepare for departure as well.
+Dialogue: 0,1:24:26.22,1:24:27.99,pmk-main,Hijikata,0000,0000,0000,,You're being too damn reckless.
+Dialogue: 0,1:24:28.50,1:24:30.97,pmk-main,Hijikata,0000,0000,0000,,You've agitated your wound again now.
+Dialogue: 0,1:24:30.97,1:24:35.12,pmk-main,Kondou,0000,0000,0000,,Toshi, it's because\NI understand all too well.
+Dialogue: 0,1:24:35.43,1:24:38.44,pmk-main,Kondou,0000,0000,0000,,You all have risked your lives fighting.
+Dialogue: 0,1:24:38.44,1:24:41.14,pmk-main,Kondou,0000,0000,0000,,To call that a betrayal of faith is just...
+Dialogue: 0,1:24:41.14,1:24:44.68,pmk-main,Hijikata,0000,0000,0000,,It's frustrating, but \Nsetting the shogun aside,
+Dialogue: 0,1:24:44.68,1:24:47.68,pmk-main,Hijikata,0000,0000,0000,,it's not a bad call to withdraw to Edo.
+Dialogue: 0,1:24:47.68,1:24:50.85,pmk-main,Hijikata,0000,0000,0000,,I mean, we just need to win in the end.
+Dialogue: 0,1:24:50.85,1:24:56.13,pmk-main,Hijikata,0000,0000,0000,,And Edo is the land where our \NShinsengumi was first started. Right?
+Dialogue: 0,1:24:57.65,1:24:59.25,pmk-main,Kondou,0000,0000,0000,,Okay.
+Dialogue: 0,1:25:00.15,1:25:02.41,pmk-main,Kondou,0000,0000,0000,,Let's head back, Toshi.
+Dialogue: 0,1:25:02.79,1:25:05.19,pmk-main,Kondou,0000,0000,0000,,To where it all started for us.
+Dialogue: 0,1:25:05.69,1:25:06.64,pmk-main,Hijikata,0000,0000,0000,,Yeah.
+Dialogue: 0,1:25:09.60,1:25:13.40,dead2,Screen,0000,0000,0000,,{\fad(1,3000)}Keiou Year 4, January 31st -  Mutou Kazunoshin, Dead
+Dialogue: 0,1:25:14.27,1:25:16.30,pmk-main,Yamazaki,0000,0000,0000,,He passed peacefully.
+Dialogue: 0,1:25:18.51,1:25:21.16,pmk-main,Yamazaki,0000,0000,0000,,I'm sorry I wasn't able to do more.
+Dialogue: 0,1:25:21.16,1:25:26.03,pmk-main,Saitou,0000,0000,0000,,Mutou managed to survive \Nfor three whole days.
+Dialogue: 0,1:25:26.45,1:25:28.16,pmk-italics,Saitou,0000,0000,0000,,That's all thanks to you.
+Dialogue: 0,1:25:45.53,1:25:48.48,pmk-main,Saitou,0000,0000,0000,,Got it while escaping, huh?
+Dialogue: 0,1:25:51.19,1:25:55.01,pmk-flashback,Tetsunosuke,0000,0000,0000,,I want to know what job \NAyu-nee is doing right now.
+Dialogue: 0,1:25:55.37,1:26:00.23,pmk-flashback,Tetsunosuke,0000,0000,0000,,The hairdresser's bow the vice captain \Nmentioned is Ayu-nee, isn't it?
+Dialogue: 0,1:26:00.90,1:26:01.96,pmk-flashback,Yamazaki,0000,0000,0000,,Don't know.
+Dialogue: 0,1:26:01.96,1:26:03.65,pmk-flashback,Tetsunosuke,0000,0000,0000,,Don't lie to me.
+Dialogue: 0,1:26:04.41,1:26:08.69,pmk-flashback,Tetsunosuke,0000,0000,0000,,Or do you really not know even that?
+Dialogue: 0,1:26:10.46,1:26:14.97,pmk-flashback,Tetsunosuke,0000,0000,0000,,Ayu-nee... probably isn't \Nplanning on coming back anymore.
+Dialogue: 0,1:26:15.77,1:26:18.13,pmk-flashback,Tetsunosuke,0000,0000,0000,,She said something weird to me...
+Dialogue: 0,1:26:18.81,1:26:20.82,pmk-flashback,Tetsunosuke,0000,0000,0000,,while crying.
+Dialogue: 0,1:26:22.52,1:26:23.59,pmk-flashback,Yamazaki,0000,0000,0000,,So?
+Dialogue: 0,1:26:25.01,1:26:27.13,pmk-flashback,Yamazaki,0000,0000,0000,,What do you want to do about it?
+Dialogue: 0,1:26:27.68,1:26:31.55,pmk-flashback,Yamazaki,0000,0000,0000,,Are you saying you're going to stop \Nher if she's pulling a dangerous job?
+Dialogue: 0,1:26:31.55,1:26:33.30,pmk-flashback,Yamazaki,0000,0000,0000,,You, some fake page brat?
+Dialogue: 0,1:26:34.11,1:26:35.74,pmk-flashback,Tetsunosuke,0000,0000,0000,,Why you!
+Dialogue: 0,1:26:35.74,1:26:37.77,pmk-flashback,Yamazaki,0000,0000,0000,,Even if she were doing something \Nthat might kill her,
+Dialogue: 0,1:26:37.77,1:26:40.90,pmk-flashback,Yamazaki,0000,0000,0000,,if that's her job, you \Nhave no right to stop her.
+Dialogue: 0,1:26:41.46,1:26:43.71,pmk-flashback,Tetsunosuke,0000,0000,0000,,And you call yourself human?!
+Dialogue: 0,1:26:54.81,1:26:57.67,pmk-flashback,Yamazaki,0000,0000,0000,,I'll take that as a compliment.
+Dialogue: 0,1:26:58.75,1:27:02.95,pmk-flashback,Yamazaki,0000,0000,0000,,I don't have any useless emotions like that.
+Dialogue: 0,1:27:03.85,1:27:05.42,pmk-flashback,Soldier,0000,0000,0000,,A messenger for the captain!
+Dialogue: 0,1:27:05.69,1:27:06.92,pmk-flashback,Soldier,0000,0000,0000,,What is it?!
+Dialogue: 0,1:27:09.43,1:27:13.01,pmk-flashback,Soldier,0000,0000,0000,,Several ronin are ganging up\N on a lone woman.
+Dialogue: 0,1:27:15.63,1:27:19.46,pmk-flashback,Yamazaki,0000,0000,0000,,Do you think I like being angry?
+Dialogue: 0,1:27:21.37,1:27:25.68,pmk-flashback,Yamazaki,0000,0000,0000,,If you weren't around, I wouldn't...
+Dialogue: 0,1:27:26.66,1:27:33.43,pmk-flashback,Tetsunosuke,0000,0000,0000,,Fine, I'm sure all I can \Ndo is make you angry.
+Dialogue: 0,1:27:35.01,1:27:38.13,pmk-flashback,Tetsunosuke,0000,0000,0000,,Be angry however long \Nit takes to satisfy you.
+Dialogue: 0,1:27:38.13,1:27:43.50,pmk-flashback,Tetsunosuke,0000,0000,0000,,But in exchange, please, go to Ayu-nee.
+Dialogue: 0,1:27:45.96,1:27:47.39,pmk-flashback,Tetsunosuke,0000,0000,0000,,You heard me, right?
+Dialogue: 0,1:27:52.60,1:27:55.82,pmk-flashback,Tetsunosuke,0000,0000,0000,,Why not? She's your sister, isn't she?
+Dialogue: 0,1:27:56.15,1:27:58.52,pmk-flashback,Yamazaki,0000,0000,0000,,I've never once thought of her that way.
+Dialogue: 0,1:27:59.18,1:28:01.11,pmk-flashback,Yamazaki,0000,0000,0000,,Why don't you go to her?
+Dialogue: 0,1:28:01.11,1:28:03.25,pmk-flashback,Yamazaki,0000,0000,0000,,You can go cry and listen to her final words.
+Dialogue: 0,1:28:03.53,1:28:05.98,pmk-flashback,Yamazaki,0000,0000,0000,,She'd enjoy that more, right?
+Dialogue: 0,1:28:14.29,1:28:16.26,pmk-flashback,Tetsunosuke,0000,0000,0000,,You know, Ayu-nee...
+Dialogue: 0,1:28:17.16,1:28:18.54,pmk-flashback,Tetsunosuke,0000,0000,0000,,She told me...
+Dialogue: 0,1:28:18.89,1:28:21.54,pmk-flashback,Tetsunosuke,0000,0000,0000,,to look out for her little brother.
+Dialogue: 0,1:28:21.54,1:28:25.07,pmk-flashback,Tetsunosuke,0000,0000,0000,,She told me to take care of you!
+Dialogue: 0,1:28:27.50,1:28:29.33,pmk-flashback,Ayu-nee,0000,0000,0000,,Don't get confused.
+Dialogue: 0,1:28:30.11,1:28:32.35,pmk-flashback,Ayu-nee,0000,0000,0000,,You're not a samurai.
+Dialogue: 0,1:28:32.86,1:28:34.28,pmk-flashback,Ayu-nee,0000,0000,0000,,You're a shinobi.
+Dialogue: 0,1:28:35.16,1:28:37.58,pmk-flashback,Ayu-nee,0000,0000,0000,,You shouldn't possess any \Nunnecessary emotions.
+Dialogue: 0,1:28:37.96,1:28:40.24,pmk-flashback,Ayu-nee,0000,0000,0000,,You don't need to think \Nof me as an older sister.
+Dialogue: 0,1:28:41.16,1:28:43.26,pmk-flashback,Ayu-nee,0000,0000,0000,,I won't think of you as a \Nyounger brother, either.
+Dialogue: 0,1:28:55.06,1:28:56.53,pmk-flashback,Yamazaki,0000,0000,0000,,Sis... ter...
+Dialogue: 0,1:29:22.64,1:29:25.61,pmk-main,Suzu,0000,0000,0000,,Were you thinking of Tetsu?
+Dialogue: 0,1:29:29.90,1:29:31.79,pmk-main,Suzu,0000,0000,0000,,Did you receive that from him?
+Dialogue: 0,1:29:33.73,1:29:35.46,pmk-main,Suzu,0000,0000,0000,,I too
+Dialogue: 0,1:29:35.46,1:29:39.00,pmk-main,Suzu,0000,0000,0000,,once received a gift from Tetsu.
+Dialogue: 0,1:29:40.27,1:29:43.75,pmk-main,Suzu,0000,0000,0000,,Though I need to return it to him.
+Dialogue: 0,1:29:44.10,1:29:48.54,pmk-main,Suzu,0000,0000,0000,,Along with all the suffering \Nthis world can offer.
+Dialogue: 0,1:29:48.98,1:29:51.51,pmk-main,Suzu,0000,0000,0000,,Along with shame, isolation,
+Dialogue: 0,1:29:51.51,1:29:56.21,pmk-main,Suzu,0000,0000,0000,,and despair that will last as long he lives.
+Dialogue: 0,1:30:20.71,1:30:23.63,pmk-screen-left,Screen,0000,0000,0000,,{\fad(1000,1)}Keiou\NYear 4
+Dialogue: 0,1:30:20.71,1:30:23.63,pmk-screen-right,Screen,0000,0000,0000,,{\fad(1000,1)}February\N 4th
+Dialogue: 0,1:30:28.93,1:30:31.23,pmk-main,Man,0000,0000,0000,,Is this all the medical supplies?
+Dialogue: 0,1:30:31.23,1:30:32.25,pmk-main,Yamazaki,0000,0000,0000,,No.
+Dialogue: 0,1:30:32.25,1:30:35.07,pmk-main,Yamazaki,0000,0000,0000,,I've got an order for more,
+Dialogue: 0,1:30:35.07,1:30:37.70,pmk-main,Yamazaki,0000,0000,0000,,but I doubt we'll get \Nit before we leave port.
+Dialogue: 0,1:30:38.09,1:30:40.26,pmk-main,Tetsu,0000,0000,0000,,Susumu!
+Dialogue: 0,1:30:44.11,1:30:45.39,pmk-main,Yamazaki,0000,0000,0000,,Tetsunosuke!
+Dialogue: 0,1:30:50.94,1:30:51.84,pmk-main,Saitou,0000,0000,0000,,You.
+Dialogue: 0,1:30:52.43,1:30:55.07,pmk-main,Soldier,0000,0000,0000,,Sai— Squad Leader Yamaguchi!
+Dialogue: 0,1:30:55.07,1:30:58.15,pmk-main,Saitou,0000,0000,0000,,Do you know where the Shinsengumi's cargo is?
+Dialogue: 0,1:30:58.57,1:31:00.91,pmk-main,Saitou,0000,0000,0000,,We need Yamazaki-kun's gun.
+Dialogue: 0,1:31:00.91,1:31:02.41,pmk-main,Yamazaki,0000,0000,0000,,You idiots!
+Dialogue: 0,1:31:03.09,1:31:04.67,pmk-main,Yamazaki,0000,0000,0000,,What are you doing back here?!
+Dialogue: 0,1:31:04.67,1:31:06.96,pmk-main,Tetsunosuke,0000,0000,0000,,Wh-What's this all of a sudden?
+Dialogue: 0,1:31:07.24,1:31:11.26,pmk-italics,Tatsunosuke,0000,0000,0000,,Sorry, I was supposed to \Nkeep you out of the war...
+Dialogue: 0,1:31:11.81,1:31:14.21,pmk-italics,Tatsunosuke,0000,0000,0000,,But I couldn't stop you, Tetsu.
+Dialogue: 0,1:31:18.21,1:31:19.32,pmk-main,Guest,0000,0000,0000,,Captain?!
+Dialogue: 0,1:31:25.78,1:31:27.64,pmk-main,Yamazaki,0000,0000,0000,,Tetsunosuke! Tatsunosuke!
+Dialogue: 0,1:31:27.92,1:31:28.97,pmk-main,Soldier,0000,0000,0000,,We're under attack!
+Dialogue: 0,1:31:28.97,1:31:29.96,pmk-main,Soldier,0000,0000,0000,,Is the Satchou?!
+Dialogue: 0,1:31:29.96,1:31:30.61,pmk-main,Saitou,0000,0000,0000,,No.
+Dialogue: 0,1:31:30.96,1:31:32.50,pmk-main,Saitou,0000,0000,0000,,It's men out for revenge.
+Dialogue: 0,1:31:36.58,1:31:38.41,pmk-main,Yamazaki,0000,0000,0000,,Remnants of the Goryou Eiji?!
+Dialogue: 0,1:31:44.56,1:31:47.01,pmk-main,Army,0000,0000,0000,,You're butting in, Saitou!
+Dialogue: 0,1:31:47.01,1:31:48.78,pmk-main,Army,0000,0000,0000,,You traitor!
+Dialogue: 0,1:31:49.08,1:31:53.34,pmk-flashback,Suzu,0000,0000,0000,,Saitou Hajime knows who will die and when.
+Dialogue: 0,1:31:53.34,1:31:56.11,pmk-flashback,Suzu,0000,0000,0000,,He'll be able to adapt rapidly.
+Dialogue: 0,1:31:56.54,1:32:01.22,pmk-flashback,Suzu,0000,0000,0000,,Which is why they'll need to \Ntake a heavily armored ship.
+Dialogue: 0,1:32:01.61,1:32:03.48,pmk-main,Saitou,0000,0000,0000,,We don't stand a chance against guns!
+Dialogue: 0,1:32:04.01,1:32:05.73,pmk-main,Saitou,0000,0000,0000,,We need to ready a cannon at once!
+Dialogue: 0,1:32:05.73,1:32:06.94,pmk-main,Soldier,0000,0000,0000,,Y-Yes!
+Dialogue: 0,1:32:20.54,1:32:22.84,pmk-main,Yamazaki,0000,0000,0000,,Captain Yamaguchi, that gun's...
+Dialogue: 0,1:32:23.80,1:32:25.36,pmk-main,Saitou,0000,0000,0000,,You can withdraw.
+Dialogue: 0,1:32:26.82,1:32:28.12,pmk-main,Tetsunosuke,0000,0000,0000,,Oh no!
+Dialogue: 0,1:32:28.12,1:32:31.93,pmk-main,Tetsunosuke,0000,0000,0000,,We have to do something while \NSaitou-san holds them off, or else!
+Dialogue: 0,1:32:33.96,1:32:36.04,pmk-main,Tetsunosuke,0000,0000,0000,,Seriously, another ship?!
+Dialogue: 0,1:32:36.30,1:32:38.51,pmk-main,Yamazaki,0000,0000,0000,,Can you scatter them with \Nthe cannon already?!
+Dialogue: 0,1:32:38.97,1:32:41.22,pmk-main,Soldier,0000,0000,0000,,We haven't received permission to fire yet!
+Dialogue: 0,1:32:41.22,1:32:44.10,pmk-main,Soldier,0000,0000,0000,,We'll hurry to get in touch \Nwith the ship's captain!
+Dialogue: 0,1:32:45.18,1:32:48.22,pmk-main,Yamazaki,0000,0000,0000,,We can't wait. I'll go.
+Dialogue: 0,1:32:48.22,1:32:49.39,pmk-main,Saitou,0000,0000,0000,,Yamazaki-kun.
+Dialogue: 0,1:32:51.02,1:32:53.12,pmk-main,Saitou,0000,0000,0000,,You must not take action.
+Dialogue: 0,1:32:54.73,1:32:59.56,pmk-main,Saitou,0000,0000,0000,,No matter what may happen, \Nyou must not take action!
+Dialogue: 0,1:32:55.65,1:33:00.03,dead2,Screen,0000,0000,0000,,Keiou Year 4, January 11th -  Yamazaki Susumu,  Dead\N Keiou Year 4, January 12th -  Sasaki Tadasaburou,  Dead
+Dialogue: 0,1:33:01.92,1:33:04.13,pmk-main,Soldier,0000,0000,0000,,Oh no, the ship is sinking!
+Dialogue: 0,1:33:04.13,1:33:05.46,pmk-main,Soldier,0000,0000,0000,,Throw out the floats!
+Dialogue: 0,1:33:05.46,1:33:08.81,pmk-main,Soldier,0000,0000,0000,,Drop anything that might float!
+Dialogue: 0,1:33:10.01,1:33:11.00,pmk-main,Tatsunosuke,0000,0000,0000,,Grab on!
+Dialogue: 0,1:33:11.49,1:33:12.79,pmk-main,Tatsunosuke,0000,0000,0000,,What's the matter, Tetsu?!
+Dialogue: 0,1:33:13.52,1:33:15.00,pmk-main,Tetsunosuke,0000,0000,0000,,O-Oh no...
+Dialogue: 0,1:33:30.17,1:33:31.76,pmk-main,Yamazaki,0000,0000,0000,,Oh well.
+Dialogue: 0,1:33:33.12,1:33:35.44,pmk-main,Yamazaki,0000,0000,0000,,Captain Yamaguchi, no...
+Dialogue: 0,1:33:35.44,1:33:37.11,pmk-main,Yamazaki,0000,0000,0000,,Captain Saitou.
+Dialogue: 0,1:33:40.91,1:33:42.08,pmk-main,Yamazaki,0000,0000,0000,,Thank you.
+Dialogue: 0,1:33:53.88,1:33:54.88,pmk-main,Tatsunosuke,0000,0000,0000,,Tetsu!
+Dialogue: 0,1:33:54.88,1:33:56.20,pmk-main,Tatsunosuke,0000,0000,0000,,Reach out your hand!
+Dialogue: 0,1:33:56.20,1:33:57.31,pmk-main,Tatsunosuke,0000,0000,0000,,Please!
+Dialogue: 0,1:34:23.24,1:34:26.67,pmk-flashback,Suzu,0000,0000,0000,,The target is Yamazaki Susumu.
+Dialogue: 0,1:34:26.67,1:34:29.82,pmk-flashback,Suzu,0000,0000,0000,,But don't kill him right away.
+Dialogue: 0,1:34:30.21,1:34:34.57,pmk-flashback,Suzu,0000,0000,0000,,Try to have him die just as Ichimura \NTetsunosuke shows up to save him.
+Dialogue: 0,1:34:35.03,1:34:39.08,pmk-flashback,Suzu,0000,0000,0000,,I want his death burned into Tetsu's eyes.
+Dialogue: 0,1:34:39.08,1:34:42.33,pmk-flashback,Suzu,0000,0000,0000,,I want him to know he died because of him.
+Dialogue: 0,1:34:48.68,1:34:49.47,pmk-main,Tetsunosuke,0000,0000,0000,,Susumu!
+Dialogue: 0,1:34:50.24,1:34:51.48,pmk-main,Yamazaki,0000,0000,0000,,Tetsunosuke!
+Dialogue: 0,1:34:53.14,1:34:54.36,pmk-main,Yamazaki,0000,0000,0000,,Tatsunosuke!
+Dialogue: 0,1:35:09.57,1:35:11.20,pmk-main,Saitou,0000,0000,0000,,In one instant?
+Dialogue: 0,1:35:11.93,1:35:13.28,pmk-main,Saitou,0000,0000,0000,,From that distance?
+Dialogue: 0,1:35:14.26,1:35:17.21,pmk-main,Tatsunosuke,0000,0000,0000,,That's right, Tetsu! Susumu!
+Dialogue: 0,1:35:24.29,1:35:25.26,pmk-main,Tatsunosuke,0000,0000,0000,,Susumu!
+Dialogue: 0,1:35:43.06,1:35:45.18,pmk-main,Matsumoto,0000,0000,0000,,Yamazaki-kun got shot?!
+Dialogue: 0,1:35:45.18,1:35:48.30,pmk-main,Tatsunosuke,0000,0000,0000,,He's bleeding badly, and \Nhe's in serious condition!
+Dialogue: 0,1:35:48.30,1:35:50.13,pmk-main,Matsumoto,0000,0000,0000,,We need a clean room!
+Dialogue: 0,1:36:03.72,1:36:05.80,pmk-main,Hijikata,0000,0000,0000,,I hear permission to fire the cannons
+Dialogue: 0,1:36:05.80,1:36:08.64,pmk-main,Hijikata,0000,0000,0000,,was delayed due to disruptions \Nin the chain of command?
+Dialogue: 0,1:36:08.64,1:36:11.55,pmk-main,Hijikata,0000,0000,0000,,One failure to grant permission when \Nthe enemy's right before your eyes,
+Dialogue: 0,1:36:11.55,1:36:13.98,pmk-main,Hijikata,0000,0000,0000,,and this is what happens.
+Dialogue: 0,1:36:14.33,1:36:18.68,pmk-main,Hijikata,0000,0000,0000,,A single action for those who lead \Ncan easily lead to the deaths of others.
+Dialogue: 0,1:36:19.10,1:36:23.33,pmk-main,Hijikata,0000,0000,0000,,Some important man just sitting \Nin his chair won't understand!
+Dialogue: 0,1:36:26.92,1:36:28.23,pmk-main,Tetsunosuke,0000,0000,0000,,Matsumoto-sensei!
+Dialogue: 0,1:36:28.67,1:36:30.11,pmk-main,Matsumoto,0000,0000,0000,,Tetsunosuke-kun, huh?
+Dialogue: 0,1:36:30.49,1:36:31.94,pmk-main,Matsumoto,0000,0000,0000,,Perfect timing.
+Dialogue: 0,1:36:31.94,1:36:33.08,pmk-main,Matsumoto,0000,0000,0000,,Go in.
+Dialogue: 0,1:36:33.56,1:36:35.82,pmk-main,Matsumoto,0000,0000,0000,,Yamazaki-kun's calling for you.
+Dialogue: 0,1:36:36.98,1:36:38.80,pmk-main,Matsumoto,0000,0000,0000,,Where's Tatsunosuke-kun?
+Dialogue: 0,1:36:38.80,1:36:42.01,pmk-main,Tetsunosuke,0000,0000,0000,,Oh, he's probably up on deck.
+Dialogue: 0,1:36:42.33,1:36:44.31,pmk-main,Matsumoto,0000,0000,0000,,I see. I'll go call for him.
+Dialogue: 0,1:36:50.42,1:36:52.72,pmk-main,Tetsunosuke,0000,0000,0000,,S-Susumu?
+Dialogue: 0,1:36:52.72,1:36:53.65,pmk-main,Yamazaki,0000,0000,0000,,Yeah.
+Dialogue: 0,1:36:57.10,1:36:59.63,pmk-main,Tetsunosuke,0000,0000,0000,,Wh-What are you doing?
+Dialogue: 0,1:36:59.63,1:37:01.37,pmk-main,Tetsunosuke,0000,0000,0000,,Shouldn't you be in bed?!
+Dialogue: 0,1:37:01.37,1:37:04.32,pmk-main,Yamazaki,0000,0000,0000,,Idiot. I'm the Shinsengumi's doctor.
+Dialogue: 0,1:37:04.78,1:37:08.96,pmk-main,Yamazaki,0000,0000,0000,,I know how my own body's doing.
+Dialogue: 0,1:37:11.87,1:37:14.45,pmk-main,Tetsunosuke,0000,0000,0000,,Jeez, pushing yourself...
+Dialogue: 0,1:37:14.96,1:37:16.86,pmk-main,Tetsunosuke,0000,0000,0000,,Look over there a moment.
+Dialogue: 0,1:37:21.94,1:37:23.96,pmk-main,Tetsunosuke,0000,0000,0000,,Since I'm so kind,
+Dialogue: 0,1:37:23.96,1:37:27.55,pmk-main,Tetsunosuke,0000,0000,0000,,I'll go ahead and let you \Nlean on me as you act tough.
+Dialogue: 0,1:37:27.94,1:37:30.50,pmk-main,Tetsunosuke,0000,0000,0000,,Oh, you didn't hold back.
+Dialogue: 0,1:37:35.38,1:37:38.18,pmk-main,Tetsunosuke,0000,0000,0000,,I was really worried about you.
+Dialogue: 0,1:37:38.63,1:37:42.90,pmk-main,Tetsunosuke,0000,0000,0000,,Don't ever do something like that again.
+Dialogue: 0,1:37:43.85,1:37:46.38,pmk-main,Tetsunosuke,0000,0000,0000,,You shouldn't have done that.
+Dialogue: 0,1:37:50.07,1:37:52.41,pmk-main,Tetsunosuke,0000,0000,0000,,But thank you.
+Dialogue: 0,1:37:53.05,1:37:55.28,pmk-main,Tetsunosuke,0000,0000,0000,,Thank you, Susumu.
+Dialogue: 0,1:37:59.89,1:38:04.08,pmk-main,Tetsunosuke,0000,0000,0000,,Listen, in the end, you were right, Susumu.
+Dialogue: 0,1:38:05.22,1:38:08.20,pmk-main,Tetsunosuke,0000,0000,0000,,I couldn't find Saya.
+Dialogue: 0,1:38:09.26,1:38:11.50,pmk-main,Tetsunosuke,0000,0000,0000,,I heard from the shop that \Nsomeone had already bought her.
+Dialogue: 0,1:38:11.98,1:38:13.49,pmk-main,Yamazaki,0000,0000,0000,,I see.
+Dialogue: 0,1:38:14.39,1:38:17.63,pmk-main,Tetsunosuke,0000,0000,0000,,Honestly, you were right, Susumu.
+Dialogue: 0,1:38:19.08,1:38:21.93,pmk-main,Tetsunosuke,0000,0000,0000,,I should've done what\NI could while I could do it.
+Dialogue: 0,1:38:41.35,1:38:42.29,pmk-flashback,Yamazaki,0000,0000,0000,,Go away.
+Dialogue: 0,1:38:57.06,1:38:59.62,pmk-flashback,Tetsunosuke,0000,0000,0000,,You know, a while back,
+Dialogue: 0,1:39:00.13,1:39:04.81,pmk-flashback,Tetsunosuke,0000,0000,0000,,I was thinking about so many things \Nthat I couldn't eat my dinner.
+Dialogue: 0,1:39:04.81,1:39:08.91,pmk-flashback,Tetsunosuke,0000,0000,0000,,If I recall, there was fried \Nfish and sauteed vegetables.
+Dialogue: 0,1:39:08.91,1:39:12.36,pmk-flashback,Tetsunosuke,0000,0000,0000,,Oh, I drank all the miso soup,
+Dialogue: 0,1:39:12.36,1:39:15.61,pmk-flashback,Tetsunosuke,0000,0000,0000,,but I only managed to \Neat about half the rice.
+Dialogue: 0,1:39:16.48,1:39:18.84,pmk-flashback,Tetsunosuke,0000,0000,0000,,I left the rest behind.
+Dialogue: 0,1:39:19.74,1:39:24.25,pmk-flashback,Tetsunosuke,0000,0000,0000,,I left the last meal Ayu-nee \Ncooked for us behind.
+Dialogue: 0,1:39:24.58,1:39:28.21,pmk-flashback,Tetsunosuke,0000,0000,0000,,I'm sorry. I'm sorry, Ayu-nee.
+Dialogue: 0,1:39:28.83,1:39:30.48,pmk-flashback,Yamazaki,0000,0000,0000,,Don't apologize.
+Dialogue: 0,1:39:30.48,1:39:32.27,pmk-flashback,Tetsunosuke,0000,0000,0000,,I'm sorry.
+Dialogue: 0,1:39:32.62,1:39:34.53,pmk-flashback,Yamazaki,0000,0000,0000,,Don't apologize. It's annoying.
+Dialogue: 0,1:39:35.09,1:39:38.63,pmk-flashback,Tetsunosuke,0000,0000,0000,,Sorry. I'm sorry.
+Dialogue: 0,1:39:41.40,1:39:45.30,pmk-flashback,Yamazaki,0000,0000,0000,,I need to apologize too.
+Dialogue: 0,1:39:47.31,1:39:50.03,pmk-flashback,Yamazaki,0000,0000,0000,,I told myself I couldn't have \Nany unnecessary emotions.
+Dialogue: 0,1:39:50.54,1:39:54.70,pmk-flashback,Yamazaki,0000,0000,0000,,I lived my whole life that \Nway so I could be a shinobi.
+Dialogue: 0,1:39:55.46,1:39:58.04,pmk-flashback,Yamazaki,0000,0000,0000,,So what was I doing rushing over to her?
+Dialogue: 0,1:39:58.66,1:39:59.91,pmk-flashback,Tetsunosuke,0000,0000,0000,,That was my...
+Dialogue: 0,1:39:59.91,1:40:01.59,pmk-flashback,Yamazaki,0000,0000,0000,,I don't care.
+Dialogue: 0,1:40:02.50,1:40:04.75,pmk-flashback,Yamazaki,0000,0000,0000,,Even if they call me a failure as a shinobi,
+Dialogue: 0,1:40:05.29,1:40:08.42,pmk-flashback,Yamazaki,0000,0000,0000,,I've long been a failure as a little brother.
+Dialogue: 0,1:40:09.43,1:40:13.23,pmk-flashback,Yamazaki,0000,0000,0000,,I was too half this, \Nhalf that... like an idiot.
+Dialogue: 0,1:40:13.23,1:40:16.07,pmk-flashback,Yamazaki,0000,0000,0000,,I got angry. I got too angry.
+Dialogue: 0,1:40:16.52,1:40:18.84,pmk-flashback,Yamazaki,0000,0000,0000,,Everywhere hurts too much.
+Dialogue: 0,1:40:21.18,1:40:24.81,pmk-flashback,Tetsunosuke,0000,0000,0000,,That's not being angry...
+Dialogue: 0,1:40:25.69,1:40:27.56,pmk-flashback,Tetsunosuke,0000,0000,0000,,That's being sad.
+Dialogue: 0,1:40:31.40,1:40:36.08,pmk-flashback,Yamazaki,0000,0000,0000,,I never once got to call her "sister."
+Dialogue: 0,1:40:44.96,1:40:47.93,pmk-italics,Yamazaki,0000,0000,0000,,When the time actually comes,
+Dialogue: 0,1:40:47.93,1:40:51.37,pmk-italics,Yamazaki,0000,0000,0000,,it's scarier than I thought.
+Dialogue: 0,1:40:51.98,1:40:55.33,pmk-italics,Yamazaki,0000,0000,0000,,You endured this awfully well,
+Dialogue: 0,1:40:56.18,1:40:57.44,pmk-italics,Yamazaki,0000,0000,0000,,Sister.
+Dialogue: 0,1:40:58.66,1:41:00.06,pmk-main,Ayu-nee,0000,0000,0000,,Hurry up and say it.
+Dialogue: 0,1:41:05.86,1:41:08.77,pmk-main,Yamazaki,0000,0000,0000,,Thank you, Tetsunosuke.
+Dialogue: 0,1:41:11.02,1:41:13.35,pmk-main,Yamazaki,0000,0000,0000,,You taught me a lot.
+Dialogue: 0,1:41:15.07,1:41:17.03,pmk-main,Yamazaki,0000,0000,0000,,You taught me fun,
+Dialogue: 0,1:41:18.33,1:41:20.16,pmk-main,Yamazaki,0000,0000,0000,,and happiness,
+Dialogue: 0,1:41:21.86,1:41:23.27,pmk-main,Yamazaki,0000,0000,0000,,and laughter.
+Dialogue: 0,1:41:26.25,1:41:32.42,pmk-main,Yamazaki,0000,0000,0000,,All the things I thought I had \Nto cast aside as a shinobi.
+Dialogue: 0,1:41:37.87,1:41:42.96,pmk-main,Yamazaki,0000,0000,0000,,So thank you very, very much.
+Dialogue: 0,1:41:44.09,1:41:45.34,pmk-main,Tetsunosuke,0000,0000,0000,,Idiot.
+Dialogue: 0,1:41:46.38,1:41:49.99,pmk-main,Tetsunosuke,0000,0000,0000,,What are you saying such \Nembarrassing things for?
+Dialogue: 0,1:42:13.30,1:42:14.60,pmk-main,Tetsunosuke,0000,0000,0000,,Susumu?
+Dialogue: 0,1:42:19.26,1:42:21.30,pmk-main,Tetsunosuke,0000,0000,0000,,Susumu?
+Dialogue: 0,1:42:22.69,1:42:23.88,pmk-main,Tetsunosuke,0000,0000,0000,,Susumu!
+Dialogue: 0,1:42:36.89,1:42:40.89,pmk-main,Tetsunosuke,0000,0000,0000,,Susumu!
+Dialogue: 0,1:47:53.21,1:47:57.25,pmk-italics,Tetsunosuke,0000,0000,0000,,We were samurai ordered to "live."
+Dialogue: 0,1:47:58.12,1:48:02.66,pmk-italics,Tetsunosuke,0000,0000,0000,,Someone once told us that the age \Nof "let your heart be in harmony,
+Dialogue: 0,1:48:03.54,1:48:06.73,pmk-italics,Tetsunosuke,0000,0000,0000,,your sword be your soul, and die \Nnobly with honor," was over.
+Dialogue: 0,1:48:08.70,1:48:10.20,pmk-italics,Tetsunosuke,0000,0000,0000,,It was probably true.
+Dialogue: 0,1:48:10.20,1:48:14.09,pmk-italics,Tetsunosuke,0000,0000,0000,,In fact, we couldn't say those words.
+Dialogue: 0,1:48:14.76,1:48:16.10,pmk-italics,Tetsunosuke,0000,0000,0000,,And we never heard them.
+Dialogue: 0,1:48:17.72,1:48:19.99,pmk-italics,Tetsunosuke,0000,0000,0000,,There was no honor for us \Nin treading down that path.
+Dialogue: 0,1:48:20.67,1:48:22.80,pmk-italics,Tetsunosuke,0000,0000,0000,,Our dreams were long gone too.
+Dialogue: 0,1:48:28.61,1:48:29.83,pmk-italics,Tetsunosuke,0000,0000,0000,,But even so,
+Dialogue: 0,1:48:34.14,1:48:38.74,pmk-italics,Tetsunosuke,0000,0000,0000,,we weren't allowed to \Nstop following that path.
+Dialogue: 0,1:48:51.69,1:48:59.12,pmk-title,Screen,0000,0000,0000,,{\fad(700,1500)}Kurogane
+Dialogue: 0,1:48:51.69,1:48:59.12,friend,Screen,0000,0000,0000,,{\fad(700,1500)}A Friend's Life
+

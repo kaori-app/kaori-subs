@@ -1,0 +1,1044 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Thought,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H0074363F,&H00000000,1,1,0,0,100,100,0,0,1,2,1,2,13,13,24,0
+Style: Overlap,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Top,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H0074363F,&H00000000,1,0,0,0,100,100,0,0,1,2,1,8,13,13,24,0
+Style: Narrator,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Logo 1,Open Sans Semibold,48,&H00FFFEFC,&H000000FF,&H0074363F,&H00904205,1,0,0,0,100,100,0,0,1,1,3,2,83,27,367,0
+Style: Logo 2,Open Sans Semibold,30,&H00FFFEFC,&H000000FF,&H0074363F,&H00904205,1,0,0,0,100,100,0,0,1,1,3,2,217,93,155,0
+Style: Ep Title,Open Sans Semibold,27,&H00CACCCE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,3,0,1,88,27,99,0
+Style: sign_641_8_Vinegar,Open Sans Semibold,30,&H00000000,&H000000FF,&H00AAB3B4,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,504,27,65,0
+Style: Ep Title 2,Open Sans Semibold,27,&H00CACCCE,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,3,0,3,487,71,55,0
+Style: Anthro Club,Open Sans Semibold,33,&H002B2927,&H000000FF,&H00474543,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,116,499,43,0
+Style: Topics,Open Sans Semibold,30,&H0012100E,&H000000FF,&H0074363F,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,153,561,92,0
+Style: Topic,Open Sans Semibold,24,&H0012100E,&H000000FF,&H0074363F,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,133,27,53,0
+Style: Aooni,Open Sans Semibold,54,&H00FFFEFC,&H000000FF,&H00CC0052,&H00DD005C,1,0,0,0,100,100,0,0,1,1,3,8,27,27,27,0
+Style: Free Game,Open Sans Semibold,27,&H006C5439,&H000000FF,&H00DDECB8,&H00000000,1,0,0,0,100,100,0,0,1,4,0,2,248,387,292,0
+Style: Pres,Open Sans Semibold,30,&H00D6D0CC,&H000000FF,&H0074363F,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,400,27,155,0
+Style: Suicide,Open Sans Semibold,30,&H002E2D2C,&H000000FF,&H00DAD7D7,&H00000000,1,0,0,0,100,100,0,0,1,4,0,7,67,27,240,0
+Style: Nurse,Open Sans Semibold,48,&H000B0B1B,&H000000FF,&H0033336A,&H00904205,1,0,0,0,100,100,0,0,1,4,0,2,383,173,196,0
+Style: Anthro 2,Open Sans Semibold,33,&H0011111F,&H000000FF,&H00252539,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,53,435,53,0
+Style: No Signal,Open Sans Semibold,21,&H00534D40,&H000000FF,&H00050504,&H00000000,0,0,0,0,100,100,0,0,1,4,0,7,359,412,40,0
+Style: Field Work,Open Sans Semibold,24,&H00386377,&H000000FF,&H0074363F,&H00000000,0,0,0,0,100,100,0,0,1,0,0,8,207,27,133,0
+Style: Watanabe,Open Sans Semibold,36,&H00667572,&H000000FF,&H00161C1E,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,120,27,93,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.22,0:00:28.52,Default,Gu,0000,0000,0000,,I fell asleep...
+Dialogue: 0,0:00:28.52,0:00:32.11,Default,Gu,0000,0000,0000,,Wanna just go to sleep?
+Dialogue: 0,0:00:32.11,0:00:33.34,Default,Gu,0000,0000,0000,,Yeah, all right.
+Dialogue: 0,0:00:33.34,0:00:34.90,Default,Gu,0000,0000,0000,,We'll call off the test of courage.
+Dialogue: 0,0:00:34.90,0:00:36.07,Default,Gu,0000,0000,0000,,Let's just go to sleep.
+Dialogue: 0,0:00:36.72,0:00:38.86,Default,Gu,0000,0000,0000,,Huh? I don't see Kotarou anywhere.
+Dialogue: 0,0:00:38.86,0:00:43.37,Default,Gu,0000,0000,0000,,Oh, he probably just went out to pee.
+Dialogue: 0,0:00:46.72,0:00:48.14,Default,Gu,0000,0000,0000,,What was that noise?
+Dialogue: 0,0:00:48.14,0:00:49.61,Default,Gu,0000,0000,0000,,It came from outside.
+Dialogue: 0,0:00:52.14,0:00:54.12,Default,Gu,0000,0000,0000,,I see a light.
+Dialogue: 0,0:00:55.21,0:00:56.08,Default,Gu,0000,0000,0000,,It disappeared.
+Dialogue: 0,0:00:57.13,0:00:59.89,Default,Gu,0000,0000,0000,,Hey, I don't see Kotarou's lantern.
+Dialogue: 0,0:00:59.89,0:01:04.18,Default,Gu,0000,0000,0000,,Maybe that light was Kotarou?
+Dialogue: 0,0:01:04.18,0:01:05.26,Default,Gu,0000,0000,0000,,Let's go take a look.
+Dialogue: 0,0:01:09.45,0:01:10.97,Default,Gu,0000,0000,0000,,Hey, look!7
+Dialogue: 0,0:01:15.03,0:01:16.35,Default,Gu,0000,0000,0000,,What is this?
+Dialogue: 0,0:01:17.59,0:01:18.70,Default,Gu,0000,0000,0000,,It's blood!
+Dialogue: 0,0:01:18.70,0:01:22.39,Default,Gu,0000,0000,0000,,Hey... this is Kotarou's kimono, isn't it?
+Dialogue: 0,0:01:23.44,0:01:24.65,Default,Gu,0000,0000,0000,,The monster!
+Dialogue: 0,0:01:24.65,0:01:26.37,Default,Gu,0000,0000,0000,,The Bellflower Monster got him!
+Dialogue: 0,0:01:27.65,0:01:29.79,Default,Gu,0000,0000,0000,,Ow...
+Dialogue: 0,0:01:29.79,0:01:31.61,Default,Gu,0000,0000,0000,,My lantern!
+Dialogue: 0,0:01:33.51,0:01:35.17,Default,Gu,0000,0000,0000,,Wait for me!
+Dialogue: 0,0:01:38.46,0:01:40.47,Default,Gu,0000,0000,0000,,They remembered me?
+Dialogue: 0,0:01:42.87,0:01:44.97,Default,Gu,0000,0000,0000,,What's that sound?
+Dialogue: 0,0:01:49.63,0:01:51.43,Default,Gu,0000,0000,0000,,Hey, what's wrong—
+Dialogue: 0,0:02:01.19,0:02:04.16,Default,Gu,0000,0000,0000,,It's him! It's the Bellflower Monster!
+Dialogue: 0,0:02:16.34,0:02:18.01,Anthro Club,Gu,0000,0000,0000,,Cultural\NAnthropology\NResearch Club
+Dialogue: 0,0:02:16.34,0:02:20.50,Default,T,0000,0000,0000,,When the boy finally made it to the village,
+Dialogue: 0,0:02:19.84,0:02:24.35,Topic,Gu,0000,0000,0000,,Today's Discussion Topics\N\NCulture \NFestival \NPlan\N\NAn Introduction\N to Cultural \NAnthropology\N\NMonster \NDisplay
+Dialogue: 0,0:02:20.50,0:02:24.36,Default,T,0000,0000,0000,,the adults all went out \Nto look for the other boys.
+Dialogue: 0,0:02:24.70,0:02:30.01,Default,T,0000,0000,0000,,But all they found were burnt lanterns, \Nand bloodstained kimonos and sandals.
+Dialogue: 0,0:02:30.02,0:02:32.98,Field Work,T,0000,0000,0000,,Field Work: \N\NCultural \NAnthropology \NResearch \NClub
+Dialogue: 0,0:02:30.83,0:02:35.12,Default,T,0000,0000,0000,,And that's the story as it was \Nrecorded in the club bulletin.
+Dialogue: 0,0:02:38.38,0:02:41.06,Default,M,0000,0000,0000,,There's a story like that in there?
+Dialogue: 0,0:02:42.08,0:02:45.84,Default,M,0000,0000,0000,,That's a pretty scary story to tell to kids.
+Dialogue: 0,0:02:47.25,0:02:48.82,Default,M,0000,0000,0000,,It'd get an R rating these days.
+Dialogue: 0,0:02:49.50,0:02:54.62,Default,H,0000,0000,0000,,A local elderly man actually \Nrecounted this tale, right?
+Dialogue: 0,0:02:55.05,0:02:57.94,Default,H,0000,0000,0000,,Bellflower Mountain's \Nright behind our school.
+Dialogue: 0,0:02:57.94,0:02:59.91,Default,H,0000,0000,0000,,Knowing that makes it even scarier.
+Dialogue: 0,0:02:59.91,0:03:04.09,Default,S,0000,0000,0000,,Well, it's definitely creepy, but...
+Dialogue: 0,0:03:04.85,0:03:07.36,Default,S,0000,0000,0000,,What's the point of this story?
+Dialogue: 0,0:03:07.36,0:03:09.30,Default,S,0000,0000,0000,,I can't figure it out.
+Dialogue: 0,0:03:09.73,0:03:11.01,Default,Gu,0000,0000,0000,,Aooni...
+Dialogue: 0,0:03:11.01,0:03:12.23,Default,T,0000,0000,0000,,That's right.
+Dialogue: 0,0:03:14.81,0:03:16.02,Default,T,0000,0000,0000,,Aooni.
+Dialogue: 0,0:03:16.02,0:03:21.03,Aooni,T,0000,0000,0000,,{\fad(1400,1)}Aooni
+Dialogue: 0,0:03:21.60,0:03:24.03,Default,T,0000,0000,0000,,You guys don't know about Aooni?
+Dialogue: 0,0:03:24.03,0:03:25.40,Default,Gu,0000,0000,0000,,Aooni?
+Dialogue: 0,0:03:25.40,0:03:27.00,Default,Gu,0000,0000,0000,,What's that?
+Dialogue: 0,0:03:27.00,0:03:29.18,Default,H,0000,0000,0000,,Senpai, you've never heard of it?
+Dialogue: 0,0:03:29.18,0:03:30.32,Default,Gu,0000,0000,0000,,No, I haven't.
+Dialogue: 0,0:03:31.00,0:03:32.41,Default,Gu,0000,0000,0000,,Wait a second.
+Dialogue: 0,0:03:33.54,0:03:34.78,Default,Gu,0000,0000,0000,,Here it is.
+Dialogue: 0,0:03:35.25,0:03:44.55,Free Game,T,0000,0000,0000,,Free Game: Aooni
+Dialogue: 0,0:03:35.49,0:03:40.75,Default,T,0000,0000,0000,,Aooni started as a freeware horror game,
+Dialogue: 0,0:03:40.75,0:03:44.56,Default,T,0000,0000,0000,,but it grew in popularity until they started \Nmaking comics and movies out of it.
+Dialogue: 0,0:03:46.36,0:03:50.24,Default,Gu,0000,0000,0000,,Now that you mention it, \NI think I may have heard of it.
+Dialogue: 0,0:03:51.54,0:03:54.80,Default,Gu,0000,0000,0000,,So you're saying that the Aooni \Ngame is similar to this story?
+Dialogue: 0,0:03:54.80,0:03:57.06,Default,T,0000,0000,0000,,Not really.
+Dialogue: 0,0:03:57.06,0:03:58.92,Default,T,0000,0000,0000,,All they have in common \Nis the monster's color.
+Dialogue: 0,0:03:58.92,0:04:00.29,Default,Gu,0000,0000,0000,,Then what...
+Dialogue: 0,0:04:00.29,0:04:05.50,Default,T,0000,0000,0000,,Before the game came out, how did \Nyou imagine the blue monster looked?
+Dialogue: 0,0:04:05.50,0:04:08.76,Default,T,0000,0000,0000,,You've never heard a story where \Nthey just ate people, right?
+Dialogue: 0,0:04:08.76,0:04:14.86,Default,T,0000,0000,0000,,And it's not like a fairy tale to have a \Nspecific description like, "like a bellflower."
+Dialogue: 0,0:04:15.42,0:04:20.08,Default,T,0000,0000,0000,,So I actually wrote an email to \Nthe guy who wrote the Aooni game
+Dialogue: 0,0:04:20.08,0:04:22.47,Default,T,0000,0000,0000,,and told him I'd found this folk tale.
+Dialogue: 0,0:04:23.23,0:04:24.84,Default,T,0000,0000,0000,,And get this!
+Dialogue: 0,0:04:25.91,0:04:29.44,Default,T,0000,0000,0000,,I got a reply almost immediately! Ta-da!
+Dialogue: 0,0:04:29.99,0:04:32.63,Default,T,0000,0000,0000,,I was a fan of the Aooni game,
+Dialogue: 0,0:04:32.63,0:04:37.14,Default,T,0000,0000,0000,,so at that point, it was \Nbasically just fan mail.
+Dialogue: 0,0:04:37.14,0:04:39.15,Default,T,0000,0000,0000,,But when I saw his reply, \Nit really surprised me.
+Dialogue: 0,0:04:39.67,0:04:41.92,Default,T,0000,0000,0000,,He lives in Tokyo now,
+Dialogue: 0,0:04:41.92,0:04:44.57,Default,T,0000,0000,0000,,but he said he lived in this town \Nup until elementary school.
+Dialogue: 0,0:04:44.57,0:04:49.02,Default,T,0000,0000,0000,,He heard about the Bellflower Monster \Nfrom his grandpa when he was little.
+Dialogue: 0,0:04:49.02,0:04:50.92,Default,H,0000,0000,0000,,I see.
+Dialogue: 0,0:04:50.92,0:04:54.06,Default,H,0000,0000,0000,,That explains why they look similar.
+Dialogue: 0,0:04:54.06,0:04:56.82,Default,Gu,0000,0000,0000,,Now I understand why the \Ngame resembles the story,
+Dialogue: 0,0:04:57.38,0:05:01.99,Default,Gu,0000,0000,0000,,but what's this got to do with our \Ndisplay for the culture festival?
+Dialogue: 0,0:05:01.99,0:05:05.86,Default,T,0000,0000,0000,,It means that the original story \Nused for a game everyone knows
+Dialogue: 0,0:05:05.86,0:05:09.26,Default,T,0000,0000,0000,,was actually from our hometown.
+Dialogue: 0,0:05:09.81,0:05:11.97,Default,T,0000,0000,0000,,It's a new folklore monster.
+Dialogue: 0,0:05:11.97,0:05:17.17,Default,T,0000,0000,0000,,A monster that was almost forgotten \Ncame back in the form of a game.
+Dialogue: 0,0:05:17.17,0:05:19.77,Default,T,0000,0000,0000,,Don't you think that's \Nreally interesting in itself?
+Dialogue: 0,0:05:19.77,0:05:23.06,Default,Gu,0000,0000,0000,,Yes, it certainly is interesting.
+Dialogue: 0,0:05:23.06,0:05:27.78,Default,T,0000,0000,0000,,I'm going to see the game's \Nwriter this Saturday.
+Dialogue: 0,0:05:27.78,0:05:29.78,Default,T,0000,0000,0000,,Manabe-kun, will you come with me?
+Dialogue: 0,0:05:31.34,0:05:32.30,Default,M,0000,0000,0000,,Me?
+Dialogue: 0,0:05:33.14,0:05:34.61,Default,M,0000,0000,0000,,Just us two?
+Dialogue: 0,0:05:35.00,0:05:36.15,Default,T,0000,0000,0000,,That's right.
+Dialogue: 0,0:05:36.91,0:05:38.31,Default,Gu,0000,0000,0000,,I'll go!
+Dialogue: 0,0:05:38.31,0:05:40.45,Default,Gu,0000,0000,0000,,I'm a lot more reliable than Manabe.
+Dialogue: 0,0:05:41.41,0:05:42.87,Default,H,0000,0000,0000,,I want to go, too!
+Dialogue: 0,0:05:42.87,0:05:43.77,Default,Gu,0000,0000,0000,,M-Me, too!
+Dialogue: 0,0:05:43.77,0:05:45.91,Default,T,0000,0000,0000,,There's no point in all of us going.
+Dialogue: 0,0:05:46.79,0:05:52.14,Default,T,0000,0000,0000,,Murakami-kun, I want you and the first-years\Nto do some more research here.
+Dialogue: 0,0:05:52.14,0:05:55.30,Default,T,0000,0000,0000,,Find out if this story is\N still told anywhere.
+Dialogue: 0,0:05:55.30,0:06:00.23,Default,T,0000,0000,0000,,And it's possible that \Nit's not just a fairy tale.
+Dialogue: 0,0:06:00.23,0:06:01.87,Default,T,0000,0000,0000,,That's what I think.
+Dialogue: 0,0:06:01.87,0:06:05.95,Default,Gu,0000,0000,0000,,Yeah, it's a little different from \Ntypical folk tales, isn't it?
+Dialogue: 0,0:06:05.95,0:06:07.19,Default,Gu,0000,0000,0000,,It seems strangely real.
+Dialogue: 0,0:06:07.58,0:06:08.98,Default,T,0000,0000,0000,,Well, everyone?
+Dialogue: 0,0:06:08.98,0:06:11.55,Default,T,0000,0000,0000,,Don't you think this will make \Nan interesting project?
+Dialogue: 0,0:06:11.55,0:06:13.84,Default,Gu,0000,0000,0000,,Man, no fair, Prez.
+Dialogue: 0,0:06:13.84,0:06:15.63,Default,Gu,0000,0000,0000,,If you were hiding a great idea like this,
+Dialogue: 0,0:06:15.63,0:06:17.86,Default,Gu,0000,0000,0000,,you should've told us sooner.
+Dialogue: 0,0:06:18.21,0:06:20.41,Default,T,0000,0000,0000,,I figured if anyone else had a good idea,
+Dialogue: 0,0:06:20.41,0:06:22.29,Default,T,0000,0000,0000,,we could do that instead.
+Dialogue: 0,0:06:22.29,0:06:24.74,Default,T,0000,0000,0000,,I'm partially in this out of \Npersonal interest, after all.
+Dialogue: 0,0:06:24.74,0:06:28.95,Default,Gu,0000,0000,0000,,But this is one of the monsters that \NKarin-chan wanted to do something with,
+Dialogue: 0,0:06:28.95,0:06:31.24,Default,Gu,0000,0000,0000,,and since it's a video \Ngame that everyone knows,
+Dialogue: 0,0:06:31.24,0:06:34.59,Default,Gu,0000,0000,0000,,it'll probably attract \Na lot of attention, right?
+Dialogue: 0,0:06:34.59,0:06:36.98,Default,Gu,0000,0000,0000,,Well, if you ask me,
+Dialogue: 0,0:06:36.98,0:06:40.51,Default,Gu,0000,0000,0000,,you should take me, not Manabe.
+Dialogue: 0,0:06:40.51,0:06:41.35,Default,T,0000,0000,0000,,Why?
+Dialogue: 0,0:06:41.35,0:06:44.38,Default,Gu,0000,0000,0000,,The city's filled with dangerous folks.
+Dialogue: 0,0:06:44.38,0:06:46.31,Default,Gu,0000,0000,0000,,I'll protect you.
+Dialogue: 0,0:06:49.34,0:06:51.25,Default,T,0000,0000,0000,,I don't know...
+Dialogue: 0,0:06:56.30,0:06:59.03,Default,T,0000,0000,0000,,I still think I'll take Manabe-kun.
+Dialogue: 0,0:07:00.28,0:07:02.21,Default,Gu,0000,0000,0000,,But why?
+Dialogue: 0,0:07:02.73,0:07:06.75,Default,Gu,0000,0000,0000,,Are you saying I have some \Nsort of dangerous allure?
+Dialogue: 0,0:07:06.75,0:07:07.98,Default,M,0000,0000,0000,,Whatever.
+Dialogue: 0,0:07:08.80,0:07:11.59,Default,K,0000,0000,0000,,I'd feel safer with Manabe-senpai, too.
+Dialogue: 0,0:07:11.59,0:07:13.79,Default,T,0000,0000,0000,,You'll still have Konaka-kun.
+Dialogue: 0,0:07:13.79,0:07:16.72,Default,T,0000,0000,0000,,If there are two sheep, you don't \Nhave to worry about being eaten.
+Dialogue: 0,0:07:16.72,0:07:19.22,Default,K,0000,0000,0000,,Is this the "Wolf and Sheep Puzzle"?
+Dialogue: 0,0:07:19.22,0:07:21.19,Default,K,0000,0000,0000,,I wouldn't eat Konaka, anyway.
+Dialogue: 0,0:07:21.59,0:07:23.72,Default,K,0000,0000,0000,,I mean, I wouldn't eat Karin-chan, either...
+Dialogue: 0,0:07:24.15,0:07:25.20,Default,T,0000,0000,0000,,Konaka-kun.
+Dialogue: 0,0:07:25.20,0:07:28.18,Default,T,0000,0000,0000,,Take care of Minazuki-san while we're away.
+Dialogue: 0,0:07:28.18,0:07:28.72,Default,Gu,0000,0000,0000,,Okay.
+Dialogue: 0,0:07:30.85,0:07:32.75,Default,T,0000,0000,0000,,All right, it's settled.
+Dialogue: 0,0:07:33.51,0:07:35.57,Default,T,0000,0000,0000,,Fujimoto-sensei, is that all right?
+Dialogue: 0,0:07:36.36,0:07:38.53,Default,Gu,0000,0000,0000,,Huh? Uh... Yeah.
+Dialogue: 0,0:07:40.86,0:07:43.96,Default,Gu,0000,0000,0000,,Yo. Delivery for you.
+Dialogue: 0,0:08:06.80,0:08:08.64,Default,Gi,0000,0000,0000,,The questionnaires from before, right?
+Dialogue: 0,0:08:08.64,0:08:10.21,Default,Gi,0000,0000,0000,,Thanks.
+Dialogue: 0,0:08:17.43,0:08:18.65,Default,Gi,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:08:18.65,0:08:21.76,Default,Gu,0000,0000,0000,,That was Tachibana-senpai, wasn't it?
+Dialogue: 0,0:08:25.61,0:08:27.52,Default,Gi,0000,0000,0000,,I smell something.
+Dialogue: 0,0:08:27.52,0:08:28.68,Default,Gi,0000,0000,0000,,Give it to me.
+Dialogue: 0,0:08:28.68,0:08:30.08,Default,Gu,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:08:30.40,0:08:32.93,Default,Gi,0000,0000,0000,,I won't tell the school.
+Dialogue: 0,0:08:32.93,0:08:34.83,Default,Gu,0000,0000,0000,,Fine.
+Dialogue: 0,0:08:36.65,0:08:39.46,Default,Gi,0000,0000,0000,,So? You're done here, right?
+Dialogue: 0,0:08:39.46,0:08:42.87,Default,Gu,0000,0000,0000,,You're so cold, Sensei.
+Dialogue: 0,0:08:42.87,0:08:45.17,Default,Gu,0000,0000,0000,,One of your students has come to you
+Dialogue: 0,0:08:45.17,0:08:48.54,Default,Gu,0000,0000,0000,,seeking relief from the depths \Nof entrance exam hell.
+Dialogue: 0,0:08:48.54,0:08:51.04,Default,Gu,0000,0000,0000,,You could at least spare a smile.
+Dialogue: 0,0:08:51.04,0:08:52.69,Default,Gi,0000,0000,0000,,It's because this room's got A/C, isn't it?
+Dialogue: 0,0:08:53.50,0:08:54.62,Default,Gu,0000,0000,0000,,Figured me out, huh?
+Dialogue: 0,0:08:54.62,0:08:57.47,Default,Gi,0000,0000,0000,,You're quite the playboy, Murakami-kun.
+Dialogue: 0,0:08:57.47,0:09:00.15,Default,Gi,0000,0000,0000,,I bet you always talk like \Nthat to girls, don't you?
+Dialogue: 0,0:09:00.15,0:09:02.03,Default,Gu,0000,0000,0000,,That's not fair.
+Dialogue: 0,0:09:02.03,0:09:03.86,Default,Gu,0000,0000,0000,,I'm just being honest.
+Dialogue: 0,0:09:03.86,0:09:06.95,Default,Gu,0000,0000,0000,,The club president thinks I'm a playboy, too.
+Dialogue: 0,0:09:06.95,0:09:09.24,Default,Gi,0000,0000,0000,,From the Anthropology Club?
+Dialogue: 0,0:09:09.24,0:09:11.06,Default,Gi,0000,0000,0000,,Takashiro-san, right?
+Dialogue: 0,0:09:11.06,0:09:12.38,Default,Gi,0000,0000,0000,,Are you after her?
+Dialogue: 0,0:09:12.38,0:09:15.60,Default,Gu,0000,0000,0000,,Don't say it like that.
+Dialogue: 0,0:09:15.60,0:09:20.80,Default,Gu,0000,0000,0000,,I just want to appreciate cute \Nand beautiful girls, that's all.
+Dialogue: 0,0:09:21.46,0:09:25.60,Default,Gu,0000,0000,0000,,She's going to Tokyo for a \Nresearch project for the club.
+Dialogue: 0,0:09:25.60,0:09:28.22,Default,Gu,0000,0000,0000,,And she chose Manabe to go with her.
+Dialogue: 0,0:09:28.22,0:09:29.98,Default,Gu,0000,0000,0000,,I know I'd be the better choice...
+Dialogue: 0,0:09:30.81,0:09:32.49,Default,Gi,0000,0000,0000,,Tokyo?
+Dialogue: 0,0:09:32.49,0:09:35.08,Default,Gi,0000,0000,0000,,The Anthropology Club's going to Tokyo? Why?
+Dialogue: 0,0:09:35.08,0:09:37.61,Default,Gu,0000,0000,0000,,Have you heard of a game called Aooni?
+Dialogue: 0,0:09:38.22,0:09:40.53,Default,Gu,0000,0000,0000,,She's going to see its writer.
+Dialogue: 0,0:09:40.53,0:09:44.34,Default,Gu,0000,0000,0000,,Something about how it might've been \Nbased on a folk tale from around here.
+Dialogue: 0,0:09:44.34,0:09:46.70,Default,Gi,0000,0000,0000,,A game based on a folk tale \Nfrom around here?
+Dialogue: 0,0:09:46.70,0:09:49.70,Default,Gu,0000,0000,0000,,She dug something up from somewhere.
+Dialogue: 0,0:09:50.33,0:09:54.29,Default,Gu,0000,0000,0000,,A story about how a monster on \NBellflower Mountain ate some kids.
+Dialogue: 0,0:09:55.01,0:09:59.71,Default,Gu,0000,0000,0000,,She says the writer of the game is from \Nthis area and based it off of that story.
+Dialogue: 0,0:10:01.38,0:10:02.47,Default,Gu,0000,0000,0000,,Sensei! A bee!
+Dialogue: 0,0:10:05.04,0:10:06.30,Default,Gu,0000,0000,0000,,Where'd it go?
+Dialogue: 0,0:10:06.30,0:10:08.05,Default,Gi,0000,0000,0000,,It's over here.
+Dialogue: 0,0:10:09.12,0:10:12.08,Default,Gu,0000,0000,0000,,I see a lot of them at school lately.
+Dialogue: 0,0:10:12.08,0:10:14.29,Default,Gu,0000,0000,0000,,Is there a hive around here or something?
+Dialogue: 0,0:10:14.73,0:10:16.80,Default,Gu,0000,0000,0000,,Got anything to smack it with?
+Dialogue: 0,0:10:16.80,0:10:18.43,Default,Gi,0000,0000,0000,,Don't do that.
+Dialogue: 0,0:10:18.43,0:10:19.73,Default,Gi,0000,0000,0000,,Let it go.
+Dialogue: 0,0:10:26.66,0:10:30.11,Default,GU,0000,0000,0000,,Sensei... I'm in love.
+Dialogue: 0,0:10:32.50,0:10:34.90,Default,M,0000,0000,0000,,I figured you'd be killing time here.
+Dialogue: 0,0:10:34.90,0:10:35.49,Default,M,0000,0000,0000,,We're leaving.
+Dialogue: 0,0:10:35.49,0:10:37.03,Default,Gu,0000,0000,0000,,Right.
+Dialogue: 0,0:10:37.03,0:10:38.37,Default,Gu,0000,0000,0000,,Okay, Sensei...
+Dialogue: 0,0:10:38.37,0:10:40.09,Default,Gu,0000,0000,0000,,I won't be able to see you for a while,
+Dialogue: 0,0:10:40.09,0:10:42.05,Default,Gu,0000,0000,0000,,but don't forget about me.
+Dialogue: 0,0:10:42.05,0:10:43.06,Default,M,0000,0000,0000,,Come on, we're leaving.
+Dialogue: 0,0:10:43.06,0:10:44.58,Default,Gi,0000,0000,0000,,I don't think I'll remember you.
+Dialogue: 0,0:10:44.58,0:10:46.63,Default,Gu,0000,0000,0000,,Aw, come on!
+Dialogue: 0,0:10:54.35,0:10:56.81,Default,Gu,0000,0000,0000,,Tachibana was just in the nurse's office.
+Dialogue: 0,0:10:56.81,0:10:58.35,Default,M,0000,0000,0000,,Tachibana? The third-year?
+Dialogue: 0,0:10:58.67,0:10:59.72,Default,Gu,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:59.72,0:11:01.29,Default,Gu,0000,0000,0000,,Hey, did you know?
+Dialogue: 0,0:11:01.29,0:11:01.74,Default,M,0000,0000,0000,,Know what?
+Dialogue: 0,0:11:02.31,0:11:04.09,Default,Gu,0000,0000,0000,,The rumors about Tachibana.
+Dialogue: 0,0:11:04.09,0:11:06.27,Default,M,0000,0000,0000,,Oh, yeah.
+Dialogue: 0,0:11:06.27,0:11:09.19,Default,M,0000,0000,0000,,The one that says he's banging \Nall the girls in the school.
+Dialogue: 0,0:11:09.83,0:11:12.19,Default,M,0000,0000,0000,,I'm sure it's an exaggeration.
+Dialogue: 0,0:11:12.19,0:11:15.09,Default,Gu,0000,0000,0000,,But I think he's banging Mifuyu-chan.
+Dialogue: 0,0:11:15.09,0:11:16.98,Default,M,0000,0000,0000,,No way.
+Dialogue: 0,0:11:16.98,0:11:21.93,Default,Gu,0000,0000,0000,,When I passed him in the nurse's \Noffice, he smelled just like her.
+Dialogue: 0,0:11:22.40,0:11:24.23,Default,Gu,0000,0000,0000,,I can tell.
+Dialogue: 0,0:11:24.23,0:11:25.72,Default,Gu,0000,0000,0000,,I'm sensitive to stuff like that.
+Dialogue: 0,0:11:31.25,0:11:35.11,Default,Gu,0000,0000,0000,,Hey, want to go interrogate \NTachibana right now?
+Dialogue: 0,0:11:35.51,0:11:37.08,Default,M,0000,0000,0000,,No way.
+Dialogue: 0,0:11:37.08,0:11:39.94,Default,M,0000,0000,0000,,You're just jealous of him, aren't you?
+Dialogue: 0,0:11:41.79,0:11:44.50,Default,Gu,0000,0000,0000,,I don't know if you should be \Nsaying that, Manabe-kun.
+Dialogue: 0,0:11:46.18,0:11:47.78,Default,M,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:11:47.78,0:11:52.93,Default,Gu,0000,0000,0000,,I heard from Konaka that he's \Ngoing after the president, too.
+Dialogue: 0,0:11:56.44,0:11:59.18,Default,Gu,0000,0000,0000,,This is a crisis for the club, right?
+Dialogue: 0,0:11:59.18,0:12:00.54,Default,M,0000,0000,0000,,Fine.
+Dialogue: 0,0:12:00.54,0:12:01.89,Default,M,0000,0000,0000,,I'll go with you.
+Dialogue: 0,0:12:01.89,0:12:04.00,Default,Gu,0000,0000,0000,,Man, just be honest with yourself.
+Dialogue: 0,0:12:05.12,0:12:08.16,Default,Gu,0000,0000,0000,,Tachibana is the only member \Nof the Chemistry Club.
+Dialogue: 0,0:12:08.16,0:12:11.45,Default,Gu,0000,0000,0000,,The club room's in the basement.
+Dialogue: 0,0:12:15.65,0:12:17.52,Default,Gu,0000,0000,0000,,This is pretty dodgy.
+Dialogue: 0,0:12:21.54,0:12:22.86,Default,Gu,0000,0000,0000,,It's locked.
+Dialogue: 0,0:12:23.28,0:12:25.28,Default,M,0000,0000,0000,,Guess he's not here, then.
+Dialogue: 0,0:12:25.28,0:12:26.31,Default,M,0000,0000,0000,,Let's go.
+Dialogue: 0,0:12:26.31,0:12:27.54,Default,Gu,0000,0000,0000,,Hang on.
+Dialogue: 0,0:12:28.02,0:12:30.53,Default,Gu,0000,0000,0000,,I'm pretty sure it's around here...
+Dialogue: 0,0:12:31.15,0:12:32.19,Default,Gu,0000,0000,0000,,Found it!
+Dialogue: 0,0:12:32.19,0:12:34.43,Default,M,0000,0000,0000,,How do you know where the key is?
+Dialogue: 0,0:12:34.43,0:12:36.16,Default,Gu,0000,0000,0000,,Konaka told me.
+Dialogue: 0,0:12:37.01,0:12:38.41,Default,M,0000,0000,0000,,How does he know?
+Dialogue: 0,0:12:38.41,0:12:41.18,Default,Gu,0000,0000,0000,,He hates Tachibana.
+Dialogue: 0,0:12:41.18,0:12:42.30,Default,M,0000,0000,0000,,Why?
+Dialogue: 0,0:12:42.30,0:12:45.20,Default,Gu,0000,0000,0000,,Probably because Karin-chan likes Tachibana.
+Dialogue: 0,0:12:45.20,0:12:46.98,Default,M,0000,0000,0000,,Oh, so that's it.
+Dialogue: 0,0:12:46.98,0:12:50.82,Default,Gu,0000,0000,0000,,So he's spent a lot of time \Ninvestigating him.
+Dialogue: 0,0:12:50.82,0:12:51.88,Default,Gu,0000,0000,0000,,Okay, it's open.
+Dialogue: 0,0:12:54.83,0:12:56.18,Default,M,0000,0000,0000,,What is this place?
+Dialogue: 0,0:12:59.25,0:13:01.02,Default,Gu,0000,0000,0000,,Some kind of lab?
+Dialogue: 0,0:13:01.70,0:13:04.99,Default,Gu,0000,0000,0000,,I didn't realize our school \Nhad such a big basement.
+Dialogue: 0,0:13:06.53,0:13:08.36,Default,M,0000,0000,0000,,What kind of flower is this?
+Dialogue: 0,0:13:12.53,0:13:16.44,Default,Gu,0000,0000,0000,,Jeez, what do they see \Nin a creepy guy like him?
+Dialogue: 0,0:13:16.44,0:13:17.42,Default,Gu,0000,0000,0000,,Hey, Manabe.
+Dialogue: 0,0:13:18.31,0:13:19.11,Default,Gu,0000,0000,0000,,Hey!
+Dialogue: 0,0:13:19.70,0:13:21.22,Default,Gu,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:13:21.83,0:13:24.19,Default,M,0000,0000,0000,,Oh... nothing.
+Dialogue: 0,0:13:24.19,0:13:25.81,Default,Gu,0000,0000,0000,,You okay?
+Dialogue: 0,0:13:26.33,0:13:28.79,Default,Gu,0000,0000,0000,,Anyway, let's take a look back there.
+Dialogue: 0,0:13:32.55,0:13:34.51,Default,M,0000,0000,0000,,Looks like it goes on forever.
+Dialogue: 0,0:13:36.29,0:13:37.30,Default,Gu,0000,0000,0000,,Damn.
+Dialogue: 0,0:13:37.30,0:13:38.68,Default,Gu,0000,0000,0000,,It's locked.
+Dialogue: 0,0:13:38.68,0:13:39.97,Default,Gu,0000,0000,0000,,We can't get in like this.
+Dialogue: 0,0:13:40.48,0:13:42.23,Default,Gu,0000,0000,0000,,Let's look for the key.
+Dialogue: 0,0:13:43.16,0:13:46.82,Default,Gu,0000,0000,0000,,Anyway, why is there a room\N like this in the school basement?
+Dialogue: 0,0:13:46.82,0:13:48.70,Default,M,0000,0000,0000,,No idea.
+Dialogue: 0,0:13:51.32,0:13:53.91,Default,Gu,0000,0000,0000,,Isn't this school kinda weird, anyway?
+Dialogue: 0,0:13:53.91,0:13:57.07,Default,Gu,0000,0000,0000,,Even the windows have \Nsteel shutters on them.
+Dialogue: 0,0:13:59.55,0:14:00.54,Default,M,0000,0000,0000,,What?
+Dialogue: 0,0:14:00.54,0:14:01.39,Default,,0000,0000,0000,,Shh.
+Dialogue: 0,0:14:02.22,0:14:03.50,Default,Gu,0000,0000,0000,,Did you hear something?
+Dialogue: 0,0:14:08.98,0:14:10.55,Default,M,0000,0000,0000,,I don't hear anything.
+Dialogue: 0,0:14:10.55,0:14:11.87,Default,Gu,0000,0000,0000,,It was a joke.
+Dialogue: 0,0:14:11.87,0:14:13.58,Default,Gu,0000,0000,0000,,At least be a little scared.
+Dialogue: 0,0:14:13.58,0:14:15.05,Default,M,0000,0000,0000,,What the heck?
+Dialogue: 0,0:14:15.05,0:14:16.29,Default,M,0000,0000,0000,,Let's just go.
+Dialogue: 0,0:14:16.91,0:14:18.50,Default,Gu,0000,0000,0000,,Fine.
+Dialogue: 0,0:14:18.50,0:14:20.98,Default,Gu,0000,0000,0000,,We couldn't find the key \Nanyway, so let's just go.
+Dialogue: 0,0:14:36.95,0:14:37.91,Pres,Gu,0000,0000,0000,,President \NTakashiro
+Dialogue: 0,0:14:37.91,0:14:39.59,Default,M,0000,0000,0000,,It's the president.
+Dialogue: 0,0:14:39.59,0:14:40.56,Default,M,0000,0000,0000,,Hello?
+Dialogue: 0,0:14:40.56,0:14:44.03,Default,T,0000,0000,0000,,Manabe-kun, about our trip \Nto Tokyo on Saturday...
+Dialogue: 0,0:14:44.03,0:14:44.79,Default,M,0000,0000,0000,,Yeah?
+Dialogue: 0,0:14:45.81,0:14:47.45,Default,T,0000,0000,0000,,It's canceled.
+Dialogue: 0,0:14:48.09,0:14:49.34,Default,M,0000,0000,0000,,Postponed?
+Dialogue: 0,0:14:49.34,0:14:50.29,Default,T,0000,0000,0000,,No.
+Dialogue: 0,0:14:50.29,0:14:52.97,Default,T,0000,0000,0000,,I just had a visit from the police.
+Dialogue: 0,0:14:53.33,0:14:54.47,Default,M,0000,0000,0000,,The police?
+Dialogue: 0,0:14:54.47,0:14:58.01,Default,T,0000,0000,0000,,The writer of the Aooni \Ngame died yesterday.
+Dialogue: 0,0:14:58.37,0:15:00.24,Default,M,0000,0000,0000,,What? But how...
+Dialogue: 0,0:15:00.24,0:15:03.18,Default,T,0000,0000,0000,,He jumped off the balcony of his condo.
+Dialogue: 0,0:15:03.58,0:15:07.39,Default,T,0000,0000,0000,,He'd written on a notepad \Nthat he was going to meet me.
+Dialogue: 0,0:15:07.79,0:15:10.99,Default,M,0000,0000,0000,,D-Does that mean they suspect you?
+Dialogue: 0,0:15:10.99,0:15:12.44,Default,T,0000,0000,0000,,It's not that.
+Dialogue: 0,0:15:12.44,0:15:13.70,Default,T,0000,0000,0000,,They were just checking up on me.
+Dialogue: 0,0:15:13.70,0:15:15.97,Default,T,0000,0000,0000,,Anyway, this changes things,
+Dialogue: 0,0:15:15.97,0:15:18.70,Default,T,0000,0000,0000,,so I think I need to talk to everyone.
+Dialogue: 0,0:15:18.70,0:15:20.78,Default,T,0000,0000,0000,,Can you get the club \Ntogether after school?
+Dialogue: 0,0:15:20.78,0:15:21.82,Default,M,0000,0000,0000,,Okay.
+Dialogue: 0,0:15:25.06,0:15:32.47,Default,T,0000,0000,0000,,So now we can't talk to the writer \Nof the Aooni game about our project.
+Dialogue: 0,0:15:32.96,0:15:37.93,Default,T,0000,0000,0000,,I want to hear your thoughts on what \Nwe should do about our display.
+Dialogue: 0,0:15:37.93,0:15:38.95,Default,Gu,0000,0000,0000,,What?
+Dialogue: 0,0:15:38.95,0:15:41.73,Default,Gu,0000,0000,0000,,You want to change our topic?
+Dialogue: 0,0:15:41.73,0:15:45.99,Default,T,0000,0000,0000,,The theme was only worthwhile because \Nof its connection to the Aooni game.
+Dialogue: 0,0:15:45.99,0:15:50.69,Default,Gu,0000,0000,0000,,Wait a second! Why'd the writer\Nkill himself, anyway?
+Dialogue: 0,0:15:52.87,0:15:55.07,Default,T,0000,0000,0000,,The police said they hadn't\Nfound a motive yet.
+Dialogue: 0,0:15:55.07,0:15:58.14,Default,Gu,0000,0000,0000,,That makes no sense.
+Dialogue: 0,0:15:58.14,0:16:01.13,Default,Gu,0000,0000,0000,,Who agrees to meet someone \Nand then commits suicide?
+Dialogue: 0,0:16:01.13,0:16:02.54,Default,Gu,0000,0000,0000,,That's not right!
+Dialogue: 0,0:16:02.54,0:16:05.20,Default,T,0000,0000,0000,,Well, I agree that it's odd, but...
+Dialogue: 0,0:16:05.66,0:16:09.31,Default,M,0000,0000,0000,,Hey, Murakami, you're not thinking that
+Dialogue: 0,0:16:09.31,0:16:12.88,Default,M,0000,0000,0000,,Aooni had something to do \Nwith this suicide, are you?
+Dialogue: 0,0:16:12.88,0:16:14.57,Default,Gu,0000,0000,0000,,Yes, I am!
+Dialogue: 0,0:16:15.02,0:16:17.13,Default,Gu,0000,0000,0000,,Who wouldn't think that?
+Dialogue: 0,0:16:17.13,0:16:19.26,Default,T,0000,0000,0000,,There's no way.
+Dialogue: 0,0:16:19.82,0:16:21.23,Default,T,0000,0000,0000,,It's impossible.
+Dialogue: 0,0:16:21.23,0:16:22.89,Default,T,0000,0000,0000,,How are they even related?
+Dialogue: 0,0:16:22.89,0:16:24.93,Default,Gu,0000,0000,0000,,Well, I don't know...
+Dialogue: 0,0:16:25.29,0:16:27.06,Default,Gu,0000,0000,0000,,But it's strange, isn't it?
+Dialogue: 0,0:16:27.06,0:16:29.02,Default,Gu,0000,0000,0000,,The timing of his suicide, I mean.
+Dialogue: 0,0:16:29.02,0:16:30.07,Default,Gu,0000,0000,0000,,Found it.
+Dialogue: 0,0:16:30.07,0:16:32.74,Default,Gu,0000,0000,0000,,There's an article about the writer here.
+Dialogue: 0,0:16:33.36,0:16:34.80,Default,Gu,0000,0000,0000,,What does it say?
+Dialogue: 0,0:16:35.84,0:16:37.75,Default,Gu,0000,0000,0000,,"There was no note found at the scene,
+Dialogue: 0,0:16:37.07,0:16:42.41,Suicide,Gu,0000,0000,0000,,Jumped to \NHis Death?
+Dialogue: 0,0:16:37.75,0:16:44.06,Default,Gu,0000,0000,0000,,and a male acquaintance said he had \Nno idea why his friend committed suicide.
+Dialogue: 0,0:16:44.06,0:16:46.12,Default,Gu,0000,0000,0000,,So the police are investigating
+Dialogue: 0,0:16:46.12,0:16:50.28,Default,Gu,0000,0000,0000,,the possibility that it was\Nan accident, not suicide."
+Dialogue: 0,0:16:50.28,0:16:52.41,Default,K,0000,0000,0000,,Maybe he was murdered!
+Dialogue: 0,0:16:54.73,0:16:57.82,Default,M,0000,0000,0000,,U-Um, anyway...
+Dialogue: 0,0:16:57.82,0:17:01.48,Default,M,0000,0000,0000,,We can't talk to the writer \Nof the Aooni game now.
+Dialogue: 0,0:17:01.94,0:17:05.63,Default,M,0000,0000,0000,,We should decide what we're \Ngoing to do from now on.
+Dialogue: 0,0:17:05.63,0:17:08.11,Default,K,0000,0000,0000,,Yes, we need to discuss that.
+Dialogue: 0,0:17:08.63,0:17:11.09,Default,K,0000,0000,0000,,Did you find out anything \Nabout this club bulletin?
+Dialogue: 0,0:17:11.09,0:17:14.34,Default,Gu,0000,0000,0000,,Yeah, and it wasn't easy.
+Dialogue: 0,0:17:14.34,0:17:17.50,Default,Gu,0000,0000,0000,,I went through all the bulletins \Nfrom around the same time
+Dialogue: 0,0:17:17.50,0:17:20.18,Default,Gu,0000,0000,0000,,to look for any names of club \Nmembers from back then.
+Dialogue: 0,0:17:20.18,0:17:23.33,Default,Gu,0000,0000,0000,,Then I matched their names to \Nones in old graduation albums.
+Dialogue: 0,0:17:23.33,0:17:26.78,Default,Gu,0000,0000,0000,,And there was one person \NI was able to get in touch with.
+Dialogue: 0,0:17:26.78,0:17:27.80,Default,T,0000,0000,0000,,I see.
+Dialogue: 0,0:17:27.80,0:17:29.29,Default,T,0000,0000,0000,,Nice work.
+Dialogue: 0,0:17:29.29,0:17:33.04,Default,K,0000,0000,0000,,It was Konaka-kun who told \Nhim to do that, though.
+Dialogue: 0,0:17:33.04,0:17:37.82,Default,Gu,0000,0000,0000,,A good leader knows how to make \Ngood use of his subordinates.
+Dialogue: 0,0:17:38.63,0:17:42.13,Default,Gu,0000,0000,0000,,And I noticed something\Neven more important.
+Dialogue: 0,0:17:42.84,0:17:44.01,Default,T,0000,0000,0000,,Even more important?
+Dialogue: 0,0:17:44.40,0:17:45.54,Default,Gu,0000,0000,0000,,Yes.
+Dialogue: 0,0:17:45.54,0:17:47.30,Default,Gu,0000,0000,0000,,Take a good look at this.
+Dialogue: 0,0:17:48.12,0:17:51.23,Default,Gu,0000,0000,0000,,You said that there was no\Npublication data on this bulletin.
+Dialogue: 0,0:17:51.75,0:17:55.23,Default,Gu,0000,0000,0000,,But all the other bulletins from that \Ntime have info printed on them.
+Dialogue: 0,0:17:55.23,0:17:57.33,Default,Gu,0000,0000,0000,,Like this one, and this one.
+Dialogue: 0,0:17:57.98,0:17:58.69,Default,Gu,0000,0000,0000,,And this one.
+Dialogue: 0,0:17:59.17,0:18:00.15,Default,T,0000,0000,0000,,You're right.
+Dialogue: 0,0:18:00.84,0:18:02.19,Default,Gu,0000,0000,0000,,Look right here.
+Dialogue: 0,0:18:02.88,0:18:04.93,Default,Gu,0000,0000,0000,,Around the binding.
+Dialogue: 0,0:18:05.54,0:18:07.10,Default,M,0000,0000,0000,,The color's different?
+Dialogue: 0,0:18:07.86,0:18:10.29,Default,M,0000,0000,0000,,Wait, if it hasn't faded, that means...
+Dialogue: 0,0:18:10.94,0:18:13.16,Default,T,0000,0000,0000,,There was a page behind it?
+Dialogue: 0,0:18:13.80,0:18:17.33,Default,Gu,0000,0000,0000,,The page was probably torn out\Nand put somewhere else.
+Dialogue: 0,0:18:17.97,0:18:20.87,Default,Gu,0000,0000,0000,,I looked to see if it had been stuck\Nin between something else,
+Dialogue: 0,0:18:21.69,0:18:23.60,Default,Gu,0000,0000,0000,,but I couldn't find it.
+Dialogue: 0,0:18:23.60,0:18:26.63,Default,T,0000,0000,0000,,Even if there used to be one more page,
+Dialogue: 0,0:18:26.63,0:18:28.98,Default,T,0000,0000,0000,,the story was complete, right?
+Dialogue: 0,0:18:28.98,0:18:31.73,Default,T,0000,0000,0000,,It may just have been a blank page.
+Dialogue: 0,0:18:31.73,0:18:34.02,Default,Gu,0000,0000,0000,,Maybe...
+Dialogue: 0,0:18:34.02,0:18:36.10,Default,Gu,0000,0000,0000,,Maybe, but...
+Dialogue: 0,0:18:36.10,0:18:38.40,Default,Gu,0000,0000,0000,,But think about it!
+Dialogue: 0,0:18:38.40,0:18:41.94,Default,Gu,0000,0000,0000,,This story wasn't written down \Nright when they heard it, right?
+Dialogue: 0,0:18:42.42,0:18:44.64,Default,Gu,0000,0000,0000,,There should be a tape somewhere.
+Dialogue: 0,0:18:45.21,0:18:48.20,Default,Gu,0000,0000,0000,,If one of the club's members from \Nthat back then has the tape...
+Dialogue: 0,0:18:48.20,0:18:50.06,Default,T,0000,0000,0000,,That's a great idea.
+Dialogue: 0,0:18:50.06,0:18:53.97,Default,T,0000,0000,0000,,If we could hear the original, \Nthat alone would be interesting.
+Dialogue: 0,0:18:53.97,0:18:55.58,Default,T,0000,0000,0000,,Let's get them to try to find it.
+Dialogue: 0,0:18:56.45,0:18:59.42,Default,T,0000,0000,0000,,So we can leave the theme as it is,
+Dialogue: 0,0:18:59.42,0:19:04.59,Default,T,0000,0000,0000,,and maybe we can continue this\Nby searching for the original tape
+Dialogue: 0,0:19:04.59,0:19:08.14,Default,T,0000,0000,0000,,and talking about how it found its \Nway back into the modern world.
+Dialogue: 0,0:19:08.96,0:19:11.44,Default,K,0000,0000,0000,,But isn't that kind of a waste?
+Dialogue: 0,0:19:11.44,0:19:13.09,Default,T,0000,0000,0000,,A waste?
+Dialogue: 0,0:19:13.48,0:19:21.40,Default,K,0000,0000,0000,,I mean, it's possible Aooni had something \Nto do with the game writer's death, right?
+Dialogue: 0,0:19:21.40,0:19:24.07,Default,K,0000,0000,0000,,Isn't that amazing?
+Dialogue: 0,0:19:24.07,0:19:27.36,Default,T,0000,0000,0000,,Amazing? What do you mean?
+Dialogue: 0,0:19:27.36,0:19:29.85,Default,K,0000,0000,0000,,If, just hypothetically,
+Dialogue: 0,0:19:29.85,0:19:32.35,Default,K,0000,0000,0000,,he did die because of Aooni,
+Dialogue: 0,0:19:32.35,0:19:37.26,Default,K,0000,0000,0000,,that's the same as being killed by \Nthe monster called Aooni, right?
+Dialogue: 0,0:19:37.82,0:19:41.61,Default,M,0000,0000,0000,,No, Minazuki-san, I don't know \Nif it's good to think of it that way.
+Dialogue: 0,0:19:41.61,0:19:42.34,Default,Gu,0000,0000,0000,,No...
+Dialogue: 0,0:19:43.14,0:19:45.75,Default,Gu,0000,0000,0000,,Yeah. Karin-chan's right.
+Dialogue: 0,0:19:46.61,0:19:51.69,Default,Gu,0000,0000,0000,,Aooni fans will be all over \Nthis news right now.
+Dialogue: 0,0:19:51.69,0:19:57.02,Default,Gu,0000,0000,0000,,If they find out he died right before \Nwe were going to meet him,
+Dialogue: 0,0:19:57.02,0:19:59.71,Default,Gu,0000,0000,0000,,it's sure to grab everyone's interest.
+Dialogue: 0,0:20:00.72,0:20:03.69,Default,T,0000,0000,0000,,I don't want to use this news in that way.
+Dialogue: 0,0:20:03.69,0:20:06.42,Default,Gu,0000,0000,0000,,I'm not talking about using it...
+Dialogue: 0,0:20:06.42,0:20:09.59,Default,Gu,0000,0000,0000,,Shouldn't we do our own investigation?
+Dialogue: 0,0:20:09.59,0:20:14.22,Default,Gu,0000,0000,0000,,Then we can decide for ourselves what we \Nshould make public and what we shouldn't.
+Dialogue: 0,0:20:14.63,0:20:17.68,Default,Gu,0000,0000,0000,,The cops don't know about \Nthe folk tale, right?
+Dialogue: 0,0:20:17.68,0:20:20.76,Default,T,0000,0000,0000,,I did tell them about it,
+Dialogue: 0,0:20:21.25,0:20:23.33,Default,T,0000,0000,0000,,but they didn't seem to care.
+Dialogue: 0,0:20:23.33,0:20:25.42,Default,Gu,0000,0000,0000,,All the more reason!
+Dialogue: 0,0:20:25.42,0:20:27.71,Default,Gu,0000,0000,0000,,We need to do our own research!
+Dialogue: 0,0:20:30.92,0:20:31.77,Default,Gu,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:32.58,0:20:33.65,Default,Gu,0000,0000,0000,,That's right.
+Dialogue: 0,0:20:34.31,0:20:35.84,Default,Gu,0000,0000,0000,,Right now?
+Dialogue: 0,0:20:36.69,0:20:38.56,Default,Gu,0000,0000,0000,,Yes, thank you.
+Dialogue: 0,0:20:38.56,0:20:39.86,Default,Gu,0000,0000,0000,,I'll be right there.
+Dialogue: 0,0:20:41.48,0:20:42.69,Default,T,0000,0000,0000,,Was that the old club member?
+Dialogue: 0,0:20:43.13,0:20:46.06,Default,Gu,0000,0000,0000,,Yeah, he says he has time now.
+Dialogue: 0,0:20:46.06,0:20:48.45,Default,T,0000,0000,0000,,Then I'll come with you.
+Dialogue: 0,0:20:48.45,0:20:50.12,Default,M,0000,0000,0000,,Ah, me, too.
+Dialogue: 0,0:20:50.12,0:20:51.94,Default,K,0000,0000,0000,,I'll go, too!
+Dialogue: 0,0:20:52.70,0:20:54.42,Default,K,0000,0000,0000,,You'll come too, right, Konaka-kun?
+Dialogue: 0,0:20:54.42,0:20:55.16,Default,Gu,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:59.87,0:21:01.24,Watanabe,,0000,0000,0000,,Watanabe
+Dialogue: 0,0:21:01.78,0:21:03.80,Default,Gu,0000,0000,0000,,Hello, welcome.
+Dialogue: 0,0:21:03.80,0:21:05.09,Default,All,0000,0000,0000,,Thank you for having us.
+Dialogue: 0,0:21:05.09,0:21:06.58,Default,Gu,0000,0000,0000,,There we go.
+Dialogue: 0,0:21:06.97,0:21:08.79,Default,Gu,0000,0000,0000,,The Cultural Anthropology Research Club...
+Dialogue: 0,0:21:08.79,0:21:10.25,Default,Gu,0000,0000,0000,,I'm amazed it's still going.
+Dialogue: 0,0:21:11.50,0:21:14.26,Default,Gu,0000,0000,0000,,So what's this about \Na bulletin we put out?
+Dialogue: 0,0:21:14.26,0:21:15.56,Default,Gu,0000,0000,0000,,Right...
+Dialogue: 0,0:21:16.09,0:21:17.57,Default,Gu,0000,0000,0000,,This is it.
+Dialogue: 0,0:21:17.57,0:21:19.53,Default,Gu,0000,0000,0000,,I remember this.
+Dialogue: 0,0:21:19.53,0:21:20.64,Default,Gu,0000,0000,0000,,Can I take a look?
+Dialogue: 0,0:21:21.05,0:21:24.31,Default,Gu,0000,0000,0000,,This was written when you were in \Nthe club, wasn't it, Watanabe-san?
+Dialogue: 0,0:21:24.31,0:21:25.90,Default,Gu,0000,0000,0000,,Please look at the last page.
+Dialogue: 0,0:21:26.24,0:21:27.61,Default,Gu,0000,0000,0000,,The last page?
+Dialogue: 0,0:21:28.33,0:21:30.32,Default,Gu,0000,0000,0000,,Huh? There's no publication data.
+Dialogue: 0,0:21:30.32,0:21:32.29,Default,Gu,0000,0000,0000,,I knew it!
+Dialogue: 0,0:21:32.29,0:21:34.16,Default,Gu,0000,0000,0000,,Do you remember what it said?
+Dialogue: 0,0:21:34.16,0:21:37.25,Default,Gu,0000,0000,0000,,This one ended with the story of \Nthe Bellflower Monster, right?
+Dialogue: 0,0:21:37.25,0:21:39.98,Default,Gu,0000,0000,0000,,Who went out to listen to this one?
+Dialogue: 0,0:21:39.98,0:21:44.19,Default,Gu,0000,0000,0000,,It was a pair of good friends \Nwho were a year older than me...
+Dialogue: 0,0:21:44.92,0:21:46.42,Default,T,0000,0000,0000,,Is something wrong?
+Dialogue: 0,0:21:46.42,0:21:48.08,Default,Gu,0000,0000,0000,,No, I just remembered.
+Dialogue: 0,0:21:48.52,0:21:50.93,Default,Gu,0000,0000,0000,,Yes, it was Sekiguchi-san.
+Dialogue: 0,0:21:50.93,0:21:52.47,Default,Gu,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:21:52.91,0:21:56.32,Default,Gu,0000,0000,0000,,Well, you see, Sekiguchi-san was \Nthe club president at that time,
+Dialogue: 0,0:21:56.32,0:21:59.47,Default,Gu,0000,0000,0000,,and he was the one who did \Nmost of the field work.
+Dialogue: 0,0:21:59.47,0:22:04.23,Default,Gu,0000,0000,0000,,But he did something terrible \N15 or 16 years ago...
+Dialogue: 0,0:22:04.23,0:22:06.00,Default,Gu,0000,0000,0000,,Something terrible?
+Dialogue: 0,0:22:06.00,0:22:08.45,Default,Gu,0000,0000,0000,,What type of thing do you mean?
+Dialogue: 0,0:22:08.45,0:22:11.36,Default,Gu,0000,0000,0000,,He killed his wife and disappeared.
+Dialogue: 0,0:22:11.76,0:22:14.44,Default,Gu,0000,0000,0000,,He had a young child, too...
+Dialogue: 0,0:22:14.88,0:22:17.56,Default,Gu,0000,0000,0000,,The police did everything\Nthey could to find him,
+Dialogue: 0,0:22:17.56,0:22:22.20,Default,Gu,0000,0000,0000,,but since they didn't, \Nhe'd probably committed suicide.
+Dialogue: 0,0:22:22.20,0:22:26.43,Default,Gu,0000,0000,0000,,So, yeah, you won't get the \Nchance to talk to him.
+Dialogue: 0,0:22:26.43,0:22:28.35,Default,Gu,0000,0000,0000,,The other senpai...
+Dialogue: 0,0:22:28.35,0:22:30.80,Default,Gu,0000,0000,0000,,Oh, right! It was Fukuda-san.
+Dialogue: 0,0:22:30.80,0:22:34.05,Default,Gu,0000,0000,0000,,Fukuda-san, one year older than you...
+Dialogue: 0,0:22:34.45,0:22:36.62,Default,Gu,0000,0000,0000,,Do you mean Fukuda Kaoru-san?
+Dialogue: 0,0:22:36.62,0:22:38.76,Default,Gu,0000,0000,0000,,Do you know how we can\Nget in touch with this person?
+Dialogue: 0,0:22:38.76,0:22:43.22,Default,Gu,0000,0000,0000,,No, I think there was a name \Nchange when Kaoru-san married.
+Dialogue: 0,0:22:43.22,0:22:44.43,Default,Gu,0000,0000,0000,,What was that new name?
+Dialogue: 0,0:22:44.43,0:22:47.58,Default,Gu,0000,0000,0000,,I'm afraid I don't know any contact info.
+Dialogue: 0,0:22:47.58,0:22:49.84,Default,Gu,0000,0000,0000,,But wait a second...
+Dialogue: 0,0:22:49.84,0:22:52.13,Default,Gu,0000,0000,0000,,I may have something for you.
+Dialogue: 0,0:22:54.95,0:22:56.67,Default,Gu,0000,0000,0000,,Here you go.
+Dialogue: 0,0:22:56.67,0:22:59.72,Default,Gu,0000,0000,0000,,When we were transcribing \Nthe tapes back then,
+Dialogue: 0,0:22:59.72,0:23:01.30,Default,Gu,0000,0000,0000,,we did it all here.
+Dialogue: 0,0:23:01.30,0:23:04.51,Default,Gu,0000,0000,0000,,Which means I got to keep all the tapes.
+Dialogue: 0,0:23:04.51,0:23:07.29,Default,Gu,0000,0000,0000,,Score! This is what we wanted!
+Dialogue: 0,0:23:07.74,0:23:11.34,Default,Gu,0000,0000,0000,,Are these... tapes? \NThey look like movie spools.
+Dialogue: 0,0:23:12.73,0:23:14.85,Default,Gu,0000,0000,0000,,I guess you've never seen \Nthese before, huh?
+Dialogue: 0,0:23:14.85,0:23:16.55,Default,Gu,0000,0000,0000,,They're called open-reel tapes.
+Dialogue: 0,0:23:16.55,0:23:19.00,Default,Gu,0000,0000,0000,,This is what we used before cassette tapes.
+Dialogue: 0,0:23:19.44,0:23:22.30,Default,Gu,0000,0000,0000,,We borrowed the tape deck from the school.
+Dialogue: 0,0:23:22.66,0:23:24.99,Default,T,0000,0000,0000,,Let's head back and ask.
+Dialogue: 0,0:23:24.99,0:23:27.41,Default,T,0000,0000,0000,,Thank you for taking the time to talk to us.
+Dialogue: 0,0:23:27.41,0:23:30.82,Default,Gu,0000,0000,0000,,Oh, no, I'm glad we talked. It brought \Nback a lot of memories for me.
+Dialogue: 0,0:23:33.84,0:23:34.40,Default,Gu,0000,0000,0000,,U-Um...
+Dialogue: 0,0:23:34.40,0:23:36.60,Default,Gu,0000,0000,0000,,The Bellflower Monster, huh?
+Dialogue: 0,0:23:36.60,0:23:38.59,Default,Gu,0000,0000,0000,,How did that story go again?
+Dialogue: 0,0:23:41.68,0:23:44.75,Default,Gu,0000,0000,0000,,There was a weird rumor going \Naround back then, actually.
+Dialogue: 0,0:23:44.75,0:23:50.37,Default,Gu,0000,0000,0000,,Sekiguchi-san's wife was killed \Naround four or five in the morning.
+Dialogue: 0,0:23:50.37,0:23:54.76,Default,Gu,0000,0000,0000,,The neighbors heard loud screaming and \Nbanging noises, so they looked outside,
+Dialogue: 0,0:23:54.76,0:23:59.42,Default,Gu,0000,0000,0000,,and they saw a huge shadow that didn't \Nlook human running from the house.
+Dialogue: 0,0:23:59.84,0:24:03.51,Default,Gu,0000,0000,0000,,It was a demon with deep blue skin, they said.
+Dialogue: 0,0:24:03.51,0:24:04.99,Default,Gu,0000,0000,0000,,And...
+Dialogue: 0,0:24:04.99,0:24:05.51,Default,Gu,0000,0000,0000,,And?
+Dialogue: 0,0:24:06.02,0:24:11.65,Default,Gu,0000,0000,0000,,I think there was a picture of some kind \Nof flower on the last page here...
+Dialogue: 0,0:24:17.95,0:24:20.44,Default,T,0000,0000,0000,,I borrowed the tape player...
+Dialogue: 0,0:24:20.44,0:24:22.73,Default,T,0000,0000,0000,,but does anyone know how to use it?
+Dialogue: 0,0:24:22.73,0:24:24.15,Default,K,0000,0000,0000,,Give me a second.
+Dialogue: 0,0:24:24.15,0:24:25.46,Default,K,0000,0000,0000,,It's on this site.
+Dialogue: 0,0:24:28.09,0:24:29.91,Default,K,0000,0000,0000,,That should do it.
+Dialogue: 0,0:24:30.40,0:24:32.54,Default,K,0000,0000,0000,,Okay, let's play it.
+Dialogue: 0,0:24:33.59,0:24:38.77,Default,Gu,0000,0000,0000,,Um, the date is July 25th, 1976.
+Dialogue: 0,0:24:39.27,0:24:43.26,Default,Gu,0000,0000,0000,,This recording is being made by \NMiyata Kayo-san of Matsudani Village.
+Dialogue: 0,0:24:43.98,0:24:45.26,Default,Gu,0000,0000,0000,,Go ahead.
+Dialogue: 0,0:24:46.03,0:24:49.07,Default,Gu,0000,0000,0000,,This isn't the one about the \NBellflower Monster, is it?
+Dialogue: 0,0:24:49.07,0:24:51.83,Default,T,0000,0000,0000,,The cases only have \Nnumbers written on them,
+Dialogue: 0,0:24:51.83,0:24:54.27,Default,T,0000,0000,0000,,so let's listen to the start \Nof each tape in order.
+Dialogue: 0,0:24:59.11,0:25:01.16,Default,T,0000,0000,0000,,This is the last one...
+Dialogue: 0,0:25:01.16,0:25:03.08,Default,T,0000,0000,0000,,Okay, I'll play it.
+Dialogue: 0,0:25:03.75,0:25:06.75,Default,T,0000,0000,0000,,July 30th, 1976.
+Dialogue: 0,0:25:06.75,0:25:10.78,Default,T,0000,0000,0000,,This recording is being made by \NAsakawa Tomezou-san of Kiritani Village.
+Dialogue: 0,0:25:10.78,0:25:13.33,Default,T,0000,0000,0000,,This doesn't have the right name, either.
+Dialogue: 0,0:25:13.33,0:25:16.60,Default,T,0000,0000,0000,,Wait, the one in the \Nbulletin is a fake name.
+Dialogue: 0,0:25:16.60,0:25:18.48,Default,T,0000,0000,0000,,That might be his real name.
+Dialogue: 0,0:25:21.81,0:25:24.92,Default,K,0000,0000,0000,,His accent is really hard to understand.
+Dialogue: 0,0:25:24.92,0:25:28.26,Default,K,0000,0000,0000,,Could the club members back then\Nactually understand this?
+Dialogue: 0,0:25:43.83,0:25:45.96,Default,Gi,0000,0000,0000,,Well, that's the end of that.
+Dialogue: 0,0:25:45.96,0:25:47.45,Default,Gi,0000,0000,0000,,What a waste of time.
+Dialogue: 0,0:25:46.70,0:25:47.45,Default,Gi,0000,0000,0000,,Shh!
+Dialogue: 0,0:25:47.45,0:25:48.86,Default,T,0000,0000,0000,,He's saying something.
+Dialogue: 0,0:25:51.05,0:25:53.71,Default,T,0000,0000,0000,,I can't make it out.
+Dialogue: 0,0:25:53.71,0:25:55.47,Default,T,0000,0000,0000,,Turn the volume up a little.
+Dialogue: 0,0:25:56.70,0:25:59.32,Default,T,0000,0000,0000,,A woman... Did I just hear him say "woman"?
+Dialogue: 0,0:26:00.29,0:26:02.07,Default,T,0000,0000,0000,,A woman...
+Dialogue: 0,0:26:02.07,0:26:03.62,Default,T,0000,0000,0000,,A woman the color of a bellflower?
+Dialogue: 0,0:26:03.62,0:26:04.43,Default,T,0000,0000,0000,,A monster?
+Dialogue: 0,0:26:04.43,0:26:06.43,Default,T,0000,0000,0000,,I don't understand this at all.
+Dialogue: 0,0:26:06.43,0:26:09.30,Default,TapeLast,0000,0000,0000,,And that's what they say...
+Dialogue: 0,0:26:09.65,0:26:11.09,Default,TapeLast,0000,0000,0000,,Thank you.
+Dialogue: 0,0:26:11.09,0:26:13.47,Default,M,0000,0000,0000,,Huh? Did I just hear...
+Dialogue: 0,0:26:13.47,0:26:14.87,Default,Gu,0000,0000,0000,,What?
+Dialogue: 0,0:26:14.87,0:26:17.40,Default,M,0000,0000,0000,,I think I recognize that voice.
+Dialogue: 0,0:26:17.40,0:26:19.13,Default,Gu,0000,0000,0000,,Nah, it can't be.
+Dialogue: 0,0:26:19.13,0:26:22.09,Default,Gu,0000,0000,0000,,The guy named Sekiguchi-san \Nwho recorded this
+Dialogue: 0,0:26:22.09,0:26:24.39,Default,Gu,0000,0000,0000,,killed his wife and went missing, didn't he?
+Dialogue: 0,0:26:25.22,0:26:27.11,Default,M,0000,0000,0000,,But two people made this, right?
+Dialogue: 0,0:26:27.11,0:26:29.70,Default,Gu,0000,0000,0000,,The other person was a woman, wasn't it?
+Dialogue: 0,0:26:29.70,0:26:31.04,Default,M,0000,0000,0000,,Oh, yeah.
+Dialogue: 0,0:26:31.65,0:26:33.46,Default,M,0000,0000,0000,,Then maybe I imagined it, after all.
+Dialogue: 0,0:26:36.94,0:26:38.42,Default,K,0000,0000,0000,,Is it that late already?
+Dialogue: 0,0:26:39.10,0:26:41.16,Default,T,0000,0000,0000,,Hatano-sensei, the nurse...
+Dialogue: 0,0:26:42.01,0:26:44.25,Default,T,0000,0000,0000,,She's from this area, right?
+Dialogue: 0,0:26:44.25,0:26:45.12,Default,M,0000,0000,0000,,What about it?
+Dialogue: 0,0:26:45.12,0:26:48.94,Default,T,0000,0000,0000,,Hatano-sensei might be able to understand \Nwhat they're saying on the tape.
+Dialogue: 0,0:26:48.94,0:26:50.16,Default,M,0000,0000,0000,,I see!
+Dialogue: 0,0:26:50.16,0:26:51.85,Default,T,0000,0000,0000,,Can you go ask?
+Dialogue: 0,0:26:51.85,0:26:53.56,Default,M,0000,0000,0000,,Okay.
+Dialogue: 0,0:26:53.77,0:26:55.15,Nurse,M,0000,0000,0000,,Nurse's Office
+Dialogue: 0,0:26:55.70,0:26:57.44,Default,M,0000,0000,0000,,Did she leave already?
+Dialogue: 0,0:26:57.44,0:26:59.42,Default,Gu,0000,0000,0000,,No, wait a second.
+Dialogue: 0,0:27:00.01,0:27:01.86,Default,Gu,0000,0000,0000,,She's still nearby.
+Dialogue: 0,0:27:01.86,0:27:03.24,Default,Gu,0000,0000,0000,,This way.
+Dialogue: 0,0:27:03.24,0:27:05.07,Default,M,0000,0000,0000,,You're kidding me...
+Dialogue: 0,0:27:09.28,0:27:11.68,Default,Gu,0000,0000,0000,,Sensei! Mifuyu-sensei!
+Dialogue: 0,0:27:13.12,0:27:14.55,Default,M,0000,0000,0000,,Can we have a moment?
+Dialogue: 0,0:27:14.55,0:27:17.03,Default,M,0000,0000,0000,,There's something we want you to listen to...
+Dialogue: 0,0:27:17.03,0:27:18.42,Default,Gi,0000,0000,0000,,Me?
+Dialogue: 0,0:27:18.42,0:27:20.82,Default,Gi,0000,0000,0000,,Well, I have time,
+Dialogue: 0,0:27:20.82,0:27:22.83,Default,Gi,0000,0000,0000,,but you guys should go home.
+Dialogue: 0,0:27:22.83,0:27:24.95,Default,M,0000,0000,0000,,I know, but it won't take long.
+Dialogue: 0,0:27:24.95,0:27:25.80,Default,M,0000,0000,0000,,Please.
+Dialogue: 0,0:27:26.79,0:27:28.10,Default,Gi,0000,0000,0000,,Oh, all right.
+Dialogue: 0,0:27:35.57,0:27:39.64,Default,Gu,0000,0000,0000,,Is Tachibana-senpai staying \Nlate for his club again?
+Dialogue: 0,0:27:39.64,0:27:42.65,Default,Gi,0000,0000,0000,,I guess there's something \Nhe wants to research.
+Dialogue: 0,0:27:43.65,0:27:46.44,Default,Gu,0000,0000,0000,,Have you heard the rumors about him?
+Dialogue: 0,0:27:46.44,0:27:47.93,Default,Gi,0000,0000,0000,,Yes, I have.
+Dialogue: 0,0:27:47.93,0:27:50.49,Default,Gi,0000,0000,0000,,He may not look it, \Nbut he's not a bad guy.
+Dialogue: 0,0:27:50.49,0:27:51.99,Default,T,0000,0000,0000,,Ah, Sensei...
+Dialogue: 0,0:27:50.50,0:27:52.00,Anthro 2,Gi,0000,0000,0000,,Cultural \NAnthropology \NResearch Club
+Dialogue: 0,0:27:51.99,0:27:53.61,Default,T,0000,0000,0000,,Thank you for coming.
+Dialogue: 0,0:27:53.61,0:27:54.99,Default,Gi,0000,0000,0000,,What's all this about?
+Dialogue: 0,0:27:54.99,0:27:57.50,Default,T,0000,0000,0000,,I want you to listen to this...
+Dialogue: 0,0:28:00.29,0:28:01.84,Default,Gi,0000,0000,0000,,Oh, I see.
+Dialogue: 0,0:28:02.75,0:28:04.95,Default,Gi,0000,0000,0000,,That really is a strong accent.
+Dialogue: 0,0:28:04.95,0:28:07.22,Default,Gi,0000,0000,0000,,Even I can't tell what he's saying.
+Dialogue: 0,0:28:07.70,0:28:09.69,Default,Gi,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:28:25.24,0:28:27.24,Default,Gu,0000,0000,0000,,Are you okay, Minazuki-san?
+Dialogue: 0,0:28:28.05,0:28:29.03,Default,K,0000,0000,0000,,I'm fine.
+Dialogue: 0,0:28:29.03,0:28:30.86,Default,K,0000,0000,0000,,It just startled me.
+Dialogue: 0,0:28:31.50,0:28:32.91,Default,K,0000,0000,0000,,Can I go now?
+Dialogue: 0,0:28:32.91,0:28:35.11,Default,Gu,0000,0000,0000,,Where are you going?
+Dialogue: 0,0:28:35.11,0:28:36.53,Default,K,0000,0000,0000,,Leave me alone.
+Dialogue: 0,0:28:36.53,0:28:38.75,Default,Gu,0000,0000,0000,,She seems kinda mad...
+Dialogue: 0,0:28:38.75,0:28:41.06,Default,Gu,0000,0000,0000,,You've got a lot to learn.
+Dialogue: 0,0:28:41.06,0:28:44.24,Default,Gu,0000,0000,0000,,There are some things girls \Njust don't want to talk about.
+Dialogue: 0,0:29:05.17,0:29:07.67,Default,Gu,0000,0000,0000,,Oh, jeez... No...
+Dialogue: 0,0:29:11.08,0:29:11.83,Default,Gu,0000,0000,0000,,What?
+Dialogue: 0,0:29:18.43,0:29:20.37,Default,Gu,0000,0000,0000,,Our eyes have gotten used to the dark.
+Dialogue: 0,0:29:20.37,0:29:22.75,Default,Gi,0000,0000,0000,,It's not completely dark outside yet.
+Dialogue: 0,0:29:23.37,0:29:26.05,Default,Gu,0000,0000,0000,,I'm sure we had a flashlight here somewhere...
+Dialogue: 0,0:29:26.05,0:29:27.50,Default,Gu,0000,0000,0000,,Over here?
+Dialogue: 0,0:29:27.50,0:29:29.40,Default,Gu,0000,0000,0000,,Konaka...
+Dialogue: 0,0:29:31.25,0:29:33.18,Default,Gu,0000,0000,0000,,What are you doing?
+Dialogue: 0,0:29:34.64,0:29:36.27,Default,Gu,0000,0000,0000,,Well, whatever.
+Dialogue: 0,0:29:36.27,0:29:38.16,Default,Gu,0000,0000,0000,,Go take this to Karin-chan.
+Dialogue: 0,0:29:38.16,0:29:40.26,Default,Gu,0000,0000,0000,,She might be freaking out, \Nso it's best to be safe.
+Dialogue: 0,0:29:40.26,0:29:42.26,Default,Gu,0000,0000,0000,,No, it's okay.
+Dialogue: 0,0:29:42.26,0:29:44.20,Default,Gu,0000,0000,0000,,Senpai, you go.
+Dialogue: 0,0:29:44.20,0:29:46.22,Default,Gu,0000,0000,0000,,She doesn't like me.
+Dialogue: 0,0:29:46.22,0:29:48.08,Default,Gu,0000,0000,0000,,Oh, fine.
+Dialogue: 0,0:29:48.08,0:29:50.15,Default,Gu,0000,0000,0000,,I'll go check on her.
+Dialogue: 0,0:30:23.08,0:30:25.50,Default,Gi,0000,0000,0000,,Who... Who's there?
+Dialogue: 0,0:30:25.50,0:30:27.42,Default,Gi,0000,0000,0000,,Club President? Who's there?
+Dialogue: 0,0:30:27.42,0:30:29.33,Default,Gi,0000,0000,0000,,This isn't funny!
+Dialogue: 0,0:30:29.33,0:30:31.66,Default,Gu,0000,0000,0000,,Karin-chan, are you there?
+Dialogue: 0,0:30:31.66,0:30:32.57,Default,Gi,0000,0000,0000,,Senpai?
+Dialogue: 0,0:30:34.56,0:30:37.35,Default,Gu,0000,0000,0000,,I guess I can't go looking for her \Nin the girl's restroom, huh?
+Dialogue: 0,0:30:38.10,0:30:39.14,Default,Gu,0000,0000,0000,,Karin-cha—
+Dialogue: 0,0:30:43.19,0:30:44.01,Default,Gi,0000,0000,0000,,What?
+Dialogue: 0,0:30:44.01,0:30:44.79,Default,Gi,0000,0000,0000,,Senpai?
+Dialogue: 0,0:31:26.84,0:31:28.30,Default,Gi,0000,0000,0000,,Murakami-senpai?
+Dialogue: 0,0:31:28.91,0:31:29.96,Default,Gi,0000,0000,0000,,Are you there?
+Dialogue: 0,0:31:29.96,0:31:30.80,Default,Gi,0000,0000,0000,,Senpai?
+Dialogue: 0,0:32:23.89,0:32:25.10,Default,Gu,0000,0000,0000,,I heard a scream from this direction!
+Dialogue: 0,0:32:27.43,0:32:28.64,Default,Gu,0000,0000,0000,,Hey...
+Dialogue: 0,0:32:28.64,0:32:30.10,Default,Gu,0000,0000,0000,,What the hell is this?
+Dialogue: 0,0:32:34.74,0:32:37.23,Default,Gu,0000,0000,0000,,That's Murakami, isn't it?
+Dialogue: 0,0:32:38.03,0:32:39.57,Default,Gu,0000,0000,0000,,W-Wait...
+Dialogue: 0,0:32:40.08,0:32:42.52,Default,Gu,0000,0000,0000,,What kind of stupid prank is this?
+Dialogue: 0,0:32:44.90,0:32:46.61,Default,Gu,0000,0000,0000,,Wh-What's going on?
+Dialogue: 0,0:32:49.04,0:32:51.15,Default,Gi,0000,0000,0000,,M-Minazuki-san...
+Dialogue: 0,0:32:55.61,0:32:57.93,Default,K,0000,0000,0000,,M-Minazuki-san...
+Dialogue: 0,0:33:02.13,0:33:04.69,Default,M,0000,0000,0000,,Who... Who would do this?
+Dialogue: 0,0:33:04.69,0:33:05.74,Default,K,0000,0000,0000,,It's Aooni...
+Dialogue: 0,0:33:06.62,0:33:08.14,Default,K,0000,0000,0000,,Aooni got them!
+Dialogue: 0,0:33:08.14,0:33:09.81,Default,T,0000,0000,0000,,Don't be stupid!
+Dialogue: 0,0:33:09.81,0:33:11.71,Default,T,0000,0000,0000,,There's no such thing!
+Dialogue: 0,0:33:11.71,0:33:14.15,Default,K,0000,0000,0000,,But look at that!
+Dialogue: 0,0:33:16.78,0:33:19.32,Default,T,0000,0000,0000,,I-It might be a wild animal...
+Dialogue: 0,0:33:19.93,0:33:21.92,Default,T,0000,0000,0000,,It can't be Aooni.
+Dialogue: 0,0:33:21.92,0:33:24.95,Default,T,0000,0000,0000,,Even if the folk tale is true, \Nit lives up in the mountains.
+Dialogue: 0,0:33:24.95,0:33:26.95,Default,T,0000,0000,0000,,And in the game, it's in a mansion!
+Dialogue: 0,0:33:26.95,0:33:28.83,Default,T,0000,0000,0000,,What would it be doing in our school?!
+Dialogue: 0,0:33:28.83,0:33:30.41,Default,K,0000,0000,0000,,Monsters...
+Dialogue: 0,0:33:30.41,0:33:34.04,Default,K,0000,0000,0000,,Monsters... appear because \Npeople believe in them.
+Dialogue: 0,0:33:34.04,0:33:34.84,Default,K,0000,0000,0000,,Am I wrong?
+Dialogue: 0,0:33:35.40,0:33:41.49,Default,K,0000,0000,0000,,When we thought it was just a \Nmonster in a game, we were fine.
+Dialogue: 0,0:33:41.49,0:33:43.63,Default,K,0000,0000,0000,,But the minute someone\Nstarted believing in it,
+Dialogue: 0,0:33:43.63,0:33:46.60,Default,K,0000,0000,0000,,it took on physical form and became real!
+Dialogue: 0,0:33:46.96,0:33:48.53,Default,T,0000,0000,0000,,Calm down!
+Dialogue: 0,0:33:48.53,0:33:50.32,Default,T,0000,0000,0000,,There's no such thing as Aooni.
+Dialogue: 0,0:33:50.32,0:33:51.35,Default,T,0000,0000,0000,,There just isn't.
+Dialogue: 0,0:33:51.35,0:33:52.07,Default,T,0000,0000,0000,,Understand?
+Dialogue: 0,0:33:52.69,0:33:54.56,Default,K,0000,0000,0000,,Anyway, let's get out of here.
+Dialogue: 0,0:33:55.38,0:33:57.09,Default,T,0000,0000,0000,,Come on, let's go.
+Dialogue: 0,0:34:03.12,0:34:05.16,Default,T,0000,0000,0000,,W-Wait up!
+Dialogue: 0,0:34:11.04,0:34:12.62,Default,K,0000,0000,0000,,Damn, it's not opening!
+Dialogue: 0,0:34:12.62,0:34:13.98,Default,K,0000,0000,0000,,What's going on?!
+Dialogue: 0,0:34:14.45,0:34:15.79,Default,K,0000,0000,0000,,What about that side?
+Dialogue: 0,0:34:15.79,0:34:16.84,Default,T,0000,0000,0000,,No luck...
+Dialogue: 0,0:34:16.84,0:34:19.33,Default,Gi,0000,0000,0000,,None of the windows in the \Nhallways will open, either.
+Dialogue: 0,0:34:20.12,0:34:21.47,Default,Gi,0000,0000,0000,,What's going on here?
+Dialogue: 0,0:34:22.51,0:34:23.76,Default,K,0000,0000,0000,,We're trapped!
+Dialogue: 0,0:34:24.15,0:34:25.30,Default,Gi,0000,0000,0000,,Who would do that?
+Dialogue: 0,0:34:27.13,0:34:31.44,Default,M,0000,0000,0000,,Let's get somewhere safe and \Ncall the police... or an ambulance...
+Dialogue: 0,0:34:31.44,0:34:33.13,Default,M,0000,0000,0000,,Anything! Let's just get help!
+Dialogue: 0,0:34:33.13,0:34:33.90,Default,Gi,0000,0000,0000,,You're right.
+Dialogue: 0,0:34:33.90,0:34:35.16,Default,Gi,0000,0000,0000,,Let's do that.
+Dialogue: 0,0:34:35.16,0:34:36.69,Default,Gi,0000,0000,0000,,What's the safest place?
+Dialogue: 0,0:34:36.69,0:34:39.32,Default,M,0000,0000,0000,,A classroom, right?
+Dialogue: 0,0:34:39.91,0:34:41.68,Default,M,0000,0000,0000,,It's too dangerous to split up.
+Dialogue: 0,0:34:41.68,0:34:43.78,Default,M,0000,0000,0000,,We should go to a classroom and wait this out.
+Dialogue: 0,0:34:45.20,0:34:46.34,Default,T,0000,0000,0000,,Wait a second.
+Dialogue: 0,0:34:46.34,0:34:47.68,Default,T,0000,0000,0000,,Can I go grab the tape?
+Dialogue: 0,0:34:57.53,0:34:58.87,Default,M,0000,0000,0000,,Looks safe...
+Dialogue: 0,0:35:06.33,0:35:09.73,Default,M,0000,0000,0000,,Okay, let's work together \Nto make a barricade.
+Dialogue: 0,0:35:11.47,0:35:14.06,Default,M,0000,0000,0000,,That's probably good enough.
+Dialogue: 0,0:35:14.36,0:35:17.95,No Signal,M,0000,0000,0000,,{\fad(400,1)}No Signal
+Dialogue: 0,0:35:15.01,0:35:16.79,Default,M,0000,0000,0000,,Is it because of the weather?
+Dialogue: 0,0:35:16.79,0:35:17.94,Default,M,0000,0000,0000,,What about you guys?
+Dialogue: 0,0:35:17.94,0:35:19.77,Default,M,0000,0000,0000,,No luck here.
+Dialogue: 0,0:35:19.77,0:35:20.79,Default,K,0000,0000,0000,,No good...
+Dialogue: 0,0:35:20.79,0:35:22.53,Default,Gi,0000,0000,0000,,Nothing here, either.
+Dialogue: 0,0:35:23.19,0:35:25.51,Default,Gi,0000,0000,0000,,Oh, right. Tachibana-kun...
+Dialogue: 0,0:35:25.51,0:35:26.84,Default,Gi,0000,0000,0000,,I forgot about him.
+Dialogue: 0,0:35:26.84,0:35:28.84,Default,M,0000,0000,0000,,We don't even know where he is.
+Dialogue: 0,0:35:28.84,0:35:30.25,Default,M,0000,0000,0000,,There's nothing we can do, is there?
+Dialogue: 0,0:35:30.78,0:35:34.15,Default,Gi,0000,0000,0000,,But there's a phone in the faculty office.
+Dialogue: 0,0:35:34.15,0:35:35.62,Default,Gi,0000,0000,0000,,We might be able to use that.
+Dialogue: 0,0:35:37.09,0:35:40.66,Default,M,0000,0000,0000,,These kinds of storms don't last long.
+Dialogue: 0,0:35:40.66,0:35:44.00,Default,M,0000,0000,0000,,And Tachibana-senpai\Ncan take care of himself.
+Dialogue: 0,0:35:44.65,0:35:46.09,Default,Gi,0000,0000,0000,,You're right.
+Dialogue: 0,0:35:46.09,0:35:48.43,Default,Gi,0000,0000,0000,,But I'm really worried.
+Dialogue: 0,0:35:48.43,0:35:50.48,Default,K,0000,0000,0000,,Wait a minute...
+Dialogue: 0,0:35:50.48,0:35:51.49,Default,Gi,0000,0000,0000,,What?
+Dialogue: 0,0:35:51.49,0:35:56.44,Default,K,0000,0000,0000,,If there's no monster like \NAooni in the school,
+Dialogue: 0,0:35:56.44,0:36:00.32,Default,K,0000,0000,0000,,then that means it must have been \Na human who killed them, right?
+Dialogue: 0,0:36:00.76,0:36:02.94,Default,Gi,0000,0000,0000,,I guess it does...
+Dialogue: 0,0:36:03.29,0:36:08.59,Default,K,0000,0000,0000,,Then isn't it possible that \NTachibana-senpai did it?
+Dialogue: 0,0:36:11.17,0:36:13.45,Default,M,0000,0000,0000,,Wh-What are you talking about?
+Dialogue: 0,0:36:13.45,0:36:15.74,Default,M,0000,0000,0000,,A human couldn't kill someone \Nin an insane way like that!
+Dialogue: 0,0:36:15.74,0:36:20.12,Default,K,0000,0000,0000,,Then do you think something \Nlike Aooni is real?!
+Dialogue: 0,0:36:20.56,0:36:22.46,Default,M,0000,0000,0000,,That's not what I'm saying...
+Dialogue: 0,0:36:23.05,0:36:25.21,Default,M,0000,0000,0000,,But it can't be Tachibana-senpai.
+Dialogue: 0,0:36:25.59,0:36:26.76,Default,T,0000,0000,0000,,More importantly,
+Dialogue: 0,0:36:26.76,0:36:31.29,Default,T,0000,0000,0000,,Tachibana-kun was doing a lot of \Nresearch in the basement, right?
+Dialogue: 0,0:36:31.29,0:36:33.34,Default,T,0000,0000,0000,,What was he researching?
+Dialogue: 0,0:36:33.34,0:36:37.44,Default,T,0000,0000,0000,,It wasn't biotechnology or \Nsomething like that, was it?
+Dialogue: 0,0:36:37.88,0:36:39.73,Default,Gi,0000,0000,0000,,In the basement?
+Dialogue: 0,0:36:39.73,0:36:43.40,Default,Gi,0000,0000,0000,,I mean, I don't know, but \NI don't think that's possible.
+Dialogue: 0,0:36:44.39,0:36:48.95,Default,M,0000,0000,0000,,Sensei, I told you we were \Ngoing to Tokyo, didn't I?
+Dialogue: 0,0:36:48.95,0:36:51.74,Default,M,0000,0000,0000,,To meet the writer of the Aooni game.
+Dialogue: 0,0:36:51.74,0:36:53.43,Default,Gi,0000,0000,0000,,Y-Yes...
+Dialogue: 0,0:36:53.43,0:36:58.46,Default,K,0000,0000,0000,,Did you tell anyone else about that?
+Dialogue: 0,0:36:58.95,0:37:00.67,Default,K,0000,0000,0000,,Tachibana-senpai, maybe?
+Dialogue: 0,0:37:01.73,0:37:03.42,Default,Gi,0000,0000,0000,,Wh-Why?
+Dialogue: 0,0:37:03.42,0:37:05.96,Default,K,0000,0000,0000,,Did you? Or didn't you?
+Dialogue: 0,0:37:05.96,0:37:07.80,Default,Gi,0000,0000,0000,,I might have.
+Dialogue: 0,0:37:07.80,0:37:11.22,Default,Gi,0000,0000,0000,,That's not a problem, is it? \NYou didn't tell me not to tell anyone.
+Dialogue: 0,0:37:11.22,0:37:13.19,Default,T,0000,0000,0000,,Konaka-kun, what are you getting at?
+Dialogue: 0,0:37:13.70,0:37:18.65,Default,K,0000,0000,0000,,Sensei, the writer of the Aooni game died.
+Dialogue: 0,0:37:18.65,0:37:20.42,Default,K,0000,0000,0000,,He fell off the balcony of his condo.
+Dialogue: 0,0:37:21.78,0:37:25.04,Default,K,0000,0000,0000,,The police are trying to \Nput it down as a suicide,
+Dialogue: 0,0:37:25.55,0:37:27.18,Default,K,0000,0000,0000,,but hypothetically...
+Dialogue: 0,0:37:27.18,0:37:31.19,Default,K,0000,0000,0000,,If it wasn't suicide, but murder...
+Dialogue: 0,0:37:32.46,0:37:36.57,Default,K,0000,0000,0000,,If the goal was to keep us from \Ntalking to the writer of Aooni...
+Dialogue: 0,0:37:36.57,0:37:40.26,Default,T,0000,0000,0000,,He was killed to stop us from meeting him?
+Dialogue: 0,0:37:40.26,0:37:42.45,Default,T,0000,0000,0000,,Why would someone go to such lengths?
+Dialogue: 0,0:37:42.45,0:37:44.37,Default,K,0000,0000,0000,,I don't know.
+Dialogue: 0,0:37:44.37,0:37:45.67,Default,K,0000,0000,0000,,I don't know, but...
+Dialogue: 0,0:37:46.34,0:37:51.13,Default,K,0000,0000,0000,,But it's perfect timing... or bad timing, \Ndepending on how you look at it.
+Dialogue: 0,0:37:51.13,0:37:52.47,Default,K,0000,0000,0000,,It makes sense, doesn't it?
+Dialogue: 0,0:37:53.12,0:37:58.39,Default,K,0000,0000,0000,,But that means the killer must be someone \Nwho knew you were going to meet the writer.
+Dialogue: 0,0:37:59.25,0:38:02.46,Default,K,0000,0000,0000,,Murakami told Hatano-sensei about it.
+Dialogue: 0,0:38:02.97,0:38:05.94,Default,K,0000,0000,0000,,And Hatano-sensei told Tachibana-senpai.
+Dialogue: 0,0:38:06.77,0:38:14.18,Default,K,0000,0000,0000,,That means, outside of the club's members, \Nyou two are the only ones who knew about it.
+Dialogue: 0,0:38:14.18,0:38:17.79,Default,Gi,0000,0000,0000,,That means I'm a suspect too, right?
+Dialogue: 0,0:38:18.14,0:38:21.29,Default,K,0000,0000,0000,,When... that happened... to the two of them,
+Dialogue: 0,0:38:21.74,0:38:23.86,Default,K,0000,0000,0000,,you were with us,
+Dialogue: 0,0:38:23.86,0:38:25.55,Default,K,0000,0000,0000,,so you can't be the killer.
+Dialogue: 0,0:38:26.09,0:38:30.73,Default,K,0000,0000,0000,,Even without an alibi, I don't \Nthink you could do it, but...
+Dialogue: 0,0:38:30.73,0:38:32.17,Default,Gi,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:38:32.17,0:38:37.81,Default,Gi,0000,0000,0000,,I think what you're saying makes \Nsense, but I can't abandon him.
+Dialogue: 0,0:38:37.81,0:38:40.02,Default,Gi,0000,0000,0000,,And we have to call for help, too.
+Dialogue: 0,0:38:40.66,0:38:42.50,Default,M,0000,0000,0000,,I figured you'd say that.
+Dialogue: 0,0:38:43.11,0:38:44.63,Default,M,0000,0000,0000,,I'll go with you.
+Dialogue: 0,0:38:45.24,0:38:47.19,Default,M,0000,0000,0000,,We'll be back soon.
+Dialogue: 0,0:38:47.19,0:38:50.04,Default,M,0000,0000,0000,,Konaka, take care of the president, okay?
+Dialogue: 0,0:38:50.04,0:38:50.73,Default,K,0000,0000,0000,,Right.
+Dialogue: 0,0:38:58.21,0:39:00.08,Default,M,0000,0000,0000,,The lights are on.
+Dialogue: 0,0:39:01.48,0:39:02.71,Default,Gi,0000,0000,0000,,Let's go.
+Dialogue: 0,0:39:05.57,0:39:07.70,Default,M,0000,0000,0000,,The emergency generator?
+Dialogue: 0,0:39:08.61,0:39:09.42,Default,Gi,0000,0000,0000,,Tachibana-kun!
+Dialogue: 0,0:39:14.00,0:39:15.38,Default,Gi,0000,0000,0000,,Tachibana-kun!
+Dialogue: 0,0:39:19.32,0:39:20.16,Default,Gi,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:39:20.16,0:39:21.70,Default,Gi,0000,0000,0000,,What happened?
+Dialogue: 0,0:39:21.70,0:39:23.77,Default,T,0000,0000,0000,,It ran away...
+Dialogue: 0,0:39:24.81,0:39:26.26,Default,Gi,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:39:26.90,0:39:28.66,Default,T,0000,0000,0000,,Don't let it get outside...
+Dialogue: 0,0:39:28.66,0:39:30.66,Default,Gi,0000,0000,0000,,Who... Who ran away?
+Dialogue: 0,0:39:30.66,0:39:32.14,Default,Gi,0000,0000,0000,,Tachibana-kun!
+Dialogue: 0,0:39:32.87,0:39:33.69,Default,M,0000,0000,0000,,Sensei!
+Dialogue: 0,0:39:34.41,0:39:36.45,Default,M,0000,0000,0000,,Let's just get back to everyone else.
+Dialogue: 0,0:39:36.45,0:39:37.32,Default,Gi,0000,0000,0000,,You're right.
+Dialogue: 0,0:39:38.48,0:39:39.99,Default,T,0000,0000,0000,,President! Konaka!
+Dialogue: 0,0:39:39.99,0:39:40.79,Default,T,0000,0000,0000,,Open up!
+Dialogue: 0,0:39:41.83,0:39:43.36,Default,K,0000,0000,0000,,It's really you, right?
+Dialogue: 0,0:39:43.36,0:39:44.40,Default,M,0000,0000,0000,,It's me!
+Dialogue: 0,0:39:44.40,0:39:45.53,Default,M,0000,0000,0000,,Open the door already!
+Dialogue: 0,0:39:45.53,0:39:47.50,Default,M,0000,0000,0000,,Hatano-sensei and Senpai are here, too!
+Dialogue: 0,0:39:52.64,0:39:55.04,Default,T,0000,0000,0000,,Is anyone coming to save us?
+Dialogue: 0,0:39:55.04,0:39:56.04,Default,M,0000,0000,0000,,No.
+Dialogue: 0,0:39:56.04,0:40:00.04,Default,M,0000,0000,0000,,We stopped by the faculty office \Nand tried the phone in there,
+Dialogue: 0,0:40:00.04,0:40:01.03,Default,M,0000,0000,0000,,but it didn't connect.
+Dialogue: 0,0:40:01.46,0:40:04.27,Default,M,0000,0000,0000,,We'll have to get out on \Nour own when the rain stops.
+Dialogue: 0,0:40:04.27,0:40:05.70,Default,T,0000,0000,0000,,No way!
+Dialogue: 0,0:40:05.70,0:40:07.70,Default,T,0000,0000,0000,,It's night!
+Dialogue: 0,0:40:07.70,0:40:10.27,Default,T,0000,0000,0000,,And what was that thing, anyway?
+Dialogue: 0,0:40:10.27,0:40:11.85,Default,M,0000,0000,0000,,I don't know.
+Dialogue: 0,0:40:11.85,0:40:13.52,Default,M,0000,0000,0000,,I don't know, but...
+Dialogue: 0,0:40:13.52,0:40:15.32,Default,M,0000,0000,0000,,Senpai seems to know something.
+Dialogue: 0,0:40:15.93,0:40:17.86,Default,M,0000,0000,0000,,Don't you, Senpai?
+Dialogue: 0,0:40:17.86,0:40:19.36,Default,T,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:40:19.76,0:40:21.53,Default,M,0000,0000,0000,,Don't play dumb!
+Dialogue: 0,0:40:21.53,0:40:24.83,Default,M,0000,0000,0000,,Murakami... Murakami \Nwas killed by something!
+Dialogue: 0,0:40:24.83,0:40:27.98,Default,M,0000,0000,0000,,You were keeping something \Ndown there, weren't you?!
+Dialogue: 0,0:40:27.98,0:40:29.10,Default,T,0000,0000,0000,,No!
+Dialogue: 0,0:40:29.10,0:40:29.81,Default,T,0000,0000,0000,,That's not true!
+Dialogue: 0,0:40:29.81,0:40:31.57,Default,Gi,0000,0000,0000,,Stop it!
+Dialogue: 0,0:40:32.21,0:40:34.05,Default,Gi,0000,0000,0000,,Come on, let go!
+Dialogue: 0,0:40:36.04,0:40:41.00,Default,T,0000,0000,0000,,I was taken in by my grandparents on my \Nmother's side right after I was born.
+Dialogue: 0,0:40:41.00,0:40:43.55,Default,T,0000,0000,0000,,I never knew what my parents looked like.
+Dialogue: 0,0:40:43.94,0:40:46.46,Default,T,0000,0000,0000,,When I was a little older,
+Dialogue: 0,0:40:46.46,0:40:51.85,Default,T,0000,0000,0000,,I learned that my dad had been obsessed \Nwith going up Bellflower Mountain.
+Dialogue: 0,0:40:51.85,0:40:54.35,Default,T,0000,0000,0000,,And one day, not long after I was born,
+Dialogue: 0,0:40:54.35,0:40:57.33,Default,T,0000,0000,0000,,he killed my mother and vanished...
+Dialogue: 0,0:40:57.33,0:40:58.57,Default,T,0000,0000,0000,,Does that mean...
+Dialogue: 0,0:40:59.03,0:41:01.03,Default,T,0000,0000,0000,,My dad's name was Sekiguchi Tooru.
+Dialogue: 0,0:41:01.56,0:41:03.16,Default,T,0000,0000,0000,,Your senpai.
+Dialogue: 0,0:41:03.16,0:41:05.48,Default,T,0000,0000,0000,,A member of the Cultural \NAnthropology Research Club.
+Dialogue: 0,0:41:06.34,0:41:11.14,Default,T,0000,0000,0000,,I found out from his diary that when he \Nwas doing field work in the mountains,
+Dialogue: 0,0:41:11.14,0:41:14.38,Default,T,0000,0000,0000,,he found something \Nthat wasn't of this world,
+Dialogue: 0,0:41:14.90,0:41:17.61,Default,T,0000,0000,0000,,and he was trying to find it again.
+Dialogue: 0,0:41:17.92,0:41:21.32,Default,T,0000,0000,0000,,He graduated, got a job, and even married,
+Dialogue: 0,0:41:21.32,0:41:23.39,Default,T,0000,0000,0000,,but he still couldn't seem to forget it.
+Dialogue: 0,0:41:23.93,0:41:26.72,Default,T,0000,0000,0000,,I think my dad found it.
+Dialogue: 0,0:41:27.29,0:41:30.88,Default,T,0000,0000,0000,,And as a result, my mom died,
+Dialogue: 0,0:41:30.88,0:41:33.07,Default,T,0000,0000,0000,,and my dad disappeared.
+Dialogue: 0,0:41:33.07,0:41:35.44,Default,T,0000,0000,0000,,It's possible he died.
+Dialogue: 0,0:41:36.52,0:41:39.45,Default,T,0000,0000,0000,,I wanted to find out what \Nit was, no matter what.
+Dialogue: 0,0:41:39.45,0:41:41.69,Default,T,0000,0000,0000,,So I deliberately chose \Nto come to this school,
+Dialogue: 0,0:41:41.69,0:41:44.37,Default,T,0000,0000,0000,,and whenever I had time, \NI went up Bellflower Mountain.
+Dialogue: 0,0:41:44.99,0:41:49.75,Default,T,0000,0000,0000,,I thought maybe I could \Nfind what my dad had found.
+Dialogue: 0,0:41:50.43,0:41:54.42,Default,T,0000,0000,0000,,And that, if I found it, maybe I could \Nfigure out what happened to my dad.
+Dialogue: 0,0:41:54.80,0:41:57.77,Default,T,0000,0000,0000,,Maybe I could find him.
+Dialogue: 0,0:41:58.19,0:42:01.80,Default,M,0000,0000,0000,,So you knew the story of the Bellflower \NMonster right from the start?
+Dialogue: 0,0:42:02.16,0:42:03.26,Default,T,0000,0000,0000,,Yeah.
+Dialogue: 0,0:42:03.26,0:42:07.41,Default,M,0000,0000,0000,,You heard we were going to meet \Nthe writer of the Aooni game, right?
+Dialogue: 0,0:42:07.91,0:42:11.72,Default,M,0000,0000,0000,,I don't even want to think this,\Nbut you didn't kill him, did you?
+Dialogue: 0,0:42:11.72,0:42:13.02,Default,T,0000,0000,0000,,No!
+Dialogue: 0,0:42:13.02,0:42:15.72,Default,T,0000,0000,0000,,I wanted him to stop \Nbringing up that old story!
+Dialogue: 0,0:42:16.20,0:42:19.68,Default,T,0000,0000,0000,,And I wanted him to tell me the story \Nof the Bellflower Monster again...
+Dialogue: 0,0:42:19.68,0:42:22.74,Default,T,0000,0000,0000,,Wait... I met him... and then...
+Dialogue: 0,0:42:22.74,0:42:24.35,Default,M,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:42:24.35,0:42:25.80,Default,M,0000,0000,0000,,What happened?
+Dialogue: 0,0:42:25.80,0:42:28.70,Default,T,0000,0000,0000,,Come to think of it, I took a flower...
+Dialogue: 0,0:42:30.79,0:42:32.31,Default,Gi,0000,0000,0000,,Help me!
+Dialogue: 0,0:42:32.31,0:42:33.96,Default,Gi,0000,0000,0000,,Open the door!
+Dialogue: 0,0:42:35.91,0:42:37.60,Default,T,0000,0000,0000,,M-Minazuki-san?
+Dialogue: 0,0:42:37.60,0:42:38.80,Default,T,0000,0000,0000,,You're alive?
+Dialogue: 0,0:42:38.80,0:42:42.17,Default,Gi,0000,0000,0000,,Hurry! Open the door!
+Dialogue: 0,0:42:42.17,0:42:43.45,Default,T,0000,0000,0000,,Wait there!
+Dialogue: 0,0:42:43.45,0:42:44.82,Default,T,0000,0000,0000,,I'll open it now!
+Dialogue: 0,0:42:45.19,0:42:48.17,Default,M,0000,0000,0000,,Wait! That's not Minazuki-san!
+Dialogue: 0,0:42:48.17,0:42:49.68,Default,M,0000,0000,0000,,She's dead!
+Dialogue: 0,0:42:49.68,0:42:54.13,Default,Gi,0000,0000,0000,,Help me... Open the door...
+Dialogue: 0,0:42:51.60,0:42:54.18,Default,M,0000,0000,0000,,Then who is that?
+Dialogue: 0,0:42:56.15,0:42:57.93,Default,Gi,0000,0000,0000,,Hurry... hurry...
+Dialogue: 0,0:42:57.93,0:43:00.15,Default,Gi,0000,0000,0000,,Open the door! Open the door!
+Dialogue: 0,0:43:00.15,0:43:03.48,Default,Gi,0000,0000,0000,,Hurry... Hurry, open the door!
+Dialogue: 0,0:43:03.48,0:43:05.74,Default,Gi,0000,0000,0000,,Hurry, open the door...
+Dialogue: 0,0:43:05.74,0:43:06.55,Default,Gi,0000,0000,0000,,Open the door!
+Dialogue: 0,0:43:06.55,0:43:08.65,Default,Gi,0000,0000,0000,,Hurry... hurry...
+Dialogue: 0,0:43:08.65,0:43:09.75,Default,Gi,0000,0000,0000,,Hurry...
+Dialogue: 0,0:43:11.04,0:43:12.62,Default,Gi,0000,0000,0000,,Open the door!
+Dialogue: 0,0:43:30.55,0:43:32.38,Default,Gi,0000,0000,0000,,What was that?
+Dialogue: 0,0:43:32.38,0:43:33.81,Default,K,0000,0000,0000,,Aooni!
+Dialogue: 0,0:43:37.02,0:43:39.03,Default,M,0000,0000,0000,,What's going on here?
+Dialogue: 0,0:43:39.66,0:43:41.24,Default,M,0000,0000,0000,,Say something!
+Dialogue: 0,0:43:41.80,0:43:42.61,Default,M,0000,0000,0000,,Damn it...
+Dialogue: 0,0:43:43.11,0:43:45.39,Default,Gu,0000,0000,0000,,Hey, are you in there?
+Dialogue: 0,0:43:45.39,0:43:46.45,Default,Gu,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:43:46.89,0:43:49.34,Default,Gi,0000,0000,0000,,Fujimoto-sensei?
+Dialogue: 0,0:43:49.34,0:43:51.12,Default,M,0000,0000,0000,,What's he doing here?
+Dialogue: 0,0:43:51.74,0:43:54.66,Default,Gu,0000,0000,0000,,The police told me what you were up to.
+Dialogue: 0,0:43:54.66,0:43:57.56,Default,Gu,0000,0000,0000,,I thought you might still be here,\Nso I came to check on you.
+Dialogue: 0,0:43:57.56,0:43:59.32,Default,Gu,0000,0000,0000,,Are you all safe?
+Dialogue: 0,0:43:59.67,0:44:01.17,Flashback,Gu,0000,0000,0000,,Thank you.
+Dialogue: 0,0:44:01.71,0:44:02.70,Default,M,0000,0000,0000,,Sir!
+Dialogue: 0,0:44:02.70,0:44:07.77,Default,M,0000,0000,0000,,Is your name... Is your name Fukuda Kaoru?
+Dialogue: 0,0:44:07.77,0:44:09.05,Default,Gu,0000,0000,0000,,That's right.
+Dialogue: 0,0:44:09.05,0:44:10.80,Default,Gu,0000,0000,0000,,I'm sorry I didn't tell you before.
+Dialogue: 0,0:44:10.80,0:44:11.60,Default,K,0000,0000,0000,,Senpai...
+Dialogue: 0,0:44:11.96,0:44:15.58,Default,K,0000,0000,0000,,Does that mean our teacher knew\Nabout all this from the start?
+Dialogue: 0,0:44:16.19,0:44:21.62,Default,M,0000,0000,0000,,Did you know that Tachibana-senpai was \Nthe son of the guy named Sekiguchi?
+Dialogue: 0,0:44:23.17,0:44:24.32,Default,Gu,0000,0000,0000,,Yes.
+Dialogue: 0,0:44:24.32,0:44:27.91,Default,Gu,0000,0000,0000,,I knew that his wife's maiden \Nname was Tachibana,
+Dialogue: 0,0:44:27.91,0:44:31.64,Default,Gu,0000,0000,0000,,and he looked just like a young Sekiguchi.
+Dialogue: 0,0:44:32.17,0:44:35.45,Default,Gu,0000,0000,0000,,When he came to this school, \Nit was the first thing I checked.
+Dialogue: 0,0:44:35.45,0:44:37.63,Default,Gu,0000,0000,0000,,Ever since then, I've been watching over him.
+Dialogue: 0,0:44:38.35,0:44:41.89,Default,T,0000,0000,0000,,Fujimoto-sensei is... Fukuda-san?
+Dialogue: 0,0:44:41.89,0:44:45.42,Default,T,0000,0000,0000,,He said the name changed \Nafter getting married,
+Dialogue: 0,0:44:45.42,0:44:46.88,Default,T,0000,0000,0000,,so I was sure it'd be a woman...
+Dialogue: 0,0:44:46.88,0:44:49.57,Default,F,0000,0000,0000,,I feel a little responsible.
+Dialogue: 0,0:44:49.57,0:44:54.82,Default,F,0000,0000,0000,,After we made that recording, we all \Nwent up Bellflower Mountain several times.
+Dialogue: 0,0:44:54.82,0:44:57.89,Default,F,0000,0000,0000,,That's when we found a strange creature.
+Dialogue: 0,0:44:57.89,0:45:03.10,Default,F,0000,0000,0000,,To me, it looked like \Na tiny, grotesque plant.
+Dialogue: 0,0:45:03.88,0:45:08.34,Default,F,0000,0000,0000,,But to Sekiguchi, it looked like the \Nmost beautiful woman imaginable.
+Dialogue: 0,0:45:08.34,0:45:09.82,Default,F,0000,0000,0000,,He said he wanted to see her again,
+Dialogue: 0,0:45:10.26,0:45:12.47,Default,F,0000,0000,0000,,and to catch her if he could.
+Dialogue: 0,0:45:12.47,0:45:15.33,Default,F,0000,0000,0000,,So then he went back into \Nthe mountains many times.
+Dialogue: 0,0:45:15.33,0:45:19.43,Default,F,0000,0000,0000,,But we graduated without \Never seeing the thing again.
+Dialogue: 0,0:45:19.43,0:45:24.15,Default,F,0000,0000,0000,,I forgot about it, but \NSekiguchi couldn't, I guess.
+Dialogue: 0,0:45:26.44,0:45:30.69,Default,F,0000,0000,0000,,When I heard about the murder, \NI knew exactly what had happened.
+Dialogue: 0,0:45:30.69,0:45:32.85,Default,F,0000,0000,0000,,He'd found it.
+Dialogue: 0,0:45:33.17,0:45:36.73,Default,M,0000,0000,0000,,"It"? Do you mean that strange creature?
+Dialogue: 0,0:45:36.73,0:45:39.36,Default,Gu,0000,0000,0000,,Remember what it said on the tape?
+Dialogue: 0,0:45:39.36,0:45:42.89,Default,Gu,0000,0000,0000,,"Those who make love to the \Nwoman of Bellflower Mountain
+Dialogue: 0,0:45:42.89,0:45:46.44,Default,Gu,0000,0000,0000,,are struck with necrotic phallic autotomy \Nand become the Bellflower Monster."
+Dialogue: 0,0:45:49.25,0:45:52.98,Thought,Gi,0000,0000,0000,,...struck with necrotic phallic autotomy \Nand become the Bellflower Monster.
+Dialogue: 0,0:45:52.98,0:45:55.39,Default,T,0000,0000,0000,,He was talking about some \Nkind of Bellflower woman,
+Dialogue: 0,0:45:55.39,0:45:56.89,Default,T,0000,0000,0000,,not just the monster.
+Dialogue: 0,0:45:57.44,0:46:00.33,Default,T,0000,0000,0000,,Tachibana-kun, you didn't sleep \Nwith that weird creature—
+Dialogue: 0,0:46:00.33,0:46:03.05,Default,T,0000,0000,0000,,She's not a weird creature!
+Dialogue: 0,0:46:03.05,0:46:05.67,Default,T,0000,0000,0000,,She's a noble and beautiful creature.
+Dialogue: 0,0:46:05.67,0:46:07.38,Default,T,0000,0000,0000,,Much more than any human...
+Dialogue: 0,0:46:19.98,0:46:21.28,Default,M,0000,0000,0000,,Necrotic...
+Dialogue: 0,0:46:21.28,0:46:22.85,Default,M,0000,0000,0000,,What is "necrotic phallic autotomy"?
+Dialogue: 0,0:46:23.24,0:46:25.70,Default,F,0000,0000,0000,,It's when your genitals rot and fall off.
+Dialogue: 0,0:46:26.10,0:46:31.58,Default,F,0000,0000,0000,,It seduces humans and turns them into \Nrobots that carry out its will, most likely.
+Dialogue: 0,0:46:32.06,0:46:36.70,Default,F,0000,0000,0000,,That's how that plant has bred \Nall this time, no doubt about it.
+Dialogue: 0,0:46:36.70,0:46:41.58,Default,K,0000,0000,0000,,Then if we kill the plant, \Nwill that get rid of Aooni?
+Dialogue: 0,0:46:41.58,0:46:45.71,Default,F,0000,0000,0000,,I don't know for sure, but it may be possible.
+Dialogue: 0,0:46:45.71,0:46:47.85,Default,K,0000,0000,0000,,That's right... The flower!
+Dialogue: 0,0:46:47.85,0:46:49.21,Default,K,0000,0000,0000,,The one in the basement!
+Dialogue: 0,0:46:53.92,0:46:55.09,Default,K,0000,0000,0000,,No!
+Dialogue: 0,0:46:56.12,0:46:57.10,Default,,0000,0000,0000,,What?
+Dialogue: 0,0:47:02.90,0:47:04.10,Default,T,0000,0000,0000,,Run!
+Dialogue: 0,0:47:04.10,0:47:05.30,Default,F,0000,0000,0000,,The main entrance!
+Dialogue: 0,0:47:05.30,0:47:08.44,Default,F,0000,0000,0000,,I opened it when I came in, \Nso it should still be unlocked!
+Dialogue: 0,0:47:08.44,0:47:09.82,Default,F,0000,0000,0000,,We can get out that way!
+Dialogue: 0,0:47:14.86,0:47:17.33,Default,F,0000,0000,0000,,Hurry! It's following us!
+Dialogue: 0,0:47:18.29,0:47:20.16,Default,F,0000,0000,0000,,You can do it! We're almost there!
+Dialogue: 0,0:47:22.28,0:47:23.29,Default,M,0000,0000,0000,,Sensei!
+Dialogue: 0,0:47:38.05,0:47:39.41,Default,K,0000,0000,0000,,We're trapped!
+Dialogue: 0,0:47:39.41,0:47:40.42,Default,T,0000,0000,0000,,What do we do?!
+Dialogue: 0,0:47:40.42,0:47:41.68,Default,M,0000,0000,0000,,It hasn't noticed us.
+Dialogue: 0,0:47:42.37,0:47:43.51,Default,M,0000,0000,0000,,If we go now...
+Dialogue: 0,0:47:44.36,0:47:45.35,Default,M,0000,0000,0000,,Let's hurry!
+Dialogue: 0,0:47:48.47,0:47:49.61,Default,M,0000,0000,0000,,Why?
+Dialogue: 0,0:47:49.61,0:47:51.11,Default,M,0000,0000,0000,,Why isn't it open?!
+Dialogue: 0,0:47:51.11,0:47:54.09,Default,T,0000,0000,0000,,We'll have to find another way out.
+Dialogue: 0,0:47:54.09,0:47:55.29,Default,K,0000,0000,0000,,Another way out?!
+Dialogue: 0,0:47:55.29,0:47:56.94,Default,T,0000,0000,0000,,Shh! It's getting closer!
+Dialogue: 0,0:47:57.56,0:47:58.98,Default,M,0000,0000,0000,,We can't stay here!
+Dialogue: 0,0:47:58.98,0:47:59.85,Default,M,0000,0000,0000,,Let's move!
+Dialogue: 0,0:47:59.85,0:48:01.48,Default,Gi,0000,0000,0000,,To where?
+Dialogue: 0,0:48:01.48,0:48:02.82,Default,M,0000,0000,0000,,The basement!
+Dialogue: 0,0:48:02.82,0:48:04.86,Default,M,0000,0000,0000,,He said that if we destroy\Nthe flower in the basement,
+Dialogue: 0,0:48:04.86,0:48:06.75,Default,M,0000,0000,0000,,that may get rid of Aooni!
+Dialogue: 0,0:48:06.75,0:48:09.66,Default,K,0000,0000,0000,,It's our only hope, isn't it?
+Dialogue: 0,0:48:13.08,0:48:14.64,Default,K,0000,0000,0000,,W-Wait!
+Dialogue: 0,0:48:14.64,0:48:15.71,Default,M,0000,0000,0000,,Konaka!
+Dialogue: 0,0:48:15.71,0:48:16.64,Default,M,0000,0000,0000,,Konaka is...
+Dialogue: 0,0:48:17.22,0:48:18.47,Default,T,0000,0000,0000,,Konaka-kun!
+Dialogue: 0,0:48:18.47,0:48:19.80,Default,M,0000,0000,0000,,Wait!
+Dialogue: 0,0:48:19.80,0:48:20.97,Default,Gi,0000,0000,0000,,Stop.
+Dialogue: 0,0:48:21.34,0:48:22.16,Default,Gi,0000,0000,0000,,It's hopeless.
+Dialogue: 0,0:48:22.16,0:48:23.34,Default,Gi,0000,0000,0000,,You won't make it in time!
+Dialogue: 0,0:48:26.06,0:48:27.11,Default,M,0000,0000,0000,,Damn it!
+Dialogue: 0,0:48:28.51,0:48:29.86,Default,M,0000,0000,0000,,Even Konaka?
+Dialogue: 0,0:48:30.98,0:48:33.03,Default,Gi,0000,0000,0000,,I'm sorry, but we have \Nto hurry while we can!
+Dialogue: 0,0:48:36.53,0:48:37.55,Default,M,0000,0000,0000,,There it is!
+Dialogue: 0,0:48:40.71,0:48:42.66,Default,M,0000,0000,0000,,If we destroy this...
+Dialogue: 0,0:48:45.14,0:48:46.88,Default,Gi,0000,0000,0000,,Manabe-kun, it's coming!
+Dialogue: 0,0:48:46.88,0:48:47.87,Default,M,0000,0000,0000,,Damn it!
+Dialogue: 0,0:48:58.76,0:49:00.27,Default,M,0000,0000,0000,,This is getting us nowhere!
+Dialogue: 0,0:49:00.71,0:49:02.28,Default,T,0000,0000,0000,,Hurry, Manabe-kun!
+Dialogue: 0,0:49:03.08,0:49:04.39,Default,M,0000,0000,0000,,What do we do?!
+Dialogue: 0,0:49:04.39,0:49:06.88,Default,Gi,0000,0000,0000,,Hide, you two!
+Dialogue: 0,0:50:02.52,0:50:04.39,Default,T,0000,0000,0000,,Where'd Sensei go?
+Dialogue: 0,0:50:04.39,0:50:06.99,Default,M,0000,0000,0000,,I think she hid somewhere...
+Dialogue: 0,0:50:07.64,0:50:09.37,Default,M,0000,0000,0000,,What should we do?
+Dialogue: 0,0:50:09.37,0:50:09.99,Default,M,0000,0000,0000,,Look!
+Dialogue: 0,0:50:10.86,0:50:12.57,Default,M,0000,0000,0000,,The generator fuel!
+Dialogue: 0,0:50:13.26,0:50:15.02,Default,M,0000,0000,0000,,We can use it to burn the flower!
+Dialogue: 0,0:50:15.02,0:50:18.42,Default,M,0000,0000,0000,,I'll distract it so you can\Nlight the flower on fire.
+Dialogue: 0,0:50:18.42,0:50:20.26,Default,M,0000,0000,0000,,There should be a lighter in the desk.
+Dialogue: 0,0:50:21.43,0:50:22.55,Default,T,0000,0000,0000,,I can't...
+Dialogue: 0,0:50:26.28,0:50:27.59,Default,M,0000,0000,0000,,It'll be fine.
+Dialogue: 0,0:50:27.59,0:50:30.59,Default,M,0000,0000,0000,,Once this is over, let's go to Tokyo together.
+Dialogue: 0,0:50:33.59,0:50:35.65,Default,T,0000,0000,0000,,What's this, Manabe-kun?
+Dialogue: 0,0:50:36.45,0:50:38.14,Default,T,0000,0000,0000,,Your legs are shaking.
+Dialogue: 0,0:50:38.14,0:50:39.16,Default,T,0000,0000,0000,,Are you okay?
+Dialogue: 0,0:50:41.17,0:50:42.60,Default,M,0000,0000,0000,,Okay, here we go.
+Dialogue: 0,0:50:43.22,0:50:44.11,Default,T,0000,0000,0000,,Got it.
+Dialogue: 0,0:50:57.05,0:50:57.89,Default,T,0000,0000,0000,,Why?!
+Dialogue: 0,0:50:57.89,0:50:59.17,Default,T,0000,0000,0000,,Don't do this now!
+Dialogue: 0,0:50:59.17,0:51:00.68,Default,M,0000,0000,0000,,Hurry, President!
+Dialogue: 0,0:51:03.23,0:51:04.91,Default,M,0000,0000,0000,,What do I do, Manabe-kun?!
+Dialogue: 0,0:51:04.91,0:51:05.80,Default,M,0000,0000,0000,,It won't light!
+Dialogue: 0,0:51:05.80,0:51:07.53,Default,M,0000,0000,0000,,What do we do now?
+Dialogue: 0,0:51:07.53,0:51:08.76,Default,Gi,0000,0000,0000,,I've got fire!
+Dialogue: 0,0:51:08.76,0:51:10.15,Default,Both,0000,0000,0000,,Sensei!
+Dialogue: 0,0:51:15.09,0:51:16.23,Default,Both,0000,0000,0000,,Get back!
+Dialogue: 0,0:51:18.08,0:51:20.18,Default,M,0000,0000,0000,,I can't!
+Dialogue: 0,0:51:20.75,0:51:21.78,Default,M,0000,0000,0000,,You can't be serious!
+Dialogue: 0,0:51:22.34,0:51:23.03,Default,M,0000,0000,0000,,Damn it!
+Dialogue: 0,0:51:23.03,0:51:24.33,Default,T,0000,0000,0000,,Manabe-kun!
+Dialogue: 0,0:51:25.11,0:51:26.34,Default,M,0000,0000,0000,,I'm coming!
+Dialogue: 0,0:51:33.86,0:51:34.87,Default,T,0000,0000,0000,,Manabe-kun!
+Dialogue: 0,0:52:07.17,0:52:09.27,Default,M,0000,0000,0000,,Sensei... Why?
+Dialogue: 0,0:52:09.27,0:52:10.61,Default,Gi,0000,0000,0000,,I had no choice.
+Dialogue: 0,0:52:10.61,0:52:13.24,Default,M,0000,0000,0000,,How could it end so horribly?
+Dialogue: 0,0:52:13.24,0:52:14.26,Default,Gi,0000,0000,0000,,It was horrible, yes.
+Dialogue: 0,0:52:14.26,0:52:16.62,Default,Gi,0000,0000,0000,,But it isn't over yet.
+Dialogue: 0,0:52:17.88,0:52:18.99,Default,M,0000,0000,0000,,What do you...
+Dialogue: 0,0:52:19.70,0:52:20.64,Default,M,0000,0000,0000,,Sensei?
+Dialogue: 0,0:52:22.08,0:52:23.14,Default,T,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:52:55.28,0:52:56.61,Default,Gi,0000,0000,0000,,Oh, Konaka-kun...
+Dialogue: 0,0:52:56.61,0:52:57.79,Default,Gi,0000,0000,0000,,You survived?
+Dialogue: 0,0:52:58.72,0:53:00.15,Default,K,0000,0000,0000,,Hatano-sensei!
+Dialogue: 0,0:53:01.64,0:53:07.63,Default,K,0000,0000,0000,,When Aooni was attacking me, \NI got wedged in a gap in the floor...
+Dialogue: 0,0:53:09.49,0:53:10.94,Default,H,0000,0000,0000,,That's just like you!
+Dialogue: 0,0:53:11.45,0:53:14.15,Default,K,0000,0000,0000,,Hey, I don't see everyone else...
+Dialogue: 0,0:53:15.44,0:53:16.36,Default,Gi,0000,0000,0000,,They didn't make it.
+Dialogue: 0,0:53:17.53,0:53:18.52,Default,K,0000,0000,0000,,No way...
+Dialogue: 0,0:53:20.49,0:53:22.35,Default,K,0000,0000,0000,,What happened to the flower?
+Dialogue: 0,0:53:22.35,0:53:24.27,Default,Gi,0000,0000,0000,,It burned up.
+Dialogue: 0,0:53:24.27,0:53:26.83,Default,Gi,0000,0000,0000,,But it didn't affect Aooni.
+Dialogue: 0,0:53:26.83,0:53:28.02,Default,K,0000,0000,0000,,No...
+Dialogue: 0,0:53:28.02,0:53:30.07,Default,Gi,0000,0000,0000,,But it was a good ending.
+Dialogue: 0,0:53:30.07,0:53:33.49,Default,Gi,0000,0000,0000,,I couldn't help but get all excited by it.
+Dialogue: 0,0:53:37.13,0:53:38.25,Default,K,0000,0000,0000,,Sensei?
+Dialogue: 0,0:53:39.11,0:53:41.14,Default,Gi,0000,0000,0000,,Sorry, Konaka-kun.
+Dialogue: 0,0:53:41.14,0:53:43.75,Default,Gi,0000,0000,0000,,You can't beat that thing \Nby destroying the flower.
+Dialogue: 0,0:53:45.26,0:53:47.30,Default,K,0000,0000,0000,,Sensei, what are you...
+Dialogue: 0,0:53:48.07,0:53:54.59,Default,Gi,0000,0000,0000,,If this thing exists, more people \Nmight start looking into us.
+Dialogue: 0,0:53:55.36,0:53:56.72,Default,K,0000,0000,0000,,"Us"?
+Dialogue: 0,0:53:56.72,0:53:59.25,Default,Gi,0000,0000,0000,,Yes. Us.
+Dialogue: 0,0:54:03.70,0:54:07.74,Default,Gi,0000,0000,0000,,We've been living here longer than you.
+Dialogue: 0,0:54:07.74,0:54:13.10,Default,Gi,0000,0000,0000,,But you humans keep \Ndestroying our habitat,
+Dialogue: 0,0:54:13.10,0:54:16.30,Default,Gi,0000,0000,0000,,so we had to take measures \Nto defend ourselves.
+Dialogue: 0,0:54:17.28,0:54:20.81,Default,Gi,0000,0000,0000,,We're trying to live in \Nsecret as much as possible,
+Dialogue: 0,0:54:20.81,0:54:24.40,Default,Gi,0000,0000,0000,,but humans grow curious\Nand try to find us.
+Dialogue: 0,0:54:24.84,0:54:28.97,Default,Gi,0000,0000,0000,,They talk about us in their folk tales,
+Dialogue: 0,0:54:28.97,0:54:32.38,Default,Gi,0000,0000,0000,,so we have to destroy anything \Nthat would lead them to us.
+Dialogue: 0,0:54:33.21,0:54:35.50,Default,Gi,0000,0000,0000,,Hey, Konaka-kun, did you know?
+Dialogue: 0,0:54:35.50,0:54:38.68,Default,Gi,0000,0000,0000,,You can use a flower's smell or its pollen
+Dialogue: 0,0:54:38.68,0:54:40.91,Default,Gi,0000,0000,0000,,to erase people's memories\Nor control them, they say.
+Dialogue: 0,0:54:41.77,0:54:44.02,Thought,Gi,0000,0000,0000,,Who went to listen to this one?
+Dialogue: 0,0:54:44.02,0:54:46.64,Thought,Gi,0000,0000,0000,,Wait... I met him... and then...
+Dialogue: 0,0:54:47.07,0:54:50.45,Default,Gi,0000,0000,0000,,Oh, yes! I must thank all of you!
+Dialogue: 0,0:54:50.45,0:54:55.40,Default,Gi,0000,0000,0000,,You told me about the human who \Nmade the game about us, didn't you?
+Dialogue: 0,0:54:55.40,0:55:00.96,Default,Gi,0000,0000,0000,,Well, I don't really think a freeware\Ngame would lead anyone to us,
+Dialogue: 0,0:55:00.96,0:55:05.69,Default,Gi,0000,0000,0000,,but more people like you might appear.
+Dialogue: 0,0:55:06.17,0:55:11.61,Default,Gi,0000,0000,0000,,So just in case, I had Tachibana-kun deliver \Nthese beautiful flowers to the game's writer.
+Dialogue: 0,0:55:20.55,0:55:22.31,Default,K,0000,0000,0000,,So that suicide was...
+Dialogue: 0,0:55:22.31,0:55:27.27,Default,Gi,0000,0000,0000,,Well, tomorrow's a school day,\Nso let's end this now.
+Dialogue: 0,0:55:29.50,0:55:31.11,Default,Gi,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:55:31.11,0:55:34.58,Default,Gi,0000,0000,0000,,You know that rumor about \NTachibana-kun, right?
+Dialogue: 0,0:55:34.58,0:55:37.89,Default,Gi,0000,0000,0000,,The one that says he's sleeping \Nwith all the girls in the school?
+Dialogue: 0,0:55:37.89,0:55:42.53,Default,Gi,0000,0000,0000,,If it was true, do you know \Nwhy he'd be doing that?
+Dialogue: 0,0:55:43.62,0:55:47.87,Default,Gi,0000,0000,0000,,A honeybee takes nectar from a flower, \Nbut it also takes pollen to it,
+Dialogue: 0,0:55:47.87,0:55:50.83,Default,Gi,0000,0000,0000,,helping the plant to breed.
+Dialogue: 0,0:55:50.83,0:55:53.64,Default,Gi,0000,0000,0000,,A plant can't move on its own,
+Dialogue: 0,0:55:53.64,0:55:56.61,Default,Gi,0000,0000,0000,,so it relies on another \Ncreature to fertilize it.
+Dialogue: 0,0:55:56.61,0:55:59.86,Default,Gi,0000,0000,0000,,Perhaps these beautiful \Nflowers are no different.
+Dialogue: 0,0:56:00.39,0:56:04.73,Default,Gi,0000,0000,0000,,By the way, once that worker bee \Nis done with its duty of pollination,
+Dialogue: 0,0:56:04.73,0:56:06.63,Default,Gi,0000,0000,0000,,what happens to it?
+Dialogue: 0,0:56:07.34,0:56:10.57,Default,Gi,0000,0000,0000,,And what about the one \Nit delivered the pollen to?
+Dialogue: 0,0:56:12.27,0:56:15.55,Default,Gi,0000,0000,0000,,Anyway, sorry to interrupt class.
+Dialogue: 0,0:56:15.55,0:56:19.02,Default,Gi,0000,0000,0000,,Aooni is very hungry.
+Dialogue: 0,0:56:19.02,0:56:20.46,Default,K,0000,0000,0000,,W-Wait a second...
+Dialogue: 0,0:59:45.99,0:59:48.26,Default,K,0000,0000,0000,,Good morning, Mifuyu-sensei.
+Dialogue: 0,0:59:48.26,0:59:49.38,Default,K,0000,0000,0000,,Good morning.
+Dialogue: 0,0:59:51.26,0:59:53.84,Default,K,0000,0000,0000,,Huh? What was in this room?
+Dialogue: 0,0:59:53.84,0:59:56.09,Default,K,0000,0000,0000,,I don't know. It's probably \Na storeroom, right?
+Dialogue: 0,0:59:58.02,1:00:00.04,Default,K,0000,0000,0000,,Oh, we'd better hurry.
+
