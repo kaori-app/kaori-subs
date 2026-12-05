@@ -1,0 +1,1621 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: toho  [http://www.crunchyroll.com/user/toho]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00720806,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00720806,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Note,Arial,12,&H007C6055,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,7,0020,0320,0010,1
+Style: Note - Copy,Arial,12,&H007C6055,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0320,0020,0020,1
+Style: Note - Copy - Copy,Arial,12,&H007C6055,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,6,0320,0020,0010,1
+Style: Note - Copy A3,Arial,12,&H007C6055,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,3,0320,0020,0020,1
+Style: Flashback_Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00720806,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_15699_229__Oh__Susanna__an,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H0065615D,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,0078,0000,0123,1
+Style: volley-main,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0020,0020,0015,0
+Style: volley-main-top,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0017,0
+Style: volley-internal,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: volley-internal-top,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H001E0200,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0017,0
+Style: volley-overlap,Trebuchet MS,25,&H00BAFCF3,&H000000FF,&H001E0200,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: volley-narration,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H00000026,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0020,0020,0015,0
+Style: volley-internaloverlap,Trebuchet MS,25,&H00BAFCF3,&H000000FF,&H001E0200,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: volley-flashback,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H004D0000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: volley-flashbackinternal,Trebuchet MS,25,&H00FFFFFF,&H000000FF,&H004D0701,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: volley-flashbackoverlap,Trebuchet MS,25,&H00BAFCF3,&H000000FF,&H004D0701,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0015,0
+Style: volley-show-title,Arial,90,&H00030302,&H000000FF,&H00215EF2,&H00222A17,-1,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0040,0
+Style: volley-ep-title,Trebuchet MS,22,&H00FFFFFF,&H000000FF,&H001D1D1D,&H001D1D1D,0,0,0,0,100,100,0,0,1,1,1,3,0005,0047,0050,0
+Style: scoreboard,Trebuchet MS,20,&H002B2C29,&H000000FF,&H003D4A55,&H006F808B,-1,0,0,0,100,100,0,0,1,0,0,2,0045,0020,0035,0
+Style: scoreboard2,Arial,14,&H001C1D1A,&H000000FF,&H00E3E4E1,&H00000000,0,0,0,0,100,100,0,0,1,4,0,2,0035,0020,0020,0
+Style: sei-bnnner,Times New Roman,30,&H00E4E2E0,&H000000FF,&H00888C4B,&H006F808B,-1,0,0,0,100,100,0,350,1,4,0,4,0100,0030,0000,0
+Style: fly,Times New Roman,30,&H00E3E0E1,&H000000FF,&H002D2625,&H005C574B,-1,0,0,0,100,100,0,0,1,4,0,4,0050,0020,0050,0
+Style: scoreboard5,Trebuchet MS,17,&H0031322F,&H000000FF,&H00EBEDE8,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,2,0031,0020,0060,0
+Style: scoreboard3,Trebuchet MS,16,&H002B2C29,&H000000FF,&H00E5E6E4,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,2,0060,0020,0015,0
+Style: scoreboard4,Arial,15,&H001C1D1A,&H000000FF,&H00E2E3E0,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,0020,0080,0020,0
+Style: scoreboard6,Arial,15,&H001C1D1A,&H000000FF,&H00E1E1DF,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0020,0021,0015,0
+Style: scoreboard7,Arial,20,&H00292A27,&H000000FF,&H00EAEBE8,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,1,0120,0000,0015,0
+Style: aj jersey,Times New Roman,24,&H00C2D88D,&H000000FF,&H00EBEDE8,&H00D1FDFF,-1,0,0,0,100,100,0,0,1,3,0,8,0020,0020,0100,0
+Style: notepad,Arial,20,&H00000000,&H000000FF,&H00BCBBB9,&H005C574B,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: cal2,Arial,10,&H00474F52,&H000000FF,&H00EAF3FB,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,3,0020,0175,0035,0
+Style: cal3,Arial,20,&H0019181D,&H000000FF,&H00F0F9FA,&H006F808B,-1,0,0,0,100,100,0,0,1,0,0,3,0020,0180,0095,0
+Style: shirt1,Trebuchet MS,18,&H00201E1A,&H000000FF,&H00CEA797,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,1,0040,0140,0060,0
+Style: neko-school,Times New Roman,16,&H00434842,&H000000FF,&H00767F72,&H006F808B,0,0,0,0,100,100,0,0,1,4,0,5,0465,0030,0050,0
+Style: shirt2,Times New Roman,38,&H00413838,&H000000FF,&H00F1D1C4,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,2,0020,0020,0020,0
+Style: van,Arial,15,&H002D2E2F,&H000000FF,&H00D0EFF3,&H006F808B,0,0,0,0,100,100,0,0,1,0,0,3,0320,0140,0110,0
+Style: van2,Arial,20,&H0028292C,&H000000FF,&H00AAD1E6,&H006F808B,-1,0,0,0,100,100,0,0,1,0,0,9,0400,0020,0150,0
+Style: yeller,Times New Roman,15,&H002F2F2F,&H000000FF,&H004DC2E1,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,3,0010,0100,0020,0
+Style: boo,Times New Roman,20,&H00E0E0DB,&H000000FF,&H007560E2,&H006F808B,-1,0,0,0,100,100,0,0,1,0,0,2,0020,0020,0020,0
+Style: ubu,Arial,25,&H00000000,&H000000FF,&H0067BFC6,&H00000000,-1,0,0,0,100,100,0,337,1,2,0,9,0020,0050,0115,0
+Style: shi,Arial,25,&H00000000,&H000000FF,&H00BAC3B2,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,9,0020,0020,0090,0
+Style: neko,Arial,25,&H00000000,&H000000FF,&H009C96BE,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,6,0010,0020,0000,0
+Style: fukU,Arial,25,&H0005030B,&H000000FF,&H00AFB0B0,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0020,0020,0020,0
+Style: mens,Arial,12,&H00000000,&H000000FF,&H005B5E5D,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,0020,0120,0020,0
+Style: chalkboard,Trebuchet MS,22,&H00EFF2F0,&H000000FF,&H0044483C,&H006F808B,0,0,0,0,100,100,0,1,1,4,0,8,0050,0050,0040,0
+Style: chalkboard2,Trebuchet MS,20,&H00E8EEDF,&H000000FF,&H004F5738,&H006F808B,0,0,0,0,100,100,0,10,1,4,0,8,0010,0030,0070,0
+Style: chalkboard3,Trebuchet MS,20,&H00E8EEDF,&H000000FF,&H004F5738,&H006F808B,0,0,0,0,100,100,0,0,1,4,0,8,0050,0050,0035,0
+Style: shira jersey,Times New Roman,18,&H004E3843,&H000000FF,&H00EED3DF,&H00D1FDFF,-1,0,0,0,100,100,0,0,1,3,0,4,0020,0150,0020,0
+Style: store,Arial,18,&H00537D7F,&H000000FF,&H00424A52,&H00566F74,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0100,0
+Style: wood,Arial,30,&H0005030B,&H000000FF,&H00303E4A,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: kids,Trebuchet MS,18,&H00342CD2,&H000000FF,&H00D7E783,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,8,0200,0020,0020,0
+Style: booze,Times New Roman,12,&H000F111A,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,2,8,0020,0060,0020,0
+Style: class-room,Times New Roman,24,&H00424742,&H000000FF,&H00E3E7E2,&H00000000,-1,0,0,0,100,100,0,347,1,4,0,8,0010,0060,0080,0
+Style: ruckus,Times New Roman,15,&H00494A48,&H000000FF,&H00EDEBEB,&H00EDEBEB,-1,0,0,0,100,100,0,0,1,4,0,9,0020,0020,0020,0
+Style: ahirt,Arial,12,&H00494E4D,&H000000FF,&H00EAEDEC,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,7,0080,0020,0100,0
+Style: vids,Arial,12,&H008F705C,&H000000FF,&H00E7E3DB,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: board1,Times New Roman,15,&H007E8A88,&H000000FF,&H00E3F0EE,&H00000000,0,0,0,0,100,100,0,0,1,4,0,5,0120,0010,0020,0
+Style: shirt,Times New Roman,15,&H004A4C48,&H000000FF,&H00EAEDEC,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,1,0050,0020,0020,0
+Style: pig,Arial,25,&H00291713,&H000000FF,&H00574C40,&H00000000,-1,0,0,0,100,100,0,347,1,4,0,9,0020,0150,0100,0
+Style: school,Times New Roman,12,&H005B5D5E,&H000000FF,&H00353658,&H00D1FDFF,0,0,0,0,100,100,0,354,1,0,0,4,0015,0050,0080,0
+Style: gym1,Arial,20,&H00435155,&H000000FF,&H00A3BCBF,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: gym3,Arial,20,&H002B3029,&H000000FF,&H0097A8A5,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0020,0
+Style: sei-bnnner - Copy,Times New Roman,30,&H00E4E2E0,&H000000FF,&H00888C4B,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,4,0100,0030,0020,0
+Style: sign_5089_51_Haikyu_____Geniu,Trebuchet MS,30,&H00222213,&H000000FF,&H003980AF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,0030,0030,0075,0
+Style: sign_5089_52__Genius_and_Sens,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H00A4B414,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0050,0030,0100,0
+Style: sign_40752_547_Sakanoshita_Shop,Arial,18,&H0046564F,&H000000FF,&H001D211E,&H00566F74,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0100,0
+Style: sign_46577_627_Karasuno_General,Arial,20,&H00837E6C,&H000000FF,&H004B4A38,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,0
+Style: sign_99648_1251_Karasuno________,Arial,20,&H00292A27,&H000000FF,&H00EAEBE8,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,1,0120,0030,0100,0
+Style: sign_112875_1387_Karasuno________,Trebuchet MS,16,&H002B2C29,&H000000FF,&H00E5E6E4,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,2,0200,0185,0015,0
+Style: sign_114921_1401_Aoba_Johsai_3rd_,Times New Roman,14,&H00FFFFFF,&H000000FF,&H00010404,&H00D1FDFF,-1,0,0,0,100,100,0,0,1,3,0,2,0030,0030,0085,0
+Style: sign_115255_1408_Chindochu_Chines,Times New Roman,20,&H000D1FC8,&H000000FF,&H0024BEE0,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,0
+Style: sign_115360_1410_Water_is_self_se,Arial,16,&H00000000,&H000000FF,&H00BCBBB9,&H005C574B,-1,0,0,0,100,100,0,0,1,4,0,9,0030,0125,0020,0
+Style: sign_122336_1487_Kitagawa_Daichi_,Times New Roman,18,&H00201E1A,&H000000FF,&H00EBEBE8,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,0
+Style: sign_123040_1489_Karasuno_,Arial,12,&H00313126,&H000000FF,&H00BEBAA9,&H005C574B,-1,0,0,0,100,100,0,29,1,4,0,2,0206,0368,0158,0
+Style: sign_123040_1490_Date_Tech,Arial,12,&H00313126,&H000000FF,&H00BEBAA9,&H005C574B,-1,0,0,0,100,100,0,11,1,4,0,2,0460,0115,0155,0
+Style: board,Arial,15,&H0091837F,&H000000FF,&H00442624,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0020,0020,0035,0
+Style: sign_128796_1491_Finally___,Times New Roman,30,&H00F9F9F9,&H000000FF,&H00060606,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0100,0
+Style: sign_128852_1493_Miyagi_Prefectur,Times New Roman,20,&H00F9F9F9,&H000000FF,&H00060606,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,0
+Style: kuro-jersey,Times New Roman,20,&H00E8E8E3,&H000000FF,&H00343230,&H00D1FDFF,-1,0,0,0,100,100,0,0,1,4,0,5,0050,0000,0000,0
+Style: sign_128942_1495_Karasuno_High_Sc,Times New Roman,12,&H00E8E8E3,&H000000FF,&H00343230,&H00D1FDFF,-1,0,0,0,100,100,0,0,1,4,0,3,0320,0030,0130,0
+Style: courage,Times New Roman,20,&H00333B38,&H000000FF,&H00DBE3E3,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,1,0055,0020,0020,0
+Style: sign_128954_1496_Be_Courageous_Wa,Times New Roman,30,&H00333B38,&H000000FF,&H00DBE3E3,&H006F808B,-1,0,0,0,100,100,0,0,1,4,0,8,0030,0030,0020,0
+Style: sign_129113_1507__The_Battle_of_C,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H005800A3,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,0050,0030,0100,0
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:23.10,0:00:27.21,scoreboard,Sign,0000,0000,0000,,{\fad(500,1)}Aoba Johsai                       Karasuno
+Dialogue: 0,0:00:31.99,0:00:36.39,volley-internal,Hina,0000,0000,0000,,A tall, tall wall looms in front of me.
+Dialogue: 0,0:00:41.41,0:00:44.85,volley-internal,Hina,0000,0000,0000,,What's the view on the other side?
+Dialogue: 0,0:00:45.99,0:00:48.20,volley-internal,Hina,0000,0000,0000,,What does it look like?
+Dialogue: 0,0:00:49.52,0:00:50.78,volley-internal,Hina,0000,0000,0000,,The view from the top...
+Dialogue: 0,0:00:52.29,0:00:56.98,volley-internal,Hina,0000,0000,0000,,It's a view I could never see on my own.
+Dialogue: 0,0:00:59.84,0:01:00.71,volley-internal,Hina,0000,0000,0000,,But...
+Dialogue: 0,0:01:01.68,0:01:03.75,volley-internal,Hina,0000,0000,0000,,If I'm not doing it alone...
+Dialogue: 0,0:01:06.69,0:01:08.84,volley-internal,Hina,0000,0000,0000,,I just might be able to see it.
+Dialogue: 0,0:01:15.03,0:01:15.92,volley-main,Nishi,0000,0000,0000,,Is that...
+Dialogue: 0,0:01:15.92,0:01:17.01,volley-main,Tana,0000,0000,0000,,Could that be...
+Dialogue: 0,0:01:17.43,0:01:18.99,volley-main,Tana,0000,0000,0000,,The Skytree?!
+Dialogue: 0,0:01:18.99,0:01:21.35,volley-main,Person,0000,0000,0000,,No, that's just a transmission tower.
+Dialogue: 0,0:01:22.72,0:01:24.68,shirt1,Sign,0000,0000,0000,,Samurai\N{\fs14}of the East
+Dialogue: 0,0:01:22.72,0:01:24.68,neko-school,Sign,0000,0000,0000,,Nekoma\NMetropolitan\NHigh School
+Dialogue: 0,0:01:24.68,0:01:28.22,volley-main,Azu,0000,0000,0000,,The scenery's not that different from Miyagi.
+Dialogue: 0,0:01:28.22,0:01:30.59,volley-main,Suga,0000,0000,0000,,Well, we're in the suburbs.
+Dialogue: 0,0:01:30.59,0:01:32.15,volley-main-top,Nishi,0000,0000,0000,,Walk faster!
+Dialogue: 0,0:01:33.19,0:01:34.61,volley-main,Kuro,0000,0000,0000,,Actually, hey...
+Dialogue: 0,0:01:34.97,0:01:37.60,volley-main,Kuro,0000,0000,0000,,Aren't we missing some people?
+Dialogue: 0,0:01:37.60,0:01:38.82,volley-main,Sawa,0000,0000,0000,,Actually...
+Dialogue: 0,0:01:43.76,0:01:46.79,volley-main,Kuro,0000,0000,0000,,So the power duo's taking some \Nsupplementary exams right now?
+Dialogue: 0,0:01:47.08,0:01:49.72,volley-main,Sawa,0000,0000,0000,,Yeah... But, well...
+Dialogue: 0,0:01:50.82,0:01:52.01,volley-main,Yama,0000,0000,0000,,Th...
+Dialogue: 0,0:01:52.73,0:01:54.34,volley-main,Yama,0000,0000,0000,,Th...
+Dialogue: 0,0:01:55.25,0:01:58.11,volley-main,Yama,0000,0000,0000,,There're two girls now!
+Dialogue: 0,0:01:58.11,0:02:00.30,volley-main,Yama,0000,0000,0000,,Now they've got a pretty one and a cute one!
+Dialogue: 0,0:02:00.72,0:02:03.26,volley-internal,Yachi,0000,0000,0000,,A mohawk... Tokyo's intense.
+Dialogue: 0,0:02:03.80,0:02:05.29,volley-main,Tana,0000,0000,0000,,Do you see, Tora?
+Dialogue: 0,0:02:05.98,0:02:14.94,shirt2,Sign,0000,0000,0000,,Samurai\N{\fs25}of the East
+Dialogue: 0,0:02:06.53,0:02:09.07,volley-main-top,Tana,0000,0000,0000,,This is what Karasuno's \Ntrue ability looks like.
+Dialogue: 0,0:02:09.07,0:02:10.68,volley-main-top,Yama,0000,0000,0000,,So bright!
+Dialogue: 0,0:02:11.46,0:02:12.11,volley-main-top,Kiyo,0000,0000,0000,,Let's go.
+Dialogue: 0,0:02:12.11,0:02:13.24,volley-main-top,Yachi,0000,0000,0000,,R-Right...
+Dialogue: 0,0:02:17.60,0:02:20.66,volley-main,Kuro,0000,0000,0000,,All right. When you're all \Nready, come to the gym.
+Dialogue: 0,0:02:21.08,0:02:23.87,volley-main,Kuro,0000,0000,0000,,The other guys are already there.
+Dialogue: 0,0:02:24.69,0:02:25.66,volley-main,Sawa,0000,0000,0000,,Yeah.
+Dialogue: 0,0:02:28.80,0:02:30.59,volley-main,Ono,0000,0000,0000,,Well, well...
+Dialogue: 0,0:02:30.59,0:02:33.17,volley-main,Ono,0000,0000,0000,,You two look unusually serious.
+Dialogue: 0,0:02:34.74,0:02:37.63,volley-flashback,Tana,0000,0000,0000,,You guys only failed one test, right?
+Dialogue: 0,0:02:38.68,0:02:42.39,volley-flashback,Tana,0000,0000,0000,,Then you should be able to finish your \Nsupplementary exam in the morning.
+Dialogue: 0,0:02:42.92,0:02:46.35,volley-flashback,Tana,0000,0000,0000,,After that, I'll call your savior.
+Dialogue: 0,0:02:51.47,0:02:53.06,volley-main,Ono,0000,0000,0000,,Do your best!
+Dialogue: 0,0:02:56.14,0:02:58.07,volley-main,Saeko,0000,0000,0000,,Hey, failure boys.
+Dialogue: 0,0:02:58.07,0:03:00.86,van,Sign,0000,0000,0000,,Karasuno Cafeteria
+Dialogue: 0,0:02:59.70,0:03:00.86,volley-main,Sae,0000,0000,0000,,Get in.
+Dialogue: 0,0:03:02.74,0:03:05.28,volley-main,Hina,0000,0000,0000,,A-Are you Tanaka-san's older sister?
+Dialogue: 0,0:03:05.28,0:03:07.33,volley-main,Sae,0000,0000,0000,,Call me Saeko-nesan.
+Dialogue: 0,0:03:08.07,0:03:11.90,volley-main,Sae,0000,0000,0000,,I'll get you two to Tokyo in no time.
+Dialogue: 0,0:03:32.23,0:03:42.40,sign_5089_51_Haikyu_____Geniu,Sign,0000,0000,0000,,{\fad(2192,1)}Haikyu!!
+Dialogue: 0,0:03:32.23,0:03:42.40,sign_5089_52__Genius_and_Sens,Sign,0000,0000,0000,,{\fad(2192,1)}"Talent and Sense"
+Dialogue: 0,0:03:44.24,0:03:45.12,volley-main,Ukai,0000,0000,0000,,It's been a long time,
+Dialogue: 0,0:03:45.58,0:03:46.81,volley-main,Ukai,0000,0000,0000,,Nekomata-sensei.
+Dialogue: 0,0:03:46.81,0:03:48.49,volley-main,Neko,0000,0000,0000,,Glad you could come all this way.
+Dialogue: 0,0:03:48.49,0:03:53.83,volley-main,Take,0000,0000,0000,,Thank you so much for letting us \Nparticipate in the group practices.
+Dialogue: 0,0:03:54.17,0:03:58.14,volley-main,Neko,0000,0000,0000,,Not a problem. I'm looking forward to seeing
+Dialogue: 0,0:03:58.14,0:04:01.30,volley-main,Neko,0000,0000,0000,,just how much stronger they've grown.
+Dialogue: 0,0:04:03.01,0:04:04.32,volley-main-top,Karasu,0000,0000,0000,,Let's play!
+Dialogue: 0,0:04:04.32,0:04:05.26,volley-main-top,All,0000,0000,0000,,Yeah!
+Dialogue: 0,0:04:08.97,0:04:11.91,volley-main,Kozume,0000,0000,0000,,Huh? Where's Shoyo?
+Dialogue: 0,0:04:11.91,0:04:13.55,volley-main,Yama,0000,0000,0000,,Apparently, he had a supplementary exam.
+Dialogue: 0,0:04:13.55,0:04:14.44,volley-main,Kozu,0000,0000,0000,,Oh...
+Dialogue: 0,0:04:16.40,0:04:17.36,yeller,Sleeve,0000,0000,0000,,Ubugawa High Volleyball Club
+Dialogue: 0,0:04:17.36,0:04:18.28,volley-main,Bg,0000,0000,0000,,All right!
+Dialogue: 0,0:04:21.65,0:04:22.61,boo,Sign,0000,0000,0000,,Fukurodani
+Dialogue: 0,0:04:24.69,0:04:26.84,volley-main,Kuro,0000,0000,0000,,Once we're done with our warm ups,
+Dialogue: 0,0:04:26.84,0:04:30.33,volley-main,Kuro,0000,0000,0000,,we'll regroup and the teams will\N play each other in rotation.
+Dialogue: 0,0:04:30.33,0:04:31.24,volley-main,Sawa,0000,0000,0000,,Right.
+Dialogue: 0,0:04:31.24,0:04:33.76,volley-main,Kuro,0000,0000,0000,,The team who loses their set will do a penalty
+Dialogue: 0,0:04:33.76,0:04:35.54,volley-main,Kuro,0000,0000,0000,,lap of diving drills around the court.
+Dialogue: 0,0:04:36.45,0:04:38.89,volley-main,Suga,0000,0000,0000,,Hey, was that guy with Nekoma the last time
+Dialogue: 0,0:04:38.89,0:04:40.76,volley-main,Suga,0000,0000,0000,,we had a practice match with them?
+Dialogue: 0,0:04:42.61,0:04:44.27,volley-main,Azu,0000,0000,0000,,The one who's staring hard at us?
+Dialogue: 0,0:04:44.27,0:04:44.97,volley-main,Suga,0000,0000,0000,,Yeah.
+Dialogue: 0,0:04:44.97,0:04:48.04,volley-main,Azu,0000,0000,0000,,No... I don't think so.
+Dialogue: 0,0:04:53.56,0:04:55.77,volley-main,Koshi,0000,0000,0000,,Damn it, Tarako!
+Dialogue: 0,0:04:56.68,0:04:58.11,volley-main,Yachi,0000,0000,0000,,Their arms are gonna snap off!
+Dialogue: 0,0:04:58.11,0:05:01.23,volley-main,Kiyo,0000,0000,0000,,Everyone on that team is \Na very strong server.
+Dialogue: 0,0:05:02.68,0:05:03.86,volley-main,Person,0000,0000,0000,,One more! Nice serve!
+Dialogue: 0,0:05:06.77,0:05:10.83,volley-main,Kiyo,0000,0000,0000,,Ubugawa High School's serves\N are its ultimate attack.
+Dialogue: 0,0:05:08.70,0:05:10.83,ubu,Sign,0000,0000,0000,,Ubugawa High School \N{\fs20}(Kanagawa)
+Dialogue: 0,0:05:13.36,0:05:16.44,volley-main,Ukai,0000,0000,0000,,But once we're able to return that serve...
+Dialogue: 0,0:05:16.44,0:05:17.00,volley-main-top,Koji,0000,0000,0000,,Bring it!
+Dialogue: 0,0:05:22.00,0:05:24.97,volley-main,Yachi,0000,0000,0000,,Whoa! They're all moving at once?!
+Dialogue: 0,0:05:24.97,0:05:27.14,volley-main,Koji,0000,0000,0000,,Too bad, I'm actually over here!
+Dialogue: 0,0:05:27.72,0:05:29.43,volley-main,Kiyo,0000,0000,0000,,That was an amazing combo.
+Dialogue: 0,0:05:29.88,0:05:33.12,volley-main,Yachi,0000,0000,0000,,Th-There are people \Njumping up everywhere.
+Dialogue: 0,0:05:33.12,0:05:34.89,volley-main,Yachi,0000,0000,0000,,I can't tell who's going to hit it.
+Dialogue: 0,0:05:36.52,0:05:37.39,volley-main,Koji,0000,0000,0000,,Yeah!
+Dialogue: 0,0:05:38.24,0:05:40.46,volley-main,Kiyo,0000,0000,0000,,They are indeed the masters \Nof using combos.
+Dialogue: 0,0:05:40.23,0:05:42.36,shi,Sign,0000,0000,0000,,Shinzen High School \N{\fs20}(Saitama)
+Dialogue: 0,0:05:40.46,0:05:41.85,volley-main,Kiyo,0000,0000,0000,,Shinzen High School.
+Dialogue: 0,0:05:44.76,0:05:47.31,volley-main,Take,0000,0000,0000,,And then we have our destined rivals...
+Dialogue: 0,0:05:47.31,0:05:48.60,volley-main,Yama,0000,0000,0000,,Yaku-san!
+Dialogue: 0,0:05:49.24,0:05:51.95,volley-main,Ukai,0000,0000,0000,,Those are some excellent receives, as usual.
+Dialogue: 0,0:05:53.32,0:05:55.18,volley-main,Take,0000,0000,0000,,The school that's known to \Npick up the ball, connect,
+Dialogue: 0,0:05:55.18,0:05:56.83,volley-main,Take,0000,0000,0000,,and wait for the perfect \Nchance to counterattack:
+Dialogue: 0,0:05:56.83,0:05:58.92,neko,Sign,0000,0000,0000,,Nekoma High School \N{\fs20}(Tokyo)
+Dialogue: 0,0:05:57.37,0:05:58.92,volley-main,Take,0000,0000,0000,,Nekoma High School.
+Dialogue: 0,0:05:59.44,0:06:00.88,volley-main-top,Yaku,0000,0000,0000,,Two blockers!
+Dialogue: 0,0:06:01.23,0:06:01.98,volley-main,Ukai,0000,0000,0000,,And...
+Dialogue: 0,0:06:01.98,0:06:02.84,volley-main-top,Mokuba,0000,0000,0000,,Sorry, cover me!
+Dialogue: 0,0:06:02.84,0:06:03.51,volley-main,Aka,0000,0000,0000,,Got it!
+Dialogue: 0,0:06:05.36,0:06:06.80,volley-main,Bokuto,0000,0000,0000,,Akaashi!
+Dialogue: 0,0:06:06.80,0:06:08.27,volley-main,Take,0000,0000,0000,,Just like Ushiwaka,
+Dialogue: 0,0:06:08.27,0:06:09.26,volley-main-top,Aka,0000,0000,0000,,Bokuto-san!
+Dialogue: 0,0:06:09.26,0:06:12.47,volley-main,Take,0000,0000,0000,,he's one of the top five aces \Nheading to nationals.
+Dialogue: 0,0:06:14.77,0:06:16.22,volley-main,Yama,0000,0000,0000,,Tsukki!
+Dialogue: 0,0:06:17.10,0:06:21.77,volley-main,Boku,0000,0000,0000,,All right! I'm so awesome!
+Dialogue: 0,0:06:21.77,0:06:23.48,volley-main,Boku,0000,0000,0000,,Hey, hey, hey!
+Dialogue: 0,0:06:24.31,0:06:27.99,volley-main,Take,0000,0000,0000,,A school whose powerful team is led by \Na powerful ace to compete in nationals:
+Dialogue: 0,0:06:25.36,0:06:30.20,fukU,Sign,0000,0000,0000,,Fukurodani Academy \N{\fs20}(Tokyo)
+Dialogue: 0,0:06:28.63,0:06:30.20,volley-main,Take,0000,0000,0000,,Fukurodani Academy.
+Dialogue: 0,0:06:30.82,0:06:33.15,volley-main,Take,0000,0000,0000,,To be able to take on such amazing teams...
+Dialogue: 0,0:06:33.15,0:06:34.16,volley-main,Ukai,0000,0000,0000,,Yeah.
+Dialogue: 0,0:06:35.94,0:06:39.71,volley-main,Ukai,0000,0000,0000,,However, this is no time to be scared\N of how strong our opponents are.
+Dialogue: 0,0:06:40.32,0:06:44.12,volley-main,Ukai,0000,0000,0000,,We have to be on the same \Nlevel as these guys.
+Dialogue: 0,0:06:44.92,0:06:47.63,chalkboard3,Sign,0000,0000,0000,,Karasuno        Ubugawa
+Dialogue: 0,0:06:46.63,0:06:47.63,volley-main,Sawa,0000,0000,0000,,All right!
+Dialogue: 0,0:06:47.63,0:06:49.28,volley-main,Sawa,0000,0000,0000,,One lap of diving drills!
+Dialogue: 0,0:06:49.28,0:06:50.79,volley-main,All,0000,0000,0000,,Right!
+Dialogue: 0,0:06:52.09,0:06:54.51,volley-main,Mob,0000,0000,0000,,How many times have they lost already?
+Dialogue: 0,0:06:54.51,0:06:58.31,volley-main,Mob,0000,0000,0000,,They're not exactly weak,\Njust sorta... mediocre.
+Dialogue: 0,0:06:58.31,0:07:01.35,volley-main,Guy,0000,0000,0000,,Who are the first-years that \NNekoma had such a hard time with?
+Dialogue: 0,0:07:01.80,0:07:04.39,volley-main,Guy,0000,0000,0000,,Maybe Nekoma was exaggerating.
+Dialogue: 0,0:07:05.80,0:07:08.28,volley-main,Kiyo,0000,0000,0000,,Calm down, Hitoka-chan. There, there.
+Dialogue: 0,0:07:08.95,0:07:09.74,volley-main,Kiyo,0000,0000,0000,,It's okay.
+Dialogue: 0,0:07:09.74,0:07:12.70,volley-main,Kiyo,0000,0000,0000,,If what Tanaka said was true, \Nit shouldn't be much longer...
+Dialogue: 0,0:07:13.91,0:07:15.96,volley-main,Sae,0000,0000,0000,,Hey, they're still at it.
+Dialogue: 0,0:07:15.96,0:07:18.12,volley-main,Sae,0000,0000,0000,,We totally made it.\NNot bad at all.
+Dialogue: 0,0:07:21.95,0:07:24.94,volley-main,Kuro,0000,0000,0000,,So the stars are showing up fashionably late?
+Dialogue: 0,0:07:24.94,0:07:26.80,volley-main,Kuro,0000,0000,0000,,How annoying.
+Dialogue: 0,0:07:40.24,0:07:41.62,volley-main,Koji,0000,0000,0000,,Nice serve!
+Dialogue: 0,0:07:42.85,0:07:44.56,volley-main,Tana,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:07:48.36,0:07:50.19,volley-main,Moku,0000,0000,0000,,Hey, what was that?
+Dialogue: 0,0:07:48.36,0:07:50.19,volley-main-top,Karasuno,0000,0000,0000,,All right!
+Dialogue: 0,0:07:50.19,0:07:52.11,volley-main,Guy,0000,0000,0000,,So fast...
+Dialogue: 0,0:07:52.11,0:07:54.43,volley-main,Guy,0000,0000,0000,,I've never seen a quick attack like that.
+Dialogue: 0,0:07:54.43,0:07:55.90,volley-main,Koji,0000,0000,0000,,We're stopping the next one!
+Dialogue: 0,0:07:55.90,0:07:56.87,volley-main,Shinzen,0000,0000,0000,,Right!
+Dialogue: 0,0:07:57.23,0:07:58.34,volley-main,Sawa,0000,0000,0000,,Nice serve!
+Dialogue: 0,0:08:00.50,0:08:01.93,volley-main-top,Koji,0000,0000,0000,,Eikichi, I'm counting on you!
+Dialogue: 0,0:08:00.50,0:08:03.29,volley-main,Moku,0000,0000,0000,,Wow, nice serve! Not bad!
+Dialogue: 0,0:08:04.75,0:08:05.92,volley-main,Suga,0000,0000,0000,,Nice, Hinata!
+Dialogue: 0,0:08:06.52,0:08:08.34,volley-main,Koji,0000,0000,0000,,Eikichi! Stop their #10!
+Dialogue: 0,0:08:12.72,0:08:15.18,chalkboard3,Sign,0000,0000,0000,,Shinzen       Karasuno
+Dialogue: 0,0:08:14.36,0:08:15.18,volley-main,Chi,0000,0000,0000,,Damn it!
+Dialogue: 0,0:08:15.56,0:08:17.56,volley-main,Chi,0000,0000,0000,,I managed to tap it,\Nbut I couldn't control it.
+Dialogue: 0,0:08:17.56,0:08:20.64,volley-main,Koji,0000,0000,0000,,What the hell is up with their \N#9 and #10's quick attack?!
+Dialogue: 0,0:08:24.05,0:08:27.65,volley-main,Tana,0000,0000,0000,,Don't act all cool, you tardy test flunkers.
+Dialogue: 0,0:08:28.16,0:08:30.24,volley-main,Koji,0000,0000,0000,,One lap of diving drills!
+Dialogue: 0,0:08:30.24,0:08:31.86,volley-main,Shin,0000,0000,0000,,Right!
+Dialogue: 0,0:08:32.74,0:08:35.72,volley-main,Sawa,0000,0000,0000,,So in our ninth set, we finally got a win.
+Dialogue: 0,0:08:35.72,0:08:37.74,volley-main,Sawa,0000,0000,0000,,We finally don't have \Nto do the diving drills.
+Dialogue: 0,0:08:37.74,0:08:39.33,volley-main,Nishi,0000,0000,0000,,I'm starving!
+Dialogue: 0,0:08:39.64,0:08:40.82,volley-main,Person,0000,0000,0000,,Nice serve!
+Dialogue: 0,0:08:42.96,0:08:46.20,volley-main,Tana,0000,0000,0000,,Looks like it's Ubugawa High \Nversus Nekoma over there.
+Dialogue: 0,0:08:43.44,0:08:45.21,volley-main-top,Yama,0000,0000,0000,,Yaku-san, nice receive!
+Dialogue: 0,0:08:46.20,0:08:48.92,volley-main,Tana,0000,0000,0000,,Given the time, that might be\N the last game today.
+Dialogue: 0,0:08:49.26,0:08:50.38,volley-main,Nishi,0000,0000,0000,,Yeah.
+Dialogue: 0,0:08:51.94,0:08:55.72,volley-internal,Hina,0000,0000,0000,,In the second half, they were able \Nto keep up with that quick attack.
+Dialogue: 0,0:08:56.93,0:08:58.01,volley-internal,Hina,0000,0000,0000,,Date Tech,
+Dialogue: 0,0:08:58.64,0:09:00.00,volley-internal,Hina,0000,0000,0000,,Seijoh,
+Dialogue: 0,0:09:00.00,0:09:02.85,volley-internal,Hina,0000,0000,0000,,and Inuoka from Nekoma.
+Dialogue: 0,0:09:03.78,0:09:08.26,volley-internal,Hina,0000,0000,0000,,Apparently, that quick attack won't keep \Nworking on strong opponents after all.
+Dialogue: 0,0:09:09.96,0:09:11.90,volley-main,Person,0000,0000,0000,,They were completely toying with you.
+Dialogue: 0,0:09:11.90,0:09:14.60,volley-main,Koji,0000,0000,0000,,Shut up! Take a look at \Ntheir quick attack up close!
+Dialogue: 0,0:09:14.60,0:09:16.61,volley-main,Koji,0000,0000,0000,,You wouldn't know what the heck was going on!
+Dialogue: 0,0:09:17.38,0:09:21.79,volley-main,Moku,0000,0000,0000,,Man, this year looks like \Nit's gonna be interesting.
+Dialogue: 0,0:09:23.30,0:09:26.58,volley-main,Inu,0000,0000,0000,,Your quick was as amazing as ever, Shoyo.
+Dialogue: 0,0:09:27.03,0:09:30.10,volley-main,Hina,0000,0000,0000,,But at this rate, nothing's going to change.
+Dialogue: 0,0:09:33.36,0:09:35.13,volley-internal,Hina,0000,0000,0000,,Nothing's changed since then.
+Dialogue: 0,0:09:35.44,0:09:38.71,volley-internal,Hina,0000,0000,0000,,I came here to get stronger.
+Dialogue: 0,0:09:40.66,0:09:44.70,volley-main,Hina,0000,0000,0000,,Hey! Who the heck is that middle blocker?
+Dialogue: 0,0:09:44.70,0:09:45.31,volley-main,Kenma,0000,0000,0000,,Oh...
+Dialogue: 0,0:09:45.76,0:09:48.03,volley-main,Kenma,0000,0000,0000,,That's the first-year, Haiba Lev.
+Dialogue: 0,0:09:48.03,0:09:50.56,volley-main,Kenma,0000,0000,0000,,He's half Russian and half Japanese.
+Dialogue: 0,0:09:50.56,0:09:53.07,volley-main,Hina,0000,0000,0000,,H-Half?! So cool!
+Dialogue: 0,0:09:53.36,0:09:55.24,volley-main,Hina,0000,0000,0000,,L-Le...
+Dialogue: 0,0:09:55.24,0:09:59.63,volley-main,Ken,0000,0000,0000,,Lev. What does it mean \Nin Russian again? Tiger?
+Dialogue: 0,0:09:59.63,0:10:01.53,volley-main,Inu,0000,0000,0000,,It means lion! Yup, lion!
+Dialogue: 0,0:10:01.93,0:10:05.90,volley-main,Ken,0000,0000,0000,,Well, he's a powerful asset, \Nhonest, and not a bad guy.
+Dialogue: 0,0:10:05.90,0:10:08.00,volley-main,Ken,0000,0000,0000,,Though he's too honest at times.
+Dialogue: 0,0:10:08.32,0:10:11.85,volley-main,Ken,0000,0000,0000,,Oh, but his passing basics \Nare still completely bad.
+Dialogue: 0,0:10:11.85,0:10:13.74,volley-main,Ken,0000,0000,0000,,He's worse than you, Shoyo.
+Dialogue: 0,0:10:13.74,0:10:15.76,volley-main,Ken,0000,0000,0000,,His serves are worse than yours, too, Shoyo.
+Dialogue: 0,0:10:15.76,0:10:18.25,volley-main-top,Hina,0000,0000,0000,,Am I the the guideline of \Nwhat's bad or not, Kenma?
+Dialogue: 0,0:10:18.25,0:10:21.24,volley-main,Yaku,0000,0000,0000,,Kenma's actually talking \Nwithout being shy.
+Dialogue: 0,0:10:18.56,0:10:20.72,volley-main-top,Kenma,0000,0000,0000,,But you are bad.
+Dialogue: 0,0:10:21.24,0:10:22.62,volley-main,Kai,0000,0000,0000,,Yeah.
+Dialogue: 0,0:10:25.18,0:10:27.60,chalkboard3,Sign,0000,0000,0000,,Ubugawa         Karasuno
+Dialogue: 0,0:10:25.94,0:10:27.60,volley-main,Hina,0000,0000,0000,,Bring it!
+Dialogue: 0,0:10:29.80,0:10:31.21,volley-main-top,Kara,0000,0000,0000,,All right!
+Dialogue: 0,0:10:31.21,0:10:34.96,volley-main,Person,0000,0000,0000,,Karasuno looks a lot calmer than \Nthey were during Golden Week.
+Dialogue: 0,0:10:34.96,0:10:38.06,volley-main,Person,0000,0000,0000,,Not to mention, they've got \Ntheir #10's usual quick attack.
+Dialogue: 0,0:10:38.06,0:10:42.41,volley-main,Neko,0000,0000,0000,,Yeah. It does seem that they're \Nmuch more stable overall.
+Dialogue: 0,0:10:43.24,0:10:46.63,volley-internal,Neko,0000,0000,0000,,But are you content with that, Karasuno?
+Dialogue: 0,0:10:46.63,0:10:50.46,volley-internal,Neko,0000,0000,0000,,You lost with the power you \Nhave right now, didn't you?
+Dialogue: 0,0:10:51.11,0:10:53.70,volley-internal,Neko,0000,0000,0000,,That's why you came here.
+Dialogue: 0,0:10:53.70,0:10:55.63,volley-internal,Neko,0000,0000,0000,,To become stronger, right?
+Dialogue: 0,0:10:56.79,0:10:58.05,volley-main,Tana,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:11:01.29,0:11:02.81,volley-main-top,Kara,0000,0000,0000,,All right!
+Dialogue: 0,0:11:01.64,0:11:03.47,volley-overlap,Lev,0000,0000,0000,,Damn it... That's amazing.
+Dialogue: 0,0:11:03.76,0:11:04.96,volley-main,Yama,0000,0000,0000,,Don't mind, Lev!
+Dialogue: 0,0:11:04.96,0:11:05.90,volley-main,Yama,0000,0000,0000,,That was close.
+Dialogue: 0,0:11:05.90,0:11:06.43,volley-main,Lev,0000,0000,0000,,Okay!
+Dialogue: 0,0:11:06.43,0:11:11.14,volley-main,Coach,0000,0000,0000,,So Karasuno's #10 really is closing \Nhis eyes when he hits the quick.
+Dialogue: 0,0:11:07.28,0:11:09.26,volley-main-top,Azu,0000,0000,0000,,One more, Tanaka! Nice serve!
+Dialogue: 0,0:11:11.14,0:11:12.09,volley-main,Coach,0000,0000,0000,,Yeah.
+Dialogue: 0,0:11:12.09,0:11:12.89,volley-main,Bg,0000,0000,0000,,Cover! Cover!
+Dialogue: 0,0:11:12.89,0:11:15.88,volley-main,Coach,0000,0000,0000,,Which means the truth behind \Nthat godly quick attack
+Dialogue: 0,0:11:15.88,0:11:18.11,volley-main,Coach,0000,0000,0000,,is the setter's superior technique.
+Dialogue: 0,0:11:19.70,0:11:21.03,volley-main,Tana,0000,0000,0000,,Nice receive, Daichi-san!
+Dialogue: 0,0:11:29.75,0:11:31.45,volley-main,Lev,0000,0000,0000,,All right!
+Dialogue: 0,0:11:31.45,0:11:33.34,volley-main-top,Yama,0000,0000,0000,,He actually did it!
+Dialogue: 0,0:11:31.45,0:11:34.15,volley-main,Take,0000,0000,0000,,H-He stopped it...
+Dialogue: 0,0:11:34.15,0:11:36.67,volley-main,Yama,0000,0000,0000,,He stopped that quick attack so easily.
+Dialogue: 0,0:11:36.67,0:11:40.51,volley-main,Ukai,0000,0000,0000,,Well, Nekoma's always been pretty good \Nat reacting to that quick attack.
+Dialogue: 0,0:11:41.04,0:11:43.92,volley-main,Kage,0000,0000,0000,,Hey, I'm gonna add in more normal quicks.
+Dialogue: 0,0:11:43.92,0:11:45.35,volley-main,Kage,0000,0000,0000,,The floaty ones.
+Dialogue: 0,0:11:46.53,0:11:48.38,volley-main,Kage,0000,0000,0000,,Hey, are you listening?
+Dialogue: 0,0:11:48.38,0:11:49.29,volley-main,Hina,0000,0000,0000,,Yeah...
+Dialogue: 0,0:11:50.80,0:11:52.35,volley-main,Yama,0000,0000,0000,,Nice serve!
+Dialogue: 0,0:11:53.27,0:11:53.96,volley-main,Nishi,0000,0000,0000,,Ryu!
+Dialogue: 0,0:11:53.96,0:11:54.73,volley-main,Tana,0000,0000,0000,,Got it!
+Dialogue: 0,0:12:01.22,0:12:02.95,volley-main,Lev,0000,0000,0000,,One touch!
+Dialogue: 0,0:12:03.39,0:12:05.66,volley-main,Yama,0000,0000,0000,,I thought he was totally \Nbeing lured by Hinata.
+Dialogue: 0,0:12:05.66,0:12:07.70,volley-main,Suga,0000,0000,0000,,Even though it was a bit late, \Nhis block is still high.
+Dialogue: 0,0:12:07.70,0:12:09.05,volley-main,Yaku,0000,0000,0000,,Chance ball!
+Dialogue: 0,0:12:12.72,0:12:13.83,volley-internal,Sawa,0000,0000,0000,,These guys...
+Dialogue: 0,0:12:13.83,0:12:16.04,volley-main-top,Neko,0000,0000,0000,,All right!
+Dialogue: 0,0:12:14.28,0:12:15.34,volley-main,Kage,0000,0000,0000,,Damn it!
+Dialogue: 0,0:12:16.04,0:12:18.80,chalkboard3,Sign,0000,0000,0000,,Karasuno         Nekoma
+Dialogue: 0,0:12:17.12,0:12:18.80,volley-main,Ukai,0000,0000,0000,,Now, calm down.
+Dialogue: 0,0:12:19.20,0:12:22.35,volley-main,Ukai,0000,0000,0000,,They already had a careful eye on our quicks.
+Dialogue: 0,0:12:22.35,0:12:24.22,volley-main,Ukai,0000,0000,0000,,For the time being, when \Nwe're up against Nekoma,
+Dialogue: 0,0:12:24.22,0:12:26.84,volley-main,Ukai,0000,0000,0000,,let's mainly have Azumane and \NTanaka attacking from the left.
+Dialogue: 0,0:12:26.84,0:12:27.69,volley-main,Kage,0000,0000,0000,,Right.
+Dialogue: 0,0:12:26.84,0:12:27.69,volley-main-top,Azu,0000,0000,0000,,Got it!
+Dialogue: 0,0:12:26.84,0:12:28.26,volley-overlap,Tana,0000,0000,0000,,All right!
+Dialogue: 0,0:12:28.68,0:12:30.67,volley-main-top,Take,0000,0000,0000,,We've only just begun!
+Dialogue: 0,0:12:29.22,0:12:32.94,volley-internal,Ukai,0000,0000,0000,,Is that all right? Or is that being weak?
+Dialogue: 0,0:12:33.35,0:12:33.79,volley-main,Yachi,0000,0000,0000,,Here.
+Dialogue: 0,0:12:33.79,0:12:34.73,volley-main,Kage,0000,0000,0000,,Thanks.
+Dialogue: 0,0:12:35.49,0:12:36.56,volley-main,Yachi,0000,0000,0000,,Here you go, Azumane-san.
+Dialogue: 0,0:12:37.91,0:12:41.15,volley-internal,Hina,0000,0000,0000,,Crap... What is this?
+Dialogue: 0,0:12:41.89,0:12:44.56,volley-internal,Hina,0000,0000,0000,,Nekoma, Lev...
+Dialogue: 0,0:12:44.56,0:12:47.51,volley-internal,Hina,0000,0000,0000,,They're strong. They're so strong!
+Dialogue: 0,0:12:49.22,0:12:51.23,volley-internal,Hina,0000,0000,0000,,I have to get stronger,
+Dialogue: 0,0:12:49.49,0:12:52.75,shira jersey,Sign,0000,0000,0000,,{\fad(300,2)}Shiratorizawa\NAcademy
+Dialogue: 0,0:12:51.23,0:12:52.75,volley-internal,Hina,0000,0000,0000,,or there's no way we'll win!
+Dialogue: 0,0:12:55.71,0:12:56.78,volley-main,Kai,0000,0000,0000,,Cover! Cover!
+Dialogue: 0,0:12:56.78,0:12:58.17,volley-main,Yama,0000,0000,0000,,Left!
+Dialogue: 0,0:12:58.17,0:12:59.48,volley-main,Yaku,0000,0000,0000,,Two blockers!
+Dialogue: 0,0:12:59.48,0:13:00.09,volley-main,Yama,0000,0000,0000,,Right!
+Dialogue: 0,0:13:01.59,0:13:03.64,volley-main,Tana,0000,0000,0000,,It's up! Nice, Kageyama!
+Dialogue: 0,0:13:03.64,0:13:04.60,volley-main,Nishi,0000,0000,0000,,Nice cover!
+Dialogue: 0,0:13:04.60,0:13:06.56,volley-main,Sawa,0000,0000,0000,,All right, let's get the last ball!
+Dialogue: 0,0:13:06.56,0:13:08.09,volley-main,Sawa,0000,0000,0000,,Sorry! It was a bit short!
+Dialogue: 0,0:13:08.09,0:13:08.84,volley-main,Suga,0000,0000,0000,,Asahi!
+Dialogue: 0,0:13:08.84,0:13:09.68,volley-main,Yama,0000,0000,0000,,Last ball!
+Dialogue: 0,0:13:09.68,0:13:10.47,volley-main,Some,0000,0000,0000,,Yeah!
+Dialogue: 0,0:13:11.72,0:13:12.60,volley-main,Suga,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:27.28,0:13:30.78,volley-main,Azu,0000,0000,0000,,U-U-U-Uh... Wh-Wh-Wh-Wh—
+Dialogue: 0,0:13:31.44,0:13:32.49,volley-main,Hina,0000,0000,0000,,I'm sorry!
+Dialogue: 0,0:13:32.49,0:13:34.48,volley-main,Hina,0000,0000,0000,,I was just staring at the ball... I'm sorry!
+Dialogue: 0,0:13:34.48,0:13:36.16,volley-main,Hina,0000,0000,0000,,Are you okay? I'm sorry! I'm so sorry!
+Dialogue: 0,0:13:36.52,0:13:38.48,volley-main,Ukai,0000,0000,0000,,Pay attention to your \Nsurroundings, you idiot!
+Dialogue: 0,0:13:38.48,0:13:40.70,volley-main,Ukai,0000,0000,0000,,Why do you think everyone's \Ncalling the ball, you dumbass?!
+Dialogue: 0,0:13:40.70,0:13:42.38,volley-overlap,Hina,0000,0000,0000,,Right... I'm sorry.
+Dialogue: 0,0:13:40.70,0:13:42.88,volley-main,Kage,0000,0000,0000,,Moron! Hinata, you moron!
+Dialogue: 0,0:13:42.88,0:13:44.64,volley-main,Sawa,0000,0000,0000,,Now, now. Calm down, Kageyama.
+Dialogue: 0,0:13:44.64,0:13:46.84,volley-internal,Ukai,0000,0000,0000,,I'm sure Hinata acted completely \Nsubconsciously just then,
+Dialogue: 0,0:13:46.84,0:13:51.39,volley-internal,Ukai,0000,0000,0000,,but it looked like he was trying \Nto steal the toss from the ace.
+Dialogue: 0,0:13:54.23,0:13:57.27,volley-internal,Neko,0000,0000,0000,,Is the baby crow about to evolve?
+Dialogue: 0,0:13:57.71,0:14:01.27,volley-internal,Neko,0000,0000,0000,,And will that be a blessing \Nor a curse for their team?
+Dialogue: 0,0:14:01.64,0:14:05.50,volley-internal,Neko,0000,0000,0000,,Though in the end, those who do not \Nwant to change will not evolve.
+Dialogue: 0,0:14:06.38,0:14:08.99,volley-internal,Neko,0000,0000,0000,,If that is what you wish for,
+Dialogue: 0,0:14:09.83,0:14:12.16,volley-internal,Neko,0000,0000,0000,,even if you are the star of the court,
+Dialogue: 0,0:14:12.16,0:14:13.85,volley-internal,Neko,0000,0000,0000,,the hero,
+Dialogue: 0,0:14:13.85,0:14:16.00,volley-internal,Neko,0000,0000,0000,,or the ace that brings forth the victory,
+Dialogue: 0,0:14:16.98,0:14:20.50,volley-internal,Neko,0000,0000,0000,,you need to greedily proclaim \Nthat you are indeed
+Dialogue: 0,0:14:20.50,0:14:21.74,volley-internal,Neko,0000,0000,0000,,the best.
+Dialogue: 0,0:14:23.52,0:14:24.97,volley-main,Hina,0000,0000,0000,,Hey, Kageyama.
+Dialogue: 0,0:14:24.97,0:14:25.67,volley-main,Kage,0000,0000,0000,,What?
+Dialogue: 0,0:14:27.14,0:14:29.17,volley-main,Hina,0000,0000,0000,,The quick that goes like whoosh...
+Dialogue: 0,0:14:29.17,0:14:30.09,volley-main,Hina,0000,0000,0000,,I'll...
+Dialogue: 0,0:14:33.14,0:14:35.58,volley-main,Hina,0000,0000,0000,,stop closing my eyes.
+Dialogue: 0,0:14:42.79,0:14:44.36,volley-main,Hina,0000,0000,0000,,I can't stay like this.
+Dialogue: 0,0:14:44.98,0:14:48.20,volley-main,Hina,0000,0000,0000,,I can't keep hitting quicks \Nthat are set just for me.
+Dialogue: 0,0:14:48.20,0:14:51.95,volley-main,Kage,0000,0000,0000,,You can't, and that's why \Nwe learned normal quicks.
+Dialogue: 0,0:14:52.60,0:14:55.36,volley-main,Kage,0000,0000,0000,,I don't know what's going \Non with you right now,
+Dialogue: 0,0:14:55.36,0:14:57.34,volley-main,Kage,0000,0000,0000,,but if you have something\N to say, I'll listen to it later.
+Dialogue: 0,0:14:58.29,0:15:00.09,volley-main,Yama,0000,0000,0000,,Nice serve!
+Dialogue: 0,0:15:00.88,0:15:01.83,volley-main,Nishi,0000,0000,0000,,Asahi-san!
+Dialogue: 0,0:15:02.59,0:15:03.93,volley-main-top,Azu,0000,0000,0000,,Sorry, cover!
+Dialogue: 0,0:15:03.68,0:15:06.92,volley-internal,Yachi,0000,0000,0000,,I couldn't understand the \Nconversation from earlier, but...
+Dialogue: 0,0:15:03.93,0:15:04.96,volley-main-top,Kage,0000,0000,0000,,Got it!
+Dialogue: 0,0:15:04.96,0:15:06.30,volley-main-top,Tana,0000,0000,0000,,Left!
+Dialogue: 0,0:15:06.92,0:15:10.00,volley-main,Yachi,0000,0000,0000,,I wasn't imagining the tension
+Dialogue: 0,0:15:10.00,0:15:12.88,volley-main,Yachi,0000,0000,0000,,between Hinata and Kageyama-kun, right?
+Dialogue: 0,0:15:12.88,0:15:13.72,volley-main,Shimi,0000,0000,0000,,Yeah...
+Dialogue: 0,0:15:15.10,0:15:17.18,volley-main,Lev,0000,0000,0000,,One touch! Chance ball!
+Dialogue: 0,0:15:17.18,0:15:19.77,volley-main,Shimi,0000,0000,0000,,But it's not just Hinata and Kageyama.
+Dialogue: 0,0:15:19.77,0:15:21.81,volley-main,Shimi,0000,0000,0000,,Ever since Hinata and Azumane \Nbumped into each other,
+Dialogue: 0,0:15:22.29,0:15:24.90,volley-main,Shimi,0000,0000,0000,,they're all on edge.
+Dialogue: 0,0:15:26.11,0:15:27.73,volley-main,Neko,0000,0000,0000,,All right!
+Dialogue: 0,0:15:27.73,0:15:30.45,chalkboard3,Sign,0000,0000,0000,,Karasuno             Nekoma
+Dialogue: 0,0:15:28.16,0:15:30.45,volley-main,Neko,0000,0000,0000,,All right!
+Dialogue: 0,0:15:33.97,0:15:35.78,volley-flashback,Hina,0000,0000,0000,,I can't stay like this.
+Dialogue: 0,0:15:35.78,0:15:39.75,volley-internal,Sawa,0000,0000,0000,,Hinata just blurted out what \Nwe all had realized.
+Dialogue: 0,0:15:43.15,0:15:46.55,volley-internal,Azu,0000,0000,0000,,What happened there was looming fear.
+Dialogue: 0,0:15:44.80,0:15:46.86,volley-main-top,Hina,0000,0000,0000,,All right! Here I go!
+Dialogue: 0,0:15:47.38,0:15:51.68,volley-internal,Azu,0000,0000,0000,,At this rate, I'm going \Nto be eaten up by Hinata,
+Dialogue: 0,0:15:50.63,0:15:51.68,volley-main-top,Nishi,0000,0000,0000,,I'll show you how it's done!
+Dialogue: 0,0:15:52.76,0:15:54.01,volley-internal,Azu,0000,0000,0000,,whose greed keeps growing.
+Dialogue: 0,0:15:56.95,0:16:00.84,volley-main,Coach,0000,0000,0000,,It appears that there's been a \Nchange in your players' wills.
+Dialogue: 0,0:16:02.71,0:16:05.37,volley-internal,Ukai,0000,0000,0000,,It's true that an impasse like this\N is a perfect time to grow,
+Dialogue: 0,0:16:04.00,0:16:04.97,volley-main-top,Ukai,0000,0000,0000,,Gather round!
+Dialogue: 0,0:16:05.37,0:16:06.86,volley-internal,Ukai,0000,0000,0000,,but how am I supposed to explain that?
+Dialogue: 0,0:16:07.32,0:16:11.57,volley-main,Ukai,0000,0000,0000,,You guys are the weakest team \Nout of all the teams here.
+Dialogue: 0,0:16:14.13,0:16:16.28,volley-internal,Ukai,0000,0000,0000,,We can't argue with that...
+Dialogue: 0,0:16:16.90,0:16:19.85,volley-main,Ukai,0000,0000,0000,,If we were to have an official \Nmatch with any of these teams,
+Dialogue: 0,0:16:19.85,0:16:22.19,volley-main,Ukai,0000,0000,0000,,they would be a troublesome opponent.
+Dialogue: 0,0:16:22.19,0:16:24.65,volley-main,Ukai,0000,0000,0000,,Are we going to view them as mere opponents,
+Dialogue: 0,0:16:24.65,0:16:28.21,volley-main,Ukai,0000,0000,0000,,or teachers that we can \Nabsorb techniques from?
+Dialogue: 0,0:16:28.65,0:16:32.30,volley-main,Ukai,0000,0000,0000,,The fact that you are weak just \Nmeans that you have room to grow.
+Dialogue: 0,0:16:32.87,0:16:34.80,volley-main,Ukai,0000,0000,0000,,There's nothing more exciting than that.
+Dialogue: 0,0:16:36.57,0:16:37.88,volley-main,Ukai,0000,0000,0000,,Thank you!
+Dialogue: 0,0:16:37.88,0:16:39.29,volley-main,Ukai,0000,0000,0000,,Thank you!
+Dialogue: 0,0:16:44.43,0:16:45.64,volley-main-top,both,0000,0000,0000,,Thank you very much.
+Dialogue: 0,0:16:44.68,0:16:46.65,volley-main,Ukai,0000,0000,0000,,I'm mentioning this a bit late,
+Dialogue: 0,0:16:45.64,0:16:46.65,volley-main-top,Some,0000,0000,0000,,No worries.
+Dialogue: 0,0:16:47.04,0:16:49.66,volley-main,Ukai,0000,0000,0000,,but looks like all your \Nthird-years stuck around, too.
+Dialogue: 0,0:16:47.76,0:16:49.66,volley-main-top,Suga,0000,0000,0000,,I'll start packing the gear into the back,
+Dialogue: 0,0:16:49.66,0:16:50.94,volley-main-top,Suga,0000,0000,0000,,so keep bringing me more.
+Dialogue: 0,0:16:49.66,0:16:52.00,volley-main,Sawa,0000,0000,0000,,Yeah. You guys ended up going
+Dialogue: 0,0:16:50.94,0:16:52.30,volley-main-top,Karasu,0000,0000,0000,,Right!
+Dialogue: 0,0:16:52.00,0:16:54.16,volley-main,Sawa,0000,0000,0000,,against last year's winners \Non the second day, right?
+Dialogue: 0,0:16:54.16,0:16:55.11,volley-main,Some,0000,0000,0000,,During the Inter-High prelims?
+Dialogue: 0,0:16:55.64,0:16:56.70,volley-main,Sawa,0000,0000,0000,,I heard that from Hinata.
+Dialogue: 0,0:16:56.70,0:16:59.44,volley-main,Kuro,0000,0000,0000,,Yeah. We stopped at the quarterfinals.
+Dialogue: 0,0:16:59.44,0:17:02.09,volley-main,Sawa,0000,0000,0000,,Tokyo's quarterfinals are amazing.
+Dialogue: 0,0:17:02.09,0:17:04.33,volley-main,Kuro,0000,0000,0000,,There's no point if we don't win.
+Dialogue: 0,0:17:04.82,0:17:05.90,volley-main,Sawa,0000,0000,0000,,You're right.
+Dialogue: 0,0:17:07.56,0:17:08.75,volley-main,Lev,0000,0000,0000,,See ya later, Hinata.
+Dialogue: 0,0:17:09.25,0:17:10.84,volley-main,Lev,0000,0000,0000,,I'll stop you next time, too.
+Dialogue: 0,0:17:10.84,0:17:12.11,volley-main,Hina,0000,0000,0000,,I'm not gonna lose!
+Dialogue: 0,0:17:12.11,0:17:15.64,volley-main,Hina,0000,0000,0000,,I may be 163 centimeters, but I'll \Nbeat your 194-centimeter butt!
+Dialogue: 0,0:17:32.80,0:17:35.95,volley-main,Take,0000,0000,0000,,This training camp was really great.
+Dialogue: 0,0:17:36.36,0:17:39.20,volley-main,Take,0000,0000,0000,,I think we found a lot\N of areas for improvement.
+Dialogue: 0,0:17:39.20,0:17:44.12,volley-main,Ukai,0000,0000,0000,,Well, we're gonna have to take\N them on one at a time.
+Dialogue: 0,0:17:44.12,0:17:47.95,volley-main,Take,0000,0000,0000,,Indeed. Let's go home and \Ncarefully think about them.
+Dialogue: 0,0:17:47.95,0:17:49.33,volley-main,Ukai,0000,0000,0000,,Go home, huh...
+Dialogue: 0,0:17:49.61,0:17:50.83,volley-main,Ukai,0000,0000,0000,,Speaking of going home,
+Dialogue: 0,0:17:50.83,0:17:53.51,volley-main,Ukai,0000,0000,0000,,a rather annoying relative is coming home...
+Dialogue: 0,0:17:57.00,0:17:59.64,volley-main,Take,0000,0000,0000,,All right, everyone. Good work.
+Dialogue: 0,0:17:59.98,0:18:01.16,volley-main,All,0000,0000,0000,,Thank you!
+Dialogue: 0,0:18:01.16,0:18:05.88,volley-main,Take,0000,0000,0000,,So, as I mentioned, tomorrow there \Nwill be inspections in the gym,
+Dialogue: 0,0:18:05.88,0:18:07.60,volley-main,Take,0000,0000,0000,,so there'll be no club activities.
+Dialogue: 0,0:18:08.05,0:18:10.32,volley-main,Take,0000,0000,0000,,You've all gone a long time without a break,
+Dialogue: 0,0:18:10.32,0:18:12.17,volley-main,Take,0000,0000,0000,,so please enjoy it.
+Dialogue: 0,0:18:14.84,0:18:15.61,volley-main,Hina,0000,0000,0000,,Kageyama.
+Dialogue: 0,0:18:17.61,0:18:19.78,volley-main,Hina,0000,0000,0000,,Give me a toss.
+Dialogue: 0,0:18:24.79,0:18:25.41,volley-main,Yachi,0000,0000,0000,,Huh?
+Dialogue: 0,0:18:25.81,0:18:27.77,volley-main,Yachi,0000,0000,0000,,You two aren't going home yet?
+Dialogue: 0,0:18:27.77,0:18:31.13,volley-main,Hina,0000,0000,0000,,Yachi-san, if you don't mind, \Ncould you throw us some balls?
+Dialogue: 0,0:18:31.13,0:18:33.07,volley-main,Yachi,0000,0000,0000,,Huh? Can I do that?
+Dialogue: 0,0:18:33.07,0:18:36.11,volley-main,Hina,0000,0000,0000,,You just have to throw the ball \Nabove Kageyama's head.
+Dialogue: 0,0:18:36.11,0:18:38.38,volley-main,Yachi,0000,0000,0000,,S-Sure! I'll give it a try.
+Dialogue: 0,0:18:41.33,0:18:42.55,volley-main,Hina,0000,0000,0000,,Let's do this!
+Dialogue: 0,0:18:43.27,0:18:43.81,volley-main,Yachi,0000,0000,0000,,Here you go.
+Dialogue: 0,0:18:53.48,0:18:55.36,volley-internal,Kage,0000,0000,0000,,He keeps getting distracted by the ball
+Dialogue: 0,0:18:55.36,0:18:56.69,volley-internal,Kage,0000,0000,0000,,and can't jump his highest.
+Dialogue: 0,0:18:57.43,0:18:58.58,volley-main,Hina,0000,0000,0000,,One more time!
+Dialogue: 0,0:19:19.64,0:19:20.97,volley-main,Hina,0000,0000,0000,,One more time!
+Dialogue: 0,0:19:23.72,0:19:27.16,volley-main,Kage,0000,0000,0000,,Instead of practicing an attack we're \Nnot sure you'll ever be able to do,
+Dialogue: 0,0:19:27.16,0:19:30.14,volley-main,Kage,0000,0000,0000,,you should be working on\Nthe attacks we've been using,
+Dialogue: 0,0:19:30.14,0:19:32.35,volley-main,Kage,0000,0000,0000,,as well as serving and blocking!
+Dialogue: 0,0:19:33.06,0:19:38.03,volley-main,Hina,0000,0000,0000,,But if this quick doesn't work,
+Dialogue: 0,0:19:38.03,0:19:40.03,volley-main,Hina,0000,0000,0000,,there's no point in me\Nbeing on the court.
+Dialogue: 0,0:19:40.03,0:19:43.62,volley-main,Kage,0000,0000,0000,,And I told you, your will \Nisn't needed for that quick!
+Dialogue: 0,0:19:45.04,0:19:47.58,volley-main,Kage,0000,0000,0000,,The prelims for the spring \Ntournament start next month!
+Dialogue: 0,0:19:47.58,0:19:48.81,volley-main,Kage,0000,0000,0000,,They're right around the corner.
+Dialogue: 0,0:19:48.81,0:19:52.08,volley-main,Kage,0000,0000,0000,,What do you think will be \Nan effective weapon for us?
+Dialogue: 0,0:19:52.08,0:19:55.15,volley-main,Kage,0000,0000,0000,,A complete quick or an absolutely \Nuseless quick?! Huh?!
+Dialogue: 0,0:19:55.15,0:19:56.67,volley-main,Yachi,0000,0000,0000,,N-No fighting, guys.
+Dialogue: 0,0:19:57.38,0:19:59.24,volley-main-top,Yachi,0000,0000,0000,,Calm down, Kageyama-kun.
+Dialogue: 0,0:19:57.67,0:19:58.80,volley-internal,Kage,0000,0000,0000,,Damn it!
+Dialogue: 0,0:19:58.80,0:20:01.88,volley-internal,Kage,0000,0000,0000,,What I'm saying is correct,
+Dialogue: 0,0:19:59.24,0:20:00.42,volley-main-top,Yachi,0000,0000,0000,,You, too, Hinata...
+Dialogue: 0,0:20:01.88,0:20:02.98,volley-internal,Kage,0000,0000,0000,,so why...
+Dialogue: 0,0:20:03.41,0:20:05.37,volley-internal,Kage,0000,0000,0000,,Why does he keep hanging on?!
+Dialogue: 0,0:20:06.52,0:20:10.12,volley-main,Hina,0000,0000,0000,,I want to be strong enough\N to compete by myself!
+Dialogue: 0,0:20:11.11,0:20:15.11,volley-main,Kage,0000,0000,0000,,Your selfishness is going to \Ndestroy the team's balance!
+Dialogue: 0,0:20:17.27,0:20:21.57,volley-main,Kage,0000,0000,0000,,I'll toss to anyone who's \Nessential to winning.
+Dialogue: 0,0:20:22.72,0:20:27.03,volley-flashback,Kage,0000,0000,0000,,But I don't think you're \Nessential to winning right now.
+Dialogue: 0,0:20:27.92,0:20:30.31,volley-main,Kage,0000,0000,0000,,And I don't feel any different now.
+Dialogue: 0,0:20:33.33,0:20:37.91,volley-main,Hina,0000,0000,0000,,Kageyama!
+Dialogue: 0,0:20:39.16,0:20:41.20,volley-main,Kage,0000,0000,0000,,Damn it! Let go!
+Dialogue: 0,0:20:41.20,0:20:44.11,volley-main,Hina,0000,0000,0000,,I won't let go until you give me a toss!
+Dialogue: 0,0:20:47.35,0:20:48.81,volley-main,Hina,0000,0000,0000,,Give me one!
+Dialogue: 0,0:20:47.48,0:20:49.37,volley-overlap,Yachi,0000,0000,0000,,Someone... Senpai!
+Dialogue: 0,0:20:49.56,0:20:50.57,volley-main,Kage,0000,0000,0000,,Don't be ridiculous!
+Dialogue: 0,0:20:50.57,0:20:52.77,volley-main,Hina,0000,0000,0000,,That quick was stopped!
+Dialogue: 0,0:20:52.77,0:20:55.02,volley-main,Hina,0000,0000,0000,,Today, and during the Seijoh match!
+Dialogue: 0,0:20:55.02,0:20:58.23,volley-main,Kage,0000,0000,0000,,Are you trying to say that \Nmy toss was at fault?
+Dialogue: 0,0:20:58.23,0:21:00.38,volley-main,Hina,0000,0000,0000,,No! That's not it!
+Dialogue: 0,0:21:00.38,0:21:02.81,volley-main,Hina,0000,0000,0000,,It was perfect! It was spot-on!
+Dialogue: 0,0:21:02.81,0:21:04.20,volley-main,Hina,0000,0000,0000,,And yet, it was stopped!
+Dialogue: 0,0:21:04.20,0:21:08.32,volley-main,Hina,0000,0000,0000,,If I don't get better, it's not going \Nto work on stronger opponents, either!
+Dialogue: 0,0:21:08.32,0:21:09.37,volley-main,Tana,0000,0000,0000,,Hey!
+Dialogue: 0,0:21:09.84,0:21:12.81,volley-main,Tana,0000,0000,0000,,Stop it, you two!
+Dialogue: 0,0:21:14.83,0:21:17.29,store,Sign,0000,0000,0000,,Sakanoshita Shop
+Dialogue: 0,0:21:16.36,0:21:17.29,volley-main,Ukai,0000,0000,0000,,Thank ya.
+Dialogue: 0,0:21:23.78,0:21:26.51,volley-internal,Ukai,0000,0000,0000,,Considering he was never able to see it,
+Dialogue: 0,0:21:26.51,0:21:30.18,volley-internal,Ukai,0000,0000,0000,,it's pretty much impossible for \Nhim to power it up even more.
+Dialogue: 0,0:21:31.64,0:21:35.18,volley-internal,Ukai,0000,0000,0000,,A quick attack that comes \Nfrom a spectacular set up...
+Dialogue: 0,0:21:36.21,0:21:40.90,volley-internal,Ukai,0000,0000,0000,,If Hinata could hit that \Nat will while in mid-air...
+Dialogue: 0,0:21:43.19,0:21:45.58,volley-internal,Ukai,0000,0000,0000,,No, no, no... There's no way!
+Dialogue: 0,0:21:45.58,0:21:47.16,volley-internal,Ukai,0000,0000,0000,,It's just an empty theory.
+Dialogue: 0,0:21:48.00,0:21:49.07,volley-internal,Ukai,0000,0000,0000,,But maybe...
+Dialogue: 0,0:21:51.17,0:21:52.66,volley-internal,Ukai,0000,0000,0000,,If he could actually do it,
+Dialogue: 0,0:21:53.38,0:21:56.68,volley-internal,Ukai,0000,0000,0000,,that duo would become even greater champions
+Dialogue: 0,0:21:57.57,0:21:59.74,volley-internal,Ukai,0000,0000,0000,,of mid-air battle than the Little Giant.
+Dialogue: 0,0:22:07.33,0:22:09.06,volley-main,Hina,0000,0000,0000,,Where are we going, Coach?
+Dialogue: 0,0:22:09.78,0:22:11.51,volley-main,Ukai,0000,0000,0000,,You'll know when we get there.
+Dialogue: 0,0:22:16.72,0:22:19.19,volley-main,Ukai,0000,0000,0000,,Come on! Move those legs!
+Dialogue: 0,0:22:20.68,0:22:22.12,volley-main,Yuu,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:22:22.12,0:22:22.90,volley-main,Ukai,0000,0000,0000,,One more!
+Dialogue: 0,0:22:23.23,0:22:24.91,volley-main-top,Tsun,0000,0000,0000,,Whoa, I can't get that!
+Dialogue: 0,0:22:23.83,0:22:25.28,volley-main,Kei,0000,0000,0000,,Are you sure you're supposed
+Dialogue: 0,0:22:24.91,0:22:26.09,volley-main-top,Yuu,0000,0000,0000,,I'm tired!
+Dialogue: 0,0:22:25.28,0:22:27.61,volley-main,Kei,0000,0000,0000,,to be moving around like that right \Nafter getting out of the hospital?
+Dialogue: 0,0:22:27.93,0:22:30.00,volley-main,Ukai,0000,0000,0000,,What? If they let you out of the hospital,
+Dialogue: 0,0:22:30.00,0:22:33.13,volley-main,Ukai,0000,0000,0000,,it means they're giving you permission \Nto move around all you want.
+Dialogue: 0,0:22:34.87,0:22:36.46,volley-main,Kei,0000,0000,0000,,He's my grandpa.
+Dialogue: 0,0:22:37.28,0:22:38.16,volley-main,Hina,0000,0000,0000,,Huh?!
+Dialogue: 0,0:22:38.44,0:22:39.53,volley-main,Hina,0000,0000,0000,,Gra...
+Dialogue: 0,0:22:40.45,0:22:42.23,volley-main,Hina,0000,0000,0000,,Coach Ukai?!
+Dialogue: 0,0:22:44.25,0:22:47.26,wood,Sign,0000,0000,0000,,Ukai
+Dialogue: 0,0:22:46.24,0:22:47.26,volley-main,Ukai,0000,0000,0000,,So...
+Dialogue: 0,0:22:47.68,0:22:51.47,volley-main,Ukai,0000,0000,0000,,You couldn't figure out what to do \Nwith this weirdo quick attack
+Dialogue: 0,0:22:51.47,0:22:54.68,volley-main,Ukai,0000,0000,0000,,and helplessly ran away, eh, Coach?
+Dialogue: 0,0:22:56.36,0:22:59.85,volley-main,Ukai,0000,0000,0000,,That's your team, you weakling!
+Dialogue: 0,0:22:59.85,0:23:01.15,volley-main,Hina,0000,0000,0000,,Coach?!
+Dialogue: 0,0:23:02.40,0:23:06.11,volley-flashback,Tana,0000,0000,0000,,He's the great commander that led \Nthe nameless Karasuno to nationals.
+Dialogue: 0,0:23:07.75,0:23:11.46,volley-flashback,Tana,0000,0000,0000,,The name "Karasuno's Ukai" was super famous.
+Dialogue: 0,0:23:12.90,0:23:15.66,volley-flashback,Tana,0000,0000,0000,,They said he owned a fierce pack of crows.
+Dialogue: 0,0:23:17.29,0:23:19.74,volley-main,Hina,0000,0000,0000,,P-Please help me!
+Dialogue: 0,0:23:20.40,0:23:21.50,volley-main,Ukai,0000,0000,0000,,With what?
+Dialogue: 0,0:23:21.77,0:23:27.13,volley-main,Hina,0000,0000,0000,,I-I came here to learn to fight on my own!
+Dialogue: 0,0:23:27.99,0:23:31.59,volley-main,Ukai,0000,0000,0000,,You want to master mid-air battles? \NWhen you're only that tall?
+Dialogue: 0,0:23:31.59,0:23:33.26,volley-main,Hina,0000,0000,0000,,It's because I'm only this tall!
+Dialogue: 0,0:23:36.81,0:23:40.27,kids,Sign,0000,0000,0000,,Youth Volleyball Class
+Dialogue: 0,0:23:37.51,0:23:39.00,volley-main,Boy,0000,0000,0000,,Let's go home and practice!
+Dialogue: 0,0:23:39.00,0:23:40.27,volley-main,Boy,0000,0000,0000,,That was so much fun!
+Dialogue: 0,0:23:50.42,0:23:51.49,volley-main,Kage,0000,0000,0000,,Sorry.
+Dialogue: 0,0:23:52.04,0:23:54.40,volley-main-top,Kid,0000,0000,0000,,Hey, you made him cry.
+Dialogue: 0,0:23:52.39,0:23:56.54,volley-internal,Kage,0000,0000,0000,,What am I even doing here?
+Dialogue: 0,0:23:54.40,0:23:56.18,volley-main-top,Parent,0000,0000,0000,,Shh, stop that.
+Dialogue: 0,0:23:56.54,0:23:58.45,volley-internal,Kage,0000,0000,0000,,The class is already over.
+Dialogue: 0,0:23:58.84,0:24:01.13,volley-main,Kid,0000,0000,0000,,Toru! Show me how to serve!
+Dialogue: 0,0:24:01.13,0:24:03.67,volley-main,Oikawa,0000,0000,0000,,Hey! How about showing some respect first?
+Dialogue: 0,0:24:04.26,0:24:07.11,volley-main,Kage,0000,0000,0000,,O-Oikawa-san!
+Dialogue: 0,0:24:09.52,0:24:11.84,volley-main,Kage,0000,0000,0000,,Oikawa-san, what are you doing here?
+Dialogue: 0,0:24:11.84,0:24:13.37,volley-main,Oi,0000,0000,0000,,I'm watching my nephew.
+Dialogue: 0,0:24:13.37,0:24:14.19,volley-main,Takeru,0000,0000,0000,,Hey!
+Dialogue: 0,0:24:14.19,0:24:17.07,volley-main,Kage,0000,0000,0000,,H-Hey... What about club?
+Dialogue: 0,0:24:17.07,0:24:19.18,volley-main,Oi,0000,0000,0000,,We usually have Mondays off.
+Dialogue: 0,0:24:19.18,0:24:22.23,volley-main,Kage,0000,0000,0000,,Y-You take a day off during the week?\NThat's such a waste!
+Dialogue: 0,0:24:22.23,0:24:25.05,volley-main,Oi,0000,0000,0000,,Resting and skipping are \Ntwo different things.
+Dialogue: 0,0:24:25.05,0:24:25.75,volley-main,Oi,0000,0000,0000,,See ya.
+Dialogue: 0,0:24:26.44,0:24:28.44,volley-main,Kage,0000,0000,0000,,O-Oikawa-san, um...
+Dialogue: 0,0:24:28.44,0:24:30.27,volley-main,Oi,0000,0000,0000,,Nope! Stupid!
+Dialogue: 0,0:24:30.27,0:24:32.31,volley-main,Oi,0000,0000,0000,,You're stupid! You stupid face!
+Dialogue: 0,0:24:35.24,0:24:38.04,volley-main,,0000,0000,0000,,Please listen to me for a second.
+Dialogue: 0,0:24:38.47,0:24:42.41,volley-main,Oikawa,0000,0000,0000,,Why should I have to listen \Nto what my opponent has to say?
+Dialogue: 0,0:24:42.41,0:24:45.40,volley-main,Kage,0000,0000,0000,,Please!
+Dialogue: 0,0:24:49.77,0:24:50.67,volley-main,Oika,0000,0000,0000,,Takeru.
+Dialogue: 0,0:24:50.67,0:24:51.44,volley-main,Take,0000,0000,0000,,What?
+Dialogue: 0,0:24:51.44,0:24:52.56,volley-main,Oika,0000,0000,0000,,Take a picture.
+Dialogue: 0,0:24:52.56,0:24:54.88,volley-main,Oika,0000,0000,0000,,Hold it like this... And press this button.
+Dialogue: 0,0:24:54.88,0:24:56.05,volley-main,Oika,0000,0000,0000,,Don't move, Tobio.
+Dialogue: 0,0:24:56.05,0:25:00.97,volley-main,Oika,0000,0000,0000,,Yay! I'll call this, "Tobio Is\N No Match for Oikawa-san!"
+Dialogue: 0,0:25:01.96,0:25:05.73,volley-main,Take,0000,0000,0000,,Toru, you're actually happy \Nabout this picture? Lame.
+Dialogue: 0,0:25:07.80,0:25:09.37,volley-main,Oika,0000,0000,0000,,Well, what do you want?
+Dialogue: 0,0:25:09.37,0:25:10.91,volley-main,Oika,0000,0000,0000,,I'm busy, you know.
+Dialogue: 0,0:25:10.91,0:25:13.45,volley-main,Take,0000,0000,0000,,You said your girlfriend dumped \Nyou, so you had free time!
+Dialogue: 0,0:25:13.45,0:25:15.86,volley-main,Oika,0000,0000,0000,,Takeru! Shut up!
+Dialogue: 0,0:25:15.86,0:25:18.64,volley-main,Take,0000,0000,0000,,What? But when you came, you said you \Ndidn't know what you did wrong...
+Dialogue: 0,0:25:18.64,0:25:20.73,volley-main,Oika,0000,0000,0000,,I said, "Shut up!"
+Dialogue: 0,0:25:21.22,0:25:26.94,volley-main,Kage,0000,0000,0000,,So, uh, what if you were close \Nto a tournament, and, uh...
+Dialogue: 0,0:25:27.56,0:25:31.04,volley-main,Kage,0000,0000,0000,,And Iwaizumi-san said he was going \Nto try some impossible attack...
+Dialogue: 0,0:25:31.04,0:25:32.08,volley-main,Oika,0000,0000,0000,,Hey.
+Dialogue: 0,0:25:32.08,0:25:33.74,volley-main,Oika,0000,0000,0000,,If you want to talk to me about something,
+Dialogue: 0,0:25:33.74,0:25:36.78,volley-main,Oika,0000,0000,0000,,quit with the lame "what if" story\Nand just tell me flat out.
+Dialogue: 0,0:25:40.16,0:25:43.28,volley-main,kage,0000,0000,0000,,Hinata said he wants to hit \Nour quick with his own will,
+Dialogue: 0,0:25:43.28,0:25:46.60,volley-main,kage,0000,0000,0000,,even though he had been closing \Nhis eyes this whole time.
+Dialogue: 0,0:25:46.60,0:25:48.80,volley-main,Oika,0000,0000,0000,,Oh, really? That'd be pretty \Nimpressive if he could do it.
+Dialogue: 0,0:25:48.80,0:25:49.69,volley-main,Oika,0000,0000,0000,,Why not let him?
+Dialogue: 0,0:25:49.69,0:25:52.12,volley-main,Kage,0000,0000,0000,,Please don't make it sound so easy!
+Dialogue: 0,0:25:52.12,0:25:53.99,volley-main,Kage,0000,0000,0000,,Hinata doesn't have any technique!
+Dialogue: 0,0:25:54.55,0:25:58.56,volley-main,Oika,0000,0000,0000,,So you told him, "Just do as I say"?
+Dialogue: 0,0:25:58.56,0:26:00.12,volley-main,Oika,0000,0000,0000,,You sound like a dictator.
+Dialogue: 0,0:26:01.40,0:26:02.94,volley-main,Oika,0000,0000,0000,,Have you put any thought into it?
+Dialogue: 0,0:26:03.40,0:26:07.06,volley-main,Oika,0000,0000,0000,,Are you giving the shrimp\N the exact tosses he wants?
+Dialogue: 0,0:26:07.49,0:26:09.46,volley-main,Oika,0000,0000,0000,,Have you even tried to?
+Dialogue: 0,0:26:10.30,0:26:11.09,volley-flashback,Hina,0000,0000,0000,,Kageyama...
+Dialogue: 0,0:26:13.12,0:26:15.29,volley-flashback,Hina,0000,0000,0000,,Give me a toss.
+Dialogue: 0,0:26:17.44,0:26:19.05,volley-main,Oika,0000,0000,0000,,Don't get the wrong idea.
+Dialogue: 0,0:26:19.70,0:26:24.17,volley-main,Oika,0000,0000,0000,,The one who has leadership \Nin an attack isn't you...
+Dialogue: 0,0:26:24.17,0:26:25.38,volley-main,Oika,0000,0000,0000,,It's the little shrimp.
+Dialogue: 0,0:26:28.84,0:26:33.18,volley-main,Ukai,0000,0000,0000,,What do you personally think \Nabout this weirdo quick of yours?
+Dialogue: 0,0:26:33.18,0:26:38.14,volley-main,Hina,0000,0000,0000,,I go whoosh, and then\N jump up as high as I can, like {\i1}pop{\i0},
+Dialogue: 0,0:26:38.14,0:26:40.67,volley-main,Hina,0000,0000,0000,,and then the set comes toward me, like {\i1}slash{\i0},
+Dialogue: 0,0:26:40.67,0:26:41.76,volley-main,Hina,0000,0000,0000,,and then if I wave my arm, like {\i1}swoosh{\i0},
+Dialogue: 0,0:26:41.76,0:26:45.44,volley-main,Kei,0000,0000,0000,,Er, what he's trying to say is when \Nhe jumps up with his eyes closed,
+Dialogue: 0,0:26:45.44,0:26:48.30,volley-main,Kei,0000,0000,0000,,our setter, Kageyama, tosses\N the ball directly to him—
+Dialogue: 0,0:26:48.30,0:26:50.29,volley-main,Ukai,0000,0000,0000,,I get what you're trying to say.
+Dialogue: 0,0:26:50.82,0:26:53.09,volley-main,Ukai,0000,0000,0000,,But you're wrong, Shrimpy.
+Dialogue: 0,0:26:53.86,0:26:56.14,volley-main,Ukai,0000,0000,0000,,So long as that weirdo quick \Nis indeed a quick attack,
+Dialogue: 0,0:26:56.14,0:27:00.05,volley-main,Ukai,0000,0000,0000,,you still hold the initiative in this.
+Dialogue: 0,0:27:00.77,0:27:04.33,volley-main,Ukai,0000,0000,0000,,Well, I guess it's faster to just show you.
+Dialogue: 0,0:27:04.33,0:27:06.72,volley-main,Ukai,0000,0000,0000,,Shrimpy, try blocking.
+Dialogue: 0,0:27:07.19,0:27:10.44,volley-main,Ukai,0000,0000,0000,,You're a middle blocker, \Naren't ya? Try stopping it.
+Dialogue: 0,0:27:13.56,0:27:14.73,volley-main,Ukai,0000,0000,0000,,First tempo!
+Dialogue: 0,0:27:22.39,0:27:23.08,volley-main,Ukai,0000,0000,0000,,Well?
+Dialogue: 0,0:27:23.08,0:27:24.22,volley-main,Hina,0000,0000,0000,,It's fast!
+Dialogue: 0,0:27:24.22,0:27:25.42,volley-main,Ukai,0000,0000,0000,,Can you block that?
+Dialogue: 0,0:27:25.42,0:27:28.70,volley-main,Hina,0000,0000,0000,,If anything, I don't think \NI could do it on my own.
+Dialogue: 0,0:27:29.60,0:27:34.41,volley-main,Ukai,0000,0000,0000,,Listen. The agility in any attack \Nis determined by its tempo.
+Dialogue: 0,0:27:34.93,0:27:38.06,volley-main,Ukai,0000,0000,0000,,The fastest is the first tempo.
+Dialogue: 0,0:27:38.06,0:27:41.29,volley-main,Ukai,0000,0000,0000,,It's the best way to get \Naround the opponent's block,
+Dialogue: 0,0:27:41.29,0:27:44.35,volley-main,Ukai,0000,0000,0000,,and is probably the attack you \Nwere doing without realizing it.
+Dialogue: 0,0:27:44.88,0:27:48.94,volley-main,Ukai,0000,0000,0000,,Which means, your weirdo quick is also \Nan attack where the spiker leads.
+Dialogue: 0,0:27:50.47,0:27:52.62,volley-main,Hina,0000,0000,0000,,First... tempo...
+Dialogue: 0,0:27:54.74,0:28:00.03,volley-main,Ukai,0000,0000,0000,,And... I don't know what kind \Nof attack this weirdo quick is,
+Dialogue: 0,0:28:00.35,0:28:02.28,volley-main,Ukai,0000,0000,0000,,but this much is certain.
+Dialogue: 0,0:28:02.87,0:28:07.24,volley-main,Ukai,0000,0000,0000,,There's no better toss than one \Nthat the spiker can easily hit.
+Dialogue: 0,0:28:12.09,0:28:13.87,volley-main,Ukai,0000,0000,0000,,It can't be one-sided.
+Dialogue: 0,0:28:13.87,0:28:14.57,volley-main,Hina,0000,0000,0000,,Eh?
+Dialogue: 0,0:28:14.57,0:28:16.88,volley-main,Ukai,0000,0000,0000,,Hinata, practice here for a bit!
+Dialogue: 0,0:28:16.88,0:28:17.77,volley-main,Hina,0000,0000,0000,,S-Sure...
+Dialogue: 0,0:28:17.77,0:28:19.67,volley-main,Tsun,0000,0000,0000,,What a weirdo.
+Dialogue: 0,0:28:19.67,0:28:22.93,sign_40752_547_Sakanoshita_Shop,Sign,0000,0000,0000,,Sakanoshita Shop
+Dialogue: 0,0:28:21.33,0:28:22.93,volley-main,Kage,0000,0000,0000,,Tempo?
+Dialogue: 0,0:28:25.20,0:28:26.33,volley-main-top,Mom,0000,0000,0000,,Welcome.
+Dialogue: 0,0:28:25.46,0:28:28.52,volley-main,Kei,0000,0000,0000,,Well, I have the basic \Ntheory of it in my head,
+Dialogue: 0,0:28:28.52,0:28:30.85,volley-main,Kei,0000,0000,0000,,but I was never able to apply it.
+Dialogue: 0,0:28:31.56,0:28:33.73,volley-main,Kage,0000,0000,0000,,I think I get the basics of tempo,
+Dialogue: 0,0:28:34.24,0:28:36.15,volley-main,Kage,0000,0000,0000,,but what do you mean by a toss that stops?
+Dialogue: 0,0:28:37.39,0:28:38.82,volley-main,Kei,0000,0000,0000,,Listen. First...
+Dialogue: 0,0:28:39.22,0:28:41.63,volley-main,Kei,0000,0000,0000,,When you're tossing for your weirdo quick,
+Dialogue: 0,0:28:41.32,0:28:45.95,booze,Sign,0000,0000,0000,,Point of Impact
+Dialogue: 0,0:28:41.63,0:28:44.22,volley-main,Kei,0000,0000,0000,,it's a toss that passes through the \Nspiker's point of impact.
+Dialogue: 0,0:28:44.79,0:28:45.95,volley-main,Kage,0000,0000,0000,,Right...
+Dialogue: 0,0:28:46.28,0:28:48.41,volley-main,Kei,0000,0000,0000,,But you're going to stop it right there,
+Dialogue: 0,0:28:48.41,0:28:49.74,volley-main,Kei,0000,0000,0000,,at the point of impact.
+Dialogue: 0,0:28:51.48,0:28:52.96,volley-main,Kei,0000,0000,0000,,So, basically...
+Dialogue: 0,0:28:53.57,0:28:56.12,volley-main,Kei,0000,0000,0000,,You're going to make the spiker's \Nhighest point of impact
+Dialogue: 0,0:28:56.12,0:28:58.59,volley-main,Kei,0000,0000,0000,,the place you're going to aim for.
+Dialogue: 0,0:29:00.70,0:29:02.01,volley-main,Kei,0000,0000,0000,,You're not going to use so much force
+Dialogue: 0,0:29:02.01,0:29:04.67,volley-main,Kei,0000,0000,0000,,that the ball passes through \Nthe spiker's point of impact,
+Dialogue: 0,0:29:04.67,0:29:07.29,volley-main,Kei,0000,0000,0000,,You'll use just enough force to get to\Nthe spiker's point of impact, and then...
+Dialogue: 0,0:29:07.29,0:29:08.30,volley-main,Kage,0000,0000,0000,,...kill it?
+Dialogue: 0,0:29:10.08,0:29:13.50,volley-main,Kei,0000,0000,0000,,The difficulty in controlling your power \Nand how much backspin you put on it
+Dialogue: 0,0:29:13.50,0:29:14.97,volley-main,Kei,0000,0000,0000,,isn't going to be like before.
+Dialogue: 0,0:29:14.97,0:29:18.05,volley-main,Kei,0000,0000,0000,,Not to mention B-quick, \ND-quick, and slide hits...
+Dialogue: 0,0:29:18.05,0:29:21.28,volley-main,Kei,0000,0000,0000,,The farther out you get, \Nthe more difficult they'll become.
+Dialogue: 0,0:29:21.89,0:29:22.98,volley-main,Kei,0000,0000,0000,,Can you do it?
+Dialogue: 0,0:29:24.55,0:29:28.18,volley-flashback,Oi,0000,0000,0000,,Are you giving the shrimp\N the exact tosses he wants?
+Dialogue: 0,0:29:28.58,0:29:30.74,volley-flashback,Oi,0000,0000,0000,,Have you even tried to?
+Dialogue: 0,0:29:30.74,0:29:33.95,ruckus,Sign,0000,0000,0000,,Don't Cause a Ruckus
+Dialogue: 0,0:29:32.07,0:29:33.45,volley-main,Kage,0000,0000,0000,,I'll give it a try.
+Dialogue: 0,0:29:40.38,0:29:42.09,class-room,Sign,0000,0000,0000,,Year 3  Class 1
+Dialogue: 0,0:29:40.93,0:29:44.25,volley-main,Girl,0000,0000,0000,,Yui! Sawamura-kun's here.
+Dialogue: 0,0:29:46.12,0:29:47.31,volley-main,Yui,0000,0000,0000,,What?
+Dialogue: 0,0:29:47.31,0:29:48.05,volley-main,Sawa,0000,0000,0000,,Hey...
+Dialogue: 0,0:29:48.50,0:29:49.96,volley-main,Sawa,0000,0000,0000,,Once the girls finish practice,
+Dialogue: 0,0:29:49.96,0:29:52.35,volley-main,Sawa,0000,0000,0000,,I was wondering if we could borrow the court
+Dialogue: 0,0:29:52.35,0:29:54.83,volley-main,Sawa,0000,0000,0000,,until the gym closes,\Neven just for a little bit.
+Dialogue: 0,0:29:54.83,0:29:57.23,volley-main,Yui,0000,0000,0000,,Oh, sure. I'll go ask.
+Dialogue: 0,0:29:57.60,0:29:59.61,volley-main,Yui,0000,0000,0000,,Did something happen to\Nthe second gymnasium?
+Dialogue: 0,0:29:59.61,0:30:01.11,volley-main,Sawa,0000,0000,0000,,No, it's just...
+Dialogue: 0,0:30:01.52,0:30:04.38,volley-main,Sawa,0000,0000,0000,,A lot of the guys are doing\N their own practices,
+Dialogue: 0,0:30:04.38,0:30:06.20,volley-main,Sawa,0000,0000,0000,,so we don't have enough room.
+Dialogue: 0,0:30:07.61,0:30:08.79,volley-main,Azu,0000,0000,0000,,Damn it.
+Dialogue: 0,0:30:10.71,0:30:12.49,volley-internal,Azu,0000,0000,0000,,The only one at Karasuno
+Dialogue: 0,0:30:12.49,0:30:15.54,volley-internal,Azu,0000,0000,0000,,who can safely use a jump serve is Kageyama.
+Dialogue: 0,0:30:16.40,0:30:19.49,volley-internal,Azu,0000,0000,0000,,I'm not good enough to be able\N to use it safely in matches.
+Dialogue: 0,0:30:19.49,0:30:21.08,volley-internal,Azu,0000,0000,0000,,But then...
+Dialogue: 0,0:30:21.08,0:30:22.92,volley-internal,Azu,0000,0000,0000,,I couldn't call it a weapon!
+Dialogue: 0,0:30:23.39,0:30:25.51,volley-main,Nishi,0000,0000,0000,,Asahi-san!
+Dialogue: 0,0:30:25.51,0:30:29.39,ahirt,Sign,0000,0000,0000,,A Match for a Thousand
+Dialogue: 0,0:30:29.72,0:30:30.94,volley-main,Nishi,0000,0000,0000,,Mind if I join you?
+Dialogue: 0,0:30:30.94,0:30:33.00,volley-main,Azu,0000,0000,0000,,Oh, yeah. Sure.
+Dialogue: 0,0:30:33.00,0:30:35.60,volley-internal,Azu,0000,0000,0000,,He casually scooped it up \Nupon entering... Damn it.
+Dialogue: 0,0:30:36.31,0:30:39.31,volley-main,Nishi,0000,0000,0000,,Would you mind hitting some of my tosses?
+Dialogue: 0,0:30:39.58,0:30:41.65,volley-main,Azu,0000,0000,0000,,Yeah, sure.
+Dialogue: 0,0:30:41.65,0:30:43.73,volley-main,Azu,0000,0000,0000,,Uh, wait, what?
+Dialogue: 0,0:30:44.32,0:30:46.44,volley-main,Azu,0000,0000,0000,,You're going to toss?
+Dialogue: 0,0:30:47.00,0:30:48.15,volley-internal,Azu,0000,0000,0000,,Could it be...
+Dialogue: 0,0:30:48.78,0:30:51.24,volley-internal,Azu,0000,0000,0000,,He's gonna try what \NSeijoh's libero was doing?
+Dialogue: 0,0:30:51.53,0:30:54.10,volley-main,Nishi,0000,0000,0000,,I'll help you with your \Nserves, too, Asahi-san.
+Dialogue: 0,0:30:54.63,0:30:56.97,volley-internal,Azu,0000,0000,0000,,I can't be left behind...
+Dialogue: 0,0:30:57.50,0:31:00.21,vids,Sign,0000,0000,0000,,Men's Volleyball Brazil Compilation \N{\c&H929187&}Views: 4419\N\N{\c&H8F705C&}World Volleyball Simultaneous Attack From Various Positions Compilation \N {\c&H929187&}Views 87872
+Dialogue: 0,0:30:58.28,0:31:00.21,volley-main,Sign,0000,0000,0000,,Oh, here it is.
+Dialogue: 0,0:31:01.56,0:31:04.04,volley-main,Suga,0000,0000,0000,,Is this a video of Brazil's attacks?
+Dialogue: 0,0:31:04.77,0:31:06.17,volley-main,Suga,0000,0000,0000,,They all started moving at once.
+Dialogue: 0,0:31:07.05,0:31:10.14,volley-main,Sawa,0000,0000,0000,,Shinzen's attack was like this, too.
+Dialogue: 0,0:31:10.14,0:31:11.26,volley-main,Uga,0000,0000,0000,,Um...
+Dialogue: 0,0:31:11.66,0:31:13.47,volley-main,Sawa,0000,0000,0000,,A synchronized attack.
+Dialogue: 0,0:31:23.98,0:31:24.96,volley-main,Kage,0000,0000,0000,,Next, please.
+Dialogue: 0,0:31:24.96,0:31:26.32,volley-main,Yachi,0000,0000,0000,,Got it!
+Dialogue: 0,0:31:29.03,0:31:30.40,volley-main,Ukai,0000,0000,0000,,Come on! Let's go, Shrimpy!
+Dialogue: 0,0:31:30.92,0:31:32.14,volley-main,Hina,0000,0000,0000,,I'm ready!
+Dialogue: 0,0:31:35.88,0:31:38.37,volley-main,Ukai,0000,0000,0000,,You need to put all your thought \Ninto jumping with all your might.
+Dialogue: 0,0:31:45.09,0:31:46.92,volley-main,Ukai,0000,0000,0000,,There you go.
+Dialogue: 0,0:31:46.92,0:31:49.72,volley-main,Ukai,0000,0000,0000,,You need to be able to hit the \Nball at any time, at will,
+Dialogue: 0,0:31:49.72,0:31:51.53,volley-main,Ukai,0000,0000,0000,,regardless of who the setter is.
+Dialogue: 0,0:31:51.53,0:31:52.59,volley-main,Hina,0000,0000,0000,,Right!
+Dialogue: 0,0:32:07.98,0:32:10.86,board1,Sign,0000,0000,0000,,Tempo
+Dialogue: 0,0:32:07.98,0:32:10.86,shirt,Sign,0000,0000,0000,,Veteran
+Dialogue: 0,0:32:16.12,0:32:17.45,pig,Sign,0000,0000,0000,,Shimada Mart
+Dialogue: 0,0:32:22.62,0:32:23.96,sign_46577_627_Karasuno_General,Sign,0000,0000,0000,,Karasuno General Sports Park\N Indoor Gymnasium
+Dialogue: 0,0:33:05.67,0:33:07.13,wood,Sign,0000,0000,0000,,Ukai
+Dialogue: 0,0:33:08.02,0:33:10.09,volley-main,Gramps,0000,0000,0000,,You have a match tomorrow, don't you?
+Dialogue: 0,0:33:11.01,0:33:12.55,volley-main,Gramps,0000,0000,0000,,That's probably enough, then!
+Dialogue: 0,0:33:12.81,0:33:14.81,volley-main,Hina,0000,0000,0000,,One more! Just one more!
+Dialogue: 0,0:33:14.81,0:33:16.51,volley-main,Kage,0000,0000,0000,,We'll finish after this one!
+Dialogue: 0,0:33:16.51,0:33:17.92,volley-main-top,Both,0000,0000,0000,,Please!
+Dialogue: 0,0:33:17.06,0:33:20.44,volley-main,Ono,0000,0000,0000,,Hey, I've never seen that tall kid before.
+Dialogue: 0,0:33:19.30,0:33:20.44,volley-main-top,Gramps,0000,0000,0000,,Just one more.
+Dialogue: 0,0:33:20.44,0:33:21.56,volley-main-top,Both,0000,0000,0000,,Thanks!
+Dialogue: 0,0:33:20.44,0:33:23.00,volley-main,Girl,0000,0000,0000,,He said he didn't get enough practice today
+Dialogue: 0,0:33:21.56,0:33:23.50,volley-main-top,Kage,0000,0000,0000,,All right, Hinata! We're going to nail this!
+Dialogue: 0,0:33:23.00,0:33:26.44,volley-main,Girl,0000,0000,0000,,and begged to use our \Ncourts until we started.
+Dialogue: 0,0:33:23.50,0:33:24.40,volley-main-top,Hina,0000,0000,0000,,Yeah!
+Dialogue: 0,0:33:24.40,0:33:26.00,volley-main-top,Hina,0000,0000,0000,,Let's go!
+Dialogue: 0,0:33:26.00,0:33:27.16,volley-main-top,Some,0000,0000,0000,,I know!
+Dialogue: 0,0:33:26.44,0:33:28.33,volley-main,Girl,0000,0000,0000,,Apparently he's the setter \Nfrom Sho-chan's school.
+Dialogue: 0,0:33:28.33,0:33:29.40,volley-main,Ono,0000,0000,0000,,Huh...
+Dialogue: 0,0:33:29.40,0:33:30.74,volley-main,Yuu,0000,0000,0000,,Here we go!
+Dialogue: 0,0:33:31.76,0:33:34.44,volley-main,Girl,0000,0000,0000,,I've been watching for a while,
+Dialogue: 0,0:33:34.44,0:33:36.12,volley-main,Girl,0000,0000,0000,,but they keep messing up.
+Dialogue: 0,0:33:53.96,0:33:59.76,cal3,sign,0000,0000,0000,,{\fad(2491,1)}Qualifier Matches
+Dialogue: 0,0:34:04.15,0:34:06.02,volley-main,hina,0000,0000,0000,,We're here!
+Dialogue: 0,0:34:06.02,0:34:08.42,volley-main,hina,0000,0000,0000,,Back at the Sendai Municipal Gymnasium again!
+Dialogue: 0,0:34:11.53,0:34:13.65,volley-main,hina,0000,0000,0000,,We're gonna get our revenge!
+Dialogue: 0,0:34:26.63,0:34:30.86,volley-main,yachi,0000,0000,0000,,I-Is everyone on edge for some reason?
+Dialogue: 0,0:34:31.59,0:34:35.59,volley-main,shimi,0000,0000,0000,,Last time, they gave their \Nall against Aoba Johsai,
+Dialogue: 0,0:34:36.15,0:34:38.39,volley-main,,0000,0000,0000,,and still lost.
+Dialogue: 0,0:34:42.74,0:34:45.53,volley-main,hina,0000,0000,0000,,Kageyama-kun, are you having \Nyour freak-out time, too?
+Dialogue: 0,0:34:47.97,0:34:48.90,volley-main,kage,0000,0000,0000,,Yeah.
+Dialogue: 0,0:34:49.86,0:34:51.88,volley-main,kage,0000,0000,0000,,Oikawa-san's strong.
+Dialogue: 0,0:34:52.74,0:34:55.55,volley-main,hina,0000,0000,0000,,You really can't handle the Great King, huh?
+Dialogue: 0,0:34:55.55,0:34:57.07,volley-main,hina,0000,0000,0000,,Well, I'm in the same boat.
+Dialogue: 0,0:34:57.07,0:34:59.47,volley-main,hina,0000,0000,0000,,You were looking forward to fighting him.
+Dialogue: 0,0:34:59.47,0:35:01.99,volley-main,kage,0000,0000,0000,,You can't help what freaks you out.
+Dialogue: 0,0:35:04.45,0:35:06.72,volley-main,kage,0000,0000,0000,,You're stronger when all \Nsix of you are strong.
+Dialogue: 0,0:35:06.72,0:35:07.70,volley-main,hina,0000,0000,0000,,Huh?
+Dialogue: 0,0:35:08.40,0:35:12.47,volley-main,kage,0000,0000,0000,,I heard Iwaizumi-san say \Nthat to Oikawa-san before.
+Dialogue: 0,0:35:13.72,0:35:17.40,volley-flashback,iwa,0000,0000,0000,,Of course we're stronger \Nwith six, you dumbass.
+Dialogue: 0,0:35:17.40,0:35:21.80,volley-main,kage,0000,0000,0000,,At the time, I was wondering why \Nhe said something so obvious.
+Dialogue: 0,0:35:22.88,0:35:27.35,volley-main,kage,0000,0000,0000,,Of course you're stronger \Nif all six players are strong.
+Dialogue: 0,0:35:29.11,0:35:31.26,volley-main,kage,0000,0000,0000,,But now I really understand.
+Dialogue: 0,0:35:31.26,0:35:35.66,volley-main,kage,0000,0000,0000,,Iwaizumi-san was talking about\N adding everyone's strengths together.
+Dialogue: 0,0:35:35.66,0:35:38.31,volley-main,kage,0000,0000,0000,,He was talking about multiplying them.
+Dialogue: 0,0:35:39.81,0:35:41.86,volley-main,kage,0000,0000,0000,,No matter what team he's on,
+Dialogue: 0,0:35:41.86,0:35:45.00,volley-main,,0000,0000,0000,,Oikawa-san is able to bring out the \Nspiker's strength better than I can.
+Dialogue: 0,0:35:50.47,0:35:52.55,volley-main,hina,0000,0000,0000,,Really?
+Dialogue: 0,0:35:52.98,0:35:54.59,volley-main,hina,0000,0000,0000,,That might be the case...
+Dialogue: 0,0:35:56.90,0:35:59.67,volley-main,hina,0000,0000,0000,,But it'd be any team other than Karasuno.
+Dialogue: 0,0:36:03.70,0:36:06.12,volley-main,sawa,0000,0000,0000,,All right, is everyone here?
+Dialogue: 0,0:36:07.72,0:36:09.37,volley-main,,0000,0000,0000,,It's almost time.
+Dialogue: 0,0:36:18.60,0:36:20.49,volley-main,sawa,0000,0000,0000,,All right, let's go!
+Dialogue: 0,0:36:52.98,0:36:54.69,volley-main,sawa,0000,0000,0000,,Be sure you make yourself heard!
+Dialogue: 0,0:36:54.69,0:36:55.71,volley-main,hina,0000,0000,0000,,Right!
+Dialogue: 0,0:36:55.71,0:36:57.15,volley-main,nishi,0000,0000,0000,,Yeah!
+Dialogue: 0,0:36:56.17,0:36:57.15,volley-overlap,tana,0000,0000,0000,,Right...
+Dialogue: 0,0:36:57.91,0:37:01.99,volley-main,oika,0000,0000,0000,,Hm... Karasuno definitely seems different.
+Dialogue: 0,0:37:01.99,0:37:03.11,volley-main,suga,0000,0000,0000,,Sorry!
+Dialogue: 0,0:37:03.53,0:37:04.26,volley-main,oika,0000,0000,0000,,Oh?
+Dialogue: 0,0:37:11.01,0:37:12.73,volley-main,oika,0000,0000,0000,,Well, well...
+Dialogue: 0,0:37:12.73,0:37:16.70,volley-main,oika,0000,0000,0000,,If it isn't Tobio-chan, who was \Nmiserably defeated last time.
+Dialogue: 0,0:37:16.70,0:37:19.00,volley-main,kage,0000,0000,0000,,We've come to win this time.
+Dialogue: 0,0:37:19.00,0:37:22.38,volley-main,oika,0000,0000,0000,,I depressed the hell out of you last time.
+Dialogue: 0,0:37:22.95,0:37:25.93,volley-main,,0000,0000,0000,,I'm gonna have you get out \Nof the way again, Tobio.
+Dialogue: 0,0:37:27.83,0:37:29.61,volley-main,oika,0000,0000,0000,,Take that!
+Dialogue: 0,0:37:30.24,0:37:32.60,volley-main,hana,0000,0000,0000,,Is he really a third-year?
+Dialogue: 0,0:37:33.33,0:37:36.20,volley-main,suga,0000,0000,0000,,It's way too early to \Nlet Oikawa get to him...
+Dialogue: 0,0:37:41.81,0:37:43.07,volley-main,guy,0000,0000,0000,,Hey.
+Dialogue: 0,0:37:43.07,0:37:44.07,volley-main,kinda,0000,0000,0000,,Yes?
+Dialogue: 0,0:37:44.43,0:37:46.38,volley-main,guy,0000,0000,0000,,Karasuno's got another girl.
+Dialogue: 0,0:37:46.38,0:37:47.20,volley-main,,0000,0000,0000,,Yachi-san, I'm sorry!
+Dialogue: 0,0:37:47.20,0:37:48.57,volley-main,yama,0000,0000,0000,,She's a cute one.
+Dialogue: 0,0:37:48.57,0:37:49.57,volley-main,yachi,0000,0000,0000,,Here.
+Dialogue: 0,0:37:50.26,0:37:53.90,volley-main,kind,0000,0000,0000,,Yeah... I wonder why \NI'm feeling so frustrated.
+Dialogue: 0,0:37:55.31,0:37:56.30,volley-main,guy,0000,0000,0000,,All right...
+Dialogue: 0,0:37:57.92,0:37:59.35,volley-main,guy,0000,0000,0000,,Pardon me.
+Dialogue: 0,0:38:00.88,0:38:02.63,volley-main,guy,0000,0000,0000,,Could you get that?
+Dialogue: 0,0:38:02.63,0:38:03.70,volley-main,hana,0000,0000,0000,,Crap! Look out!
+Dialogue: 0,0:38:04.38,0:38:06.34,fly,sign,0000,0000,0000,,Fly
+Dialogue: 0,0:38:11.75,0:38:13.18,volley-internal,both,0000,0000,0000,,So strong...
+Dialogue: 0,0:38:13.72,0:38:14.78,volley-main,tana,0000,0000,0000,,Here.
+Dialogue: 0,0:38:14.78,0:38:15.68,volley-main,guy,0000,0000,0000,,Thanks...
+Dialogue: 0,0:38:17.06,0:38:18.96,volley-main,guy,0000,0000,0000,,Damn, it didn't work.
+Dialogue: 0,0:38:18.96,0:38:21.16,volley-main,,0000,0000,0000,,Karasuno's guard is too strong.
+Dialogue: 0,0:38:21.16,0:38:24.34,volley-main,kinda,0000,0000,0000,,You're such a showoff, Yahaba-san.
+Dialogue: 0,0:38:24.34,0:38:27.03,volley-main,yaha,0000,0000,0000,,Come on! We're about to start warm-ups!
+Dialogue: 0,0:38:28.05,0:38:28.82,volley-main,yaha,0000,0000,0000,,Ow.
+Dialogue: 0,0:38:36.29,0:38:37.77,volley-main,kind,0000,0000,0000,,A-Are you okay?
+Dialogue: 0,0:38:40.34,0:38:41.47,volley-main,hina,0000,0000,0000,,Kageyama?
+Dialogue: 0,0:38:41.47,0:38:42.17,volley-main,kage,0000,0000,0000,,Huh?
+Dialogue: 0,0:38:43.08,0:38:45.49,volley-main,hina,0000,0000,0000,,Was that guy on Seijoh's team before?
+Dialogue: 0,0:38:45.49,0:38:46.47,volley-main,kage,0000,0000,0000,,Who knows?
+Dialogue: 0,0:38:49.46,0:38:50.39,volley-main,ref,0000,0000,0000,,Captains.
+Dialogue: 0,0:38:52.14,0:38:54.23,volley-main-top,both,0000,0000,0000,,Let's play.
+Dialogue: 0,0:38:57.36,0:39:00.94,volley-main,oika,0000,0000,0000,,You seem like you've aged \Na bit, Sawamura-kun.
+Dialogue: 0,0:39:01.54,0:39:03.02,volley-main,sawa,0000,0000,0000,,These past four months...
+Dialogue: 0,0:39:04.80,0:39:06.83,volley-flashback,kuro,0000,0000,0000,,Another penalty?
+Dialogue: 0,0:39:06.83,0:39:08.52,volley-flashback,,0000,0000,0000,,You guys must love those.
+Dialogue: 0,0:39:08.52,0:39:12.23,volley-flashback,boku,0000,0000,0000,,Hey, hey, hey! You on break?
+Dialogue: 0,0:39:12.23,0:39:14.93,volley-flashback,boku,0000,0000,0000,,Then let's practice!
+Dialogue: 0,0:39:14.52,0:39:16.87,volley-flashback,boku,0000,0000,0000,,{\a6}Hey, hey, hey...
+Dialogue: 0,0:39:14.93,0:39:18.09,volley-main,sawa,0000,0000,0000,,I've been whipped into shape by \Nsome other ruffians, so...
+Dialogue: 0,0:39:18.09,0:39:19.75,volley-main,oika,0000,0000,0000,,Dunno what you're talking \Nabout, but good work.
+Dialogue: 0,0:39:20.13,0:39:23.96,volley-main,ref,0000,0000,0000,,Tails is Aoba Johsai, heads is Karasuno.
+Dialogue: 0,0:39:29.00,0:39:30.97,volley-main,sawa,0000,0000,0000,,We'll receive first.
+Dialogue: 0,0:39:31.44,0:39:33.43,volley-main,oika,0000,0000,0000,,Then we'll serve first.
+Dialogue: 0,0:39:33.43,0:39:36.56,scoreboard,sign,0000,0000,0000,,Karasuno                Aoba Johsai
+Dialogue: 0,0:39:35.27,0:39:36.56,volley-main-top,sawa,0000,0000,0000,,Line up!
+Dialogue: 0,0:39:54.10,0:39:56.36,volley-main,all,0000,0000,0000,,Let's play!
+Dialogue: 0,0:40:00.92,0:40:04.90,volley-main,guy,0000,0000,0000,,This will be the third time our current \Nteam has fought Karasuno.
+Dialogue: 0,0:40:01.64,0:40:21.82,volley-main-top,crowd,0000,0000,0000,,Go, go, go, go, Seijoh!
+Dialogue: 0,0:40:05.38,0:40:10.04,volley-main,guy,0000,0000,0000,,But if we keep our cool and play, \NI'm sure we'll see victory.
+Dialogue: 0,0:40:10.04,0:40:12.14,volley-main,guy,0000,0000,0000,,Do your best, and fight.
+Dialogue: 0,0:40:12.14,0:40:13.34,volley-main,all,0000,0000,0000,,Right!
+Dialogue: 0,0:40:13.34,0:40:16.72,volley-main,oika,0000,0000,0000,,I hate to say it, but Karasuno's \Na formidable enemy.
+Dialogue: 0,0:40:17.02,0:40:19.16,volley-main,oika,0000,0000,0000,,If we let our guard down, \Nwe'll get swallowed up.
+Dialogue: 0,0:40:19.16,0:40:21.29,volley-main,oika,0000,0000,0000,,So we need to go all-out from the start.
+Dialogue: 0,0:40:21.29,0:40:22.56,volley-main,all,0000,0000,0000,,Yeah!
+Dialogue: 0,0:40:23.08,0:40:26.57,volley-main,oika,0000,0000,0000,,All right, so...
+Dialogue: 0,0:40:28.23,0:40:29.34,volley-main,three,0000,0000,0000,,I believe...
+Dialogue: 0,0:40:28.23,0:40:30.65,volley-main,three,0000,0000,0000,,We believe in you, Captain!
+Dialogue: 0,0:40:37.54,0:40:38.41,volley-main,oika,0000,0000,0000,,Aw, shucks.
+Dialogue: 0,0:40:38.41,0:40:40.81,volley-main,iwa,0000,0000,0000,,We believe in your serves.
+Dialogue: 0,0:40:40.81,0:40:42.66,volley-main,,0000,0000,0000,,If you miss, you owe us ramen.
+Dialogue: 0,0:40:43.07,0:40:45.17,volley-main,hana,0000,0000,0000,,I want extra char siu pork in mine.
+Dialogue: 0,0:40:45.48,0:40:47.54,volley-main,matsu,0000,0000,0000,,I'd like a side of gyoza with mine.
+Dialogue: 0,0:40:47.54,0:40:49.63,volley-main,matsu,0000,0000,0000,,No serves that just happen to get over.
+Dialogue: 0,0:40:50.37,0:40:52.72,volley-main,hana,0000,0000,0000,,Come on, first-years, second-years, \Nyou guys can request, too.
+Dialogue: 0,0:40:52.72,0:40:53.99,volley-main,all,0000,0000,0000,,Seriously?!
+Dialogue: 0,0:40:55.34,0:40:58.31,volley-main-top,crowd,0000,0000,0000,,Go, go, go, go, go, Seijoh!
+Dialogue: 0,0:40:58.31,0:41:00.91,volley-main-top,crowd,0000,0000,0000,,Go, go, go, go, go, Seijoh!
+Dialogue: 0,0:40:58.31,0:41:03.73,sei-bnnner,sign,0000,0000,0000,,Rule the Court
+Dialogue: 0,0:41:00.91,0:41:03.40,volley-main-top,crowd,0000,0000,0000,,Push it, push it, push it, \Npush it, push it, Seijoh!
+Dialogue: 0,0:41:03.40,0:41:21.41,volley-main-top,crowd,0000,0000,0000,,Push it, push it, push it, \Npush it, push it, Seijoh!
+Dialogue: 0,0:41:08.82,0:41:10.61,volley-main,kinda,0000,0000,0000,,Oikawa-san, nice serve!
+Dialogue: 0,0:41:14.11,0:41:15.31,volley-main,hana,0000,0000,0000,,Shoyu!
+Dialogue: 0,0:41:15.31,0:41:16.24,volley-main,iwa,0000,0000,0000,,Tonkotsu!
+Dialogue: 0,0:41:16.24,0:41:17.75,volley-main,matsu,0000,0000,0000,,Tantanmen!
+Dialogue: 0,0:41:18.40,0:41:21.41,volley-main,oika,0000,0000,0000,,Do you want me to get it over, or miss?!
+Dialogue: 0,0:41:23.81,0:41:25.87,volley-main,hana,0000,0000,0000,,Sadly, there's no doubt...
+Dialogue: 0,0:41:31.96,0:41:33.91,volley-main,hana,0000,0000,0000,,that you're going to get it over.
+Dialogue: 0,0:41:38.42,0:41:40.04,volley-main,taki,0000,0000,0000,,They were able to get the first serve up!
+Dialogue: 0,0:41:41.89,0:41:43.19,volley-main,sae,0000,0000,0000,,All right!
+Dialogue: 0,0:41:43.92,0:41:45.87,volley-main,yachi,0000,0000,0000,,I think just touching \Nthat would rip my arms off!
+Dialogue: 0,0:41:45.87,0:41:48.14,volley-main,shima,0000,0000,0000,,Wait! It's going over the net.
+Dialogue: 0,0:41:48.14,0:41:49.06,volley-internal,tai,0000,0000,0000,,They're gonna hit it!
+Dialogue: 0,0:41:52.73,0:41:54.02,volley-main-top,sawa,0000,0000,0000,,Nice, Kageyama!
+Dialogue: 0,0:41:53.28,0:41:55.34,volley-internal,kinda,0000,0000,0000,,Kageyama's the first \None to touch the ball?
+Dialogue: 0,0:41:55.34,0:41:56.28,volley-internal,kinda,0000,0000,0000,,Then they're screwed.
+Dialogue: 0,0:42:11.75,0:42:14.21,volley-main,people,0000,0000,0000,,All right!
+Dialogue: 0,0:42:12.82,0:42:14.21,volley-overlap,tsuki,0000,0000,0000,,Nice kill.
+Dialogue: 0,0:42:15.64,0:42:18.18,volley-main,suga,0000,0000,0000,,The ones who just did that\N are the most surprised about it?!
+Dialogue: 0,0:42:18.18,0:42:21.89,scoreboard,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:42:18.49,0:42:20.22,volley-main-top,sawa,0000,0000,0000,,Nice, Asahi! Nishinoya!
+Dialogue: 0,0:42:20.22,0:42:21.00,volley-main-top,azu,0000,0000,0000,,Yeah!
+Dialogue: 0,0:42:21.00,0:42:21.89,volley-main-top,nishi,0000,0000,0000,,Thanks!
+Dialogue: 0,0:42:22.26,0:42:23.85,volley-main,kei,0000,0000,0000,,All right, let's go,
+Dialogue: 0,0:42:24.58,0:42:26.36,volley-main,,0000,0000,0000,,all-new Karasuno!
+Dialogue: 0,0:42:26.81,0:42:28.73,volley-main,enn,0000,0000,0000,,Kageyama, nice serve!
+Dialogue: 0,0:42:28.73,0:42:29.88,volley-main,yama,0000,0000,0000,,One more!
+Dialogue: 0,0:42:37.11,0:42:38.36,volley-main,oika,0000,0000,0000,,Makki!
+Dialogue: 0,0:42:42.28,0:42:43.64,volley-main,sawa,0000,0000,0000,,Don't mind! Don't mind!
+Dialogue: 0,0:42:44.60,0:42:46.25,volley-main,tana,0000,0000,0000,,So close! We'll get it next time!
+Dialogue: 0,0:42:46.25,0:42:48.16,scoreboard,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:42:48.51,0:42:50.58,volley-main,kinda,0000,0000,0000,,Iwaizumi-san, nice serve!
+Dialogue: 0,0:42:51.67,0:42:54.35,volley-internal,sawa,0000,0000,0000,,I'm sure his serves are intense, too.
+Dialogue: 0,0:42:54.35,0:42:55.63,volley-main,azu,0000,0000,0000,,Bring it!
+Dialogue: 0,0:43:01.14,0:43:02.56,volley-internal,azu,0000,0000,0000,,Damn it, it's long!
+Dialogue: 0,0:43:02.56,0:43:03.85,volley-main,azu,0000,0000,0000,,Sorry, Kageyama!
+Dialogue: 0,0:43:04.81,0:43:06.22,volley-main,iwa,0000,0000,0000,,Hit it, Kunimi!
+Dialogue: 0,0:43:11.41,0:43:12.73,volley-main,sawa,0000,0000,0000,,Tanaka, nice kill!
+Dialogue: 0,0:43:13.23,0:43:14.88,volley-main,azu,0000,0000,0000,,Thanks!
+Dialogue: 0,0:43:14.88,0:43:16.69,volley-main,kei,0000,0000,0000,,I'm surprised he got it in!
+Dialogue: 0,0:43:16.97,0:43:21.10,volley-main,sae,0000,0000,0000,,Well done, Ryu! Love ya!
+Dialogue: 0,0:43:21.10,0:43:23.66,volley-main,tana,0000,0000,0000,,Hey, Ne-chan, stop it!
+Dialogue: 0,0:43:25.16,0:43:27.37,volley-main,hina,0000,0000,0000,,I wanna touch the ball, too.
+Dialogue: 0,0:43:28.90,0:43:30.33,volley-main,karasu,0000,0000,0000,,All right!
+Dialogue: 0,0:43:30.33,0:43:33.34,volley-main,crowd,0000,0000,0000,,Seijoh and Karasuno's match is awesome.
+Dialogue: 0,0:43:33.34,0:43:34.94,volley-main,crowd,0000,0000,0000,,Oh, really?
+Dialogue: 0,0:43:35.30,0:43:36.83,volley-main,yachi,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:43:36.83,0:43:38.26,volley-main,sae,0000,0000,0000,,Get another one!
+Dialogue: 0,0:43:40.76,0:43:42.22,volley-main,oika,0000,0000,0000,,Nice, Mattsun.
+Dialogue: 0,0:43:42.22,0:43:43.62,volley-main,iwa,0000,0000,0000,,Left!
+Dialogue: 0,0:43:47.73,0:43:49.35,volley-main,kara,0000,0000,0000,,All right!
+Dialogue: 0,0:43:50.97,0:43:51.68,volley-main,hana,0000,0000,0000,,Sorry!
+Dialogue: 0,0:43:51.68,0:43:53.61,volley-main,oika,0000,0000,0000,,Sorry. It was a little low.
+Dialogue: 0,0:43:53.61,0:43:55.77,scoreboard,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:43:55.77,0:43:57.06,volley-main,sawa,0000,0000,0000,,Tsukishima, nice serve!
+Dialogue: 0,0:43:56.34,0:43:57.86,volley-overlap,nishi,0000,0000,0000,,Go!
+Dialogue: 0,0:43:58.14,0:44:01.75,volley-main,taki,0000,0000,0000,,Wow... They're starting off neck-and-neck.
+Dialogue: 0,0:44:02.16,0:44:04.57,volley-main,shima,0000,0000,0000,,Yeah, but...
+Dialogue: 0,0:44:04.57,0:44:08.20,volley-main,shima,0000,0000,0000,,I'd love to see Hinata get a \Nquick over right about now.
+Dialogue: 0,0:44:08.20,0:44:09.44,volley-main,taki,0000,0000,0000,,Yeah...
+Dialogue: 0,0:44:09.44,0:44:10.20,volley-main,sae,0000,0000,0000,,Why?
+Dialogue: 0,0:44:10.74,0:44:12.72,volley-main,taki,0000,0000,0000,,At the end of their \Nlast match with Seijoh,
+Dialogue: 0,0:44:13.17,0:44:15.76,volley-main,taki,0000,0000,0000,,Hinata's quick had perfect timing,
+Dialogue: 0,0:44:15.76,0:44:17.62,volley-main,,0000,0000,0000,,but it still got completely shut down.
+Dialogue: 0,0:44:19.80,0:44:22.72,volley-main,taki,0000,0000,0000,,It's something that even we'd never forget.
+Dialogue: 0,0:44:23.08,0:44:24.54,volley-main-top,azu,0000,0000,0000,,Nice serve! One more!
+Dialogue: 0,0:44:23.08,0:44:26.90,volley-main,tai,0000,0000,0000,,I'm sure it's something that Hinata and \NKageyama are never going to get over.
+Dialogue: 0,0:44:32.14,0:44:33.03,volley-main,oika,0000,0000,0000,,Iwa-chan!
+Dialogue: 0,0:44:39.69,0:44:41.19,volley-internal,azu,0000,0000,0000,,One more!
+Dialogue: 0,0:44:41.19,0:44:42.20,volley-internal,sawa,0000,0000,0000,,Go!
+Dialogue: 0,0:44:42.20,0:44:43.30,volley-internal,tana,0000,0000,0000,,Go!
+Dialogue: 0,0:44:44.55,0:44:46.66,volley-internal,all,0000,0000,0000,,That spike, filled with despair...
+Dialogue: 0,0:44:57.27,0:44:58.97,volley-internal,all,0000,0000,0000,,Break through it!
+Dialogue: 0,0:45:11.56,0:45:12.66,volley-main,suga,0000,0000,0000,,Now...
+Dialogue: 0,0:45:15.76,0:45:17.26,volley-main,suga,0000,0000,0000,,We're at the starting line.
+Dialogue: 0,0:45:24.90,0:45:26.56,volley-main,tana,0000,0000,0000,,Daichi-san, nice receive!
+Dialogue: 0,0:45:28.95,0:45:32.63,volley-internal,kage,0000,0000,0000,,Are they just going to counter Hinata's \Nslide hit with a receive again?
+Dialogue: 0,0:45:40.96,0:45:42.78,volley-main,kara,0000,0000,0000,,All right!
+Dialogue: 0,0:45:42.42,0:45:44.28,volley-main-top,suga,0000,0000,0000,,Nice, Hinata!
+Dialogue: 0,0:45:42.78,0:45:46.26,volley-internal,wata,0000,0000,0000,,It looks like their #10's off-course\N spike wasn't just dumb luck.
+Dialogue: 0,0:45:46.26,0:45:48.17,volley-main,bg,0000,0000,0000,,Don't mind! Don't mind!
+Dialogue: 0,0:45:50.93,0:45:54.77,scoreboard2,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:45:52.13,0:45:53.42,volley-main-top,seijoh,0000,0000,0000,,Yeah!
+Dialogue: 0,0:45:54.77,0:45:56.12,volley-main,wata,0000,0000,0000,,We're counting on you.
+Dialogue: 0,0:45:56.12,0:45:57.67,volley-main,matsu,0000,0000,0000,,Hey.
+Dialogue: 0,0:45:58.48,0:46:00.36,volley-main,tana,0000,0000,0000,,Bring it!
+Dialogue: 0,0:46:00.82,0:46:03.61,volley-internal,tana,0000,0000,0000,,The ones who don't do jump serves aim for...
+Dialogue: 0,0:46:06.70,0:46:08.01,volley-main,tana,0000,0000,0000,,Got it!
+Dialogue: 0,0:46:08.01,0:46:10.66,volley-internal,tana,0000,0000,0000,,Here it is! The place where the \Nback line setter comes out!
+Dialogue: 0,0:46:11.04,0:46:12.37,volley-main,kage,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:46:17.19,0:46:20.04,volley-internal,matsu,0000,0000,0000,,It'll be hard to stop it by myself, but...
+Dialogue: 0,0:46:23.06,0:46:25.34,volley-internal,matsu,0000,0000,0000,,Don't hit it over here.
+Dialogue: 0,0:46:25.34,0:46:26.67,volley-internal,,0000,0000,0000,,You can't, right?
+Dialogue: 0,0:46:29.25,0:46:31.85,volley-internal,kind,0000,0000,0000,,Here it comes! A straight \Nshot right in the face!
+Dialogue: 0,0:46:32.35,0:46:36.14,volley-flashback,matsu,0000,0000,0000,,You ignore the cross and wait for a straight.
+Dialogue: 0,0:46:36.14,0:46:37.75,volley-main-top,oika,0000,0000,0000,,Kindaichi, nice receive!
+Dialogue: 0,0:46:36.48,0:46:38.20,volley-internal,kei,0000,0000,0000,,They narrowed the course!
+Dialogue: 0,0:46:38.69,0:46:39.88,volley-main,suga,0000,0000,0000,,Counter!
+Dialogue: 0,0:46:42.40,0:46:44.12,volley-main,seijo,0000,0000,0000,,All right!
+Dialogue: 0,0:46:44.12,0:46:46.15,volley-internal,hina,0000,0000,0000,,So much pressure!
+Dialogue: 0,0:46:46.15,0:46:48.03,volley-internal,,0000,0000,0000,,Those third-years are scary!
+Dialogue: 0,0:46:46.15,0:46:48.03,volley-main-top,matsu,0000,0000,0000,,Nice receive, Kindaichi!
+Dialogue: 0,0:46:48.03,0:46:49.12,volley-main,kinda,0000,0000,0000,,Thanks.
+Dialogue: 0,0:46:49.12,0:46:51.50,volley-main,mtsu,0000,0000,0000,,Looks like if we narrow the course, \Nwe can receive it.
+Dialogue: 0,0:46:51.50,0:46:53.16,volley-main,oika,0000,0000,0000,,You're scary, Mattsun.
+Dialogue: 0,0:46:53.48,0:46:55.87,volley-main-top,nishi,0000,0000,0000,,Don't mind, Shoyo. It was close.
+Dialogue: 0,0:46:53.80,0:46:58.12,volley-internal,kage,0000,0000,0000,,They've already thought up a way \Nto counter Hinata's slide hit.
+Dialogue: 0,0:46:55.87,0:46:56.78,volley-main-top,hina,0000,0000,0000,,Right.
+Dialogue: 0,0:46:58.64,0:47:00.59,volley-main,kei,0000,0000,0000,,Seijoh is playing as well as we expected...
+Dialogue: 0,0:47:00.59,0:47:01.61,volley-main,take,0000,0000,0000,,Indeed.
+Dialogue: 0,0:47:01.61,0:47:05.04,volley-main,kei,0000,0000,0000,,Each of their players is always \Nthinking up plays and executing them.
+Dialogue: 0,0:47:05.04,0:47:07.84,volley-main,kei,0000,0000,0000,,That's probably the foundation\Nof Seijoh's strength.
+Dialogue: 0,0:47:07.84,0:47:09.80,scoreboard,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:47:08.45,0:47:09.35,volley-main-top,kei,0000,0000,0000,,But...
+Dialogue: 0,0:47:11.37,0:47:12.72,volley-main,iwa,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:47:13.46,0:47:17.39,volley-internal,hina,0000,0000,0000,,Sugawara-san was saying \Nthat with Seijoh's quicks,
+Dialogue: 0,0:47:17.39,0:47:20.40,volley-internal,,0000,0000,0000,,I should wait a little while...
+Dialogue: 0,0:47:21.03,0:47:22.01,volley-internal,hina,0000,0000,0000,,...then jump!
+Dialogue: 0,0:47:25.59,0:47:26.78,volley-main,kara,0000,0000,0000,,All right!
+Dialogue: 0,0:47:27.49,0:47:29.68,volley-internal,hina,0000,0000,0000,,Got you back!
+Dialogue: 0,0:47:29.68,0:47:31.99,volley-internal,kinda,0000,0000,0000,,Don't act so high and mighty \Njust because you got one.
+Dialogue: 0,0:47:32.30,0:47:33.20,volley-main,kei,0000,0000,0000,,Yes!
+Dialogue: 0,0:47:34.24,0:47:36.70,volley-main,,0000,0000,0000,,He's learned from his previous experience.
+Dialogue: 0,0:47:37.14,0:47:40.02,volley-main,person,0000,0000,0000,,Karasuno's able to handle us \Na lot better this go-round.
+Dialogue: 0,0:47:40.02,0:47:42.42,volley-main,,0000,0000,0000,,We can't seem to pull ahead.
+Dialogue: 0,0:47:44.45,0:47:45.38,volley-main,hana,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:47:47.34,0:47:49.05,fly,,0000,0000,0000,,{\a6}Fly
+Dialogue: 0,0:47:49.05,0:47:52.51,scoreboard,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:47:49.54,0:47:54.92,volley-main-top,crowd,0000,0000,0000,,Great, great, Yutaro! Push it, \Npush it, Yutaro! One more time!
+Dialogue: 0,0:47:52.51,0:47:55.47,sei-bnnner,sign,0000,0000,0000,,Rule the Court
+Dialogue: 0,0:47:55.47,0:47:58.51,volley-main,shima,0000,0000,0000,,And the rotation's gone fully around.
+Dialogue: 0,0:47:58.51,0:48:01.52,volley-main,yachi,0000,0000,0000,,Hey, it's the tears-your-arm-off server...
+Dialogue: 0,0:48:01.52,0:48:03.37,volley-main,iwa,0000,0000,0000,,Oikawa, nice serve!
+Dialogue: 0,0:48:11.94,0:48:13.82,volley-main,both,0000,0000,0000,,Bring it!
+Dialogue: 0,0:48:29.20,0:48:30.82,volley-main,oika,0000,0000,0000,,Sorry!
+Dialogue: 0,0:48:31.22,0:48:34.16,volley-main,,0000,0000,0000,,Damn it!
+Dialogue: 0,0:48:31.64,0:48:34.16,volley-overlap,hana,0000,0000,0000,,So close! Nice offensive serve!
+Dialogue: 0,0:48:34.16,0:48:35.35,volley-main,iwa,0000,0000,0000,,Next, next!
+Dialogue: 0,0:48:36.12,0:48:38.60,volley-main,sawa,0000,0000,0000,,Lucky, lucky! Let's get another one!
+Dialogue: 0,0:48:39.03,0:48:41.27,volley-internal,sawa,0000,0000,0000,,Huh?! What the hell was that?!
+Dialogue: 0,0:48:41.64,0:48:43.60,volley-internal,,0000,0000,0000,,He can hit the ball even harder?!
+Dialogue: 0,0:48:43.60,0:48:45.31,volley-internal,sawa,0000,0000,0000,,That was basically a spike!
+Dialogue: 0,0:48:46.00,0:48:49.05,volley-internal,sawa,0000,0000,0000,,Did he hit it that hard \Nknowing it was risky?
+Dialogue: 0,0:48:49.69,0:48:51.31,volley-main,sae,0000,0000,0000,,What a sound...
+Dialogue: 0,0:48:51.31,0:48:54.00,volley-main,yachi,0000,0000,0000,,I can't... Someone's \Narms are gonna fly off.
+Dialogue: 0,0:48:54.00,0:48:56.45,volley-main,shima,0000,0000,0000,,Honestly, I don't think I'd \Nbe able to get it, either.
+Dialogue: 0,0:48:56.45,0:48:58.41,scoreboard,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:48:57.41,0:48:58.41,volley-main-top,ssuga,0000,0000,0000,,All right!
+Dialogue: 0,0:48:58.72,0:49:00.46,volley-main,,0000,0000,0000,,We're at set point!
+Dialogue: 0,0:49:00.46,0:49:03.37,volley-main,,0000,0000,0000,,Just one more point! Go for it!
+Dialogue: 0,0:49:03.70,0:49:06.43,volley-main,person,0000,0000,0000,,We're gonna take this set! Keep it up!
+Dialogue: 0,0:49:06.43,0:49:07.54,volley-main,seijoh,0000,0000,0000,,Right!
+Dialogue: 0,0:49:09.86,0:49:11.71,volley-main,person,0000,0000,0000,,This is no time to panic.
+Dialogue: 0,0:49:11.71,0:49:13.69,volley-main,,0000,0000,0000,,They need to go out there and fight.
+Dialogue: 0,0:49:21.35,0:49:23.24,volley-main-top,matsu,0000,0000,0000,,Iwaizumi, nice kill!
+Dialogue: 0,0:49:21.35,0:49:24.31,scoreboard2,sign,0000,0000,0000,,Karasuno                  Aoba Johsai
+Dialogue: 0,0:49:22.66,0:49:26.49,volley-main-top,seijoh,0000,0000,0000,,Push it, push it, Hajime! One more time!
+Dialogue: 0,0:49:24.87,0:49:26.31,volley-main,sawa,0000,0000,0000,,Stay calm! Just one more!
+Dialogue: 0,0:49:26.31,0:49:28.49,volley-main,,0000,0000,0000,,We're gonna get this one!
+Dialogue: 0,0:49:28.49,0:49:29.89,volley-main,,0000,0000,0000,,Right!
+Dialogue: 0,0:49:29.89,0:49:33.28,volley-internal,,0000,0000,0000,,Just one more point, and we can\N take the first set from Seijoh.
+Dialogue: 0,0:49:34.55,0:49:37.18,volley-main,taki,0000,0000,0000,,Points like this are the worst...
+Dialogue: 0,0:49:37.18,0:49:40.62,volley-main,shima,0000,0000,0000,,Yeah... But Seijoh's got it even rougher.
+Dialogue: 0,0:49:43.67,0:49:45.92,volley-main,shima,0000,0000,0000,,Seijoh's changing members now?
+Dialogue: 0,0:49:47.91,0:49:49.84,volley-main,oika,0000,0000,0000,,Right now?
+Dialogue: 0,0:49:54.47,0:49:56.04,volley-main,hina,0000,0000,0000,,It's that guy from earlier.
+Dialogue: 0,0:49:56.04,0:49:56.76,volley-main,kage,0000,0000,0000,,Yeah...
+Dialogue: 0,0:49:56.76,0:49:58.96,volley-main,kei,0000,0000,0000,,I've never seen that player before.
+Dialogue: 0,0:49:58.96,0:50:00.22,volley-main,take,0000,0000,0000,,Yes.
+Dialogue: 0,0:50:03.68,0:50:05.74,volley-main,kinda,0000,0000,0000,,Iwaizumi-san, nice serve!
+Dialogue: 0,0:50:09.76,0:50:10.94,volley-main,sawa,0000,0000,0000,,Sorry, it's short!
+Dialogue: 0,0:50:11.33,0:50:12.32,volley-main,kage,0000,0000,0000,,Tanaka-san!
+Dialogue: 0,0:50:13.40,0:50:14.28,volley-main,kinda,0000,0000,0000,,One-touch!
+Dialogue: 0,0:50:14.28,0:50:15.50,volley-main,wata,0000,0000,0000,,Chance ball!
+Dialogue: 0,0:50:16.65,0:50:17.90,volley-main,oika,0000,0000,0000,,Got it!
+Dialogue: 0,0:50:19.22,0:50:20.41,volley-internal,oika,0000,0000,0000,,Kindaichi...
+Dialogue: 0,0:50:38.53,0:50:39.89,volley-internal,all,0000,0000,0000,,Out!
+Dialogue: 0,0:50:41.06,0:50:42.22,volley-main,suga,0000,0000,0000,,Lucky!
+Dialogue: 0,0:50:42.22,0:50:45.68,volley-main-top,,0000,0000,0000,,We won the first set against Seijoh!
+Dialogue: 0,0:50:42.22,0:50:45.68,scoreboard5,sign,0000,0000,0000,,Karasuno                            Aoba Johsai
+Dialogue: 0,0:50:46.31,0:50:47.60,volley-main,kyo,0000,0000,0000,,Sorry.
+Dialogue: 0,0:50:47.60,0:50:51.32,volley-internal,oik,0000,0000,0000,,That idiot! Not only was that \Nobviously Kindaichi's ball,
+Dialogue: 0,0:50:51.32,0:50:53.15,volley-internal,oika,0000,0000,0000,,but then he steals it only to hit it out?!
+Dialogue: 0,0:50:54.07,0:50:56.17,volley-main,iwa,0000,0000,0000,,That's dangerous!
+Dialogue: 0,0:50:56.94,0:50:58.17,volley-internal,hana,0000,0000,0000,,Iwaizumi!
+Dialogue: 0,0:50:58.17,0:51:01.82,volley-main,oika,0000,0000,0000,,Yeah, that's it! That's how to start!
+Dialogue: 0,0:51:01.82,0:51:03.37,volley-main,kinda,0000,0000,0000,,Oh, I'm fine...
+Dialogue: 0,0:51:03.96,0:51:07.76,volley-main,kyo,0000,0000,0000,,I was feeling stressed because\N I hadn't been put in the match.
+Dialogue: 0,0:51:07.76,0:51:09.83,volley-main,oika,0000,0000,0000,,That's not a valid reason!
+Dialogue: 0,0:51:09.83,0:51:11.44,volley-main,guy,0000,0000,0000,,Who the hell is that?
+Dialogue: 0,0:51:11.44,0:51:14.80,volley-main,guy,0000,0000,0000,,Why would Seijoh swap in a guy like that?
+Dialogue: 0,0:51:14.80,0:51:17.59,scoreboard3,sign,0000,0000,0000,,Aoba Johsai                                Karasuno
+Dialogue: 0,0:51:19.67,0:51:22.36,volley-main,hina,0000,0000,0000,,Ah, that guy from earlier is there.
+Dialogue: 0,0:51:22.36,0:51:24.26,volley-main,,0000,0000,0000,,He's starting this set.
+Dialogue: 0,0:51:24.26,0:51:26.96,volley-main,oika,0000,0000,0000,,You're more or less free \Nto play how you want,
+Dialogue: 0,0:51:26.96,0:51:29.38,volley-main,,0000,0000,0000,,but if you interfere with us, \Nyou'll be back on the bench.
+Dialogue: 0,0:51:30.61,0:51:33.60,volley-main,iwa,0000,0000,0000,,Just don't do any \Nunnecessarily dangerous plays.
+Dialogue: 0,0:51:33.60,0:51:34.28,volley-main,kyo,0000,0000,0000,,Right.
+Dialogue: 0,0:51:34.28,0:51:36.73,volley-main,oika,0000,0000,0000,,Why did you only reply to Iwa-chan?!
+Dialogue: 0,0:51:36.73,0:51:40.83,volley-main,ya,0000,0000,0000,,He challenged Iwaizumi-san \Na whole bunch of times,
+Dialogue: 0,0:51:40.83,0:51:45.56,volley-main,,0000,0000,0000,,and lost every single time, so he \Nat least listens to Iwaizumi-san.
+Dialogue: 0,0:51:45.56,0:51:46.84,volley-flashback,iwa,0000,0000,0000,,Not happening!
+Dialogue: 0,0:51:45.56,0:51:47.70,volley-main,kumi,0000,0000,0000,,What are we, a wolf pack?
+Dialogue: 0,0:51:50.85,0:51:53.63,volley-main,nishi,0000,0000,0000,,Asahi-san, get one! Nice serve!
+Dialogue: 0,0:51:57.92,0:51:58.79,volley-main,wata,0000,0000,0000,,Out!
+Dialogue: 0,0:51:59.88,0:52:02.06,volley-main,azu,0000,0000,0000,,Damn it! Sorry!
+Dialogue: 0,0:52:02.06,0:52:03.50,volley-main,suga,0000,0000,0000,,So close! You'll get the next one!
+Dialogue: 0,0:52:03.50,0:52:04.35,volley-main,enn,0000,0000,0000,,Don't mind!
+Dialogue: 0,0:52:04.35,0:52:05.04,volley-main,sawa,0000,0000,0000,,Your face is scary!
+Dialogue: 0,0:52:05.04,0:52:06.35,volley-main,azu,0000,0000,0000,,What'd you say?!
+Dialogue: 0,0:52:06.35,0:52:08.17,volley-main-top,matsu,0000,0000,0000,,Oikawa, nice serve!
+Dialogue: 0,0:52:06.35,0:52:09.06,scoreboard3,sign,0000,0000,0000,,Aoba Johsai                                Karasuno
+Dialogue: 0,0:52:10.44,0:52:11.72,volley-main,nishi,0000,0000,0000,,Out, out!
+Dialogue: 0,0:52:13.78,0:52:14.88,volley-main,oika,0000,0000,0000,,Sorry!
+Dialogue: 0,0:52:14.88,0:52:16.69,volley-main,iwa,0000,0000,0000,,Don't mind. We'll get the next one.
+Dialogue: 0,0:52:17.10,0:52:18.70,volley-main,tana,0000,0000,0000,,Tsukishima, nice serve!
+Dialogue: 0,0:52:21.43,0:52:22.61,volley-main,iya,0000,0000,0000,,Damn you!
+Dialogue: 0,0:52:22.61,0:52:24.22,volley-main-top,oika,0000,0000,0000,,Nice cover, Iwa-chan!
+Dialogue: 0,0:52:23.33,0:52:26.03,volley-internal,kage,0000,0000,0000,,There are three attackers on the \Nfront line... Who's it going to be?
+Dialogue: 0,0:52:26.03,0:52:27.33,volley-main,oika,0000,0000,0000,,Mad Dog-chan.
+Dialogue: 0,0:52:27.33,0:52:29.04,volley-internal,kage,0000,0000,0000,,Open from the right?!
+Dialogue: 0,0:52:29.04,0:52:30.50,volley-main,yachi,0000,0000,0000,,One blocker!
+Dialogue: 0,0:52:29.83,0:52:31.00,volley-overlap,shima,0000,0000,0000,,What?
+Dialogue: 0,0:52:31.83,0:52:34.46,volley-main,,0000,0000,0000,,He's sprinting basically parallel to the net?
+Dialogue: 0,0:52:41.60,0:52:43.69,volley-main,taki,0000,0000,0000,,That cut shot was insane!
+Dialogue: 0,0:52:44.30,0:52:47.51,scoreboard4,sign,0000,0000,0000,,Aoba Johsai                                Karasuno
+Dialogue: 0,0:52:45.35,0:52:47.10,volley-main-top,hana,0000,0000,0000,,Iwaizumi, nice serve!
+Dialogue: 0,0:52:50.64,0:52:52.67,volley-main,oika,0000,0000,0000,,It's coming back! Chance ball!
+Dialogue: 0,0:52:52.67,0:52:53.73,volley-main,sawa,0000,0000,0000,,Damn it! Sorry!
+Dialogue: 0,0:52:55.65,0:52:57.19,volley-main,guy,0000,0000,0000,,A double quick?!
+Dialogue: 0,0:53:02.92,0:53:03.99,volley-main,all,0000,0000,0000,,All right!
+Dialogue: 0,0:53:04.65,0:53:08.41,volley-main,oika,0000,0000,0000,,I know he's a mad dog, but \Nhe's not going to keep biting,
+Dialogue: 0,0:53:04.65,0:53:09.48,volley-main-top,crowd,0000,0000,0000,,Great, great, Kentaro! Push it, \Npush it, Kentaro! One more time!
+Dialogue: 0,0:53:08.41,0:53:10.42,volley-main,,0000,0000,0000,,so you can come in.
+Dialogue: 0,0:53:10.95,0:53:14.58,volley-main,oika,0000,0000,0000,,The Shrimp knew you weren't \Ngoing to hit it, Kindaichi.
+Dialogue: 0,0:53:14.58,0:53:17.05,volley-main,kinda,0000,0000,0000,,Sorry, I was a bit scared.
+Dialogue: 0,0:53:17.46,0:53:19.45,volley-main,oika,0000,0000,0000,,Iwa-chan, one more! Nice serve!
+Dialogue: 0,0:53:24.58,0:53:25.68,volley-main,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:53:25.68,0:53:27.05,volley-main,oika,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:53:27.46,0:53:28.51,volley-internal,hina,0000,0000,0000,,C quick!
+Dialogue: 0,0:53:32.18,0:53:35.83,volley-main,taki,0000,0000,0000,,It's that #16 again! Three points in a row!
+Dialogue: 0,0:53:37.56,0:53:39.22,volley-main,hana,0000,0000,0000,,Kyotani, nice kill!
+Dialogue: 0,0:53:39.82,0:53:41.90,volley-main-top,hana,0000,0000,0000,,Iwaizumi, one more! Nice serve!
+Dialogue: 0,0:53:39.82,0:53:42.78,scoreboard2,sign,0000,0000,0000,,Aoba Johsai                          Karasuno
+Dialogue: 0,0:53:45.57,0:53:46.74,volley-main,iwa,0000,0000,0000,,Sorry!
+Dialogue: 0,0:53:47.08,0:53:48.66,volley-main-top,kara,0000,0000,0000,,All right!
+Dialogue: 0,0:53:47.25,0:53:49.20,volley-main,yachi,0000,0000,0000,,We finally get a point back.
+Dialogue: 0,0:53:54.04,0:53:54.96,volley-main,oika,0000,0000,0000,,Nice, Makki!
+Dialogue: 0,0:53:57.30,0:53:58.17,volley-internal,hina,0000,0000,0000,,Here it comes!
+Dialogue: 0,0:53:58.17,0:53:59.62,volley-internal,,0000,0000,0000,,Let's battle, Mad Dog!
+Dialogue: 0,0:54:02.48,0:54:05.01,volley-internal,kage,0000,0000,0000,,After letting #16 go all out on his attacks,
+Dialogue: 0,0:54:05.92,0:54:07.62,volley-internal,kage,0000,0000,0000,,now it's a slide hit from Kindaichi!
+Dialogue: 0,0:54:09.67,0:54:11.18,volley-main,seijoh,0000,0000,0000,,All right!
+Dialogue: 0,0:54:14.31,0:54:17.68,volley-internal,oika,0000,0000,0000,,He's angry that he was used as a decoy.
+Dialogue: 0,0:54:17.68,0:54:22.61,volley-internal,oika,0000,0000,0000,,Though that itself makes him\N an even better decoy.
+Dialogue: 0,0:54:23.43,0:54:27.18,volley-internal,oika,0000,0000,0000,,I'll make your fangs even sharper.
+Dialogue: 0,0:54:27.57,0:54:30.03,scoreboard5,sign,0000,0000,0000,,Aoba Johsai                                               Karasuno
+Dialogue: 0,0:54:28.13,0:54:29.59,volley-main-top,wata,0000,0000,0000,,Kindaichi, nice serve!
+Dialogue: 0,0:54:31.74,0:54:32.81,volley-main,nishi,0000,0000,0000,,Got it!
+Dialogue: 0,0:54:33.48,0:54:34.84,volley-main,tana,0000,0000,0000,,Left!
+Dialogue: 0,0:54:33.48,0:54:34.84,volley-overlap,hina,0000,0000,0000,,Center!
+Dialogue: 0,0:54:36.29,0:54:37.87,volley-main,hana,0000,0000,0000,,Got it! Kyotani, get the last!
+Dialogue: 0,0:54:38.42,0:54:39.58,volley-internal,oika,0000,0000,0000,,Three blockers!
+Dialogue: 0,0:54:39.58,0:54:41.29,volley-internal,oika,0000,0000,0000,,If he hits it, it'll get caught.
+Dialogue: 0,0:54:41.29,0:54:42.25,volley-main,oika,0000,0000,0000,,Bring it back once!
+Dialogue: 0,0:54:47.08,0:54:50.76,volley-main,person,0000,0000,0000,,You idiot! There are other \Nways to hit or even feint!
+Dialogue: 0,0:54:51.08,0:54:54.72,volley-main,kyo,0000,0000,0000,,If I don't attack with all I've got,\N it doesn't feel good!
+Dialogue: 0,0:54:58.04,0:54:59.08,volley-main,mizo,0000,0000,0000,,Why, you...
+Dialogue: 0,0:54:59.08,0:55:00.95,volley-main,coach,0000,0000,0000,,Now, now, Mizoguchi-kun...
+Dialogue: 0,0:55:01.35,0:55:04.49,volley-main,coach,0000,0000,0000,,He'll eventually correct \Nwhat he has to correct.
+Dialogue: 0,0:55:04.95,0:55:05.86,volley-main,mizo,0000,0000,0000,,Right...
+Dialogue: 0,0:55:06.32,0:55:09.40,volley-main,keie,0000,0000,0000,,That attack that seems to be\N powerful, but unreliable...
+Dialogue: 0,0:55:09.80,0:55:12.95,volley-main,kei,0000,0000,0000,,Since he didn't start in this match,
+Dialogue: 0,0:55:13.39,0:55:16.91,volley-main,,0000,0000,0000,,that #16 just might be a double-edged sword.
+Dialogue: 0,0:55:16.91,0:55:19.62,scoreboard4,sign,0000,0000,0000,,Aoba Johsai                                Karasuno
+Dialogue: 0,0:55:17.64,0:55:19.62,volley-main-top,taki,0000,0000,0000,,One step forward, one step back.
+Dialogue: 0,0:55:19.62,0:55:21.36,volley-main,taki,0000,0000,0000,,It's basically a stalemate.
+Dialogue: 0,0:55:21.36,0:55:26.09,volley-main,shima,0000,0000,0000,,Yeah. That #16 can score a lot, \Nbut makes just as many mistakes.
+Dialogue: 0,0:55:24.61,0:55:26.09,volley-main-top,seijoh,0000,0000,0000,,All right!
+Dialogue: 0,0:55:28.60,0:55:30.76,volley-main,kinda,0000,0000,0000,,Iwaizumi-san, nice serve!
+Dialogue: 0,0:55:41.23,0:55:42.52,volley-main,wata,0000,0000,0000,,Cover! Cover!
+Dialogue: 0,0:55:41.59,0:55:42.52,volley-overlap,oika,0000,0000,0000,,Makki, get the last!
+Dialogue: 0,0:55:44.40,0:55:45.07,volley-main,wata,0000,0000,0000,,Got it!
+Dialogue: 0,0:55:45.07,0:55:46.11,volley-main,oika,0000,0000,0000,,One more! One more!
+Dialogue: 0,0:55:48.23,0:55:49.53,volley-internal,hida,0000,0000,0000,,The receive is off!
+Dialogue: 0,0:55:50.23,0:55:51.24,volley-main,nishi,0000,0000,0000,,It's coming to the left!
+Dialogue: 0,0:55:51.73,0:55:53.07,volley-internal,oika,0000,0000,0000,,It's on purpose.
+Dialogue: 0,0:55:55.09,0:55:57.41,volley-internal,hina,0000,0000,0000,,Mad Dog! His timing's even faster now.
+Dialogue: 0,0:56:01.58,0:56:03.29,volley-main,oika,0000,0000,0000,,All right!
+Dialogue: 0,0:56:02.00,0:56:03.29,volley-overlap,others,0000,0000,0000,,All right!
+Dialogue: 0,0:56:03.68,0:56:05.69,volley-main,enna,0000,0000,0000,,That's a crazy angle.
+Dialogue: 0,0:56:03.76,0:56:07.80,volley-main-top,crowd,0000,0000,0000,,Great, great, Kentaro! Push it, \Npush it, Kentaro! One more time!
+Dialogue: 0,0:56:05.69,0:56:08.12,volley-main,suga,0000,0000,0000,,Tearing off a block with your own hands
+Dialogue: 0,0:56:08.12,0:56:10.51,volley-main,,0000,0000,0000,,is definitely bliss only a setter knows.
+Dialogue: 0,0:56:12.97,0:56:15.43,scoreboard6,sign,0000,0000,0000,,Aoba Johsai                                Karasuno
+Dialogue: 0,0:56:16.80,0:56:17.47,volley-main,kage,0000,0000,0000,,Tanaka-san!
+Dialogue: 0,0:56:17.47,0:56:18.56,volley-main,tana,0000,0000,0000,,Got it!
+Dialogue: 0,0:56:21.73,0:56:23.23,volley-main,oika,0000,0000,0000,,Nice, Makki!
+Dialogue: 0,0:56:23.23,0:56:26.09,volley-internal,hana,0000,0000,0000,,I know why we put Kyotani in...
+Dialogue: 0,0:56:26.61,0:56:29.70,volley-internal,hana,0000,0000,0000,,It's for a little extra punch power.
+Dialogue: 0,0:56:29.70,0:56:31.40,volley-internal,,0000,0000,0000,,For a bit more offense.
+Dialogue: 0,0:56:32.34,0:56:33.59,volley-main,oika,0000,0000,0000,,Mad Dog-chan!
+Dialogue: 0,0:56:34.48,0:56:37.50,volley-internal,hana,0000,0000,0000,,If we don't use him to his \Nfullest, we're in trouble!
+Dialogue: 0,0:56:38.49,0:56:40.97,volley-main,seijoh,0000,0000,0000,,All right!
+Dialogue: 0,0:56:40.97,0:56:42.21,volley-main,kage,0000,0000,0000,,Damn it...
+Dialogue: 0,0:56:46.61,0:56:49.02,volley-main,iwa,0000,0000,0000,,Kindaichi! One more! Nice serve!
+Dialogue: 0,0:56:49.67,0:56:50.62,volley-main,sawa,0000,0000,0000,,Front!
+Dialogue: 0,0:56:52.16,0:56:53.76,volley-main,kinda,0000,0000,0000,,S-Sorry!
+Dialogue: 0,0:56:53.76,0:56:55.14,volley-main,iwa,0000,0000,0000,,You're thinking about your aim too much.
+Dialogue: 0,0:56:56.85,0:56:57.85,volley-main,tana,0000,0000,0000,,Here we go!
+Dialogue: 0,0:56:57.85,0:56:59.31,volley-main,sawa,0000,0000,0000,,Tanaka, nice serve!
+Dialogue: 0,0:57:00.77,0:57:02.23,volley-main,oika,0000,0000,0000,,Nice receive!
+Dialogue: 0,0:57:13.45,0:57:15.03,volley-main,seijoh,0000,0000,0000,,All right!
+Dialogue: 0,0:57:15.32,0:57:19.99,volley-internal,oika,0000,0000,0000,,Trying not to think about something \Nis the same as thinking about it.
+Dialogue: 0,0:57:19.99,0:57:22.20,scoreboard5,sign,0000,0000,0000,,Aoba Johsai                                            Karasuno
+Dialogue: 0,0:57:20.45,0:57:22.20,volley-main-top,iwa,0000,0000,0000,,Kyotani, nice serve!
+Dialogue: 0,0:57:26.50,0:57:28.46,volley-main,tana,0000,0000,0000,,Bring it!
+Dialogue: 0,0:57:37.62,0:57:40.22,volley-internal,Oika,0000,0000,0000,,His engine's finally starting...
+Dialogue: 0,0:57:40.22,0:57:42.06,volley-main,seijoh,0000,0000,0000,,All right!
+Dialogue: 0,0:57:42.06,0:57:43.51,volley-internal,kei,0000,0000,0000,,The double-edged sword...
+Dialogue: 0,0:57:44.53,0:57:49.68,volley-internal,kei,0000,0000,0000,,Putting in #16 was a sink-or-swim \Nbet for Seijoh,
+Dialogue: 0,0:57:49.68,0:57:54.01,volley-internal,kei,0000,0000,0000,,but I thought they had\N already used him successfully.
+Dialogue: 0,0:57:54.61,0:57:55.61,volley-main,kei,0000,0000,0000,,Sensei!
+Dialogue: 0,0:57:55.61,0:57:56.47,volley-main,take,0000,0000,0000,,Yes!
+Dialogue: 0,0:57:59.38,0:58:03.37,volley-internal,coach,0000,0000,0000,,Kyotani is a slow starter \Nwho requires a lot of support.
+Dialogue: 0,0:58:03.71,0:58:05.46,volley-internal,,0000,0000,0000,,But, once he gets started, he's strong.
+Dialogue: 0,0:58:06.49,0:58:07.93,volley-main,shima,0000,0000,0000,,This isn't good.
+Dialogue: 0,0:58:07.93,0:58:11.61,volley-main,,0000,0000,0000,,When a new set starts, it tends to mimic
+Dialogue: 0,0:58:11.61,0:58:14.59,volley-main,,0000,0000,0000,,the end of the previous set, \Nand the match as a whole.
+Dialogue: 0,0:58:15.14,0:58:18.59,volley-main,shima,0000,0000,0000,,At this rate, Seijoh definitely \Nhas the upper hand.
+Dialogue: 0,0:58:15.42,0:58:19.16,volley-main-top,sawa,0000,0000,0000,,Let's bring it in! Karasuno, fight!
+Dialogue: 0,0:58:18.59,0:58:21.22,volley-main,shima,0000,0000,0000,,Our guys have to do whatever they can\N to take this set and win it!
+Dialogue: 0,0:58:19.16,0:58:20.63,volley-main-top,all,0000,0000,0000,,Yeah!
+Dialogue: 0,0:58:25.08,0:58:27.48,volley-main,iwa,0000,0000,0000,,Kyotani, one more! Nice serve!
+Dialogue: 0,0:58:30.44,0:58:32.08,volley-main,sawa,0000,0000,0000,,Let's get this one!
+Dialogue: 0,0:58:32.08,0:58:33.75,volley-main,all,0000,0000,0000,,Yeah!
+Dialogue: 0,0:58:35.99,0:58:38.89,volley-main,kei,0000,0000,0000,,Oh, shut up already. I know.
+Dialogue: 0,0:58:43.58,0:58:44.79,volley-main,sawa,0000,0000,0000,,Tanaka!
+Dialogue: 0,0:58:44.79,0:58:45.80,volley-main,both,0000,0000,0000,,Yeah!
+Dialogue: 0,0:58:48.87,0:58:50.37,volley-main,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:58:50.38,0:58:53.09,scoreboard,sign,0000,0000,0000,,Aoba Johsai                    Karasuno
+Dialogue: 0,0:58:50.38,0:58:53.09,volley-main-top,sae,0000,0000,0000,,It's only just begun!
+Dialogue: 0,0:58:54.58,0:58:56.31,volley-main,nishi,0000,0000,0000,,Shoyo, nice serve!
+Dialogue: 0,0:58:58.18,0:59:00.98,volley-main,take,0000,0000,0000,,Pardon me. We're switching players.
+Dialogue: 0,0:59:04.06,0:59:06.53,volley-main,hina,0000,0000,0000,,Yamaguchi, get 10 points!
+Dialogue: 0,0:59:06.53,0:59:08.52,volley-main,yama,0000,0000,0000,,That'd end the match...
+Dialogue: 0,0:59:09.28,0:59:10.23,volley-main,hina,0000,0000,0000,,I'd forgive you.
+Dialogue: 0,0:59:13.19,0:59:15.79,volley-main,tana,0000,0000,0000,,G-Give it to 'em good, Yamaguchi!
+Dialogue: 0,0:59:15.79,0:59:18.74,volley-main,azu,0000,0000,0000,,R-Remain calm... Calm.
+Dialogue: 0,0:59:18.74,0:59:19.85,volley-main,kage,0000,0000,0000,,Nice serve!
+Dialogue: 0,0:59:19.85,0:59:20.91,volley-main,tsuki,0000,0000,0000,,Nice serve.
+Dialogue: 0,0:59:21.38,0:59:22.91,volley-main,sawa,0000,0000,0000,,Give it your all!
+Dialogue: 0,0:59:22.91,0:59:23.74,volley-main,yama,0000,0000,0000,,Right!
+Dialogue: 0,0:59:27.97,0:59:29.21,volley-flashback,yama,0000,0000,0000,,Ukai-san...
+Dialogue: 0,0:59:30.34,0:59:32.63,volley-flashback,yama,0000,0000,0000,,I'm sorry for wasting my chance.
+Dialogue: 0,0:59:41.30,0:59:42.20,volley-flashback,yama,0000,0000,0000,,Please...
+Dialogue: 0,0:59:43.55,0:59:45.45,volley-flashback,yama,0000,0000,0000,,Give me one more chance.
+Dialogue: 0,0:59:49.94,0:59:54.15,volley-main,oika,0000,0000,0000,,All of their players\Nhad the nerve to change...
+Dialogue: 0,1:00:04.88,1:00:05.66,volley-main,watari,0000,0000,0000,,Out!
+Dialogue: 0,1:00:19.88,1:00:22.59,volley-main,yama,0000,0000,0000,,All right!
+Dialogue: 0,1:00:24.55,1:00:29.18,volley-main,hana,0000,0000,0000,,It changed a lot... \NEven I thought it was out.
+Dialogue: 0,1:00:29.18,1:00:32.27,volley-main,oika,0000,0000,0000,,This is why I hate jump floats.
+Dialogue: 0,1:00:32.27,1:00:34.65,volley-main,taki,0000,0000,0000,,That's it! Get one more!
+Dialogue: 0,1:00:35.42,1:00:40.71,volley-flashbackinternal,yama,0000,0000,0000,,I want to be able to fight head-on \Nwith strong opponents!
+Dialogue: 0,1:00:42.28,1:00:44.39,volley-main,taki,0000,0000,0000,,Go and catch up!
+Dialogue: 0,1:00:45.16,1:00:48.06,volley-main,tana,0000,0000,0000,,That was awesome, Yamaguchi! \NWhy, you little...
+Dialogue: 0,1:00:48.06,1:00:49.45,volley-main,yama,0000,0000,0000,,R-Right...
+Dialogue: 0,1:00:49.45,1:00:51.85,volley-main,tsuki,0000,0000,0000,,It's not that surprising.
+Dialogue: 0,1:00:52.50,1:00:54.24,volley-main,tana,0000,0000,0000,,There you go again...
+Dialogue: 0,1:00:54.24,1:00:55.46,volley-main,tsuki,0000,0000,0000,,In these five months,
+Dialogue: 0,1:00:55.81,1:00:58.92,volley-main,tsuki,0000,0000,0000,,he practiced serving more than anyone else.
+Dialogue: 0,1:01:01.70,1:01:03.80,volley-main,tana,0000,0000,0000,,Why you little...
+Dialogue: 0,1:01:03.80,1:01:05.97,scoreboard7,sign,0000,0000,0000,,Aoba Johsai                         Karasuno
+Dialogue: 0,1:01:04.09,1:01:05.97,volley-main-top,hina,0000,0000,0000,,Yamaguchi, one more!
+Dialogue: 0,1:01:14.10,1:01:15.23,volley-main,wata,0000,0000,0000,,Kyotani!
+Dialogue: 0,1:01:23.39,1:01:26.66,volley-main,tana,0000,0000,0000,,A s-second service ace!
+Dialogue: 0,1:01:27.07,1:01:28.16,volley-main,yama,0000,0000,0000,,Yes!
+Dialogue: 0,1:01:28.48,1:01:30.62,volley-main,three,0000,0000,0000,,Yamaguchi!
+Dialogue: 0,1:01:28.98,1:01:30.17,volley-overlap,tsuki,0000,0000,0000,,Nice serve.
+Dialogue: 0,1:01:30.62,1:01:33.33,volley-main,sae,0000,0000,0000,,What the heck is that serve? \NThat was awesome.
+Dialogue: 0,1:01:30.98,1:01:33.33,volley-main-top,yachi,0000,0000,0000,,Yamaguchi-kun!
+Dialogue: 0,1:01:33.61,1:01:35.07,volley-main,hina,0000,0000,0000,,Yamaguchi!
+Dialogue: 0,1:01:35.07,1:01:36.54,volley-main,all,0000,0000,0000,,One more!
+Dialogue: 0,1:01:38.00,1:01:39.71,volley-main,both,0000,0000,0000,,Bring it!
+Dialogue: 0,1:01:43.38,1:01:44.46,volley-main,hana,0000,0000,0000,,Got it!
+Dialogue: 0,1:01:44.46,1:01:45.55,volley-internal,hana,0000,0000,0000,,You catch jump floats
+Dialogue: 0,1:01:45.82,1:01:47.70,volley-internal,hana,0000,0000,0000,,with an over-handed hit!
+Dialogue: 0,1:01:48.74,1:01:50.76,volley-internal,yama,0000,0000,0000,,He picked it up! They're going to attack.
+Dialogue: 0,1:01:52.27,1:01:53.81,volley-main,hana,0000,0000,0000,,Iwaizumi!
+Dialogue: 0,1:01:58.98,1:02:00.69,volley-internal,yama,0000,0000,0000,,Not yet... Not yet.
+Dialogue: 0,1:02:02.05,1:02:04.11,volley-internal,yama,0000,0000,0000,,I'm not going to let you serve just yet!
+Dialogue: 0,1:02:04.11,1:02:06.65,volley-main,kara,0000,0000,0000,,Cover!
+Dialogue: 0,1:02:07.54,1:02:08.78,volley-main,yaa,0000,0000,0000,,Thanks, Kageyama...
+Dialogue: 0,1:02:09.27,1:02:10.74,volley-main,sawa,0000,0000,0000,,Tsukishima, get the last!
+Dialogue: 0,1:02:16.05,1:02:17.90,volley-main,kara,0000,0000,0000,,All right!
+Dialogue: 0,1:02:18.89,1:02:20.16,volley-main,nishi,0000,0000,0000,,Yamaguchi!
+Dialogue: 0,1:02:20.16,1:02:21.84,volley-main,all,0000,0000,0000,,One more!
+Dialogue: 0,1:02:22.11,1:02:23.85,volley-main,iwa,0000,0000,0000,,Keep your eye on the ball!
+Dialogue: 0,1:02:23.85,1:02:24.55,volley-main,wata,0000,0000,0000,,Right!
+Dialogue: 0,1:02:43.41,1:02:45.36,volley-internal,yama,0000,0000,0000,,I only have one weapon:
+Dialogue: 0,1:02:46.95,1:02:47.96,volley-internal,yama,0000,0000,0000,,my serve.
+Dialogue: 0,1:02:48.80,1:02:52.90,volley-internal,yama,0000,0000,0000,,The chance I received\Nis just one service chance.
+Dialogue: 0,1:02:53.97,1:03:00.29,volley-internal,yama,0000,0000,0000,,I'm going to fight, putting my pride and \Nthe flow of the game into that shot.
+Dialogue: 0,1:03:01.25,1:03:02.25,volley-internal,yama,0000,0000,0000,,I am...
+Dialogue: 0,1:03:09.27,1:03:10.74,volley-internal,yama,0000,0000,0000,,a pinch server.
+Dialogue: 0,1:03:13.12,1:03:15.31,volley-main,all,0000,0000,0000,,It's in!
+Dialogue: 0,1:03:15.31,1:03:16.96,volley-main,take,0000,0000,0000,,Is luck on our side now?
+Dialogue: 0,1:03:16.96,1:03:19.12,volley-main,kei,0000,0000,0000,,No, it's not just that.
+Dialogue: 0,1:03:20.84,1:03:21.99,volley-main,yachi,0000,0000,0000,,Now...
+Dialogue: 0,1:03:22.40,1:03:26.61,scoreboard7,,0000,0000,0000,,Aoba Johsai                             Karasuno
+Dialogue: 0,1:03:23.73,1:03:25.06,volley-main-top,,0000,0000,0000,,We're tied.
+Dialogue: 0,1:03:33.59,1:03:35.29,volley-internal,yama,0000,0000,0000,,It's got a loose spin!
+Dialogue: 0,1:03:35.29,1:03:36.58,volley-internal,,0000,0000,0000,,It's not changing direction!
+Dialogue: 0,1:03:36.58,1:03:37.77,volley-main,iwa,0000,0000,0000,,Got it!
+Dialogue: 0,1:03:38.41,1:03:40.08,volley-main,oika,0000,0000,0000,,Nice receive!
+Dialogue: 0,1:03:44.47,1:03:45.34,volley-main,tsuki,0000,0000,0000,,One touch!
+Dialogue: 0,1:03:47.54,1:03:48.87,volley-main,kage,0000,0000,0000,,Azumane-san!
+Dialogue: 0,1:03:48.87,1:03:49.97,volley-main,tana,0000,0000,0000,,Nice, Kageyama!
+Dialogue: 0,1:03:50.96,1:03:51.97,volley-main,sawa,0000,0000,0000,,Three blockers!
+Dialogue: 0,1:03:55.39,1:03:57.10,volley-main,hina,0000,0000,0000,,Back!
+Dialogue: 0,1:03:57.60,1:03:59.80,volley-main,tana,0000,0000,0000,,Out!
+Dialogue: 0,1:04:01.48,1:04:03.11,volley-main,all,0000,0000,0000,,All right!
+Dialogue: 0,1:04:03.51,1:04:05.52,volley-main-top,enn,0000,0000,0000,,Tanaka, nice call!
+Dialogue: 0,1:04:03.51,1:04:05.87,volley-main,guy,0000,0000,0000,,H-Hey, seriously?
+Dialogue: 0,1:04:05.87,1:04:07.07,volley-main,guy,0000,0000,0000,,They...
+Dialogue: 0,1:04:07.07,1:04:10.78,scoreboard7,sign,0000,0000,0000,,Aoba Johsai                          Karasuno
+Dialogue: 0,1:04:08.24,1:04:10.33,volley-main-top,,0000,0000,0000,,Karasuno's at match point!
+Dialogue: 0,1:04:10.78,1:04:12.24,volley-main,oika,0000,0000,0000,,Right!
+Dialogue: 0,1:04:13.38,1:04:14.45,volley-main,,0000,0000,0000,,Let's calm down, now.
+Dialogue: 0,1:04:14.89,1:04:16.03,volley-main,iwa,0000,0000,0000,,I am calm.
+Dialogue: 0,1:04:16.03,1:04:18.48,volley-main,hana,0000,0000,0000,,That one couldn't be helped.
+Dialogue: 0,1:04:18.48,1:04:19.66,volley-main,matsu,0000,0000,0000,,We'll get the next one.
+Dialogue: 0,1:04:19.66,1:04:21.18,volley-main,oika,0000,0000,0000,,That's it, you guys!
+Dialogue: 0,1:04:21.18,1:04:23.67,volley-main,,0000,0000,0000,,You guys are too great.\NIt makes your captain sad.
+Dialogue: 0,1:04:40.23,1:04:41.18,volley-internal,yama,0000,0000,0000,,Feels good...
+Dialogue: 0,1:04:43.90,1:04:45.36,volley-main,wata,0000,0000,0000,,I'll get it!
+Dialogue: 0,1:04:47.30,1:04:48.90,volley-main,nishi,0000,0000,0000,,Damn it, they're good.
+Dialogue: 0,1:04:47.30,1:04:48.90,volley-main-top,oika,0000,0000,0000,,Nice, Watacchi!
+Dialogue: 0,1:04:58.85,1:05:00.66,volley-main,seijoh,0000,0000,0000,,All right!
+Dialogue: 0,1:05:00.94,1:05:02.92,volley-main,kinda,0000,0000,0000,,Nice kill!
+Dialogue: 0,1:05:01.23,1:05:06.60,volley-main-top,crowd,0000,0000,0000,,Great, great, Hajime! Push it, \Npush it, Hajime! One more time!
+Dialogue: 0,1:05:01.48,1:05:02.92,volley-overlap,yabu,0000,0000,0000,,We finally cut it off...
+Dialogue: 0,1:05:02.92,1:05:05.38,volley-main,,0000,0000,0000,,How many points did he get, anyway?
+Dialogue: 0,1:05:13.00,1:05:15.05,volley-main,take,0000,0000,0000,,That was magnificent!
+Dialogue: 0,1:05:15.05,1:05:16.06,volley-main,kei,0000,0000,0000,,Good job!
+Dialogue: 0,1:05:16.06,1:05:17.43,volley-main,yama,0000,0000,0000,,Thank you.
+Dialogue: 0,1:05:17.43,1:05:19.39,volley-main,enn,0000,0000,0000,,You did great, Yamaguchi!
+Dialogue: 0,1:05:18.10,1:05:19.15,volley-overlap,nishi,0000,0000,0000,,All right!
+Dialogue: 0,1:05:19.15,1:05:20.09,volley-overlap,yama,0000,0000,0000,,Thanks!
+Dialogue: 0,1:05:19.39,1:05:20.89,volley-main,suga,0000,0000,0000,,That was awesome!
+Dialogue: 0,1:05:22.15,1:05:23.78,volley-main,hina,0000,0000,0000,,Concentrate on the one!
+Dialogue: 0,1:05:24.18,1:05:25.16,volley-main,yama,0000,0000,0000,,Next time,
+Dialogue: 0,1:05:27.00,1:05:28.57,volley-main,,0000,0000,0000,,I'll get 10 points.
+Dialogue: 0,1:05:30.80,1:05:32.26,volley-main,hina,0000,0000,0000,,I'm not gonna lose!
+Dialogue: 0,1:05:36.82,1:05:38.84,volley-main,,0000,0000,0000,,Seijoh!
+Dialogue: 0,1:05:37.99,1:05:44.96,sei-bnnner - Copy,,0000,0000,0000,,Rule the Court
+Dialogue: 0,1:05:38.84,1:05:40.94,volley-main,,0000,0000,0000,,Seijoh!
+Dialogue: 0,1:05:43.36,1:05:46.67,volley-main,,0000,0000,0000,,Seijoh!
+Dialogue: 0,1:05:46.67,1:05:49.67,scoreboard7,,0000,0000,0000,,Aoba Johsai                  Karasuno
+Dialogue: 0,1:05:50.08,1:05:52.32,volley-internal,sawa,0000,0000,0000,,The chance that Yamaguchi gave us...
+Dialogue: 0,1:05:52.32,1:05:54.01,volley-internal,sawa,0000,0000,0000,,We're not gonna let it go to waste!
+Dialogue: 0,1:05:55.27,1:05:57.24,volley-main,,0000,0000,0000,,Oikawa, nice serve!
+Dialogue: 0,1:06:14.36,1:06:16.03,volley-internal,sawa,0000,0000,0000,,That was basically a spike...
+Dialogue: 0,1:06:16.32,1:06:18.28,volley-main,oika,0000,0000,0000,,All right!
+Dialogue: 0,1:06:18.28,1:06:19.99,volley-main,others,0000,0000,0000,,All right!
+Dialogue: 0,1:06:18.28,1:06:22.95,volley-main-top,crowd,0000,0000,0000,,Great, great, Toru! Push it, \Npush it, Toru! One more time!
+Dialogue: 0,1:06:24.63,1:06:26.37,volley-internal,sawa,0000,0000,0000,,Difficult opponents...
+Dialogue: 0,1:06:28.29,1:06:30.31,volley-internal,oika,0000,0000,0000,,Troublesome opponents...
+Dialogue: 0,1:06:31.04,1:06:33.63,volley-internal,sawa,0000,0000,0000,,We didn't even have much of a connection \Nwith them until last year...
+Dialogue: 0,1:06:39.08,1:06:41.35,volley-internal,oika,0000,0000,0000,,They were supposed to be beneath us...
+Dialogue: 0,1:06:59.06,1:07:02.07,volley-internal,oika,0000,0000,0000,,But apparently we're fated \Nto play to the fullest.
+Dialogue: 0,1:07:03.92,1:07:05.50,volley-internal,sawa,0000,0000,0000,,Our first practice match,
+Dialogue: 0,1:07:09.37,1:07:10.83,volley-internal,sawa,0000,0000,0000,,the Inter-High prelims...
+Dialogue: 0,1:07:14.84,1:07:16.17,volley-internal,awa,0000,0000,0000,,And now...
+Dialogue: 0,1:07:17.91,1:07:20.01,volley-internal,sawa,0000,0000,0000,,We're having our most intense match yet.
+Dialogue: 0,1:07:20.80,1:07:23.43,scoreboard4,sign,0000,0000,0000,,Aoba Johsai                          Karasuno
+Dialogue: 0,1:07:21.67,1:07:23.43,volley-main-top,oika,0000,0000,0000,,The final set...
+Dialogue: 0,1:07:23.43,1:07:27.39,sei-bnnner,sign,0000,0000,0000,,Rule the Court
+Dialogue: 0,1:07:23.43,1:07:27.39,fly,sign,0000,0000,0000,,{\an6}Fly
+Dialogue: 0,1:07:24.50,1:07:26.54,volley-main,sawa,0000,0000,0000,,This is our last battle!
+Dialogue: 0,1:07:43.83,1:07:45.20,scoreboard3,sign,0000,0000,0000,,Aoba Johsai               Karasuno
+Dialogue: 0,1:07:51.21,1:07:52.50,scoreboard5,sign,0000,0000,0000,,Aoba Johsai               Karasuno
+Dialogue: 0,1:08:24.24,1:08:25.33,scoreboard,sign,0000,0000,0000,,Karasuno       Aoba Johsai
+Dialogue: 0,1:08:50.35,1:08:52.31,scoreboard2,sign,0000,0000,0000,,Karasuno             Aoba Johsai
+Dialogue: 0,1:09:09.64,1:09:10.83,volley-main,shima,0000,0000,0000,,Seriously?
+Dialogue: 0,1:09:13.42,1:09:16.13,volley-main,seijo,0000,0000,0000,,All right!
+Dialogue: 0,1:09:13.42,1:09:19.66,volley-main-top,crowd,0000,0000,0000,,Great, great, Toru! Push it, \Npush it, Toru! One more time!
+Dialogue: 0,1:09:16.13,1:09:21.34,sign_99648_1251_Karasuno________,sign,0000,0000,0000,,Karasuno                Aoba Johsai
+Dialogue: 0,1:09:16.41,1:09:18.32,volley-main,iwa,0000,0000,0000,,Nice serve!
+Dialogue: 0,1:09:16.69,1:09:18.32,volley-overlap,guy,0000,0000,0000,,What is this?
+Dialogue: 0,1:09:18.93,1:09:21.34,volley-main,guy,0000,0000,0000,,An amazing serve like that right now?
+Dialogue: 0,1:09:21.34,1:09:23.37,volley-main,guy,0000,0000,0000,,Is he some kind of monster?
+Dialogue: 0,1:09:25.09,1:09:26.66,volley-main,oika,0000,0000,0000,,One more!
+Dialogue: 0,1:09:31.27,1:09:32.73,volley-main,kei,0000,0000,0000,,It's that again...
+Dialogue: 0,1:09:33.04,1:09:34.73,volley-main,sawa,0000,0000,0000,,We're just gonna have to pick it up.
+Dialogue: 0,1:09:34.73,1:09:35.69,volley-main,both,0000,0000,0000,,Yeah.
+Dialogue: 0,1:09:36.37,1:09:37.64,volley-main-top,sawa,0000,0000,0000,,Switch it up! Switch it up!
+Dialogue: 0,1:09:36.71,1:09:38.90,volley-internal,take,0000,0000,0000,,Their mental strength is amazing.
+Dialogue: 0,1:09:39.28,1:09:41.75,volley-internal,take,0000,0000,0000,,They should be under quite a \Nbit of pressure right now...
+Dialogue: 0,1:09:43.16,1:09:44.95,volley-main,suga,0000,0000,0000,,If we manage to touch it,\Nwe can make it work!
+Dialogue: 0,1:09:45.32,1:09:47.20,volley-main,suga,0000,0000,0000,,We're not gonna lose!
+Dialogue: 0,1:09:47.20,1:09:48.17,volley-main,azu,0000,0000,0000,,Yeah!
+Dialogue: 0,1:09:50.83,1:09:53.08,aj jersey,sign,0000,0000,0000,,Aoba Johsai
+Dialogue: 0,1:09:51.30,1:09:53.08,volley-main,hana,0000,0000,0000,,Give it your all!
+Dialogue: 0,1:09:54.07,1:09:55.29,volley-main,oika,0000,0000,0000,,But of course.
+Dialogue: 0,1:09:56.89,1:09:59.29,volley-main,shima,0000,0000,0000,,Well, it's time...
+Dialogue: 0,1:09:59.72,1:10:01.38,volley-main,shima,0000,0000,0000,,You have to get it, no matter what!
+Dialogue: 0,1:10:21.36,1:10:23.03,volley-main,sawa,0000,0000,0000,,Yeah!
+Dialogue: 0,1:10:33.54,1:10:35.75,volley-main,sae,0000,0000,0000,,All right!
+Dialogue: 0,1:10:35.75,1:10:37.19,volley-main,sae,0000,0000,0000,,All right!
+Dialogue: 0,1:10:36.11,1:10:38.21,volley-overlap,taki,0000,0000,0000,,They cut off Oikawa's serves!
+Dialogue: 0,1:10:38.21,1:10:41.39,volley-main-top,shima,0000,0000,0000,,Seijoh's still at match point, though.
+Dialogue: 0,1:10:39.46,1:10:48.43,scoreboard2,sign,0000,0000,0000,,Karasuno             Aoba Johsai
+Dialogue: 0,1:10:41.39,1:10:43.89,volley-main-top,,0000,0000,0000,,The wall for this next point is high.
+Dialogue: 0,1:10:43.89,1:10:48.43,volley-main-top,score,0000,0000,0000,,Whoa, Karasuno loses if they\N give up another point,
+Dialogue: 0,1:10:48.84,1:10:50.89,volley-main,score,0000,0000,0000,,but they're switching out their libero?
+Dialogue: 0,1:10:51.88,1:10:53.15,volley-main,kei,0000,0000,0000,,Sensei.
+Dialogue: 0,1:10:53.15,1:10:53.93,volley-main,take,0000,0000,0000,,Right.
+Dialogue: 0,1:10:54.68,1:10:55.86,volley-main,both,0000,0000,0000,,Yeah!
+Dialogue: 0,1:10:58.14,1:10:59.80,volley-main,kei,0000,0000,0000,,This is the last battle.
+Dialogue: 0,1:11:02.37,1:11:04.48,volley-main,tana,0000,0000,0000,,Suga-san, give us a nice serve!
+Dialogue: 0,1:11:04.48,1:11:05.32,volley-main,suga,0000,0000,0000,,Yeah!
+Dialogue: 0,1:11:09.52,1:11:13.50,volley-internal,kage,0000,0000,0000,,How is he able to concentrate so intensely\N toward the end of the match?
+Dialogue: 0,1:11:14.27,1:11:17.06,volley-internal,kage,0000,0000,0000,,Though it's just his concentration!
+Dialogue: 0,1:11:17.06,1:11:20.22,volley-main,tana,0000,0000,0000,,Huh? Why are you picking \Na fight with Hinata?!
+Dialogue: 0,1:11:21.01,1:11:22.62,volley-main,oika,0000,0000,0000,,We're going to finish it with this one.
+Dialogue: 0,1:11:22.62,1:11:23.59,volley-main,sei,0000,0000,0000,,Yeah!
+Dialogue: 0,1:11:23.59,1:11:24.70,volley-main-top,,0000,0000,0000,,Nice serve!
+Dialogue: 0,1:11:24.70,1:11:26.04,volley-main-top,enn,0000,0000,0000,,Concentrate on this one!
+Dialogue: 0,1:11:24.95,1:11:28.04,volley-internal,suga,0000,0000,0000,,If I miss this serve, everything is over.
+Dialogue: 0,1:11:26.04,1:11:26.73,volley-main-top,nishi,0000,0000,0000,,Nice serve!
+Dialogue: 0,1:11:26.72,1:11:28.04,volley-overlap,suga,0000,0000,0000,,{\a6}Go!
+Dialogue: 0,1:11:26.73,1:11:28.06,volley-main-top,kino,0000,0000,0000,,Nice serve! Get one!
+Dialogue: 0,1:11:28.04,1:11:30.87,volley-internal,suga,0000,0000,0000,,If we don't stop the opponent's attack,\N everything is over.
+Dialogue: 0,1:11:31.33,1:11:32.30,volley-main,suga,0000,0000,0000,,Here I go!
+Dialogue: 0,1:11:37.68,1:11:39.39,volley-internal,shima,0000,0000,0000,,Damn, they picked it up!
+Dialogue: 0,1:11:39.39,1:11:41.60,volley-internal,,0000,0000,0000,,But the ace is out.
+Dialogue: 0,1:11:41.60,1:11:43.36,volley-main,kinda,0000,0000,0000,,Center!
+Dialogue: 0,1:12:01.33,1:12:04.09,volley-main,other,0000,0000,0000,,Yeah!
+Dialogue: 0,1:12:02.24,1:12:04.09,volley-overlap,tana,0000,0000,0000,,You stopped it!
+Dialogue: 0,1:12:04.63,1:12:06.49,volley-internal,iri,0000,0000,0000,,Rather than going to stop it,
+Dialogue: 0,1:12:06.49,1:12:10.01,volley-internal,,0000,0000,0000,,it was more like he went to jump \Nat the ball, no matter what.
+Dialogue: 0,1:12:10.30,1:12:14.52,volley-internal,oika,0000,0000,0000,,Every time, I'm astonished at \Nthe shrimp's quick response.
+Dialogue: 0,1:12:15.49,1:12:17.18,volley-main,tana,0000,0000,0000,,Suga-san, one more!
+Dialogue: 0,1:12:17.81,1:12:18.98,volley-main,suga,0000,0000,0000,,Here I go.
+Dialogue: 0,1:12:20.84,1:12:21.64,volley-main,oika,0000,0000,0000,,Front, front!
+Dialogue: 0,1:12:21.64,1:12:22.77,volley-main,iwa,0000,0000,0000,,Damn it!
+Dialogue: 0,1:12:22.77,1:12:25.44,volley-internal,hana,0000,0000,0000,,This time it's Iwaizumi who was off balance.
+Dialogue: 0,1:12:25.69,1:12:27.48,volley-internal,oika,0000,0000,0000,,He may be Mr. Refreshing,
+Dialogue: 0,1:12:26.32,1:12:27.48,volley-main-top,kinda,0000,0000,0000,,Center!
+Dialogue: 0,1:12:27.48,1:12:29.94,volley-internal,,0000,0000,0000,,but his serves aren't refreshing at all!
+Dialogue: 0,1:12:33.02,1:12:34.62,volley-main,azu,0000,0000,0000,,Front, front, front!
+Dialogue: 0,1:12:34.62,1:12:36.33,volley-internal,hana,0000,0000,0000,,Fall!
+Dialogue: 0,1:12:36.90,1:12:38.94,volley-main,suga,0000,0000,0000,,I'll get it!
+Dialogue: 0,1:12:42.17,1:12:44.42,volley-internal,both,0000,0000,0000,,Even if you can't stop it, touch it!
+Dialogue: 0,1:12:47.84,1:12:50.09,volley-main,hina,0000,0000,0000,,Bring it to me!
+Dialogue: 0,1:12:59.72,1:13:03.46,volley-main,oika,0000,0000,0000,,You little brats!
+Dialogue: 0,1:13:26.23,1:13:30.71,volley-flashback,coach,0000,0000,0000,,Have you found the \Nlimits of your abilities?
+Dialogue: 0,1:13:31.84,1:13:37.02,volley-flashback,coach,0000,0000,0000,,Even though your technique, body, \Nand mentality aren't complete?
+Dialogue: 0,1:13:39.22,1:13:42.91,volley-flashback,coach,0000,0000,0000,,People who are naturally better than you
+Dialogue: 0,1:13:42.91,1:13:45.88,volley-flashback,,0000,0000,0000,,have been different from you \Never since they were born.
+Dialogue: 0,1:13:47.11,1:13:50.43,volley-flashback,coach,0000,0000,0000,,It's impossible to turn that around, \Nno matter how hard you work,
+Dialogue: 0,1:13:50.43,1:13:53.91,volley-flashback,,0000,0000,0000,,how well you strategize, \Nor who your teammates are.
+Dialogue: 0,1:13:55.19,1:13:57.26,volley-flashback,coach,0000,0000,0000,,You can complain about that
+Dialogue: 0,1:13:57.26,1:14:00.87,volley-flashback,,0000,0000,0000,,once you've actually done \Neverything you possibly can.
+Dialogue: 0,1:14:02.58,1:14:06.90,volley-flashback,coach,0000,0000,0000,,Rather than despairing and giving up\N because you're not a genius,
+Dialogue: 0,1:14:06.90,1:14:10.24,volley-flashback,coach,0000,0000,0000,,believe that your strength \Nis not limited to this,
+Dialogue: 0,1:14:10.24,1:14:13.42,volley-flashback,,0000,0000,0000,,and continue on the path \Nstraight ahead of you.
+Dialogue: 0,1:14:13.42,1:14:16.94,volley-flashback,coach,0000,0000,0000,,It may be harsh to say so, but...
+Dialogue: 0,1:14:19.97,1:14:23.00,volley-main,others,0000,0000,0000,,Kageyama!
+Dialogue: 0,1:14:23.97,1:14:24.96,volley-main,oika,0000,0000,0000,,But...
+Dialogue: 0,1:14:31.46,1:14:32.76,volley-main,oika,0000,0000,0000,,I won't lose!
+Dialogue: 0,1:14:35.07,1:14:37.69,volley-main-top,cheer,0000,0000,0000,,Go, go, go, go, go, go, Seijoh!
+Dialogue: 0,1:14:35.07,1:14:40.07,sei-bnnner,sign,0000,0000,0000,,Rule the Court
+Dialogue: 0,1:14:37.69,1:14:40.62,volley-main-top,cheer,0000,0000,0000,,Push it, push it, push it, \Npush it, push it, Seijoh!
+Dialogue: 0,1:14:40.07,1:14:42.78,volley-main,shima,0000,0000,0000,,Push it, push it, Karasuno!
+Dialogue: 0,1:14:40.07,1:14:42.78,volley-main,taki,0000,0000,0000,,Go, go, Karasuno!
+Dialogue: 0,1:14:40.62,1:14:44.29,volley-main-top,sae,0000,0000,0000,,Put everything you've got into it! Do it!
+Dialogue: 0,1:14:42.78,1:14:44.29,volley-main,both,0000,0000,0000,,Hey, say it together!
+Dialogue: 0,1:14:44.84,1:14:46.52,volley-main,tana,0000,0000,0000,,Suga-san, nice serve!
+Dialogue: 0,1:14:52.95,1:14:53.52,volley-main,hana,0000,0000,0000,,The front!
+Dialogue: 0,1:14:53.52,1:14:54.59,volley-main,kinda,0000,0000,0000,,Iwaizumi-san!
+Dialogue: 0,1:14:54.59,1:14:56.51,volley-internal,kei,0000,0000,0000,,All right! He was off balance!
+Dialogue: 0,1:15:00.26,1:15:01.72,volley-main,,0000,0000,0000,,Damn it!
+Dialogue: 0,1:15:01.72,1:15:03.47,volley-main,nishi,0000,0000,0000,,Ryu!
+Dialogue: 0,1:15:03.47,1:15:04.33,volley-main,enn,0000,0000,0000,,Go!
+Dialogue: 0,1:15:04.33,1:15:05.56,volley-internal,enn,0000,0000,0000,,Finish it now!
+Dialogue: 0,1:15:14.00,1:15:16.69,volley-main-top,yaha,0000,0000,0000,,Hanamaki-san!
+Dialogue: 0,1:15:14.61,1:15:15.92,volley-main,taki,0000,0000,0000,,They got it!
+Dialogue: 0,1:15:15.92,1:15:16.69,volley-main,,0000,0000,0000,,But...
+Dialogue: 0,1:15:17.95,1:15:18.84,volley-main,shima,0000,0000,0000,,It's off!
+Dialogue: 0,1:15:18.84,1:15:19.86,volley-main,hana,0000,0000,0000,,We're counting on you, Oikawa!
+Dialogue: 0,1:15:20.24,1:15:22.25,volley-main,both,0000,0000,0000,,Chance ball!
+Dialogue: 0,1:15:34.63,1:15:36.05,volley-internal,kei,0000,0000,0000,,A super-long
+Dialogue: 0,1:15:36.64,1:15:39.43,volley-internal,,0000,0000,0000,,and fast set up from outside the court...
+Dialogue: 0,1:15:39.72,1:15:41.18,volley-internal,kei,0000,0000,0000,,#4's coming in!
+Dialogue: 0,1:15:43.58,1:15:45.97,volley-internal,oika,0000,0000,0000,,Talent is something you make bloom.
+Dialogue: 0,1:15:46.55,1:15:48.71,volley-internal,oika,0000,0000,0000,,Instinct is something you polish!
+Dialogue: 0,1:15:51.67,1:15:52.92,volley-internal,oika,0000,0000,0000,,Right on!
+Dialogue: 0,1:15:56.16,1:15:57.13,volley-main,sawa,0000,0000,0000,,Damn it!
+Dialogue: 0,1:15:57.82,1:15:59.03,volley-main,guy,0000,0000,0000,,Yeah!
+Dialogue: 0,1:16:04.24,1:16:06.62,volley-internal,oika,0000,0000,0000,,Six who are strong are stronger!
+Dialogue: 0,1:16:06.62,1:16:08.83,volley-main,crowd,0000,0000,0000,,Connect!
+Dialogue: 0,1:16:08.83,1:16:11.04,volley-main,seijoh,0000,0000,0000,,Chance ball!
+Dialogue: 0,1:16:11.29,1:16:13.25,volley-internal,azu,0000,0000,0000,,Like hell...
+Dialogue: 0,1:16:13.25,1:16:15.21,volley-internal,both,0000,0000,0000,,He's gonna hit it from there?!
+Dialogue: 0,1:16:15.21,1:16:17.02,volley-internal,azu,0000,0000,0000,,...you'll get that chance!
+Dialogue: 0,1:16:26.31,1:16:27.50,volley-main,wata,0000,0000,0000,,Kyotani, nice!
+Dialogue: 0,1:16:28.52,1:16:30.73,volley-main,sawa,0000,0000,0000,,Hit it, Kageyama!
+Dialogue: 0,1:16:34.38,1:16:36.36,volley-internal,suga,0000,0000,0000,,Damn it. How lame.
+Dialogue: 0,1:16:39.28,1:16:42.99,volley-main,hina,0000,0000,0000,,Give it to me!
+Dialogue: 0,1:16:43.84,1:16:44.74,volley-internal,oika,0000,0000,0000,,Come on.
+Dialogue: 0,1:16:45.32,1:16:47.91,volley-internal,oika,0000,0000,0000,,Come at me with your ultimate weapon,
+Dialogue: 0,1:16:48.53,1:16:49.41,volley-internal,oika,0000,0000,0000,,Tobio!
+Dialogue: 0,1:17:38.02,1:17:38.84,volley-main,hina,0000,0000,0000,,All...
+Dialogue: 0,1:17:38.84,1:17:41.68,volley-main,all,0000,0000,0000,,...right!
+Dialogue: 0,1:17:45.68,1:17:47.64,scoreboard3,sign,0000,0000,0000,,Karasuno             Aoba Johsai
+Dialogue: 0,1:17:47.64,1:17:50.35,volley-main,yachi,0000,0000,0000,,Yes!
+Dialogue: 0,1:17:48.64,1:17:50.35,volley-main,sae,0000,0000,0000,,Well done!
+Dialogue: 0,1:17:50.35,1:17:52.22,volley-main,sawa,0000,0000,0000,,All right! Let's do our greetings.
+Dialogue: 0,1:17:52.22,1:17:53.06,volley-main,all,0000,0000,0000,,Right!
+Dialogue: 0,1:18:02.44,1:18:04.59,volley-main,oika,0000,0000,0000,,Now we're at one loss, one win.
+Dialogue: 0,1:18:04.59,1:18:06.20,volley-main,,0000,0000,0000,,Don't get on your high horse.
+Dialogue: 0,1:18:07.67,1:18:08.89,volley-main,kage,0000,0000,0000,,I won't.
+Dialogue: 0,1:18:19.19,1:18:21.30,volley-main-top,all,0000,0000,0000,,Thank you very much!
+Dialogue: 0,1:18:23.81,1:18:25.36,volley-main,kei,0000,0000,0000,,We did it, Sensei.
+Dialogue: 0,1:18:25.36,1:18:26.17,volley-main,take,0000,0000,0000,,Yes.
+Dialogue: 0,1:18:27.80,1:18:30.76,sign_112875_1387_Karasuno________,sign,0000,0000,0000,,Karasuno            Aoba Johsai
+Dialogue: 0,1:18:31.99,1:18:35.94,volley-main,coach,0000,0000,0000,,Say what you will, but the \Nresults are what you see.
+Dialogue: 0,1:18:36.24,1:18:38.31,volley-main,coach,0000,0000,0000,,There's no way your \Ndisappointment will subside.
+Dialogue: 0,1:18:39.40,1:18:41.67,volley-main,coach,0000,0000,0000,,I'm sure there are even \Nsome plays you regret.
+Dialogue: 0,1:18:42.80,1:18:46.07,volley-main,coach,0000,0000,0000,,With that in mind, let me just say something.
+Dialogue: 0,1:18:48.10,1:18:50.03,volley-main,coach,0000,0000,0000,,You fought well.
+Dialogue: 0,1:18:58.00,1:18:59.96,volley-main,oika,0000,0000,0000,,Let's go greet the people in the stands.
+Dialogue: 0,1:19:07.51,1:19:11.69,volley-internal,iwa,0000,0000,0000,,How can I be the ace when \NI couldn't even make that?!
+Dialogue: 0,1:19:32.87,1:19:34.47,volley-main,oika,0000,0000,0000,,Thank you very much!
+Dialogue: 0,1:19:34.83,1:19:37.79,sei-bnnner - Copy,sign,0000,0000,0000,,{\a6}Rule the Court
+Dialogue: 0,1:19:35.27,1:19:37.34,volley-main,sei,0000,0000,0000,,Thank you very much!
+Dialogue: 0,1:19:42.69,1:19:44.18,volley-main,guy,0000,0000,0000,,Damn it...
+Dialogue: 0,1:19:44.73,1:19:47.24,sign_112875_1387_Karasuno________,sign,0000,0000,0000,,Karasuno            Aoba Johsai
+Dialogue: 0,1:19:49.68,1:19:51.84,volley-main,Guy,0000,0000,0000,,You guys were awesome!
+Dialogue: 0,1:19:51.84,1:19:53.14,volley-main,Guy,0000,0000,0000,,You were so strong!
+Dialogue: 0,1:19:53.14,1:19:57.14,sign_114921_1401_Aoba_Johsai_3rd_,Sign,0000,0000,0000,,Aoba Johsai High School Third-Year Wing Spiker\N{\fs24}Yuda Kaneo
+Dialogue: 0,1:19:53.14,1:19:57.14,volley-main-top,Guy,0000,0000,0000,,You guys basically won! You won!
+Dialogue: 0,1:19:57.62,1:19:59.28,volley-main,Guy,0000,0000,0000,,Yuda, what are you talking about?
+Dialogue: 0,1:19:59.28,1:20:00.89,volley-main,Guy 2,0000,0000,0000,,Calm down!
+Dialogue: 0,1:20:00.89,1:20:05.44,volley-main,Oikawa,0000,0000,0000,,Man... Seeing Yudacchi \Nseriously calms me down.
+Dialogue: 0,1:20:01.23,1:20:05.44,volley-main-top,Yuda,0000,0000,0000,,Hajime!
+Dialogue: 0,1:20:05.44,1:20:06.55,volley-main,Guy,0000,0000,0000,,Yeah...
+Dialogue: 0,1:20:07.07,1:20:11.45,sign_115255_1408_Chindochu_Chines,Sign,0000,0000,0000,,Chindochu\NChinese Ramen & Gyoza
+Dialogue: 0,1:20:09.64,1:20:11.45,volley-main,Oika,0000,0000,0000,,Can I get more noodles, Mister?
+Dialogue: 0,1:20:12.36,1:20:16.07,volley-main,guy,0000,0000,0000,,Seriously? Sensei treated us \Nto food earlier.
+Dialogue: 0,1:20:16.07,1:20:19.64,volley-main,Oika,0000,0000,0000,,Shut up! I need to eat right now!
+Dialogue: 0,1:20:19.64,1:20:22.08,volley-main,Guy,0000,0000,0000,,Gross! Who do you think you are?!
+Dialogue: 0,1:20:19.64,1:20:24.23,volley-main-top,Guy,0000,0000,0000,,I couldn't get the ball \Nto you, Matsukawa-san...
+Dialogue: 0,1:20:22.08,1:20:24.57,volley-main,Guy,0000,0000,0000,,Kindaichi, blow your nose.
+Dialogue: 0,1:20:25.48,1:20:26.96,volley-main,Guy,0000,0000,0000,,Where are Kunimi and Kyotani?
+Dialogue: 0,1:20:26.96,1:20:28.17,volley-main,Guy,0000,0000,0000,,They went home.
+Dialogue: 0,1:20:30.04,1:20:31.48,volley-main,Oika,0000,0000,0000,,Thanks for the food!
+Dialogue: 0,1:20:31.48,1:20:32.90,volley-main,Guys,0000,0000,0000,,Thanks!
+Dialogue: 0,1:20:35.10,1:20:37.55,volley-main,Guy,0000,0000,0000,,Um, we'll take our leave now.
+Dialogue: 0,1:20:37.55,1:20:38.77,volley-main,Guys,0000,0000,0000,,We'll take our leave.
+Dialogue: 0,1:20:38.77,1:20:40.89,volley-main,Guy,0000,0000,0000,,Yeah, see you later.
+Dialogue: 0,1:20:41.54,1:20:43.21,volley-main,Oika,0000,0000,0000,,Shit! Shit!
+Dialogue: 0,1:20:43.75,1:20:46.60,volley-main,Guy,0000,0000,0000,,That's his 53rd "shit" today.
+Dialogue: 0,1:20:46.60,1:20:47.82,volley-main,Guy,0000,0000,0000,,At least he's not constipated.
+Dialogue: 0,1:20:47.82,1:20:49.45,volley-main,Guy,0000,0000,0000,,He's definitely a shitty guy.
+Dialogue: 0,1:20:49.45,1:20:52.24,volley-main,Oika,0000,0000,0000,,Well, shit, I'm pissed off!
+Dialogue: 0,1:20:52.80,1:20:56.34,volley-main,Oika,0000,0000,0000,,We definitely had a team that could've \Nmade it to nationals this time.
+Dialogue: 0,1:20:56.92,1:21:00.20,volley-main,Guy,0000,0000,0000,,Well, even if we made it, we might've gotten \Nour asses kicked right when we got there.
+Dialogue: 0,1:21:00.20,1:21:01.72,volley-main,Oika,0000,0000,0000,,No way!
+Dialogue: 0,1:21:01.72,1:21:04.21,volley-main,,0000,0000,0000,,Makki! Quit being obsequious!
+Dialogue: 0,1:21:04.51,1:21:06.99,volley-main,Guy,0000,0000,0000,,The third-years seem okay.
+Dialogue: 0,1:21:06.99,1:21:09.52,volley-main,,0000,0000,0000,,I thought they might be a bit more depressed.
+Dialogue: 0,1:21:09.52,1:21:12.92,volley-main,Guy,0000,0000,0000,,They were pretty down during \Nthe meeting after the match.
+Dialogue: 0,1:21:13.80,1:21:19.11,volley-main,Guy,0000,0000,0000,,Once we get home and we're alone,\Nwe'll all start feeling helpless.
+Dialogue: 0,1:21:22.52,1:21:24.65,volley-main,Guy,0000,0000,0000,,Cheer up, Hajime.
+Dialogue: 0,1:21:25.02,1:21:27.18,volley-main,,0000,0000,0000,,Your forehead wrinkles are \Nway too intense right now.
+Dialogue: 0,1:21:27.18,1:21:28.11,volley-main,Haji,0000,0000,0000,,I know, damn it!
+Dialogue: 0,1:21:28.95,1:21:34.35,volley-main,Oika,0000,0000,0000,,Sawamura-kun's receives, \NBaldy's follows, Goatee's spikes,
+Dialogue: 0,1:21:34.35,1:21:37.80,volley-main,,0000,0000,0000,,Watacchi's receives, Mad Dog-chan's follows,
+Dialogue: 0,1:21:37.80,1:21:41.20,volley-main,,0000,0000,0000,,Tobio's direct attacks, \Nand Kindaichi's blocks...
+Dialogue: 0,1:21:41.20,1:21:43.83,volley-main,Oika,0000,0000,0000,,Everyone was giving 120 percent back there.
+Dialogue: 0,1:21:44.44,1:21:49.36,volley-main,Oika,0000,0000,0000,,But in the end, Karasuno \Nwas just slightly above us!
+Dialogue: 0,1:21:49.36,1:21:50.55,volley-main,Oika,0000,0000,0000,,Just a little bit!
+Dialogue: 0,1:21:51.97,1:21:53.63,volley-main,Oika,0000,0000,0000,,But most of all, Iwa-chan,
+Dialogue: 0,1:21:53.63,1:21:58.30,volley-main,Oika,0000,0000,0000,,you should praise yourself for hitting \Nthat set with absolutely perfect timing.
+Dialogue: 0,1:21:59.68,1:22:00.99,volley-main,haji,0000,0000,0000,,This all pisses me off even more
+Dialogue: 0,1:22:00.99,1:22:03.53,volley-main,,0000,0000,0000,,because both the toss and my \Ntiming were absolutely perfect!
+Dialogue: 0,1:22:03.53,1:22:04.52,volley-main,Oika,0000,0000,0000,,Damn straight!
+Dialogue: 0,1:22:04.52,1:22:07.50,volley-main,Oika,0000,0000,0000,,But you should yell at me \Nmore for not being able
+Dialogue: 0,1:22:07.50,1:22:09.82,volley-main,,0000,0000,0000,,to get that last ball,\Neven though I reacted to it!
+Dialogue: 0,1:22:09.82,1:22:11.48,volley-main,Oika,0000,0000,0000,,I'm way more pissed off!
+Dialogue: 0,1:22:12.56,1:22:14.40,volley-main,Guy,0000,0000,0000,,Why are you guys competing over this?
+Dialogue: 0,1:22:14.40,1:22:16.45,volley-main,Guy,0000,0000,0000,,Nice spin.
+Dialogue: 0,1:22:18.12,1:22:19.59,volley-main,Guy,0000,0000,0000,,Anyway...
+Dialogue: 0,1:22:19.99,1:22:21.98,volley-main,Guy,0000,0000,0000,,Weren't we heading home?
+Dialogue: 0,1:22:25.37,1:22:27.83,volley-main,Guy,0000,0000,0000,,Crap. I'm going to puke up my ramen...
+Dialogue: 0,1:22:30.14,1:22:31.74,volley-main,Guy,0000,0000,0000,,Ow!
+Dialogue: 0,1:22:32.68,1:22:35.36,volley-main,Guy,0000,0000,0000,,Oikawa! Stop spiking for real!
+Dialogue: 0,1:22:35.36,1:22:37.05,volley-main,Haji,0000,0000,0000,,My sides hurt...
+Dialogue: 0,1:22:37.62,1:22:40.96,volley-main,Guy,0000,0000,0000,,We should've grabbed some of \Nthe first or second-years.
+Dialogue: 0,1:22:40.96,1:22:43.69,volley-main,Guy,0000,0000,0000,,We don't really have enough \Nwith just the third-years.
+Dialogue: 0,1:22:43.69,1:22:45.02,volley-main,Guy,0000,0000,0000,,Let them get their rest.
+Dialogue: 0,1:22:46.50,1:22:47.69,volley-main,Guy,0000,0000,0000,,Got it!
+Dialogue: 0,1:22:48.66,1:22:50.42,volley-main,Guy,0000,0000,0000,,No feints! No feints!
+Dialogue: 0,1:22:51.41,1:22:52.98,volley-main,Guy,0000,0000,0000,,No fair!
+Dialogue: 0,1:22:55.86,1:22:59.20,volley-main,Guy,0000,0000,0000,,We should probably start cleaning up, \Nor someone's gonna come by soon.
+Dialogue: 0,1:23:01.25,1:23:03.26,volley-main,Oika,0000,0000,0000,,Guys, do you have a sec?
+Dialogue: 0,1:23:05.83,1:23:07.04,volley-main,Guy,0000,0000,0000,,Hey, don't do it!
+Dialogue: 0,1:23:07.04,1:23:09.31,volley-main,Guy,0000,0000,0000,,We're trying to end this on a good note!
+Dialogue: 0,1:23:09.31,1:23:10.92,volley-main,,0000,0000,0000,,Let's just let everything end peacefully!
+Dialogue: 0,1:23:10.92,1:23:11.83,volley-main,Oika,0000,0000,0000,,Shut up!
+Dialogue: 0,1:23:12.38,1:23:16.09,volley-main,Oika,0000,0000,0000,,Thank you for the last three years!
+Dialogue: 0,1:23:26.79,1:23:28.76,volley-main,Guy,0000,0000,0000,,Damn it, I told you...
+Dialogue: 0,1:23:59.78,1:24:03.85,volley-main,Haji,0000,0000,0000,,You probably won't become truly \Nhappy until you're a geezer.
+Dialogue: 0,1:24:03.85,1:24:06.71,volley-main,Oika,0000,0000,0000,,The hell?! What kind of curse is that?!
+Dialogue: 0,1:24:07.18,1:24:09.98,volley-main,Haji,0000,0000,0000,,No matter what kind of \Ntournaments you'll win,
+Dialogue: 0,1:24:09.98,1:24:12.48,volley-main,,0000,0000,0000,,you'll never be completely satisfied.
+Dialogue: 0,1:24:12.48,1:24:16.35,volley-main,Haji,0000,0000,0000,,You'll be that annoying guy who \Nchases volleyball forever.
+Dialogue: 0,1:24:16.35,1:24:19.15,volley-main,Oika,0000,0000,0000,,You always have to throw \Nin an insult, don't you?
+Dialogue: 0,1:24:19.59,1:24:22.22,volley-main,Haji,0000,0000,0000,,But keep going without a second thought.
+Dialogue: 0,1:24:28.12,1:24:32.00,volley-main,Haji,0000,0000,0000,,I couldn't be prouder to \Nhave you as a partner,
+Dialogue: 0,1:24:32.00,1:24:33.79,volley-main,Haji,0000,0000,0000,,and you're the absolute best setter!
+Dialogue: 0,1:24:34.44,1:24:37.59,volley-main,Haji,0000,0000,0000,,Even if we end up on different teams, \Nthose facts will never change.
+Dialogue: 0,1:24:42.80,1:24:45.93,volley-main,Haji,0000,0000,0000,,But I'll still give my all to defeat you.
+Dialogue: 0,1:24:49.81,1:24:51.89,volley-main,Oika,0000,0000,0000,,Bring it on.
+Dialogue: 0,1:25:29.88,1:25:31.77,volley-main,Mom,0000,0000,0000,,Settle down, Shigeru!
+Dialogue: 0,1:25:31.77,1:25:33.81,sign_123040_1489_Karasuno_,Sign,0000,0000,0000,,Karasuno
+Dialogue: 0,1:25:31.77,1:25:33.81,sign_123040_1490_Date_Tech,Sign,0000,0000,0000,,Date Tech
+Dialogue: 0,1:28:50.34,1:28:51.68,volley-main,tana,0000,0000,0000,,Hey.
+Dialogue: 0,1:28:51.68,1:28:53.04,volley-main,tana,0000,0000,0000,,What the hell are you doing?
+Dialogue: 0,1:28:53.04,1:28:55.14,volley-main,,0000,0000,0000,,Hurry up and load your \Nyour stuff onto the bus.
+Dialogue: 0,1:28:55.67,1:28:57.69,volley-main,yachi,0000,0000,0000,,What's the matter, you two?
+Dialogue: 0,1:29:00.13,1:29:03.34,volley-flashback,ushi,0000,0000,0000,,Infertile soil will not \Nbring forth splendid fruit.
+Dialogue: 0,1:29:05.80,1:29:09.35,volley-main,hina,0000,0000,0000,,I'll show you just how much \Nwe can grow from the concrete.
+Dialogue: 0,1:29:09.82,1:29:17.70,board,sign,0000,0000,0000,,Today's Events
+Dialogue: 0,1:29:12.93,1:29:14.76,volley-main,yachi,0000,0000,0000,,Ah, w-wait!
+Dialogue: 0,1:29:17.70,1:29:23.33,notepad,sign,0000,0000,0000,,The Japanese National\NHigh School Volleyball Tournament\N\NMiyagi Prefecture Qualifiers (Boys)\N\N\N{\fs25}Finals\N\N\N \N{\fs32}Shiratorizawa vs. Karasuno
+Dialogue: 0,1:29:31.84,1:29:32.88,sign_128796_1491_Finally___,Sign,0000,0000,0000,,Finally...
+Dialogue: 0,1:29:32.39,1:29:35.30,volley-main,Hina,0000,0000,0000,,We'll defeat you and go to nationals.
+Dialogue: 0,1:29:34.18,1:29:35.30,sign_128852_1493_Miyagi_Prefectur,Sign,0000,0000,0000,,Miyagi Prefecture Qualifiers\N{\fs30}Finals
+Dialogue: 0,1:29:36.10,1:29:39.56,volley-main,Ushi,0000,0000,0000,,For the first time, I want to \Ncompletely and utterly crush you.
+Dialogue: 0,1:29:37.93,1:29:38.43,fly,Sign,0000,0000,0000,,Fly
+Dialogue: 0,1:29:37.93,1:29:38.43,sign_128942_1495_Karasuno_High_Sc,Sign,0000,0000,0000,,Karasuno High School\NVolleyball Club
+Dialogue: 0,1:29:38.43,1:29:38.93,sign_128954_1496_Be_Courageous_Wa,Sign,0000,0000,0000,,Be Courageous Warriors\N{\fs20}Shiratorizawa Academy Volleyball Club
+Dialogue: 0,1:29:39.56,1:29:40.24,volley-main,Kage,0000,0000,0000,,We're gonna win.
+Dialogue: 0,1:29:40.24,1:29:40.77,volley-main,Hina,0000,0000,0000,,Yeah!
+Dialogue: 0,1:29:40.77,1:29:42.60,volley-main,Take,0000,0000,0000,,All right, everyone, the time has come!
+Dialogue: 0,1:29:42.60,1:29:43.27,sign_128796_1491_Finally___,Sign,0000,0000,0000,,Who will
+Dialogue: 0,1:29:42.60,1:29:43.53,volley-main,Hina,0000,0000,0000,,Give it to me!
+Dialogue: 0,1:29:43.53,1:29:44.19,volley-main,Both,0000,0000,0000,,Let's go...
+Dialogue: 0,1:29:44.19,1:29:45.06,sign_128796_1491_Finally___,Sign,0000,0000,0000,,win?
+Dialogue: 0,1:29:45.06,1:29:46.26,volley-main,All,0000,0000,0000,,The spring tournament!
+Dialogue: 0,1:29:45.06,1:29:47.36,sign_5089_51_Haikyu_____Geniu,Sign,0000,0000,0000,,Haikyu!!
+Dialogue: 0,1:29:45.06,1:29:47.36,sign_129113_1507__The_Battle_of_C,Sign,0000,0000,0000,,"The Battle of Concepts"

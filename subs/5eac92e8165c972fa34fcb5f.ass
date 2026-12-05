@@ -1,0 +1,781 @@
+[Script Info]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1280
+PlayResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,PTSansReQ,53,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,2.4,0.8,2,120,120,39,1
+Style: Title,Lilly,81,&H00E7E1DE,&H000000FF,&H00727272,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,10,10,10,1
+Style: Yosuga no Sora,Amaranth,48,&H00FFFFFF,&H000000FF,&H0082717B,&H00000000,0,0,0,0,100,100,0,0,1,3.6,0,7,46,0,30,1
+Style: Credits,Ayar,30,&H00FFFFFF,&H000000FF,&H257C7C7C,&H96000000,0,0,0,0,100,100,0,0,1,2.2,0,8,0,0,0,1
+Style: Credits-L,Ayar,30,&H00FFFFFF,&H000000FF,&H257C7C7C,&H96000000,0,0,0,0,100,100,0,0,1,2.2,0,9,0,0,0,1
+Style: Credits-R,Ayar,30,&H00FFFFFF,&H000000FF,&H257C7C7C,&H96000000,0,0,0,0,100,100,0,0,1,2.2,0,7,0,0,0,1
+Style: Signs,PT Mono,40,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 9,0:00:07.75,0:00:09.05,Default,,0,0,0,,Morning!
+Dialogue: 9,0:00:09.05,0:00:11.05,Default,,0,0,0,,{\an8}Morning!
+Dialogue: 9,0:00:12.80,0:00:14.78,Default,,0,0,0,,Very impressive, Sakura{**-chan}!
+Dialogue: 9,0:00:15.80,0:00:19.44,Default,,0,0,0,,That's a new yard-to-classroom record.
+Dialogue: 9,0:00:22.89,0:00:24.94,Default,,0,0,0,,I'm just glad {*}Mr Terada{*Terada-sensei}'s not here yet.
+Dialogue: 9,0:00:25.28,0:00:28.33,Default,,0,0,0,,But I guess I'm the last one in again.
+Dialogue: 9,0:00:28.33,0:00:29.95,Default,,0,0,0,,Well, actually...
+Dialogue: 9,0:00:33.78,0:00:35.03,Default,,0,0,0,,Good morning!
+Dialogue: 9,0:00:35.03,0:00:36.33,Default,,0,0,0,,Syaoran{**-kun}?
+Dialogue: 9,0:00:38.32,0:00:42.63,Default,,0,0,0,,It's not often you get in after me.
+Dialogue: 9,0:00:44.38,0:00:47.42,Default,,0,0,0,,I had to take a phone call this morning.
+Dialogue: 9,0:00:48.71,0:00:49.84,Default,,0,0,0,,Who from?
+Dialogue: 9,0:00:50.55,0:00:53.30,Default,,0,0,0,,From my mother in Hong Kong.
+Dialogue: 9,0:00:53.64,0:00:54.97,Default,,0,0,0,,Did she need something?
+Dialogue: 9,0:01:02.88,0:01:04.52,Default,,0,0,0,,Syaoran{**-kun}?
+Dialogue: 9,0:01:10.20,0:01:11.61,Default,,0,0,0,,Take your seats, everyone!
+Dialogue: 9,0:01:11.61,0:01:12.94,Default,,0,0,0,,Yes, sir!
+Dialogue: 9,0:01:17.78,0:01:20.83,Default,,0,0,0,,I have some sad news for you all today.
+Dialogue: 9,0:01:23.83,0:01:27.21,Default,,0,0,0,,Hiiragizawa Eriol{**-kun} will be returning home to England.
+Dialogue: 9,0:01:27.79,0:01:29.92,Default,,0,0,0,,What?
+Dialogue: 9,0:01:30.86,0:01:31.69,Default,,0,0,0,,{\an8}No way...
+Dialogue: 9,0:01:31.69,0:01:32.44,Default,,0,0,0,,{\an8}That sucks.
+Dialogue: 9,0:01:32.44,0:01:33.17,Default,,0,0,0,,{\an8}Oh...
+Dialogue: 9,0:01:33.17,0:01:34.59,Default,,0,0,0,,{\an8}I'm gonna miss him!
+Dialogue: 9,0:01:43.54,0:01:48.06,Default,,0,0,0,,But I still haven't done anything to thank you yet.
+Dialogue: 9,0:01:48.85,0:01:52.48,Default,,0,0,0,,I'm the one who should be thanking you.
+Dialogue: 9,0:01:52.82,0:01:54.39,Default,,0,0,0,,That's not true!
+Dialogue: 9,0:01:55.29,0:01:56.69,Default,,0,0,0,,Say, Sakura{**-san}...
+Dialogue: 9,0:01:58.24,0:02:02.03,Default,,0,0,0,,{\q2}How did you feel when you heard\NI was returning to England?
+Dialogue: 9,0:02:05.65,0:02:07.61,Default,,0,0,0,,Well... it made me feel sad.
+Dialogue: 9,0:02:10.00,0:02:11.38,Default,,0,0,0,,I have a favour to ask of you.
+Dialogue: 9,0:02:14.58,0:02:16.64,Default,,0,0,0,,When something similar happens again,
+Dialogue: 9,0:02:17.25,0:02:21.05,Default,,0,0,0,,{\q2}when it comes to pass that\Nsomeone dear to you has to leave...
+Dialogue: 9,0:02:21.05,0:02:22.78,Default,,0,0,0,,Think about how it makes you feel.
+Dialogue: 9,0:02:23.48,0:02:27.89,Default,,0,0,0,,{\q2}And I want you to think about\Nhow different it feels to me leaving.
+Dialogue: 9,0:02:29.29,0:02:34.77,Default,,0,0,0,,{\q2}If you do, it will become clear who is\Nmost important to you – your number one.
+Dialogue: 9,0:02:36.19,0:02:37.90,Default,,0,0,0,,What do you mean?
+Dialogue: 9,0:02:40.99,0:02:42.87,Default,,0,0,0,,You'll understand soon enough.
+Dialogue: 9,0:03:03.85,0:03:05.30,Default,,0,0,0,,Hi, Syaoran{**-kun}!
+Dialogue: 9,0:03:06.47,0:03:08.43,Default,,0,0,0,,How'd you know I was here?
+Dialogue: 9,0:03:08.43,0:03:09.93,Default,,0,0,0,,Just a feeling.
+Dialogue: 9,0:03:09.93,0:03:11.85,Default,,0,0,0,,Hey, wanna go home together?
+Dialogue: 9,0:03:12.23,0:03:14.36,Default,,0,0,0,,Uh... sure.
+Dialogue: 9,0:03:21.15,0:03:24.24,Default,,0,0,0,,It's gonna be sad when Eriol{**-kun} leaves, huh?
+Dialogue: 9,0:03:24.24,0:03:25.78,Default,,0,0,0,,Yeah, it is.
+Dialogue: 9,0:03:25.78,0:03:27.83,Default,,0,0,0,,Oh, I almost forgot!
+Dialogue: 9,0:03:27.83,0:03:32.58,Default,,0,0,0,,{\q2}What was it you wanted to tell me\Nafter we got back from Tokyo Tower?
+Dialogue: 9,0:03:51.68,0:03:54.07,Default,,0,0,0,,It's that...
+Dialogue: 9,0:04:02.29,0:04:03.37,Default,,0,0,0,,I...
+Dialogue: 9,0:04:04.11,0:04:05.53,Default,,0,0,0,,I love you.
+Dialogue: 9,0:04:06.37,0:04:07.03,Default,,0,0,0,,What?
+Dialogue: 9,0:04:09.52,0:04:11.33,Default,,0,0,0,,You're the one...
+Dialogue: 9,0:04:12.04,0:04:13.29,Default,,0,0,0,,that I love most of all.
+Dialogue: 9,0:04:21.42,0:04:23.47,Default,,0,0,0,,That's all I wanted to say.
+Dialogue: 9,0:04:28.26,0:04:29.72,Default,,0,0,0,,Take care getting home, okay?
+Dialogue: 9,0:04:37.81,0:04:41.07,Default,,0,0,0,,Did you hear {*}Miss Mizuki{*Mizuki-sensei}'s come back?
+Dialogue: 9,0:04:41.07,0:04:42.44,Default,,0,0,0,,Yeah.
+Dialogue: 9,0:04:42.44,0:04:46.28,Default,,0,0,0,,{\q2}I was surprised to hear\Nshe and Hiiragizawa{**-kun} knew each other.
+Dialogue: 9,0:04:46.28,0:04:47.07,Default,,0,0,0,,Yeah.
+Dialogue: 9,0:04:47.91,0:04:49.99,Default,,0,0,0,,It all comes back to that Clow Reed, huh?
+Dialogue: 9,0:04:49.99,0:04:53.20,Default,,0,0,0,,He sure caused a lot of trouble.
+Dialogue: 9,0:04:53.20,0:04:55.58,Default,,0,0,0,,Well, I'm grateful to him.
+Dialogue: 9,0:04:56.75,0:05:00.55,Default,,0,0,0,,After all, if he hadn't created my true self,
+Dialogue: 9,0:05:00.55,0:05:03.83,Default,,0,0,0,,I never would have met Sakura{**-chan}... or you.
+Dialogue: 9,0:05:07.30,0:05:10.35,Default,,0,0,0,,Is Sakura{**-chan} still cooped up in her room?
+Dialogue: 9,0:05:10.81,0:05:13.18,Default,,0,0,0,,Has been ever since she got home.
+Dialogue: 9,0:05:13.86,0:05:15.81,Default,,0,0,0,,Did something happen to her?
+Dialogue: 9,0:05:15.81,0:05:17.77,Default,,0,0,0,,You bet it did.
+Dialogue: 9,0:05:17.77,0:05:18.90,Default,,0,0,0,,You know what's going on?
+Dialogue: 9,0:05:22.15,0:05:23.66,Default,,0,0,0,,I knew all along this'd happen.
+Dialogue: 9,0:05:24.61,0:05:26.87,Default,,0,0,0,,And I know what'll happen next too.
+Dialogue: 9,0:05:27.24,0:05:28.87,Default,,0,0,0,,That's why I never liked that punk.
+Dialogue: 9,0:05:28.87,0:05:31.04,Default,,0,0,0,,Not since the moment we met.
+Dialogue: 9,0:05:31.83,0:05:34.79,Default,,0,0,0,,What's wrong, Sakura?
+Dialogue: 9,0:05:34.79,0:05:38.21,Default,,0,0,0,,Does your tummy hurt? You got a fever?
+Dialogue: 9,0:05:38.83,0:05:40.13,Default,,0,0,0,,That's not it.
+Dialogue: 9,0:05:41.04,0:05:42.50,Default,,0,0,0,,I'm all right.
+Dialogue: 9,0:05:44.54,0:05:47.56,Default,,0,0,0,,{\i1}You're the one... that I love most of all.
+Dialogue: 9,0:05:48.63,0:05:50.26,Default,,0,0,0,,{\i1}Syaoran{**-kun}...
+Dialogue: 9,0:05:51.76,0:05:56.60,Default,,0,0,0,,{\i1}And how do {\i0}I{\i1} feel about him?
+Dialogue: 9,0:05:57.60,0:05:58.97,Default,,0,0,0,,{\i1}Well, I like him.
+Dialogue: 9,0:05:58.97,0:06:00.86,Default,,0,0,0,,{\i1}We're friends, after all.
+Dialogue: 9,0:06:00.86,0:06:03.20,Default,,0,0,0,,{\i1}But is that all he means to me?
+Dialogue: 9,0:06:03.90,0:06:05.19,Default,,0,0,0,,{\i1}No, that's not it.
+Dialogue: 9,0:06:05.19,0:06:08.15,Default,,0,0,0,,{\i1}It's different... but how {\i0}do{\i1} I feel about him?
+Dialogue: 9,0:06:08.15,0:06:11.50,Default,,0,0,0,,{\i1}It's not like how I felt for Yukito{**-san}, so...
+Dialogue: 9,0:06:12.58,0:06:14.08,Default,,0,0,0,,{\i1}What {\i0}is{\i1} this feeling, then?
+Dialogue: 9,0:06:20.42,0:06:22.00,Default,,0,0,0,,So you're leaving today?
+Dialogue: 9,0:06:22.67,0:06:23.63,Default,,0,0,0,,Indeed.
+Dialogue: 9,0:06:23.63,0:06:25.34,Default,,0,0,0,,We'll miss you a lot.
+Dialogue: 9,0:06:25.34,0:06:28.34,Default,,0,0,0,,I wish we could've seen you off at the airport.
+Dialogue: 9,0:06:28.34,0:06:30.89,Default,,0,0,0,,Don't feel bad. You have classes, after all.
+Dialogue: 9,0:06:30.89,0:06:32.26,Default,,0,0,0,,We appreciate the thought.
+Dialogue: 9,0:06:32.80,0:06:35.39,Default,,0,0,0,,Do you mind if I keep writing letters?
+Dialogue: 9,0:06:35.68,0:06:37.22,Default,,0,0,0,,I'd love that!
+Dialogue: 9,0:06:37.22,0:06:39.23,Default,,0,0,0,,I looking forward to reading them.{whoa there, poindexter, don't recall her saying she'd send you any}
+Dialogue: 9,0:06:39.23,0:06:40.02,Default,,0,0,0,,That reminds me!
+Dialogue: 9,0:06:40.73,0:06:44.61,Default,,0,0,0,,Here you go – I brought you some souvenirs from England.
+Dialogue: 9,0:06:45.23,0:06:46.73,Default,,0,0,0,,Thank you very much!
+Dialogue: 9,0:06:47.27,0:06:48.86,Default,,0,0,0,,Thank you very much!
+Dialogue: 9,0:06:49.32,0:06:51.24,Default,,0,0,0,,And this one's for Li{**-kun}.
+Dialogue: 9,0:06:52.78,0:06:56.12,Default,,0,0,0,,{\q2}Apparently something came up this morning,\Nand he couldn't make it.
+Dialogue: 9,0:06:56.75,0:06:58.50,Default,,0,0,0,,I – I see.
+Dialogue: 9,0:06:58.91,0:07:01.28,Default,,0,0,0,,Hey, we'd better get going!
+Dialogue: 9,0:07:03.50,0:07:06.79,Default,,0,0,0,,Please remember what I told you earlier.
+Dialogue: 9,0:07:07.80,0:07:10.80,Default,,0,0,0,,Until we meet again.
+Dialogue: 9,0:07:15.68,0:07:17.81,Default,,0,0,0,,See you later!
+Dialogue: 9,0:07:18.71,0:07:23.49,Default,,0,0,0,,{\q2}Aw man, I won't be able to mess with Touya{**-kun}\Nand Tsukishiro{**-kun} once we're back in England!
+Dialogue: 9,0:07:23.49,0:07:26.01,Default,,0,0,0,,You mean mess {\i1}around{\i0} with them.
+Dialogue: 9,0:07:26.01,0:07:28.81,Default,,0,0,0,,Nope, messing with Touya{**-kun}{*} {*\N}and Tsukishiro{**-kun} is the best fun!
+Dialogue: 9,0:07:29.45,0:07:33.61,Default,,0,0,0,,I bet they'll be super lonely without me around.
+Dialogue: 9,0:07:33.61,0:07:35.70,Default,,0,0,0,,I'm pretty sure they'll be relieved.
+Dialogue: 9,0:07:36.12,0:07:37.33,Default,,0,0,0,,{\an8}Excuse me?!
+Dialogue: 9,0:07:37.33,0:07:40.70,Default,,0,0,0,,{\an8}Well, I bet {\i1}you'll{\i0} be lonely without Cerberus around!
+Dialogue: 9,0:07:40.70,0:07:43.13,Default,,0,0,0,,{\an8}What on earth do you mean by that?
+Dialogue: 9,0:07:45.71,0:07:47.75,Default,,0,0,0,,{\an8}You {\i1}lurve{\i0} Cerberus, don't you, Spinny?
+Dialogue: 9,0:07:47.75,0:07:49.42,Default,,0,0,0,,{\an8}I do not "lurve" him.
+Dialogue: 9,0:07:49.42,0:07:50.86,Default,,0,0,0,,{\an8}Whatever gave you that idea?
+Dialogue: 9,0:07:42.58,0:07:44.24,Default,,0,0,0,,May I ask you something?
+Dialogue: 9,0:07:44.24,0:07:45.09,Default,,0,0,0,,Feel free.
+Dialogue: 9,0:07:46.75,0:07:49.67,Default,,0,0,0,,Why did you create those two?
+Dialogue: 9,0:07:51.47,0:07:58.33,Default,,0,0,0,,{\q2}I knew that at the Tokyo Tower, Yue and Cerberus\Nwould attack me in order to protect Sakura{**-san}.
+Dialogue: 9,0:07:58.93,0:08:01.18,Default,,0,0,0,,I needed allies to defend me.
+Dialogue: 9,0:08:01.68,0:08:04.37,Default,,0,0,0,,But that's not the only reason, is it?
+Dialogue: 9,0:08:07.52,0:08:10.82,Default,,0,0,0,,Ruby and Spinel complete me, in a way.
+Dialogue: 9,0:08:11.40,0:08:18.14,Default,,0,0,0,,{\q2}Were they not by my side, Cerberus and Yue would be\Nforever searching for the Clow Reed inside me.
+Dialogue: 9,0:08:19.29,0:08:20.62,Default,,0,0,0,,Especially Yue.
+Dialogue: 9,0:08:22.58,0:08:24.25,Default,,0,0,0,,Of course, that's not all it is.
+Dialogue: 9,0:08:24.92,0:08:28.54,Default,,0,0,0,,I am quite fond of those two in my own way.
+Dialogue: 9,0:08:29.34,0:08:33.78,Default,,0,0,0,,{\q2}Coming from you, that must mean\Nyou love them quite dearly.
+Dialogue: 9,0:08:34.72,0:08:36.43,Default,,0,0,0,,Perhaps it does.
+Dialogue: 9,0:08:37.43,0:08:41.22,Default,,0,0,0,,I hope Sakura{**-chan}'s love finds a happy ending as well.
+Dialogue: 9,0:08:42.73,0:08:43.56,Default,,0,0,0,,No...
+Dialogue: 9,0:08:44.27,0:08:45.77,Default,,0,0,0,,This is Sakura{**-chan}, after all.
+Dialogue: 9,0:08:45.77,0:08:47.37,Default,,0,0,0,,I'm sure she'll be all right.
+Dialogue: 9,0:08:53.57,0:08:57.36,Default,,0,0,0,,I wonder what it was Li{**-kun} had to do this morning.
+Dialogue: 9,0:09:04.25,0:09:06.96,Default,,0,0,0,,T-Tomoyo{**-chan}.
+Dialogue: 9,0:09:07.96,0:09:08.96,Default,,0,0,0,,What is it?
+Dialogue: 9,0:09:10.54,0:09:13.55,Default,,0,0,0,,Um... well, actually, Syaoran{**-kun}...
+Dialogue: 9,0:09:13.96,0:09:17.30,Default,,0,0,0,,He... he told me...
+Dialogue: 9,0:09:22.06,0:09:24.44,Default,,0,0,0,,He told you he loved you, didn't he?
+Dialogue: 9,0:09:24.77,0:09:27.14,Default,,0,0,0,,Wh-What? How did you know?
+Dialogue: 9,0:09:27.14,0:09:30.06,Default,,0,0,0,,I could tell just from looking at you.
+Dialogue: 9,0:09:32.24,0:09:33.90,Default,,0,0,0,,Have you answered him?
+Dialogue: 9,0:09:33.90,0:09:35.57,Default,,0,0,0,,I don't know what to say.
+Dialogue: 9,0:09:35.57,0:09:40.24,Default,,0,0,0,,When I think about Syaoran{**-kun}, my chest gets all tight.
+Dialogue: 9,0:09:40.83,0:09:42.95,Default,,0,0,0,,And I can't think straight at all.
+Dialogue: 9,0:09:43.91,0:09:45.79,Default,,0,0,0,,I don't know {\i1}how{\i0} I feel.
+Dialogue: 9,0:09:47.41,0:09:51.84,Default,,0,0,0,,The hardest thing for people to understand is themselves.
+Dialogue: 9,0:09:53.50,0:09:56.10,Default,,0,0,0,,Especially when it comes to matters of the heart.
+Dialogue: 9,0:09:56.80,0:09:58.26,Default,,0,0,0,,Tomoyo{**-chan}...
+Dialogue: 9,0:09:59.43,0:10:04.89,Default,,0,0,0,,{\q2}You're the only one who can tell\Nwhat your heart truly feels.
+Dialogue: 9,0:10:09.45,0:10:13.47,Default,,0,0,0,,Deep down, you already know the answer.
+Dialogue: 9,0:10:20.16,0:10:23.74,Default,,0,0,0,,Are those souvenirs from the lady at Tsukimine Shrine?
+Dialogue: 9,0:10:23.74,0:10:24.56,Default,,0,0,0,,Yep.
+Dialogue: 9,0:10:28.75,0:10:30.16,Default,,0,0,0,,What's in 'em?
+Dialogue: 9,0:10:31.88,0:10:33.63,Default,,0,0,0,,It's a bear-shaped brooch!
+Dialogue: 9,0:10:33.90,0:10:35.42,Default,,0,0,0,,Oh, it's so cute!
+Dialogue: 9,0:10:35.42,0:10:38.51,Default,,0,0,0,,Aw, jeez. I was hopin' it was tucker.
+Dialogue: 9,0:10:43.93,0:10:47.18,Default,,0,0,0,,{\i1}The teddy bear I meant to give to Yukito{**-san}...
+Dialogue: 9,0:10:49.98,0:10:53.15,Default,,0,0,0,,{\i1}You ended up staying here at home, huh?
+Dialogue: 9,0:10:57.56,0:11:00.89,Default,,0,0,0,,{\i1}And this is the teddy bear Syaoran{**-kun} left behind.
+Dialogue: 9,0:11:05.08,0:11:06.93,Default,,0,0,0,,{\q2}What's up, Sakura?\NYour face is all red.
+Dialogue: 9,0:11:07.29,0:11:08.72,Default,,0,0,0,,You ain't gettin' a fever, are ya?
+Dialogue: 9,0:11:08.72,0:11:09.72,Default,,0,0,0,,N-No!
+Dialogue: 9,0:11:10.41,0:11:14.79,Default,,0,0,0,,{\q2}Anyway, I should go and give\N{*}Miss Mizuki{*Mizuki-sensei}'s souvenir to Syaoran{**-kun}!
+Dialogue: 9,0:11:19.51,0:11:23.91,Default,,0,0,0,,{\q2}Sakura starts swoonin' whenever\Nshe sees this little fella, huh.
+Dialogue: 9,0:11:26.68,0:11:30.02,Default,,0,0,0,,Was... my face really that red?
+Dialogue: 9,0:11:31.89,0:11:33.51,Default,,0,0,0,,{\i1}I...
+Dialogue: 9,0:11:33.51,0:11:34.36,Default,,0,0,0,,{\i1}I love you.
+Dialogue: 9,0:11:40.36,0:11:46.71,Default,,0,0,0,,{\i1}Tomoyo{**-chan} said I knew the answer deep down, but...
+Dialogue: 9,0:11:48.24,0:11:52.26,Default,,0,0,0,,{\i1}A-Anyway, I have to take {*}Miss Mizuki{*Mizuki-sensei}'s souvenir to Syaoran{**-kun}.
+Dialogue: 9,0:11:55.33,0:11:58.71,Default,,0,0,0,,{\i1}Oh, but... my answer...
+Dialogue: 9,0:12:03.55,0:12:05.86,Default,,0,0,0,,Is someone moving?
+Dialogue: 9,0:12:15.69,0:12:18.52,Default,,0,0,0,,U-Um... this is from {*}Miss Mizuki{*Mizuki-sensei}!
+Dialogue: 9,0:12:18.52,0:12:20.86,Default,,0,0,0,,It's a souvenir from England!
+Dialogue: 9,0:12:26.28,0:12:27.24,Default,,0,0,0,,Thanks.
+Dialogue: 9,0:12:30.83,0:12:31.83,Default,,0,0,0,,Um!
+Dialogue: 9,0:12:32.75,0:12:34.12,Default,,0,0,0,,Um...
+Dialogue: 9,0:12:37.67,0:12:40.12,Default,,0,0,0,,I-Is someone moving, I wonder?
+Dialogue: 9,0:12:41.17,0:12:43.26,Default,,0,0,0,,That sure is a lot of boxes.
+Dialogue: 9,0:12:46.09,0:12:47.01,Default,,0,0,0,,I am.
+Dialogue: 9,0:12:52.27,0:12:52.93,Default,,0,0,0,,Huh?
+Dialogue: 9,0:12:57.65,0:12:59.82,Default,,0,0,0,,I'm moving back to Hong Kong.
+Dialogue: 9,0:13:01.15,0:13:02.61,Default,,0,0,0,,Syaoran{**-kun}...
+Dialogue: 9,0:13:05.71,0:13:10.83,Default,,0,0,0,,{\q2}The reason I came to Japan in the first place\Nwas to search for the scattered Clow Cards.
+Dialogue: 9,0:13:11.70,0:13:15.71,Default,,0,0,0,,{\q2}But... but you stayed here\Neven after we gathered them all!
+Dialogue: 9,0:13:18.29,0:13:22.25,Default,,0,0,0,,Well, a whole bunch of stuff happened after that.
+Dialogue: 9,0:13:22.25,0:13:24.25,Default,,0,0,0,,But now it's all over.
+Dialogue: 9,0:13:26.88,0:13:29.89,Default,,0,0,0,,All Clow Cards became Sakura Cards.
+Dialogue: 9,0:13:34.68,0:13:36.48,Default,,0,0,0,,And it's all thanks to you.
+Dialogue: 9,0:13:37.38,0:13:39.94,Default,,0,0,0,,You know it wasn't all me!
+Dialogue: 9,0:13:39.94,0:13:43.72,Default,,0,0,0,,It was because Tomoyo{**-chan}, Kero{**-chan} and Yue{**-san} all helped me.
+Dialogue: 9,0:13:44.61,0:13:45.86,Default,,0,0,0,,And...
+Dialogue: 9,0:13:46.28,0:13:48.61,Default,,0,0,0,,I couldn't have done it without {\i1}you{\i0}, Syaoran{**-kun}!
+Dialogue: 9,0:13:53.12,0:13:55.95,Default,,0,0,0,,Hearing you say that makes me happy.
+Dialogue: 9,0:13:59.71,0:14:02.63,Default,,0,0,0,,Do you really have to go back?
+Dialogue: 9,0:14:02.63,0:14:03.34,Default,,0,0,0,,Yeah.
+Dialogue: 9,0:14:04.00,0:14:07.96,Default,,0,0,0,,{\q2}There are some things I have to\Ntake care of back in Hong Kong.
+Dialogue: 9,0:14:09.59,0:14:11.89,Default,,0,0,0,,When are you leaving?
+Dialogue: 9,0:14:15.06,0:14:15.73,Default,,0,0,0,,Tomorrow.
+Dialogue: 9,0:14:16.98,0:14:18.10,Default,,0,0,0,,Tomorrow?!
+Dialogue: 9,0:14:19.27,0:14:23.49,Default,,0,0,0,,{\q2}I was planning to stop by your house\Nif I didn't get to see you today.
+Dialogue: 9,0:14:24.02,0:14:25.82,Default,,0,0,0,,But I'm leaving tomorrow.
+Dialogue: 9,0:14:26.64,0:14:27.98,Default,,0,0,0,,No way...
+Dialogue: 9,0:14:28.70,0:14:30.36,Default,,0,0,0,,That's so sudden.
+Dialogue: 9,0:14:36.70,0:14:38.62,Default,,0,0,0,,I'm glad I came to Japan.
+Dialogue: 9,0:14:40.08,0:14:41.58,Default,,0,0,0,,I met...
+Dialogue: 9,0:14:42.25,0:14:43.58,Default,,0,0,0,,I mean,
+Dialogue: 9,0:14:44.09,0:14:45.92,Default,,0,0,0,,I got to meet {\i1}you{\i0}, Sakura.
+Dialogue: 9,0:14:50.05,0:14:51.59,Default,,0,0,0,,Excuse me!
+Dialogue: 9,0:14:51.59,0:14:54.43,Default,,0,0,0,,I need to confirm the delivery address!
+Dialogue: 9,0:14:55.47,0:14:56.31,Default,,0,0,0,,Be right there!
+Dialogue: 9,0:15:00.19,0:15:02.69,Default,,0,0,0,,If you could check this part right here...
+Dialogue: 9,0:15:03.77,0:15:05.73,Default,,0,0,0,,Yes, that's correct.
+Dialogue: 9,0:15:05.73,0:15:07.48,Default,,0,0,0,,Okay, thank you very much.
+Dialogue: 9,0:15:11.24,0:15:12.36,Default,,0,0,0,,{\i1}Sakura...
+Dialogue: 9,0:15:17.73,0:15:21.37,Default,,0,0,0,,{\i1}Syaoran{**-kun}'s going back to Hong Kong.
+Dialogue: 9,0:15:22.42,0:15:24.33,Default,,0,0,0,,{\i1}He's really leaving,
+Dialogue: 9,0:15:27.05,0:15:29.38,Default,,0,0,0,,{\i1}Will I ever see him again?
+Dialogue: 9,0:15:30.38,0:15:32.01,Default,,0,0,0,,{\i1}It hurts!
+Dialogue: 9,0:15:32.01,0:15:34.09,Default,,0,0,0,,{\i1}My heart hurts really bad!
+Dialogue: 9,0:15:35.14,0:15:38.67,Default,,0,0,0,,{\q2\i1}...when it comes to pass that\Nsomeone dear to you has to leave...
+Dialogue: 9,0:15:38.67,0:15:40.64,Default,,0,0,0,,{\i1}Think about how it makes you feel.
+Dialogue: 9,0:15:40.64,0:15:45.65,Default,,0,0,0,,{\q2\i1}And I want you to think about\Nhow different it feels to me leaving.
+Dialogue: 9,0:15:46.98,0:15:50.28,Default,,0,0,0,,{\i1}When I heard Eriol{**-kun} was going to go home,
+Dialogue: 9,0:15:50.28,0:15:52.65,Default,,0,0,0,,{\i1}it made me really sad.
+Dialogue: 9,0:15:52.65,0:15:59.41,Default,,0,0,0,,{\q2\i1}I was wondering when I'd see him,\Nthinking about writing letters, stuff like that.
+Dialogue: 9,0:15:59.41,0:16:02.12,Default,,0,0,0,,{\i1}But with Syaoran{**-kun}...
+Dialogue: 9,0:16:02.92,0:16:05.13,Default,,0,0,0,,{\i1}I'm moving back to Hong Kong.
+Dialogue: 9,0:16:09.80,0:16:10.80,Default,,0,0,0,,{\i1}I can't stand this!{I don't want him to go!}
+Dialogue: 9,0:16:16.97,0:16:19.51,Default,,0,0,0,,Well, {\i1}someone's{\i0} sure in a hurry!
+Dialogue: 9,0:16:20.02,0:16:22.48,Default,,0,0,0,,What's with the sewing kit?
+Dialogue: 9,0:16:22.48,0:16:24.02,Default,,0,0,0,,You rip something?
+Dialogue: 9,0:16:24.77,0:16:27.15,Default,,0,0,0,,No, I'm gonna make something.
+Dialogue: 9,0:16:27.15,0:16:28.11,Default,,0,0,0,,Like what?
+Dialogue: 9,0:16:29.61,0:16:30.98,Default,,0,0,0,,Something really important.
+Dialogue: 9,0:16:34.40,0:16:36.11,Default,,0,0,0,,Sakura?
+Dialogue: 9,0:16:36.11,0:16:38.87,Default,,0,0,0,,What are you doin' still up?
+Dialogue: 9,0:16:39.74,0:16:42.54,Default,,0,0,0,,I have to finish this by tomorrow!
+Dialogue: 9,0:16:42.54,0:16:47.13,Default,,0,0,0,,You've been goin' at it ever since you came back!
+Dialogue: 9,0:16:47.13,0:16:49.25,Default,,0,0,0,,You can go to bed, Kero{**-chan}.
+Dialogue: 9,0:16:57.55,0:16:59.64,Default,,0,0,0,,This must be somethin' real important to ya.
+Dialogue: 9,0:17:01.14,0:17:01.85,Default,,0,0,0,,Yeah.
+Dialogue: 9,0:17:06.27,0:17:09.06,Default,,0,0,0,,And there's nothin' I can do to help?
+Dialogue: 9,0:17:09.06,0:17:10.90,Default,,0,0,0,,I want to make it myself.
+Dialogue: 9,0:17:10.90,0:17:11.78,Default,,0,0,0,,The whole thing.
+Dialogue: 9,0:17:12.82,0:17:13.90,Default,,0,0,0,,You got it, mate.
+Dialogue: 9,0:17:16.74,0:17:19.24,Default,,0,0,0,,If I'll just get in the way, I'll hit the hay then.
+Dialogue: 9,0:17:19.24,0:17:23.41,Default,,0,0,0,,{\q2}But if there's somethin' I {\i1}can{\i0} do,\Nyou give me a shout, okay?
+Dialogue: 9,0:17:24.25,0:17:28.17,Default,,0,0,0,,I'd do anything for you, you know.
+Dialogue: 9,0:17:32.55,0:17:34.84,Default,,0,0,0,,Thanks, Kero{**-chan}.
+Dialogue: 9,0:17:34.84,0:17:35.55,Default,,0,0,0,,No worries.
+Dialogue: 9,0:17:47.77,0:17:48.90,Default,,0,0,0,,C-Come in.
+Dialogue: 9,0:17:53.36,0:17:56.32,Default,,0,0,0,,Sorry to bother you so late, Sakura{**-chan}.
+Dialogue: 9,0:17:57.10,0:17:58.45,Default,,0,0,0,,Yukito{**-san}.
+Dialogue: 9,0:18:02.24,0:18:04.58,Default,,0,0,0,,It sounds like I was in the nick of time.
+Dialogue: 9,0:18:05.66,0:18:07.58,Default,,0,0,0,,Thank you very much.
+Dialogue: 9,0:18:07.58,0:18:09.66,Default,,0,0,0,,Did you make this, Yukito{**-san}?
+Dialogue: 9,0:18:09.66,0:18:11.25,Default,,0,0,0,,I just helped out.
+Dialogue: 9,0:18:11.25,0:18:12.22,Default,,0,0,0,,It was Touya's idea.
+Dialogue: 9,0:18:12.55,0:18:15.01,Default,,0,0,0,,What? {*}Touya{*Onii-chan} did?
+Dialogue: 9,0:18:15.01,0:18:16.84,Default,,0,0,0,,He doesn't like admitting he cares.{You know how tsun he can be.}
+Dialogue: 9,0:18:16.84,0:18:20.34,Default,,0,0,0,,{\q2}So he had me bring it over\Nwhile he went back to his room.
+Dialogue: 9,0:18:25.56,0:18:27.39,Default,,0,0,0,,Is that what you're working on?
+Dialogue: 9,0:18:27.39,0:18:28.10,Default,,0,0,0,,Yes, it is.
+Dialogue: 9,0:18:28.89,0:18:30.65,Default,,0,0,0,,Are you going to give it to someone?
+Dialogue: 9,0:18:33.19,0:18:34.48,Default,,0,0,0,,Yes, I am.
+Dialogue: 9,0:18:35.82,0:18:39.74,Default,,0,0,0,,So you finally found the person you love most of all.
+Dialogue: 9,0:18:40.36,0:18:41.74,Default,,0,0,0,,Yes, I did!
+Dialogue: 9,0:18:42.69,0:18:44.07,Default,,0,0,0,,Is it someone I know?
+Dialogue: 9,0:18:44.62,0:18:45.46,Default,,0,0,0,,Yep, it is!
+Dialogue: 9,0:18:46.22,0:18:48.50,Default,,0,0,0,,Could you re-introduce me to them sometime, then?
+Dialogue: 9,0:18:54.04,0:18:56.00,Default,,0,0,0,,I might not be able to.
+Dialogue: 9,0:18:56.63,0:18:57.71,Default,,0,0,0,,Why not?
+Dialogue: 9,0:19:00.35,0:19:02.00,Default,,0,0,0,,Because they're going
+Dialogue: 9,0:19:02.00,0:19:03.47,Default,,0,0,0,,far away.
+Dialogue: 9,0:19:07.85,0:19:11.56,Default,,0,0,0,,{\q2}But it's not as if you'll {\i1}never{\i0}\Nsee each other again, right?
+Dialogue: 9,0:19:14.40,0:19:17.99,Default,,0,0,0,,Even if they go far away, you can always meet again.
+Dialogue: 9,0:19:18.61,0:19:20.90,Default,,0,0,0,,If that's what you both want.
+Dialogue: 9,0:19:22.49,0:19:25.08,Default,,0,0,0,,I hope so.
+Dialogue: 9,0:19:29.54,0:19:31.46,Default,,0,0,0,,I've been wondering lately.
+Dialogue: 9,0:19:31.46,0:19:34.13,Default,,0,0,0,,If I'd known from the start
+Dialogue: 9,0:19:34.13,0:19:39.50,Default,,0,0,0,,{\q2}that both I and my true form, Yue,\Nwould disappear if our magic power ran out,
+Dialogue: 9,0:19:40.34,0:19:44.34,Default,,0,0,0,,what would I have done?
+Dialogue: 9,0:19:44.89,0:19:49.38,Default,,0,0,0,,I think I would have looked for a way out of it.
+Dialogue: 9,0:19:50.27,0:19:53.60,Default,,0,0,0,,I would have done anything I could.
+Dialogue: 9,0:19:54.81,0:19:59.86,Default,,0,0,0,,{\q2}Because I couldn't stand the thought\N of never seeing you or Touya anymore.
+Dialogue: 9,0:20:01.79,0:20:04.82,Default,,0,0,0,,Well, not that there's anything {\i1}I{\i0} could really do.
+Dialogue: 9,0:20:04.82,0:20:06.37,Default,,0,0,0,,That's not true at all!
+Dialogue: 9,0:20:06.96,0:20:08.29,Default,,0,0,0,,Well, thanks.
+Dialogue: 9,0:20:09.16,0:20:13.21,Default,,0,0,0,,So if you truly want to see this person again,
+Dialogue: 9,0:20:13.21,0:20:16.63,Default,,0,0,0,,and they truly want to see you,
+Dialogue: 9,0:20:16.63,0:20:17.84,Default,,0,0,0,,you're bound to meet again.
+Dialogue: 9,0:20:18.87,0:20:22.76,Default,,0,0,0,,If you both feel the same way, I'm sure it'll be all right.
+Dialogue: 9,0:20:26.43,0:20:28.05,Default,,0,0,0,,Thank you so much!
+Dialogue: 9,0:20:36.86,0:20:38.02,Default,,0,0,0,,It's finished!
+Dialogue: 9,0:20:39.69,0:20:41.23,Default,,0,0,0,,It's all finished?
+Dialogue: 9,0:20:41.23,0:20:42.02,Default,,0,0,0,,Yep!
+Dialogue: 9,0:20:46.03,0:20:47.70,Default,,0,0,0,,It's Tomoyo{**-chan}.
+Dialogue: 9,0:20:48.70,0:20:49.95,Default,,0,0,0,,Sakura{**-chan}?
+Dialogue: 9,0:20:50.79,0:20:56.46,Default,,0,0,0,,{\q2}{*}Mr Terada{*Terada-sensei} came to support us\Nfor the choir competition,
+Dialogue: 9,0:20:56.92,0:21:02.09,Default,,0,0,0,,{\q2}and he told me Li{**-kun}'s leaving\Nfor Hong Kong on a 10 am flight.
+Dialogue: 9,0:21:04.51,0:21:05.51,Default,,0,0,0,,10 am?!
+Dialogue: 9,0:21:06.00,0:21:09.86,Default,,0,0,0,,If his flight's at 10 am, he'll have already left the house.
+Dialogue: 9,0:21:12.24,0:21:13.37,Default,,0,0,0,,Sakura{**-chan}?
+Dialogue: 9,0:21:15.98,0:21:17.39,Default,,0,0,0,,No...
+Dialogue: 9,0:21:17.39,0:21:18.77,Default,,0,0,0,,No way...
+Dialogue: 9,0:21:19.38,0:21:21.52,Default,,0,0,0,,I won't be able to give it to him?
+Dialogue: 9,0:21:21.52,0:21:25.39,Default,,0,0,0,,I won't be able... to tell him my feelings?
+Dialogue: 9,0:21:25.39,0:21:26.29,Default,,0,0,0,,No!
+Dialogue: 9,0:21:27.88,0:21:30.66,Default,,0,0,0,,Come on, Sakura{**-chan}!
+Dialogue: 9,0:21:31.33,0:21:33.88,Default,,0,0,0,,You can make it! I know you can!
+Dialogue: 9,0:21:33.88,0:21:36.04,Default,,0,0,0,,You have your invincible spell, don't you?
+Dialogue: 9,0:21:41.27,0:21:42.83,Default,,0,0,0,,"It'll definitely...
+Dialogue: 9,0:21:45.65,0:21:49.15,Default,,0,0,0,,"It'll definitely be all right."
+Dialogue: 9,0:21:53.26,0:21:54.43,Default,,0,0,0,,What's wrong?
+Dialogue: 9,0:21:54.43,0:21:56.18,Default,,0,0,0,,There's only five minutes left!
+Dialogue: 9,0:21:56.52,0:21:59.02,Default,,0,0,0,,I've got to get to the airport bus stop!{plot twist: he takes a taxi}
+Dialogue: 9,0:21:59.81,0:22:00.94,Default,,0,0,0,,In five minutes?
+Dialogue: 9,0:22:01.82,0:22:03.78,Default,,0,0,0,,You'll never make it, even on rollerblades.
+Dialogue: 9,0:22:03.78,0:22:05.24,Default,,0,0,0,,But I {\i1}have{\i0} to go!
+Dialogue: 9,0:22:05.24,0:22:06.27,Default,,0,0,0,,For crying out loud.
+Dialogue: 9,0:22:10.56,0:22:12.20,Default,,0,0,0,,I'll give you a lift on my bike.
+Dialogue: 9,0:22:12.20,0:22:14.08,Default,,0,0,0,,{*}Touya{*Onii-chan}!
+Dialogue: 9,0:22:48.03,0:22:50.57,Default,,0,0,0,,{\i1}I never got to hear her answer in the end.
+Dialogue: 9,0:22:54.25,0:22:54.98,Default,,0,0,0,,{\i1}But...
+Dialogue: 9,0:22:55.62,0:22:56.92,Default,,0,0,0,,Syaoran{**-kun}!
+Dialogue: 9,0:23:00.79,0:23:01.84,Default,,0,0,0,,Syaoran{**-kun}, wait!
+Dialogue: 9,0:23:03.34,0:23:04.84,Default,,0,0,0,,Sakura?
+Dialogue: 9,0:23:05.47,0:23:06.68,Default,,0,0,0,,I figured out...
+Dialogue: 9,0:23:09.24,0:23:11.75,Default,,0,0,0,,I figured out how I feel!
+Dialogue: 9,0:23:13.61,0:23:15.43,Default,,0,0,0,,Syaoran{**-kun}...
+Dialogue: 9,0:23:15.43,0:23:17.17,Default,,0,0,0,,You're my number one!
+Dialogue: 9,0:23:21.75,0:23:22.90,Default,,0,0,0,,Thank you.
+Dialogue: 9,0:23:26.02,0:23:30.28,Default,,0,0,0,,Can I name this bear "Sakura"?
+Dialogue: 9,0:23:31.24,0:23:35.66,Default,,0,0,0,,And can I name the bear I got from you "Syaoran"?
+Dialogue: 9,0:23:36.28,0:23:37.04,Default,,0,0,0,,Sure.
+Dialogue: 9,0:23:43.04,0:23:45.04,Default,,0,0,0,,I'll come back, okay?
+Dialogue: 9,0:23:45.04,0:23:46.04,Default,,0,0,0,,But when?
+Dialogue: 9,0:23:46.54,0:23:49.57,Default,,0,0,0,,Once I've taken care of things back in Hong Kong.
+Dialogue: 9,0:23:50.51,0:23:52.05,Default,,0,0,0,,Syaoran{**-kun}!
+Dialogue: 9,0:23:52.63,0:23:53.97,Default,,0,0,0,,Will you wait for me?
+Dialogue: 9,0:23:56.23,0:23:57.47,Default,,0,0,0,,I will!
+Dialogue: 9,0:23:57.47,0:23:59.97,Default,,0,0,0,,I'll wait! I'll wait for you!
+Dialogue: 9,0:24:09.55,0:24:11.49,Default,,0,0,0,,{\i1}I'll wait however long it takes.
+Dialogue: 9,0:24:12.53,0:24:13.48,Default,,0,0,0,,{\i1}Because...
+Dialogue: 9,0:24:15.10,0:24:19.80,Default,,0,0,0,,{\i1}you're the person I love most of all, Syaoran{**-kun}!
+Dialogue: 9,0:25:42.29,0:25:43.70,Default,,0,0,0,,See you later!
+Dialogue: 9,0:25:48.88,0:25:50.67,Default,,0,0,0,,It's so pretty!
+Dialogue: 9,0:25:52.30,0:25:54.96,Default,,0,0,0,,{\i1}If only I could be watching this with Syaoran{**-kun}.
+Dialogue: 9,0:25:54.96,0:25:57.76,Default,,0,0,0,,{\q2\i1}It's the first cherry blossom season\Nsince I started junior high.
+Dialogue: 9,0:26:16.36,0:26:17.91,Default,,0,0,0,,Syaoran{**-kun}!
+Dialogue: 5,0:22:30.39,0:22:36.18,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}My heart beats in my chest
+Dialogue: 4,0:22:30.39,0:22:36.18,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}My heart beats in my chest
+Dialogue: 5,0:22:36.18,0:22:42.11,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}My constant guide
+Dialogue: 4,0:22:36.18,0:22:42.11,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}My constant guide
+Dialogue: 5,0:22:42.11,0:22:47.32,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}Whenever I feel uncertain
+Dialogue: 4,0:22:42.11,0:22:47.32,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}Whenever I feel uncertain
+Dialogue: 5,0:22:47.32,0:22:53.12,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}It helps me find my way
+Dialogue: 4,0:22:47.32,0:22:53.12,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}It helps me find my way
+Dialogue: 5,0:22:53.12,0:22:58.96,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}When I close my eyes
+Dialogue: 4,0:22:53.12,0:22:58.96,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}When I close my eyes
+Dialogue: 5,0:22:58.96,0:23:05.67,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}I can see your smile
+Dialogue: 4,0:22:58.96,0:23:05.67,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}I can see your smile
+Dialogue: 5,0:23:05.67,0:23:10.30,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}When I listen closely
+Dialogue: 4,0:23:05.67,0:23:10.30,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}When I listen closely
+Dialogue: 5,0:23:10.30,0:23:17.15,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}I can hear your voice
+Dialogue: 4,0:23:10.30,0:23:17.15,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}I can hear your voice
+Dialogue: 5,0:23:19.27,0:23:25.07,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}Under our promised sky
+Dialogue: 4,0:23:19.27,0:23:25.07,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}Under our promised sky
+Dialogue: 5,0:23:25.07,0:23:30.86,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}The end is a new beginning
+Dialogue: 4,0:23:25.07,0:23:30.86,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}The end is a new beginning
+Dialogue: 5,0:23:30.86,0:23:36.28,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}For my one and only
+Dialogue: 4,0:23:30.86,0:23:36.28,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}For my one and only
+Dialogue: 5,0:23:36.28,0:23:46.04,Yosuga no Sora,,0,0,0,,{\fade(200,500)\bord0\blur0.5}For you, my beloved
+Dialogue: 4,0:23:36.28,0:23:46.04,Yosuga no Sora,,0,0,0,,{\fade(200,500)\blur2\1a&HFF&}For you, my beloved
+Dialogue: 5,0:23:54.59,0:24:00.27,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}My heart aches when I can't see you
+Dialogue: 4,0:23:54.59,0:24:00.27,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}My heart aches when I can't see you
+Dialogue: 5,0:24:00.27,0:24:06.19,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}Sometimes it hurts to breathe
+Dialogue: 4,0:24:00.27,0:24:06.19,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}Sometimes it hurts to breathe
+Dialogue: 5,0:24:06.19,0:24:11.44,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}But I know I have to be strong
+Dialogue: 4,0:24:06.19,0:24:11.44,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}But I know I have to be strong
+Dialogue: 5,0:24:11.44,0:24:17.33,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}I have to face tomorrow
+Dialogue: 4,0:24:11.44,0:24:17.33,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}I have to face tomorrow
+Dialogue: 5,0:24:17.33,0:24:23.12,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1}Someday, over the rainbow
+Dialogue: 4,0:24:17.33,0:24:23.12,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur1\1a&HFF&}Someday, over the rainbow
+Dialogue: 5,0:24:23.12,0:24:29.67,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}The sun will dawn on our future
+Dialogue: 4,0:24:23.12,0:24:29.67,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}The sun will dawn on our future
+Dialogue: 5,0:24:29.67,0:24:34.68,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}Reaching out to tomorrow
+Dialogue: 4,0:24:29.67,0:24:34.68,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}Reaching out to tomorrow
+Dialogue: 5,0:24:34.68,0:24:43.35,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}I will take hold of our dream
+Dialogue: 4,0:24:34.68,0:24:43.35,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}I will take hold of our dream
+Dialogue: 5,0:24:43.35,0:24:49.27,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}Under our promised sky
+Dialogue: 4,0:24:43.35,0:24:49.27,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}Under our promised sky
+Dialogue: 5,0:24:49.27,0:24:55.03,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}I'll never lose faith
+Dialogue: 4,0:24:49.27,0:24:55.03,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}I'll never lose faith
+Dialogue: 5,0:24:55.03,0:25:00.41,Yosuga no Sora,,0,0,0,,{\fade(200,200)\bord0\blur0.5}We may be apart, but I will wait
+Dialogue: 4,0:24:55.03,0:25:00.41,Yosuga no Sora,,0,0,0,,{\fade(200,200)\blur2\1a&HFF&}We may be apart, but I will wait
+Dialogue: 5,0:25:00.41,0:25:09.13,Yosuga no Sora,,0,0,0,,{\fade(200,500)\bord0\blur0.5}For you, my beloved
+Dialogue: 4,0:25:00.41,0:25:09.13,Yosuga no Sora,,0,0,0,,{\fade(200,500)\blur2\1a&HFF&}For you, my beloved
+Dialogue: 5,0:25:09.13,0:25:19.51,Yosuga no Sora,,0,0,0,,{\fade(200,500)\bord0\blur0.5}For you, my beloved
+Dialogue: 4,0:25:09.13,0:25:19.51,Yosuga no Sora,,0,0,0,,{\fade(200,500)\blur2\1a&HFF&}For you, my beloved
+Dialogue: 1,0:01:34.59,0:01:40.60,Title,,0,0,0,,{\c&HE6E6E6&\3a&H64&\4a&HFF&\blur0.5\pos(640,305.6)}Sakura and the Two Bears
+Dialogue: 0,0:01:34.59,0:01:40.60,Title,,0,0,0,,{\bord2.5\c&H646464&\3c&H646464&\3a&H78&\blur0.55\1a&HFF&\pos(640,305.6)}Sakura and the Two Bears
+Dialogue: 1,0:11:24.18,0:11:24.22,Signs,,0,0,0,,{\pos(1047,551.8)\fscx80\fscy110\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.18,0:11:24.22,Signs,,0,0,0,,{\pos(1047,551.8)\fscx80\fscy110\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.22,0:11:24.26,Signs,,0,0,0,,{\pos(1043.99,562.2)\fscx80\fscy110\frz-0.29\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.22,0:11:24.26,Signs,,0,0,0,,{\pos(1043.99,562.2)\fscx80\fscy110\frz-0.29\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.26,0:11:24.30,Signs,,0,0,0,,{\pos(1048.91,545.41)\fscx80\fscy110\frz-0.49\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.26,0:11:24.30,Signs,,0,0,0,,{\pos(1048.91,545.41)\fscx80\fscy110\frz-0.49\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.30,0:11:24.35,Signs,,0,0,0,,{\pos(1044.01,560.06)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.30,0:11:24.35,Signs,,0,0,0,,{\pos(1044.01,560.06)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.35,0:11:24.39,Signs,,0,0,0,,{\pos(1045.88,547.26)\fscx80\fscy110\frz0.24\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.35,0:11:24.39,Signs,,0,0,0,,{\pos(1045.88,547.26)\fscx80\fscy110\frz0.24\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.39,0:11:24.43,Signs,,0,0,0,,{\pos(1045.44,555.06)\fscx80\fscy110\frz-0.18\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.39,0:11:24.43,Signs,,0,0,0,,{\pos(1045.44,555.06)\fscx80\fscy110\frz-0.18\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.43,0:11:24.47,Signs,,0,0,0,,{\pos(1044.26,552.25)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.43,0:11:24.47,Signs,,0,0,0,,{\pos(1044.26,552.25)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.47,0:11:24.60,Signs,,0,0,0,,{\pos(1044.27,552.25)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.47,0:11:24.60,Signs,,0,0,0,,{\pos(1044.27,552.25)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.60,0:11:24.64,Signs,,0,0,0,,{\pos(1044.28,552.49)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.60,0:11:24.64,Signs,,0,0,0,,{\pos(1044.28,552.49)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.64,0:11:24.68,Signs,,0,0,0,,{\pos(1045.99,561.48)\fscx80\fscy110\frz-0.39\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.64,0:11:24.68,Signs,,0,0,0,,{\pos(1045.99,561.48)\fscx80\fscy110\frz-0.39\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.68,0:11:24.72,Signs,,0,0,0,,{\pos(1043.22,544.7)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.68,0:11:24.72,Signs,,0,0,0,,{\pos(1043.22,544.7)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.72,0:11:24.76,Signs,,0,0,0,,{\pos(1041.85,560.84)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.72,0:11:24.76,Signs,,0,0,0,,{\pos(1041.85,560.84)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.76,0:11:24.80,Signs,,0,0,0,,{\pos(1047.82,550.51)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.76,0:11:24.80,Signs,,0,0,0,,{\pos(1047.82,550.51)\fscx80\fscy110\frz-0.4\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.80,0:11:24.85,Signs,,0,0,0,,{\pos(1045.97,555.7)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.80,0:11:24.85,Signs,,0,0,0,,{\pos(1045.97,555.7)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.85,0:11:24.97,Signs,,0,0,0,,{\pos(1045.18,553.03)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.85,0:11:24.97,Signs,,0,0,0,,{\pos(1045.18,553.03)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:24.97,0:11:25.01,Signs,,0,0,0,,{\pos(1045.22,553.07)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:24.97,0:11:25.01,Signs,,0,0,0,,{\pos(1045.22,553.07)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:25.01,0:11:25.05,Signs,,0,0,0,,{\pos(1046,556.22)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:25.01,0:11:25.05,Signs,,0,0,0,,{\pos(1046,556.22)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:25.05,0:11:25.10,Signs,,0,0,0,,{\pos(1044.19,546.18)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:25.05,0:11:25.10,Signs,,0,0,0,,{\pos(1044.19,546.18)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:25.10,0:11:25.14,Signs,,0,0,0,,{\pos(1043.47,556.33)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:25.10,0:11:25.14,Signs,,0,0,0,,{\pos(1043.47,556.33)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:25.14,0:11:25.18,Signs,,0,0,0,,{\pos(1045.97,548.73)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:25.14,0:11:25.18,Signs,,0,0,0,,{\pos(1045.97,548.73)\fscx80\fscy110\frz-0.41\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:25.18,0:11:25.30,Signs,,0,0,0,,{\pos(1044.25,554.75)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:25.18,0:11:25.30,Signs,,0,0,0,,{\pos(1044.25,554.75)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:25.30,0:11:25.35,Signs,,0,0,0,,{\pos(1044.24,554.74)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:25.30,0:11:25.35,Signs,,0,0,0,,{\pos(1044.24,554.74)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:11:25.35,0:11:25.43,Signs,,0,0,0,,{\pos(1044.26,554.73)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\c&HFE8C6F&\4a&HFF&\blur0.5}I'm a {\c&H453DF2&}million times\Nmore handsome {\c&HFE8C6F&}than\N this little guy!
+Dialogue: 0,0:11:25.35,0:11:25.43,Signs,,0,0,0,,{\pos(1044.26,554.73)\fscx80\fscy110\frz-0.42\fnHandy candy\fs45\fsp-1\bord2.3\c&HFC8056&\3c&HB67048&\blur0.5}I'm a {\c&H453DF2&\3c&H2C20C6&}million times\Nmore handsome {\c&HFC8056&\3c&HB67048&}than\N this little guy!
+Dialogue: 1,0:20:04.49,0:20:04.53,Signs,,0,0,0,,{\pos(238,263)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.49,0:20:04.53,Signs,,0,0,0,,{\pos(238,263)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.53,0:20:04.57,Signs,,0,0,0,,{\pos(238.29,262.43)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.53,0:20:04.57,Signs,,0,0,0,,{\pos(238.29,262.43)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.57,0:20:04.61,Signs,,0,0,0,,{\pos(238.5,261.83)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.57,0:20:04.61,Signs,,0,0,0,,{\pos(238.5,261.83)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.61,0:20:04.66,Signs,,0,0,0,,{\pos(238.79,261.19)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.61,0:20:04.66,Signs,,0,0,0,,{\pos(238.79,261.19)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.66,0:20:04.70,Signs,,0,0,0,,{\pos(238.99,260.59)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.66,0:20:04.70,Signs,,0,0,0,,{\pos(238.99,260.59)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.70,0:20:04.74,Signs,,0,0,0,,{\pos(239.26,260)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.70,0:20:04.74,Signs,,0,0,0,,{\pos(239.26,260)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.74,0:20:04.78,Signs,,0,0,0,,{\pos(239.5,259.38)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.74,0:20:04.78,Signs,,0,0,0,,{\pos(239.5,259.38)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.78,0:20:04.82,Signs,,0,0,0,,{\pos(239.74,258.74)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.78,0:20:04.82,Signs,,0,0,0,,{\pos(239.74,258.74)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.82,0:20:04.87,Signs,,0,0,0,,{\pos(239.97,258.19)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.82,0:20:04.87,Signs,,0,0,0,,{\pos(239.97,258.19)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.87,0:20:04.91,Signs,,0,0,0,,{\pos(240.28,257.55)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.87,0:20:04.91,Signs,,0,0,0,,{\pos(240.28,257.55)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.91,0:20:04.95,Signs,,0,0,0,,{\pos(240.53,256.94)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.91,0:20:04.95,Signs,,0,0,0,,{\pos(240.53,256.94)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.95,0:20:04.99,Signs,,0,0,0,,{\pos(240.81,256.33)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.95,0:20:04.99,Signs,,0,0,0,,{\pos(240.81,256.33)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.99,0:20:05.03,Signs,,0,0,0,,{\pos(241.03,255.82)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:04.99,0:20:05.03,Signs,,0,0,0,,{\pos(241.03,255.82)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.03,0:20:05.07,Signs,,0,0,0,,{\pos(241.28,255.15)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.03,0:20:05.07,Signs,,0,0,0,,{\pos(241.28,255.15)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.07,0:20:05.12,Signs,,0,0,0,,{\pos(241.57,254.57)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.07,0:20:05.12,Signs,,0,0,0,,{\pos(241.57,254.57)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.12,0:20:05.16,Signs,,0,0,0,,{\pos(241.78,253.97)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H06&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.12,0:20:05.16,Signs,,0,0,0,,{\pos(241.78,253.97)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H06&\1a&HEE&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.16,0:20:05.20,Signs,,0,0,0,,{\pos(242.01,253.32)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H12&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.16,0:20:05.20,Signs,,0,0,0,,{\pos(242.01,253.32)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H12&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.20,0:20:05.24,Signs,,0,0,0,,{\pos(242.26,252.67)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H1E&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.20,0:20:05.24,Signs,,0,0,0,,{\pos(242.26,252.67)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H1E&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.24,0:20:05.28,Signs,,0,0,0,,{\pos(242.55,252.1)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H2A&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.24,0:20:05.28,Signs,,0,0,0,,{\pos(242.55,252.1)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H2A&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.28,0:20:05.32,Signs,,0,0,0,,{\pos(242.77,251.45)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H36&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.28,0:20:05.32,Signs,,0,0,0,,{\pos(242.77,251.45)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H36&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.32,0:20:05.37,Signs,,0,0,0,,{\pos(243.1,250.88)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H42&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.32,0:20:05.37,Signs,,0,0,0,,{\pos(243.1,250.88)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H42&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.37,0:20:05.41,Signs,,0,0,0,,{\pos(243.31,250.26)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H51&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.37,0:20:05.41,Signs,,0,0,0,,{\pos(243.31,250.26)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H51&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.41,0:20:05.45,Signs,,0,0,0,,{\pos(243.52,249.65)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H5D&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.41,0:20:05.45,Signs,,0,0,0,,{\pos(243.52,249.65)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H5D&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.45,0:20:05.49,Signs,,0,0,0,,{\pos(243.75,249.01)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H69&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.45,0:20:05.49,Signs,,0,0,0,,{\pos(243.75,249.01)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H69&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.49,0:20:05.53,Signs,,0,0,0,,{\pos(243.96,248.47)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H75&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.49,0:20:05.53,Signs,,0,0,0,,{\pos(243.96,248.47)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H75&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.53,0:20:05.57,Signs,,0,0,0,,{\pos(244.15,247.89)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H81&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.53,0:20:05.57,Signs,,0,0,0,,{\pos(244.15,247.89)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H81&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.57,0:20:05.62,Signs,,0,0,0,,{\pos(244.39,247.31)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H8D&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.57,0:20:05.62,Signs,,0,0,0,,{\pos(244.39,247.31)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H8D&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.62,0:20:05.66,Signs,,0,0,0,,{\pos(244.65,246.8)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&H9C&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.62,0:20:05.66,Signs,,0,0,0,,{\pos(244.65,246.8)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&H9C&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.66,0:20:05.70,Signs,,0,0,0,,{\pos(244.87,246.26)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&HA8&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.66,0:20:05.70,Signs,,0,0,0,,{\pos(244.87,246.26)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&HA8&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.70,0:20:05.74,Signs,,0,0,0,,{\pos(245.2,245.54)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&HB4&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.70,0:20:05.74,Signs,,0,0,0,,{\pos(245.2,245.54)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&HB4&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.74,0:20:05.78,Signs,,0,0,0,,{\pos(245.55,244.89)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&HC0&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.74,0:20:05.78,Signs,,0,0,0,,{\pos(245.55,244.89)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&HC0&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.78,0:20:05.82,Signs,,0,0,0,,{\pos(246.06,244.25)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&HCC&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.78,0:20:05.82,Signs,,0,0,0,,{\pos(246.06,244.25)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&HCC&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.82,0:20:05.87,Signs,,0,0,0,,{\pos(246.77,243.48)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&HD8&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.82,0:20:05.87,Signs,,0,0,0,,{\pos(246.77,243.48)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&HD8&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.87,0:20:05.91,Signs,,0,0,0,,{\pos(247.73,242.77)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&HE7&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.87,0:20:05.91,Signs,,0,0,0,,{\pos(247.73,242.77)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&HE7&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:05.91,0:20:05.95,Signs,,0,0,0,,{\pos(248.7,241.88)\frz68.06\fnKurvaceous NF\fs75\c&H60F479&\alpha&HF3&\4a&HFF&\blur0.6}Hahahaha
+Dialogue: 0,0:20:05.91,0:20:05.95,Signs,,0,0,0,,{\pos(248.7,241.88)\frz68.06\fnKurvaceous NF\fs75\bord2.3\c&H60F479&\3c&H39CE6B&\alpha&HF3&\1a&HFF&\blur0.6}Hahahaha
+Dialogue: 1,0:20:04.49,0:20:06.37,Signs,,0,0,0,,{\pos(790.29,140)\fnMayfield\fs60\fsp1\c&H7E7AF4&\4a&HFF&\blur0.45\3c&H7473F3&}That's not\Ntrue at all!
+Dialogue: 0,0:20:04.49,0:20:06.37,Signs,,0,0,0,,{\pos(790.29,140)\fnMayfield\fs60\fsp1\bord2\c&H7473F3&\3c&H3C44DA&\blur0.75\1a&HFF&}That's not\Ntrue at all!
+Dialogue: 1,0:20:04.78,0:20:04.82,Signs,,0,0,0,,{\pos(1095.47,264.43)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&HE8&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:04.78,0:20:04.82,Signs,,0,0,0,,{\pos(1095.47,264.43)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&HE8&\1a&HFF&\blur0.5}Shake Shake
+Dialogue: 1,0:20:04.82,0:20:04.87,Signs,,0,0,0,,{\pos(1095.11,263.79)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&HCE&\blur0.5}Shake Shake
+Dialogue: 0,0:20:04.82,0:20:04.87,Signs,,0,0,0,,{\pos(1095.11,263.79)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&HCE&\blur0.5}Shake Shake
+Dialogue: 1,0:20:04.87,0:20:04.91,Signs,,0,0,0,,{\pos(1094.8,262.96)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&HB4&\blur0.5}Shake Shake
+Dialogue: 0,0:20:04.87,0:20:04.91,Signs,,0,0,0,,{\pos(1094.8,262.96)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&HB4&\blur0.5}Shake Shake
+Dialogue: 1,0:20:04.91,0:20:04.95,Signs,,0,0,0,,{\pos(1094.41,262.27)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&H9B&\blur0.5}Shake Shake
+Dialogue: 0,0:20:04.91,0:20:04.95,Signs,,0,0,0,,{\pos(1094.41,262.27)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&H9B&\blur0.5}Shake Shake
+Dialogue: 1,0:20:04.95,0:20:04.99,Signs,,0,0,0,,{\pos(1094.12,261.53)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&H81&\blur0.5}Shake Shake
+Dialogue: 0,0:20:04.95,0:20:04.99,Signs,,0,0,0,,{\pos(1094.12,261.53)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&H81&\blur0.5}Shake Shake
+Dialogue: 1,0:20:04.99,0:20:05.03,Signs,,0,0,0,,{\pos(1093.8,260.76)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&H67&\blur0.5}Shake Shake
+Dialogue: 0,0:20:04.99,0:20:05.03,Signs,,0,0,0,,{\pos(1093.8,260.76)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&H67&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.03,0:20:05.07,Signs,,0,0,0,,{\pos(1093.43,259.97)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&H4D&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.03,0:20:05.07,Signs,,0,0,0,,{\pos(1093.43,259.97)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&H4D&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.07,0:20:05.12,Signs,,0,0,0,,{\pos(1093.13,259.27)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&H34&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.07,0:20:05.12,Signs,,0,0,0,,{\pos(1093.13,259.27)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&H34&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.12,0:20:05.16,Signs,,0,0,0,,{\pos(1092.78,258.55)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\alpha&H1A&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.12,0:20:05.16,Signs,,0,0,0,,{\pos(1092.78,258.55)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\alpha&H1A&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.16,0:20:05.20,Signs,,0,0,0,,{\pos(1092.46,257.8)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.16,0:20:05.20,Signs,,0,0,0,,{\pos(1092.46,257.8)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.20,0:20:05.24,Signs,,0,0,0,,{\pos(1092.16,257.05)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.20,0:20:05.24,Signs,,0,0,0,,{\pos(1092.16,257.05)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.24,0:20:05.28,Signs,,0,0,0,,{\pos(1091.81,256.29)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.24,0:20:05.28,Signs,,0,0,0,,{\pos(1091.81,256.29)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.28,0:20:05.32,Signs,,0,0,0,,{\pos(1091.47,255.55)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.28,0:20:05.32,Signs,,0,0,0,,{\pos(1091.47,255.55)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.32,0:20:05.37,Signs,,0,0,0,,{\pos(1091.16,254.83)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.32,0:20:05.37,Signs,,0,0,0,,{\pos(1091.16,254.83)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.37,0:20:05.41,Signs,,0,0,0,,{\pos(1090.82,254.09)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.37,0:20:05.41,Signs,,0,0,0,,{\pos(1090.82,254.09)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.41,0:20:05.45,Signs,,0,0,0,,{\pos(1090.49,253.35)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.41,0:20:05.45,Signs,,0,0,0,,{\pos(1090.49,253.35)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.45,0:20:05.49,Signs,,0,0,0,,{\pos(1090.16,252.62)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.45,0:20:05.49,Signs,,0,0,0,,{\pos(1090.16,252.62)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.49,0:20:05.53,Signs,,0,0,0,,{\pos(1089.81,251.85)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.49,0:20:05.53,Signs,,0,0,0,,{\pos(1089.81,251.85)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.53,0:20:05.57,Signs,,0,0,0,,{\pos(1089.52,251.12)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.53,0:20:05.57,Signs,,0,0,0,,{\pos(1089.52,251.12)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.57,0:20:05.62,Signs,,0,0,0,,{\pos(1089.15,250.38)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.57,0:20:05.62,Signs,,0,0,0,,{\pos(1089.15,250.38)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.62,0:20:05.66,Signs,,0,0,0,,{\pos(1088.83,249.65)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.62,0:20:05.66,Signs,,0,0,0,,{\pos(1088.83,249.65)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.66,0:20:05.70,Signs,,0,0,0,,{\pos(1088.51,248.92)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.66,0:20:05.70,Signs,,0,0,0,,{\pos(1088.51,248.92)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.70,0:20:05.74,Signs,,0,0,0,,{\pos(1088.17,248.16)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.70,0:20:05.74,Signs,,0,0,0,,{\pos(1088.17,248.16)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.74,0:20:05.78,Signs,,0,0,0,,{\pos(1087.85,247.4)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.74,0:20:05.78,Signs,,0,0,0,,{\pos(1087.85,247.4)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.78,0:20:05.82,Signs,,0,0,0,,{\pos(1087.51,246.66)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.78,0:20:05.82,Signs,,0,0,0,,{\pos(1087.51,246.66)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.82,0:20:05.87,Signs,,0,0,0,,{\pos(1087.18,245.94)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.82,0:20:05.87,Signs,,0,0,0,,{\pos(1087.18,245.94)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.87,0:20:05.91,Signs,,0,0,0,,{\pos(1086.85,245.2)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.87,0:20:05.91,Signs,,0,0,0,,{\pos(1086.85,245.2)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.91,0:20:05.95,Signs,,0,0,0,,{\pos(1086.5,244.45)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.91,0:20:05.95,Signs,,0,0,0,,{\pos(1086.5,244.45)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:05.95,0:20:05.99,Signs,,0,0,0,,{\pos(1086.19,243.71)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\c&HE3A673&\4a&HFF&\blur0.5}Shake Shake
+Dialogue: 0,0:20:05.95,0:20:05.99,Signs,,0,0,0,,{\pos(1086.19,243.71)\frz291.5\fnBlessings through Raindrops\fs70\fsp1.5\b1\bord1.9\c&HB37951&\3c&HB37951&\blur0.5}Shake Shake
+Dialogue: 1,0:20:45.45,0:20:47.70,Signs,,0,0,0,,{\pos(698,323.067)\fscx95\fscy115\fnKozuka Gothic Pr6N R\fs28\c&HDFC1AE&\blur0.75\clip(m 683 302 l 607 339 604 367 768 369 793 352 793 305)}D{\c&HDFC0AE&}a{\c&HDFC0AD&}i{\c&HDFBFAD&}d{\c&HDFC0AD&}o{\c&HE0C0AD&}u{\c&HE0C1AD&}ji {\c&HDFC0AD&}T{\c&HDEBFAD&}om{\c&HDDBEAD&}oy{\c&HDCBDAD&}o
+Dialogue: 0,0:20:45.45,0:20:47.70,Signs,,0,0,0,,{\pos(698,323.067)\fscx95\fscy115\fnKozuka Gothic Pr6N R\fs28\c&HDFC1AE&\be1\clip(m 683 302 l 607 339 604 367 768 369 793 352 793 305)}D{\c&HDFC0AE&}a{\c&HDFC0AD&}i{\c&HDFBFAD&}d{\c&HDFC0AD&}o{\c&HE0C0AD&}u{\c&HE0C1AD&}ji {\c&HDFC0AD&}T{\c&HDEBFAD&}om{\c&HDDBEAD&}oy{\c&HDCBDAD&}o
+Dialogue: 0,0:26:28.71,0:26:36.21,Signs,,0,0,0,,{\pos(630,545)\fnA-OTF Shin Maru Go Pro M\fs35\c&H724DFF&\blur0.45\fad(2024,0)}Prologue: {\fscy110\fnJunProUltraStripped\fs40\b1}Sakura and the Two Bears
+Dialogue: 0,0:24:23.50,0:25:42.08,Credits-R,,0,0,0,,{\bord0\c&H020202&\p1\blur0.2}m -5 -5 l  1285 -5 1285 725 -5 725
+Dialogue: 3,0:24:23.50,0:25:20.47,Credits-R,,0,0,0,,{\an7\pos(0,0)\bord0\blur5\c&H020202&\fscx100\fscy100\p1}m -5 -5 l  1285 -5 1285 118 -5 118
+Dialogue: 1,0:24:24.75,0:24:28.55,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Original story by
+Dialogue: 1,0:24:25.04,0:24:28.84,Credits,,0,0,0,,{\move(640,720,640,-32)\fs53\blur0.2}CLAMP
+Dialogue: 1,0:24:25.38,0:24:29.18,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Serialised in Nakayoshi, Kodansha
+Dialogue: 1,0:24:26.08,0:24:29.88,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Planning
+Dialogue: 1,0:24:26.38,0:24:30.18,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Yoshiba Osamu
+Dialogue: 1,0:24:26.71,0:24:30.51,Credits,Funi,0,0,0,,{\move(640,720,640,-32)\blur0.2}Matsumoto Satoshi
+Dialogue: 1,0:24:27.88,0:24:31.68,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Cast
+Dialogue: 1,0:24:28.21,0:24:32.01,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Kinomoto Sakura
+Dialogue: 1,0:24:28.21,0:24:32.01,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tange Sakura
+Dialogue: 1,0:24:28.50,0:24:32.30,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Li Syaoran
+Dialogue: 1,0:24:28.50,0:24:32.30,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kumai Makoto
+Dialogue: 1,0:24:28.80,0:24:32.60,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Daidouji Tomoyo
+Dialogue: 1,0:24:28.80,0:24:32.60,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Iwao Junko
+Dialogue: 1,0:24:29.38,0:24:33.18,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Cerberus
+Dialogue: 1,0:24:29.38,0:24:33.18,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Hisakawa Aya
+Dialogue: 1,0:24:29.67,0:24:33.47,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Hiiragizawa Eriol
+Dialogue: 1,0:24:29.67,0:24:33.47,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Sasaki Nozomu
+Dialogue: 1,0:24:29.96,0:24:33.76,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Kinomoto Touya
+Dialogue: 1,0:24:29.96,0:24:33.76,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Seki Tomokazu
+Dialogue: 1,0:24:30.26,0:24:34.06,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Tsukishiro Yukito
+Dialogue: 1,0:24:30.26,0:24:34.06,Credits-R,Ogata,0,0,0,,{\move(664,720,664,-32)\blur0.2}Ogata Megumi{she told me herself what her name was}
+Dialogue: 1,0:24:30.55,0:24:34.35,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Mizuki Kaho
+Dialogue: 1,0:24:30.55,0:24:34.35,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Shinohara Emi
+Dialogue: 1,0:24:30.84,0:24:34.64,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Spinel Sun
+Dialogue: 1,0:24:30.84,0:24:34.64,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Touma Yumi
+Dialogue: 1,0:24:31.13,0:24:34.93,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Ruby Moon
+Dialogue: 1,0:24:31.13,0:24:34.93,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Yuzuki Ryoka
+Dialogue: 1,0:24:31.42,0:24:35.22,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Mr Terada
+Dialogue: 1,0:24:31.42,0:24:35.22,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Konishi Katsuyuki
+Dialogue: 1,0:24:32.80,0:24:36.60,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Screenplay
+Dialogue: 1,0:24:33.09,0:24:36.89,Credits,Funi,0,0,0,,{\move(640,720,640,-32)\blur0.2}Ohkawa Nanase
+Dialogue: 1,0:24:33.88,0:24:37.68,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Storyboard
+Dialogue: 1,0:24:34.22,0:24:38.02,Credits,Funi,0,0,0,,{\move(640,720,640,-32)\blur0.2}Asaka Morio
+Dialogue: 1,0:24:35.01,0:24:38.81,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Unit Director
+Dialogue: 1,0:24:35.30,0:24:39.10,Credits,Funi,0,0,0,,{\move(640,720,640,-32)\blur0.2}Ichimura Tetsuo
+Dialogue: 1,0:24:36.14,0:24:39.94,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Character Designer / Animation Director
+Dialogue: 1,0:24:36.43,0:24:40.23,Credits,Funi,0,0,0,,{\move(640,720,640,-32)\blur0.2}Hamada Kunihiko
+Dialogue: 1,0:24:37.80,0:24:41.60,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Key Animation
+Dialogue: 1,0:24:37.80,0:24:41.60,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Ooya Kouji
+Dialogue: 1,0:24:38.10,0:24:41.90,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Souzaki Nobuyoshi
+Dialogue: 1,0:24:38.39,0:24:42.19,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Miyamae Shinichi
+Dialogue: 1,0:24:38.68,0:24:42.48,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nanbu Hiromi
+Dialogue: 1,0:24:38.97,0:24:42.77,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nagasawa Reiko
+Dialogue: 1,0:24:39.26,0:24:43.06,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nagata Miyuki
+Dialogue: 1,0:24:39.56,0:24:43.36,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Wakayama Kazuto
+Dialogue: 1,0:24:39.85,0:24:43.65,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Huang Jie
+Dialogue: 1,0:24:40.14,0:24:43.94,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Akasaka Rina
+Dialogue: 1,0:24:40.43,0:24:44.23,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Harashina Daiki
+Dialogue: 1,0:24:40.72,0:24:44.52,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Maehara Momoko
+Dialogue: 1,0:24:41.89,0:24:45.69,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Animation Supervisor
+Dialogue: 1,0:24:41.89,0:24:45.69,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Ooguchi Akane
+Dialogue: 1,0:24:42.68,0:24:46.48,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}In-Between Animation
+Dialogue: 1,0:24:42.68,0:24:46.48,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Madhouse
+Dialogue: 1,0:24:42.98,0:24:46.78,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Suzuki Sakka
+Dialogue: 1,0:24:43.27,0:24:47.07,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Fujinaka Yuri
+Dialogue: 1,0:24:43.56,0:24:47.36,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kai Junko
+Dialogue: 1,0:24:43.85,0:24:47.65,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Minami Yasunobu
+Dialogue: 1,0:24:44.14,0:24:47.94,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Honma Misato
+Dialogue: 1,0:24:44.44,0:24:48.24,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tanemura Misaki
+Dialogue: 1,0:24:44.73,0:24:48.53,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Ueba Rika
+Dialogue: 1,0:24:45.02,0:24:48.82,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nishikawa Chihiro
+Dialogue: 1,0:24:45.31,0:24:49.11,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Takahashi Airi
+Dialogue: 1,0:24:45.60,0:24:49.40,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Ootake Satomi
+Dialogue: 1,0:24:45.90,0:24:49.70,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Maehara Momoko
+Dialogue: 1,0:24:46.35,0:24:50.15,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}GONZO
+Dialogue: 1,0:24:46.65,0:24:50.45,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}LIDEN FILMS Kyoto Studio
+Dialogue: 1,0:24:46.94,0:24:50.74,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}DR Movie
+Dialogue: 1,0:24:48.15,0:24:51.95,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Colour Design
+Dialogue: 1,0:24:48.15,0:24:51.95,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Hashimoto Satoshi
+Dialogue: 1,0:24:48.94,0:24:52.74,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Colour Coordination
+Dialogue: 1,0:24:48.94,0:24:52.74,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nakajima Nemu
+Dialogue: 1,0:24:49.69,0:24:53.49,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Ink & Paint
+Dialogue: 1,0:24:49.69,0:24:53.49,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}MADBOX
+Dialogue: 1,0:24:49.98,0:24:53.78,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Konno Narumi
+Dialogue: 1,0:24:50.28,0:24:54.08,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Aburaki Aya
+Dialogue: 1,0:24:50.57,0:24:54.37,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tanaka Kanami
+Dialogue: 1,0:24:51.03,0:24:54.83,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Studio Elle
+Dialogue: 1,0:24:51.32,0:24:55.12,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}DR MOVIE
+Dialogue: 1,0:24:52.11,0:24:55.91,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Background Art Director
+Dialogue: 1,0:24:52.11,0:24:55.91,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Shimizu Tomoyuki
+Dialogue: 1,0:24:52.90,0:24:56.70,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Background Art
+Dialogue: 1,0:24:52.90,0:24:56.70,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Studio Wyeth
+Dialogue: 1,0:24:53.19,0:24:56.99,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Araki Junko
+Dialogue: 1,0:24:53.49,0:24:57.29,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Suwa Harumi
+Dialogue: 1,0:24:53.78,0:24:57.58,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Takahashi Erika
+Dialogue: 1,0:24:54.07,0:24:57.87,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Teramoto Akiyo
+Dialogue: 1,0:24:54.36,0:24:58.16,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kazuyuki Hashimoto
+Dialogue: 1,0:24:54.82,0:24:58.62,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Taniguchi Michiko
+Dialogue: 1,0:24:55.11,0:24:58.91,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kobayashi Yuko
+Dialogue: 1,0:24:55.41,0:24:59.21,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Fujiki Kayako
+Dialogue: 1,0:24:56.20,0:25:00.00,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}3D Director
+Dialogue: 1,0:24:56.20,0:25:00.00,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nagahama Yuki
+Dialogue: 1,0:24:56.99,0:25:00.79,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Compositing Director
+Dialogue: 1,0:24:56.99,0:25:00.79,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Fushihara Akane
+Dialogue: 1,0:24:57.74,0:25:01.54,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Compositing
+Dialogue: 1,0:24:57.74,0:25:01.54,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Fushihara Akane
+Dialogue: 1,0:24:58.03,0:25:01.83,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Inoue Hiroshi
+Dialogue: 1,0:24:58.32,0:25:02.12,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Miyashita Takuya
+Dialogue: 1,0:24:58.62,0:25:02.42,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tsugioka Mutsuki
+Dialogue: 1,0:24:58.91,0:25:02.71,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Ogata Takuya
+Dialogue: 1,0:24:59.20,0:25:03.00,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Terao Kimihiro
+Dialogue: 1,0:24:59.49,0:25:03.29,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kaga Hikari
+Dialogue: 1,0:24:59.78,0:25:03.58,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Fujita Minoru
+Dialogue: 1,0:25:00.58,0:25:04.38,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Photography Manager
+Dialogue: 1,0:25:00.58,0:25:04.38,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Hidaka Serina{?}
+Dialogue: 1,0:25:01.37,0:25:05.17,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Editor
+Dialogue: 1,0:25:01.37,0:25:05.17,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kimura Kashiko
+Dialogue: 1,0:25:01.95,0:25:05.75,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Assistant Editors
+Dialogue: 1,0:25:01.95,0:25:05.75,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tsukatsune Mariko
+Dialogue: 1,0:25:02.25,0:25:06.05,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Ishikawa Shogo
+Dialogue: 1,0:25:03.04,0:25:06.84,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}2D Design
+Dialogue: 1,0:25:03.04,0:25:06.84,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Hasegawa Chinatsu
+Dialogue: 1,0:25:04.21,0:25:08.01,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Sound Director
+Dialogue: 1,0:25:04.21,0:25:08.01,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Mima Masafumi
+Dialogue: 1,0:25:04.96,0:25:08.76,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Sound Effects
+Dialogue: 1,0:25:04.96,0:25:08.76,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kurahashi Shizuo
+Dialogue: 1,0:25:05.92,0:25:09.72,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Recording
+Dialogue: 1,0:25:05.92,0:25:09.72,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Yamada Fujio {\fs26}(Tricycle Studio)
+Dialogue: 1,0:25:06.50,0:25:10.30,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Sound Effects Assistant
+Dialogue: 1,0:25:06.50,0:25:10.30,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nishi Sachiko {\fs26}(Soundbox)
+Dialogue: 1,0:25:07.08,0:25:10.88,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Recording Assistants
+Dialogue: 1,0:25:07.08,0:25:10.88,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Satou Tatsuya {\fs26}(Tricycle Studio)
+Dialogue: 1,0:25:07.38,0:25:11.18,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kuriyama Wakaba {\fs26}(Aoi Studio)
+Dialogue: 1,0:25:07.96,0:25:11.76,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Recording Studio
+Dialogue: 1,0:25:07.96,0:25:11.76,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Aoi Studio
+Dialogue: 1,0:25:08.54,0:25:12.34,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Sound Production Desk
+Dialogue: 1,0:25:08.54,0:25:12.34,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Shimamura Kyoko
+Dialogue: 1,0:25:09.13,0:25:12.93,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Sound Production
+Dialogue: 1,0:25:09.13,0:25:12.93,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Techno Sound
+Dialogue: 1,0:25:09.42,0:25:13.22,Credits-R,Funi,0,0,0,,{\move(664,720,664,-32)\blur0.2}Takefushi Akifumi
+Dialogue: 1,0:25:10.21,0:25:14.01,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Music
+Dialogue: 1,0:25:10.21,0:25:14.01,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Negishi Takayuki
+Dialogue: 1,0:25:12.01,0:25:15.81,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Main Theme
+Dialogue: 1,0:25:12.26,0:25:16.06,Credits,,0,0,0,,{\move(640,720,640,-32)\fs40\blur0.2}"Under Our Promised Sky"
+Dialogue: 1,0:25:12.76,0:25:16.56,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Lyrics: Mike Sugiyama
+Dialogue: 1,0:25:13.01,0:25:16.81,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Composition & Arrangement: Negishi Takayuki
+Dialogue: 1,0:25:13.46,0:25:17.26,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Performed by Daidouji Tomoyo {\fs26}(Iwao Junko){\fs} and the Tomoeda Primary School Choir
+Dialogue: 1,0:25:14.84,0:25:18.64,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Music Production
+Dialogue: 1,0:25:14.84,0:25:18.64,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Flying Dog
+Dialogue: 1,0:25:15.13,0:25:18.93,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Fukuda Masao
+Dialogue: 1,0:25:16.09,0:25:19.89,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Online Editor
+Dialogue: 1,0:25:16.09,0:25:19.89,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Okada Kazunori {\fs26}(Q-Tec)
+Dialogue: 1,0:25:16.38,0:25:20.18,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kimura Hitomi {\fs26}(Q-Tec)
+Dialogue: 1,0:25:17.55,0:25:21.35,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Executive Producer
+Dialogue: 1,0:25:17.55,0:25:21.35,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Matsushita Takuya
+Dialogue: 1,0:25:17.84,0:25:21.64,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nakazato Ikuko
+Dialogue: 1,0:25:18.80,0:25:22.60,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Producer
+Dialogue: 1,0:25:18.80,0:25:22.60,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kawazoe Chiyo
+Dialogue: 1,0:25:19.80,0:25:23.60,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Adaptation Cooperation
+Dialogue: 1,0:25:19.80,0:25:23.60,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Nakayoshi Editing Department
+Dialogue: 1,0:25:20.10,0:25:23.90,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tsunagawa Jun'ichi
+Dialogue: 1,0:25:21.06,0:25:24.86,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Promotion
+Dialogue: 1,0:25:21.06,0:25:24.86,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Oohira Arika{?}
+Dialogue: 1,0:25:21.35,0:25:25.15,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Maruyama Yumiko
+Dialogue: 1,0:25:22.14,0:25:25.94,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}International Marketing Cooperation
+Dialogue: 1,0:25:22.14,0:25:25.94,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kodansha USA Publishing
+Dialogue: 1,0:25:22.43,0:25:26.23,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Kodansha Advanced Media
+Dialogue: 1,0:25:23.39,0:25:27.19,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Title Design
+Dialogue: 1,0:25:23.39,0:25:27.19,Credits-R,Arco,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tomohiro Kusume{company website https://www.arcoinc.jp/about/} {\fs26}(arcoinc)
+Dialogue: 1,0:25:24.56,0:25:28.36,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Animation Producer
+Dialogue: 1,0:25:24.56,0:25:28.36,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Hashimoto Kentaro
+Dialogue: 1,0:25:25.35,0:25:29.15,Credits-L,,0,0,0,,{\move(615,720,615,-32)\blur0.2}Production Assistant
+Dialogue: 1,0:25:25.35,0:25:29.15,Credits-R,,0,0,0,,{\move(664,720,664,-32)\blur0.2}Tonaka Shinnosuke
+Dialogue: 1,0:25:27.10,0:25:30.90,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Animation Production
+Dialogue: 1,0:25:27.44,0:25:31.24,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Madhouse
+Dialogue: 1,0:25:30.19,0:25:33.99,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Director
+Dialogue: 1,0:25:30.48,0:25:34.28,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Asaka Morio
+Dialogue: 1,0:25:33.03,0:25:36.83,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Production
+Dialogue: 1,0:25:33.36,0:25:37.16,Credits,,0,0,0,,{\move(640,720,640,-32)\blur0.2}Kodansha
+Comment: 0,0:01:34.57,0:01:34.61,Default,chptr,0,0,0,,{Title}
+Comment: 0,0:01:40.58,0:01:40.62,Default,chptr,0,0,0,,{OVA}
+Comment: 0,0:24:23.48,0:24:23.52,Default,chptr,0,0,0,,{Credits}
+Comment: 0,0:25:42.02,0:25:42.06,Default,chptr,0,0,0,,{Post-Credits}
+
+

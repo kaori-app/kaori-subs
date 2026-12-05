@@ -1,0 +1,888 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,61,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,20,20,25,1
+Style: ED,Arial,54,&H00FFFFFF,&H0000FFFF,&H006A4059,&H006A4059,-1,0,0,0,100,100,0,0,1,2,1,9,30,30,30,1
+Style: song白,Arial,48,&H00FFFFFF,&H0000FFFF,&H00C5890D,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song蓝,Arial,48,&H00A16D17,&H0000FFFF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song黄,Arial,48,&H0004D7D8,&H0000FFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song粉,Arial,48,&H009A3ED1,&H0000FFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song紫,Arial,48,&H00922972,&H0000FFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song灰,Arial,48,&H00797775,&H0000FFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song红,Arial,48,&H002C00DD,&H0000FFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song蓝绿,Arial,48,&H00C4DD1C,&H0000FFFF,&H1EFFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: song橙,Arial,48,&H0015A9F1,&H0000FFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: s0,Arial,48,&H00FFFFFF,&H0000FFFF,&H00363233,&H00000000,0,0,0,0,100,100,0,0,1,3,0,2,45,45,45,1
+Style: S上,Arial,61,&H00537094,&H000000FF,&H00F2F2F2,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,8,23,23,23,1
+Style: name,Arial,61,&H00FFFFFF,&H000000FF,&H00383A3A,&H00363233,-1,0,0,0,100,100,0,0,1,1,3,2,20,20,25,1
+Style: song黄2,Arial,48,&H0004D7D8,&H0000FFFF,&H00FFFFFF,&H00000000,-1,0,0,0,100,100,1.5,0,1,4.5,0,9,45,45,45,1
+Style: song白粉,Arial,48,&H00FFFFFF,&H0000FFFF,&H00DA82E2,&H00000000,-1,0,0,0,100,100,0,0,1,4.5,0,5,45,45,45,1
+Style: s1,Arial,48,&H00FFFFFF,&H0000FFFF,&H4C000000,&H00000000,-1,0,0,0,100,100,1.5,0,1,0.1,1.3,5,0,0,0,1
+Style: song白粉2,Arial,48,&H00FFFFFF,&H0000FFFF,&H4CDA82E2,&H00DA82E2,0,0,0,0,100,100,0,0,1,0.3,1.5,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.16,0:00:12.40,Default,,0,0,0,,Eyes watching in all four directions
+Dialogue: 0,0:00:12.40,0:00:14.14,Default,,0,0,0,,Ears listening on all eight sides
+Dialogue: 0,0:00:14.14,0:00:16.40,Default,,0,0,0,,Deep within the dark, round blackness
+Dialogue: 0,0:00:16.56,0:00:19.52,Default,,0,0,0,,A new life is burning now
+Dialogue: 0,0:00:19.52,0:00:21.52,Default,,0,0,0,,That is this story
+Dialogue: 0,0:00:22.12,0:00:25.56,song白,,0,0,0,,{\an8}Jitterin' (jitterin') slowly
+Dialogue: 0,0:00:25.62,0:00:28.56,song白,,0,0,0,,{\an8}Dazzlin' (dazzlin') spinning
+Dialogue: 0,0:00:28.56,0:00:30.52,song白,,0,0,0,,{\an8}Love me more (Love me more)
+Dialogue: 0,0:00:30.52,0:00:32.40,song白,,0,0,0,,{\an8}Sweet Grimoire (Grimoire)
+Dialogue: 0,0:00:32.40,0:00:39.42,song白,,0,0,0,,{\an8}The forbidden grimoire we've dreamed of
+Dialogue: 0,0:00:39.42,0:00:41.52,song白,,0,0,0,,{\an8}(Grimoire)
+Dialogue: 0,0:00:43.22,0:00:49.50,song蓝,,0,0,0,,{\an8}For Aldegard's great cause of ruling the demon world
+Dialogue: 0,0:00:49.98,0:00:55.04,song白,,0,0,0,,{\an8}I'll wait for the chance to seize it with my own hands
+Dialogue: 0,0:00:55.40,0:00:58.54,song蓝,,0,0,0,,{\an8}I've found it, the grimoire
+Dialogue: 0,0:00:58.54,0:01:02.26,song黄,,0,0,0,,{\an8}I'm gonna snatch it, the grimoire
+Dialogue: 0,0:01:02.26,0:01:05.72,song粉,,0,0,0,,{\an8}I'll be the one to hold it, the grimoire
+Dialogue: 0,0:01:05.84,0:01:10.50,song紫,,0,0,0,,{\an8}Let me destroy it, the grimoire
+Dialogue: 0,0:01:11.02,0:01:14.42,song白,,0,0,0,,{\an8}The forbidden grimoire (Grimoire)
+Dialogue: 0,0:01:14.42,0:01:17.82,song灰,,0,0,0,,{\an8}Belongs to me (Grimoire)
+Dialogue: 0,0:01:17.82,0:01:20.66,song橙,,0,0,0,,{\an8}Will be claimed by the vampires
+Dialogue: 0,0:01:20.66,0:01:22.30,song灰,,0,0,0,,{\an8}For the superior
+Dialogue: 0,0:01:20.66,0:01:22.30,song橙,,0,0,0,,{\an8}The great
+Dialogue: 0,0:01:22.32,0:01:25.26,song白,,0,0,0,,{\an8}My king
+Dialogue: 0,0:01:26.60,0:01:29.58,song红,,0,0,0,,{\an8}Ill-omened things swarm to attack
+Dialogue: 0,0:01:29.58,0:01:33.20,song红,,0,0,0,,{\an8}With an exorcist's pride and a brother's love
+Dialogue: 0,0:01:33.20,0:01:36.40,song红,,0,0,0,,{\an8}I swear to protect my sister (Grimoire)
+Dialogue: 0,0:01:36.40,0:01:39.94,song红,,0,0,0,,{\an8}Pouring in everything (Grimoire)
+Dialogue: 0,0:01:40.54,0:01:46.90,song蓝绿,,0,0,0,,{\an8}Appearing only once every 615 years
+Dialogue: 0,0:01:47.00,0:01:52.62,song蓝绿,,0,0,0,,{\an8}I know its every true form
+Dialogue: 0,0:01:52.62,0:01:56.02,song蓝绿,,0,0,0,,{\an8}The strongest magic tome, the grimoire
+Dialogue: 0,0:01:56.08,0:01:59.76,song蓝绿,,0,0,0,,{\an8}Cruel goddess of fate, the grimoire
+Dialogue: 0,0:01:59.76,0:02:03.14,song蓝绿,,0,0,0,,{\an8}Dancing in the misty darkness, the grimoire
+Dialogue: 0,0:02:03.14,0:02:08.12,song蓝绿,,0,0,0,,{\an8}Falling into someone's hands, the grimoire
+Dialogue: 0,0:02:08.18,0:02:11.46,song白,,0,0,0,,{\an8}Jitterin' (jitterin') slowly
+Dialogue: 0,0:02:11.46,0:02:14.58,song白,,0,0,0,,{\an8}Dazzlin' (dazzlin') spinning
+Dialogue: 0,0:02:14.68,0:02:16.12,song白,,0,0,0,,{\an8}Love me more (Love me more)
+Dialogue: 0,0:02:16.12,0:02:18.50,song白,,0,0,0,,{\an8}Sweet Grimoire (Grimoire)
+Dialogue: 0,0:02:18.50,0:02:27.10,song白,,0,0,0,,{\an8}The fate-changing forbidden grimoire (Grimoire)
+Dialogue: 0,0:02:29.20,0:02:30.68,Default,,0,0,0,,So many doors
+Dialogue: 0,0:02:30.68,0:02:32.40,Default,,0,0,0,,So many roads
+Dialogue: 0,0:02:32.40,0:02:35.18,Default,,0,0,0,,The wheel of fate turns and turns again
+Dialogue: 0,0:02:35.18,0:02:38.08,Default,,0,0,0,,Rota Fatum Volvit
+Dialogue: 0,0:02:35.18,0:02:38.08,Default,,0,0,0,,{\an8}Open the wheel of fate
+Dialogue: 0,0:02:38.08,0:02:40.54,Default,,0,0,0,,Everyone must face it
+Dialogue: 0,0:02:42.54,0:02:47.26,Default,,0,0,0,,Now the curtain on a new fate is about to rise
+Dialogue: 0,0:02:47.68,0:02:52.24,Default,,0,0,0,,Rota Fatum Volvit
+Dialogue: 0,0:03:02.56,0:03:05.24,Default,,0,0,0,,My brother will be back soon, right?
+Dialogue: 0,0:03:04.54,0:03:06.90,S上,,0,0,0,,{\an8}Chatting with friends
+Dialogue: 0,0:03:05.24,0:03:06.52,Default,,0,0,0,,I can't wait
+Dialogue: 0,0:03:06.52,0:03:08.76,Default,,0,0,0,,He must really miss Japanese food
+Dialogue: 0,0:03:08.76,0:03:09.60,Default,,0,0,0,,That's right
+Dialogue: 0,0:03:09.00,0:03:13.48,S上,,0,0,0,,{\an8}I love cream puffs and herbal tea
+Dialogue: 0,0:03:10.86,0:03:13.56,Default,,0,0,0,,I wonder what present he'll bring me from England
+Dialogue: 0,0:03:14.62,0:03:16.64,Default,,0,0,0,,Mom, I'm heading out
+Dialogue: 0,0:03:14.16,0:03:17.24,S上,,0,0,0,,{\an8}A today the same as yesterday
+Dialogue: 0,0:03:17.24,0:03:18.18,Default,,0,0,0,,Wait a second, Ritsuka
+Dialogue: 0,0:03:18.18,0:03:19.94,Default,,0,0,0,,It's Monday today
+Dialogue: 0,0:03:17.88,0:03:21.90,S上,,0,0,0,,{\an8}Just an ordinary high school girl
+Dialogue: 0,0:03:23.90,0:03:27.76,S上,,0,0,0,,{\an8}I'm not a child anymore
+Dialogue: 0,0:03:23.56,0:03:24.42,Default,,0,0,0,,There
+Dialogue: 0,0:03:24.80,0:03:25.98,Default,,0,0,0,,Sometimes I think
+Dialogue: 0,0:03:25.98,0:03:30.08,Default,,0,0,0,,it's cute how Mom loves magic
+Dialogue: 0,0:03:27.86,0:03:30.14,S上,,0,0,0,,{\an8}I understand glass slippers
+Dialogue: 0,0:03:30.14,0:03:35.28,S上,,0,0,0,,{\an8}Castles and princes
+Dialogue: 0,0:03:30.40,0:03:33.12,Default,,0,0,0,,Calling me cute... but
+Dialogue: 0,0:03:33.12,0:03:35.12,Default,,0,0,0,,This is important too
+Dialogue: 0,0:03:35.22,0:03:36.26,Default,,0,0,0,,Okay, got it
+Dialogue: 0,0:03:36.24,0:03:39.02,S上,,0,0,0,,{\an8}are just fairy tales
+Dialogue: 0,0:03:39.02,0:03:40.32,Default,,0,0,0,,Be careful out there
+Dialogue: 0,0:03:39.88,0:03:44.38,S上,,0,0,0,,{\an8}But this is what I think
+Dialogue: 0,0:03:44.42,0:03:49.64,S上,,0,0,0,,{\an8}Walking around the corner into the wind
+Dialogue: 0,0:03:47.56,0:03:49.22,Default,,0,0,0,,I'm off
+Dialogue: 0,0:03:49.64,0:03:54.32,S上,,0,0,0,,{\an8}In that new world
+Dialogue: 0,0:03:54.36,0:03:57.48,S上,,0,0,0,,There's someone
+Dialogue: 0,0:03:55.84,0:03:57.08,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:03:58.06,0:03:59.08,Default,,0,0,0,,Morning!
+Dialogue: 0,0:03:57.80,0:04:01.50,S上,,0,0,0,,Smiling, waiting for me
+Dialogue: 0,0:03:59.20,0:04:01.22,Default,,0,0,0,,Morning, Azuna
+Dialogue: 0,0:04:01.50,0:04:04.54,Default,,0,0,0,,Did you finish the English essay homework?
+Dialogue: 0,0:04:04.62,0:04:06.70,Default,,0,0,0,,My mom gave me some hints
+Dialogue: 0,0:04:06.70,0:04:08.70,Default,,0,0,0,,I knew it. Teach me!
+Dialogue: 0,0:04:08.70,0:04:10.66,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:04:10.66,0:04:12.62,Default,,0,0,0,,Did you get into trouble?
+Dialogue: 0,0:04:15.44,0:04:18.12,Default,,0,0,0,,{\fs45\c&H383A3A&\bord0\pos(936.869,931.017)}Student Council President Rem Kaginuki
+Dialogue: 0,0:04:15.44,0:04:18.12,Default,,0,0,0,,What? Me?
+Dialogue: 0,0:04:18.20,0:04:20.12,Default,,0,0,0,,The student council president summoned you
+Dialogue: 0,0:04:20.12,0:04:21.72,Default,,0,0,0,,Why?
+Dialogue: 0,0:04:22.02,0:04:24.08,Default,,0,0,0,,Ritsuka, are you okay?
+Dialogue: 0,0:04:26.08,0:04:28.26,Default,,0,0,0,,Anyway, I'll go see what it's about
+Dialogue: 0,0:04:33.34,0:04:35.24,Default,,0,0,0,,The Third Library
+Dialogue: 0,0:04:47.50,0:04:51.10,song蓝,,0,0,0,,{\an8}Give up, it's checkmate
+Dialogue: 0,0:04:51.10,0:04:53.40,song蓝,,0,0,0,,{\an8}The time for regret has come
+Dialogue: 0,0:04:53.40,0:04:54.40,s0,,0,0,0,,{\an8}SAY YES!
+Dialogue: 0,0:04:54.40,0:04:57.74,song粉,,0,0,0,,{\an8}Come here, my beautiful butterflies
+Dialogue: 0,0:04:57.74,0:04:59.40,song粉,,0,0,0,,{\an8}Your gasps are intoxicating
+Dialogue: 0,0:04:59.40,0:05:01.10,s0,,0,0,0,,{\an8}We love you sweet soul!
+Dialogue: 0,0:05:01.12,0:05:04.56,song黄,,0,0,0,,{\an8}Be mine
+Dialogue: 0,0:05:04.56,0:05:06.88,song黄,,0,0,0,,{\an8}Jump up high into my arms
+Dialogue: 0,0:05:06.88,0:05:07.96,s0,,0,0,0,,{\an8}Kiss you!
+Dialogue: 0,0:05:07.96,0:05:14.84,song紫,,0,0,0,,{\an8}Poor thing, let me hurt you gently
+Dialogue: 0,0:05:15.04,0:05:19.68,s0,,0,0,0,,{\an8}Sing our praises
+Dialogue: 0,0:05:19.86,0:05:23.38,song紫,,0,0,0,,{\an8}Every heart will be captured
+Dialogue: 0,0:05:23.44,0:05:26.16,song蓝,,0,0,0,,{\an8}Falling to the end of eternity
+Dialogue: 0,0:05:26.22,0:05:29.44,s0,,0,0,0,,{\an8}Vivid, sweet
+Dialogue: 0,0:05:29.44,0:05:33.62,s0,,0,0,0,,{\an8}An upside-down labyrinth
+Dialogue: 0,0:05:35.16,0:05:41.90,s0,,0,0,0,,{\an8}The Third Library, Shiko Academy Student Council
+Dialogue: 0,0:05:41.90,0:05:45.12,s0,,0,0,0,,{\an8}All who come shall be blessed
+Dialogue: 0,0:05:45.12,0:05:48.64,s0,,0,0,0,,{\an8}and given the mark
+Dialogue: 0,0:05:48.64,0:05:55.46,s0,,0,0,0,,{\an8}The forbidden garden, Shiko Academy Student Council
+Dialogue: 0,0:05:55.46,0:05:58.48,s0,,0,0,0,,{\an8}You can no longer escape
+Dialogue: 0,0:05:58.48,0:06:01.60,s0,,0,0,0,,{\an8}Charming captive
+Dialogue: 0,0:06:25.90,0:06:26.98,Default,,0,0,0,,Excuse me...
+Dialogue: 0,0:06:32.00,0:06:33.50,Default,,0,0,0,,So cute
+Dialogue: 0,0:06:33.50,0:06:35.50,Default,,0,0,0,,Where did you come from?
+Dialogue: 0,0:06:38.80,0:06:41.28,Default,,0,0,0,,Welcome to the Third Library
+Dialogue: 0,0:06:41.28,0:06:43.26,Default,,0,0,0,,My lovely butterfly
+Dialogue: 0,0:06:47.58,0:06:48.38,Default,,0,0,0,,Excuse me
+Dialogue: 0,0:06:49.90,0:06:53.86,Default,,0,0,0,,I'm Urie Sogami, the student council vice president
+Dialogue: 0,0:06:53.86,0:06:55.04,Default,,0,0,0,,Nice to meet you
+Dialogue: 0,0:06:56.36,0:06:59.12,Default,,0,0,0,,Ritsuka Tachibana, you come too
+Dialogue: 0,0:06:59.20,0:07:01.00,Default,,0,0,0,,Come to my evening ball
+Dialogue: 0,0:07:02.10,0:07:05.22,Default,,0,0,0,,I'll make your heart race like crazy
+Dialogue: 0,0:07:09.02,0:07:10.64,Default,,0,0,0,,N-No thanks... Um...
+Dialogue: 0,0:07:11.06,0:07:12.06,Default,,0,0,0,,You're so cute
+Dialogue: 0,0:07:12.06,0:07:13.32,Default,,0,0,0,,Stop it, Urie
+Dialogue: 0,0:07:13.32,0:07:14.40,Default,,0,0,0,,Don't tease her
+Dialogue: 0,0:07:14.62,0:07:16.02,Default,,0,0,0,,Are you all right?
+Dialogue: 0,0:07:16.28,0:07:18.44,Default,,0,0,0,,My name is Shiki Natsumezaka
+Dialogue: 0,0:07:18.86,0:07:21.40,Default,,0,0,0,,I handle the student council's accounts
+Dialogue: 0,0:07:22.00,0:07:24.32,Default,,0,0,0,,Rem summoned you, didn't he?
+Dialogue: 0,0:07:24.48,0:07:25.92,Default,,0,0,0,,You poor thing
+Dialogue: 0,0:07:25.92,0:07:27.70,Default,,0,0,0,,If there's anything I can help with
+Dialogue: 0,0:07:27.70,0:07:28.60,Default,,0,0,0,,just say the word
+Dialogue: 0,0:07:30.68,0:07:33.48,Default,,0,0,0,,How pitiful
+Dialogue: 0,0:07:33.48,0:07:37.34,Default,,0,0,0,,When I think of the terrible things that might happen to you
+Dialogue: 0,0:07:37.52,0:07:39.48,Default,,0,0,0,,it gets me so excited
+Dialogue: 0,0:07:39.48,0:07:41.54,Default,,0,0,0,,Tch, Shiki, you haven't changed
+Dialogue: 0,0:07:41.54,0:07:43.28,Default,,0,0,0,,You're as creepy as ever
+Dialogue: 0,0:07:44.88,0:07:47.86,Default,,0,0,0,,Hey, if you need someone to lean on
+Dialogue: 0,0:07:47.86,0:07:50.26,Default,,0,0,0,,come to me, Mage Nanashiro
+Dialogue: 0,0:07:50.58,0:07:53.04,Default,,0,0,0,,I'm the student council secretary
+Dialogue: 0,0:07:55.64,0:07:57.54,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:07:57.54,0:07:58.78,Default,,0,0,0,,You poor thing
+Dialogue: 0,0:07:58.78,0:08:00.66,Default,,0,0,0,,She dodged you, Mage
+Dialogue: 0,0:08:00.66,0:08:02.72,Default,,0,0,0,,Shut up, you gloomy creep
+Dialogue: 0,0:08:02.72,0:08:05.48,Default,,0,0,0,,Come, come back, my butterfly
+Dialogue: 0,0:08:05.48,0:08:07.48,Default,,0,0,0,,That stinks! Put the flowers away!
+Dialogue: 0,0:08:07.48,0:08:10.08,Default,,0,0,0,,You reek of sweat, you're one to talk
+Dialogue: 0,0:08:10.08,0:08:12.52,Default,,0,0,0,,Sweat is a man's badge of honor!
+Dialogue: 0,0:08:14.06,0:08:16.54,Default,,0,0,0,,See? That's the kind of guys they are
+Dialogue: 0,0:08:16.70,0:08:18.78,Default,,0,0,0,,Compared to them, I'm...
+Dialogue: 0,0:08:21.08,0:08:22.68,Default,,0,0,0,,Roen
+Dialogue: 0,0:08:22.68,0:08:24.68,Default,,0,0,0,,That hurts
+Dialogue: 0,0:08:24.78,0:08:28.08,Default,,0,0,0,,Shall I put you to sleep for good?
+Dialogue: 0,0:08:28.12,0:08:29.56,Default,,0,0,0,,Um...
+Dialogue: 0,0:08:29.80,0:08:31.74,Default,,0,0,0,,What are you all doing?
+Dialogue: 0,0:08:36.10,0:08:37.62,Default,,0,0,0,,You're Ritsuka Tachibana, right?
+Dialogue: 0,0:08:38.34,0:08:39.20,Default,,0,0,0,,Yes
+Dialogue: 0,0:08:40.60,0:08:45.54,Default,,0,0,0,,I'm Rem Kaginuki, president of the Shiko Academy student council
+Dialogue: 0,0:08:46.08,0:08:50.96,Default,,0,0,0,,Someone sent a letter reporting you for breaking school rules
+Dialogue: 0,0:08:52.10,0:08:54.44,Default,,0,0,0,,I've never broken any school rules
+Dialogue: 0,0:08:54.70,0:08:56.94,Default,,0,0,0,,Since someone sent a letter
+Dialogue: 0,0:08:56.94,0:08:58.08,Default,,0,0,0,,I have to look into it
+Dialogue: 0,0:08:58.26,0:09:01.10,Default,,0,0,0,,I told you I didn't break any rules
+Dialogue: 0,0:09:01.10,0:09:02.92,Default,,0,0,0,,Who sent the letter?
+Dialogue: 0,0:09:02.92,0:09:04.86,Default,,0,0,0,,What does it say?
+Dialogue: 0,0:09:05.78,0:09:07.52,Default,,0,0,0,,Ritsuka Tachibana...
+Dialogue: 0,0:09:07.74,0:09:09.76,Default,,0,0,0,,You're quite intriguing
+Dialogue: 0,0:09:33.98,0:09:39.56,Default,,0,0,0,,The truth is, I called you here because I wanted to ask you something
+Dialogue: 0,0:10:09.54,0:10:13.04,Default,,0,0,0,,Anyway, I didn't break any rules
+Dialogue: 0,0:10:13.04,0:10:14.76,Default,,0,0,0,,Excuse me
+Dialogue: 0,0:10:19.20,0:10:22.10,Default,,0,0,0,,That pendant was quite a surprise
+Dialogue: 0,0:10:22.32,0:10:25.04,Default,,0,0,0,,She doesn't seem to know anything herself
+Dialogue: 0,0:10:25.28,0:10:27.04,Default,,0,0,0,,You poor thing
+Dialogue: 0,0:10:27.04,0:10:30.10,Default,,0,0,0,,This has become more troublesome than we expected, Rem
+Dialogue: 0,0:10:30.88,0:10:32.38,Default,,0,0,0,,It's no trouble at all
+Dialogue: 0,0:10:38.42,0:10:41.00,Default,,0,0,0,,Next, I'll walk her into "checkmate"
+Dialogue: 0,0:10:48.82,0:10:53.36,Default,,0,0,0,,Oh my, the players for the next act are taking the stage
+Dialogue: 0,0:10:53.66,0:10:55.08,Default,,0,0,0,,Vampires
+Dialogue: 0,0:10:55.08,0:10:57.30,Default,,0,0,0,,Another faction of darkness
+Dialogue: 0,0:10:57.94,0:11:00.64,Default,,0,0,0,,And so Ritsuka's mother vanished
+Dialogue: 0,0:11:07.46,0:11:11.80,Default,,0,0,0,,Come, turn, turn, wheel of fate
+Dialogue: 0,0:11:11.80,0:11:13.80,Default,,0,0,0,,Rota Fatum
+Dialogue: 0,0:11:11.80,0:11:13.80,Default,,0,0,0,,{\an8}The wheel of fate
+Dialogue: 0,0:11:17.50,0:11:20.16,Default,,0,0,0,,Mom, where are you?
+Dialogue: 0,0:11:22.74,0:11:26.56,Default,,0,0,0,,Please come home soon, brother
+Dialogue: 0,0:11:36.12,0:11:37.64,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:11:38.02,0:11:41.60,Default,,0,0,0,,Mom... Where's my mom?
+Dialogue: 0,0:11:49.28,0:11:52.64,Default,,0,0,0,,Where is the forbidden grimoire?
+Dialogue: 0,0:11:53.26,0:11:54.64,Default,,0,0,0,,Talk!
+Dialogue: 0,0:11:56.48,0:11:58.90,Default,,0,0,0,,It hurts... My eyes...
+Dialogue: 0,0:12:00.24,0:12:01.40,Default,,0,0,0,,What's happening...
+Dialogue: 0,0:12:12.06,0:12:13.46,Default,,0,0,0,,Let her go
+Dialogue: 0,0:12:14.18,0:12:15.72,Default,,0,0,0,,Don't get in our way
+Dialogue: 0,0:12:29.76,0:12:32.46,Default,,0,0,0,,What's wrong? What happened?
+Dialogue: 0,0:12:36.96,0:12:39.86,song蓝,,0,0,0,,{\an8}Stand back, you lowly things
+Dialogue: 0,0:12:39.86,0:12:43.04,song蓝,,0,0,0,,{\an8}Do not block my path
+Dialogue: 0,0:12:43.10,0:12:47.32,song蓝,,0,0,0,,{\an8}This merciless, ice-cold heart of mine
+Dialogue: 0,0:12:47.32,0:12:49.06,song蓝,,0,0,0,,{\an8}Let me make you feel it
+Dialogue: 0,0:12:49.06,0:12:51.80,song蓝,,0,0,0,,{\an8}Poor little marionette
+Dialogue: 0,0:12:51.84,0:12:56.02,song蓝,,0,0,0,,{\an8}Dance in the palm of my hand
+Dialogue: 0,0:12:56.02,0:13:00.90,song蓝,,0,0,0,,{\an8}Until the moment of your ruin
+Dialogue: 0,0:13:03.94,0:13:09.98,song蓝,,0,0,0,,{\an8}She's mine
+Dialogue: 0,0:13:10.00,0:13:13.16,song蓝,,0,0,0,,{\an8}I won't let anyone
+Dialogue: 0,0:13:13.16,0:13:15.80,song蓝,,0,0,0,,{\an8}lay their filthy hands on her
+Dialogue: 0,0:13:15.82,0:13:17.16,song蓝,,0,0,0,,{\an8}Listen well
+Dialogue: 0,0:13:17.16,0:13:21.12,song蓝,,0,0,0,,{\an8}My name is Rem Arlond
+Dialogue: 0,0:13:21.14,0:13:27.06,song蓝,,0,0,0,,{\an8}Even darkness bows before me, the prince of despair
+Dialogue: 0,0:13:28.12,0:13:33.42,song蓝,,0,0,0,,{\an8}Come, this game ends here
+Dialogue: 0,0:13:33.46,0:13:39.82,song蓝,,0,0,0,,{\an8}I now declare: checkmate
+Dialogue: 0,0:13:39.84,0:13:43.32,song蓝,,0,0,0,,{\an8}The end of the dark side game
+Dialogue: 0,0:14:00.72,0:14:01.57,Default,,0,0,0,,President
+Dialogue: 0,0:14:04.48,0:14:06.64,Default,,0,0,0,,Those guys ran off with their tails between their legs
+Dialogue: 0,0:14:09.10,0:14:12.70,Default,,0,0,0,,Um... thank you so much
+Dialogue: 0,0:14:13.88,0:14:17.38,Default,,0,0,0,,I... I...
+Dialogue: 0,0:14:24.44,0:14:25.44,Default,,0,0,0,,Um...
+Dialogue: 0,0:14:28.30,0:14:30.64,Default,,0,0,0,,N-No... it's nothing...
+Dialogue: 0,0:14:38.02,0:14:39.38,Default,,0,0,0,,It was those guys
+Dialogue: 0,0:14:39.38,0:14:40.68,Default,,0,0,0,,Those guys just now
+Dialogue: 0,0:14:40.68,0:14:42.68,Default,,0,0,0,,They trashed my house...
+Dialogue: 0,0:14:43.70,0:14:46.26,Default,,0,0,0,,They must be the ones behind my mom's disappearance too
+Dialogue: 0,0:14:47.38,0:14:50.74,Default,,0,0,0,,They were planning to take you as well, weren't they?
+Dialogue: 0,0:14:51.08,0:14:52.40,Default,,0,0,0,,Yes
+Dialogue: 0,0:14:52.88,0:14:56.22,Default,,0,0,0,,They asked me where the forbidden Grimoire was
+Dialogue: 0,0:14:56.74,0:14:58.94,Default,,0,0,0,,The forbidden grimoire...
+Dialogue: 0,0:14:59.26,0:15:02.22,Default,,0,0,0,,"Grimoire" means a book of magic, right?
+Dialogue: 0,0:15:02.42,0:15:04.40,Default,,0,0,0,,Why would they ask me something like that...
+Dialogue: 0,0:15:05.22,0:15:09.24,Default,,0,0,0,,You know what a grimoire is?
+Dialogue: 0,0:15:10.34,0:15:13.88,Default,,0,0,0,,My late grandfather was a folklorist
+Dialogue: 0,0:15:14.96,0:15:16.64,Default,,0,0,0,,He researched European legends
+Dialogue: 0,0:15:16.64,0:15:20.36,Default,,0,0,0,,of demons and vampires and such
+Dialogue: 0,0:15:31.68,0:15:33.18,Default,,0,0,0,,Brother
+Dialogue: 0,0:15:35.84,0:15:38.58,Default,,0,0,0,,Brother, you're back!
+Dialogue: 0,0:15:38.58,0:15:41.80,Default,,0,0,0,,But why are you here?
+Dialogue: 0,0:15:41.80,0:15:44.70,Default,,0,0,0,,Ritsuka, it's all right now
+Dialogue: 0,0:15:54.68,0:15:57.96,Default,,0,0,0,,Uh, this is my brother, Lindo
+Dialogue: 0,0:15:58.18,0:16:01.78,Default,,0,0,0,,Brother, this is the student council president, Rem Kaginuki
+Dialogue: 0,0:16:05.78,0:16:07.64,Default,,0,0,0,,Nice to meet you
+Dialogue: 0,0:16:08.60,0:16:09.90,Default,,0,0,0,,Let's go home
+Dialogue: 0,0:16:10.06,0:16:11.66,Default,,0,0,0,,B-But...
+Dialogue: 0,0:16:13.02,0:16:15.92,Default,,0,0,0,,Um, thank you so much for today
+Dialogue: 0,0:16:16.28,0:16:18.52,Default,,0,0,0,,Brother, that hurts
+Dialogue: 0,0:16:22.50,0:16:25.20,Default,,0,0,0,,Brother, what was that just now?
+Dialogue: 0,0:16:25.48,0:16:27.42,Default,,0,0,0,,Stay away from Rem Kaginuki
+Dialogue: 0,0:16:27.70,0:16:28.68,Default,,0,0,0,,Why?
+Dialogue: 0,0:16:28.68,0:16:31.06,Default,,0,0,0,,Rem saved me
+Dialogue: 0,0:16:31.32,0:16:32.38,Default,,0,0,0,,You can't
+Dialogue: 0,0:16:32.38,0:16:34.84,Default,,0,0,0,,He and the rest of the student council
+Dialogue: 0,0:16:37.74,0:16:40.32,Default,,0,0,0,,None of them are human
+Dialogue: 0,0:16:45.78,0:16:48.12,song红,,0,0,0,,{\an8}Listen to me hear me out
+Dialogue: 0,0:16:48.12,0:16:50.10,song红,,0,0,0,,{\an8}Hear me out
+Dialogue: 0,0:16:50.44,0:16:52.58,song红,,0,0,0,,{\an8}trust me believe me
+Dialogue: 0,0:16:52.62,0:16:54.76,song红,,0,0,0,,{\an8}I want you to believe me
+Dialogue: 0,0:16:55.02,0:16:57.28,song红,,0,0,0,,{\an8}Ask (ask) ask (ask)
+Dialogue: 0,0:16:57.32,0:17:03.18,song红,,0,0,0,,{\an8}It's all to protect you...
+Dialogue: 0,0:17:04.54,0:17:07.06,Default,,0,0,0,,Brother, what is going on?
+Dialogue: 0,0:17:08.74,0:17:13.34,song红,,0,0,0,,{\an8}The Shiko Academy student council
+Dialogue: 0,0:17:13.38,0:17:17.28,song红,,0,0,0,,{\an8}You must never go near them
+Dialogue: 0,0:17:17.32,0:17:22.44,song红,,0,0,0,,{\an8}They're evil beings who dwell in the darkness
+Dialogue: 0,0:17:22.88,0:17:24.82,Default,,0,0,0,,{\3c&HC64912&}Demons
+Dialogue: 0,0:17:25.18,0:17:26.70,Default,,0,0,0,,That's impossible
+Dialogue: 0,0:17:26.70,0:17:28.58,Default,,0,0,0,,I don't believe it
+Dialogue: 0,0:17:29.06,0:17:31.82,song红,,0,0,0,,{\an8}They're after a legendary magic tome
+Dialogue: 0,0:17:31.86,0:17:39.98,song红,,0,0,0,,{\an8}Whoever has it can rule the world
+Dialogue: 0,0:17:40.12,0:17:42.78,Default,,0,0,0,,{\3c&H1E5D8D&}The forbidden grimoire
+Dialogue: 0,0:17:42.88,0:17:45.46,song红,,0,0,0,,{\an8}Grandfather's research
+Dialogue: 0,0:17:45.48,0:17:48.80,song红,,0,0,0,,{\an8}lured them here
+Dialogue: 0,0:17:50.12,0:17:53.36,song红,,0,0,0,,{\an8}The red-eyed dwellers of darkness
+Dialogue: 0,0:17:53.52,0:17:56.72,Default,,0,0,0,,{\3c&H410EC0&}are vampires
+Dialogue: 0,0:17:56.72,0:17:58.72,Default,,0,0,0,,Did Mom disappear because of the grimoire?
+Dialogue: 0,0:17:59.02,0:18:03.24,song红,,0,0,0,,{\an8}I'll become a knight who protects his family
+Dialogue: 0,0:18:03.82,0:18:07.56,song红,,0,0,0,,{\an8}I trained to gain power
+Dialogue: 0,0:18:07.58,0:18:12.78,song红,,0,0,0,,{\an8}I swore an oath in the holy name
+Dialogue: 0,0:18:13.26,0:18:15.10,Default,,0,0,0,,{\3c&H81C819&}and became an exorcist
+Dialogue: 0,0:18:15.10,0:18:18.58,song红,,0,0,0,,{\an8}I was supposed to tell you everything
+Dialogue: 0,0:18:18.60,0:18:23.18,song红,,0,0,0,,{\an8}on your 17th birthday
+Dialogue: 0,0:18:23.22,0:18:32.06,song红,,0,0,0,,{\an8}Everything shabadaba dowa dowa…
+Dialogue: 0,0:18:41.50,0:18:45.68,Default,,0,0,0,,Is Rem really a demon too?
+Dialogue: 0,0:18:46.38,0:18:48.36,Default,,0,0,0,,Rota Fatum
+Dialogue: 0,0:18:49.94,0:18:51.84,Default,,0,0,0,,Rattling and creaking
+Dialogue: 0,0:18:51.84,0:18:53.72,Default,,0,0,0,,Sigh after sigh
+Dialogue: 0,0:18:53.72,0:18:56.58,Default,,0,0,0,,No one can defy it
+Dialogue: 0,0:18:56.74,0:18:59.36,Default,,0,0,0,,It can no longer stop turning
+Dialogue: 0,0:19:01.98,0:19:05.90,Default,,0,0,0,,Where will it turn next?
+Dialogue: 0,0:19:09.16,0:19:12.52,Default,,0,0,0,,Hey, my dear butterfly
+Dialogue: 0,0:19:12.52,0:19:16.30,Default,,0,0,0,,You know my name, don't you?
+Dialogue: 0,0:19:15.34,0:19:18.92,name,,0,0,0,,{\an8}Urie Sogami
+Dialogue: 0,0:19:18.54,0:19:21.70,Default,,0,0,0,,I love beautiful things
+Dialogue: 0,0:19:21.80,0:19:25.78,Default,,0,0,0,,So I've gathered many butterflies, and love
+Dialogue: 0,0:19:26.04,0:19:29.10,Default,,0,0,0,,If I get the forbidden grimoire
+Dialogue: 0,0:19:29.10,0:19:31.70,Default,,0,0,0,,I'll fill the world with beautiful things
+Dialogue: 0,0:19:31.84,0:19:34.96,Default,,0,0,0,,Because beautiful things are good things
+Dialogue: 0,0:19:35.10,0:19:37.28,Default,,0,0,0,,And good things are beautiful things
+Dialogue: 0,0:19:49.32,0:19:55.44,song粉,,0,0,0,,{\an8}Welcome to paradise, the paradise of amor
+Dialogue: 0,0:19:55.46,0:20:01.60,song粉,,0,0,0,,{\an8}Amor means love, so let your heart race, how wonderful
+Dialogue: 0,0:20:01.04,0:20:01.94,Default,,0,0,0,,Right?
+Dialogue: 0,0:20:01.66,0:20:07.78,song粉,,0,0,0,,{\an8}If you're trembling, I'll hold you tight
+Dialogue: 0,0:20:07.78,0:20:16.76,song粉,,0,0,0,,{\an8}That's right, no need to worry, become a lovely butterfly and spread your wings
+Dialogue: 0,0:20:17.08,0:20:25.64,song粉,,0,0,0,,{\an8}Look, the stars and moon are shining too, giving us their blessing
+Dialogue: 0,0:20:25.68,0:20:33.20,song粉,,0,0,0,,{\an8}A sweet night awaits you, do as you please
+Dialogue: 0,0:20:33.22,0:20:37.36,song粉,,0,0,0,,{\an8}Dance, dance, take my hand
+Dialogue: 0,0:20:37.36,0:20:41.04,song粉,,0,0,0,,{\an8}Taste the sweetness of a forbidden game
+Dialogue: 0,0:20:41.04,0:20:45.02,song粉,,0,0,0,,{\an8}Dance, dance, high and passionate
+Dialogue: 0,0:20:45.06,0:20:48.72,song粉,,0,0,0,,{\an8}Until body and soul become one
+Dialogue: 0,0:20:48.76,0:20:57.40,song粉,,0,0,0,,{\an8}I love you, you love me, when we love, tempting amor
+Dialogue: 0,0:20:59.56,0:21:04.94,song粉,,0,0,0,,{\an8}Let me love you properly
+Dialogue: 0,0:21:05.62,0:21:07.74,song粉,,0,0,0,,{\an8}With a dramatic kiss
+Dialogue: 0,0:21:09.02,0:21:12.52,Default,,0,0,0,,Ah, what a wonderful scent
+Dialogue: 0,0:21:12.78,0:21:15.16,Default,,0,0,0,,You're different from the others
+Dialogue: 0,0:21:18.70,0:21:22.70,Default,,0,0,0,,I bet you don't remember my name
+Dialogue: 0,0:21:23.32,0:21:26.10,name,,0,0,0,,{\an8}Shiki Natsumezaka
+Dialogue: 0,0:21:26.62,0:21:30.28,Default,,0,0,0,,Breaking something feels great, doesn't it?
+Dialogue: 0,0:21:30.54,0:21:33.70,Default,,0,0,0,,If I get the forbidden grimoire
+Dialogue: 0,0:21:33.70,0:21:36.04,Default,,0,0,0,,I want to destroy this world
+Dialogue: 0,0:21:36.04,0:21:39.20,Default,,0,0,0,,Just imagining it thrills me
+Dialogue: 0,0:21:48.92,0:21:53.28,song紫,,0,0,0,,{\an8}My poor little bunny, rocking in a cradle
+Dialogue: 0,0:21:53.28,0:21:57.74,song紫,,0,0,0,,{\an8}Those melancholy eyes are so pitiful
+Dialogue: 0,0:21:57.74,0:22:01.80,song紫,,0,0,0,,{\an8}I'll take you away from there and keep you safe
+Dialogue: 0,0:22:01.80,0:22:06.64,song紫,,0,0,0,,{\an8}Sleep inside my sleeve
+Dialogue: 0,0:22:08.02,0:22:11.68,song紫,,0,0,0,,{\an8}It's all right, I won't do anything to you
+Dialogue: 0,0:22:11.68,0:22:15.56,song紫,,0,0,0,,{\an8}I'll just lie beside you and sleep
+Dialogue: 0,0:22:16.68,0:22:19.96,song紫,,0,0,0,,{\an8}So it won't hurt
+Dialogue: 0,0:22:20.00,0:22:22.64,song紫,,0,0,0,,{\an8}When you close your eyes, don't make a sound
+Dialogue: 0,0:22:22.64,0:22:24.74,song紫,,0,0,0,,{\an8}Entwined, melting together
+Dialogue: 0,0:22:25.80,0:22:30.26,song紫,,0,0,0,,{\an8}Together, lullaby, holding each other, lullaby
+Dialogue: 0,0:22:30.28,0:22:35.52,song紫,,0,0,0,,{\an8}An enchanting lullaby, it thrills you
+Dialogue: 0,0:22:35.52,0:22:39.82,song紫,,0,0,0,,{\an8}Look, you are me and I am you
+Dialogue: 0,0:22:39.82,0:22:43.54,song紫,,0,0,0,,{\an8}This kind of pain feels just right
+Dialogue: 0,0:22:43.58,0:22:48.02,song紫,,0,0,0,,{\an8}A lovable lullaby, a maddening lullaby
+Dialogue: 0,0:22:48.04,0:22:53.30,song紫,,0,0,0,,{\an8}An eternal lullaby, come, come with me
+Dialogue: 0,0:22:53.32,0:22:57.78,song紫,,0,0,0,,{\an8}I'll pack my love into a pale red fruit
+Dialogue: 0,0:22:57.78,0:23:03.96,song紫,,0,0,0,,{\an8}It'll be over soon, just a moment
+Dialogue: 0,0:23:03.98,0:23:07.82,song紫,,0,0,0,,{\an8}Just a little sting
+Dialogue: 0,0:23:10.58,0:23:14.60,Default,,0,0,0,,Ah... I want to break you so badly
+Dialogue: 0,0:23:16.28,0:23:17.82,Default,,0,0,0,,Hey, you
+Dialogue: 0,0:23:18.56,0:23:21.56,Default,,0,0,0,,Go ahead and call my name
+Dialogue: 0,0:23:19.94,0:23:24.42,name,,0,0,0,,{\an8}Mage Nanashiro
+Dialogue: 0,0:23:24.00,0:23:27.16,Default,,0,0,0,,What matters most for survival is strength
+Dialogue: 0,0:23:27.16,0:23:29.52,Default,,0,0,0,,Only the tough get to rule this world
+Dialogue: 0,0:23:29.76,0:23:33.78,Default,,0,0,0,,If I get my hands on the forbidden grimoire
+Dialogue: 0,0:23:33.78,0:23:35.80,Default,,0,0,0,,no one will be a match for me
+Dialogue: 0,0:23:43.24,0:23:46.74,song黄2,,0,0,0,,Number one is my MIND\NThose who look down on me DIE, that's a loner's STYLE
+Dialogue: 0,0:23:46.74,0:23:50.34,song黄2,,0,0,0,,Searching for the only one, their FAITH\NLet's smash it all
+Dialogue: 0,0:23:50.34,0:23:53.88,song黄2,,0,0,0,,(Conquest)\NPlanning to reach the top in one leap, all alone
+Dialogue: 0,0:23:53.88,0:23:57.48,song黄2,,0,0,0,,(Conquest)\NHey you bring it on!!
+Dialogue: 0,0:23:57.50,0:24:01.02,song黄2,,0,0,0,,(Conquest)\NMaking my entrance with real manliness, knocking everyone off their feet
+Dialogue: 0,0:24:01.06,0:24:03.64,song黄2,,0,0,0,,I'll show you a VIP-class dream
+Dialogue: 0,0:24:04.66,0:24:08.06,song黄2,,0,0,0,,(Conquest)\NBurn this extraordinary power into those eyes of yours
+Dialogue: 0,0:24:08.08,0:24:11.62,song黄2,,0,0,0,,(Conquest)\NSAY Mage is great
+Dialogue: 0,0:24:11.62,0:24:15.26,song黄2,,0,0,0,,(Conquest)\NI'll get both the grimoire and the girl, just watch
+Dialogue: 0,0:24:15.26,0:24:18.58,song黄2,,0,0,0,,Hurry up and be mine
+Dialogue: 0,0:24:18.62,0:24:21.92,song黄2,,0,0,0,,Tell a lie\NFor a demon it's just a piece of cake
+Dialogue: 0,0:24:21.96,0:24:25.28,song黄2,,0,0,0,,That's not it, I break through head-on, it's ok
+Dialogue: 0,0:24:25.94,0:24:28.90,song黄2,,0,0,0,,Annoying Rem, Urie, Shiki, forget about them
+Dialogue: 0,0:24:29.46,0:24:33.90,song黄2,,0,0,0,,I'm gonna steal you away
+Dialogue: 0,0:24:34.34,0:24:41.64,song黄2,,0,0,0,,Endless, unstoppable desire
+Dialogue: 0,0:24:41.64,0:24:48.44,song黄2,,0,0,0,,Break every boring rule
+Dialogue: 0,0:24:48.44,0:24:56.08,song黄2,,0,0,0,,I always want to chase an endless dream (now)
+Dialogue: 0,0:24:56.08,0:24:57.78,song黄2,,0,0,0,,{\an1}Fist raised high, aiming for the top
+Dialogue: 0,0:24:57.80,0:24:59.44,song黄2,,0,0,0,,{\an1}Bring it on, I'm the strongest in a fight
+Dialogue: 0,0:24:59.44,0:25:01.26,song黄2,,0,0,0,,{\an1}The urge blazing inside me
+Dialogue: 0,0:25:01.26,0:25:04.98,song黄2,,0,0,0,,{\an1}No one can extinguish it
+Dialogue: 0,0:25:06.44,0:25:09.52,Default,,0,0,0,,Your scent... smells so good
+Dialogue: 0,0:25:09.56,0:25:12.16,Default,,0,0,0,,No, let me go!        Quit squirming!
+Dialogue: 0,0:25:16.40,0:25:17.68,Default,,0,0,0,,Wait
+Dialogue: 0,0:25:19.92,0:25:21.02,Default,,0,0,0,,Brother
+Dialogue: 0,0:25:19.92,0:25:22.54,name,,0,0,0,,{\an8}Lindo Tachibana
+Dialogue: 0,0:25:23.16,0:25:25.48,Default,,0,0,0,,I'll protect Ritsuka
+Dialogue: 0,0:25:25.48,0:25:28.46,Default,,0,0,0,,Interesting, you lousy exorcist
+Dialogue: 0,0:25:28.46,0:25:30.08,Default,,0,0,0,,Don't you touch Ritsuka
+Dialogue: 0,0:25:36.82,0:25:38.02,Default,,0,0,0,,Die!
+Dialogue: 0,0:25:38.10,0:25:39.38,Default,,0,0,0,,Be destroyed!
+Dialogue: 0,0:25:39.38,0:25:40.80,Default,,0,0,0,,Stop it!
+Dialogue: 0,0:25:41.80,0:25:43.14,Default,,0,0,0,,Ritsuka!                                    Ritsuka!
+Dialogue: 0,0:25:49.86,0:25:50.82,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:25:51.22,0:25:53.24,Default,,0,0,0,,Ritsuka, are you okay?
+Dialogue: 0,0:25:59.08,0:26:02.16,Default,,0,0,0,,Brother, thank goodness
+Dialogue: 0,0:26:10.14,0:26:11.12,Default,,0,0,0,,Brother
+Dialogue: 0,0:26:24.18,0:26:27.78,Default,,0,0,0,,Brother doesn't seem like himself
+Dialogue: 0,0:26:28.66,0:26:30.32,Default,,0,0,0,,What happened to him?
+Dialogue: 0,0:26:40.98,0:26:42.24,Default,,0,0,0,,The dark power dwelling in this body
+Dialogue: 0,0:26:42.24,0:26:43.20,Default,,0,0,0,,Be purified
+Dialogue: 0,0:26:43.20,0:26:45.20,Default,,0,0,0,,So as not to be controlled by an evil heart
+Dialogue: 0,0:26:45.20,0:26:46.28,Default,,0,0,0,,Holy...
+Dialogue: 0,0:26:52.76,0:26:53.68,Default,,0,0,0,,No good
+Dialogue: 0,0:26:53.68,0:26:55.42,Default,,0,0,0,,This alone isn't enough
+Dialogue: 0,0:26:56.94,0:26:58.72,Default,,0,0,0,,The dark power dwelling in this body
+Dialogue: 0,0:26:58.72,0:26:59.70,Default,,0,0,0,,Be purified
+Dialogue: 0,0:26:59.70,0:27:01.70,Default,,0,0,0,,So as not to be controlled by an evil heart
+Dialogue: 0,0:27:01.70,0:27:02.88,Default,,0,0,0,,Holy...
+Dialogue: 0,0:27:04.54,0:27:05.52,Default,,0,0,0,,Brother...
+Dialogue: 0,0:27:05.52,0:27:06.98,Default,,0,0,0,,The dark power dwelling in this body
+Dialogue: 0,0:27:06.98,0:27:08.12,Default,,0,0,0,,{\pos(420.877,1057.5)}What are you doing?
+Dialogue: 0,0:27:06.98,0:27:08.12,Default,,0,0,0,,{\pos(1537.203,1063.501)}Be purified
+Dialogue: 0,0:27:08.12,0:27:09.90,Default,,0,0,0,,{\pos(1511.148,1031.499)}So as not to be controlled by an evil heart
+Dialogue: 0,0:27:08.12,0:27:09.90,Default,,0,0,0,,{\pos(358.747,1051.499)}Stop it!
+Dialogue: 0,0:27:09.90,0:27:11.78,Default,,0,0,0,,Holy light...
+Dialogue: 0,0:27:11.78,0:27:14.78,Default,,0,0,0,,Brother, stop!
+Dialogue: 0,0:27:21.74,0:27:23.32,Default,,0,0,0,,Ritsu...ka
+Dialogue: 0,0:27:23.32,0:27:25.04,Default,,0,0,0,,What on earth are you doing?
+Dialogue: 0,0:27:32.44,0:27:36.24,Default,,0,0,0,,I... wanted to protect you
+Dialogue: 0,0:27:37.68,0:27:39.92,Default,,0,0,0,,I want to protect you, but I...
+Dialogue: 0,0:27:40.78,0:27:41.76,Default,,0,0,0,,Brother...
+Dialogue: 0,0:27:43.98,0:27:45.72,Default,,0,0,0,,It's okay
+Dialogue: 0,0:27:45.88,0:27:47.48,Default,,0,0,0,,It's okay
+Dialogue: 0,0:27:47.48,0:27:48.98,Default,,0,0,0,,Brother
+Dialogue: 0,0:27:50.98,0:27:53.56,Default,,0,0,0,,None of you are to act rashly
+Dialogue: 0,0:27:55.60,0:27:57.98,Default,,0,0,0,,Concerning the forbidden grimoire
+Dialogue: 0,0:27:58.14,0:28:01.74,Default,,0,0,0,,I, the next head of the House of Arlond, will take full command
+Dialogue: 0,0:28:02.16,0:28:05.60,Default,,0,0,0,,She is an important piece for obtaining the forbidden grimoire
+Dialogue: 0,0:28:06.20,0:28:07.92,Default,,0,0,0,,I forbid you to touch her
+Dialogue: 0,0:28:09.70,0:28:11.26,Default,,0,0,0,,Are you afraid someone will steal her?
+Dialogue: 0,0:28:11.26,0:28:13.60,Default,,0,0,0,,You seem especially protective of her
+Dialogue: 0,0:28:14.44,0:28:15.60,Default,,0,0,0,,What did you say?
+Dialogue: 0,0:28:19.84,0:28:21.80,Default,,0,0,0,,Ooh, I'm so scared
+Dialogue: 0,0:28:21.84,0:28:24.54,Default,,0,0,0,,You're all free to fight harder for her
+Dialogue: 0,0:28:24.98,0:28:26.56,Default,,0,0,0,,Oops, my hand slipped
+Dialogue: 0,0:28:33.90,0:28:37.24,Default,,0,0,0,,You really are the student council's little dog
+Dialogue: 0,0:28:41.60,0:28:43.38,Default,,0,0,0,,That tickles
+Dialogue: 0,0:28:50.02,0:28:52.74,Default,,0,0,0,,My name is Roen
+Dialogue: 0,0:28:50.30,0:28:53.34,name,,0,0,0,,{\an8}Roen
+Dialogue: 0,0:28:55.92,0:28:57.64,Default,,0,0,0,,If you want to know the truth
+Dialogue: 0,0:28:57.64,0:28:59.02,Default,,0,0,0,,come with me
+Dialogue: 0,0:28:59.16,0:29:04.70,Default,,0,0,0,,Well, well, the despicable hellhound makes his entrance
+Dialogue: 0,0:29:04.98,0:29:09.80,Default,,0,0,0,,This dumb mutt fancies himself the loyal hound of the former Demon King Maxis
+Dialogue: 0,0:29:16.68,0:29:19.76,Default,,0,0,0,,Pardon my rudeness
+Dialogue: 0,0:29:22.96,0:29:24.80,Default,,0,0,0,,Ritsuka Tachibana
+Dialogue: 0,0:29:25.34,0:29:28.24,Default,,0,0,0,,You are the forbidden grimoire
+Dialogue: 0,0:29:28.24,0:29:30.34,Default,,0,0,0,,Your scent is the proof
+Dialogue: 0,0:29:31.48,0:29:34.18,Default,,0,0,0,,To rescue the one sealed by his enemies in a frozen land
+Dialogue: 0,0:29:34.18,0:29:37.22,Default,,0,0,0,,my master, His Majesty Maxis
+Dialogue: 0,0:29:37.62,0:29:43.54,Default,,0,0,0,,I need the power of the forbidden grimoire sleeping inside you
+Dialogue: 0,0:29:51.80,0:29:56.36,song灰,,0,0,0,,{\an8}The forbidden grimoire
+Dialogue: 0,0:29:56.36,0:30:00.58,song灰,,0,0,0,,{\an8}The one and only truth (Grimoire)
+Dialogue: 0,0:30:02.38,0:30:04.10,song灰,,0,0,0,,{\an8}(Grimoire)
+Dialogue: 0,0:30:10.02,0:30:17.72,song灰,,0,0,0,,{\an8}A servant who gives everything to a noble, sacred name
+Dialogue: 0,0:30:17.72,0:30:24.40,song灰,,0,0,0,,{\an8}Granting my master's wishes is a sign of loyalty
+Dialogue: 0,0:30:24.40,0:30:30.70,song灰,,0,0,0,,{\an8}Even if this little dog burns to ashes
+Dialogue: 0,0:30:30.70,0:30:40.96,song灰,,0,0,0,,{\an8}I'll gladly embrace my ruin, it would be the greatest honor
+Dialogue: 0,0:30:40.96,0:30:45.88,song灰,,0,0,0,,{\an8}Now then, let's open it together
+Dialogue: 0,0:30:45.88,0:30:48.70,song灰,,0,0,0,,{\an8}The door to His Majesty Maxis
+Dialogue: 0,0:30:48.70,0:30:53.74,song灰,,0,0,0,,{\an8}An unknown world awaits you
+Dialogue: 0,0:30:53.74,0:30:56.28,song灰,,0,0,0,,{\an8}The key lies in your hands
+Dialogue: 0,0:30:56.28,0:31:04.60,song灰,,0,0,0,,{\an8}If you wish to return to your carefree days
+Dialogue: 0,0:31:04.66,0:31:12.78,song灰,,0,0,0,,{\an8}then trust me, this hellhound, and leave yourself in my care
+Dialogue: 0,0:31:15.18,0:31:18.08,Default,,0,0,0,,The forbidden grimoire will awaken
+Dialogue: 0,0:31:18.08,0:31:20.86,Default,,0,0,0,,on your 17th birthday
+Dialogue: 0,0:31:23.24,0:31:25.28,Default,,0,0,0,,Please sleep soundly in this room
+Dialogue: 0,0:31:25.28,0:31:27.14,Default,,0,0,0,,until your 17th birthday
+Dialogue: 0,0:31:27.14,0:31:30.98,Default,,0,0,0,,This is for your sake, and for your family's
+Dialogue: 0,0:31:31.24,0:31:34.94,Default,,0,0,0,,Come, throw away that ominous ring
+Dialogue: 0,0:31:46.16,0:31:47.40,Default,,0,0,0,,You can't go
+Dialogue: 0,0:31:48.66,0:31:49.74,Default,,0,0,0,,I won't let you
+Dialogue: 0,0:31:51.12,0:31:52.52,Default,,0,0,0,,Rem!
+Dialogue: 0,0:32:00.38,0:32:01.68,Default,,0,0,0,,Take your hands off her
+Dialogue: 0,0:32:01.70,0:32:05.96,Default,,0,0,0,,Maybe I should just rip her heart out right here
+Dialogue: 0,0:32:07.10,0:32:10.08,Default,,0,0,0,,You are the vessel of the precious grimoire
+Dialogue: 0,0:32:10.08,0:32:13.18,Default,,0,0,0,,I will never hand you over to anyone
+Dialogue: 0,0:32:13.52,0:32:17.18,Default,,0,0,0,,No... no...
+Dialogue: 0,0:32:28.00,0:32:29.12,Default,,0,0,0,,Brother
+Dialogue: 0,0:32:29.40,0:32:30.54,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:32:30.54,0:32:32.42,Default,,0,0,0,,Are you all right, Ritsuka?
+Dialogue: 0,0:32:33.40,0:32:34.42,Default,,0,0,0,,Blood
+Dialogue: 0,0:32:36.06,0:32:37.96,Default,,0,0,0,,You bastard
+Dialogue: 0,0:32:34.56,0:32:40.32,S上,,0,0,0,,{\an8}The urge for blood surges through my body
+Dialogue: 0,0:32:39.50,0:32:40.52,Default,,0,0,0,,No
+Dialogue: 0,0:32:40.34,0:32:43.14,S上,,0,0,0,,{\an8}Protect, kill, protect, kill...
+Dialogue: 0,0:32:41.78,0:32:43.12,Default,,0,0,0,,Brother
+Dialogue: 0,0:32:43.12,0:32:43.84,Default,,0,0,0,,Rem is...
+Dialogue: 0,0:32:43.84,0:32:46.98,Default,,0,0,0,,Get away from Ritsuka
+Dialogue: 0,0:32:46.40,0:32:51.06,S上,,0,0,0,,{\an8}An ominous curse burning me to ashes
+Dialogue: 0,0:32:51.20,0:32:54.06,S上,,0,0,0,,{\an8}Searing, killing...
+Dialogue: 0,0:32:56.60,0:33:02.14,S上,,0,0,0,,{\an8}Why is this happening? I don't want to hurt her
+Dialogue: 0,0:33:00.28,0:33:01.26,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:33:02.32,0:33:07.34,S上,,0,0,0,,She's nothing but a pawn, so why, how could I...
+Dialogue: 0,0:33:05.90,0:33:07.42,Default,,0,0,0,,You can't
+Dialogue: 0,0:33:07.94,0:33:13.32,S上,,0,0,0,,{\an8}She's stolen my heart, I want to keep watching her
+Dialogue: 0,0:33:13.32,0:33:17.44,S上,,0,0,0,,{\an8}Protect her, protect, protect
+Dialogue: 0,0:33:14.46,0:33:15.36,Default,,0,0,0,,Brother
+Dialogue: 0,0:33:19.72,0:33:23.56,S上,,0,0,0,,{\an8}Now they clash against each other
+Dialogue: 0,0:33:23.56,0:33:30.64,S上,,0,0,0,,{\an8}A burning path of love too hard to resist
+Dialogue: 0,0:33:31.20,0:33:33.86,Default,,0,0,0,,Would you destroy even Ritsuka?
+Dialogue: 0,0:33:32.74,0:33:38.00,S上,,0,0,0,,{\an8}Flowing crimson, Vermilion
+Dialogue: 0,0:33:38.10,0:33:42.96,S上,,0,0,0,,{\an8}Boiling azure, Cerulean
+Dialogue: 0,0:33:41.00,0:33:42.42,Default,,0,0,0,,Brother?
+Dialogue: 0,0:33:43.30,0:33:46.26,S上,,0,0,0,,{\an8}Can never break it
+Dialogue: 0,0:33:43.54,0:33:46.70,Default,,0,0,0,,I... I...
+Dialogue: 0,0:33:46.34,0:33:50.00,S上,,0,0,0,,{\an8}Can never never
+Dialogue: 0,0:33:47.02,0:33:48.08,Default,,0,0,0,,Brother
+Dialogue: 0,0:33:48.46,0:33:51.26,Default,,0,0,0,,It's okay, it's okay
+Dialogue: 0,0:33:50.02,0:33:52.34,S上,,0,0,0,,{\an8}Break it
+Dialogue: 0,0:34:04.46,0:34:05.60,Default,,0,0,0,,Rem!
+Dialogue: 0,0:34:11.06,0:34:12.38,Default,,0,0,0,,Thank you
+Dialogue: 0,0:34:15.66,0:34:17.62,Default,,0,0,0,,I'm sorry, Ritsuka
+Dialogue: 0,0:34:18.00,0:34:19.42,Default,,0,0,0,,I...
+Dialogue: 0,0:34:19.86,0:34:22.72,Default,,0,0,0,,You know that I'm the grimoire, don't you?
+Dialogue: 0,0:34:24.08,0:34:25.90,Default,,0,0,0,,Grandfather told me about it
+Dialogue: 0,0:34:26.18,0:34:27.24,Default,,0,0,0,,I knew it
+Dialogue: 0,0:34:27.88,0:34:29.80,Default,,0,0,0,,Then Mom knew too
+Dialogue: 0,0:34:30.08,0:34:31.36,Default,,0,0,0,,Yes
+Dialogue: 0,0:34:33.16,0:34:36.48,Default,,0,0,0,,So Mom was kidnapped
+Dialogue: 0,0:34:36.60,0:34:37.50,Default,,0,0,0,,because of me...
+Dialogue: 0,0:34:37.50,0:34:38.46,Default,,0,0,0,,No
+Dialogue: 0,0:34:38.46,0:34:40.16,Default,,0,0,0,,No, that's just how it is
+Dialogue: 0,0:34:40.16,0:34:40.92,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:34:41.32,0:34:44.50,Default,,0,0,0,,Mom and I only wanted to protect you
+Dialogue: 0,0:34:44.84,0:34:46.50,Default,,0,0,0,,You don't need to protect me
+Dialogue: 0,0:34:47.14,0:34:49.44,Default,,0,0,0,,I want this to end
+Dialogue: 0,0:34:51.44,0:34:54.24,Default,,0,0,0,,If I hand over my power, it'll be over, right?
+Dialogue: 0,0:34:54.24,0:34:54.90,Default,,0,0,0,,In that case
+Dialogue: 0,0:34:54.90,0:34:55.44,Default,,0,0,0,,You can't
+Dialogue: 0,0:34:55.44,0:34:56.54,Default,,0,0,0,,Why?
+Dialogue: 0,0:34:57.34,0:34:58.54,Default,,0,0,0,,Because...
+Dialogue: 0,0:35:00.24,0:35:03.46,Default,,0,0,0,,Because that would mean you die too
+Dialogue: 0,0:35:09.60,0:35:13.66,Default,,0,0,0,,As the next head of the House of Arlond, I will obey my father's orders
+Dialogue: 0,0:35:13.82,0:35:17.66,name,,0,0,0,,{\an8}Rem Kaginuki
+Dialogue: 0,0:35:17.40,0:35:21.22,Default,,0,0,0,,To secure the House of Arlond's standing in the demon world
+Dialogue: 0,0:35:21.22,0:35:25.02,Default,,0,0,0,,I must obtain the forbidden grimoire
+Dialogue: 0,0:35:29.92,0:35:33.54,Default,,0,0,0,,You are the forbidden grimoire
+Dialogue: 0,0:35:33.84,0:35:35.78,Default,,0,0,0,,If I obey my father's orders
+Dialogue: 0,0:35:36.16,0:35:37.96,Default,,0,0,0,,you will lose your life
+Dialogue: 0,0:35:38.82,0:35:40.52,Default,,0,0,0,,I...
+Dialogue: 0,0:35:44.56,0:35:46.64,Default,,0,0,0,,Now then, everyone
+Dialogue: 0,0:35:47.36,0:35:51.78,Default,,0,0,0,,Do you remember Ritsuka Tachibana's best friend?
+Dialogue: 0,0:35:52.12,0:35:55.94,Default,,0,0,0,,Like Lindo Tachibana, she is an exorcist
+Dialogue: 0,0:35:58.68,0:35:59.80,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:36:00.42,0:36:03.80,Default,,0,0,0,,Oh, how merciless fate is
+Dialogue: 0,0:36:03.80,0:36:07.70,Default,,0,0,0,,It means to seize her with a cruel hand
+Dialogue: 0,0:36:08.56,0:36:11.24,Default,,0,0,0,,and yet no one knows it
+Dialogue: 0,0:36:26.32,0:36:27.34,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:36:32.04,0:36:33.18,Default,,0,0,0,,Vampires
+Dialogue: 0,0:36:33.90,0:36:35.54,Default,,0,0,0,,Where is the grimoire?
+Dialogue: 0,0:36:35.76,0:36:37.88,Default,,0,0,0,,You must know
+Dialogue: 0,0:36:38.76,0:36:41.50,Default,,0,0,0,,Azuna, protect Ritsuka!
+Dialogue: 0,0:36:41.98,0:36:44.32,Default,,0,0,0,,In the holy name, I command you to obey
+Dialogue: 0,0:36:44.32,0:36:45.76,Default,,0,0,0,,Thing that dwells in darkness
+Dialogue: 0,0:36:45.76,0:36:47.62,Default,,0,0,0,,Vanish from here forever
+Dialogue: 0,0:36:50.14,0:36:52.46,Default,,0,0,0,,In the holy name, I command you to obey
+Dialogue: 0,0:36:52.46,0:36:53.80,Default,,0,0,0,,Thing that dwells in darkness
+Dialogue: 0,0:36:53.80,0:36:56.06,Default,,0,0,0,,Vanish from here forever
+Dialogue: 0,0:37:00.00,0:37:00.98,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:37:00.98,0:37:02.58,Default,,0,0,0,,We'll protect you
+Dialogue: 0,0:37:02.70,0:37:04.32,Default,,0,0,0,,Azuna!
+Dialogue: 0,0:37:26.48,0:37:27.52,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:37:30.68,0:37:32.26,Default,,0,0,0,,I'm taking her with me
+Dialogue: 0,0:37:32.56,0:37:34.96,Default,,0,0,0,,Let Ritsuka go
+Dialogue: 0,0:37:37.84,0:37:38.94,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:37:40.28,0:37:42.92,Default,,0,0,0,,A mere girl...
+Dialogue: 0,0:38:00.60,0:38:03.50,Default,,0,0,0,,No!
+Dialogue: 0,0:38:25.02,0:38:27.12,Default,,0,0,0,,Ritsu...ka...
+Dialogue: 0,0:38:36.08,0:38:40.18,Default,,0,0,0,,Azuna... Azuna...
+Dialogue: 0,0:38:40.42,0:38:41.78,Default,,0,0,0,,Azuna...
+Dialogue: 0,0:38:42.80,0:38:43.90,Default,,0,0,0,,Azuna...
+Dialogue: 0,0:38:43.90,0:38:45.74,Default,,0,0,0,,Azuna...
+Dialogue: 0,0:38:45.74,0:38:50.82,Default,,0,0,0,,Azuna...
+Dialogue: 0,0:38:58.54,0:39:01.56,Default,,0,0,0,,Your Majesty Nesta, I've finally found her
+Dialogue: 0,0:39:01.56,0:39:03.42,Default,,0,0,0,,Just you wait
+Dialogue: 0,0:39:03.42,0:39:05.18,Default,,0,0,0,,We'll come to collect her
+Dialogue: 0,0:39:05.18,0:39:07.98,Default,,0,0,0,,Next time we'll get her for sure
+Dialogue: 0,0:39:15.92,0:39:16.92,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:39:37.26,0:39:38.30,Default,,0,0,0,,Azuna!
+Dialogue: 0,0:39:38.60,0:39:40.52,Default,,0,0,0,,It's my fault she died
+Dialogue: 0,0:39:40.70,0:39:42.10,Default,,0,0,0,,Azuna!
+Dialogue: 0,0:39:43.56,0:39:44.60,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:39:46.60,0:39:47.46,Default,,0,0,0,,I'm sorry
+Dialogue: 0,0:39:47.88,0:39:49.58,Default,,0,0,0,,I'm sorry, Azuna
+Dialogue: 0,0:39:50.72,0:39:52.44,Default,,0,0,0,,If only I were dead
+Dialogue: 0,0:39:52.78,0:39:54.20,Default,,0,0,0,,You can't
+Dialogue: 0,0:39:55.76,0:39:57.06,Default,,0,0,0,,If you died
+Dialogue: 0,0:39:57.48,0:39:59.06,Default,,0,0,0,,I wouldn't be able to go on living
+Dialogue: 0,0:40:01.50,0:40:03.56,Default,,0,0,0,,Ritsuka, listen to me
+Dialogue: 0,0:40:04.48,0:40:06.82,Default,,0,0,0,,There's something I've never been able to tell you
+Dialogue: 0,0:40:08.38,0:40:11.36,Default,,0,0,0,,My father is a vampire
+Dialogue: 0,0:40:12.18,0:40:15.44,Default,,0,0,0,,I'm a half-vampire who inherited that blood
+Dialogue: 0,0:40:18.40,0:40:19.38,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:40:20.50,0:40:22.90,Default,,0,0,0,,We're not really brother and sister
+Dialogue: 0,0:40:24.90,0:40:29.50,Default,,0,0,0,,The one who gave birth to me was Mom's older sister, Martha Tachibana
+Dialogue: 0,0:40:29.94,0:40:31.50,Default,,0,0,0,,Aunt Martha?
+Dialogue: 0,0:40:31.50,0:40:32.52,Default,,0,0,0,,Yes
+Dialogue: 0,0:40:33.48,0:40:37.28,Default,,0,0,0,,She was seduced by the vampire king Nesta and gave birth to me
+Dialogue: 0,0:40:42.52,0:40:44.74,Default,,0,0,0,,and then took her own life
+Dialogue: 0,0:40:46.74,0:40:48.50,Default,,0,0,0,,The reason I was able to survive
+Dialogue: 0,0:40:48.50,0:40:50.50,Default,,0,0,0,,is because I wasn't alone
+Dialogue: 0,0:40:50.74,0:40:52.38,Default,,0,0,0,,I had Grandfather and Mom
+Dialogue: 0,0:40:52.38,0:40:53.46,Default,,0,0,0,,and...
+Dialogue: 0,0:40:54.26,0:40:55.32,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:40:55.46,0:40:58.10,Default,,0,0,0,,Because you were always by my side
+Dialogue: 0,0:40:58.48,0:40:59.56,Default,,0,0,0,,So...
+Dialogue: 0,0:40:59.90,0:41:02.00,Default,,0,0,0,,I won't let you say you want to die
+Dialogue: 0,0:41:05.50,0:41:08.06,Default,,0,0,0,,All you have to do is keep smiling
+Dialogue: 0,0:41:08.06,0:41:10.32,Default,,0,0,0,,and stay in the bright light
+Dialogue: 0,0:41:10.58,0:41:12.28,Default,,0,0,0,,You're my treasure
+Dialogue: 0,0:41:12.28,0:41:14.28,Default,,0,0,0,,My very life
+Dialogue: 0,0:41:15.44,0:41:16.94,Default,,0,0,0,,I'm sorry
+Dialogue: 0,0:41:17.22,0:41:18.74,Default,,0,0,0,,I...
+Dialogue: 0,0:41:22.66,0:41:25.64,Default,,0,0,0,,I... will become even stronger
+Dialogue: 0,0:41:25.82,0:41:27.94,Default,,0,0,0,,So I can protect you
+Dialogue: 0,0:41:37.68,0:41:40.46,Default,,0,0,0,,Brother... thank you
+Dialogue: 0,0:41:40.60,0:41:42.22,Default,,0,0,0,,I also...
+Dialogue: 0,0:41:42.54,0:41:46.16,Default,,0,0,0,,I want to protect you too, brother
+Dialogue: 0,0:41:50.10,0:41:54.02,Default,,0,0,0,,Oh right, food... and drinks
+Dialogue: 0,0:41:56.34,0:41:59.22,Default,,0,0,0,,Brother, I'll be right back
+Dialogue: 0,0:42:18.80,0:42:20.82,Default,,0,0,0,,The forbidden grimoire
+Dialogue: 0,0:42:20.96,0:42:23.22,Default,,0,0,0,,Human who holds that power
+Dialogue: 0,0:42:24.86,0:42:27.26,Default,,0,0,0,,come with me
+Dialogue: 0,0:42:28.68,0:42:29.62,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:42:32.54,0:42:35.24,Default,,0,0,0,,I am one who needs you
+Dialogue: 0,0:42:35.50,0:42:38.60,Default,,0,0,0,,Come, sing for me
+Dialogue: 0,0:42:38.60,0:42:40.50,Default,,0,0,0,,As you command, Lord J
+Dialogue: 0,0:42:40.50,0:42:46.30,s0,,0,0,0,,{\an8}(V V V V...)
+Dialogue: 0,0:42:46.30,0:42:49.54,song橙,,0,0,0,,{\an8}Listen carefully
+Dialogue: 0,0:42:49.54,0:42:52.74,song橙,,0,0,0,,{\an8}His Majesty Nesta, King of the Vampires
+Dialogue: 0,0:42:52.74,0:42:58.70,song橙,,0,0,0,,{\an8}is the only great being who can save you
+Dialogue: 0,0:42:58.70,0:43:03.88,song橙,,0,0,0,,{\an8}He can extract the forbidden grimoire
+Dialogue: 0,0:43:08.24,0:43:11.36,song橙,,0,0,0,,{\an8}Don't be like that, set your mind at ease
+Dialogue: 0,0:43:11.36,0:43:14.56,song橙,,0,0,0,,{\an8}We vampires despise lies more than anything
+Dialogue: 0,0:43:14.56,0:43:20.60,song橙,,0,0,0,,{\an8}We've carefully kept your mother safe in secret
+Dialogue: 0,0:43:20.62,0:43:26.84,song橙,,0,0,0,,{\an8}Your brother is one of our kind too, it's true
+Dialogue: 0,0:43:28.72,0:43:36.86,song橙,,0,0,0,,{\an8}Ah, no one is more honest than we are
+Dialogue: 0,0:43:28.72,0:43:36.86,s0,,0,0,0,,{\an8}(V is pure, V is noble)
+Dialogue: 0,0:43:36.86,0:43:45.28,s0,,0,0,0,,{\an8}(Defeat the vile demons and take the demon world)
+Dialogue: 0,0:43:36.90,0:43:45.26,song橙,,0,0,0,,{\an8}Look at these red eyes, these beautiful fangs, aren't they wonderful?
+Dialogue: 0,0:43:45.26,0:43:55.26,song橙,,0,0,0,,{\an8}Vampires are the beautiful ones
+Dialogue: 0,0:43:45.26,0:43:55.26,song橙,,0,0,0,,{\an8}And so, Super "V"ing
+Dialogue: 0,0:43:45.26,0:43:55.26,s0,,0,0,0,,{\an8}(Together with His Majesty Nesta, King of V, to the world of light)
+Dialogue: 0,0:43:55.82,0:43:56.90,Default,,0,0,0,,I'll go
+Dialogue: 0,0:43:56.90,0:43:58.90,Default,,0,0,0,,To where the vampire king is
+Dialogue: 0,0:43:59.54,0:44:00.64,Default,,0,0,0,,Where's Ritsuka?
+Dialogue: 0,0:44:00.64,0:44:03.32,Default,,0,0,0,,Ritsuka Tachibana is in Nesta's castle
+Dialogue: 0,0:44:04.22,0:44:05.82,Default,,0,0,0,,The butterfly went alone
+Dialogue: 0,0:44:05.82,0:44:06.76,Default,,0,0,0,,That idiot
+Dialogue: 0,0:44:06.76,0:44:08.74,Default,,0,0,0,,This is bad, bad, really bad
+Dialogue: 0,0:44:09.86,0:44:11.04,Default,,0,0,0,,Let's go save her
+Dialogue: 0,0:44:11.04,0:44:11.82,Default,,0,0,0,,Let's go
+Dialogue: 0,0:44:11.82,0:44:13.36,Default,,0,0,0,,Wait for me
+Dialogue: 0,0:44:15.36,0:44:17.28,Default,,0,0,0,,Take me with you
+Dialogue: 0,0:44:17.28,0:44:18.36,Default,,0,0,0,,Hold on to me
+Dialogue: 0,0:44:20.20,0:44:24.92,song橙,,0,0,0,,{\an8}The color of strength, how interesting
+Dialogue: 0,0:44:24.92,0:44:28.56,song橙,,0,0,0,,{\an8}A girl burdened with a fate too heavy to bear
+Dialogue: 0,0:44:28.56,0:44:32.60,song橙,,0,0,0,,{\an8}Daughter of a woman infatuated with a demon
+Dialogue: 0,0:44:32.60,0:44:36.98,song橙,,0,0,0,,{\an8}Daughter of Maxis, the vile king of demons
+Dialogue: 0,0:44:36.98,0:44:44.82,song白粉,,0,0,0,,{\an8}Who am I? Why didn't I know?
+Dialogue: 0,0:44:36.98,0:44:44.82,s0,,0,0,0,,{\an8}(VAMPIRE woo vampire)
+Dialogue: 0,0:44:44.82,0:44:52.68,song白粉,,0,0,0,,{\an8}Because I'm the Demon King's daughter, all of this happened because of me
+Dialogue: 0,0:44:44.82,0:44:52.68,s0,,0,0,0,,{\an8}(VAMPIRE woo vampire)
+Dialogue: 0,0:44:52.98,0:45:00.98,s0,,0,0,0,,{\an8}(V is the best fit, V is the most perfect)
+Dialogue: 0,0:44:52.98,0:45:00.98,song橙,,0,0,0,,{\an8}Ah, we are the ones best suited to this world
+Dialogue: 0,0:45:00.98,0:45:09.42,song橙,,0,0,0,,{\an8}Jet-black claws of the highest quality
+Dialogue: 0,0:45:00.98,0:45:09.42,s0,,0,0,0,,{\an8}(Defeat the lowly demons and bring peace to the world)
+Dialogue: 0,0:45:09.46,0:45:19.42,song橙,,0,0,0,,{\an8}Vampires are beautiful, and so, PERFECT "V"ing
+Dialogue: 0,0:45:09.42,0:45:19.42,s0,,0,0,0,,{\an8}(Offer the grimoire to the King of V, His Majesty Nesta)
+Dialogue: 0,0:45:26.46,0:45:28.50,Default,,0,0,0,,Listen carefully
+Dialogue: 0,0:45:28.74,0:45:32.10,Default,,0,0,0,,His Majesty Nesta wants your blood
+Dialogue: 0,0:45:32.34,0:45:34.16,Default,,0,0,0,,Every last drop
+Dialogue: 0,0:45:34.52,0:45:39.12,Default,,0,0,0,,Listen well, tonight you will die
+Dialogue: 0,0:45:39.12,0:45:44.32,Default,,0,0,0,,Daughter of the Demon King, this is your fate
+Dialogue: 0,0:45:48.66,0:45:54.40,Default,,0,0,0,,From today on, the demons' days of suffering begin
+Dialogue: 0,0:45:55.72,0:45:58.34,Default,,0,0,0,,No, I don't want this
+Dialogue: 0,0:45:58.34,0:46:00.84,Default,,0,0,0,,Forbidden grimoire
+Dialogue: 0,0:46:00.96,0:46:04.52,Default,,0,0,0,,Become the cornerstone of my kingdom
+Dialogue: 0,0:46:04.66,0:46:09.50,Default,,0,0,0,,No, I don't want this
+Dialogue: 0,0:46:12.60,0:46:14.46,Default,,0,0,0,,Stand back
+Dialogue: 0,0:46:14.92,0:46:17.50,Default,,0,0,0,,She belongs to His Majesty Maxis
+Dialogue: 0,0:46:22.28,0:46:24.48,Default,,0,0,0,,Ritsuka, are you okay?
+Dialogue: 0,0:46:24.54,0:46:27.32,Default,,0,0,0,,Brother! Rem!
+Dialogue: 0,0:46:27.32,0:46:28.70,Default,,0,0,0,,You bastards
+Dialogue: 0,0:46:28.70,0:46:30.36,Default,,0,0,0,,What have you done to my butterfly?
+Dialogue: 0,0:46:30.36,0:46:32.36,Default,,0,0,0,,I'll make you suffer
+Dialogue: 0,0:46:32.36,0:46:33.98,Default,,0,0,0,,Everyone...
+Dialogue: 0,0:46:35.00,0:46:36.62,Default,,0,0,0,,All of you, stand back
+Dialogue: 0,0:46:37.46,0:46:39.76,Default,,0,0,0,,Can't you see this?
+Dialogue: 0,0:46:47.24,0:46:48.84,Default,,0,0,0,,Don't get in our way
+Dialogue: 0,0:46:50.66,0:46:52.00,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:46:53.28,0:46:56.02,Default,,0,0,0,,Not beautiful in the slightest
+Dialogue: 0,0:46:58.36,0:47:00.18,Default,,0,0,0,,Don't screw with me
+Dialogue: 0,0:47:00.92,0:47:03.64,Default,,0,0,0,,I'm so excited
+Dialogue: 0,0:47:05.36,0:47:07.88,Default,,0,0,0,,You filthy, disgusting vampires
+Dialogue: 0,0:47:08.96,0:47:12.54,S上,,0,0,0,,{\an8}We are fall in love with you
+Dialogue: 0,0:47:09.76,0:47:12.20,Default,,0,0,0,,Your Majesty Nesta, the moon is about to rise
+Dialogue: 0,0:47:12.62,0:47:15.40,S上,,0,0,0,,{\an8}Crazy about you
+Dialogue: 0,0:47:12.70,0:47:14.02,Default,,0,0,0,,Please prepare for the ritual
+Dialogue: 0,0:47:15.32,0:47:17.98,Default,,0,0,0,,No, let me go!
+Dialogue: 0,0:47:20.38,0:47:23.74,Default,,0,0,0,,I'll leave you dazzled and spellbound
+Dialogue: 0,0:47:30.66,0:47:33.28,Default,,0,0,0,,My faithful dogs
+Dialogue: 0,0:47:34.08,0:47:36.40,Default,,0,0,0,,Filthy mutt
+Dialogue: 0,0:47:37.08,0:47:38.40,Default,,0,0,0,,Stop right there
+Dialogue: 0,0:47:42.54,0:47:45.48,S上,,0,0,0,,{\an8}I love you
+Dialogue: 0,0:47:48.80,0:47:51.20,Default,,0,0,0,,Ritsuka, it's all right now
+Dialogue: 0,0:47:51.36,0:47:52.80,Default,,0,0,0,,Brother...
+Dialogue: 0,0:47:54.80,0:47:56.62,Default,,0,0,0,,Don't get in our way
+Dialogue: 0,0:47:56.66,0:47:58.70,Default,,0,0,0,,She belongs to His Majesty Nesta
+Dialogue: 0,0:47:58.94,0:48:01.26,Default,,0,0,0,,Don't you dare lay another finger on Ritsuka
+Dialogue: 0,0:48:01.74,0:48:02.92,Default,,0,0,0,,Please
+Dialogue: 0,0:48:02.92,0:48:04.04,Default,,0,0,0,,Ah
+Dialogue: 0,0:48:10.20,0:48:11.98,Default,,0,0,0,,Don't do anything dangerous
+Dialogue: 0,0:48:16.34,0:48:17.82,Default,,0,0,0,,I'll protect you no matter what
+Dialogue: 0,0:48:18.08,0:48:20.72,Default,,0,0,0,,In the holy name, I command you to obey
+Dialogue: 0,0:48:21.02,0:48:22.72,Default,,0,0,0,,Thing that dwells in darkness
+Dialogue: 0,0:48:22.72,0:48:24.12,Default,,0,0,0,,Forever from here...
+Dialogue: 0,0:48:26.98,0:48:29.14,Default,,0,0,0,,Don't touch me with those pitiful claws
+Dialogue: 0,0:48:31.46,0:48:35.78,Default,,0,0,0,,You dare defy your own blood father, His Majesty Nesta?
+Dialogue: 0,0:48:35.92,0:48:37.56,Default,,0,0,0,,I have no father
+Dialogue: 0,0:48:37.56,0:48:41.70,Default,,0,0,0,,Soon you'll willingly kneel at His Majesty Nesta's feet
+Dialogue: 0,0:48:45.24,0:48:46.60,Default,,0,0,0,,Shut up
+Dialogue: 0,0:48:46.60,0:48:48.98,Default,,0,0,0,,No, you shut up
+Dialogue: 0,0:48:50.52,0:48:52.46,Default,,0,0,0,,Die!
+Dialogue: 0,0:49:00.50,0:49:01.74,Default,,0,0,0,,Damn it
+Dialogue: 0,0:49:07.12,0:49:08.92,Default,,0,0,0,,Vanish from here forever
+Dialogue: 0,0:49:16.88,0:49:18.38,Default,,0,0,0,,Useless trash
+Dialogue: 0,0:49:20.60,0:49:23.24,Default,,0,0,0,,I'm getting a little excited
+Dialogue: 0,0:49:25.28,0:49:27.94,Default,,0,0,0,,Hmph, now you're the only one left
+Dialogue: 0,0:49:30.98,0:49:34.48,Default,,0,0,0,,The lot of you are no match for me
+Dialogue: 0,0:49:47.82,0:49:48.96,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:49:53.08,0:49:54.02,Default,,0,0,0,,Rem!
+Dialogue: 0,0:49:55.82,0:49:57.10,Default,,0,0,0,,It's no use
+Dialogue: 0,0:49:57.48,0:50:01.10,Default,,0,0,0,,The forbidden grimoire is mine
+Dialogue: 0,0:50:01.38,0:50:02.98,Default,,0,0,0,,That's right
+Dialogue: 0,0:50:02.98,0:50:06.54,Default,,0,0,0,,Everything in this world belongs to me
+Dialogue: 0,0:50:10.82,0:50:12.38,Default,,0,0,0,,What a pity
+Dialogue: 0,0:50:12.74,0:50:14.94,Default,,0,0,0,,You won't get to see my kingdom
+Dialogue: 0,0:50:15.12,0:50:18.12,Default,,0,0,0,,before you lose your life
+Dialogue: 0,0:50:18.12,0:50:19.76,Default,,0,0,0,,The grimoire
+Dialogue: 0,0:50:20.62,0:50:23.74,Default,,0,0,0,,The forbidden grimoire
+Dialogue: 0,0:50:24.52,0:50:28.08,Default,,0,0,0,,Everything changed because of the grimoire
+Dialogue: 0,0:50:29.78,0:50:33.74,Default,,0,0,0,,It's all because of the grimoire sleeping inside me
+Dialogue: 0,0:50:36.90,0:50:39.82,Default,,0,0,0,,I don't want to lose anything ever again
+Dialogue: 0,0:50:40.12,0:50:42.38,Default,,0,0,0,,I don't want to lose anyone
+Dialogue: 0,0:50:43.06,0:50:44.70,Default,,0,0,0,,I can't take it anymore
+Dialogue: 0,0:50:45.24,0:50:47.88,Default,,0,0,0,,Toyed with by a false darkness
+Dialogue: 0,0:50:48.16,0:50:50.74,Default,,0,0,0,,Dragged into the flames of conflict
+Dialogue: 0,0:50:51.86,0:50:53.14,Default,,0,0,0,,That's right
+Dialogue: 0,0:50:53.72,0:50:55.56,Default,,0,0,0,,My fate
+Dialogue: 0,0:50:56.88,0:50:58.38,Default,,0,0,0,,is mine to decide
+Dialogue: 0,0:51:10.62,0:51:11.68,Default,,0,0,0,,That's right
+Dialogue: 0,0:51:12.16,0:51:15.10,Default,,0,0,0,,I'll... protect everyone
+Dialogue: 0,0:51:25.86,0:51:27.02,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:51:36.42,0:51:37.54,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:51:37.86,0:51:39.16,Default,,0,0,0,,I love you more than anything
+Dialogue: 0,0:51:39.72,0:51:41.02,Default,,0,0,0,,Azuna!
+Dialogue: 0,0:51:43.02,0:51:44.96,Default,,0,0,0,,I love you more than anything too
+Dialogue: 0,0:52:28.72,0:52:31.46,Default,,0,0,0,,Unable to die as a human
+Dialogue: 0,0:52:31.46,0:52:35.14,Default,,0,0,0,,A vampire living forever in darkness
+Dialogue: 0,0:52:35.76,0:52:39.44,Default,,0,0,0,,Enough, that's enough now
+Dialogue: 0,0:52:40.98,0:52:44.58,Default,,0,0,0,,Return to being human, and peacefully...
+Dialogue: 0,0:52:45.48,0:52:46.94,Default,,0,0,0,,rest forever
+Dialogue: 0,0:53:32.94,0:53:33.64,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:53:35.78,0:53:36.88,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:53:37.26,0:53:38.32,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:53:40.76,0:53:41.86,Default,,0,0,0,,Brother
+Dialogue: 0,0:53:44.80,0:53:45.92,Default,,0,0,0,,Thank you
+Dialogue: 0,0:53:46.18,0:53:48.80,Default,,0,0,0,,You were always the one who saved me
+Dialogue: 0,0:53:53.72,0:53:56.28,Default,,0,0,0,,The grimoire is gone
+Dialogue: 0,0:53:56.28,0:53:58.28,Default,,0,0,0,,What a shame
+Dialogue: 0,0:53:59.24,0:54:00.70,Default,,0,0,0,,Rem
+Dialogue: 0,0:54:00.96,0:54:02.52,Default,,0,0,0,,You look pretty down
+Dialogue: 0,0:54:02.52,0:54:04.02,Default,,0,0,0,,What nonsense
+Dialogue: 0,0:54:04.58,0:54:08.06,Default,,0,0,0,,And here I thought we were friends who grew up together
+Dialogue: 0,0:54:09.28,0:54:11.30,Default,,0,0,0,,For His Majesty Maxis
+Dialogue: 0,0:54:12.20,0:54:14.74,Default,,0,0,0,,I'll have to go find something else...
+Dialogue: 0,0:54:20.36,0:54:24.22,Default,,0,0,0,,Now I'll tell you the last thing I've kept from you
+Dialogue: 0,0:54:26.82,0:54:31.62,Default,,0,0,0,,I've loved you longer than anyone
+Dialogue: 0,0:54:32.16,0:54:33.88,Default,,0,0,0,,And not as a sister
+Dialogue: 0,0:54:35.00,0:54:37.34,Default,,0,0,0,,Ritsuka, I love you
+Dialogue: 0,0:54:40.62,0:54:42.20,Default,,0,0,0,,Ritsuka
+Dialogue: 0,0:54:44.62,0:54:49.92,s1,,0,0,0,,{\an8}I never used to believe in fate
+Dialogue: 0,0:54:49.92,0:54:54.84,s1,,0,0,0,,{\an8}but it was an eternal feeling
+Dialogue: 0,0:54:54.84,0:55:01.06,s1,,0,0,0,,{\an8}that guided me to this sky
+Dialogue: 0,0:55:01.10,0:55:05.64,s1,,0,0,0,,{\an8}Dance with eternity
+Dialogue: 0,0:55:14.38,0:55:19.38,s1,,0,0,0,,{\an8}{\4c&H7361D8&}Always by my side
+Dialogue: 0,0:55:19.42,0:55:24.74,s1,,0,0,0,,{\an8}{\4c&HCBB28E&}I can't forget the moment we first met
+Dialogue: 0,0:55:24.76,0:55:27.30,s1,,0,0,0,,{\an8}My lady precious
+Dialogue: 0,0:55:27.32,0:55:30.18,s1,,0,0,0,,{\an8}{\4c&H7361D8&}You are the light that shines on me
+Dialogue: 0,0:55:30.20,0:55:35.90,s1,,0,0,0,,{\an8}{\4c&HCBB28E&}You are the star that guides me
+Dialogue: 0,0:55:35.94,0:55:40.64,s1,,0,0,0,,{\an8}{\4c&H94959E&}A miracle that stirs my heart
+Dialogue: 0,0:55:41.22,0:55:43.88,Default,,0,0,0,,I want to spend my life with you
+Dialogue: 0,0:55:44.86,0:55:47.68,Default,,0,0,0,,If you feel the same way I do
+Dialogue: 0,0:55:50.94,0:55:53.42,Default,,0,0,0,,I want to walk with you
+Dialogue: 0,0:55:54.16,0:55:57.36,Default,,0,0,0,,If you'll take my hand
+Dialogue: 0,0:55:59.58,0:56:02.34,s1,,0,0,0,,{\an8}{\4c&H7361D8&}I love you
+Dialogue: 0,0:56:02.34,0:56:05.12,s1,,0,0,0,,{\an8}{\4c&HCBB28E&}I love you
+Dialogue: 0,0:56:05.12,0:56:10.52,s1,,0,0,0,,{\an8}My lady precious, take my hand
+Dialogue: 0,0:56:10.52,0:56:13.34,s1,,0,0,0,,{\an8}{\4c&H7361D8&}Human           Demon
+Dialogue: 0,0:56:13.34,0:56:16.32,song白粉2,,0,0,0,,{\an8}Human or demon
+Dialogue: 0,0:56:18.28,0:56:20.72,Default,,0,0,0,,I'm the one who decides
+Dialogue: 0,0:56:24.14,0:56:29.66,song白粉2,,0,0,0,,{\an8}Clear azure wings
+Dialogue: 0,0:56:29.66,0:56:34.66,song白粉2,,0,0,0,,{\an8}take me to a new world
+Dialogue: 0,0:56:34.66,0:56:37.92,song白粉2,,0,0,0,,{\an8}Swaying crimson flames
+Dialogue: 0,0:56:37.94,0:56:44.84,song白粉2,,0,0,0,,{\an8}take me back to a warm, nostalgic world
+Dialogue: 0,0:56:44.84,0:56:48.72,song白粉2,,0,0,0,,{\an8}Just the way I am
+Dialogue: 0,0:56:48.92,0:56:50.36,Default,,0,0,0,,If you can't decide
+Dialogue: 0,0:56:50.36,0:56:52.94,Default,,0,0,0,,look into your own heart
+Dialogue: 0,0:57:02.34,0:57:06.46,Default,,0,0,0,,I want to spend my life with you
+Dialogue: 0,0:57:08.28,0:57:10.76,Default,,0,0,0,,My beloved, beautiful butterfly
+Dialogue: 0,0:57:10.76,0:57:12.76,Default,,0,0,0,,I'll come see you again
+Dialogue: 0,0:57:12.76,0:57:14.76,Default,,0,0,0,,I'll come for you, I swear it
+Dialogue: 0,0:57:14.76,0:57:16.78,Default,,0,0,0,,and make you mine
+Dialogue: 0,0:57:16.78,0:57:20.22,Default,,0,0,0,,I'll hold you tight
+Dialogue: 0,0:57:20.22,0:57:22.84,Default,,0,0,0,,Let's get excited together
+Dialogue: 0,0:57:22.84,0:57:24.94,Default,,0,0,0,,Our precious encounter
+Dialogue: 0,0:57:25.12,0:57:27.94,Default,,0,0,0,,I'll never forget it
+Dialogue: 0,0:57:28.02,0:57:29.94,Default,,0,0,0,,Even if we're far apart
+Dialogue: 0,0:57:29.94,0:57:32.38,Default,,0,0,0,,my love for you will never fade
+Dialogue: 0,0:57:32.96,0:57:37.10,Default,,0,0,0,,Your happiness will always be my happiness
+Dialogue: 0,0:57:37.14,0:57:41.98,song白粉2,,0,0,0,,{\an8}The feeling sleeping deep in my heart
+Dialogue: 0,0:57:42.62,0:57:46.70,song白粉2,,0,0,0,,{\an8}has now awakened, and it's love
+Dialogue: 0,0:57:48.08,0:57:53.04,song白粉2,,0,0,0,,{\an8}It was so close I didn't notice
+Dialogue: 0,0:57:53.08,0:57:58.90,song白粉2,,0,0,0,,{\an8}But this love just can't be stopped
+Dialogue: 0,0:58:03.44,0:58:06.66,song白粉2,,0,0,0,,{\an8}I've finally realized
+Dialogue: 0,0:58:06.66,0:58:09.66,song白粉2,,0,0,0,,{\an8}{\4c&H2C00DD&}I've always been thinking of you
+Dialogue: 0,0:58:09.70,0:58:11.84,song白粉2,,0,0,0,,{\an8}Until now
+Dialogue: 0,0:58:11.84,0:58:14.78,song白粉2,,0,0,0,,{\an8}{\4c&H2C00DD&}For so long
+Dialogue: 0,0:58:15.52,0:58:19.68,song白粉2,,0,0,0,,{\an8}{\4c&H000000&}I've always loved you
+Dialogue: 0,0:58:19.72,0:58:22.68,song白粉2,,0,0,0,,{\an8}{\4c&H2C00DD&}Afraid to get closer
+Dialogue: 0,0:58:22.68,0:58:25.98,song白粉2,,0,0,0,,{\an8}Helpless when apart
+Dialogue: 0,0:58:26.62,0:58:31.94,song白粉2,,0,0,0,,{\an8}{\4c&H000000&}Two hearts that keep wavering
+Dialogue: 0,0:58:31.96,0:58:37.32,song白粉2,,0,0,0,,{\an8}{\4c&H000000&}But I won't hesitate anymore
+Dialogue: 0,0:58:37.36,0:58:43.02,song白粉2,,0,0,0,,{\an8}{\4c&H000000&}An eternal wish, finally granted
+Dialogue: 0,0:58:43.04,0:58:47.94,song白粉2,,0,0,0,,{\an8}{\4c&H000000&}Dance with eternity
+Dialogue: 0,0:58:48.40,0:58:55.26,song白粉2,,0,0,0,,{\an8}{\4c&H000000&}Dance with eternity
+Dialogue: 0,0:58:57.48,0:59:00.60,Default,,0,0,0,,Ritsuka, let's go home
+Dialogue: 0,0:59:01.68,0:59:02.60,Default,,0,0,0,,Okay
+Dialogue: 0,0:59:03.76,0:59:04.84,Default,,0,0,0,,Lindo
+Dialogue: 0,0:59:09.70,0:59:10.92,Default,,0,0,0,,It has stopped
+Dialogue: 0,0:59:10.92,0:59:11.94,Default,,0,0,0,,It has stopped
+Dialogue: 0,0:59:11.94,0:59:13.70,Default,,0,0,0,,The wheel of fate
+Dialogue: 0,0:59:13.70,0:59:18.52,Default,,0,0,0,,The curtain has fallen on one story
+Dialogue: 0,0:59:27.08,0:59:31.72,Default,,0,0,0,,But the wheel of fate is sure to turn again
+Dialogue: 0,0:59:32.02,0:59:33.72,Default,,0,0,0,,And the next time it turns
+Dialogue: 0,0:59:33.72,0:59:36.42,Default,,0,0,0,,I will be part of it too
+Dialogue: 0,0:59:36.66,0:59:41.96,Default,,0,0,0,,Because she and I share a single soul
+Dialogue: 0,0:59:43.96,0:59:46.08,Default,,0,0,0,,Marius
+Dialogue: 0,0:59:46.08,0:59:48.00,Default,,0,0,0,,That is my name
+Dialogue: 0,0:59:48.00,0:59:51.52,Default,,0,0,0,,Never forget that name
+Dialogue: 0,0:59:52.64,0:59:54.60,Default,,0,0,0,,Rota Fatum
+Dialogue: 0,0:59:55.46,0:59:57.66,Default,,0,0,0,,Rota Fatum
+Dialogue: 0,1:00:27.12,1:00:32.78,ED,,0,0,0,,The morning the notes on the staff lost their way
+Dialogue: 0,1:00:32.78,1:00:37.50,ED,,0,0,0,,With what expression do I open the window?
+Dialogue: 0,1:00:37.50,1:00:42.98,ED,,0,0,0,,It's fine to forget everyday tears
+Dialogue: 0,1:00:42.98,1:00:49.06,ED,,0,0,0,,Confused stars grieve in the blue sky
+Dialogue: 0,1:00:49.06,1:00:51.84,ED,,0,0,0,,If you're willing to take your time
+Dialogue: 0,1:00:51.84,1:00:54.54,ED,,0,0,0,,even the hardest problem (it's all up to you)
+Dialogue: 0,1:00:54.54,1:00:56.86,ED,,0,0,0,,can surely be solved
+Dialogue: 0,1:00:56.86,1:01:01.62,ED,,0,0,0,,You are the goddess who decides fate
+Dialogue: 0,1:01:01.62,1:01:04.26,ED,,0,0,0,,Fortuna
+Dialogue: 0,1:01:04.26,1:01:10.26,ED,,0,0,0,,Without hesitation, show the Smile that even demons fall for
+Dialogue: 0,1:01:10.26,1:01:15.66,ED,,0,0,0,,Remember those days
+Dialogue: 0,1:01:15.66,1:01:21.68,ED,,0,0,0,,Hey, am I the only one
+Dialogue: 0,1:01:21.68,1:01:26.18,ED,,0,0,0,,who loves you beyond control? Tell me
+Dialogue: 0,1:01:26.18,1:01:27.24,ED,,0,0,0,,From now on
+Dialogue: 0,1:01:27.24,1:01:32.20,ED,,0,0,0,,I want to protect you in the light you choose
+Dialogue: 0,1:01:32.20,1:01:37.74,ED,,0,0,0,,Looking back by chance, the torment piles up
+Dialogue: 0,1:01:37.74,1:01:40.90,ED,,0,0,0,,I'll be by your side
+Dialogue: 0,1:01:40.90,1:01:43.68,ED,,0,0,0,,wherever you are
+Dialogue: 0,1:01:43.68,1:01:51.56,ED,,0,0,0,,A love so strong it takes my breath away
+
+

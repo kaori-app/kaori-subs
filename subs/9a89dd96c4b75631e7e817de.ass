@@ -1,0 +1,545 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Main - Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Main - Top,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,1
+Style: title,Open Sans Semibold,36,&H00D6D6D6,&H000000FF,&H00585858,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,27,1
+Style: Ep Title,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H007A0007,&H007A0007,1,0,0,0,100,100,0,0,1,1,1,3,13,53,93,1
+Style: Next Time on Osomatsu-san,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,13,1
+Style: Next Ep Title,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00822427,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,13,13,280,1
+Style: sign_128_1_Osomatsu_san,Open Sans Semibold,36,&H000E0FC4,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,35,1
+Style: sign_128_2_An_Anecdote_With,Open Sans Semibold,36,&H0053A12E,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,112,101,63,1
+Style: sign_1611_19_Nakayam_Racecour,Open Sans Semibold,36,&H000A0A0A,&H000000FF,&H001CCFD2,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,277,256,359,1
+Style: sign_2299_27__Prediction__,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H001BAA00,&H00045800,1,0,0,0,100,100,0,0,1,1,1,3,27,53,91,1
+Style: sign_2445_30_Horse_Racing_Fig,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00000079,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,280,143,1
+Style: sign_4345_49_Horse_Racing,Open Sans Semibold,30,&H000606C5,&H000000FF,&H00E0E0EC,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,149,288,68,1
+Style: sign_4554_52_183rd_Mr__Flag_C,Open Sans Semibold,33,&H0020204A,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,396,33,429,1
+Style: sign_4554_53_Matsuno_Osomatsu,Open Sans Semibold,33,&H0020204A,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,483,27,276,1
+Style: sign_4554_54_Osomatsu_san,Open Sans Semibold,36,&H000E0FC4,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,539,53,108,1
+Style: sign_4674_55_First_Time_at_th,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H002C16D9,&H00827AD4,1,0,0,0,100,100,0,0,1,1,1,3,27,56,92,1
+Style: sign_9710_146_Matsuno_Karamats,Open Sans Semibold,33,&H004A2023,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,480,27,281,1
+Style: sign_9710_145_183rd_Mr__Flag_C,Open Sans Semibold,33,&H004A2024,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,409,47,429,1
+Style: sign_9895_148_Proper_Etiquette,Open Sans Semibold,36,&H00080808,&H000000FF,&H0058B7ED,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,27,27,27,1
+Style: sign_11537_172_Jyushimatsu,Open Sans Semibold,36,&H0097A480,&H000000FF,&H00522705,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,59,77,345,1
+Style: sign_11564_173_3rd_Place,Open Sans Semibold,30,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,99,613,111,1
+Style: sign_12146_181_Osomatsu_san,Open Sans Semibold,36,&H000E0FC4,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,35,533,120,1
+Style: sign_12292_182_The_Horse__Race_,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H008482CF,&H0019169E,1,0,0,0,100,100,0,0,1,1,1,3,27,56,91,1
+Style: sign_12968_191_The_Horse__Race_,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H0081D445,&H00078405,1,0,0,0,100,100,0,0,1,1,1,3,27,56,91,1
+Style: sign_13549_197_183rd_Mr__Flag_C,Open Sans Semibold,33,&H0006610D,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,409,47,429,1
+Style: sign_13549_198_Matsuno_Choromat,Open Sans Semibold,33,&H0006610D,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,504,27,297,1
+Style: sign_13669_200_Check,Open Sans Semibold,36,&H003939D1,&H000000FF,&H00FFFFFF,&H004B4B4B,1,0,0,0,100,100,0,0,1,2,1,3,637,80,85,1
+Style: sign_18019_290_183rd_Mr__Flag_C,Open Sans Semibold,33,&H005C1541,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,409,47,429,1
+Style: sign_18019_291_Matsuno_Ichimats,Open Sans Semibold,33,&H005C1541,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,492,33,292,1
+Style: sign_18430_293_Arima_Kinen_,Open Sans Semibold,36,&H001CB3B9,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,299,1
+Style: sign_18513_294_OX_Grand_Prix,Open Sans Semibold,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,27,27,153,1
+Style: sign_18501_295_Turf,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H003E3FA4,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,115,408,52,1
+Style: sign_24531_399_Arima_Kinen_Trif,Open Sans Semibold,30,&H00000000,&H000000FF,&H0075A6BE,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,27,27,267,1
+Style: sign_24620_403_Matsuno_Jyushima,Open Sans Semibold,33,&H0020204A,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,481,33,293,1
+Style: sign_24911_407_It_Won_t_Run_,Open Sans Semibold,36,&H00CDC948,&H000000FF,&H00FFFFFF,&H00272727,1,0,0,0,100,100,0,0,1,2,1,3,529,113,84,1
+Style: sign_27061_428_183rd_Mr__Flag_C,Open Sans Semibold,33,&H003F1B5D,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,409,47,429,1
+Style: sign_27061_429_Matsuno_Todomats,Open Sans Semibold,33,&H003F1B5D,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,479,28,284,1
+Style: sign_27181_431_One_Day_Bath,Open Sans Semibold,36,&H000102B5,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,328,59,239,1
+Style: sign_27191_432_Horse__Owner_,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H0000487A,&H0005507B,1,0,0,0,100,100,0,0,1,1,1,3,27,56,91,1
+Style: sign_27720_442_Hata_Hata_Ranch,Open Sans Semibold,30,&H00AC189D,&H000000FF,&H00E5E5E5,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,27,27,173,1
+Style: sign_27981_446__One_Horse___Fiv,Open Sans Semibold,30,&H0006008D,&H000000FF,&H002B79AA,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,27,613,352,1
+Style: sign_29144_449_Osomatsu_san,Open Sans Semibold,36,&H000E0FC4,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,119,1
+Style: sign_29596_452_Akatsuka_Cup,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H003E3FA4,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,316,337,89,1
+Style: sign_29564_454_Transcendent_Sup,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H003E3FA4,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,27,27,93,1
+Style: sign_30095_460_Late__bloomer,Open Sans Semibold,36,&H005C5CAA,&H000000FF,&H00411B0F,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,547,29,196,1
+Style: sign_34257_483_End_Card_Illustr,Open Sans Semibold,27,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,7,57,587,87,1
+Style: sign_34257_484_Horse_Racing_is_,Open Sans Semibold,36,&H004C4C4F,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,460,13,120,1
+Style: sign_34257_485_See_You_Again_So,Open Sans Semibold,36,&H000E0FC4,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,27,53,91,1
+Style: sign_11564_173_2nd_Place,Open Sans Semibold,30,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,640,61,113,1
+Style: refunds,Open Sans Semibold,33,&H00E5E8AC,&H000000FF,&H003A361C,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,165,27,39,1
+Style: names,Open Sans Semibold,20,&H00FFFFFF,&H000000FF,&H0055433A,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,27,13,27,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.35,0:00:06.88,sign_128_1_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:00:05.35,0:00:06.88,sign_128_2_An_Anecdote_With,Sign,0000,0000,0000,,An {\c&H2EAFEC&}Anecdote {\c&H234DE5&}With {\c&HE56F23&}Horses
+Dialogue: 0,0:00:24.66,0:00:26.48,Main,Iya,0000,0000,0000,,Horse racing!
+Dialogue: 0,0:00:26.48,0:00:29.70,Main,All,0000,0000,0000,,Horse racing! Horse racing! Horse racing!
+Dialogue: 0,0:00:29.70,0:00:36.08,Main - Top,All,0000,0000,0000,,Horse racing! Horse racing! Horse racing!
+Dialogue: 0,0:00:30.02,0:00:33.04,Main,Chib,0000,0000,0000,,Jeez... Talk about a nasty picture, you idjits.
+Dialogue: 0,0:00:33.04,0:00:36.08,Main,Chib,0000,0000,0000,,You guys are loud, or y'know, \Ndirty. You idjits, damn it!
+Dialogue: 0,0:00:36.08,0:00:37.33,Main,Iya,0000,0000,0000,,Chibita.
+Dialogue: 0,0:00:37.33,0:00:40.21,Main,Iya,0000,0000,0000,,We're at the horse races! \NIsn't this exciting?
+Dialogue: 0,0:00:40.21,0:00:41.78,Main,Iya,0000,0000,0000,,It's so filled with dreams.
+Dialogue: 0,0:00:42.85,0:00:45.62,Main,Chib,0000,0000,0000,,Your teeth... Your teeth are \Nhitting my face, you idjit.
+Dialogue: 0,0:00:45.93,0:00:50.73,Main,Iya,0000,0000,0000,,In a few hours, me will be stinkin' rich! \NGoing to France won't just be a dream anymore!
+Dialogue: 0,0:00:50.73,0:00:52.56,Main,Dasu,0000,0000,0000,,Our lives are going to change!
+Dialogue: 0,0:00:52.56,0:00:54.72,Main,Dayo,0000,0000,0000,,So excited!
+Dialogue: 0,0:00:54.72,0:00:56.84,Main,Chib,0000,0000,0000,,Hmph! Horse races? Give me a break.
+Dialogue: 0,0:00:56.84,0:00:59.25,Main,Chib,0000,0000,0000,,As if something like that can change your life.
+Dialogue: 0,0:00:59.25,0:01:03.69,Main,Chib,0000,0000,0000,,I'm not stupid like you guys, \Ngetting excited over horse—
+Dialogue: 0,0:01:03.69,0:01:04.77,Main,Chib,0000,0000,0000,,What?!
+Dialogue: 0,0:01:05.24,0:01:07.19,Main,Chib,0000,0000,0000,,Wh-What is this?!
+Dialogue: 0,0:01:07.19,0:01:10.13,sign_1611_19_Nakayam_Racecour,Sign,0000,0000,0000,,Nakayama Racecourse
+Dialogue: 0,0:01:07.19,0:01:10.13,Main,Chib,0000,0000,0000,,What is this light that's so filled with hope?
+Dialogue: 0,0:01:10.13,0:01:12.23,Main,Chib,0000,0000,0000,,The amount of dreams... The amount of dreams!
+Dialogue: 0,0:01:12.23,0:01:14.74,Main,Chib,0000,0000,0000,,It's too much to handle, you idjits, damn it!
+Dialogue: 0,0:01:15.97,0:01:18.53,Main,Chib,0000,0000,0000,,If I keep basking in this light...
+Dialogue: 0,0:01:23.34,0:01:27.16,Main,Iya,0000,0000,0000,,This is horse racing!
+Dialogue: 0,0:01:28.80,0:01:32.01,Main,Chib,0000,0000,0000,,I'm coming!
+Dialogue: 0,0:01:35.88,0:01:38.18,sign_2299_27__Prediction__,Sign,0000,0000,0000,,"Prediction"
+Dialogue: 0,0:01:38.18,0:01:39.44,Main,Chor,0000,0000,0000,,I'm really not sure...
+Dialogue: 0,0:01:40.32,0:01:41.97,Main,Dad,0000,0000,0000,,What are you guys doing?
+Dialogue: 0,0:01:41.97,0:01:44.68,sign_2445_30_Horse_Racing_Fig,Sign,0000,0000,0000,,Horse Racing Fight
+Dialogue: 0,0:01:42.40,0:01:44.68,Main,Todo,0000,0000,0000,,This one's come back from overseas...
+Dialogue: 0,0:01:45.01,0:01:46.85,Main,Kara,0000,0000,0000,,Not sure about it running on the outside...
+Dialogue: 0,0:01:46.85,0:01:48.73,Main,Choro,0000,0000,0000,,Clockwise is a first.
+Dialogue: 0,0:01:48.73,0:01:50.60,Main,Ichi,0000,0000,0000,,But it's won a G1.
+Dialogue: 0,0:01:50.60,0:01:52.86,Main,Jyu,0000,0000,0000,,Looks like the turf tomorrow\Nis gonna be yielding.
+Dialogue: 0,0:01:53.18,0:01:54.73,Main,Oso,0000,0000,0000,,Who's the contender?
+Dialogue: 0,0:01:56.86,0:01:59.64,Main - Top,Dad,0000,0000,0000,,Oh, tomorrow's race day, eh?
+Dialogue: 0,0:02:00.26,0:02:02.50,Main - Top,Dad,0000,0000,0000,,You might as well go for a long shot.
+Dialogue: 0,0:02:02.50,0:02:05.41,Main - Top,Dad,0000,0000,0000,,And if you win, take your dad to the hostess bar—
+Dialogue: 0,0:02:06.85,0:02:08.41,Main,,0000,0000,0000,,Let me see the back.
+Dialogue: 0,0:02:08.41,0:02:10.20,Main,Oso,0000,0000,0000,,Hey, wait a second!
+Dialogue: 0,0:02:13.29,0:02:16.14,Main,Oso,0000,0000,0000,,Ugh, damn it! So which horse is it?!
+Dialogue: 0,0:02:16.14,0:02:16.88,Main,Oso,0000,0000,0000,,I have no idea!
+Dialogue: 0,0:02:16.88,0:02:20.22,Main,Chor,0000,0000,0000,,Seriously! There's no way of telling, \Neven if you try to make predictions!
+Dialogue: 0,0:02:20.22,0:02:23.49,Main,Todo,0000,0000,0000,,Honestly, what's with horse racing, \Nanyway?! Horse racing pisses me off!
+Dialogue: 0,0:02:23.49,0:02:25.69,Main,Jyu,0000,0000,0000,,I don't like it!
+Dialogue: 0,0:02:47.58,0:02:52.64,Main,All,0000,0000,0000,,Horse racing! Horse racing!
+Dialogue: 0,0:02:58.99,0:03:00.62,Main,Dad,0000,0000,0000,,Wh-What is all this?!
+Dialogue: 0,0:03:01.22,0:03:02.76,sign_4345_49_Horse_Racing,Sign,0000,0000,0000,,Horse Racing
+Dialogue: 0,0:03:06.26,0:03:08.19,Main,Dad,0000,0000,0000,,Ah! 4-7, eh?
+Dialogue: 0,0:03:08.19,0:03:09.35,Main,Mom,0000,0000,0000,,4-7, huh...
+Dialogue: 0,0:03:09.93,0:03:14.94,sign_4554_52_183rd_Mr__Flag_C,Sign,0000,0000,0000,,183rd Mr. Flag Cup
+Dialogue: 0,0:03:09.93,0:03:14.94,sign_4554_53_Matsuno_Osomatsu,Sign,0000,0000,0000,,Matsuno Osomatsu
+Dialogue: 0,0:03:09.93,0:03:14.94,sign_4554_54_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:03:14.94,0:03:17.79,sign_4674_55_First_Time_at_th,Sign,0000,0000,0000,,{\fad(1,448)}First Time at the Races
+Dialogue: 0,0:03:18.46,0:03:19.65,Main,Toto,0000,0000,0000,,Yay! Yay!
+Dialogue: 0,0:03:19.65,0:03:22.74,Main,Toto,0000,0000,0000,,It's my first time at the \Nraces! I'm so excited!
+Dialogue: 0,0:03:23.20,0:03:26.60,Main,Oso,0000,0000,0000,,Who would have thought you'd \Ncome with us, Totoko-chan?
+Dialogue: 0,0:03:26.60,0:03:29.06,Main,Oso,0000,0000,0000,,We're super excited, too.
+Dialogue: 0,0:03:29.06,0:03:32.75,Main,Chor,0000,0000,0000,,Totoko-chan, if there's anything \Nthat you don't understand, ask me.
+Dialogue: 0,0:03:32.75,0:03:35.31,Main,Chor,0000,0000,0000,,I'll teach you everything about it.
+Dialogue: 0,0:03:35.31,0:03:37.17,Main,Ich,0000,0000,0000,,Huh? Uh, wait.
+Dialogue: 0,0:03:37.17,0:03:40.15,Main,Ic,0000,0000,0000,,What's she supposed to learn \Nfrom a fappy gap like you?
+Dialogue: 0,0:03:40.15,0:03:41.64,Main,Cho,0000,0000,0000,,Who are you calling a fappy gap?
+Dialogue: 0,0:03:41.64,0:03:44.79,Main,Todo,0000,0000,0000,,Are you trying to act like an \Nhonor student again, Fappy Brian?
+Dialogue: 0,0:03:44.79,0:03:46.30,Main,Chor,0000,0000,0000,,Who the hell is Fappy Brian?!
+Dialogue: 0,0:03:46.30,0:03:48.06,Main,Jyu,0000,0000,0000,,What do you think? Should we kill him?
+Dialogue: 0,0:03:48.06,0:03:49.33,Main,Kara,0000,0000,0000,,Yeah, let's kill him.
+Dialogue: 0,0:03:49.33,0:03:51.10,Main,Choro,0000,0000,0000,,What the hell is you guys' problem?!
+Dialogue: 0,0:03:53.62,0:03:55.23,Main,Oso,0000,0000,0000,,Huh? Hey!
+Dialogue: 0,0:03:56.16,0:03:57.44,Main,Oso,0000,0000,0000,,Where's Totoko-chan?
+Dialogue: 0,0:03:59.23,0:04:01.44,Main,Toto,0000,0000,0000,,Whee! Yay!
+Dialogue: 0,0:04:01.44,0:04:04.36,Main,Toto,0000,0000,0000,,I choose this horse!
+Dialogue: 0,0:04:03.45,0:04:05.07,Main,All,0000,0000,0000,,Totoko-chan?!
+Dialogue: 0,0:04:05.07,0:04:08.64,Main,Oso,0000,0000,0000,,Y-Y-Y-You can't just get on a \Nhorse like that, Totoko-chan!
+Dialogue: 0,0:04:08.64,0:04:10.48,Main,Oso,0000,0000,0000,,That's not how horse racing works!
+Dialogue: 0,0:04:10.48,0:04:11.85,Main,Toto,0000,0000,0000,,Oh, it's not?
+Dialogue: 0,0:04:11.85,0:04:13.57,Main,Both,0000,0000,0000,,Sorry! So sorry!
+Dialogue: 0,0:04:13.57,0:04:16.67,Main,Toto,0000,0000,0000,,This isn't what I thought it'd \Nbe at all. I'm going home.
+Dialogue: 0,0:04:16.67,0:04:18.46,Main,Six,0000,0000,0000,,Huh?! Wait, wait, wait, wait!
+Dialogue: 0,0:04:19.99,0:04:22.25,Main,Chor,0000,0000,0000,,Um, you see, horse racing is
+Dialogue: 0,0:04:22.25,0:04:25.31,Main,Chor,0000,0000,0000,,a game where you try to guess \Nwhich horse will finish in which place.
+Dialogue: 0,0:04:25.31,0:04:25.93,Main,Chor,0000,0000,0000,,Look.
+Dialogue: 0,0:04:25.93,0:04:28.40,Main,Chor,0000,0000,0000,,See the list of horses that \Nare going to be running?
+Dialogue: 0,0:04:25.93,0:04:28.93,names,,0000,0000,0000,,Masurao Japan\NSunday Morning\NSeptember Junior\NExe\NNabezoko Sebiro\NRock Of Last\NSakuramomoumeko\NDonburia Count\NHaisai Ankle\NWinter Romance\NCome Come Boy\NCross Winda\NMoguramaru Oichii\NWonder Morris
+Dialogue: 0,0:04:28.40,0:04:28.93,Main,Chor,0000,0000,0000,,You choose a—
+Dialogue: 0,0:04:28.93,0:04:31.72,Main,Toto,0000,0000,0000,,Pardon me, are you a horse owner?
+Dialogue: 0,0:04:32.07,0:04:32.81,Main,Chor,0000,0000,0000,,Huh?
+Dialogue: 0,0:04:32.81,0:04:36.92,Main,Toto,0000,0000,0000,,This I know. Horse owners are super rich, right?
+Dialogue: 0,0:04:36.92,0:04:38.56,Main,Toto,0000,0000,0000,,Are you a horse owner? Be honest.
+Dialogue: 0,0:04:38.56,0:04:39.82,Main,Chor,0000,0000,0000,,Totoko-chan?
+Dialogue: 0,0:04:39.82,0:04:41.98,Main,Toto,0000,0000,0000,,Are you a horse owner? Be honest.
+Dialogue: 0,0:04:41.98,0:04:42.54,Main,Chor,0000,0000,0000,,Um...
+Dialogue: 0,0:04:42.54,0:04:45.12,Main,Toto,0000,0000,0000,,Are you a horse owner? \NAren't you a horse owner?
+Dialogue: 0,0:04:45.12,0:04:46.53,Main,Toto,0000,0000,0000,,Hey, are you a horse owner? Be honest.
+Dialogue: 0,0:04:47.00,0:04:51.26,Main,Toto,0000,0000,0000,,Excuse me! Is there a horse owner here?!
+Dialogue: 0,0:04:54.84,0:04:56.90,Main,Toto,0000,0000,0000,,Jeez. There isn't a single horse owner.
+Dialogue: 0,0:04:56.90,0:04:57.67,Main,Toto,0000,0000,0000,,I'm going home.
+Dialogue: 0,0:04:57.67,0:04:58.63,Main,Six,0000,0000,0000,,Wait, wait, wait, wait!
+Dialogue: 0,0:04:59.74,0:05:01.60,Main,Todo,0000,0000,0000,,L-Listen, Totoko-chan.
+Dialogue: 0,0:05:01.60,0:05:04.16,Main,Todo,0000,0000,0000,,Horse racing isn't where you can \Nride any horse without permission
+Dialogue: 0,0:05:04.16,0:05:06.92,Main,Todo,0000,0000,0000,,or try to land a horse \Nowner to change your life.
+Dialogue: 0,0:05:06.92,0:05:08.84,Main,Todo,0000,0000,0000,,It's a game where you guess what place—
+Dialogue: 0,0:05:09.44,0:05:10.90,Main,Todo,0000,0000,0000,,A-Are you listening?
+Dialogue: 0,0:05:12.62,0:05:14.60,Main,Toto,0000,0000,0000,,Wow, draft horses everywhere.
+Dialogue: 0,0:05:14.60,0:05:15.92,Main,Todo,0000,0000,0000,,Totoko-chan?!
+Dialogue: 0,0:05:15.92,0:05:17.60,Main,Toto,0000,0000,0000,,Are these guys going to race now?
+Dialogue: 0,0:05:17.60,0:05:19.05,Main,Todo,0000,0000,0000,,No! Because they're not horses!
+Dialogue: 0,0:05:19.05,0:05:21.66,Main,Toto,0000,0000,0000,,All right, you'll be first, \Nand you'll be second!
+Dialogue: 0,0:05:21.66,0:05:22.32,Main,Six,0000,0000,0000,,Wait, wait, wait, wait!
+Dialogue: 0,0:05:23.23,0:05:26.39,Main,Toto,0000,0000,0000,,I knew horses were way too big! Too big!
+Dialogue: 0,0:05:26.39,0:05:27.57,Main,Six,0000,0000,0000,,Wait, wait, wait, wait!
+Dialogue: 0,0:05:27.98,0:05:33.32,Main,Toto,0000,0000,0000,,Wow, there are so many ways to buy \Na betting ticket! How interesting!
+Dialogue: 0,0:05:33.32,0:05:35.70,Main,Oso,0000,0000,0000,,And you can buy them starting at 100 yen.
+Dialogue: 0,0:05:35.70,0:05:38.92,Main,Toto,0000,0000,0000,,100 yen? That's nice for you broke-asses.
+Dialogue: 0,0:05:38.92,0:05:41.89,Main,Oso,0000,0000,0000,,Right. It's kind to us broke-asses, too.
+Dialogue: 0,0:05:41.89,0:05:43.12,Main,Toto,0000,0000,0000,,Huh...
+Dialogue: 0,0:05:43.12,0:05:46.71,Main,Kara,0000,0000,0000,,Totoko-chan, why not choose Win 5?
+Dialogue: 0,0:05:46.71,0:05:47.76,Main,Toto,0000,0000,0000,,Win 5?
+Dialogue: 0,0:05:48.10,0:05:51.49,Main,Kara,0000,0000,0000,,Out of all the ways you can buy \Ntickets, it's the most dramatic.
+Dialogue: 0,0:05:51.49,0:05:55.21,Main,Kara,0000,0000,0000,,If you happen to guess the first place \Nwinner on five consecutive races...
+Dialogue: 0,0:05:55.21,0:05:56.98,Main,Kara,0000,0000,0000,,You win as much as 600 million yen.
+Dialogue: 0,0:05:57.37,0:05:58.48,Main,Toto,0000,0000,0000,,600 million?!
+Dialogue: 0,0:05:58.48,0:06:00.64,Main,Toto,0000,0000,0000,,If I guess five consecutive races correctly?!
+Dialogue: 0,0:06:00.64,0:06:01.52,Main,Kara,0000,0000,0000,,Yeah.
+Dialogue: 0,0:06:03.40,0:06:06.02,Main,Toto,0000,0000,0000,,Come on, there's no way I'd win that.
+Dialogue: 0,0:06:06.02,0:06:07.65,Main,Toto,0000,0000,0000,,Are you guys all stupid?
+Dialogue: 0,0:06:07.65,0:06:08.74,Main,Kara,0000,0000,0000,,Totoko-chan?!
+Dialogue: 0,0:06:08.74,0:06:10.99,Main,Toto,0000,0000,0000,,Five consecutive wins can't be possible.
+Dialogue: 0,0:06:10.99,0:06:12.15,Main,Toto,0000,0000,0000,,You'd never get them right.
+Dialogue: 0,0:06:12.15,0:06:13.12,Main,Six,0000,0000,0000,,Totoko-chan!
+Dialogue: 0,0:06:13.12,0:06:15.12,Main,Toto,0000,0000,0000,,Sounds more like a sham than a dream!
+Dialogue: 0,0:06:15.12,0:06:16.21,Main,Six,0000,0000,0000,,Totoko-chan!
+Dialogue: 0,0:06:16.21,0:06:18.02,Main,Kara,0000,0000,0000,,But you can! You can win, Totoko-chan!
+Dialogue: 0,0:06:18.02,0:06:20.25,Main,Toto,0000,0000,0000,,Really? Seems shady.
+Dialogue: 0,0:06:20.25,0:06:22.63,Main,Toto,0000,0000,0000,,Could it really go that well?
+Dialogue: 0,0:06:24.14,0:06:27.71,Main,Toto,0000,0000,0000,,Oh, there it is. Well, one race is nothing...
+Dialogue: 0,0:06:29.48,0:06:31.89,Main,Toto,0000,0000,0000,,There it is... Well, two races are nothing...
+Dialogue: 0,0:06:33.65,0:06:34.14,Main,Toto,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:35.09,0:06:35.89,Main,Toto,0000,0000,0000,,Wait, you're kidding...
+Dialogue: 0,0:06:37.91,0:06:40.19,Main,Toto,0000,0000,0000,,Yes! I got 600 million!
+Dialogue: 0,0:06:40.66,0:06:42.55,Main,Toto,0000,0000,0000,,Man, horse racing is so addicting!
+Dialogue: 0,0:06:42.55,0:06:44.98,Main,Six,0000,0000,0000,,Sorry! Could you go home now?!
+Dialogue: 0,0:06:44.98,0:06:49.99,sign_9710_145_183rd_Mr__Flag_C,Sign,0000,0000,0000,,183rd Mr. Flag Cup
+Dialogue: 0,0:06:44.98,0:06:49.99,sign_9710_146_Matsuno_Karamats,Sign,0000,0000,0000,,Matsuno Karamatsu
+Dialogue: 0,0:06:44.98,0:06:49.99,sign_4554_54_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:06:52.70,0:06:56.54,sign_9895_148_Proper_Etiquette,Sign,0000,0000,0000,,Proper Etiquette at the Races
+Dialogue: 0,0:06:54.57,0:06:56.54,Main,Six,0000,0000,0000,,Let's mind our manners!
+Dialogue: 0,0:06:56.97,0:06:59.04,Main,Oso,0000,0000,0000,,Not bad.
+Dialogue: 0,0:06:59.40,0:07:01.55,Main,Oso,0000,0000,0000,,Look at the form on that one.
+Dialogue: 0,0:07:01.55,0:07:04.58,Main,Oso,0000,0000,0000,,Those muscles are going to make a \Ndifference in the final stretch.
+Dialogue: 0,0:07:05.69,0:07:09.11,Main,Ich,0000,0000,0000,,Explaining crap when you have no \Nidea what it means is prohibited.
+Dialogue: 0,0:07:10.59,0:07:13.75,Main,Chor,0000,0000,0000,,Of course! It's number 8!
+Dialogue: 0,0:07:13.75,0:07:16.40,Main,Chor,0000,0000,0000,,I knew it'd be number 8.
+Dialogue: 0,0:07:16.40,0:07:19.01,Main,Chor,0000,0000,0000,,I totally knew that it \Nwas going to be number 8!
+Dialogue: 0,0:07:19.01,0:07:22.90,Main,Ich,0000,0000,0000,,Shitty excuses about how you should've \Nplaced the right bet are prohibited, too.
+Dialogue: 0,0:07:22.90,0:07:23.90,refunds,Sign,0000,0000,0000,,Nakayama                {\fs17}Refunds
+Dialogue: 0,0:07:23.29,0:07:24.79,Main,Kara,0000,0000,0000,,Look!
+Dialogue: 0,0:07:24.79,0:07:26.36,Main,Kara,0000,0000,0000,,Look at those refunds!
+Dialogue: 0,0:07:26.36,0:07:28.96,Main,Kara,0000,0000,0000,,If I had bought 100 yen worth, \NI could've gotten three million yen!
+Dialogue: 0,0:07:28.96,0:07:32.16,Main,Todo,0000,0000,0000,,Three million, huh... What would \Nyou buy with all that money?
+Dialogue: 0,0:07:32.16,0:07:33.91,Main,Kara,0000,0000,0000,,Well...
+Dialogue: 0,0:07:34.48,0:07:37.87,Main,Ichi,0000,0000,0000,,This conversation is absolutely \Npointless, so it's prohibited.
+Dialogue: 0,0:07:38.88,0:07:40.35,Main,Jyu,0000,0000,0000,,I lost!
+Dialogue: 0,0:07:43.72,0:07:46.84,Main,Ich,0000,0000,0000,,This isn't Koshien, so taking \Nhome dirt is prohibited.
+Dialogue: 0,0:07:46.84,0:07:49.53,Main,Jyu,0000,0000,0000,,Yay! Yay! Yay!
+Dialogue: 0,0:07:50.11,0:07:52.97,Main,Ichi,0000,0000,0000,,Seriously, this isn't Koshien, \Nso cheering is prohibited.
+Dialogue: 0,0:07:56.03,0:07:59.60,Main,Jyu,0000,0000,0000,,So fast! They're all so fast!
+Dialogue: 0,0:07:59.60,0:08:01.18,Main,Ich,0000,0000,0000,,Actually, Jyushimatsus are prohibited.
+Dialogue: 0,0:08:01.18,0:08:02.31,sign_11537_172_Jyushimatsu,Sign,0000,0000,0000,,Jyushimatsu
+Dialogue: 0,0:08:01.18,0:08:04.02,Main,Jyu,0000,0000,0000,,Yay! I ended up winning!
+Dialogue: 0,0:08:02.31,0:08:05.35,sign_11564_173_3rd_Place,Sign,0000,0000,0000,,3rd Place
+Dialogue: 0,0:08:02.31,0:08:05.35,sign_11564_173_2nd_Place,Ign,0000,0000,0000,,2nd Place
+Dialogue: 0,0:08:04.02,0:08:05.35,Main,Ich,0000,0000,0000,,Go home!
+Dialogue: 0,0:08:06.21,0:08:08.24,Main,Kara,0000,0000,0000,,Let's all remember our \Nmanners at the races...
+Dialogue: 0,0:08:08.24,0:08:10.10,Main,Chor,0000,0000,0000,,...be friendly and have fun...
+Dialogue: 0,0:08:10.10,0:08:11.79,Main,Todo,0000,0000,0000,,...make a crap ton of money...
+Dialogue: 0,0:08:11.79,0:08:15.38,Main,Oso,0000,0000,0000,,...and prolong our dream NEET lifestyle!
+Dialogue: 0,0:08:26.58,0:08:31.59,sign_12146_181_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:08:31.59,0:08:35.12,Main - Top,Hata,0000,0000,0000,,Dart, dart, d-dart!
+Dialogue: 0,0:08:32.69,0:08:37.18,sign_12292_182_The_Horse__Race_,Sign,0000,0000,0000,,{\fad(425,1)}The Horse Race Song
+Dialogue: 0,0:08:35.12,0:08:37.18,Main - Top,Hata,0000,0000,0000,,A draft horse goes d-dart!
+Dialogue: 0,0:08:37.18,0:08:40.59,Main,Hata,0000,0000,0000,,Dart, dart, d-dart!
+Dialogue: 0,0:08:40.59,0:08:43.30,Main,Hata,0000,0000,0000,,A draft horse goes d-dart!
+Dialogue: 0,0:08:43.30,0:08:46.60,Main,Hata,0000,0000,0000,,Dart, dart!
+Dialogue: 0,0:08:46.60,0:08:48.86,Main,Hta,0000,0000,0000,,A draft horse goes d-dart! Shabada—
+Dialogue: 0,0:08:52.99,0:08:54.56,Main,Hata,0000,0000,0000,,Jo...
+Dialogue: 0,0:08:55.13,0:08:59.09,Main,Ann,0000,0000,0000,,Hatabou, even if you're a lap behind, \Nyou can't just throw the race!
+Dialogue: 0,0:09:00.87,0:09:03.14,sign_12968_191_The_Horse__Race_,Sign,0000,0000,0000,,{\fad(1,455)}The Horse Race Song 2
+Dialogue: 0,0:09:01.48,0:09:05.04,Main - Top,Hata,0000,0000,0000,,Five horses ahead, who will win?\NIt all comes down to extension.
+Dialogue: 0,0:09:05.04,0:09:09.65,Main,Hata,0000,0000,0000,,You can tell who's going to \Nwin from the turf vision!
+Dialogue: 0,0:09:09.65,0:09:14.34,Main,Hata,0000,0000,0000,,Ah, the sad remaining three furlongs—
+Dialogue: 0,0:09:18.60,0:09:19.97,Main,Hata,0000,0000,0000,,Jo...
+Dialogue: 0,0:09:19.97,0:09:24.01,Main,Ann,0000,0000,0000,,Hatabou, even if you're a lap behind, \Nyou can't just throw the race!
+Dialogue: 0,0:09:25.10,0:09:30.11,sign_13549_197_183rd_Mr__Flag_C,Sign,0000,0000,0000,,183rd Mr. Flag Cup
+Dialogue: 0,0:09:25.10,0:09:30.11,sign_13549_198_Matsuno_Choromat,Sign,0000,0000,0000,,Matsuno Choromatsu
+Dialogue: 0,0:09:25.10,0:09:30.11,sign_4554_54_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:09:30.11,0:09:32.40,sign_13669_200_Check,Sign,0000,0000,0000,,Check
+Dialogue: 0,0:09:30.11,0:09:32.40,Main - Top,Chor,0000,0000,0000,,All right, do your best!
+Dialogue: 0,0:09:32.40,0:09:34.06,Main,Chor,0000,0000,0000,,See ya!
+Dialogue: 0,0:09:34.06,0:09:35.56,Main,Chor,0000,0000,0000,,Okay.
+Dialogue: 0,0:09:36.46,0:09:36.90,Main,Chor,0000,0000,0000,,Huh?!
+Dialogue: 0,0:09:37.28,0:09:38.99,Main,Chor,0000,0000,0000,,Hey, you! You!
+Dialogue: 0,0:09:38.99,0:09:40.41,Main,Chor,0000,0000,0000,,What are you riding on?
+Dialogue: 0,0:09:40.41,0:09:42.89,Main,Chor,0000,0000,0000,,You can't ride on that! That's a cheetah!
+Dialogue: 0,0:09:42.89,0:09:44.63,Main,Oso,0000,0000,0000,,What? It's a horse.
+Dialogue: 0,0:09:44.63,0:09:45.59,Main,Chor,0000,0000,0000,,It's a cheetah.
+Dialogue: 0,0:09:45.59,0:09:46.40,Main,Oso,0000,0000,0000,,It's a horse.
+Dialogue: 0,0:09:46.40,0:09:47.21,Main,Chor,0000,0000,0000,,It's a cheetah.
+Dialogue: 0,0:09:47.60,0:09:50.04,Main,Oso,0000,0000,0000,,This won't lose to any horse.
+Dialogue: 0,0:09:50.04,0:09:51.53,Main,Chor,0000,0000,0000,,Yeah, because it's a cheetah.
+Dialogue: 0,0:09:51.53,0:09:54.54,Main,Oso,0000,0000,0000,,It's amazing! It can go over 100 kph!
+Dialogue: 0,0:09:54.54,0:09:55.62,Main,Chor,0000,0000,0000,,Yeah, because it's a cheetah.
+Dialogue: 0,0:09:55.62,0:09:57.48,Main,Oso,0000,0000,0000,,Have you ever had a horse like this before?
+Dialogue: 0,0:09:57.48,0:09:59.45,Main,Chor,0000,0000,0000,,No. Because that's a cheetah.
+Dialogue: 0,0:09:59.45,0:10:01.56,Main,Oso,0000,0000,0000,,But I'm a bit worried about its stamina.
+Dialogue: 0,0:10:01.56,0:10:02.58,Main,Chor,0000,0000,0000,,It's a friggin' cheetah!
+Dialogue: 0,0:10:02.58,0:10:04.57,Main,Chor,0000,0000,0000,,Would you leave?! This is a horse race!
+Dialogue: 0,0:10:04.57,0:10:05.42,Main,Oso,0000,0000,0000,,I can't ride this?
+Dialogue: 0,0:10:05.42,0:10:06.19,Main,Choro,0000,0000,0000,,No.
+Dialogue: 0,0:10:06.61,0:10:08.06,Main,Oso,0000,0000,0000,,I see...
+Dialogue: 0,0:10:08.79,0:10:11.83,Main,Oso,0000,0000,0000,,The hell... Virgins are so unreasonable.
+Dialogue: 0,0:10:11.83,0:10:13.31,Main,Chor,0000,0000,0000,,Being a virgin has nothing to do with this.
+Dialogue: 0,0:10:13.31,0:10:15.08,Main,Chor,0000,0000,0000,,And you're a virgin too, you virgin.
+Dialogue: 0,0:10:16.00,0:10:16.61,Main,Chor,0000,0000,0000,,Hey—
+Dialogue: 0,0:10:16.61,0:10:18.58,Main,chor,0000,0000,0000,,Hey, you! You!
+Dialogue: 0,0:10:19.20,0:10:21.70,Main,Choro,0000,0000,0000,,You can't ride that! That's a bike!
+Dialogue: 0,0:10:22.22,0:10:23.67,Main,Kara,0000,0000,0000,,No, it's a horse.
+Dialogue: 0,0:10:23.67,0:10:26.05,Main,Choro,0000,0000,0000,,You've got some nerve. It's a bike.
+Dialogue: 0,0:10:26.05,0:10:28.34,Main,Kra,0000,0000,0000,,It may look like a bike,
+Dialogue: 0,0:10:28.34,0:10:30.29,Main,Kara,0000,0000,0000,,but this baby has...
+Dialogue: 0,0:10:30.99,0:10:32.33,Main,Kara,0000,0000,0000,,the heart of a thoroughbred.
+Dialogue: 0,0:10:32.33,0:10:34.56,Main,Chor,0000,0000,0000,,I'm seriously going to kill you. Leave.
+Dialogue: 0,0:10:34.56,0:10:35.16,Main,Kara,0000,0000,0000,,I can't ride this?
+Dialogue: 0,0:10:35.16,0:10:35.91,Main,Chor,0000,0000,0000,,No.
+Dialogue: 0,0:10:36.69,0:10:37.49,Main,Kara,0000,0000,0000,,I see...
+Dialogue: 0,0:10:39.56,0:10:41.87,Main,Kara,0000,0000,0000,,I guess you're too young \Nto ride a bike, you virgin.
+Dialogue: 0,0:10:41.87,0:10:45.52,Main,Chor,0000,0000,0000,,That has nothing to do with anything! \NRide a damn horse already.
+Dialogue: 0,0:10:45.52,0:10:47.71,Main,Todo,0000,0000,0000,,Look out, look out.
+Dialogue: 0,0:10:47.71,0:10:48.45,Main,Chor,0000,0000,0000,,Hey!
+Dialogue: 0,0:10:48.45,0:10:49.51,Main,Chor,0000,0000,0000,,Seriously, stop!
+Dialogue: 0,0:10:49.98,0:10:52.70,Main,Chor,0000,0000,0000,,No cars! This is horse racing!
+Dialogue: 0,0:10:52.70,0:10:53.98,Main,Todo,0000,0000,0000,,But it's a Ferrori.
+Dialogue: 0,0:10:53.98,0:10:55.22,Main,Todo,0000,0000,0000,,Look at the prancing horse.
+Dialogue: 0,0:10:55.22,0:10:56.82,Main,Chor,0000,0000,0000,,Stop saying stupid shit.
+Dialogue: 0,0:10:56.82,0:10:57.89,Main,Chor,0000,0000,0000,,Just leave.
+Dialogue: 0,0:10:57.89,0:11:00.22,Main,Todo,0000,0000,0000,,Aw, come on...
+Dialogue: 0,0:11:00.22,0:11:03.31,Main,Todo,0000,0000,0000,,You're being a sourpuss just because \Nyou'll never be able to ride one.
+Dialogue: 0,0:11:03.31,0:11:06.16,Main,Choro,0000,0000,0000,,You'll never ride one, either. \NWhere'd you even get that?
+Dialogue: 0,0:11:08.39,0:11:11.14,Main,Chor,0000,0000,0000,,Seriously, hey! Hey, hey, hey!
+Dialogue: 0,0:11:11.92,0:11:13.22,Main,Chor,0000,0000,0000,,Jyushimatsu!
+Dialogue: 0,0:11:13.22,0:11:15.20,Main,Ich,0000,0000,0000,,Huh? But this is a horse.
+Dialogue: 0,0:11:15.20,0:11:16.77,Main,Chor,0000,0000,0000,,No, that's definitely Jyushimatsu.
+Dialogue: 0,0:11:16.77,0:11:17.70,Main,Ich,0000,0000,0000,,It's a horse.
+Dialogue: 0,0:11:17.70,0:11:19.89,Main,Chor,0000,0000,0000,,Hey, you're Jyushimatsu, right?
+Dialogue: 0,0:11:22.63,0:11:23.67,Main,Jyu,0000,0000,0000,,Yup, I'm Jyushimatsu.
+Dialogue: 0,0:11:23.67,0:11:24.84,Main,Choro,0000,0000,0000,,See? It's Jyushimatsu!
+Dialogue: 0,0:11:24.84,0:11:26.06,Main,Ich,0000,0000,0000,,It's a horse.
+Dialogue: 0,0:11:26.06,0:11:27.39,Main,Chor,0000,0000,0000,,You're Jyushimatsu, right?
+Dialogue: 0,0:11:27.39,0:11:28.65,Main,Jyu,0000,0000,0000,,Yup. Jyushimatsu.
+Dialogue: 0,0:11:28.65,0:11:30.02,Main,Chor,0000,0000,0000,,See? It's Jyushimatsu!
+Dialogue: 0,0:11:30.43,0:11:31.94,Main,Ich,0000,0000,0000,,I can't ride Jyushimatsu?
+Dialogue: 0,0:11:31.94,0:11:34.49,Main,Chor,0000,0000,0000,,No Jyushimatsu. That's the worst.
+Dialogue: 0,0:11:34.49,0:11:35.52,Main,Ich,0000,0000,0000,,I see...
+Dialogue: 0,0:11:38.52,0:11:39.97,Main,Ich,0000,0000,0000,,Stupid!
+Dialogue: 0,0:11:39.97,0:11:41.40,Main,Jyu,0000,0000,0000,,Stupid!
+Dialogue: 0,0:11:41.66,0:11:43.89,Main,Chor,0000,0000,0000,,Huh?
+Dialogue: 0,0:11:46.09,0:11:48.73,Main,Chor,0000,0000,0000,,Totoko-chan! Good luck!
+Dialogue: 0,0:11:50.54,0:11:54.25,Main,Chor,0000,0000,0000,,Nyaa-chan! Good luck!
+Dialogue: 0,0:11:54.50,0:11:56.92,Main,Chor,0000,0000,0000,,You dumbass!
+Dialogue: 0,0:11:55.33,0:11:56.92,Main,Iya,0000,0000,0000,,Sheeeh!
+Dialogue: 0,0:11:56.92,0:11:57.81,Main,Iya,0000,0000,0000,,Why?!
+Dialogue: 0,0:11:57.81,0:12:00.72,Main,Iya,0000,0000,0000,,Me has a proper horse!\NMe didn't break any rules!
+Dialogue: 0,0:12:00.72,0:12:03.82,Main,Chor,0000,0000,0000,,That doesn't matter! I'll let the \Nhorse through, but you leave.
+Dialogue: 0,0:12:03.82,0:12:04.44,Main,Iya,0000,0000,0000,,Why?!
+Dialogue: 0,0:12:04.44,0:12:05.68,Main,Chor,0000,0000,0000,,Leave!
+Dialogue: 0,0:12:05.68,0:12:09.05,Main,Iya,0000,0000,0000,,Sh-Sheeeh!
+Dialogue: 0,0:12:09.05,0:12:10.43,Main,Chor,0000,0000,0000,,Listen up, everyone.
+Dialogue: 0,0:12:10.90,0:12:13.23,Main,Chor,0000,0000,0000,,This is horse racing. \NYou're going to ride horses.
+Dialogue: 0,0:12:13.23,0:12:16.74,Main,Cchhor,0000,0000,0000,,Anything else, and I'll kill you. \NThank you for understanding.
+Dialogue: 0,0:12:16.74,0:12:18.58,Main,Todo,0000,0000,0000,,Yup, horses.
+Dialogue: 0,0:12:18.58,0:12:20.07,Main,Kara,0000,0000,0000,,Horses. Got it.
+Dialogue: 0,0:12:22.50,0:12:23.28,Main,Chor,0000,0000,0000,,What?!
+Dialogue: 0,0:12:24.65,0:12:28.62,Main,Chor,0000,0000,0000,,That's a horse... That's a \Nhorse, but it's riding you?!
+Dialogue: 0,0:12:29.17,0:12:30.01,Main,Chor,0000,0000,0000,,What?!
+Dialogue: 0,0:12:31.54,0:12:36.54,sign_18019_290_183rd_Mr__Flag_C,Sign,0000,0000,0000,,183rd Mr. Flag Cup
+Dialogue: 0,0:12:31.54,0:12:36.54,sign_18019_291_Matsuno_Ichimats,Sign,0000,0000,0000,,Matsuno Ichimatsu
+Dialogue: 0,0:12:31.54,0:12:36.54,sign_4554_54_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:12:48.70,0:12:55.56,sign_18430_293_Arima_Kinen_,Sign,0000,0000,0000,,Arima Kinen
+Dialogue: 0,0:12:51.66,0:12:55.56,sign_18501_295_Turf,Sign,0000,0000,0000,,Turf
+Dialogue: 0,0:12:52.16,0:12:55.56,sign_18513_294_OX_Grand_Prix,Sign,0000,0000,0000,,OX Grand Prix
+Dialogue: 0,0:12:56.63,0:12:58.02,Main,Oso,0000,0000,0000,,It's here...
+Dialogue: 0,0:12:58.02,0:13:01.78,Main,Oso,0000,0000,0000,,It's here! The time has finally arrived!
+Dialogue: 0,0:13:02.11,0:13:03.53,Main,Oso,0000,0000,0000,,Arima Kinen!
+Dialogue: 0,0:13:04.77,0:13:05.79,Main,Odo,0000,0000,0000,,Arima!
+Dialogue: 0,0:13:05.79,0:13:07.53,Main,Kara,0000,0000,0000,,Come on, Venus!
+Dialogue: 0,0:13:07.53,0:13:09.46,Main,Chor,0000,0000,0000,,The all-star, as voted for by the fans!
+Dialogue: 0,0:13:09.46,0:13:11.49,Main,Jyu,0000,0000,0000,,There's elegance, dreams, and drama!
+Dialogue: 0,0:13:11.49,0:13:14.55,Main,Oso,0000,0000,0000,,The year-end big dream! And that's...
+Dialogue: 0,0:13:14.55,0:13:16.39,Main,All,0000,0000,0000,,...Arima!
+Dialogue: 0,0:13:16.39,0:13:19.25,Main,Some,0000,0000,0000,,Yay!
+Dialogue: 0,0:13:16.66,0:13:19.25,Main,Ichi,0000,0000,0000,,Y-Yay...
+Dialogue: 0,0:13:19.25,0:13:21.75,Main,Oso,0000,0000,0000,,Oh, man! I can't believe how fun this is!
+Dialogue: 0,0:13:21.75,0:13:23.20,Main,Chor,0000,0000,0000,,Isn't your ass hair just on fire?
+Dialogue: 0,0:13:23.72,0:13:25.00,Main,Kara,0000,0000,0000,,I'm about to c*m.
+Dialogue: 0,0:13:25.00,0:13:25.47,Main,Jyu,0000,0000,0000,,Huh?
+Dialogue: 0,0:13:25.47,0:13:27.79,Main,Kara,0000,0000,0000,,I said that I was about to c*m!
+Dialogue: 0,0:13:27.79,0:13:28.43,Main,Jyu,0000,0000,0000,,Yeah!
+Dialogue: 0,0:13:28.78,0:13:31.14,Main,Todo,0000,0000,0000,,Hey, what betting \Nmethods are you guys doing?
+Dialogue: 0,0:13:31.14,0:13:36.60,Main,Oso,0000,0000,0000,,What else, Totty? \NI'm going for the tri-fec-ta!
+Dialogue: 0,0:13:38.91,0:13:39.87,Main,Todo,0000,0000,0000,,Wait, that's it?
+Dialogue: 0,0:13:39.87,0:13:41.49,Main,Chor,0000,0000,0000,,Just the trifecta?
+Dialogue: 0,0:13:41.49,0:13:43.99,Main,Oso,0000,0000,0000,,Yeah... Wait, you guys aren't?
+Dialogue: 0,0:13:43.99,0:13:45.33,Main,Oso,0000,0000,0000,,But you make the most that way.
+Dialogue: 0,0:13:45.33,0:13:46.61,Main,Chor,0000,0000,0000,,That's if you win.
+Dialogue: 0,0:13:46.61,0:13:49.84,Main,Chor,0000,0000,0000,,You really are an idiotic, shitty piece of \Ngarbage that doesn't think things through.
+Dialogue: 0,0:13:49.84,0:13:51.30,Main,Tod,0000,0000,0000,,You're trash.
+Dialogue: 0,0:13:51.30,0:13:54.48,Main,Oso,0000,0000,0000,,That's fine. I can't think of anything \Nelse other than the trifecta.
+Dialogue: 0,0:13:54.48,0:13:55.82,Main,Todo,0000,0000,0000,,What about you, Choromatsu-niisan?
+Dialogue: 0,0:13:55.82,0:13:57.38,Main,Chor,0000,0000,0000,,I'm going for the place \Nand the quinella place.
+Dialogue: 0,0:13:57.38,0:13:58.26,Main,Oso,0000,0000,0000,,Wow, so lame!
+Dialogue: 0,0:13:58.26,0:13:59.20,Main,Todo,0000,0000,0000,,Lame!
+Dialogue: 0,0:13:59.20,0:14:01.12,Main,Oso,0000,0000,0000,,Talk about not taking any risks!
+Dialogue: 0,0:14:01.12,0:14:02.54,Main,Todo,0000,0000,0000,,Definitely Fappymatsu-like.
+Dialogue: 0,0:14:02.54,0:14:06.63,Main,Chor,0000,0000,0000,,What does it matter to you?! Once the \Nresults come out, you'll be groveling.
+Dialogue: 0,0:14:07.00,0:14:08.05,Main,Kara,0000,0000,0000,,Guys.
+Dialogue: 0,0:14:08.05,0:14:10.47,Main,Kara,0000,0000,0000,,If you're actually men, \Ngo for the win. The win.
+Dialogue: 0,0:14:11.31,0:14:15.85,Main,Kara,0000,0000,0000,,The Karamatsu style of horse racing is to \Ngive my all to the one horse that I choose.
+Dialogue: 0,0:14:15.85,0:14:16.30,Main,Ich,0000,0000,0000,,Tch.
+Dialogue: 0,0:14:16.30,0:14:16.82,Main,Todo,0000,0000,0000,,Oh, really?
+Dialogue: 0,0:14:16.82,0:14:18.69,Main,Todo,0000,0000,0000,,And? Which horse did you pick?
+Dialogue: 0,0:14:19.49,0:14:20.79,Main,Kara,0000,0000,0000,,Number 2, of course.
+Dialogue: 0,0:14:20.79,0:14:22.48,Main,Todo,0000,0000,0000,,And of course, you pick \Nyourself! It's all about you!
+Dialogue: 0,0:14:22.48,0:14:23.19,Main,Todo,0000,0000,0000,,Gross!
+Dialogue: 0,0:14:23.19,0:14:25.86,Main,Oso,0000,0000,0000,,What about you, Ichimatsu? What did you pick?
+Dialogue: 0,0:14:25.86,0:14:28.19,Main,Ich,0000,0000,0000,,Huh, m-me? I...
+Dialogue: 0,0:14:28.90,0:14:32.70,Main,Ich,0000,0000,0000,,I woke up at exactly 11:00 this morning, \Nso I picked number 11.
+Dialogue: 0,0:14:33.49,0:14:36.33,Main,Ich,0000,0000,0000,,I saw three cats on the \Nway here, so number 3.
+Dialogue: 0,0:14:37.17,0:14:41.00,Main,Ich,0000,0000,0000,,And when I counted my change earlier, \NI had fourteen yen, so number 14.
+Dialogue: 0,0:14:41.00,0:14:42.53,Main,Oso,0000,0000,0000,,And there it is! Sign betting!
+Dialogue: 0,0:14:42.53,0:14:44.42,Main,Chor,0000,0000,0000,,You mean when you take signs and codes
+Dialogue: 0,0:14:44.42,0:14:46.68,Main,Chor,0000,0000,0000,,from all around and reflect them in your bets?
+Dialogue: 0,0:14:46.68,0:14:49.71,Main,Ich,0000,0000,0000,,Also, it's the year 2016, \Nso I picked number 16,
+Dialogue: 0,0:14:49.71,0:14:52.72,Main,Ich,0000,0000,0000,,and there were 25 steps \Nearlier, so numbers 2 and 5,
+Dialogue: 0,0:14:52.72,0:14:55.16,Main,Ich,0000,0000,0000,,and I walked 86 steps, so number 8 and 6...
+Dialogue: 0,0:14:55.16,0:14:57.03,Main,Oso,0000,0000,0000,,Uh, there's really no end to this.
+Dialogue: 0,0:14:57.03,0:14:59.17,Main,Chor,0000,0000,0000,,Don't buy too many, Ichimatsu.
+Dialogue: 0,0:14:59.17,0:15:00.36,Main,Ich,0000,0000,0000,,"Ichimatsu"...
+Dialogue: 0,0:15:00.36,0:15:02.74,Main,Ich,0000,0000,0000,,Oh, yeah! I forgot to pick number 1!
+Dialogue: 0,0:15:02.74,0:15:04.25,Main,Both,0000,0000,0000,,Seriously, there's no end!
+Dialogue: 0,0:15:05.01,0:15:08.63,Main,Todo,0000,0000,0000,,You're all weirdos. What about \Nyou, Jyushimatsu-niisan?
+Dialogue: 0,0:15:08.63,0:15:09.57,Main,Jyu,0000,0000,0000,,I picked bracket quinella.
+Dialogue: 0,0:15:09.57,0:15:10.70,Main,Five,0000,0000,0000,,Bracket quinella?!
+Dialogue: 0,0:15:10.70,0:15:11.66,Main,Tod,0000,0000,0000,,What?! Bracket quinella?!
+Dialogue: 0,0:15:11.66,0:15:12.56,Main,Tod,0000,0000,0000,,Why?!
+Dialogue: 0,0:15:12.56,0:15:14.95,Main,Oso,0000,0000,0000,,I can't comprehend how stupid people think.
+Dialogue: 0,0:15:14.95,0:15:17.70,Main,Jyu,0000,0000,0000,,I'm not stupid! I have my reasons!
+Dialogue: 0,0:15:18.42,0:15:20.50,Main,Jyu,0000,0000,0000,,Sixteen horses run all at once,
+Dialogue: 0,0:15:20.50,0:15:23.17,Main,Jyu,0000,0000,0000,,so you can't tell which one \Nis your horse anymore, right?
+Dialogue: 0,0:15:23.17,0:15:25.00,Main,Jyu,0000,0000,0000,,But that doesn't matter \Nwith bracket quinella.
+Dialogue: 0,0:15:25.00,0:15:26.96,Main,Jyu,0000,0000,0000,,You just have to remember \Nthe jockey's hat color.
+Dialogue: 0,0:15:26.96,0:15:29.96,Main,Oso,0000,0000,0000,,Oh, I see. Wait, no, you're still stupid!
+Dialogue: 0,0:15:29.96,0:15:32.26,Main,Jyu,0000,0000,0000,,Well, yes! Yes, yes.
+Dialogue: 0,0:15:32.69,0:15:34.11,Main,Todo,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:34.11,0:15:35.83,Main,Ich,0000,0000,0000,,What about you, Todomatsu?
+Dialogue: 0,0:15:35.83,0:15:36.56,Main,Todo,0000,0000,0000,,Hm?
+Dialogue: 0,0:15:36.56,0:15:38.26,Main,Ich,0000,0000,0000,,What did you pick?
+Dialogue: 0,0:15:38.26,0:15:40.72,Main,Todo,0000,0000,0000,,Oh, I didn't buy a ticket.
+Dialogue: 0,0:15:40.72,0:15:41.43,Main,Ich,0000,0000,0000,,Huh?
+Dialogue: 0,0:15:41.43,0:15:43.60,Main,Todo,0000,0000,0000,,Because I'm in charge of cheering.
+Dialogue: 0,0:15:44.06,0:15:47.11,Main,Todo,0000,0000,0000,,I'm just here to cheer on everyone's horses!
+Dialogue: 0,0:15:47.11,0:15:50.36,Main,Todo,0000,0000,0000,,So if you guys win, give me 10% each, 'kay?
+Dialogue: 0,0:15:50.36,0:15:51.82,Main,Ich,0000,0000,0000,,The little shit took the safe route.
+Dialogue: 0,0:15:51.82,0:15:53.93,Main,Chor,0000,0000,0000,,Leave the racecourse right now.
+Dialogue: 0,0:15:56.67,0:15:57.64,Main,Kara,0000,0000,0000,,It's starting!
+Dialogue: 0,0:15:57.64,0:15:58.56,Main,Oso,0000,0000,0000,,Huh?! Already?!
+Dialogue: 0,0:15:58.56,0:16:01.92,Main,Oso,0000,0000,0000,,Go, 3-6-9! 3-6-9!
+Dialogue: 0,0:16:01.92,0:16:04.00,Main,Kara,0000,0000,0000,,Come on, number 2! Come on, Karamatsu!
+Dialogue: 0,0:16:06.29,0:16:08.17,Main,Six,0000,0000,0000,,Go!
+Dialogue: 0,0:16:06.29,0:16:08.17,Main,Six,0000,0000,0000,,Come on!
+Dialogue: 0,0:16:09.30,0:16:11.38,Main,Six,0000,0000,0000,,Come on! Come on! Come on! Come on! \NCome on! Come on! Come on!
+Dialogue: 0,0:16:12.38,0:16:14.34,Main,Sx,0000,0000,0000,,Come on! Come on! Come on! Come on! \NCome on! Come on! Come on! Come on!
+Dialogue: 0,0:16:14.34,0:16:15.78,Main,Todo,0000,0000,0000,,Please, God!
+Dialogue: 0,0:16:15.78,0:16:17.16,Main,Chor,0000,0000,0000,,Take-sama!
+Dialogue: 0,0:16:17.16,0:16:18.39,Main,Oso,0000,0000,0000,,Demuro-sama!
+Dialogue: 0,0:16:19.45,0:16:21.06,Main,Six,0000,0000,0000,,Go!
+Dialogue: 0,0:16:30.35,0:16:32.51,Main,Chor,0000,0000,0000,,Huh? Wait, huh?
+Dialogue: 0,0:16:32.51,0:16:34.28,Main,Todo,0000,0000,0000,,W-Wait, was that...
+Dialogue: 0,0:16:34.76,0:16:36.03,Main,Kara,0000,0000,0000,,Osomatsu...
+Dialogue: 0,0:16:36.03,0:16:37.66,Main,Jyu,0000,0000,0000,,Osomatsu-niisan?
+Dialogue: 0,0:16:44.71,0:16:48.42,Main,Oso,0000,0000,0000,,I won! I got the trifecta!
+Dialogue: 0,0:16:49.67,0:16:51.84,Main,Oso,0000,0000,0000,,Thanks! Thanks, guys!
+Dialogue: 0,0:16:56.64,0:17:00.72,Main,Oso,0000,0000,0000,,Man, that was really amazing. Who would've \Nthought the trifecta would win?
+Dialogue: 0,0:17:00.72,0:17:02.06,Main,Five,0000,0000,0000,,Right?
+Dialogue: 0,0:17:02.06,0:17:04.55,Main,Oso,0000,0000,0000,,I seriously should have bought a ticket.
+Dialogue: 0,0:17:03.14,0:17:06.85,sign_24531_399_Arima_Kinen_Trif,Sign,0000,0000,0000,,Arima Kinen\NTrifecta
+Dialogue: 0,0:17:04.55,0:17:05.90,Main,Five,0000,0000,0000,,Right?
+Dialogue: 0,0:17:06.85,0:17:11.90,sign_4554_52_183rd_Mr__Flag_C,Sign,0000,0000,0000,,183rd Mr. Flag Cup
+Dialogue: 0,0:17:06.85,0:17:11.90,sign_24620_403_Matsuno_Jyushima,Sign,0000,0000,0000,,Matsuno Jyushimatsu
+Dialogue: 0,0:17:06.85,0:17:11.90,sign_4554_54_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:17:16.06,0:17:18.41,Main,Dayo,0000,0000,0000,,Something's wrong!
+Dialogue: 0,0:17:18.41,0:17:23.29,Main - Top,Dayo,0000,0000,0000,,I don't know what to do! My horse won't run!
+Dialogue: 0,0:17:19.01,0:17:23.29,sign_24911_407_It_Won_t_Run_,Sign,0000,0000,0000,,{\fad(715,1)}It Won't Run~
+Dialogue: 0,0:17:26.49,0:17:27.92,Main,Deka,0000,0000,0000,,What's going on?
+Dialogue: 0,0:17:28.76,0:17:31.34,Main,Dayo,0000,0000,0000,,It won't run.
+Dialogue: 0,0:17:37.13,0:17:41.87,Main,Dayo,0000,0000,0000,,It won't run!
+Dialogue: 0,0:17:41.87,0:17:45.02,Main,Dayo,0000,0000,0000,,What happened?
+Dialogue: 0,0:17:45.02,0:17:48.56,Main,Dayo,0000,0000,0000,,I don't know what's wrong!
+Dialogue: 0,0:17:54.48,0:17:56.99,Main,Deka,0000,0000,0000,,Oh, maybe...
+Dialogue: 0,0:18:00.74,0:18:07.06,Main,Dayo,0000,0000,0000,,I forgot to put on its horseshoes. \NIt's a very smart horse.
+Dialogue: 0,0:18:07.06,0:18:09.88,Main,Dayo,0000,0000,0000,,Thanks!
+Dialogue: 0,0:18:13.81,0:18:19.26,Main,Dayo,0000,0000,0000,,It won't run! That made no difference!
+Dialogue: 0,0:18:19.63,0:18:22.80,Main,Deka,0000,0000,0000,,There's nothing more that I can do...
+Dialogue: 0,0:18:23.24,0:18:25.47,Main,Dayo,0000,0000,0000,,Wait!
+Dialogue: 0,0:18:24.11,0:18:25.80,Main,Deka,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:18:25.80,0:18:28.40,Main,Dayo,0000,0000,0000,,It won't run!
+Dialogue: 0,0:18:27.25,0:18:30.35,Main,Deka,0000,0000,0000,,I'm sure the horse has its reasons.
+Dialogue: 0,0:18:30.35,0:18:32.81,Main,Dayo,0000,0000,0000,,Wait!
+Dialogue: 0,0:18:31.57,0:18:33.35,Main,Deka,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:18:32.81,0:18:36.70,Main,Dayo,0000,0000,0000,,Don't go!
+Dialogue: 0,0:18:34.72,0:18:36.70,Main,Deka,0000,0000,0000,,There's nothing more...
+Dialogue: 0,0:18:43.05,0:18:46.16,Main,Dayo,0000,0000,0000,,It won't run!
+Dialogue: 0,0:18:48.66,0:18:53.67,sign_27061_428_183rd_Mr__Flag_C,Sign,0000,0000,0000,,183rd Mr. Flag Cup
+Dialogue: 0,0:18:48.66,0:18:53.67,sign_27061_429_Matsuno_Todomats,Sign,0000,0000,0000,,Matsuno Todomatsu
+Dialogue: 0,0:18:48.66,0:18:53.67,sign_4554_54_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:18:53.67,0:18:56.55,sign_27181_431_One_Day_Bath,Sign,0000,0000,0000,,One Day Bath
+Dialogue: 0,0:18:54.11,0:18:56.55,sign_27191_432_Horse__Owner_,Sign,0000,0000,0000,,{\fad(376,1)}Horse Owner
+Dialogue: 0,0:18:54.50,0:18:56.55,Main - Top,Chib,0000,0000,0000,,Huh? You're going to buy a horse?
+Dialogue: 0,0:18:57.48,0:18:59.78,Main,Iya,0000,0000,0000,,Chibita! Me is a genius!
+Dialogue: 0,0:18:59.78,0:19:02.80,Main,Iya,0000,0000,0000,,To make money on the races, instead of \Nbuying tickets or becoming a jockey,
+Dialogue: 0,0:19:02.80,0:19:05.16,Main,Iya,0000,0000,0000,,becoming a horse owner is the fastest!
+Dialogue: 0,0:19:05.16,0:19:08.56,Main,Iya,0000,0000,0000,,You'll get status, fame, \Nand money all at once!
+Dialogue: 0,0:19:08.56,0:19:12.86,Main,Chib,0000,0000,0000,,But how are you going to get a \Nhorse that easily, you idjit?
+Dialogue: 0,0:19:12.86,0:19:14.11,Main,Chib,0000,0000,0000,,Aren't they expensive?
+Dialogue: 0,0:19:15.33,0:19:17.61,Main,Iya,0000,0000,0000,,There's a good ranch.
+Dialogue: 0,0:19:16.15,0:19:19.15,sign_27720_442_Hata_Hata_Ranch,Sign,0000,0000,0000,,Hata Hata Ranch
+Dialogue: 0,0:19:19.15,0:19:22.60,Main,Hata,0000,0000,0000,,Here you go, jo. They're super cheap, jo.
+Dialogue: 0,0:19:23.55,0:19:25.42,Main,Iya,0000,0000,0000,,Now me is going to be super rich!
+Dialogue: 0,0:19:25.42,0:19:27.04,Main,Chib,0000,0000,0000,,I might just get one myself.
+Dialogue: 0,0:19:27.04,0:19:30.54,sign_27981_446__One_Horse___Fiv,Sign,0000,0000,0000,,One Horse: \NFive Yen
+Dialogue: 0,0:19:27.04,0:19:32.25,Main,Iya,0000,0000,0000,,Now, my horsies! Show me your faces!
+Dialogue: 0,0:20:04.11,0:20:06.70,Main,Hata,0000,0000,0000,,What's wrong, jo? Which \Nhorse do you want, jo?
+Dialogue: 0,0:20:15.54,0:20:20.59,sign_29144_449_Osomatsu_san,Sign,0000,0000,0000,,Osomatsu-san
+Dialogue: 0,0:20:31.22,0:20:33.59,Main - Top,Ann,0000,0000,0000,,{\i1}And now, all of you failures \Nacross the country...
+Dialogue: 0,0:20:33.08,0:20:36.60,sign_29564_454_Transcendent_Sup,Sign,0000,0000,0000,,Transcendent Super Super Super Obstacle Race
+Dialogue: 0,0:20:33.59,0:20:36.23,Main - Top,Ann,0000,0000,0000,,{\i1}Did you get yelled at by \Nsomeone important again?
+Dialogue: 0,0:20:34.41,0:20:36.60,sign_18430_293_Arima_Kinen_,Sign,0000,0000,0000,,Akatsuka Cup
+Dialogue: 0,0:20:34.41,0:20:36.60,sign_18513_294_OX_Grand_Prix,Sign,0000,0000,0000,,138th Grand Prix
+Dialogue: 0,0:20:36.23,0:20:39.49,Main - Italics,Ann,0000,0000,0000,,The rare 138th race, the Akatsuka Cup,
+Dialogue: 0,0:20:39.49,0:20:43.57,Main - Italics,Ann,0000,0000,0000,,is yet again the annual transcendent super \Nsuper super obstacle race this year.
+Dialogue: 0,0:20:43.57,0:20:46.82,Main,Toto,0000,0000,0000,,I can't wait! You're gonna piss me off!
+Dialogue: 0,0:20:47.28,0:20:52.45,Main - Italics,Ann,0000,0000,0000,,And now, who will be able to clear all \Nof these wonderful obstacles and win?
+Dialogue: 0,0:20:53.04,0:20:55.80,Main - Italics,Ann,0000,0000,0000,,This race is filled with life lessons.
+Dialogue: 0,0:20:55.23,0:20:56.21,sign_30095_460_Late__bloomer,Sign,0000,0000,0000,,Late\NBloomer
+Dialogue: 0,0:20:55.80,0:20:58.32,Main - Italics,Ann,0000,0000,0000,,Please find all of them yourselves.
+Dialogue: 0,0:20:59.66,0:21:01.84,Main - Italics,Ann,0000,0000,0000,,Every horse will be risking its life.
+Dialogue: 0,0:21:01.84,0:21:03.59,Main - Italics,Ann,0000,0000,0000,,Who will be the one to laugh last?
+Dialogue: 0,0:21:03.59,0:21:07.51,Main - Italics,Ann,0000,0000,0000,,Who will win the half-off coupons for \Nthe Nakayama Racecourse's restaurants?
+Dialogue: 0,0:21:08.51,0:21:11.39,Main - Italics,Oso,0000,0000,0000,,I'm gonna win! I'm super good at this stuff.
+Dialogue: 0,0:21:11.79,0:21:13.73,Main - Italics,Coro,0000,0000,0000,,I have to kill him first.
+Dialogue: 0,0:21:14.63,0:21:16.31,Main - Italics,Ka,0000,0000,0000,,I'll plug you full of holes.
+Dialogue: 0,0:21:16.31,0:21:19.66,Main - Italics,Todo,0000,0000,0000,,I'll act like I'm not even trying at first,
+Dialogue: 0,0:21:19.66,0:21:21.77,Main - Italics,Todo,0000,0000,0000,,and then steal the show in the end!
+Dialogue: 0,0:21:26.95,0:21:28.45,Main,Iya,0000,0000,0000,,Chibita.
+Dialogue: 0,0:21:29.88,0:21:32.28,Main - Italics,Iya,0000,0000,0000,,Let's go just as planned.
+Dialogue: 0,0:21:32.28,0:21:34.33,Main - Italics,Chib,0000,0000,0000,,So we're going with that plan, you idjit?
+Dialogue: 0,0:21:36.66,0:21:40.87,Main - Italics,Deka,0000,0000,0000,,I'll show you what a real old man's made of.
+Dialogue: 0,0:21:42.00,0:21:43.38,Main - Italics,Hata,0000,0000,0000,,Jo...
+Dialogue: 0,0:21:43.38,0:21:45.17,Main - Italics,Ann,0000,0000,0000,,All right, let's get started.
+Dialogue: 0,0:21:45.17,0:21:50.05,Main - Italics,Ann,0000,0000,0000,,The Akatsuka Cup, the transcendent super \Nsuper super obstacle race, is about to start.
+Dialogue: 0,0:21:48.18,0:21:49.18,sign_30095_460_Late__bloomer,Sign,0000,0000,0000,,Late\NBloomer
+Dialogue: 0,0:21:54.14,0:21:55.81,Main,Toto,0000,0000,0000,,I can't wait!
+Dialogue: 0,0:21:59.40,0:22:00.23,Main - Italics,Ann,0000,0000,0000,,Oh?!
+Dialogue: 0,0:22:01.29,0:22:02.69,Main - Italics,An,0000,0000,0000,,Oh?! What's this?!
+Dialogue: 0,0:22:15.56,0:22:18.03,Main - Italics,Ann,0000,0000,0000,,Everyone loses!
+Dialogue: 0,0:23:48.80,0:23:55.02,sign_34257_483_End_Card_Illustr,Sign,0000,0000,0000,,End Card Illustration\NAsano Naoyuki
+Dialogue: 0,0:23:48.80,0:23:55.02,sign_34257_484_Horse_Racing_is_,Sgn,0000,0000,0000,,Horse Racing is Awesome!!!
+Dialogue: 0,0:23:48.80,0:23:55.02,sign_34257_485_See_You_Again_So,Sign,0000,0000,0000,,See You Again Someday!!
+

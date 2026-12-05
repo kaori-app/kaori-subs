@@ -1,0 +1,860 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:21.90,0:00:25.98,BottomCenter,,0000,0000,0000,,By the way... About Mr. Tawarayama...\NWhat do you think?
+Dialogue: 0,0:00:26.06,0:00:27.30,BottomCenter,,0000,0000,0000,,About what?
+Dialogue: 0,0:00:27.38,0:00:28.69,BottomCenter,,0000,0000,0000,,He came back to life.
+Dialogue: 0,0:00:28.77,0:00:31.100,BottomCenter,,0000,0000,0000,,Right, he did. This is\Nthe second time, right?
+Dialogue: 0,0:00:32.08,0:00:35.81,BottomCenter,,0000,0000,0000,,Actually, I believe he revived\Nduring our summer vacation, too...
+Dialogue: 0,0:00:35.89,0:00:37.50,BottomCenter,,0000,0000,0000,,Until our Love Attack—
+Dialogue: 0,0:00:37.58,0:00:38.58,BottomCenter,,0000,0000,0000,,Don't say it!
+Dialogue: 0,0:00:39.95,0:00:43.15,BottomCenter,,0000,0000,0000,,So, what were you saying\Nabout Mr. Tawarayama?
+Dialogue: 0,0:00:43.23,0:00:45.82,BottomCenter,,0000,0000,0000,,That alien... What was it again?
+Dialogue: 0,0:00:45.90,0:00:48.08,BottomCenter,,0000,0000,0000,,Wom-san's weird friend...
+Dialogue: 0,0:00:48.16,0:00:50.48,BottomCenter,,0000,0000,0000,,The mulberry-colored naked\Nmole rat-looking thing?
+Dialogue: 0,0:00:50.56,0:00:53.26,BottomCenter,,0000,0000,0000,,Yeah, that naked mall rat thing...
+Dialogue: 0,0:00:53.34,0:00:54.72,BottomCenter,,0000,0000,0000,,Naked mole rat.
+Dialogue: 0,0:00:54.80,0:00:56.54,BottomCenter,,0000,0000,0000,,Moley-san, for short!
+Dialogue: 0,0:00:56.62,0:00:59.12,BottomCenter,,0000,0000,0000,,Moley-san said he brought two "lives" with\Nhim, and brought him back to life with
+Dialogue: 0,0:00:59.20,0:01:01.70,BottomCenter,,0000,0000,0000,,that...
+Dialogue: 0,0:01:01.78,0:01:05.22,BottomCenter,,0000,0000,0000,,Yeah, he just sprang back\Nto life, just like that.
+Dialogue: 0,0:01:05.30,0:01:08.98,BottomCenter,,0000,0000,0000,,The Mr. Tawarayama brought back\Nto life with the "life" he brought...
+Dialogue: 0,0:01:09.06,0:01:12.64,BottomCenter,,0000,0000,0000,,Can we really say he's the same\NMr. Tawarayama we knew before?
+Dialogue: 0,0:01:17.19,0:01:19.29,BottomCenter,,0000,0000,0000,,G-Good point...
+Dialogue: 0,0:01:19.37,0:01:20.88,BottomCenter,,0000,0000,0000,,I n-never thought of that...
+Dialogue: 0,0:01:20.96,0:01:25.40,BottomCenter,,0000,0000,0000,,What are you saying? Mr. Tawarayama\Nis Mr. Tawarayama!
+Dialogue: 0,0:01:25.48,0:01:26.90,BottomCenter,,0000,0000,0000,,Even if he's different on the inside.
+Dialogue: 0,0:01:26.98,0:01:27.96,BottomCenter,,0000,0000,0000,,You think he's different, though?!
+Dialogue: 0,0:01:28.04,0:01:29.82,BottomCenter,,0000,0000,0000,,Please, don't unnerve us like this.
+Dialogue: 0,0:01:29.90,0:01:33.74,BottomCenter,,0000,0000,0000,,Yeah! How are we supposed to\Ninteract with him from now on?
+Dialogue: 0,0:01:33.82,0:01:37.84,BottomCenter,,0000,0000,0000,,Well, we're graduating,\Nso {\i1}we{\i0} don't have to care...
+Dialogue: 0,0:03:49.19,0:03:51.42,BottomCenter,,0000,0000,0000,,Atsushi... You know...
+Dialogue: 0,0:03:51.50,0:03:54.28,BottomCenter,,0000,0000,0000,,There's something I've been\Nthinking about lately.
+Dialogue: 0,0:03:54.36,0:03:55.99,BottomCenter,,0000,0000,0000,,What is it, En-chan?
+Dialogue: 0,0:03:56.07,0:03:57.18,BottomCenter,,0000,0000,0000,,The Olympics?
+Dialogue: 0,0:03:57.26,0:03:58.14,BottomCenter,,0000,0000,0000,,Toyosu?
+Dialogue: 0,0:03:58.22,0:03:59.50,BottomCenter,,0000,0000,0000,,Trump?
+Dialogue: 0,0:03:59.58,0:04:01.34,BottomCenter,,0000,0000,0000,,No. Flower-viewing.
+Dialogue: 0,0:04:01.68,0:04:02.83,BottomCenter,,0000,0000,0000,,Flower-viewing?
+Dialogue: 0,0:04:03.54,0:04:05.58,BottomCenter,,0000,0000,0000,,The cherry blossoms are pretty and all,
+Dialogue: 0,0:04:05.66,0:04:07.92,BottomCenter,,0000,0000,0000,,but seasonally speaking,\Nit's still cold out there.
+Dialogue: 0,0:04:08.00,0:04:10.22,BottomCenter,,0000,0000,0000,,Yet people still go at night, and they sit\Non the ground outside and have picnics and
+Dialogue: 0,0:04:10.30,0:04:12.52,BottomCenter,,0000,0000,0000,,stuff.
+Dialogue: 0,0:04:12.60,0:04:14.21,BottomCenter,,0000,0000,0000,,Pretty rigorous stuff, don't you think?
+Dialogue: 0,0:04:14.29,0:04:15.93,BottomCenter,,0000,0000,0000,,That's true.
+Dialogue: 0,0:04:16.01,0:04:20.11,BottomCenter,,0000,0000,0000,,I bet the salarymen catch colds when they\Nget drunk and strip down and stuff...
+Dialogue: 0,0:04:20.76,0:04:24.07,BottomCenter,,0000,0000,0000,,Also, aren't cherry blossoms iconic\Nof the first day of school?
+Dialogue: 0,0:04:24.15,0:04:27.72,BottomCenter,,0000,0000,0000,,Yeah, makes you think of first graders\Nwith their big leather backpacks...
+Dialogue: 0,0:04:27.80,0:04:32.58,BottomCenter,,0000,0000,0000,,But lately, the cherry blossoms have been\Nblooming closer to late March, right?
+Dialogue: 0,0:04:32.66,0:04:34.40,BottomCenter,,0000,0000,0000,,Global warming, I guess...
+Dialogue: 0,0:04:34.48,0:04:37.86,BottomCenter,,0000,0000,0000,,By early April, all the trees\Nmight even be blossom-free.
+Dialogue: 0,0:04:37.94,0:04:40.01,BottomCenter,,0000,0000,0000,,They do fall awfully quickly.
+Dialogue: 0,0:04:40.09,0:04:43.31,BottomCenter,,0000,0000,0000,,You think cherry blossoms might stop\Nbeing a first-day-of-school icon
+Dialogue: 0,0:04:43.39,0:04:45.30,BottomCenter,,0000,0000,0000,,and become a graduation day icon instead?
+Dialogue: 0,0:04:45.70,0:04:46.90,BottomCenter,,0000,0000,0000,,That sounds pretty nice.
+Dialogue: 0,0:04:46.98,0:04:49.43,BottomCenter,,0000,0000,0000,,Graduating in a storm of\Ncherry blossoms...
+Dialogue: 0,0:04:49.69,0:04:53.64,BottomCenter,,0000,0000,0000,,You think? I find the idea\Na little lonely, myself.
+Dialogue: 0,0:04:55.19,0:04:58.27,BottomCenter,,0000,0000,0000,,I always love coming to the Kurotama Bath!
+Dialogue: 0,0:04:58.35,0:04:59.25,BottomCenter,,0000,0000,0000,,Hey!
+Dialogue: 0,0:05:00.14,0:05:02.06,BottomCenter,,0000,0000,0000,,Here's an unusual group.
+Dialogue: 0,0:05:02.14,0:05:05.87,BottomCenter,,0000,0000,0000,,I met them outside and invited them in!
+Dialogue: 0,0:05:06.44,0:05:09.25,BottomCenter,,0000,0000,0000,,That's right! "Come take a bath," he said.
+Dialogue: 0,0:05:12.42,0:05:14.07,BottomCenter,,0000,0000,0000,,What's wrong, Kin-chan?
+Dialogue: 0,0:05:14.15,0:05:16.65,BottomCenter,,0000,0000,0000,,He's worried about\Nthe graduation ceremony.
+Dialogue: 0,0:05:16.73,0:05:19.14,BottomCenter,,0000,0000,0000,,Wondering how long the cherry\Nblossoms will stay in bloom?
+Dialogue: 0,0:05:19.22,0:05:21.59,BottomCenter,,0000,0000,0000,,Cherry blossoms? No, the speech.
+Dialogue: 0,0:05:21.67,0:05:23.38,BottomCenter,,0000,0000,0000,,It's the student council\Npresident's final duty.
+Dialogue: 0,0:05:23.46,0:05:25.59,BottomCenter,,0000,0000,0000,,Oh, Kin-chan, you're giving the speech?
+Dialogue: 0,0:05:25.94,0:05:27.62,BottomCenter,,0000,0000,0000,,What's he worried about?
+Dialogue: 0,0:05:27.70,0:05:30.30,BottomCenter,,0000,0000,0000,,The text of it.\NHe can't figure out what to say.
+Dialogue: 0,0:05:30.38,0:05:33.10,BottomCenter,,0000,0000,0000,,Why not just string a bunch\Nof platitudes together?
+Dialogue: 0,0:05:33.48,0:05:37.35,BottomCenter,,0000,0000,0000,,When Kinshiro tries to think some up,\Nit ends after three lines.
+Dialogue: 0,0:05:37.74,0:05:39.61,BottomCenter,,0000,0000,0000,,I struggle with poetic turns of phrase.
+Dialogue: 0,0:05:39.69,0:05:41.68,BottomCenter,,0000,0000,0000,,You shouldn't pressure yourself so much.
+Dialogue: 0,0:05:41.76,0:05:44.72,BottomCenter,,0000,0000,0000,,Yeah. It's not like anyone\Nlistens to those things.
+Dialogue: 0,0:05:44.80,0:05:47.24,BottomCenter,,0000,0000,0000,,I dislike such lazy thinking.
+Dialogue: 0,0:05:47.32,0:05:49.37,BottomCenter,,0000,0000,0000,,Yeah, you always have been earnest.
+Dialogue: 0,0:05:49.45,0:05:52.68,BottomCenter,,0000,0000,0000,,When you have troubles,\Nthat's when you take a hot bath!
+Dialogue: 0,0:05:52.76,0:05:55.37,BottomCenter,,0000,0000,0000,,Such magnificent Earth culture!
+Dialogue: 0,0:05:55.45,0:05:56.56,BottomCenter,,0000,0000,0000,,Thinking about it,
+Dialogue: 0,0:05:56.64,0:06:00.67,BottomCenter,,0000,0000,0000,,I bet it's that earnestness that\Nmade Zundar seek you out.
+Dialogue: 0,0:06:00.75,0:06:01.84,BottomCenter,,0000,0000,0000,,Clarify.
+Dialogue: 0,0:06:02.78,0:06:06.10,BottomCenter,,0000,0000,0000,,Well, I could explain what I think\Nmight have started it all...
+Dialogue: 0,0:06:06.96,0:06:08.59,BottomCenter,,0000,0000,0000,,It concerns you, though. Do you mind?
+Dialogue: 0,0:06:08.67,0:06:09.18,BottomCenter,,0000,0000,0000,,Huh? Me?
+Dialogue: 0,0:06:09.26,0:06:11.21,BottomCenter,,0000,0000,0000,,Say it! Say it!
+Dialogue: 0,0:06:11.29,0:06:13.58,BottomCenter,,0000,0000,0000,,All things are permitted,
+Dialogue: 0,0:06:13.66,0:06:15.59,BottomCenter,,0000,0000,0000,,as long as they are said with love!
+Dialogue: 0,0:06:15.67,0:06:18.90,BottomCenter,,0000,0000,0000,,Actually, I've got the\Nmental fortitude of tofu.
+Dialogue: 0,0:06:18.98,0:06:21.61,BottomCenter,,0000,0000,0000,,In fact, it might be closer to soy milk.
+Dialogue: 0,0:06:21.69,0:06:25.32,BottomCenter,,0000,0000,0000,,See, Yufuin-san... you're smart,\Nbut you don't work hard,
+Dialogue: 0,0:06:25.40,0:06:28.16,BottomCenter,,0000,0000,0000,,and you tend to leave most\Nthings to luck. Right?
+Dialogue: 0,0:06:28.24,0:06:30.72,BottomCenter,,0000,0000,0000,,That's a hell of\Na question to ask a person...
+Dialogue: 0,0:06:30.80,0:06:32.57,BottomCenter,,0000,0000,0000,,I think he's right, though.
+Dialogue: 0,0:06:33.10,0:06:35.08,BottomCenter,,0000,0000,0000,,Sometimes that's a good thing...
+Dialogue: 0,0:06:35.16,0:06:37.08,BottomCenter,,0000,0000,0000,,...and sometimes, it's very bad.
+Dialogue: 0,0:06:45.66,0:06:48.76,BottomCenter,,0000,0000,0000,,Well, knowing our earnest,\Nhard-working president,
+Dialogue: 0,0:06:48.84,0:06:51.36,BottomCenter,,0000,0000,0000,,I'm sure that stoked his anxieties.
+Dialogue: 0,0:06:52.97,0:06:55.42,BottomCenter,,0000,0000,0000,,How can Zundar be so cute?!
+Dialogue: 0,0:06:55.50,0:06:57.35,BottomCenter,,0000,0000,0000,,So cute!
+Dialogue: 0,0:06:57.68,0:07:00.62,BottomCenter,,0000,0000,0000,,Wait, is that how you met Zundar?
+Dialogue: 0,0:07:00.70,0:07:01.85,BottomCenter,,0000,0000,0000,,Certainly not.
+Dialogue: 0,0:07:02.26,0:07:05.80,BottomCenter,,0000,0000,0000,,He fell from the sky.\NZundar commands you!
+Dialogue: 0,0:07:05.88,0:07:08.05,BottomCenter,,0000,0000,0000,,Convert the student council\Ninto the Earth Conquest Club,
+Dialogue: 0,0:07:08.13,0:07:11.86,BottomCenter,,0000,0000,0000,,and purge the world of\Nsloth and negligence.
+Dialogue: 0,0:07:12.12,0:07:14.39,BottomCenter,,0000,0000,0000,,Um... You're kidding.
+Dialogue: 0,0:07:15.70,0:07:18.31,BottomCenter,,0000,0000,0000,,Our president just can't refuse a hard\Nsell.
+Dialogue: 0,0:07:18.39,0:07:19.04,BottomCenter,,0000,0000,0000,,I know.
+Dialogue: 0,0:07:19.12,0:07:20.84,BottomCenter,,0000,0000,0000,,What is that supposed to mean, At-chan?!
+Dialogue: 0,0:07:20.92,0:07:24.03,BottomCenter,,0000,0000,0000,,That you can't say no when\Nsomeone asks you for a favor.
+Dialogue: 0,0:07:24.11,0:07:26.99,BottomCenter,,0000,0000,0000,,I can't, can I? Then what about\Nyou guys in the Defense Club?
+Dialogue: 0,0:07:27.07,0:07:29.46,BottomCenter,,0000,0000,0000,,How we started, you mean?\NHow'd that go, again?
+Dialogue: 0,0:07:29.54,0:07:30.80,BottomCenter,,0000,0000,0000,,I don't actually remember.
+Dialogue: 0,0:07:30.88,0:07:34.89,BottomCenter,,0000,0000,0000,,This is pathetic!\NWe met here, just like this!
+Dialogue: 0,0:07:42.25,0:07:44.23,BottomCenter,,0000,0000,0000,,Where might this be?
+Dialogue: 0,0:07:46.03,0:07:47.73,BottomCenter,,0000,0000,0000,,A public bath... Why do you ask?
+Dialogue: 0,0:07:48.14,0:07:49.65,BottomCenter,,0000,0000,0000,,What is a pub-lic-bath?
+Dialogue: 0,0:07:49.99,0:07:53.98,BottomCenter,,0000,0000,0000,,It's a place where you pay money\Nto sit in heated water,
+Dialogue: 0,0:07:54.06,0:07:56.12,BottomCenter,,0000,0000,0000,,to maintain bodily hygiene and\Nrelax the mind.
+Dialogue: 0,0:07:57.13,0:07:58.69,BottomCenter,,0000,0000,0000,,Relax the mind!
+Dialogue: 0,0:07:58.77,0:08:03.58,BottomCenter,,0000,0000,0000,,The people of this planet have an even\Nmore refined civilization than I thought!
+Dialogue: 0,0:08:05.69,0:08:08.50,BottomCenter,,0000,0000,0000,,How I should like to protect this planet.
+Dialogue: 0,0:08:08.85,0:08:10.06,BottomCenter,,0000,0000,0000,,R-Right...
+Dialogue: 0,0:08:10.14,0:08:13.10,BottomCenter,,0000,0000,0000,,Would you mind helping me?
+Dialogue: 0,0:08:14.18,0:08:15.93,BottomCenter,,0000,0000,0000,,Please!
+Dialogue: 0,0:08:17.04,0:08:18.93,BottomCenter,,0000,0000,0000,,Um... I'd just like...
+Dialogue: 0,0:08:19.66,0:08:20.56,BottomCenter,,0000,0000,0000,,to talk...
+Dialogue: 0,0:08:22.94,0:08:25.56,BottomCenter,,0000,0000,0000,,H-Hey! It stinks! It hurts!\NThe fur's pricking me!
+Dialogue: 0,0:08:25.91,0:08:27.98,BottomCenter,,0000,0000,0000,,What is this thing? A bear? A dog? A pig?
+Dialogue: 0,0:08:28.34,0:08:31.64,BottomCenter,,0000,0000,0000,,Sirs! Please, no wrestling in the bath!
+Dialogue: 0,0:08:32.64,0:08:33.95,BottomCenter,,0000,0000,0000,,A wombat!
+Dialogue: 0,0:08:37.88,0:08:39.49,BottomCenter,,0000,0000,0000,,Diprotodontia Macropodidae!
+Dialogue: 0,0:08:39.57,0:08:41.10,BottomCenter,,0000,0000,0000,,Cousin to the koala!
+Dialogue: 0,0:08:41.18,0:08:43.98,BottomCenter,,0000,0000,0000,,They get sick if they get lonely\Nand have flat noses!
+Dialogue: 0,0:08:44.06,0:08:46.60,BottomCenter,,0000,0000,0000,,There, there! Don't struggle!
+Dialogue: 0,0:08:46.68,0:08:48.42,BottomCenter,,0000,0000,0000,,Help me!
+Dialogue: 0,0:08:52.64,0:08:53.92,BottomCenter,,0000,0000,0000,,He came back to life?!
+Dialogue: 0,0:08:54.49,0:08:57.54,BottomCenter,,0000,0000,0000,,After all this, I won't\Nask any more of you boys!
+Dialogue: 0,0:08:57.62,0:09:00.31,BottomCenter,,0000,0000,0000,,On the contrary, I'm going to\Nmake you take responsibility!
+Dialogue: 0,0:09:01.37,0:09:02.19,BottomCenter,,0000,0000,0000,,Responsibility?
+Dialogue: 0,0:09:02.27,0:09:03.08,BottomCenter,,0000,0000,0000,,For what?
+Dialogue: 0,0:09:03.16,0:09:05.68,BottomCenter,,0000,0000,0000,,He's saying we can cuddle\Nfor the rest of our lives!
+Dialogue: 0,0:09:05.76,0:09:08.82,BottomCenter,,0000,0000,0000,,It'll take too long to explain,\Nso I'll make it quick!
+Dialogue: 0,0:09:08.90,0:09:10.48,BottomCenter,,0000,0000,0000,,Lovracelet!
+Dialogue: 0,0:09:14.72,0:09:16.12,BottomCenter,,0000,0000,0000,,What's this?
+Dialogue: 0,0:09:16.20,0:09:18.41,BottomCenter,,0000,0000,0000,,You're giving them to us?\N"The Wombat Returns"?
+Dialogue: 0,0:09:18.49,0:09:22.20,BottomCenter,,0000,0000,0000,,The Lovracelets are your love, given form!
+Dialogue: 0,0:09:22.46,0:09:24.60,BottomCenter,,0000,0000,0000,,Wombat's love given form?
+Dialogue: 0,0:09:24.68,0:09:26.42,BottomCenter,,0000,0000,0000,,Wait, what the hell is "love given form"?
+Dialogue: 0,0:09:27.87,0:09:29.32,BottomCenter,,0000,0000,0000,,It buzzed!
+Dialogue: 0,0:09:29.40,0:09:30.92,BottomCenter,,0000,0000,0000,,Are these defective?
+Dialogue: 0,0:09:31.00,0:09:34.38,BottomCenter,,0000,0000,0000,,That's a problem. Should I contact the\Nmanufacturer and earn us a quick buck?
+Dialogue: 0,0:09:34.46,0:09:36.54,BottomCenter,,0000,0000,0000,,You're surprisingly unscrupulous.
+Dialogue: 0,0:09:36.62,0:09:38.87,BottomCenter,,0000,0000,0000,,They are not defective!
+Dialogue: 0,0:09:39.55,0:09:42.18,BottomCenter,,0000,0000,0000,,That's the Lovracelet's Love Alert!
+Dialogue: 0,0:09:42.47,0:09:43.84,BottomCenter,,0000,0000,0000,,Let's go!
+Dialogue: 0,0:09:44.85,0:09:48.15,BottomCenter,,0000,0000,0000,,Now, you must "Love Making"\Ninto the Battle Lovers!
+Dialogue: 0,0:09:48.50,0:09:50.06,BottomCenter,,0000,0000,0000,,Huh? Love Ma—
+Dialogue: 0,0:09:50.68,0:09:53.03,BottomCenter,,0000,0000,0000,,You, who befoul our beloved Earth!
+Dialogue: 0,0:09:53.60,0:09:55.95,BottomCenter,,0000,0000,0000,,What are you saying, Yufuin-senpai?
+Dialogue: 0,0:09:56.51,0:09:57.99,BottomCenter,,0000,0000,0000,,"Beloved Earth"?
+Dialogue: 0,0:09:58.77,0:10:01.11,BottomCenter,,0000,0000,0000,,No justice can come from loveless power!
+Dialogue: 0,0:10:01.19,0:10:02.37,BottomCenter,,0000,0000,0000,,You, too?
+Dialogue: 0,0:10:03.74,0:10:05.37,BottomCenter,,0000,0000,0000,,Love is all!
+Dialogue: 0,0:10:05.92,0:10:07.83,BottomCenter,,0000,0000,0000,,Are you... being forced to say this?
+Dialogue: 0,0:10:08.13,0:10:09.79,BottomCenter,,0000,0000,0000,,Live for love! Die for love!
+Dialogue: 0,0:10:10.09,0:10:11.35,BottomCenter,,0000,0000,0000,,I get it!
+Dialogue: 0,0:10:11.43,0:10:15.43,BottomCenter,,0000,0000,0000,,Making us pose and say embarrassing lines\Nis part of your mysterious power, right?
+Dialogue: 0,0:10:15.51,0:10:17.97,BottomCenter,,0000,0000,0000,,No, it is the power of love!
+Dialogue: 0,0:10:18.46,0:10:20.96,BottomCenter,,0000,0000,0000,,We are the heirs to the throne of love!
+Dialogue: 0,0:10:21.04,0:10:22.79,BottomCenter,,0000,0000,0000,,Battle Lovers!
+Dialogue: 0,0:10:25.20,0:10:26.84,BottomCenter,,0000,0000,0000,,Love Making!
+Dialogue: 0,0:10:52.45,0:10:53.73,BottomCenter,,0000,0000,0000,,The Sparkling Prince!
+Dialogue: 0,0:10:53.81,0:10:55.73,BottomCenter,,0000,0000,0000,,Battle Lover Scarlet!
+Dialogue: 0,0:10:56.78,0:10:58.23,BottomCenter,,0000,0000,0000,,Love Making.
+Dialogue: 0,0:11:06.92,0:11:08.43,BottomCenter,,0000,0000,0000,,The Flashing Prince!
+Dialogue: 0,0:11:08.51,0:11:10.25,BottomCenter,,0000,0000,0000,,Battle Lover Cerulean!
+Dialogue: 0,0:11:11.47,0:11:12.89,BottomCenter,,0000,0000,0000,,Love Making!
+Dialogue: 0,0:11:21.56,0:11:22.63,BottomCenter,,0000,0000,0000,,The Piercing Prince!
+Dialogue: 0,0:11:22.71,0:11:24.77,BottomCenter,,0000,0000,0000,,Battle Lover Epinard!
+Dialogue: 0,0:11:25.86,0:11:27.54,BottomCenter,,0000,0000,0000,,Love Making.
+Dialogue: 0,0:11:35.98,0:11:36.88,BottomCenter,,0000,0000,0000,,The Roaring Prince!
+Dialogue: 0,0:11:37.39,0:11:38.71,BottomCenter,,0000,0000,0000,,Battle Lover Sulfur!
+Dialogue: 0,0:11:40.29,0:11:42.04,BottomCenter,,0000,0000,0000,,Love Making!
+Dialogue: 0,0:11:50.31,0:11:51.35,BottomCenter,,0000,0000,0000,,The Thrilling Prince!
+Dialogue: 0,0:11:51.74,0:11:53.86,BottomCenter,,0000,0000,0000,,Battle Lover Vesta!
+Dialogue: 0,0:11:54.68,0:11:56.23,BottomCenter,,0000,0000,0000,,Feel the power...
+Dialogue: 0,0:11:56.93,0:11:58.51,BottomCenter,,0000,0000,0000,,Of love!
+Dialogue: 0,0:12:00.76,0:12:03.99,BottomCenter,,0000,0000,0000,,Our powers unite to...
+Dialogue: 0,0:12:15.13,0:12:18.83,BottomCenter,,0000,0000,0000,,Love Attack!
+Dialogue: 0,0:12:31.70,0:12:34.33,BottomCenter,,0000,0000,0000,,That took forever! It was lazy, too!
+Dialogue: 0,0:12:34.41,0:12:37.84,BottomCenter,,0000,0000,0000,,Not like you can cure the Defense\NClub's laziness at this point.
+Dialogue: 0,0:12:37.92,0:12:39.77,BottomCenter,,0000,0000,0000,,Whose side are you on, Arima?
+Dialogue: 0,0:12:39.85,0:12:42.09,BottomCenter,,0000,0000,0000,,Yours, of course, Kinshiro!
+Dialogue: 0,0:12:42.46,0:12:43.76,BottomCenter,,0000,0000,0000,,You fools!
+Dialogue: 0,0:12:44.74,0:12:48.02,BottomCenter,,0000,0000,0000,,It's just this behavior that lets\Nothers take advantage of you!
+Dialogue: 0,0:12:48.10,0:12:49.67,BottomCenter,,0000,0000,0000,,I agree with Haru completely.
+Dialogue: 0,0:12:49.75,0:12:52.79,BottomCenter,,0000,0000,0000,,Goodness. This whole business\Nhas made you both so touchy.
+Dialogue: 0,0:12:52.87,0:12:55.16,BottomCenter,,0000,0000,0000,,You're the one who's touchy.
+Dialogue: 0,0:12:55.94,0:12:58.100,BottomCenter,,0000,0000,0000,,I told you from the start,\NI don't care either way.
+Dialogue: 0,0:12:59.08,0:13:02.59,BottomCenter,,0000,0000,0000,,Wait. The most unforgivable ones here are\N...
+Dialogue: 0,0:13:03.50,0:13:04.93,BottomCenter,,0000,0000,0000,,Those two in the Defense Club!
+Dialogue: 0,0:13:06.56,0:13:09.16,BottomCenter,,0000,0000,0000,,For once, I actually agree\Nwith you, Beppu Brothers.
+Dialogue: 0,0:13:09.24,0:13:10.43,BottomCenter,,0000,0000,0000,,What the heck?\NWhat on earth?
+Dialogue: 0,0:13:10.83,0:13:11.69,BottomCenter,,0000,0000,0000,,What's going on?
+Dialogue: 0,0:13:11.77,0:13:13.05,BottomCenter,,0000,0000,0000,,Some sort of trouble?
+Dialogue: 0,0:13:13.13,0:13:16.08,BottomCenter,,0000,0000,0000,,No, I wouldn't say trouble, exactly...
+Dialogue: 0,0:13:16.16,0:13:17.10,BottomCenter,,0000,0000,0000,,They dragged us into it.
+Dialogue: 0,0:13:17.18,0:13:18.77,BottomCenter,,0000,0000,0000,,What do you mean, dragged you into it?!
+Dialogue: 0,0:13:19.03,0:13:22.43,BottomCenter,,0000,0000,0000,,H-Have our second-years\Ncaused you some trouble?
+Dialogue: 0,0:13:22.51,0:13:24.68,BottomCenter,,0000,0000,0000,,Wom-san's become a fussy old lady.
+Dialogue: 0,0:13:24.76,0:13:28.51,BottomCenter,,0000,0000,0000,,We can't make a decision because\Nthey won't take it seriously.
+Dialogue: 0,0:13:28.59,0:13:30.70,BottomCenter,,0000,0000,0000,,It would be nice to have\Nthings cleared up soon.
+Dialogue: 0,0:13:30.78,0:13:33.29,BottomCenter,,0000,0000,0000,,Not that\NI'm personally invested in the result...
+Dialogue: 0,0:13:33.64,0:13:37.16,BottomCenter,,0000,0000,0000,,I told you, whoever wants\Nto do it should do it!
+Dialogue: 0,0:13:37.24,0:13:40.04,BottomCenter,,0000,0000,0000,,It doesn't even matter who reads the\Naddress.
+Dialogue: 0,0:13:40.37,0:13:41.26,BottomCenter,,0000,0000,0000,,Address?
+Dialogue: 0,0:13:41.34,0:13:44.72,BottomCenter,,0000,0000,0000,,The speech by an underclassman\Nrepresentative to the graduating students.
+Dialogue: 0,0:13:44.80,0:13:46.80,BottomCenter,,0000,0000,0000,,Oh, {\i1}that{\i0} kind of address.
+Dialogue: 0,0:13:47.20,0:13:48.76,BottomCenter,,0000,0000,0000,,You hear that, guys?
+Dialogue: 0,0:13:48.84,0:13:51.43,BottomCenter,,0000,0000,0000,,It matters so little, he doesn't even\Nknow what you're talking about.
+Dialogue: 0,0:13:51.71,0:13:54.43,BottomCenter,,0000,0000,0000,,Of course, I personally don't\Ncare one way or the other.
+Dialogue: 0,0:13:54.70,0:13:59.92,BottomCenter,,0000,0000,0000,,But for public events like this,\Nrules and conventions should be respected.
+Dialogue: 0,0:14:00.00,0:14:01.12,BottomCenter,,0000,0000,0000,,Of course.
+Dialogue: 0,0:14:01.20,0:14:02.97,BottomCenter,,0000,0000,0000,,But isn't that all the more reason it\Nshouldn't be another student council
+Dialogue: 0,0:14:03.05,0:14:04.82,BottomCenter,,0000,0000,0000,,member who reads it,
+Dialogue: 0,0:14:04.90,0:14:08.13,BottomCenter,,0000,0000,0000,,but the best representative\Nof the school as a whole?
+Dialogue: 0,0:14:08.21,0:14:11.66,BottomCenter,,0000,0000,0000,,Although, if you really {\i1}want{\i0} to read it,\Nthat's another matter entirely...
+Dialogue: 0,0:14:12.06,0:14:14.73,BottomCenter,,0000,0000,0000,,If I was asked to, I'd be willing.
+Dialogue: 0,0:14:14.81,0:14:18.13,BottomCenter,,0000,0000,0000,,I {\i1}do{\i0} feel I'd be more appropriate than
+Dialogue: 0,0:14:18.21,0:14:20.17,BottomCenter,,0000,0000,0000,,some students who only just transferred\Nhere.
+Dialogue: 0,0:14:20.47,0:14:21.93,BottomCenter,,0000,0000,0000,,This is getting on my nerves!
+Dialogue: 0,0:14:22.01,0:14:25.30,BottomCenter,,0000,0000,0000,,Do you want to do it or not?!\NMake up your mind!
+Dialogue: 0,0:14:25.38,0:14:27.59,BottomCenter,,0000,0000,0000,,Why don't you say that to these two?
+Dialogue: 0,0:14:27.67,0:14:29.64,BottomCenter,,0000,0000,0000,,If you want to do it, just say so.
+Dialogue: 0,0:14:29.72,0:14:31.83,BottomCenter,,0000,0000,0000,,I'm fully prepared to step down.
+Dialogue: 0,0:14:32.40,0:14:34.26,BottomCenter,,0000,0000,0000,,It's clear to me that {\i1}you're {\i0}\Nthe one who wants to do it.
+Dialogue: 0,0:14:34.34,0:14:36.68,BottomCenter,,0000,0000,0000,,Self-conscious, are you? How sad.
+Dialogue: 0,0:14:37.15,0:14:40.72,BottomCenter,,0000,0000,0000,,If you ask me, it's all\Npots calling kettles black.
+Dialogue: 0,0:14:40.80,0:14:41.69,BottomCenter,,0000,0000,0000,,What did you say?!
+Dialogue: 0,0:14:42.55,0:14:43.52,BottomCenter,,0000,0000,0000,,I can't let that one slide.
+Dialogue: 0,0:14:43.60,0:14:44.69,BottomCenter,,0000,0000,0000,,Neither can I!
+Dialogue: 0,0:14:45.04,0:14:47.15,BottomCenter,,0000,0000,0000,,Setting the address aside for a moment,
+Dialogue: 0,0:14:47.23,0:14:51.70,BottomCenter,,0000,0000,0000,,is there another person in the world so\Ndedicated to their personal beauty as I?
+Dialogue: 0,0:14:53.60,0:14:55.50,BottomCenter,,0000,0000,0000,,Even just drinking tea,
+Dialogue: 0,0:14:55.58,0:14:57.92,BottomCenter,,0000,0000,0000,,or even when I sigh, I'm beautiful.
+Dialogue: 0,0:14:58.00,0:14:59.69,BottomCenter,,0000,0000,0000,,See? Like this.
+Dialogue: 0,0:15:15.56,0:15:22.19,TopCenter,,0000,0000,0000,,The common people's faces,\Nso ugly in their laughter
+Dialogue: 0,0:15:22.62,0:15:29.24,TopCenter,,0000,0000,0000,,The crowds comport themselves\Nexactly like pigs
+Dialogue: 0,0:15:29.56,0:15:36.16,TopCenter,,0000,0000,0000,,Let common sense and\Nwise sayings be damned
+Dialogue: 0,0:15:36.24,0:15:43.24,TopCenter,,0000,0000,0000,,If they do not agree with my aesthetics
+Dialogue: 0,0:15:43.70,0:15:47.79,TopCenter,,0000,0000,0000,,I am true beauty!
+Dialogue: 0,0:15:49.12,0:15:56.10,TopCenter,,0000,0000,0000,,No one can hope to match my\Nface, my hair, my body...
+Dialogue: 0,0:15:56.18,0:15:59.40,TopCenter,,0000,0000,0000,,More beautiful than flowers,\Nmore enchanting than the moon
+Dialogue: 0,0:15:59.48,0:16:02.85,TopCenter,,0000,0000,0000,,Yes, I'm so much more!
+Dialogue: 0,0:16:03.32,0:16:10.28,TopCenter,,0000,0000,0000,,The true evil in the world is disorder
+Dialogue: 0,0:16:10.36,0:16:17.36,TopCenter,,0000,0000,0000,,I'll purge it all in the name of beauty!
+Dialogue: 0,0:16:29.98,0:16:32.73,BottomCenter,,0000,0000,0000,,You see now? I'm the true "good-\Nlooking boy."
+Dialogue: 0,0:16:32.81,0:16:34.90,BottomCenter,,0000,0000,0000,,Rather, the "precious human being."
+Dialogue: 0,0:16:34.98,0:16:36.30,BottomCenter,,0000,0000,0000,,Wow. Amazing.
+Dialogue: 0,0:16:36.38,0:16:38.10,BottomCenter,,0000,0000,0000,,Spare me your insincere praise.
+Dialogue: 0,0:16:38.18,0:16:40.26,BottomCenter,,0000,0000,0000,,You really are insensitive, aren't you?
+Dialogue: 0,0:16:40.34,0:16:43.42,BottomCenter,,0000,0000,0000,,No, I {\i1}genuinely{\i0} find this incredible.
+Dialogue: 0,0:16:43.50,0:16:44.98,BottomCenter,,0000,0000,0000,,Same, same.
+Dialogue: 0,0:16:45.24,0:16:50.08,BottomCenter,,0000,0000,0000,,I'm sure I don't need to say it, but we\Ncarry the title of eternal pretty boys,
+Dialogue: 0,0:16:50.16,0:16:53.89,BottomCenter,,0000,0000,0000,,and our Beppu Apes comprise\N98% of the whole school.
+Dialogue: 0,0:16:53.97,0:16:56.38,BottomCenter,,0000,0000,0000,,And we're close to the\Ngraduation ceremony guest,
+Dialogue: 0,0:16:56.46,0:17:00.52,BottomCenter,,0000,0000,0000,,representative of the Binan Ginza\NYoung Men's Association, Hakone Gora!
+Dialogue: 0,0:17:00.60,0:17:02.33,BottomCenter,,0000,0000,0000,,It's obvious that either of us would make
+Dialogue: 0,0:17:02.41,0:17:04.50,BottomCenter,,0000,0000,0000,,appropriate representatives\Nof the underclassmen!
+Dialogue: 0,0:17:06.79,0:17:13.28,TopCenter,,0000,0000,0000,,VEPPer, the twin stars\Nracing through the galaxy!
+Dialogue: 0,0:17:13.36,0:17:16.58,TopCenter,,0000,0000,0000,,Let's illuminate the mysteries\Nof the universe...
+Dialogue: 0,0:17:16.66,0:17:20.10,TopCenter,,0000,0000,0000,,On the name of the stars!
+Dialogue: 0,0:17:33.19,0:17:39.62,TopCenter,,0000,0000,0000,,We were born in the Milky Way
+Dialogue: 0,0:17:39.70,0:17:46.37,TopCenter,,0000,0000,0000,,You see the supernova in our eyes?
+Dialogue: 0,0:17:46.45,0:17:52.93,TopCenter,,0000,0000,0000,,The reason you can read\Nyour fortune in the stars
+Dialogue: 0,0:17:53.01,0:17:59.60,TopCenter,,0000,0000,0000,,Is because we've written the\Nscript of your dreams there
+Dialogue: 0,0:17:59.68,0:18:02.52,TopCenter,,0000,0000,0000,,Lucky you! Open your eyes!
+Dialogue: 0,0:18:02.60,0:18:05.90,TopCenter,,0000,0000,0000,,Happy you! Open them wide!
+Dialogue: 0,0:18:05.98,0:18:08.90,TopCenter,,0000,0000,0000,,Don't be too dazzled by this radiance...
+Dialogue: 0,0:18:08.98,0:18:13.44,TopCenter,,0000,0000,0000,,This is how we're kissing you!
+Dialogue: 0,0:18:14.56,0:18:21.06,TopCenter,,0000,0000,0000,,VEPPer, the twin stars\Nblooming in the galaxy!
+Dialogue: 0,0:18:21.14,0:18:24.43,TopCenter,,0000,0000,0000,,Moon and sun, miracles and secrets
+Dialogue: 0,0:18:24.51,0:18:27.79,TopCenter,,0000,0000,0000,,We're the stars making wishes come true!
+Dialogue: 0,0:18:27.87,0:18:34.30,TopCenter,,0000,0000,0000,,VEPPer, the twin stars\Nracing through the galaxy!
+Dialogue: 0,0:18:34.38,0:18:37.72,TopCenter,,0000,0000,0000,,Let's illuminate the mysteries\Nof the universe...
+Dialogue: 0,0:18:37.80,0:18:40.33,TopCenter,,0000,0000,0000,,On the name of the stars!
+Dialogue: 0,0:18:40.41,0:18:44.82,TopCenter,,0000,0000,0000,,Come with us, and\Nwe'll be eternal legends!
+Dialogue: 0,0:18:49.65,0:18:51.40,BottomCenter,,0000,0000,0000,,Wow. Amazing.
+Dialogue: 0,0:18:51.48,0:18:54.29,BottomCenter,,0000,0000,0000,,Our school's second-years\Ncertainly are aggressive.
+Dialogue: 0,0:18:54.37,0:18:55.48,BottomCenter,,0000,0000,0000,,You said it!
+Dialogue: 0,0:18:55.56,0:18:56.93,BottomCenter,,0000,0000,0000,,We're practically invisible
+Dialogue: 0,0:18:57.01,0:19:00.86,BottomCenter,,0000,0000,0000,,next to gimmick characters like them.
+Dialogue: 0,0:19:15.25,0:19:18.34,TopCenter,,0000,0000,0000,,Let's start from today
+Dialogue: 0,0:19:18.42,0:19:21.26,TopCenter,,0000,0000,0000,,From savings to investment...
+Dialogue: 0,0:19:21.64,0:19:23.99,TopCenter,,0000,0000,0000,,The bank's interest is mere pocket change
+Dialogue: 0,0:19:24.07,0:19:27.94,TopCenter,,0000,0000,0000,,I'm playing the stock market, baby
+Dialogue: 0,0:19:28.02,0:19:30.82,TopCenter,,0000,0000,0000,,I research information on my tablet
+Dialogue: 0,0:19:31.24,0:19:33.98,TopCenter,,0000,0000,0000,,Looking for the brands\Nthat seem ready to explode
+Dialogue: 0,0:19:34.35,0:19:36.64,TopCenter,,0000,0000,0000,,And once I've found enough good data
+Dialogue: 0,0:19:36.72,0:19:40.28,TopCenter,,0000,0000,0000,,I buy them all up\Nat near rock-bottom prices
+Dialogue: 0,0:19:40.74,0:19:46.70,TopCenter,,0000,0000,0000,,But I don't wait for them\Nto hit their ceiling
+Dialogue: 0,0:19:47.04,0:19:54.04,TopCenter,,0000,0000,0000,,I choose a price in advance,\Nand once it hits my goal,
+Dialogue: 0,0:19:55.78,0:19:58.97,TopCenter,,0000,0000,0000,,I sell without a moment's hesitation!
+Dialogue: 0,0:19:59.05,0:20:05.33,TopCenter,,0000,0000,0000,,Ah, money is the only true\Njustice in this world
+Dialogue: 0,0:20:05.41,0:20:11.59,TopCenter,,0000,0000,0000,,As long as I have money,\NI can beat any enemy with ease!
+Dialogue: 0,0:20:11.67,0:20:17.100,TopCenter,,0000,0000,0000,,Let me teach you a few\Nof my earning techniques
+Dialogue: 0,0:20:18.08,0:20:25.08,TopCenter,,0000,0000,0000,,World peace, you say?\NI'll even find a way to buy that!
+Dialogue: 0,0:20:26.83,0:20:28.99,TopCenter,,0000,0000,0000,,Money is all!
+Dialogue: 0,0:20:37.95,0:20:41.27,TopCenter,,0000,0000,0000,,Baby baby, sweet baby
+Dialogue: 0,0:20:41.35,0:20:45.75,TopCenter,,0000,0000,0000,,Don't be so selfish
+Dialogue: 0,0:20:45.83,0:20:52.83,TopCenter,,0000,0000,0000,,You won't turn me on that way, you know
+Dialogue: 0,0:20:59.14,0:21:02.24,TopCenter,,0000,0000,0000,,I'm the hottest guy around
+Dialogue: 0,0:21:02.74,0:21:05.68,TopCenter,,0000,0000,0000,,My hair style's always on point
+Dialogue: 0,0:21:06.24,0:21:09.21,TopCenter,,0000,0000,0000,,Just one look and you're through
+Dialogue: 0,0:21:09.73,0:21:12.86,TopCenter,,0000,0000,0000,,You're mine forever
+Dialogue: 0,0:21:12.94,0:21:14.68,TopCenter,,0000,0000,0000,,Are you ready?
+Dialogue: 0,0:21:14.76,0:21:19.88,TopCenter,,0000,0000,0000,,You want to fall head over\Nheels, don't you?
+Dialogue: 0,0:21:19.96,0:21:23.30,TopCenter,,0000,0000,0000,,It's a game of teasing, ups and downs
+Dialogue: 0,0:21:23.38,0:21:26.76,TopCenter,,0000,0000,0000,,And in that game, it's always my turn
+Dialogue: 0,0:21:26.84,0:21:32.93,TopCenter,,0000,0000,0000,,I have as many girls in my service
+Dialogue: 0,0:21:33.01,0:21:36.55,TopCenter,,0000,0000,0000,,as there are stars in the sky
+Dialogue: 0,0:21:36.63,0:21:39.76,TopCenter,,0000,0000,0000,,I'm the prince of the stars!
+Dialogue: 0,0:21:41.03,0:21:44.45,TopCenter,,0000,0000,0000,,Baby baby, sweet baby
+Dialogue: 0,0:21:44.53,0:21:47.58,TopCenter,,0000,0000,0000,,If you want my love
+Dialogue: 0,0:21:47.66,0:21:53.53,TopCenter,,0000,0000,0000,,Better watch out for burns on your heart!
+Dialogue: 0,0:21:55.04,0:21:58.42,TopCenter,,0000,0000,0000,,Call me, call me, call me more
+Dialogue: 0,0:21:58.50,0:22:02.85,TopCenter,,0000,0000,0000,,Don't be so selfish
+Dialogue: 0,0:22:02.93,0:22:09.90,TopCenter,,0000,0000,0000,,You won't turn me on that way, you know
+Dialogue: 0,0:22:17.68,0:22:20.22,BottomCenter,,0000,0000,0000,,Oh? Is it that kind of episode?
+Dialogue: 0,0:22:20.30,0:22:21.81,BottomCenter,,0000,0000,0000,,I guess I'll have a go at it, too.
+Dialogue: 0,0:22:32.72,0:22:39.72,TopCenter,,0000,0000,0000,,If you wish it,\NI shall bend my knee to you
+Dialogue: 0,0:22:42.84,0:22:49.84,TopCenter,,0000,0000,0000,,I do not feel disgraced, but honored
+Dialogue: 0,0:22:52.64,0:22:57.97,TopCenter,,0000,0000,0000,,The first day I met you
+Dialogue: 0,0:22:58.05,0:23:03.02,TopCenter,,0000,0000,0000,,It was as if I received a divine mission
+Dialogue: 0,0:23:03.10,0:23:10.10,TopCenter,,0000,0000,0000,,For devoting myself to\Nyou fills me with joy
+Dialogue: 0,0:23:14.37,0:23:19.14,TopCenter,,0000,0000,0000,,Let's keep this up forever,\Nuntil my life ends
+Dialogue: 0,0:23:19.22,0:23:24.76,TopCenter,,0000,0000,0000,,I will travel with you\Nto the end of the world
+Dialogue: 0,0:23:24.84,0:23:29.53,TopCenter,,0000,0000,0000,,This is just as a butler should be
+Dialogue: 0,0:23:29.61,0:23:32.04,TopCenter,,0000,0000,0000,,Loyal servitude...
+Dialogue: 0,0:23:32.12,0:23:39.12,TopCenter,,0000,0000,0000,,This is my one and only philosophy!
+Dialogue: 0,0:23:51.45,0:23:54.78,BottomCenter,,0000,0000,0000,,Sheesh, what a pain in the ass...
+Dialogue: 0,0:23:55.37,0:23:58.13,TopCenter,,0000,0000,0000,,Shall I teach you the secret to\Nworld peace?
+Dialogue: 0,0:23:58.21,0:24:01.35,TopCenter,,0000,0000,0000,,Everyone just has to do nothing!
+Dialogue: 0,0:24:01.43,0:24:04.54,TopCenter,,0000,0000,0000,,Everything in this world\Ntakes too much effort to do
+Dialogue: 0,0:24:04.62,0:24:07.74,TopCenter,,0000,0000,0000,,And I really, really\Ndon't want to do anything
+Dialogue: 0,0:24:07.82,0:24:10.84,TopCenter,,0000,0000,0000,,Actually, I want to know where\Nyou guys get all this energy
+Dialogue: 0,0:24:10.92,0:24:14.30,TopCenter,,0000,0000,0000,,Just beat the enemy so that I can go home!
+Dialogue: 0,0:24:20.48,0:24:23.37,TopCenter,,0000,0000,0000,,I don't want to do anything
+Dialogue: 0,0:24:23.45,0:24:26.54,TopCenter,,0000,0000,0000,,I have absolutely zero enthusiasm
+Dialogue: 0,0:24:26.62,0:24:32.95,TopCenter,,0000,0000,0000,,Why, then, do I have to fight?
+Dialogue: 0,0:24:33.03,0:24:39.04,TopCenter,,0000,0000,0000,,The class representative,\Nthe most popular guy in school...
+Dialogue: 0,0:24:39.12,0:24:42.20,TopCenter,,0000,0000,0000,,Those guys are cut out to heroes!
+Dialogue: 0,0:24:42.28,0:24:45.33,TopCenter,,0000,0000,0000,,So why was I chosen?!
+Dialogue: 0,0:24:45.41,0:24:48.50,TopCenter,,0000,0000,0000,,Everything in this world\Ntakes too much effort to do
+Dialogue: 0,0:24:48.58,0:24:51.64,TopCenter,,0000,0000,0000,,And I really, really\Ndon't want to do anything
+Dialogue: 0,0:24:51.72,0:24:54.78,TopCenter,,0000,0000,0000,,Actually, I want to know where\Nyou guys get all this energy
+Dialogue: 0,0:24:54.86,0:24:57.68,TopCenter,,0000,0000,0000,,Just beat the enemy so that I can go home!
+Dialogue: 0,0:24:57.98,0:25:01.07,TopCenter,,0000,0000,0000,,I want to waste my life\Nlying around, doing nothing
+Dialogue: 0,0:25:01.15,0:25:03.94,TopCenter,,0000,0000,0000,,I want to sleep, wake up,\Nand go back to sleep!
+Dialogue: 0,0:25:04.30,0:25:07.26,TopCenter,,0000,0000,0000,,Eating a hot spring manju once in\Na while...
+Dialogue: 0,0:25:07.34,0:25:10.74,TopCenter,,0000,0000,0000,,To sum up, everything takes\Ntoo much effort to do!
+Dialogue: 0,0:25:24.60,0:25:26.04,BottomCenter,,0000,0000,0000,,Oh, En-chan.
+Dialogue: 0,0:25:26.12,0:25:27.92,BottomCenter,,0000,0000,0000,,You say it's too much effort,\Nbut you do it anyway.
+Dialogue: 0,0:25:28.00,0:25:29.25,BottomCenter,,0000,0000,0000,,Guess I'll try it, too!
+Dialogue: 0,0:25:44.31,0:25:46.82,TopCenter,,0000,0000,0000,,What am I afraid of?
+Dialogue: 0,0:25:46.90,0:25:50.98,TopCenter,,0000,0000,0000,,Having an invisible wall in front of me
+Dialogue: 0,0:25:51.68,0:25:54.44,TopCenter,,0000,0000,0000,,Makes me realize my own cowardice
+Dialogue: 0,0:25:54.52,0:26:01.07,TopCenter,,0000,0000,0000,,Sacrificing passion for clear-headedness
+Dialogue: 0,0:26:01.15,0:26:04.83,TopCenter,,0000,0000,0000,,Is such a foolish thing to do
+Dialogue: 0,0:26:04.91,0:26:09.28,TopCenter,,0000,0000,0000,,Move the way you feel,\Nthat's what I should do
+Dialogue: 0,0:26:09.36,0:26:14.88,TopCenter,,0000,0000,0000,,Something even more simple\Nthan running on instinct
+Dialogue: 0,0:26:14.96,0:26:19.46,TopCenter,,0000,0000,0000,,But do I have that fire inside of me?
+Dialogue: 0,0:26:19.54,0:26:25.61,TopCenter,,0000,0000,0000,,Why so cool? I want to shout\Nuntil my voice turns hoarse
+Dialogue: 0,0:26:25.69,0:26:29.50,TopCenter,,0000,0000,0000,,As if it could set my cold heart ablaze
+Dialogue: 0,0:26:29.58,0:26:35.69,TopCenter,,0000,0000,0000,,Am I such a fool?\NWhen I act like a bystander,
+Dialogue: 0,0:26:35.77,0:26:41.07,TopCenter,,0000,0000,0000,,I have nothing, I achieve nothing
+Dialogue: 0,0:26:53.82,0:26:56.17,BottomCenter,,0000,0000,0000,,Well? Want to try it too, Kin-chan?
+Dialogue: 0,0:26:57.64,0:26:58.94,BottomCenter,,0000,0000,0000,,If I must.
+Dialogue: 0,0:26:59.47,0:27:04.94,TopCenter,,0000,0000,0000,,You were laughing again,
+Dialogue: 0,0:27:05.02,0:27:11.65,TopCenter,,0000,0000,0000,,not knowing what I go through
+Dialogue: 0,0:27:13.74,0:27:19.27,TopCenter,,0000,0000,0000,,Even if it was an idle promise,\Nit was still a betrayal
+Dialogue: 0,0:27:19.35,0:27:24.62,TopCenter,,0000,0000,0000,,Ever since I learned even sworn\Nfriendship could break down
+Dialogue: 0,0:27:24.70,0:27:30.18,TopCenter,,0000,0000,0000,,I had stopped making wishes on stars
+Dialogue: 0,0:27:30.26,0:27:35.64,TopCenter,,0000,0000,0000,,But for some reason, I found myself\Nlooking to the night sky again
+Dialogue: 0,0:27:35.72,0:27:41.05,TopCenter,,0000,0000,0000,,What was I searching for,\Nevery time we passed?
+Dialogue: 0,0:27:41.13,0:27:46.56,TopCenter,,0000,0000,0000,,Not for an opportunity,\Nbut for my own courage
+Dialogue: 0,0:27:46.64,0:27:51.93,TopCenter,,0000,0000,0000,,When all I want to do is to go\Nback to the way things were...
+Dialogue: 0,0:27:52.01,0:27:57.42,TopCenter,,0000,0000,0000,,There's a pain in my chest,\Nyou're like a devil
+Dialogue: 0,0:27:57.50,0:28:02.75,TopCenter,,0000,0000,0000,,When even your smiles seem\Nto pierce through my heart
+Dialogue: 0,0:28:02.83,0:28:08.36,TopCenter,,0000,0000,0000,,Did you just whisper "that's all over\Nnow"?
+Dialogue: 0,0:28:08.44,0:28:13.57,TopCenter,,0000,0000,0000,,Or was that me, screaming,\Ntrying to run away?
+Dialogue: 0,0:28:13.65,0:28:19.05,TopCenter,,0000,0000,0000,,How many times did I turn\Nback to look at you?
+Dialogue: 0,0:28:19.13,0:28:26.13,TopCenter,,0000,0000,0000,,Since you were walking away,\Nyou never knew...
+Dialogue: 0,0:28:35.55,0:28:37.00,BottomCenter,,0000,0000,0000,,Now, what were we talking about again?
+Dialogue: 0,0:28:37.27,0:28:41.71,BottomCenter,,0000,0000,0000,,We were talking about our character\Ngimmicks being far inferior to theirs.
+Dialogue: 0,0:28:41.79,0:28:42.97,BottomCenter,,0000,0000,0000,,We're basically extras.
+Dialogue: 0,0:28:43.05,0:28:46.02,BottomCenter,,0000,0000,0000,,So anyway, you should\Nwork this out without us.
+Dialogue: 0,0:28:46.10,0:28:48.21,BottomCenter,,0000,0000,0000,,Maybe you could ask the senpais to decide.
+Dialogue: 0,0:28:48.29,0:28:48.77,BottomCenter,,0000,0000,0000,,No!
+Dialogue: 0,0:28:48.85,0:28:50.14,BottomCenter,,0000,0000,0000,,There are four third-\Nyears, an even number!
+Dialogue: 0,0:28:50.22,0:28:51.43,BottomCenter,,0000,0000,0000,,What if it ends up as a tie?
+Dialogue: 0,0:28:51.51,0:28:53.15,BottomCenter,,0000,0000,0000,,But we're an even number, too!
+Dialogue: 0,0:28:53.23,0:28:55.82,BottomCenter,,0000,0000,0000,,Yumoto! There's only one of him.\NHe'll be our odd number.
+Dialogue: 0,0:28:55.90,0:28:56.52,BottomCenter,,0000,0000,0000,,That's right!
+Dialogue: 0,0:28:56.60,0:28:59.30,BottomCenter,,0000,0000,0000,,The underclassman representative needs\Nthe support of the first-years, too.
+Dialogue: 0,0:28:59.38,0:29:00.05,BottomCenter,,0000,0000,0000,,Huh?
+Dialogue: 0,0:29:00.13,0:29:01.14,BottomCenter,,0000,0000,0000,,Yumoto?
+Dialogue: 0,0:29:01.80,0:29:04.97,BottomCenter,,0000,0000,0000,,I have not been cuddled {\i1}once{\i0} today.
+Dialogue: 0,0:29:05.05,0:29:05.72,BottomCenter,,0000,0000,0000,,Eh?
+Dialogue: 0,0:29:05.80,0:29:08.36,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:29:08.80,0:29:10.81,TopLeft,,0000,0000,0000,,{\c&H00000000&}Earth Defense Club (lol){\c}
+Dialogue: 0,0:29:11.15,0:29:12.02,BottomCenter,,0000,0000,0000,,Yumoto!
+Dialogue: 0,0:29:12.10,0:29:13.25,BottomCenter,,0000,0000,0000,,There he is!
+Dialogue: 0,0:29:13.33,0:29:14.52,BottomCenter,,0000,0000,0000,,Yumoto!
+Dialogue: 0,0:29:15.72,0:29:17.81,BottomCenter,,0000,0000,0000,,That {\i1}is{\i0} Yumoto, isn't it?
+Dialogue: 0,0:29:19.82,0:29:20.80,BottomCenter,,0000,0000,0000,,He's here?
+Dialogue: 0,0:29:21.17,0:29:22.11,BottomCenter,,0000,0000,0000,,I think so...
+Dialogue: 0,0:29:22.19,0:29:23.97,BottomCenter,,0000,0000,0000,,What's he doing?
+Dialogue: 0,0:29:24.88,0:29:26.60,BottomCenter,,0000,0000,0000,,He's got something in his hands.
+Dialogue: 0,0:29:26.68,0:29:28.52,BottomCenter,,0000,0000,0000,,Isn't that a sponge?
+Dialogue: 0,0:29:28.60,0:29:29.46,BottomCenter,,0000,0000,0000,,A sponge?
+Dialogue: 0,0:29:29.54,0:29:29.88,BottomCenter,,0000,0000,0000,,Why?
+Dialogue: 0,0:29:29.96,0:29:30.35,BottomCenter,,0000,0000,0000,,Wherefore?
+Dialogue: 0,0:29:30.43,0:29:31.50,BottomCenter,,0000,0000,0000,,To what end?
+Dialogue: 0,0:29:31.58,0:29:32.60,BottomCenter,,0000,0000,0000,,Yumoto-san!
+Dialogue: 0,0:29:32.68,0:29:35.58,BottomCenter,,0000,0000,0000,,What is that you're squishing there?
+Dialogue: 0,0:29:36.79,0:29:40.43,BottomCenter,,0000,0000,0000,,Am I not enough for you?
+Dialogue: 0,0:29:40.51,0:29:42.70,BottomCenter,,0000,0000,0000,,Go on, cuddle me!
+Dialogue: 0,0:29:42.78,0:29:45.74,BottomCenter,,0000,0000,0000,,This is freaky.\NIt's like he's been totally broken.\NCud-dle-me!
+Dialogue: 0,0:29:45.82,0:29:49.22,BottomCenter,,0000,0000,0000,,Wom-san's so desperate...\NHe hated it so much at first.
+Dialogue: 0,0:29:49.30,0:29:50.07,BottomCenter,,0000,0000,0000,,Cuddle me!
+Dialogue: 0,0:29:50.15,0:29:51.60,BottomCenter,,0000,0000,0000,,He did, he did.
+Dialogue: 0,0:29:53.13,0:29:54.60,BottomCenter,,0000,0000,0000,,The light's back in his eyes.
+Dialogue: 0,0:29:56.80,0:29:59.94,BottomCenter,,0000,0000,0000,,If something is troubling you,\Nyou can tell us about it.
+Dialogue: 0,0:30:00.57,0:30:01.51,BottomCenter,,0000,0000,0000,,There's nothing.
+Dialogue: 0,0:30:01.59,0:30:03.36,BottomCenter,,0000,0000,0000,,Tell us!
+Dialogue: 0,0:30:03.87,0:30:05.82,BottomCenter,,0000,0000,0000,,I think I know what this is.
+Dialogue: 0,0:30:05.90,0:30:06.67,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,0:30:06.75,0:30:07.55,BottomCenter,,0000,0000,0000,,Relationship burn-out.
+Dialogue: 0,0:30:07.63,0:30:09.74,BottomCenter,,0000,0000,0000,,The result of an overextended spring.
+Dialogue: 0,0:30:10.40,0:30:12.00,BottomCenter,,0000,0000,0000,,Enthusiasm's fall?
+Dialogue: 0,0:30:12.52,0:30:13.72,BottomCenter,,0000,0000,0000,,It is spring, though.
+Dialogue: 0,0:30:13.80,0:30:14.52,BottomCenter,,0000,0000,0000,,Fall?
+Dialogue: 0,0:30:14.60,0:30:16.66,BottomCenter,,0000,0000,0000,,This is no time for a vaudeville routine.
+Dialogue: 0,0:30:17.15,0:30:19.28,BottomCenter,,0000,0000,0000,,Seriously, what's wrong?
+Dialogue: 0,0:30:19.36,0:30:20.92,BottomCenter,,0000,0000,0000,,Nothing.
+Dialogue: 0,0:30:21.00,0:30:22.13,BottomCenter,,0000,0000,0000,,Give me a break.
+Dialogue: 0,0:30:22.21,0:30:25.88,BottomCenter,,0000,0000,0000,,The show's been on for thirty minutes\Nwithout the protagonist having a line.
+Dialogue: 0,0:30:25.96,0:30:28.25,BottomCenter,,0000,0000,0000,,There's clearly something wrong.
+Dialogue: 0,0:30:28.33,0:30:31.48,BottomCenter,,0000,0000,0000,,I'm not a protagonist. I'm not anything.
+Dialogue: 0,0:30:32.33,0:30:33.81,BottomCenter,,0000,0000,0000,,What did you say?!
+Dialogue: 0,0:30:33.89,0:30:35.69,BottomCenter,,0000,0000,0000,,That's a serious statement.
+Dialogue: 0,0:30:36.12,0:30:38.63,BottomCenter,,0000,0000,0000,,Haven't you loved all your enemies into\Nsubmission with your heavy-handed
+Dialogue: 0,0:30:38.71,0:30:41.23,BottomCenter,,0000,0000,0000,,lectures?
+Dialogue: 0,0:30:41.31,0:30:43.52,BottomCenter,,0000,0000,0000,,Yeah! Just like this!
+Dialogue: 0,0:30:44.18,0:30:47.11,TopCenter,,0000,0000,0000,,One, two, three! Love and joy!
+Dialogue: 0,0:30:47.19,0:30:49.83,TopCenter,,0000,0000,0000,,Let's get started!
+Dialogue: 0,0:30:49.91,0:30:53.00,TopCenter,,0000,0000,0000,,One, two, three! Love and joy!
+Dialogue: 0,0:30:55.58,0:30:57.100,TopCenter,,0000,0000,0000,,It's sudden, but it was inevitable!
+Dialogue: 0,0:30:58.08,0:31:00.31,TopCenter,,0000,0000,0000,,Time to transform!
+Dialogue: 0,0:31:00.39,0:31:06.26,TopCenter,,0000,0000,0000,,It's the old story of\Nthe reluctant superhero!
+Dialogue: 0,0:31:06.61,0:31:11.47,TopCenter,,0000,0000,0000,,But right now,\Nthere's a monster out there!
+Dialogue: 0,0:31:11.55,0:31:16.52,TopCenter,,0000,0000,0000,,This is so fun! I'm gonna fight!
+Dialogue: 0,0:31:16.60,0:31:23.20,TopCenter,,0000,0000,0000,,I love cuddling! I wanna cuddle things!
+Dialogue: 0,0:31:23.28,0:31:26.54,TopCenter,,0000,0000,0000,,That's why I need to protect Earth!
+Dialogue: 0,0:31:26.62,0:31:33.62,TopCenter,,0000,0000,0000,,So I can love everything even more!
+Dialogue: 0,0:31:34.08,0:31:38.98,TopCenter,,0000,0000,0000,,Love, love! Today's another great day!
+Dialogue: 0,0:31:39.06,0:31:45.20,TopCenter,,0000,0000,0000,,With love on your side,\Neverything ends in a "hallelujah!"
+Dialogue: 0,0:31:45.28,0:31:50.09,TopCenter,,0000,0000,0000,,Cuddle,\Ncuddle! Today's another big success!
+Dialogue: 0,0:31:50.17,0:31:55.26,TopCenter,,0000,0000,0000,,I don't know everything that's going on,
+Dialogue: 0,0:31:55.34,0:31:59.03,TopCenter,,0000,0000,0000,,but I just want to enjoy\Neverything with all I've got!
+Dialogue: 0,0:31:59.11,0:32:02.02,TopCenter,,0000,0000,0000,,One, two, three! Love and joy!
+Dialogue: 0,0:32:02.10,0:32:04.53,TopCenter,,0000,0000,0000,,Let's keep going!
+Dialogue: 0,0:32:04.61,0:32:07.61,TopCenter,,0000,0000,0000,,One, two, three! Love and joy!
+Dialogue: 0,0:32:15.43,0:32:18.20,BottomCenter,,0000,0000,0000,,Well, that's all over now.
+Dialogue: 0,0:32:18.77,0:32:22.52,BottomCenter,,0000,0000,0000,,It just feels like a fondly remembered
+Dialogue: 0,0:32:22.60,0:32:24.13,BottomCenter,,0000,0000,0000,,but far distant past...
+Dialogue: 0,0:32:29.88,0:32:34.38,BottomCenter,,0000,0000,0000,,Yumoto just raised one hell\Nof a set of death flags.
+Dialogue: 0,0:32:34.46,0:32:37.89,BottomCenter,,0000,0000,0000,,Maybe he's getting sentimental\Nbecause it's spring.
+Dialogue: 0,0:32:37.97,0:32:39.72,BottomCenter,,0000,0000,0000,,Let's give him some time to himself.
+Dialogue: 0,0:32:42.31,0:32:43.23,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,0:32:43.52,0:32:44.42,BottomCenter,,0000,0000,0000,,Nothing...
+Dialogue: 0,0:32:44.92,0:32:49.04,BottomCenter,,0000,0000,0000,,I understand how\Nyou feel, Kinshiro, but...
+Dialogue: 0,0:32:49.12,0:32:50.13,BottomCenter,,0000,0000,0000,,Arima!
+Dialogue: 0,0:32:50.21,0:32:52.01,BottomCenter,,0000,0000,0000,,For now, let's figure out what to do with\Nthe student address and the graduates'
+Dialogue: 0,0:32:52.09,0:32:53.90,BottomCenter,,0000,0000,0000,,reply speech.
+Dialogue: 0,0:32:53.98,0:32:55.11,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:32:59.74,0:33:02.74,BottomCenter,,0000,0000,0000,,It hurts to be around my senpais.
+Dialogue: 0,0:33:03.24,0:33:04.45,BottomCenter,,0000,0000,0000,,I wish graduation...
+Dialogue: 0,0:33:04.53,0:33:07.40,BottomCenter,,0000,0000,0000,,...would never, ever come!
+Dialogue: 0,0:33:07.48,0:33:10.75,BottomCenter,,0000,0000,0000,,Listen to them all!\NGraduation this, graduation that!
+Dialogue: 0,0:33:11.34,0:33:14.76,TopCenter,,0000,0000,0000,,What's so great about\Ngraduation ceremonies? Huh?!
+Dialogue: 0,0:33:15.14,0:33:16.56,BottomCenter,,0000,0000,0000,,I hear you.
+Dialogue: 0,0:33:18.14,0:33:18.88,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:33:18.96,0:33:21.13,BottomCenter,,0000,0000,0000,,I know how you feel.
+Dialogue: 0,0:33:36.43,0:33:38.100,BottomCenter,,0000,0000,0000,,Okay, let's decide it\Nwith rock-paper-scissors.
+Dialogue: 0,0:33:39.08,0:33:40.18,BottomCenter,,0000,0000,0000,,Certainly.
+Dialogue: 0,0:33:40.26,0:33:41.89,BottomCenter,,0000,0000,0000,,Let's try it.
+Dialogue: 0,0:33:42.41,0:33:44.06,BottomCenter,,0000,0000,0000,,Scissors, paper, rock!
+Dialogue: 0,0:33:44.14,0:33:49.91,TopCenter,,0000,0000,0000,,Rock! Rock! Rock!
+Dialogue: 0,0:33:49.99,0:33:52.61,BottomCenter,,0000,0000,0000,,It sure sneaks up on you, huh?
+Dialogue: 0,0:33:53.06,0:33:55.44,BottomCenter,,0000,0000,0000,,I'd prefer to get it over with\Nsooner rather than later...
+Dialogue: 0,0:34:07.31,0:34:10.81,TopCenter,,0000,0000,0000,,{\c&H00000000&}132nd Graduation Ceremony{\c}\N{\c&H00000000&}Binan High School{\c}
+Dialogue: 0,0:34:13.58,0:34:17.72,BottomCenter,,0000,0000,0000,,Senpai, you've helped me\Nout so much. Thank you!
+Dialogue: 0,0:34:17.80,0:34:20.44,BottomCenter,,0000,0000,0000,,Keep up the hard work,\Neven with us gone, okay?
+Dialogue: 0,0:34:20.52,0:34:21.44,BottomCenter,,0000,0000,0000,,Okay!
+Dialogue: 0,0:34:21.52,0:34:24.46,BottomCenter,,0000,0000,0000,,These three years went by so fast.
+Dialogue: 0,0:34:24.54,0:34:29.08,BottomCenter,,0000,0000,0000,,Seriously. It feels exciting\Nand sad, all at once.
+Dialogue: 0,0:34:31.09,0:34:34.70,BottomCenter,,0000,0000,0000,,This peaceful weather is perfect\Nfor a graduation ceremony.
+Dialogue: 0,0:34:34.78,0:34:35.81,BottomCenter,,0000,0000,0000,,Don't you agree, Mr. Principal?
+Dialogue: 0,0:34:35.89,0:34:37.42,BottomCenter,,0000,0000,0000,,I do agree.
+Dialogue: 0,0:34:37.80,0:34:41.87,BottomCenter,,0000,0000,0000,,Mr. Tawarayama, have you grown\Nmore youthful than before?
+Dialogue: 0,0:34:42.92,0:34:46.72,BottomCenter,,0000,0000,0000,,Just a little while ago, you were like\Na dead fish or a rotted-out tree...
+Dialogue: 0,0:34:46.80,0:34:49.07,BottomCenter,,0000,0000,0000,,Do I look that much better?
+Dialogue: 0,0:34:49.15,0:34:50.42,BottomCenter,,0000,0000,0000,,Yes...
+Dialogue: 0,0:34:52.36,0:34:57.02,BottomCenter,,0000,0000,0000,,So... S-Senpai, th-this might\Nbe a bit early, but...
+Dialogue: 0,0:34:57.10,0:34:59.84,BottomCenter,,0000,0000,0000,,C-Can I have your second jacket button?
+Dialogue: 0,0:35:00.67,0:35:01.87,BottomCenter,,0000,0000,0000,,Second button?
+Dialogue: 0,0:35:02.18,0:35:05.25,BottomCenter,,0000,0000,0000,,I might not get a chance\Nto ask after the ceremony...
+Dialogue: 0,0:35:05.33,0:35:08.10,BottomCenter,,0000,0000,0000,,But I want a memento of you.
+Dialogue: 0,0:35:08.18,0:35:09.60,BottomCenter,,0000,0000,0000,,I'll treasure it forever!
+Dialogue: 0,0:35:09.68,0:35:11.50,BottomCenter,,0000,0000,0000,,I want it, too!
+Dialogue: 0,0:35:11.58,0:35:12.82,BottomCenter,,0000,0000,0000,,Gosh...
+Dialogue: 0,0:35:12.90,0:35:14.38,BottomCenter,,0000,0000,0000,,Give me a damn break!
+Dialogue: 0,0:35:15.81,0:35:17.24,BottomCenter,,0000,0000,0000,,To hell with graduation ceremonies!
+Dialogue: 0,0:35:17.32,0:35:18.71,BottomCenter,,0000,0000,0000,,To hell with jacket buttons!
+Dialogue: 0,0:35:18.79,0:35:20.64,BottomCenter,,0000,0000,0000,,To hell with\Nthe senpai-kouhai relationship!
+Dialogue: 0,0:35:20.72,0:35:22.47,BottomCenter,,0000,0000,0000,,All of you, die!
+Dialogue: 0,0:35:28.51,0:35:29.64,BottomCenter,,0000,0000,0000,,What's going on?
+Dialogue: 0,0:35:31.38,0:35:32.54,BottomCenter,,0000,0000,0000,,Conquest!
+Dialogue: 0,0:35:36.78,0:35:38.69,BottomCenter,,0000,0000,0000,,The Golden Chevalier, shining in radiance!
+Dialogue: 0,0:35:39.64,0:35:40.88,BottomCenter,,0000,0000,0000,,Aurite!
+Dialogue: 0,0:35:43.63,0:35:45.78,BottomCenter,,0000,0000,0000,,The Silver Chevalier,\Nrustling young leaves!
+Dialogue: 0,0:35:46.75,0:35:47.95,BottomCenter,,0000,0000,0000,,Argent!
+Dialogue: 0,0:35:51.06,0:35:53.33,BottomCenter,,0000,0000,0000,,The Pearl Chevalier, making flowers bloom!
+Dialogue: 0,0:35:53.85,0:35:55.04,BottomCenter,,0000,0000,0000,,Perlite!
+Dialogue: 0,0:35:55.54,0:35:58.47,BottomCenter,,0000,0000,0000,,We are the rulers of this blue world...
+Dialogue: 0,0:35:58.55,0:36:00.17,BottomCenter,,0000,0000,0000,,Caerula Adamas!
+Dialogue: 0,0:36:01.04,0:36:05.64,BottomCenter,,0000,0000,0000,,We shall not allow you\Nto disrupt life on campus!
+Dialogue: 0,0:36:06.10,0:36:08.32,BottomCenter,,0000,0000,0000,,You're the Caerula Adamas!
+Dialogue: 0,0:36:08.40,0:36:09.31,BottomCenter,,0000,0000,0000,,Damn you!
+Dialogue: 0,0:36:13.64,0:36:14.82,BottomCenter,,0000,0000,0000,,Go!
+Dialogue: 0,0:36:16.65,0:36:17.73,BottomCenter,,0000,0000,0000,,Take this!
+Dialogue: 0,0:36:22.57,0:36:23.42,BottomCenter,,0000,0000,0000,,Where did he go?
+Dialogue: 0,0:36:23.50,0:36:24.83,BottomCenter,,0000,0000,0000,,Kin-chan!
+Dialogue: 0,0:36:24.91,0:36:26.92,BottomCenter,,0000,0000,0000,,Leave this to us!
+Dialogue: 0,0:36:27.77,0:36:31.21,BottomCenter,,0000,0000,0000,,You should prioritize your roles\Nas student council members.
+Dialogue: 0,0:36:31.29,0:36:33.07,BottomCenter,,0000,0000,0000,,You're sure we can leave it to you?
+Dialogue: 0,0:36:33.15,0:36:35.20,BottomCenter,,0000,0000,0000,,If you can't, just give up.
+Dialogue: 0,0:36:35.28,0:36:36.42,BottomCenter,,0000,0000,0000,,That was an easy agreement.
+Dialogue: 0,0:36:37.27,0:36:39.54,BottomCenter,,0000,0000,0000,,Understood. At-chan,\Nwe're counting on you.
+Dialogue: 0,0:36:39.62,0:36:40.62,BottomCenter,,0000,0000,0000,,Right.
+Dialogue: 0,0:36:40.70,0:36:41.89,BottomCenter,,0000,0000,0000,,Let's go, everyone!
+Dialogue: 0,0:36:41.97,0:36:42.92,BottomCenter,,0000,0000,0000,,Yeah!
+Dialogue: 0,0:36:50.90,0:36:54.94,BottomCenter,,0000,0000,0000,,Graduation, initiation, congratulation...\NThey can all go to hell!
+Dialogue: 0,0:36:55.23,0:36:57.81,BottomCenter,,0000,0000,0000,,Tomorrow, you'll still be the same
+Dialogue: 0,0:36:57.89,0:37:00.94,BottomCenter,,0000,0000,0000,,lazy idiots you were yesterday and today!
+Dialogue: 0,0:37:04.44,0:37:05.60,BottomCenter,,0000,0000,0000,,From what I've been told,
+Dialogue: 0,0:37:05.68,0:37:09.48,BottomCenter,,0000,0000,0000,,a "graduation ceremony" is a\Nritual wherein the conclusion
+Dialogue: 0,0:37:09.56,0:37:11.35,BottomCenter,,0000,0000,0000,,of one's course of study is acknowledged,\Nand maturation and achievements are
+Dialogue: 0,0:37:11.43,0:37:13.23,BottomCenter,,0000,0000,0000,,praised.
+Dialogue: 0,0:37:13.31,0:37:15.34,BottomCenter,,0000,0000,0000,,Talk about conceited!
+Dialogue: 0,0:37:15.42,0:37:17.25,BottomCenter,,0000,0000,0000,,It's ridiculous, isn't it, big bro?
+Dialogue: 0,0:37:17.33,0:37:19.72,BottomCenter,,0000,0000,0000,,Enough of this mutual admiration society!
+Dialogue: 0,0:37:19.80,0:37:22.86,BottomCenter,,0000,0000,0000,,We, the Zundar-Dadacha Brothers,\Nare the ones truly deserving of praise!
+Dialogue: 0,0:37:22.94,0:37:25.06,BottomCenter,,0000,0000,0000,,If you can't understand that, we will\Ndemonstrate our fraternal power to you
+Dialogue: 0,0:37:25.14,0:37:27.34,BottomCenter,,0000,0000,0000,,now!
+Dialogue: 0,0:37:27.82,0:37:30.10,BottomCenter,,0000,0000,0000,,Go, Second Button Monster!
+Dialogue: 0,0:37:30.72,0:37:32.85,BottomCenter,,0000,0000,0000,,I'll never let you graduate!
+Dialogue: 0,0:37:33.24,0:37:37.17,BottomCenter,,0000,0000,0000,,That's enough! I can't believe\Nthere are still monsters around!
+Dialogue: 0,0:37:37.25,0:37:39.13,BottomCenter,,0000,0000,0000,,But {\i1}why{\i0} are they still around?
+Dialogue: 0,0:37:39.21,0:37:42.18,BottomCenter,,0000,0000,0000,,I'm pretty sure the Beppu\NBrothers reformed, so...
+Dialogue: 0,0:37:43.34,0:37:45.80,BottomCenter,,0000,0000,0000,,You two... the Teeny-Tiny Brothers!
+Dialogue: 0,0:37:45.88,0:37:47.20,BottomCenter,,0000,0000,0000,,Don't just give us...
+Dialogue: 0,0:37:47.28,0:37:48.28,BottomCenter,,0000,0000,0000,,...some random name!
+Dialogue: 0,0:37:48.36,0:37:50.74,BottomCenter,,0000,0000,0000,,Didn't they go home reformed?
+Dialogue: 0,0:37:50.82,0:37:53.33,BottomCenter,,0000,0000,0000,,Things got a little crazy back there...
+Dialogue: 0,0:37:53.41,0:37:55.53,BottomCenter,,0000,0000,0000,,I actually don't remember how it ended.
+Dialogue: 0,0:37:55.61,0:37:56.60,BottomCenter,,0000,0000,0000,,How'd it go, again?
+Dialogue: 0,0:37:56.68,0:37:58.13,BottomCenter,,0000,0000,0000,,How did it go, indeed?
+Dialogue: 0,0:37:58.43,0:38:01.10,BottomCenter,,0000,0000,0000,,We pretended to reform and return home,
+Dialogue: 0,0:38:01.18,0:38:04.74,BottomCenter,,0000,0000,0000,,while secretly waiting\Nfor a chance for revenge!
+Dialogue: 0,0:38:05.32,0:38:08.14,BottomCenter,,0000,0000,0000,,It was so cold. We were so hungry...
+Dialogue: 0,0:38:09.27,0:38:12.13,BottomCenter,,0000,0000,0000,,Days of sleeping under eaves\Nand porches, enduring typhoons,
+Dialogue: 0,0:38:12.21,0:38:15.74,BottomCenter,,0000,0000,0000,,with just a single newspaper between us...
+Dialogue: 0,0:38:15.82,0:38:17.19,BottomCenter,,0000,0000,0000,,Say no more, Dadacha.
+Dialogue: 0,0:38:17.27,0:38:18.43,BottomCenter,,0000,0000,0000,,Brother!
+Dialogue: 0,0:38:18.51,0:38:19.55,BottomCenter,,0000,0000,0000,,We bore the unbearable!
+Dialogue: 0,0:38:19.63,0:38:21.61,BottomCenter,,0000,0000,0000,,Endured the unendurable!
+Dialogue: 0,0:38:21.69,0:38:23.69,BottomCenter,,0000,0000,0000,,We are the Teeny-Tiny Brothers!
+Dialogue: 0,0:38:23.77,0:38:25.30,BottomCenter,,0000,0000,0000,,Our victory is nigh!
+Dialogue: 0,0:38:25.38,0:38:27.64,BottomCenter,,0000,0000,0000,,Hey, they adopted the name I gave them.
+Dialogue: 0,0:38:27.72,0:38:29.58,BottomCenter,,0000,0000,0000,,Everyone!
+Dialogue: 0,0:38:29.66,0:38:32.66,BottomCenter,,0000,0000,0000,,Love Making into the Battle Lovers!
+Dialogue: 0,0:38:33.66,0:38:35.16,BottomCenter,,0000,0000,0000,,Love Making!
+Dialogue: 0,0:39:01.16,0:39:02.56,BottomCenter,,0000,0000,0000,,The Sparkling Prince!
+Dialogue: 0,0:39:03.73,0:39:05.86,BottomCenter,,0000,0000,0000,,Battle Lover Scarlet!
+Dialogue: 0,0:39:06.61,0:39:08.20,BottomCenter,,0000,0000,0000,,Love Making.
+Dialogue: 0,0:39:17.46,0:39:18.66,BottomCenter,,0000,0000,0000,,The Flashing Prince!
+Dialogue: 0,0:39:19.17,0:39:20.68,BottomCenter,,0000,0000,0000,,Battle Lover Cerulean!
+Dialogue: 0,0:39:21.89,0:39:23.26,BottomCenter,,0000,0000,0000,,Love Making!
+Dialogue: 0,0:39:31.51,0:39:32.95,BottomCenter,,0000,0000,0000,,The Piercing Prince!
+Dialogue: 0,0:39:33.45,0:39:35.29,BottomCenter,,0000,0000,0000,,Battle Lover Epinard!
+Dialogue: 0,0:39:36.56,0:39:37.92,BottomCenter,,0000,0000,0000,,Love Making.
+Dialogue: 0,0:39:46.50,0:39:47.87,BottomCenter,,0000,0000,0000,,The Roaring Prince!
+Dialogue: 0,0:39:48.32,0:39:49.99,BottomCenter,,0000,0000,0000,,Battle Lover Sulfur!
+Dialogue: 0,0:39:51.08,0:39:52.74,BottomCenter,,0000,0000,0000,,Love Making!
+Dialogue: 0,0:40:01.29,0:40:02.54,BottomCenter,,0000,0000,0000,,The Thrilling Prince!
+Dialogue: 0,0:40:03.08,0:40:04.83,BottomCenter,,0000,0000,0000,,Battle Lover Vesta!
+Dialogue: 0,0:40:05.51,0:40:09.24,BottomCenter,,0000,0000,0000,,This love-filled planet will\Nnot abide those who lack love!
+Dialogue: 0,0:40:09.32,0:40:12.84,BottomCenter,,0000,0000,0000,,Those who wield loveless\Npower must kneel before love!
+Dialogue: 0,0:40:13.12,0:40:14.39,BottomCenter,,0000,0000,0000,,Love is power!
+Dialogue: 0,0:40:14.47,0:40:16.20,BottomCenter,,0000,0000,0000,,Love is hope!
+Dialogue: 0,0:40:16.28,0:40:17.64,BottomCenter,,0000,0000,0000,,Be born for love!
+Dialogue: 0,0:40:17.72,0:40:19.60,BottomCenter,,0000,0000,0000,,Give your life for love!
+Dialogue: 0,0:40:19.68,0:40:20.60,BottomCenter,,0000,0000,0000,,Love!
+Dialogue: 0,0:40:20.68,0:40:23.56,BottomCenter,,0000,0000,0000,,We are, forever, the heirs\Nto the throne of love...
+Dialogue: 0,0:40:23.64,0:40:24.94,BottomCenter,,0000,0000,0000,,Battle Lovers!
+Dialogue: 0,0:40:25.26,0:40:26.78,BottomCenter,,0000,0000,0000,,Feel the power...
+Dialogue: 0,0:40:27.17,0:40:28.62,BottomCenter,,0000,0000,0000,,Of love!
+Dialogue: 0,0:40:30.40,0:40:32.20,BottomCenter,,0000,0000,0000,,There you are, Battle Lovers!
+Dialogue: 0,0:40:32.28,0:40:34.04,BottomCenter,,0000,0000,0000,,Finish them!
+Dialogue: 0,0:40:34.69,0:40:37.87,BottomCenter,,0000,0000,0000,,Fools, trying to stop my attempt\Nto stop the graduation ceremony!
+Dialogue: 0,0:40:37.95,0:40:39.36,BottomCenter,,0000,0000,0000,,Take this!
+Dialogue: 0,0:40:40.77,0:40:41.41,BottomCenter,,0000,0000,0000,,Hurts!
+Dialogue: 0,0:40:41.49,0:40:43.09,BottomCenter,,0000,0000,0000,,It does hurt more than you'd expect it to!
+Dialogue: 0,0:40:43.17,0:40:45.40,BottomCenter,,0000,0000,0000,,And so many buttons...
+Dialogue: 0,0:40:45.48,0:40:46.67,BottomCenter,,0000,0000,0000,,Where did he get them all?
+Dialogue: 0,0:40:47.97,0:40:50.67,BottomCenter,,0000,0000,0000,,These are all the buttons\Nno one ever asked for!
+Dialogue: 0,0:40:52.25,0:40:55.36,BottomCenter,,0000,0000,0000,,The buttons of tragic students\Nwho had to leave the school
+Dialogue: 0,0:40:55.44,0:40:59.76,BottomCenter,,0000,0000,0000,,without any kouhai talking to them\Nor asking for their buttons!
+Dialogue: 0,0:40:59.84,0:41:02.81,BottomCenter,,0000,0000,0000,,The buttons hurt in proportion to\Nthe tears that were shed over them!
+Dialogue: 0,0:41:03.40,0:41:04.64,BottomCenter,,0000,0000,0000,,You're talking about a petty grudge.
+Dialogue: 0,0:41:04.72,0:41:08.25,BottomCenter,,0000,0000,0000,,"I'm pissy because no one\Npaid attention to me."
+Dialogue: 0,0:41:08.33,0:41:10.99,BottomCenter,,0000,0000,0000,,It has nothing to do with graduation\Nceremonies or personal virtue.
+Dialogue: 0,0:41:11.07,0:41:13.28,BottomCenter,,0000,0000,0000,,Shut up! Grudges rock!
+Dialogue: 0,0:41:19.65,0:41:20.55,BottomCenter,,0000,0000,0000,,What?
+Dialogue: 0,0:41:25.04,0:41:26.37,BottomCenter,,0000,0000,0000,,Brothers-senpai!
+Dialogue: 0,0:41:33.67,0:41:35.59,BottomCenter,,0000,0000,0000,,The twin stars shining in the heavens!
+Dialogue: 0,0:41:35.67,0:41:36.72,BottomCenter,,0000,0000,0000,,Salty Sol!
+Dialogue: 0,0:41:37.32,0:41:38.64,BottomCenter,,0000,0000,0000,,Melty Luna!
+Dialogue: 0,0:41:40.18,0:41:42.97,BottomCenter,,0000,0000,0000,,Galaxy Idols, the VEPPer!
+Dialogue: 0,0:41:43.23,0:41:46.61,BottomCenter,,0000,0000,0000,,You're going to transform without\NMC Dadacha?
+Dialogue: 0,0:41:46.69,0:41:49.59,BottomCenter,,0000,0000,0000,,We can't remain reliant on an MC forever.
+Dialogue: 0,0:41:49.67,0:41:53.37,BottomCenter,,0000,0000,0000,,We're going to set our own\Nstage for ourselves, Dadacha.
+Dialogue: 0,0:41:53.45,0:41:54.85,BottomCenter,,0000,0000,0000,,How admirable!
+Dialogue: 0,0:41:54.93,0:41:56.80,BottomCenter,,0000,0000,0000,,I mean... how ungrateful!
+Dialogue: 0,0:41:56.88,0:41:59.49,BottomCenter,,0000,0000,0000,,Second Button Monster, punish those two!
+Dialogue: 0,0:41:59.82,0:42:01.49,BottomCenter,,0000,0000,0000,,Done and done!
+Dialogue: 0,0:42:05.18,0:42:07.50,BottomCenter,,0000,0000,0000,,Are graduation ceremonies\Nreally that important?
+Dialogue: 0,0:42:08.04,0:42:09.61,BottomCenter,,0000,0000,0000,,Yes, they are!
+Dialogue: 0,0:42:09.69,0:42:11.59,BottomCenter,,0000,0000,0000,,Why? Because of your senpais?
+Dialogue: 0,0:42:12.06,0:42:13.17,BottomCenter,,0000,0000,0000,,Not just that!
+Dialogue: 0,0:42:13.46,0:42:16.39,BottomCenter,,0000,0000,0000,,We also want to show the visiting\Nguests how we're doing, too!
+Dialogue: 0,0:42:16.47,0:42:17.76,BottomCenter,,0000,0000,0000,,Because we owe them!
+Dialogue: 0,0:42:22.89,0:42:24.36,BottomCenter,,0000,0000,0000,,That's even more annoying!
+Dialogue: 0,0:42:24.44,0:42:27.13,BottomCenter,,0000,0000,0000,,To hell with personal growth!\NTo hell with people you care about!
+Dialogue: 0,0:42:35.24,0:42:36.87,BottomCenter,,0000,0000,0000,,The finish!
+Dialogue: 0,0:42:38.34,0:42:39.74,BottomCenter,,0000,0000,0000,,Brothers-senpai!
+Dialogue: 0,0:42:42.82,0:42:44.100,BottomCenter,,0000,0000,0000,,What gives you the right to stop this?
+Dialogue: 0,0:42:45.08,0:42:47.83,BottomCenter,,0000,0000,0000,,Don't you realize graduation\Nceremonies are important?
+Dialogue: 0,0:42:47.91,0:42:50.25,BottomCenter,,0000,0000,0000,,I decide what's important and what's not!
+Dialogue: 0,0:42:50.60,0:42:54.51,BottomCenter,,0000,0000,0000,,You can decide for yourself\Nwhat's important to you,
+Dialogue: 0,0:42:54.59,0:42:55.76,BottomCenter,,0000,0000,0000,,but not to other people!
+Dialogue: 0,0:42:56.08,0:42:57.54,BottomCenter,,0000,0000,0000,,Then let me ask you this!
+Dialogue: 0,0:42:57.62,0:42:59.52,BottomCenter,,0000,0000,0000,,You say everyday hard work and obeying the\Nrules every day are the most important
+Dialogue: 0,0:42:59.60,0:43:01.50,BottomCenter,,0000,0000,0000,,things!
+Dialogue: 0,0:43:01.58,0:43:04.51,BottomCenter,,0000,0000,0000,,So what's the point of\Nhaving a special ceremony?
+Dialogue: 0,0:43:06.46,0:43:10.73,BottomCenter,,0000,0000,0000,,Isn't the real meaning to be found\Nin doing the same thing every day?
+Dialogue: 0,0:43:11.30,0:43:12.48,BottomCenter,,0000,0000,0000,,You're right...
+Dialogue: 0,0:43:12.97,0:43:15.90,BottomCenter,,0000,0000,0000,,Oh, no! Yumoto's being out-debated!
+Dialogue: 0,0:43:15.98,0:43:17.33,BottomCenter,,0000,0000,0000,,When all's said and done,
+Dialogue: 0,0:43:17.41,0:43:20.99,BottomCenter,,0000,0000,0000,,graduation ceremonies are\Nabsolutely meaningless!
+Dialogue: 0,0:43:26.61,0:43:27.70,BottomCenter,,0000,0000,0000,,Yumoto!
+Dialogue: 0,0:43:28.11,0:43:29.03,BottomCenter,,0000,0000,0000,,We did it!
+Dialogue: 0,0:43:29.11,0:43:30.21,BottomCenter,,0000,0000,0000,,We did it! We did it!
+Dialogue: 0,0:43:32.24,0:43:35.21,BottomCenter,,0000,0000,0000,,Scarlet Love Lumiere!
+Dialogue: 0,0:43:37.21,0:43:37.71,BottomCenter,,0000,0000,0000,,Why?
+Dialogue: 0,0:43:37.79,0:43:42.36,BottomCenter,,0000,0000,0000,,Yumoto-san's power comes from\Nhis declarations of love!
+Dialogue: 0,0:43:42.44,0:43:44.88,BottomCenter,,0000,0000,0000,,Now he's lost that,
+Dialogue: 0,0:43:44.96,0:43:47.58,BottomCenter,,0000,0000,0000,,he's lost his power as\NBattle Lover Scarlet, too!
+Dialogue: 0,0:43:47.66,0:43:49.35,BottomCenter,,0000,0000,0000,,Wh-What did you say?!
+Dialogue: 0,0:43:49.43,0:43:51.96,BottomCenter,,0000,0000,0000,,What's wrong, Battle Lover Scarlet?
+Dialogue: 0,0:43:55.89,0:43:56.65,BottomCenter,,0000,0000,0000,,Yumoto!
+Dialogue: 0,0:43:56.73,0:44:00.32,BottomCenter,,0000,0000,0000,,Why, after loving down so\Nmany monsters in the past,
+Dialogue: 0,0:44:00.40,0:44:02.61,BottomCenter,,0000,0000,0000,,is he failing now?
+Dialogue: 0,0:44:02.69,0:44:05.37,BottomCenter,,0000,0000,0000,,I know how Yumoto feels.
+Dialogue: 0,0:44:05.45,0:44:06.49,BottomCenter,,0000,0000,0000,,What did you say?
+Dialogue: 0,0:44:06.92,0:44:09.23,BottomCenter,,0000,0000,0000,,Yumoto empathizes with the monster.
+Dialogue: 0,0:44:09.67,0:44:12.42,BottomCenter,,0000,0000,0000,,That's why he can't bring\Nhimself to attack it.
+Dialogue: 0,0:44:12.50,0:44:13.78,BottomCenter,,0000,0000,0000,,Empathizes?
+Dialogue: 0,0:44:13.86,0:44:16.83,BottomCenter,,0000,0000,0000,,How could he feel the same\Nway the monster does?
+Dialogue: 0,0:44:16.91,0:44:17.85,BottomCenter,,0000,0000,0000,,Because...
+Dialogue: 0,0:44:18.44,0:44:21.26,BottomCenter,,0000,0000,0000,,He doesn't want the graduation\Nceremony to happen, either!
+Dialogue: 0,0:44:23.65,0:44:27.48,BottomCenter,,0000,0000,0000,,I... I don't want the graduation\Nceremony to happen.
+Dialogue: 0,0:44:35.03,0:44:37.04,BottomCenter,,0000,0000,0000,,Yumoto loved out?
+Dialogue: 0,0:44:37.12,0:44:39.03,BottomCenter,,0000,0000,0000,,What are you doing? Get a grip!
+Dialogue: 0,0:44:39.52,0:44:41.22,BottomCenter,,0000,0000,0000,,Not being able to be happy for\NEn-chan-senpai and Atsushi-senpai's
+Dialogue: 0,0:44:41.30,0:44:43.09,BottomCenter,,0000,0000,0000,,graduation...
+Dialogue: 0,0:44:43.61,0:44:46.00,BottomCenter,,0000,0000,0000,,Taking the side of a monster...
+Dialogue: 0,0:44:46.55,0:44:49.04,BottomCenter,,0000,0000,0000,,I'm a failure as a Battle Lover.
+Dialogue: 0,0:44:49.35,0:44:53.75,BottomCenter,,0000,0000,0000,,To be honest, I don't care\Nabout the graduation ceremony.
+Dialogue: 0,0:44:54.13,0:44:57.48,BottomCenter,,0000,0000,0000,,To be even more honest,\NI wish they'd call it off.
+Dialogue: 0,0:45:04.29,0:45:05.47,BottomCenter,,0000,0000,0000,,Love Out.
+Dialogue: 0,0:45:10.06,0:45:11.12,BottomCenter,,0000,0000,0000,,Senpais?
+Dialogue: 0,0:45:11.20,0:45:12.31,BottomCenter,,0000,0000,0000,,Brothers-san?
+Dialogue: 0,0:45:14.10,0:45:16.68,BottomCenter,,0000,0000,0000,,You're right. I was feeling the same way.
+Dialogue: 0,0:45:16.76,0:45:17.66,BottomCenter,,0000,0000,0000,,Yeah.
+Dialogue: 0,0:45:19.75,0:45:20.76,BottomCenter,,0000,0000,0000,,He got us.
+Dialogue: 0,0:45:20.84,0:45:22.69,BottomCenter,,0000,0000,0000,,Hit the nail on the head.
+Dialogue: 0,0:45:23.40,0:45:26.14,BottomCenter,,0000,0000,0000,,No! It's not for reasons like you guys,
+Dialogue: 0,0:45:26.22,0:45:28.70,BottomCenter,,0000,0000,0000,,because it's annoying or\NI don't want to bother...
+Dialogue: 0,0:45:29.14,0:45:32.48,BottomCenter,,0000,0000,0000,,My reason... My reason is much more\Nselfish!
+Dialogue: 0,0:45:32.56,0:45:37.06,BottomCenter,,0000,0000,0000,,Because I want to stay in the\NDefense Club with you guys forever!
+Dialogue: 0,0:45:37.14,0:45:38.25,BottomCenter,,0000,0000,0000,,That's why!
+Dialogue: 0,0:45:38.33,0:45:39.56,BottomCenter,,0000,0000,0000,,I'm sorry!
+Dialogue: 0,0:45:40.88,0:45:43.62,BottomCenter,,0000,0000,0000,,The team's broken up, and now\Nyou've lost your will to fight?
+Dialogue: 0,0:45:43.70,0:45:44.60,BottomCenter,,0000,0000,0000,,Now, die!
+Dialogue: 0,0:45:47.13,0:45:48.03,BottomCenter,,0000,0000,0000,,Yumoto!
+Dialogue: 0,0:45:49.14,0:45:50.04,BottomCenter,,0000,0000,0000,,Senpais!
+Dialogue: 0,0:45:50.85,0:45:52.63,BottomCenter,,0000,0000,0000,,Yumoto! The others!
+Dialogue: 0,0:45:52.71,0:45:54.27,BottomCenter,,0000,0000,0000,,Go no further!
+Dialogue: 0,0:45:54.35,0:45:55.14,BottomCenter,,0000,0000,0000,,Why?
+Dialogue: 0,0:45:55.22,0:45:59.14,BottomCenter,,0000,0000,0000,,This matter must be resolved\Nby the Battle Lovers!
+Dialogue: 0,0:45:59.22,0:46:00.90,BottomCenter,,0000,0000,0000,,What is real love?
+Dialogue: 0,0:46:00.98,0:46:02.98,BottomCenter,,0000,0000,0000,,If they cannot discover that for\Nthemselves,
+Dialogue: 0,0:46:03.24,0:46:08.58,BottomCenter,,0000,0000,0000,,then no matter how you aid them,\Nthey will never defeat that monster!
+Dialogue: 0,0:46:08.99,0:46:11.96,BottomCenter,,0000,0000,0000,,And, Maximum Gora...
+Dialogue: 0,0:46:12.04,0:46:15.54,BottomCenter,,0000,0000,0000,,Your love is in letting things go.
+Dialogue: 0,0:46:15.80,0:46:16.84,BottomCenter,,0000,0000,0000,,I see.
+Dialogue: 0,0:46:17.28,0:46:18.18,BottomCenter,,0000,0000,0000,,Yumoto...
+Dialogue: 0,0:46:18.84,0:46:20.88,BottomCenter,,0000,0000,0000,,They appear to be utterly helpless.
+Dialogue: 0,0:46:20.96,0:46:22.09,BottomCenter,,0000,0000,0000,,Dadacha!\NZundar!
+Dialogue: 0,0:46:23.05,0:46:25.42,BottomCenter,,0000,0000,0000,,Now we can go home with heads held high!
+Dialogue: 0,0:46:25.50,0:46:28.78,BottomCenter,,0000,0000,0000,,VEPPer, do you see which\Nside is stronger now?
+Dialogue: 0,0:46:28.86,0:46:33.35,BottomCenter,,0000,0000,0000,,Now, come rejoin TV Universe\Nand we'll start over again!
+Dialogue: 0,0:46:34.09,0:46:35.35,BottomCenter,,0000,0000,0000,,No way! We refuse!
+Dialogue: 0,0:46:35.43,0:46:38.55,BottomCenter,,0000,0000,0000,,We'll never do as you say ever again!
+Dialogue: 0,0:46:38.63,0:46:39.94,BottomCenter,,0000,0000,0000,,What?!
+Dialogue: 0,0:46:40.02,0:46:42.48,BottomCenter,,0000,0000,0000,,Dadacha, we're grateful to you.
+Dialogue: 0,0:46:42.56,0:46:45.99,BottomCenter,,0000,0000,0000,,But we need to go even further than\Nbefore.
+Dialogue: 0,0:46:46.07,0:46:49.41,BottomCenter,,0000,0000,0000,,We can't move forward if\Nwe're trapped in the past.
+Dialogue: 0,0:46:49.49,0:46:50.90,BottomCenter,,0000,0000,0000,,That's why we...
+Dialogue: 0,0:46:50.98,0:46:52.28,BottomCenter,,0000,0000,0000,,...are saying goodbye to you!
+Dialogue: 0,0:47:00.81,0:47:02.54,BottomCenter,,0000,0000,0000,,Finished already, are you?
+Dialogue: 0,0:47:04.53,0:47:07.05,BottomCenter,,0000,0000,0000,,The fun times in the club room.
+Dialogue: 0,0:47:08.48,0:47:10.80,BottomCenter,,0000,0000,0000,,The kindness of my senpais!
+Dialogue: 0,0:47:12.75,0:47:15.81,BottomCenter,,0000,0000,0000,,The struggles of the Battle Lovers!
+Dialogue: 0,0:47:16.29,0:47:17.35,BottomCenter,,0000,0000,0000,,Yumoto?
+Dialogue: 0,0:47:18.71,0:47:21.31,BottomCenter,,0000,0000,0000,,The love we inspired in each other!
+Dialogue: 0,0:47:21.86,0:47:24.60,BottomCenter,,0000,0000,0000,,The love we inspired in each other!
+Dialogue: 0,0:47:28.25,0:47:30.86,BottomCenter,,0000,0000,0000,,The spirits that would never be broken!
+Dialogue: 0,0:47:31.48,0:47:34.42,BottomCenter,,0000,0000,0000,,The spirits that would never be broken!
+Dialogue: 0,0:47:38.62,0:47:40.96,BottomCenter,,0000,0000,0000,,Defense Club forever!
+Dialogue: 0,0:47:41.04,0:47:42.34,BottomCenter,,0000,0000,0000,,Forever!
+Dialogue: 0,0:47:43.42,0:47:46.32,BottomCenter,,0000,0000,0000,,Congratulation on\Nyour graduation, senpais.
+Dialogue: 0,0:47:46.40,0:47:47.91,BottomCenter,,0000,0000,0000,,Thanks for everything.
+Dialogue: 0,0:47:47.99,0:47:50.03,BottomCenter,,0000,0000,0000,,It's sad to say goodbye,
+Dialogue: 0,0:47:50.11,0:47:51.80,BottomCenter,,0000,0000,0000,,but in exchange,
+Dialogue: 0,0:47:51.88,0:47:54.93,BottomCenter,,0000,0000,0000,,we'll be gaining a new future\Nthat spreads out wide before us.
+Dialogue: 0,0:47:57.28,0:47:59.83,BottomCenter,,0000,0000,0000,,Love Congratulation!
+Dialogue: 0,0:48:05.93,0:48:07.92,BottomCenter,,0000,0000,0000,,Such optimistic words!
+Dialogue: 0,0:48:08.00,0:48:10.28,BottomCenter,,0000,0000,0000,,I was so focused on\Nthe graduation ceremony,
+Dialogue: 0,0:48:10.36,0:48:11.65,BottomCenter,,0000,0000,0000,,I forgot what lay beyond!
+Dialogue: 0,0:48:12.55,0:48:15.66,BottomCenter,,0000,0000,0000,,So this is... love!
+Dialogue: 0,0:48:22.26,0:48:26.53,BottomCenter,,0000,0000,0000,,They purged the monster without even\Ntransforming into the Battle Lovers?
+Dialogue: 0,0:48:26.61,0:48:28.20,BottomCenter,,0000,0000,0000,,What a miracle!
+Dialogue: 0,0:48:28.28,0:48:30.13,BottomCenter,,0000,0000,0000,,This is the true power of love!
+Dialogue: 0,0:48:30.65,0:48:32.40,BottomCenter,,0000,0000,0000,,Love Graduation!
+Dialogue: 0,0:48:33.12,0:48:35.43,BottomCenter,,0000,0000,0000,,Yumoto! Ryu! Io!
+Dialogue: 0,0:48:35.78,0:48:37.10,BottomCenter,,0000,0000,0000,,Thanks for everything.
+Dialogue: 0,0:48:37.42,0:48:40.10,BottomCenter,,0000,0000,0000,,We'll work hard, so you\Nkeep up the hard work, too.
+Dialogue: 0,0:48:40.72,0:48:41.63,BottomCenter,,0000,0000,0000,,Right!
+Dialogue: 0,0:48:45.22,0:48:49.15,BottomCenter,,0000,0000,0000,,Today, we experience the\Nritual of graduation.
+Dialogue: 0,0:48:49.53,0:48:51.70,BottomCenter,,0000,0000,0000,,To be perfectly honest,
+Dialogue: 0,0:48:51.78,0:48:56.24,BottomCenter,,0000,0000,0000,,we will not see tremendous changes in\Nourselves when this ceremony concludes.
+Dialogue: 0,0:48:56.73,0:49:00.22,BottomCenter,,0000,0000,0000,,But there is one thing I know for certain:
+Dialogue: 0,0:49:00.30,0:49:04.25,BottomCenter,,0000,0000,0000,,I will remember this day\Nfor the rest of my life.
+Dialogue: 0,0:49:05.46,0:49:10.26,BottomCenter,,0000,0000,0000,,And whenever\NI'm feeling frustrated or sad,
+Dialogue: 0,0:49:10.34,0:49:12.26,BottomCenter,,0000,0000,0000,,I'll remember my friends' faces
+Dialogue: 0,0:49:12.63,0:49:15.26,BottomCenter,,0000,0000,0000,,and feel empowered once again.
+Dialogue: 0,0:49:23.77,0:49:25.77,TopCenter,,0000,0000,0000,,{\c&H00000000&}Earth Defense Club (lol){\c}
+Dialogue: 0,0:49:26.34,0:49:30.27,BottomCenter,,0000,0000,0000,,Well, that's over.\NI hate sitting still for so long.
+Dialogue: 0,0:49:30.94,0:49:33.28,BottomCenter,,0000,0000,0000,,Defense Club, have you seen Zundar around?
+Dialogue: 0,0:49:33.61,0:49:35.28,BottomCenter,,0000,0000,0000,,Has anyone seen Dadacha?
+Dialogue: 0,0:49:35.60,0:49:38.28,BottomCenter,,0000,0000,0000,,Actually, Wom-san's not here, either...
+Dialogue: 0,0:49:38.55,0:49:39.57,BottomCenter,,0000,0000,0000,,What's this?
+Dialogue: 0,0:49:40.03,0:49:41.10,BottomCenter,,0000,0000,0000,,A letter?
+Dialogue: 0,0:49:42.54,0:49:47.28,BottomCenter,,0000,0000,0000,,{\i1}Battle Lovers... Rather, members{\i0}\N{\i1}of the Earth Defense Club...{\i0}
+Dialogue: 0,0:49:47.36,0:49:50.02,BottomCenter,,0000,0000,0000,,{\i1}By the time you read this,{\i0}
+Dialogue: 0,0:49:50.10,0:49:54.42,BottomCenter,,0000,0000,0000,,{\i1}I will likely be completing the{\i0}\N{\i1}preparations for my return home.{\i0}
+Dialogue: 0,0:49:54.83,0:49:57.53,BottomCenter,,0000,0000,0000,,{\i1}Now that Earth is filled with love,{\i0}
+Dialogue: 0,0:49:57.61,0:50:01.35,BottomCenter,,0000,0000,0000,,{\i1}I must move on to a different planet.{\i0}
+Dialogue: 0,0:50:01.43,0:50:06.19,BottomCenter,,0000,0000,0000,,{\i1}There are still many planets in{\i0}\N{\i1}the universe{\i0}
+Dialogue: 0,0:50:06.27,0:50:08.90,BottomCenter,,0000,0000,0000,,{\i1}filled with hatred,{\i0}\N{\i1}fear, and indifference.{\i0}
+Dialogue: 0,0:50:08.98,0:50:12.66,BottomCenter,,0000,0000,0000,,{\i1}It seems my retirement{\i0}\N{\i1}is still a long way off.{\i0}
+Dialogue: 0,0:50:12.74,0:50:13.66,TopCenter,,0000,0000,0000,,Let us out! Let us out!
+Dialogue: 0,0:50:13.74,0:50:19.01,BottomCenter,,0000,0000,0000,,{\i1}If, in the future,{\i0}\N{\i1}the Earth is threatened by{\i0}\N{\i1}another loveless something,{\i0}
+Dialogue: 0,0:50:19.09,0:50:22.100,BottomCenter,,0000,0000,0000,,{\i1}I hope you will all think back on the days{\i0}
+Dialogue: 0,0:50:23.08,0:50:25.71,BottomCenter,,0000,0000,0000,,{\i1}you spent as heirs to the throne of love.{\i0}
+Dialogue: 0,0:51:01.27,0:51:03.20,BottomCenter,,0000,0000,0000,,Wom-san!
+Dialogue: 0,0:51:03.80,0:51:06.20,BottomCenter,,0000,0000,0000,,Wom-san!
+Dialogue: 0,0:51:06.72,0:51:08.03,BottomCenter,,0000,0000,0000,,Everyone!
+Dialogue: 0,0:51:08.11,0:51:11.85,BottomCenter,,0000,0000,0000,,What's wrong with you? How could\Nyou just sneak away like that?
+Dialogue: 0,0:51:12.44,0:51:16.13,BottomCenter,,0000,0000,0000,,You could stay another\Nday or two, couldn't you?
+Dialogue: 0,0:51:16.21,0:51:19.51,BottomCenter,,0000,0000,0000,,H-Here! Your favorite, spinach curry!
+Dialogue: 0,0:51:20.01,0:51:22.14,BottomCenter,,0000,0000,0000,,You'll come again, won't you?\NYou will, won't you?
+Dialogue: 0,0:51:22.22,0:51:24.22,BottomCenter,,0000,0000,0000,,Stay in touch! I'll keep my schedule open!
+Dialogue: 0,0:51:25.15,0:51:26.48,BottomCenter,,0000,0000,0000,,Thank you!
+Dialogue: 0,0:51:26.56,0:51:29.19,BottomCenter,,0000,0000,0000,,Wom-san, thanks for all the cuddles!
+Dialogue: 0,0:51:29.27,0:51:31.79,BottomCenter,,0000,0000,0000,,I'll never forget the cuddles we shared!
+Dialogue: 0,0:51:31.87,0:51:35.07,BottomCenter,,0000,0000,0000,,I'll never forget, either!
+Dialogue: 0,0:51:35.55,0:51:36.73,BottomCenter,,0000,0000,0000,,All of you...
+Dialogue: 0,0:51:37.11,0:51:39.42,BottomCenter,,0000,0000,0000,,Heirs to the throne of love...
+Dialogue: 0,0:51:39.50,0:51:43.11,BottomCenter,,0000,0000,0000,,Be well!
+Dialogue: 0,0:52:29.04,0:52:36.04,TopCenter,,0000,0000,0000,,As we spent our days doing trivial things
+Dialogue: 0,0:52:39.65,0:52:46.65,TopCenter,,0000,0000,0000,,I guess we always knew this day would come
+Dialogue: 0,0:52:50.27,0:52:55.50,TopCenter,,0000,0000,0000,,No matter how much everything else changes
+Dialogue: 0,0:52:55.58,0:53:00.86,TopCenter,,0000,0000,0000,,We've created something\Nthat won't ever change
+Dialogue: 0,0:53:00.94,0:53:07.94,TopCenter,,0000,0000,0000,,Which means we can walk forward,\Nalways knowing the way
+Dialogue: 0,0:53:11.68,0:53:18.68,TopCenter,,0000,0000,0000,,When you walk down that long staircase,\Nyou must never look back
+Dialogue: 0,0:53:22.28,0:53:27.54,TopCenter,,0000,0000,0000,,Let's take a step into a new future
+Dialogue: 0,0:53:27.62,0:53:34.12,TopCenter,,0000,0000,0000,,Embracing love
+Dialogue: 0,0:53:35.28,0:53:42.28,TopCenter,,0000,0000,0000,,The love born to my heart and yours
+Dialogue: 0,0:53:46.35,0:53:51.19,TopCenter,,0000,0000,0000,,It still connects us, powerfully
+Dialogue: 0,0:53:51.27,0:53:56.54,TopCenter,,0000,0000,0000,,So wipe away your tears
+Dialogue: 0,0:53:56.62,0:54:03.62,TopCenter,,0000,0000,0000,,This massive, massive future\Nopens up ahead of us
+Dialogue: 0,0:54:10.10,0:54:15.46,TopCenter,,0000,0000,0000,,I won't ever feel lonely
+Dialogue: 0,0:54:15.54,0:54:22.54,TopCenter,,0000,0000,0000,,Because we're connected by love
+Dialogue: 0,0:54:41.88,0:54:48.88,TopCenter,,0000,0000,0000,,The love born to my heart and yours
+Dialogue: 0,0:54:52.90,0:54:57.80,TopCenter,,0000,0000,0000,,It still connects us, powerfully
+Dialogue: 0,0:54:57.88,0:55:03.08,TopCenter,,0000,0000,0000,,So wipe away your tears
+Dialogue: 0,0:55:03.16,0:55:10.16,TopCenter,,0000,0000,0000,,Let's open up the massive,\Nmassive future ahead
+Dialogue: 0,0:55:16.89,0:55:22.18,TopCenter,,0000,0000,0000,,Once we've exchanged all our words of\Nthanks
+Dialogue: 0,0:55:22.26,0:55:29.26,TopCenter,,0000,0000,0000,,We'll walk on, with love
