@@ -1,0 +1,532 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: B1,Open Sans Semibold,58,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100,100,0,0,1,2,1,2,93,93,40,0
+Style: OS,Open Sans Semibold,33,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100,100,0,0,1,2,1,8,1,1,20,0
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Italics,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Ep Title,Open Sans Semibold,33,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100,100,0,0,1,2,1,3,227,93,27,0
+Style: Copy of Ep Title,Open Sans Semibold,33,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100,100,0,0,1,2,1,3,93,301,87,0
+Style: On Top,Open Sans Semibold,36,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100,100,0,0,1,2,1,8,27,27,29,0
+Style: Copy of OS,Open Sans Semibold,33,&H00FFFFFF,&H0000FFFF,&H00000000,&H7F404040,1,0,0,0,100,100,0,0,1,2,1,9,27,27,27,0
+Style: DefaultLow,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:04.39,0:00:07.60,Default,Default,0000,0000,0000,,Based on SAMURAI WARRIORS 4 \NKOEI TECMO GAMES CO., LTD.
+Dialogue: 0,0:00:59.22,0:01:01.93,Default,Default,0000,0000,0000,,It was a time of chaos.
+Dialogue: 0,0:01:02.85,0:01:08.94,Default,Default,0000,0000,0000,,Warriors from across Japan fought endlessly \Nfor the right to rule the country.
+Dialogue: 0,0:01:13.01,0:01:17.11,On Top,Default,0000,0000,0000,,Shingen Takeda
+Dialogue: 0,0:01:13.72,0:01:14.96,DefaultLow,Default,0000,0000,0000,,Among them, Shingen Takeda -
+Dialogue: 0,0:01:14.96,0:01:17.11,DefaultLow,,0000,0000,0000,,also known as the Tiger of Kai -
+Dialogue: 0,0:01:17.89,0:01:23.04,Default,Default,0000,0000,0000,,led the mightiest cavalry of the \Nage in his bid to seize power.
+Dialogue: 0,0:01:26.72,0:01:27.64,Default,Default,0000,0000,0000,,However...
+Dialogue: 0,0:01:27.69,0:01:31.63,Default,Default,0000,0000,0000,,Shingen Takeda 1521-1573
+Dialogue: 0,0:01:32.64,0:01:35.93,Default,Default,0000,0000,0000,,Shingen died before he \Ncould realize his ambition.
+Dialogue: 0,0:01:36.37,0:01:40.35,Default,Default,0000,0000,0000,,New forces, such as the Oda and \NTokugawa, then rose to prominence.
+Dialogue: 0,0:01:48.34,0:01:53.99,Default,Default,0000,0000,0000,,The Takeda's forces staked everything \Non a single battle, Nagashino.
+Dialogue: 0,0:01:55.67,0:01:59.03,DefaultLow,Default,0000,0000,0000,,Nagashino
+Dialogue: 0,0:01:59.77,0:02:02.83,Default,Default,0000,0000,0000,,They were met on the \Nfield by the forces of...
+Dialogue: 0,0:02:03.33,0:02:09.35,Default,Default,0000,0000,0000,,the Oda and the Tokugawa, armed with \N3000 rifles procured by Nobunaga.
+Dialogue: 0,0:02:47.97,0:02:48.79,Default,Default,0000,0000,0000,,Fire!
+Dialogue: 0,0:03:07.65,0:03:11.04,Default,Default,0000,0000,0000,,How easily the mighty Takeda cavalry fall!
+Dialogue: 0,0:03:09.25,0:03:14.05,Default,Default,0000,0000,0000,,Ieyasu Tokugawa
+Dialogue: 0,0:03:11.53,0:03:13.43,Default,Default,0000,0000,0000,,This will change everything.
+Dialogue: 0,0:03:13.43,0:03:14.06,Default,Default,0000,0000,0000,,Yes.
+Dialogue: 0,0:03:33.01,0:03:34.00,Default,Default,0000,0000,0000,,Who's that?
+Dialogue: 0,0:03:36.75,0:03:39.21,Default,Default,0000,0000,0000,,We need only take Nobunaga's head!
+Dialogue: 0,0:03:44.64,0:03:48.03,Default,Default,0000,0000,0000,,We live but one life.
+Dialogue: 0,0:03:48.03,0:03:51.74,Default,,0000,0000,0000,,There is nothing that does not decay.
+Dialogue: 0,0:03:52.75,0:03:57.09,DefaultLow,Default,0000,0000,0000,,Nobunaga Oda
+Dialogue: 0,0:04:19.92,0:04:21.26,Default,Default,0000,0000,0000,,And you are?
+Dialogue: 0,0:04:22.49,0:04:26.71,On Top,Default,0000,0000,0000,,Nobuyuki Sanada
+Dialogue: 0,0:04:22.59,0:04:25.27,DefaultLow,Default,0000,0000,0000,,Nobuyuki Sanada, retainer of the Takeda!
+Dialogue: 0,0:04:27.81,0:04:32.14,On Top,Default,0000,0000,0000,,Yukimura Sanada
+Dialogue: 0,0:04:28.06,0:04:30.79,DefaultLow,Default,0000,0000,0000,,And Yukimura Sanada!
+Dialogue: 0,0:04:32.54,0:04:35.39,Default,Default,0000,0000,0000,,Is that so?
+Dialogue: 0,0:04:46.97,0:04:56.24,Default,Default,0000,0000,0000,,SAMURAI WARRIORS: Legend of the Sanada
+Dialogue: 0,0:04:58.72,0:05:02.81,Default,Default,0000,0000,0000,,The valiant efforts of the \NSanada brothers were in vain...
+Dialogue: 0,0:05:02.80,0:05:04.59,Default,Default,0000,0000,0000,,and defeat at Nagashino
+Dialogue: 0,0:05:04.59,0:05:07.95,Default,,0000,0000,0000,,and Mt. Tenmoku led to the \Nobliteration of the Takeda.
+Dialogue: 0,0:05:08.57,0:05:13.35,Default,Default,0000,0000,0000,,Nobuyuki and Yukimura were forced \Nto flee for their lives...
+Dialogue: 0,0:05:16.10,0:05:19.02,Default,Default,0000,0000,0000,,We failed to defend the Takeda!
+Dialogue: 0,0:05:20.44,0:05:21.65,Default,Default,0000,0000,0000,,Yukimura.
+Dialogue: 0,0:05:22.27,0:05:27.81,Default,Default,0000,0000,0000,,That the Takeda should be wiped out, \Nso quickly after losing our lord!
+Dialogue: 0,0:05:29.82,0:05:32.20,Default,Default,0000,0000,0000,,We must think only of our survival now.
+Dialogue: 0,0:05:33.05,0:05:35.08,Default,Default,0000,0000,0000,,Survive, and do what?
+Dialogue: 0,0:05:36.34,0:05:40.33,Default,Default,0000,0000,0000,,With the loss of the Takeda, what \Ncan the Sanada hope to achieve now?
+Dialogue: 0,0:05:40.69,0:05:42.71,Default,Default,0000,0000,0000,,You've got it wrong. We...
+Dialogue: 0,0:05:43.46,0:05:47.13,Default,Default,0000,0000,0000,,The Oda forces are closing in! We must flee!
+Dialogue: 0,0:05:51.45,0:05:52.30,Default,Default,0000,0000,0000,,Run!
+Dialogue: 0,0:05:56.76,0:05:57.51,Default,Default,0000,0000,0000,,Yukimura!
+Dialogue: 0,0:06:27.71,0:06:28.71,Default,Default,0000,0000,0000,,Ah!
+Dialogue: 0,0:06:48.77,0:06:51.32,Default,Default,0000,0000,0000,,Yukimura, what were you thinking?
+Dialogue: 0,0:06:52.65,0:06:54.66,Default,Default,0000,0000,0000,,You just rushed in to battle
+Dialogue: 0,0:06:54.66,0:06:57.75,Default,,0000,0000,0000,,without caring for our wounded \Nor checking enemy numbers.
+Dialogue: 0,0:06:58.27,0:06:59.87,Default,Default,0000,0000,0000,,Are you trying to get yourself killed?
+Dialogue: 0,0:07:00.82,0:07:04.28,Default,Default,0000,0000,0000,,How can I hope to live with this shame?!
+Dialogue: 0,0:07:04.28,0:07:08.21,Default,Default,0000,0000,0000,,Now the Takeda are gone, shouldn't \Nthe Sanada share that same fate?
+Dialogue: 0,0:07:09.33,0:07:12.72,Default,Default,0000,0000,0000,,Have you forgotten the resolve \Nof the Sanada, Brother?
+Dialogue: 0,0:07:12.96,0:07:17.10,Default,Default,0000,0000,0000,,To give these six coins to the \Nboatman and cross the River Styx?
+Dialogue: 0,0:07:17.38,0:07:18.34,Default,Default,0000,0000,0000,,You idiot!
+Dialogue: 0,0:07:19.34,0:07:22.27,Default,Default,0000,0000,0000,,These coins represent a strong heart,
+Dialogue: 0,0:07:22.27,0:07:25.22,Default,Default,0000,0000,0000,,willing to face any enemy, any \Nperil, without fear of death!
+Dialogue: 0,0:07:26.54,0:07:30.49,Default,Default,0000,0000,0000,,They are for living, to be paid \Nfor the survival of the Sanada!
+Dialogue: 0,0:07:32.63,0:07:35.52,Default,Default,0000,0000,0000,,The Sanada will carry on \Nthe soul of the Takeda!
+Dialogue: 0,0:07:36.78,0:07:38.61,Default,Default,0000,0000,0000,,Our fight is only just beginning.
+Dialogue: 0,0:07:39.19,0:07:42.32,Default,Default,0000,0000,0000,,That's why we must survive, no matter what!
+Dialogue: 0,0:07:42.87,0:07:44.32,Default,Default,0000,0000,0000,,Brother...
+Dialogue: 0,0:07:46.99,0:07:50.15,Default,Default,0000,0000,0000,,Yukimura, fight with me \N- in order to protect
+Dialogue: 0,0:07:50.72,0:07:52.01,Default,,0000,0000,0000,,the soul of the Sanada.
+Dialogue: 0,0:07:52.64,0:07:54.69,Default,Default,0000,0000,0000,,We will need your strength.
+Dialogue: 0,0:07:57.88,0:08:01.64,Default,Default,0000,0000,0000,,I'm sorry for being so reckless, Brother.
+Dialogue: 0,0:08:02.84,0:08:07.19,Default,Default,0000,0000,0000,,Let's return to our homeland, \Nand build a castle there.
+Dialogue: 0,0:08:07.77,0:08:08.86,Default,Default,0000,0000,0000,,A castle?
+Dialogue: 0,0:08:09.89,0:08:12.57,Default,Default,0000,0000,0000,,We shall build a place \Nfor the Sanada to live.
+Dialogue: 0,0:08:13.12,0:08:14.86,Default,,0000,0000,0000,,The two of us.
+Dialogue: 0,0:08:15.97,0:08:18.65,Default,Default,0000,0000,0000,,A castle for the Sanada...
+Dialogue: 0,0:08:36.49,0:08:37.96,Default,Default,0000,0000,0000,,A few months later,
+Dialogue: 0,0:08:38.55,0:08:42.22,Default,Default,0000,0000,0000,,Nobunaga met a violent end \Nat Honnōji in Kyōto,
+Dialogue: 0,0:08:42.39,0:08:45.94,Default,Default,0000,0000,0000,,betrayed by his retainer Mitsuhide Akechi.
+Dialogue: 0,0:08:54.84,0:08:58.49,DefaultLow,Default,0000,0000,0000,,Mitsuhide Akechi
+Dialogue: 0,0:08:58.93,0:09:01.89,Default,Default,0000,0000,0000,,Mitsuhide was in turn defeated \Nby Hideyoshi Hashiba,
+Dialogue: 0,0:09:00.43,0:09:04.16,DefaultLow,Default,0000,0000,0000,,Hideyoshi Hashiba
+Dialogue: 0,0:09:01.89,0:09:04.16,Default,Default,0000,0000,0000,,who then opened the door to a new age...
+Dialogue: 0,0:09:04.65,0:09:07.56,Default,Default,0000,0000,0000,,by declaring his own intent to rule.
+Dialogue: 0,0:09:18.34,0:09:20.43,DefaultLow,Default,0000,0000,0000,,Ueda Castle
+Dialogue: 0,0:09:37.14,0:09:40.06,Default,Default,0000,0000,0000,,We've built a fine castle, Brother!
+Dialogue: 0,0:09:40.06,0:09:42.20,Default,Default,0000,0000,0000,,Yes. A castle for the Sanada.
+Dialogue: 0,0:09:43.06,0:09:46.91,Default,Default,0000,0000,0000,,Now we have to protect this \Ncastle together, Yukimura.
+Dialogue: 0,0:09:47.31,0:09:48.73,Default,Default,0000,0000,0000,,Yes, Brother!
+Dialogue: 0,0:09:57.03,0:09:58.12,Default,Default,0000,0000,0000,,Brother...
+Dialogue: 0,0:10:14.26,0:10:16.22,Default,Default,0000,0000,0000,,Is that all for today?
+Dialogue: 0,0:10:19.65,0:10:21.01,Default,Default,0000,0000,0000,,Oh, it's only you.  		Kunoichi
+Dialogue: 0,0:10:21.01,0:10:23.08,Default,Default,0000,0000,0000,,Something on your mind?
+Dialogue: 0,0:10:23.78,0:10:26.03,Default,Default,0000,0000,0000,,Our castle is finished,
+Dialogue: 0,0:10:26.03,0:10:30.07,Default,Default,0000,0000,0000,,but sometimes Nobuyuki \Nstill looks so worried.
+Dialogue: 0,0:10:30.44,0:10:35.67,Default,Default,0000,0000,0000,,The incident at Honnōji \Nhas got everyone riled up.
+Dialogue: 0,0:10:36.41,0:10:40.58,Default,Default,0000,0000,0000,,Surrounded by the might of the \NTokugawa, the Hōjō and the Uesugi,
+Dialogue: 0,0:10:40.58,0:10:42.78,Default,Default,0000,0000,0000,,the Sanada seem too small to survive.
+Dialogue: 0,0:10:43.16,0:10:47.25,Default,Default,0000,0000,0000,,Thoughts of our future must \Nweigh heavily on my brother.
+Dialogue: 0,0:10:49.50,0:10:50.38,Default,Default,0000,0000,0000,,Brother...
+Dialogue: 0,0:11:21.11,0:11:23.03,Default,Default,0000,0000,0000,,You've become strong, Yukimura.
+Dialogue: 0,0:11:23.35,0:11:25.35,Default,Default,0000,0000,0000,,Thank you for saying so, Brother!
+Dialogue: 0,0:11:25.87,0:11:30.42,Default,Default,0000,0000,0000,,I want to fight the Uesugi alongside \Nour lord as quickly as I can!
+Dialogue: 0,0:11:30.84,0:11:33.35,Default,Default,0000,0000,0000,,That's good, but the Uesugi are very strong.
+Dialogue: 0,0:11:33.88,0:11:36.94,Default,Default,0000,0000,0000,,Are you saying the Uesugi \Nare stronger than our lord?
+Dialogue: 0,0:11:36.94,0:11:37.92,Default,Default,0000,0000,0000,,No.
+Dialogue: 0,0:11:38.51,0:11:42.98,Default,Default,0000,0000,0000,,But when the Imagawa and Hōjō \Ncut off our supplies of salt...
+Dialogue: 0,0:11:43.36,0:11:47.03,Default,Default,0000,0000,0000,,it was the Uesugi who provided \Nsalt to the people of the Takeda.
+Dialogue: 0,0:11:47.30,0:11:49.08,Default,Default,0000,0000,0000,,The Uesugi, our greatest foe?
+Dialogue: 0,0:11:49.39,0:11:50.27,Default,Default,0000,0000,0000,,Yes.
+Dialogue: 0,0:11:50.48,0:11:53.85,Default,Default,0000,0000,0000,,To never abandon those in need, \Neven if they are your enemy.
+Dialogue: 0,0:11:54.26,0:11:57.54,Default,Default,0000,0000,0000,,That's another kind of strength, \Ndifferent from physical strength.
+Dialogue: 0,0:11:58.49,0:12:00.51,Default,Default,0000,0000,0000,,Do you understand, Yukimura?
+Dialogue: 0,0:12:00.87,0:12:02.53,Default,Default,0000,0000,0000,,Yes, Brother!
+Dialogue: 0,0:12:06.08,0:12:07.68,Default,Default,0000,0000,0000,,Okay, I've made up my mind.
+Dialogue: 0,0:12:08.73,0:12:10.22,Default,Default,0000,0000,0000,,Ah, Lord Yukimura!
+Dialogue: 0,0:12:13.80,0:12:15.02,Default,Default,0000,0000,0000,,
+Dialogue: 0,0:12:20.09,0:12:21.10,Default,Default,0000,0000,0000,,Brother.
+Dialogue: 0,0:12:30.06,0:12:31.62,Default,Default,0000,0000,0000,,What is it, Yukimura?
+Dialogue: 0,0:12:34.35,0:12:37.73,Default,Default,0000,0000,0000,,Brother, I've decided to go to the Uesugi.
+Dialogue: 0,0:12:37.93,0:12:38.96,Default,Default,0000,0000,0000,,The Uesugi?
+Dialogue: 0,0:12:39.48,0:12:44.02,Default,Default,0000,0000,0000,,Defending our land surrounded by \Nthe Tokugawa, Hōjō and Uesugi...
+Dialogue: 0,0:12:44.02,0:12:46.06,Default,Default,0000,0000,0000,,will not be easy.
+Dialogue: 0,0:12:46.06,0:12:49.41,Default,Default,0000,0000,0000,,The Uesugi, who fought on \Nequal footing with our lord,
+Dialogue: 0,0:12:49.41,0:12:50.97,Default,,0000,0000,0000,,would be a fine ally.
+Dialogue: 0,0:12:51.53,0:12:54.12,Default,Default,0000,0000,0000,,I'll offer myself to the \NUesugi as a hostage,
+Dialogue: 0,0:12:54.12,0:12:56.10,Default,,0000,0000,0000,,and protect the Sanada from the rear.
+Dialogue: 0,0:12:56.58,0:12:59.58,Default,Default,0000,0000,0000,,As a hostage? Do you know what you're saying?
+Dialogue: 0,0:12:59.58,0:13:00.32,Default,Default,0000,0000,0000,,Yes.
+Dialogue: 0,0:13:01.04,0:13:04.00,Default,Default,0000,0000,0000,,You'll be putting your life \Nin the Uesugi's hands!
+Dialogue: 0,0:13:04.28,0:13:07.51,Default,Default,0000,0000,0000,,I know. This is all to protect the Sanada.
+Dialogue: 0,0:13:07.84,0:13:09.83,Default,Default,0000,0000,0000,,I've made up my mind.
+Dialogue: 0,0:13:11.26,0:13:15.11,Default,Default,0000,0000,0000,,They are righteous enough to \Nsend salt to their enemies.
+Dialogue: 0,0:13:15.11,0:13:16.77,Default,Default,0000,0000,0000,,They will treat me well.
+Dialogue: 0,0:13:18.73,0:13:19.84,Default,Default,0000,0000,0000,,Yukimura!
+Dialogue: 0,0:13:21.02,0:13:25.57,Default,Default,0000,0000,0000,,My heart shall be here with you, Brother.
+Dialogue: 0,0:13:35.41,0:13:37.94,Default,Default,0000,0000,0000,,Farewell, Brother!
+Dialogue: 0,0:13:38.33,0:13:40.56,Default,Default,0000,0000,0000,,Yukimura, take care of yourself!
+Dialogue: 0,0:13:40.91,0:13:41.75,Default,Default,0000,0000,0000,,I will.
+Dialogue: 0,0:13:52.72,0:13:53.72,Default,Default,0000,0000,0000,,Yukimura!
+Dialogue: 0,0:13:55.94,0:14:00.35,Default,Default,0000,0000,0000,,The cherry blossoms may fall, \Nbut they will bloom every year.
+Dialogue: 0,0:14:00.75,0:14:03.80,Default,Default,0000,0000,0000,,Let us enjoy Ueda's blossoms \Nagain together, one day!
+Dialogue: 0,0:14:06.56,0:14:07.48,Default,Default,0000,0000,0000,,Do you understand?
+Dialogue: 0,0:14:09.23,0:14:10.03,Default,Default,0000,0000,0000,,Yes!
+Dialogue: 0,0:14:20.66,0:14:21.75,Default,Default,0000,0000,0000,,You mustn't fall.
+Dialogue: 0,0:14:28.90,0:14:31.28,Default,Default,0000,0000,0000,,My last time seeing these mountains...
+Dialogue: 0,0:14:31.91,0:14:33.95,Default,,0000,0000,0000,,You're not thinking that, are you?
+Dialogue: 0,0:14:36.55,0:14:39.26,Default,Default,0000,0000,0000,,You're going to see the blossoms \Nwith Lord Nobuyuki again, right?
+Dialogue: 0,0:14:39.60,0:14:41.67,Default,Default,0000,0000,0000,,You don't have time to die!
+Dialogue: 0,0:14:42.13,0:14:44.09,Default,Default,0000,0000,0000,,Yes, you're right.
+Dialogue: 0,0:14:44.62,0:14:48.84,Default,Default,0000,0000,0000,,The Uesugi's Mt. Kasuga Castle \Nis very well defended.
+Dialogue: 0,0:14:49.17,0:14:52.14,Default,Default,0000,0000,0000,,That won't stop me, of course!
+Dialogue: 0,0:14:52.45,0:14:54.10,Default,Default,0000,0000,0000,,No need to be reckless.
+Dialogue: 0,0:14:54.10,0:14:55.06,Default,Default,0000,0000,0000,,Yes, there is!
+Dialogue: 0,0:14:55.06,0:14:57.35,Default,Default,0000,0000,0000,,I'm your ninja, Lord Yukimura, after all!
+Dialogue: 0,0:14:58.87,0:15:00.23,Default,Default,0000,0000,0000,,I'll be counting on you.
+Dialogue: 0,0:15:00.66,0:15:01.54,Default,Default,0000,0000,0000,,No problem!
+Dialogue: 0,0:15:02.75,0:15:05.71,Default,Default,0000,0000,0000,,Kenshin Uesugi, known as \Nthe personification of the
+Dialogue: 0,0:15:05.71,0:15:07.86,Default,,0000,0000,0000,,God of War, had passed away,
+Dialogue: 0,0:15:08.26,0:15:14.32,On Top,Default,0000,0000,0000,,leaving command to his adopted son,  \NKagekatsu, who now ruled Echigo.
+Dialogue: 0,0:15:11.34,0:15:14.32,DefaultLow,Default,0000,0000,0000,,Mt. Kasuga Castle
+Dialogue: 0,0:15:26.35,0:15:30.63,DefaultLow,Default,0000,0000,0000,,Kagekatsu Uesugi
+Dialogue: 0,0:15:57.00,0:15:59.08,Default,Default,0000,0000,0000,,Kanetsugu, handle this.
+Dialogue: 0,0:15:59.55,0:16:00.54,Default,Default,0000,0000,0000,,My lord.
+Dialogue: 0,0:16:07.69,0:16:10.11,Default,Default,0000,0000,0000,,Lord Kagekatsu has taken a liking to you.
+Dialogue: 0,0:16:14.34,0:16:15.93,Default,Default,0000,0000,0000,,Really?
+Dialogue: 0,0:16:15.93,0:16:18.97,Default,Default,0000,0000,0000,,Yes. He has much love in his heart.
+Dialogue: 0,0:16:18.97,0:16:20.47,Default,Default,0000,0000,0000,,Love
+Dialogue: 0,0:16:21.31,0:16:22.10,Default,Default,0000,0000,0000,,He does?
+Dialogue: 0,0:16:23.42,0:16:25.83,DefaultLow,Default,0000,0000,0000,,I am Kanetsugu Naoe.
+Dialogue: 0,0:16:23.87,0:16:27.93,Default,Default,0000,0000,0000,,Kanetsugu Naoe
+Dialogue: 0,0:16:29.22,0:16:30.57,Default,Default,0000,0000,0000,,Such heavy mist.
+Dialogue: 0,0:16:31.09,0:16:33.04,Default,Default,0000,0000,0000,,It's because this is a mountain castle.
+Dialogue: 0,0:16:38.82,0:16:39.68,Default,Default,0000,0000,0000,,A horned demon?
+Dialogue: 0,0:16:52.13,0:16:53.09,Default,Default,0000,0000,0000,,The mist...!
+Dialogue: 0,0:16:57.63,0:16:59.51,Default,Default,0000,0000,0000,,There you are, Mitsunari.
+Dialogue: 0,0:17:00.14,0:17:03.43,Default,Default,0000,0000,0000,,Mitsunari Ishida, one of Lord \NHideyoshi's most trusted men?
+Dialogue: 0,0:17:03.43,0:17:04.89,Default,Default,0000,0000,0000,,Yes, that's him.
+Dialogue: 0,0:17:05.42,0:17:07.31,Default,Default,0000,0000,0000,,What brings you to Mt. Kasuga Castle?
+Dialogue: 0,0:17:07.81,0:17:09.90,DefaultLow,Default,0000,0000,0000,,Nothing that concerns you.
+Dialogue: 0,0:17:08.38,0:17:12.43,On Top,Default,0000,0000,0000,,Mitsunari Ishida
+Dialogue: 0,0:17:09.93,0:17:11.94,DefaultLow,Default,0000,0000,0000,,He's here to see me.
+Dialogue: 0,0:17:11.94,0:17:12.44,DefaultLow,Default,0000,0000,0000,,No, I'm not!
+Dialogue: 0,0:17:12.89,0:17:13.80,Default,Default,0000,0000,0000,,No need to be embarrassed.
+Dialogue: 0,0:17:13.80,0:17:14.95,Default,,0000,0000,0000,,I'm not!
+Dialogue: 0,0:17:14.95,0:17:18.11,Default,Default,0000,0000,0000,,Of course, let me introduce you. This is...
+Dialogue: 0,0:17:18.11,0:17:19.12,Default,Default,0000,0000,0000,,Sanada, right?
+Dialogue: 0,0:17:20.20,0:17:21.66,Default,Default,0000,0000,0000,,I am Yukimura Sanada.
+Dialogue: 0,0:17:22.45,0:17:25.00,Default,Default,0000,0000,0000,,As I expected, the Sanada \Nhave chosen the Uesugi.
+Dialogue: 0,0:17:25.00,0:17:26.37,Default,Default,0000,0000,0000,,You expected this?
+Dialogue: 0,0:17:26.83,0:17:31.88,Default,Default,0000,0000,0000,,You once served the Takeda, so I \Nknew you would choose the Uesugi.
+Dialogue: 0,0:17:33.55,0:17:36.59,Default,Default,0000,0000,0000,,The Uesugi have both salt \Nand love, after all!
+Dialogue: 0,0:17:36.59,0:17:38.35,Default,Default,0000,0000,0000,,Love has nothing to do with it.
+Dialogue: 0,0:17:38.35,0:17:41.72,Default,Default,0000,0000,0000,,What?! Love is the most \Nimportant thing of all.
+Dialogue: 0,0:17:41.72,0:17:43.78,Default,Default,0000,0000,0000,,Hey. Get your hands off me!
+Dialogue: 0,0:17:43.78,0:17:44.75,Default,Default,0000,0000,0000,,No need to be embarrassed.
+Dialogue: 0,0:17:44.75,0:17:46.02,Default,,0000,0000,0000,,I'm not!
+Dialogue: 0,0:17:46.99,0:17:48.63,Default,Default,0000,0000,0000,,These guys are weird.
+Dialogue: 0,0:17:57.65,0:18:01.58,Default,Default,0000,0000,0000,,Tadakatsu. The Sanada have made a move?
+Dialogue: 0,0:18:01.95,0:18:06.66,On Top,Default,0000,0000,0000,,Yes. The second son, Yukimura, \Nhas gone to the Uesugi.
+Dialogue: 0,0:18:03.01,0:18:07.29,DefaultLow,Default,0000,0000,0000,,\NIna                                               Tadakatsu Honda
+Dialogue: 0,0:18:07.93,0:18:12.38,Default,Default,0000,0000,0000,,We saw the Sanada brothers \Nat the Battle of Nagashino.
+Dialogue: 0,0:18:12.72,0:18:14.00,Default,Default,0000,0000,0000,,Did we not, Ina?
+Dialogue: 0,0:18:14.63,0:18:15.51,Default,Default,0000,0000,0000,,Yes, my lord.
+Dialogue: 0,0:18:15.95,0:18:20.51,Default,Default,0000,0000,0000,,Let us see just how strong \Nthese brothers are.
+Dialogue: 0,0:18:32.15,0:18:36.63,Default,Default,0000,0000,0000,,The region of Numata is to be handed \Nimmediately over to the Hōjō,
+Dialogue: 0,0:18:36.63,0:18:38.82,Default,Default,0000,0000,0000,,by order of Lord Ieyasu.
+Dialogue: 0,0:18:39.20,0:18:41.20,Default,Default,0000,0000,0000,,What? Numata?
+Dialogue: 0,0:18:41.57,0:18:44.79,Default,Default,0000,0000,0000,,If we do not have your \Nreply within ten days...
+Dialogue: 0,0:18:46.12,0:18:48.37,Default,Default,0000,0000,0000,,You know what will happen.
+Dialogue: 0,0:18:58.30,0:19:01.69,Default,Default,0000,0000,0000,,How can the Tokugawa be so unreasonable?
+Dialogue: 0,0:19:02.32,0:19:06.69,Default,Default,0000,0000,0000,,The Hōjō sided with them \Nat the Battle of Nagakute.
+Dialogue: 0,0:19:07.01,0:19:08.10,Default,Default,0000,0000,0000,,This must be payment for that.
+Dialogue: 0,0:19:09.81,0:19:10.89,Default,Default,0000,0000,0000,,However...
+Dialogue: 0,0:19:18.53,0:19:21.95,Default,Default,0000,0000,0000,,Years ago, at the Battle of Mikatagahara,
+Dialogue: 0,0:19:21.95,0:19:26.28,Default,Default,0000,0000,0000,,Lord Ieyasu was badly defeated by \Nthe Takeda Army, led by our lord.
+Dialogue: 0,0:19:27.79,0:19:29.25,Default,Default,0000,0000,0000,,With our forces in pursuit,
+Dialogue: 0,0:19:29.48,0:19:34.00,Default,Default,0000,0000,0000,,the Tokugawa's men gave their lives \Nto allow their lord's retreat.
+Dialogue: 0,0:19:35.63,0:19:38.76,Default,Default,0000,0000,0000,,Though many died to save him,
+Dialogue: 0,0:19:39.13,0:19:43.16,Default,Default,0000,0000,0000,,Ieyasu fled without looking back once.
+Dialogue: 0,0:19:47.81,0:19:49.68,Default,Default,0000,0000,0000,,Ieyasu Tokugawa.
+Dialogue: 0,0:19:50.68,0:19:54.68,Default,Default,0000,0000,0000,,Is he a villain, bereft of \Nmercy and justice, or maybe...
+Dialogue: 0,0:19:55.73,0:19:56.86,Default,Default,0000,0000,0000,,A tanuki.
+Dialogue: 0,0:19:59.07,0:20:00.37,Default,Default,0000,0000,0000,,I was thinking the same thing.
+Dialogue: 0,0:20:00.79,0:20:03.20,Default,Default,0000,0000,0000,,I'm not talking about his appearance.
+Dialogue: 0,0:20:03.20,0:20:05.07,Default,Default,0000,0000,0000,,And I was only joking!
+Dialogue: 0,0:20:05.40,0:20:09.08,Default,Default,0000,0000,0000,,Master Mitsunari, why do you call him that?
+Dialogue: 0,0:20:09.72,0:20:13.05,Default,Default,0000,0000,0000,,Because, while pretending to \Nplay along with Lord Hideyoshi,
+Dialogue: 0,0:20:13.05,0:20:16.79,Default,Default,0000,0000,0000,,he secretly awaits his chance to \Ntry and take the land for himself.
+Dialogue: 0,0:20:17.20,0:20:19.13,Default,Default,0000,0000,0000,,He's a sly, conniving tanuki.
+Dialogue: 0,0:20:20.13,0:20:24.47,Default,Default,0000,0000,0000,,Yes. After Shinano, he'll \Nsurely come for Echigo.
+Dialogue: 0,0:20:25.05,0:20:27.72,Default,Default,0000,0000,0000,,How will the Sanada deal with Ieyasu?
+Dialogue: 0,0:20:28.05,0:20:29.60,Default,,0000,0000,0000,,This will be interesting.
+Dialogue: 0,0:20:32.02,0:20:36.06,Default,Default,0000,0000,0000,,We won Numata in battle, and \Nhave ruled it well ever since.
+Dialogue: 0,0:20:37.11,0:20:40.36,Default,Default,0000,0000,0000,,Yet now we have to hand it \Nover to the Hōjō? Never!
+Dialogue: 0,0:20:40.73,0:20:44.75,Default,Default,0000,0000,0000,,The difference in strength between \Nthe Sanada and the Tokugawa is clear.
+Dialogue: 0,0:20:44.75,0:20:49.33,Default,Default,0000,0000,0000,,Fight, and you shall surely lose.
+Dialogue: 0,0:20:52.12,0:20:53.79,Default,Default,0000,0000,0000,,My apologies, Yukimura.
+Dialogue: 0,0:20:54.00,0:20:58.67,Default,Default,0000,0000,0000,,Mitsunari can be blunt, and that \Noften leads to misunderstandings.
+Dialogue: 0,0:20:59.13,0:21:02.80,Default,Default,0000,0000,0000,,In reality, he's overflowing with love.
+Dialogue: 0,0:21:03.13,0:21:04.92,Default,Default,0000,0000,0000,,Enough of that.
+Dialogue: 0,0:21:04.92,0:21:06.42,Default,Default,0000,0000,0000,,No need to be embarrassed.
+Dialogue: 0,0:21:06.42,0:21:07.39,Default,,0000,0000,0000,,I'm not!
+Dialogue: 0,0:21:09.93,0:21:12.02,Default,Default,0000,0000,0000,,So? What will the Sanada do?
+Dialogue: 0,0:21:13.14,0:21:16.39,Default,Default,0000,0000,0000,,Fight to the death, six coins in hand?
+Dialogue: 0,0:21:19.15,0:21:22.99,Default,Default,0000,0000,0000,,No. My brother will never do that.
+Dialogue: 0,0:21:25.40,0:21:27.63,Default,Default,0000,0000,0000,,In order to defend the soul of the Sanada,
+Dialogue: 0,0:21:27.63,0:21:29.50,Default,,0000,0000,0000,,we must survive, no matter what.
+Dialogue: 0,0:21:29.86,0:21:31.87,Default,Default,0000,0000,0000,,Those were my brother's words to me.
+Dialogue: 0,0:21:32.79,0:21:36.12,Default,Default,0000,0000,0000,,I believe in him.
+Dialogue: 0,0:21:42.13,0:21:45.26,Default,Default,0000,0000,0000,,Obeying the Tokugawa will keep us safe.
+Dialogue: 0,0:21:45.26,0:21:47.49,Default,,0000,0000,0000,,But is that really the right move?
+Dialogue: 0,0:21:48.32,0:21:49.59,Default,Default,0000,0000,0000,,Lord Nobuyuki!
+Dialogue: 0,0:21:52.34,0:21:54.73,Default,Default,0000,0000,0000,,Lord Nobuyuki, Lord Nobuyuki!
+Dialogue: 0,0:21:55.03,0:21:57.46,Default,Default,0000,0000,0000,,Ah, Lord Nobuyuki.
+Dialogue: 0,0:22:13.48,0:22:16.37,Default,Default,0000,0000,0000,,If there is fighting, \Nour people will suffer.
+Dialogue: 0,0:22:16.37,0:22:17.73,Default,,0000,0000,0000,,Their fields will be destroyed.
+Dialogue: 0,0:22:19.64,0:22:20.46,Default,Default,0000,0000,0000,,But...
+Dialogue: 0,0:22:34.85,0:22:36.92,Default,Default,0000,0000,0000,,Who goes there? Stop!
+Dialogue: 0,0:22:37.84,0:22:39.51,Default,Default,0000,0000,0000,,My apologies.
+Dialogue: 0,0:22:40.34,0:22:42.77,Default,Default,0000,0000,0000,,I didn't realize there was anyone here.
+Dialogue: 0,0:22:44.12,0:22:45.03,Default,Default,0000,0000,0000,,I know you!
+Dialogue: 0,0:22:45.35,0:22:46.64,Default,Default,0000,0000,0000,,Sanada...
+Dialogue: 0,0:22:48.90,0:22:50.40,Default,Default,0000,0000,0000,,Yes, Nobuyuki Sanada.
+Dialogue: 0,0:22:50.98,0:22:55.32,Default,Default,0000,0000,0000,,You were with the Tokugawa at Nagashino.
+Dialogue: 0,0:22:58.64,0:23:02.46,Default,Default,0000,0000,0000,,I am Ina, retainer of the Tokugawa \Nand daughter of Tadakatsu Honda.
+Dialogue: 0,0:23:03.41,0:23:07.00,Default,Default,0000,0000,0000,,I'm told you're yet to make \Na reply concerning Numata.
+Dialogue: 0,0:23:07.82,0:23:08.77,Default,,0000,0000,0000,,Why?
+Dialogue: 0,0:23:09.58,0:23:14.05,Default,Default,0000,0000,0000,,I wish to protect the house of \NSanada, our lands, and our people.
+Dialogue: 0,0:23:14.71,0:23:18.07,Default,Default,0000,0000,0000,,If you obey Lord Ieyasu, a \Npeaceful future is assured.
+Dialogue: 0,0:23:18.34,0:23:20.27,Default,Default,0000,0000,0000,,Why consider anything else?
+Dialogue: 0,0:23:20.77,0:23:23.35,Default,Default,0000,0000,0000,,You think I should give up my lands?
+Dialogue: 0,0:23:23.63,0:23:25.23,Default,Default,0000,0000,0000,,For the sake of the Sanada, yes.
+Dialogue: 0,0:23:25.56,0:23:30.15,Default,Default,0000,0000,0000,,But if I do what the Tokugawa say \Nand give our lands to the Hōjō,
+Dialogue: 0,0:23:30.15,0:23:32.07,Default,Default,0000,0000,0000,,the soul of the Sanada will be lost.
+Dialogue: 0,0:23:32.55,0:23:35.91,Default,Default,0000,0000,0000,,Go against us, and the \NTokugawa will attack you.
+Dialogue: 0,0:23:39.51,0:23:44.03,Default,Default,0000,0000,0000,,If we lose our soul, then keeping \Nour name will be meaningless.
+Dialogue: 0,0:23:45.16,0:23:47.59,Default,Default,0000,0000,0000,,We won't be the true Sanada anymore!
+Dialogue: 0,0:23:49.83,0:23:53.18,Default,Default,0000,0000,0000,,You don't understand the scale \Nof what Lord Ieyasu is thinking.
+Dialogue: 0,0:23:53.71,0:23:55.18,Default,Default,0000,0000,0000,,Scale?
+Dialogue: 0,0:23:55.48,0:24:00.84,Default,Default,0000,0000,0000,,Lord Ieyasu isn't fighting \Nfor just a single house.
+Dialogue: 0,0:24:00.84,0:24:02.51,Default,Default,0000,0000,0000,,What do you mean?
+Dialogue: 0,0:24:03.10,0:24:05.19,Default,,0000,0000,0000,,What is he thinking of?
+Dialogue: 0,0:24:05.81,0:24:07.72,Default,Default,0000,0000,0000,,I cannot speak for him on this subject.
+Dialogue: 0,0:24:08.02,0:24:11.32,Default,Default,0000,0000,0000,,If you wish to find out, \Nsubmit to Lord Ieyasu.
+Dialogue: 0,0:24:14.19,0:24:16.37,Default,Default,0000,0000,0000,,I cannot do that.
+Dialogue: 0,0:24:17.32,0:24:18.12,Default,Default,0000,0000,0000,,Why?
+Dialogue: 0,0:24:18.86,0:24:21.90,Default,Default,0000,0000,0000,,If Lord Ieyasu is thinking so big,
+Dialogue: 0,0:24:22.35,0:24:26.08,Default,Default,0000,0000,0000,,the Sanada definitely cannot \Nafford to lose our soul.
+Dialogue: 0,0:24:26.64,0:24:29.05,Default,Default,0000,0000,0000,,We must hear his plans on equal footing!
+Dialogue: 0,0:24:32.33,0:24:36.13,Default,Default,0000,0000,0000,,You may inform Lord Ieyasu that we \Nwill not be handing over Numata.
+Dialogue: 0,0:24:37.34,0:24:38.85,Default,Default,0000,0000,0000,,This will be the end of the Sanada!
+Dialogue: 0,0:24:40.13,0:24:44.21,Default,Default,0000,0000,0000,,No, it will not. We will defend it.
+Dialogue: 0,0:24:44.21,0:24:45.26,Default,Default,0000,0000,0000,,We?
+Dialogue: 0,0:24:45.80,0:24:48.40,Default,Default,0000,0000,0000,,Me, and my younger brother, Yukimura.
+Dialogue: 0,0:25:10.42,0:25:15.04,Default,Default,0000,0000,0000,,Lord Ieyasu is willing to sacrifice \Nhis men for the sake of his dream?
+Dialogue: 0,0:25:16.23,0:25:19.06,Default,Default,0000,0000,0000,,And those men, aware of his intentions,
+Dialogue: 0,0:25:19.49,0:25:21.98,Default,,0000,0000,0000,,died so that he might fulfill it?
+Dialogue: 0,0:25:47.77,0:25:48.54,Default,Default,0000,0000,0000,,What?
+Dialogue: 0,0:25:49.07,0:25:51.50,Default,Default,0000,0000,0000,,The Tokugawa are marching on Ueda?
+Dialogue: 0,0:25:51.82,0:25:56.72,Default,Default,0000,0000,0000,,Over 7000 soldiers, more than three \Ntimes the whole Sanada Army...
+Dialogue: 0,0:26:05.62,0:26:06.94,Default,Default,0000,0000,0000,,Wait, Yukimura!
+Dialogue: 0,0:26:08.88,0:26:10.34,Default,Default,0000,0000,0000,,Where are you going?
+Dialogue: 0,0:26:10.34,0:26:11.11,Default,Default,0000,0000,0000,,To Ueda.
+Dialogue: 0,0:26:11.55,0:26:13.19,Default,Default,0000,0000,0000,,The Sanada cannot win!
+Dialogue: 0,0:26:13.55,0:26:18.78,Default,Default,0000,0000,0000,,Then you would have us simply swallow \Ntheir unreasonable demands?!
+Dialogue: 0,0:26:20.06,0:26:23.95,Default,Default,0000,0000,0000,,If you go, the Uesugi may \Nattack the Sanada too.
+Dialogue: 0,0:26:24.44,0:26:26.81,Default,Default,0000,0000,0000,,Your coming here will have been pointless.
+Dialogue: 0,0:26:29.60,0:26:32.28,Default,Default,0000,0000,0000,,Nonetheless, I made a vow.
+Dialogue: 0,0:26:32.85,0:26:36.63,Default,Default,0000,0000,0000,,To fight alongside my brother, to \Nprotect the soul of the Sanada!
+Dialogue: 0,0:26:36.90,0:26:38.67,Default,Default,0000,0000,0000,,You'll die, Yukimura!
+Dialogue: 0,0:26:38.67,0:26:39.59,Default,Default,0000,0000,0000,,No, I won't!
+Dialogue: 0,0:26:40.01,0:26:43.31,Default,,0000,0000,0000,,I will live! Live, and protect the Sanada!
+Dialogue: 0,0:26:43.78,0:26:45.72,Default,Default,0000,0000,0000,,You won't change your mind?
+Dialogue: 0,0:26:47.62,0:26:50.62,Default,Default,0000,0000,0000,,I'm glad I came here and met both of you.
+Dialogue: 0,0:26:51.27,0:26:52.51,Default,,0000,0000,0000,,Lord Kagekatsu, too.
+Dialogue: 0,0:27:01.89,0:27:04.57,Default,Default,0000,0000,0000,,You sound as though we'll never meet again.
+Dialogue: 0,0:27:04.57,0:27:05.29,Default,Default,0000,0000,0000,,Forgive me!
+Dialogue: 0,0:27:14.99,0:27:16.99,Default,Default,0000,0000,0000,,He's a fool!
+Dialogue: 0,0:27:18.28,0:27:18.92,Default,Default,0000,0000,0000,,No...
+Dialogue: 0,0:27:22.15,0:27:23.41,Default,Default,0000,0000,0000,,He's a fool beyond compare.
+Dialogue: 0,0:27:27.46,0:27:31.14,Default,Default,0000,0000,0000,,Brother, I'm on my way! Please, \Nhold out until I get there!
+Dialogue: 0,0:27:54.02,0:27:57.53,Default,Default,0000,0000,0000,,I expected a large force, but actually \Nseeing them is something else.
+Dialogue: 0,0:27:57.53,0:27:58.32,Default,Default,0000,0000,0000,,Indeed.
+Dialogue: 0,0:27:58.63,0:28:02.08,Default,Default,0000,0000,0000,,Numbers alone do not \Ndetermine victory, however.
+Dialogue: 0,0:28:22.30,0:28:25.34,Default,Default,0000,0000,0000,,No matter the size of the force \Nwe face, we shall not flinch!
+Dialogue: 0,0:28:25.34,0:28:28.58,Default,Default,0000,0000,0000,,We shall defeat them, by \Nthe pride of the Sanada!
+Dialogue: 0,0:28:32.15,0:28:33.04,Default,Default,0000,0000,0000,,With me!
+Dialogue: 0,0:28:47.93,0:28:49.47,Default,Default,0000,0000,0000,,Rifles, ready!
+Dialogue: 0,0:28:54.98,0:28:58.04,Default,Default,0000,0000,0000,,Shouldn't we fire in two ranks?
+Dialogue: 0,0:28:58.04,0:29:00.55,Default,Default,0000,0000,0000,,Hah! One wave is all we need!
+Dialogue: 0,0:29:07.84,0:29:08.78,Default,Default,0000,0000,0000,,Fire!
+Dialogue: 0,0:29:20.64,0:29:21.13,Default,Default,0000,0000,0000,,What?
+Dialogue: 0,0:29:39.20,0:29:41.92,Default,Default,0000,0000,0000,,It was worth spending the night in this hole!
+Dialogue: 0,0:29:51.01,0:29:53.64,Default,Default,0000,0000,0000,,Get back into formation! What are you doing?
+Dialogue: 0,0:29:53.88,0:29:55.55,Default,Default,0000,0000,0000,,Inform the left and right wings!
+Dialogue: 0,0:29:55.55,0:29:57.46,Default,,0000,0000,0000,,Crush the Sanada forces between you!
+Dialogue: 0,0:30:08.48,0:30:09.89,Default,Default,0000,0000,0000,,That's enough. Retreat!
+Dialogue: 0,0:30:10.19,0:30:11.07,Default,Default,0000,0000,0000,,Retreat!
+Dialogue: 0,0:30:14.74,0:30:16.56,Default,Default,0000,0000,0000,,Retreat, retreat!
+Dialogue: 0,0:30:17.14,0:30:19.36,Default,Default,0000,0000,0000,,They're running away! Stop them!
+Dialogue: 0,0:30:32.72,0:30:34.16,Default,Default,0000,0000,0000,,Press forward!
+Dialogue: 0,0:30:56.45,0:30:59.37,Default,Default,0000,0000,0000,,Lord Nobuyuki, a perfectly timed retreat.
+Dialogue: 0,0:30:59.37,0:31:00.06,Default,Default,0000,0000,0000,,Yes.
+Dialogue: 0,0:31:00.66,0:31:03.29,Default,,0000,0000,0000,,One wrong move and we \Nwould have been wiped out.
+Dialogue: 0,0:31:03.93,0:31:06.28,Default,Default,0000,0000,0000,,That's why I had to give the order myself.
+Dialogue: 0,0:31:06.75,0:31:11.12,Default,Default,0000,0000,0000,,They pursued us into the tertiary ward \Nof the castle, just as we planned.
+Dialogue: 0,0:31:12.06,0:31:13.57,Default,Default,0000,0000,0000,,We'll finish them in the secondary ward!
+Dialogue: 0,0:31:13.95,0:31:15.19,Default,,0000,0000,0000,,Is everything ready?
+Dialogue: 0,0:31:15.19,0:31:15.91,Default,Default,0000,0000,0000,,Yes, my lord!
+Dialogue: 0,0:31:18.72,0:31:22.21,DefaultLow,Default,0000,0000,0000,,Secondary Ward Minor East Gate
+Dialogue: 0,0:31:22.45,0:31:24.60,Default,Default,0000,0000,0000,,Heave-ho!
+Dialogue: 0,0:31:25.68,0:31:27.78,Default,Default,0000,0000,0000,,Heave-ho!
+Dialogue: 0,0:31:29.69,0:31:31.76,Default,Default,0000,0000,0000,,Heave-ho!
+Dialogue: 0,0:31:33.41,0:31:35.29,Default,Default,0000,0000,0000,,Heave-ho!
+Dialogue: 0,0:31:36.26,0:31:38.30,Default,Default,0000,0000,0000,,Heave-ho!
+Dialogue: 0,0:31:39.82,0:31:42.10,Default,Default,0000,0000,0000,,Heave-ho!
+Dialogue: 0,0:31:45.67,0:31:47.07,Default,Default,0000,0000,0000,,Attack!
+Dialogue: 0,0:31:54.23,0:31:55.99,Default,Default,0000,0000,0000,,Break that gate, too!
+Dialogue: 0,0:31:59.29,0:32:01.67,Default,Default,0000,0000,0000,,Good. Now! Attack!
+Dialogue: 0,0:32:15.49,0:32:16.74,Default,Default,0000,0000,0000,,What's going on?
+Dialogue: 0,0:32:32.13,0:32:33.86,Default,Default,0000,0000,0000,,Retreat! Retreat!
+Dialogue: 0,0:32:35.98,0:32:38.86,Default,Default,0000,0000,0000,,The enemy are retreating \Nfrom the secondary ward!
+Dialogue: 0,0:32:38.86,0:32:41.92,Default,Default,0000,0000,0000,,Good. Is everything ready \Nin the tertiary ward?
+Dialogue: 0,0:32:41.92,0:32:43.29,Default,Default,0000,0000,0000,,Of course!
+Dialogue: 0,0:32:46.86,0:32:49.54,Default,Default,0000,0000,0000,,We just came through here!
+Dialogue: 0,0:32:57.74,0:32:59.67,Default,Default,0000,0000,0000,,We can't get through! Go back!
+Dialogue: 0,0:33:01.42,0:33:02.48,Default,Default,0000,0000,0000,,Retreat!
+Dialogue: 0,0:33:02.82,0:33:04.63,Default,Default,0000,0000,0000,,We can't get through here either?!
+Dialogue: 0,0:33:10.60,0:33:14.20,Default,Default,0000,0000,0000,,The Tokugawa Army attempted to retreat \Nfrom the castle's tertiary ward,
+Dialogue: 0,0:33:14.19,0:33:16.07,Default,Default,0000,0000,0000,,but found their escape blocked,
+Dialogue: 0,0:33:16.62,0:33:20.58,Default,Default,0000,0000,0000,,and the Sanada waiting to finish \Nthem off amid the chaos.
+Dialogue: 0,0:33:29.20,0:33:32.61,Default,Default,0000,0000,0000,,Three in four of the enemy in the \Ntertiary ward have been slain.
+Dialogue: 0,0:33:32.61,0:33:35.23,Default,Default,0000,0000,0000,,The rest have fled outside the walls.
+Dialogue: 0,0:33:35.23,0:33:35.93,Default,Default,0000,0000,0000,,Good.
+Dialogue: 0,0:33:36.69,0:33:38.37,Default,Default,0000,0000,0000,,Send men from the north gate!
+Dialogue: 0,0:33:38.37,0:33:39.81,Default,,0000,0000,0000,,Overwhelm all that remain!
+Dialogue: 0,0:33:39.81,0:33:40.45,Default,Default,0000,0000,0000,,Yes, my lord!
+Dialogue: 0,0:33:42.23,0:33:45.94,Default,Default,0000,0000,0000,,If we can push through, great. If not...
+Dialogue: 0,0:33:46.94,0:33:50.36,Default,Default,0000,0000,0000,,Then I'll at least kill Lord Ieyasu, \Neven if it costs me my life.
+Dialogue: 0,0:33:54.62,0:33:58.03,Default,Default,0000,0000,0000,,Our vanguard that attacked \NUeda Castle is retreating!
+Dialogue: 0,0:33:58.25,0:33:59.20,Default,Default,0000,0000,0000,,What?
+Dialogue: 0,0:33:59.48,0:34:00.16,Default,Default,0000,0000,0000,,My lord!
+Dialogue: 0,0:34:00.83,0:34:02.42,Default,Default,0000,0000,0000,,Take it back!
+Dialogue: 0,0:34:02.42,0:34:03.45,Default,Default,0000,0000,0000,,Yes, my lord!
+Dialogue: 0,0:34:03.84,0:34:09.38,Default,Default,0000,0000,0000,,The Tokugawa were attacked from \Nthe side by the Sanada forces
+Dialogue: 0,0:34:09.72,0:34:13.46,Default,Default,0000,0000,0000,,and cornered into the precipice \Nabove the Chikuma River.
+Dialogue: 0,0:34:14.10,0:34:15.01,Default,Default,0000,0000,0000,,However...
+Dialogue: 0,0:34:16.06,0:34:17.13,Default,Default,0000,0000,0000,,Stand firm!
+Dialogue: 0,0:34:17.54,0:34:19.14,Default,Default,0000,0000,0000,,With me!
+Dialogue: 0,0:34:31.19,0:34:36.08,Default,Default,0000,0000,0000,,The arrival of Tadakatsu Honda, \Nturned the situation around.
+Dialogue: 0,0:34:36.62,0:34:39.36,Default,Default,0000,0000,0000,,We've deployed our own reinforcements,
+Dialogue: 0,0:34:39.36,0:34:41.86,Default,,0000,0000,0000,,but we can't stall the enemy's momentum.
+Dialogue: 0,0:34:45.28,0:34:46.57,Default,Default,0000,0000,0000,,Then I have no choice.
+Dialogue: 0,0:34:47.67,0:34:49.41,Default,Default,0000,0000,0000,,Brother!
+Dialogue: 0,0:34:50.26,0:34:51.21,Default,Default,0000,0000,0000,,Yukimura?!
+Dialogue: 0,0:35:09.10,0:35:11.90,Default,Default,0000,0000,0000,,Now you face Yukimura Sanada!
+Dialogue: 0,0:35:13.31,0:35:14.48,Default,Default,0000,0000,0000,,It's Lord Yukimura!
+Dialogue: 0,0:35:14.82,0:35:16.94,Default,Default,0000,0000,0000,,Lord Yukimura has returned!
+Dialogue: 0,0:35:17.31,0:35:20.28,Default,Default,0000,0000,0000,,There's no need to fear the \NTokugawa, relying only on numbers!
+Dialogue: 0,0:35:20.54,0:35:23.16,Default,Default,0000,0000,0000,,Show them the soul of the Sanada!
+Dialogue: 0,0:35:26.70,0:35:27.87,Default,Default,0000,0000,0000,,Yukimura!
+Dialogue: 0,0:36:12.50,0:36:13.58,Default,Default,0000,0000,0000,,Lord Yukimura!
+Dialogue: 0,0:36:13.93,0:36:16.38,Default,Default,0000,0000,0000,,I'm fine. Go defend the main gate!
+Dialogue: 0,0:36:16.38,0:36:17.13,Default,Default,0000,0000,0000,,Yes, my lord!
+Dialogue: 0,0:36:17.79,0:36:19.09,Default,Default,0000,0000,0000,,Yukimura Sanada!
+Dialogue: 0,0:36:19.34,0:36:21.09,Default,Default,0000,0000,0000,,Fight me!
+Dialogue: 0,0:36:27.80,0:36:30.92,Default,Default,0000,0000,0000,,A new enemy has appeared behind our forces.
+Dialogue: 0,0:36:30.92,0:36:32.24,Default,Default,0000,0000,0000,,We are struggling again!
+Dialogue: 0,0:36:32.24,0:36:34.06,Default,Default,0000,0000,0000,,Reinforcements? How many of them?
+Dialogue: 0,0:36:34.46,0:36:37.73,Default,Default,0000,0000,0000,,Actually, just one...
+Dialogue: 0,0:36:38.15,0:36:39.40,Default,Default,0000,0000,0000,,Just one!
+Dialogue: 0,0:36:39.40,0:36:41.82,Default,Default,0000,0000,0000,,He announced himself as Yukimura Sanada.
+Dialogue: 0,0:36:43.11,0:36:45.74,Default,Default,0000,0000,0000,,Me, and my younger brother, Yukimura.
+Dialogue: 0,0:36:46.70,0:36:49.49,Default,Default,0000,0000,0000,,Fear not. We still have Tadakatsu.
+Dialogue: 0,0:36:51.08,0:36:53.87,Default,Default,0000,0000,0000,,We shall take Ueda Castle!
+Dialogue: 0,0:37:03.13,0:37:05.55,Default,Default,0000,0000,0000,,Your fun ends here.
+Dialogue: 0,0:37:08.43,0:37:13.48,Default,Default,0000,0000,0000,,You now face Tadakatsu Honda, \Nretainer of the Tokugawa!
+Dialogue: 0,0:37:14.55,0:37:16.77,Default,Default,0000,0000,0000,,And you face Yukimura Sanada!
+Dialogue: 0,0:37:35.12,0:37:39.13,Default,Default,0000,0000,0000,,What are you all doing? \NHurry and take Ueda Castle!
+Dialogue: 0,0:37:39.13,0:37:39.67,Default,Default,0000,0000,0000,,Understood!
+Dialogue: 0,0:37:42.33,0:37:44.09,Default,Default,0000,0000,0000,,You shall not pass!
+Dialogue: 0,0:38:04.94,0:38:07.11,Default,Default,0000,0000,0000,,Master Mitsunari! Master Kanetsugu!
+Dialogue: 0,0:38:07.60,0:38:11.29,Default,Default,0000,0000,0000,,Let us defeat these enemies together, \Nand claim a righteous victory!
+Dialogue: 0,0:38:13.27,0:38:13.99,Default,Default,0000,0000,0000,,Yes!
+Dialogue: 0,0:38:46.65,0:38:48.49,Default,Default,0000,0000,0000,,Lord Ieyasu has moved forward.
+Dialogue: 0,0:38:49.36,0:38:51.30,Default,,0000,0000,0000,,This is our only chance for victory!
+Dialogue: 0,0:38:53.99,0:38:56.17,Default,Default,0000,0000,0000,,I must take this chance to kill Lord Ieyasu!
+Dialogue: 0,0:38:56.54,0:38:58.58,Default,,0000,0000,0000,,That's the only way we can win!
+Dialogue: 0,0:39:06.22,0:39:07.22,Default,Default,0000,0000,0000,,He's strong!
+Dialogue: 0,0:39:16.89,0:39:19.02,Default,Default,0000,0000,0000,,For what reason do you fight us?
+Dialogue: 0,0:39:20.47,0:39:24.40,Default,Default,0000,0000,0000,,I fight to realize the \Ngreat ambition of my lord!
+Dialogue: 0,0:39:27.99,0:39:29.91,Default,Default,0000,0000,0000,,Answer me! Yukimura Sanada!
+Dialogue: 0,0:39:38.08,0:39:42.46,Default,Default,0000,0000,0000,,We wish to uphold our principles in \Nthe face of the unreasonable Tokugawa!
+Dialogue: 0,0:39:51.95,0:39:54.88,Default,Default,0000,0000,0000,,We will not stand for any injustice!
+Dialogue: 0,0:39:54.88,0:39:57.09,Default,,0000,0000,0000,,We will not bend to any authority!
+Dialogue: 0,0:39:59.04,0:40:02.23,Default,Default,0000,0000,0000,,Standing as tall as a tree \Nthat reaches the heavens.
+Dialogue: 0,0:40:02.23,0:40:04.23,Default,Default,0000,0000,0000,,That is the pride of the Sanada!
+Dialogue: 0,0:40:04.52,0:40:06.15,Default,Default,0000,0000,0000,,The soul of the Sanada!
+Dialogue: 0,0:40:32.77,0:40:33.88,Default,Default,0000,0000,0000,,It's him!
+Dialogue: 0,0:40:33.88,0:40:35.16,Default,Default,0000,0000,0000,,I'll handle this!
+Dialogue: 0,0:40:53.09,0:40:54.70,Default,Default,0000,0000,0000,,Lord Ieyasu!
+Dialogue: 0,0:41:10.78,0:41:14.89,Default,Default,0000,0000,0000,,Why do you treat the Sanada so unfairly?
+Dialogue: 0,0:41:15.48,0:41:18.06,Default,Default,0000,0000,0000,,My reason lies in the chaos of this age.
+Dialogue: 0,0:41:18.35,0:41:21.86,Default,Default,0000,0000,0000,,Then we shall fight! Fight \Nto defend the Sanada!
+Dialogue: 0,0:41:31.69,0:41:34.91,Default,Default,0000,0000,0000,,What waits for you beyond this battle?
+Dialogue: 0,0:41:35.32,0:41:36.03,Default,Default,0000,0000,0000,,What?
+Dialogue: 0,0:41:36.33,0:41:40.61,Default,Default,0000,0000,0000,,What end do you see to the \Nconstant warfare of this land?
+Dialogue: 0,0:41:44.59,0:41:47.88,Default,Default,0000,0000,0000,,This chaos cannot be allowed \Nto continue forever!
+Dialogue: 0,0:41:48.01,0:41:48.88,Default,Default,0000,0000,0000,,What?
+Dialogue: 0,0:41:49.38,0:41:52.59,Default,Default,0000,0000,0000,,I will bring this chaos to an end!
+Dialogue: 0,0:41:53.76,0:41:57.85,Default,Default,0000,0000,0000,,I will turn my heart to stone \Nin order to achieve that!
+Dialogue: 0,0:42:06.07,0:42:08.73,Default,Default,0000,0000,0000,,I must create a land of peace.
+Dialogue: 0,0:42:09.70,0:42:11.05,Default,Default,0000,0000,0000,,A land of peace?
+Dialogue: 0,0:42:11.76,0:42:16.36,Default,Default,0000,0000,0000,,When that land is here, we will need \Nthe next generation to keep it safe.
+Dialogue: 0,0:42:17.07,0:42:20.37,Default,Default,0000,0000,0000,,We will need the strength of people like you.
+Dialogue: 0,0:42:27.62,0:42:31.49,Default,Default,0000,0000,0000,,His vision is grand... Grand beyond measure.
+Dialogue: 0,0:42:42.52,0:42:43.47,Default,Default,0000,0000,0000,,Those flags!
+Dialogue: 0,0:42:43.85,0:42:44.93,Default,Default,0000,0000,0000,,The Uesugi...
+Dialogue: 0,0:42:48.20,0:42:51.65,Default,Default,0000,0000,0000,,The Uesugi, righteously \Nhere to aid the Sanada!
+Dialogue: 0,0:42:52.35,0:42:53.73,Default,Default,0000,0000,0000,,Lord Kagekatsu!
+Dialogue: 0,0:42:58.71,0:43:01.99,Default,Default,0000,0000,0000,,So, the Sanada have compelled \Nthe Uesugi to action.
+Dialogue: 0,0:43:04.56,0:43:05.98,Default,Default,0000,0000,0000,,We must retreat.
+Dialogue: 0,0:43:05.98,0:43:07.50,Default,Default,0000,0000,0000,,Yes, my lord!
+Dialogue: 0,0:43:12.40,0:43:13.92,Default,Default,0000,0000,0000,,That's all for today!
+Dialogue: 0,0:43:14.19,0:43:16.53,Default,Default,0000,0000,0000,,I hope to fight you again one day!
+Dialogue: 0,0:43:21.28,0:43:24.79,Default,Default,0000,0000,0000,,I ask that you survive this chaos.
+Dialogue: 0,0:43:44.65,0:43:46.06,Default,Default,0000,0000,0000,,A land of peace...
+Dialogue: 0,0:43:48.31,0:43:49.77,Default,Default,0000,0000,0000,,The Tokugawa Army...
+Dialogue: 0,0:43:50.02,0:43:51.48,Default,Default,0000,0000,0000,,They're retreating...
+Dialogue: 0,0:43:51.77,0:43:53.59,Default,Default,0000,0000,0000,,...Retreating...
+Dialogue: 0,0:43:54.67,0:43:56.19,Default,Default,0000,0000,0000,,We won...
+Dialogue: 0,0:43:56.53,0:43:58.47,Default,Default,0000,0000,0000,,Victory for the Sanada!
+Dialogue: 0,0:44:07.12,0:44:09.85,Default,Default,0000,0000,0000,,The Battle of Ueda: the \NSanada against the Tokugawa.
+Dialogue: 0,0:44:10.23,0:44:18.90,Default,Default,0000,0000,0000,,While the Sanada lost only 40 men, \Nthe Tokugawa lost almost 1300.
+Dialogue: 0,0:44:20.16,0:44:24.03,Default,Default,0000,0000,0000,,My most humble thanks for \Nrisking your lives to save us.
+Dialogue: 0,0:44:24.43,0:44:29.16,Default,Default,0000,0000,0000,,We just happened to be in the \Nright place at the right time.
+Dialogue: 0,0:44:29.48,0:44:33.88,Default,Default,0000,0000,0000,,My heart is overcome by the righteousness \Nof the Sanada, and of Mitsunari!
+Dialogue: 0,0:44:34.25,0:44:35.84,Default,Default,0000,0000,0000,,What do you mean, righteousness?
+Dialogue: 0,0:44:36.35,0:44:39.32,Default,Default,0000,0000,0000,,To stand by the weak, and \Nbecome their strength.
+Dialogue: 0,0:44:39.68,0:44:42.89,Default,Default,0000,0000,0000,,An unwavering spirit that \Nmust hold through this chaos!
+Dialogue: 0,0:44:45.89,0:44:48.10,Default,Default,0000,0000,0000,,Let us share a vow of righteousness!
+Dialogue: 0,0:44:49.37,0:44:50.66,Default,Default,0000,0000,0000,,Kanetsugu Naoe!
+Dialogue: 0,0:44:55.62,0:44:57.13,Default,Default,0000,0000,0000,,Yukimura Sanada!
+Dialogue: 0,0:45:05.11,0:45:06.78,Default,Default,0000,0000,0000,,Mitsunari Ishida.
+Dialogue: 0,0:45:14.52,0:45:15.92,Default,Default,0000,0000,0000,,The Sanada...
+Dialogue: 0,0:45:16.22,0:45:18.91,Default,Default,0000,0000,0000,,They are skilled warriors.
+Dialogue: 0,0:45:18.91,0:45:19.88,Default,Default,0000,0000,0000,,Indeed.
+Dialogue: 0,0:45:30.91,0:45:31.93,Default,Default,0000,0000,0000,,Brother.
+Dialogue: 0,0:45:32.57,0:45:34.65,Default,Default,0000,0000,0000,,That's Nobuyuki Sanada.
+Dialogue: 0,0:45:35.68,0:45:38.15,Default,Default,0000,0000,0000,,Yukimura, why did you come back?
+Dialogue: 0,0:45:38.64,0:45:41.99,Default,Default,0000,0000,0000,,To aid you in the battle, Brother.
+Dialogue: 0,0:45:42.55,0:45:44.62,Default,Default,0000,0000,0000,,That defeats your purpose as a hostage.
+Dialogue: 0,0:45:45.01,0:45:48.16,Default,Default,0000,0000,0000,,You have your own role to \Nplay as part of the Uesugi.
+Dialogue: 0,0:45:50.53,0:45:52.55,Default,Default,0000,0000,0000,,My apologies, Brother.
+Dialogue: 0,0:45:52.92,0:45:55.50,Default,Default,0000,0000,0000,,I was unable to ignore the Sanada in crisis.
+Dialogue: 0,0:45:56.34,0:45:59.50,Default,Default,0000,0000,0000,,I still have much to learn.
+Dialogue: 0,0:46:01.51,0:46:03.45,Default,Default,0000,0000,0000,,Yet I am happy that you came.
+Dialogue: 0,0:46:06.91,0:46:10.68,Default,Default,0000,0000,0000,,We managed to defend the house \Nof Sanada, thanks to you.
+Dialogue: 0,0:46:12.66,0:46:13.68,Default,Default,0000,0000,0000,,Brother!
+Dialogue: 0,0:46:14.17,0:46:18.27,Default,Default,0000,0000,0000,,Yukimura, please continue to defend \Nthe house of Sanada with me.
+Dialogue: 0,0:46:18.64,0:46:20.36,Default,Default,0000,0000,0000,,Yes, Brother!
+Dialogue: 0,0:46:20.87,0:46:22.86,Default,,0000,0000,0000,,Wherever you need me...
+Dialogue: 0,0:46:59.97,0:47:00.97,Default,Default,0000,0000,0000,,Yukimura.
+Dialogue: 0,0:47:01.46,0:47:05.13,Default,,0000,0000,0000,,I want to see the world that \Nwill come after this chaos ends.
+Dialogue: 0,0:47:05.57,0:47:08.22,Default,Default,0000,0000,0000,,The world beyond this chaos?
+Dialogue: 0,0:47:09.48,0:47:13.79,Default,Default,0000,0000,0000,,However, I fear that the path that will \Nlead us there is still a long one.
+Dialogue: 0,0:48:59.29,0:49:03.31,Default,Default,0000,0000,0000,,Hideyoshi Toyotomi 1536-1598
+Dialogue: 0,0:49:04.09,0:49:07.56,Default,Default,0000,0000,0000,,The death of Hideyoshi Toyotomi...
+Dialogue: 0,0:49:07.56,0:49:10.29,Default,Default,0000,0000,0000,,plunged the country into \Nturmoil and chaos once again.
+Dialogue: 0,0:49:10.83,0:49:14.17,Default,Default,0000,0000,0000,,This would eventually lead \Nto the Battle of Sekigahara.
+Dialogue: 0,0:49:15.81,0:49:19.46,Default,Default,0000,0000,0000,,The fates of Nobuyuki and Yukimura, \Nthe mighty brothers of the Sanada,
+Dialogue: 0,0:49:20.33,0:49:22.81,Default,Default,0000,0000,0000,,would be caught up in this tumult...
+

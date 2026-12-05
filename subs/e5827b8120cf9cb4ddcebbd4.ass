@@ -1,0 +1,1588 @@
+[Script Info]
+Title: HorribleSubs
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 848
+PlayResY: 480
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,1
+Style: Italique,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100,100,0,0,1,2,1,2,3,3,33,1
+Style: DefaultUP,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,1
+Style: ItaliqueUP,Open Sans Semibold,33,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,1,0,0,100,100,0,0,1,2,1,8,3,3,33,1
+Style: Overlap,Open Sans Semibold,33,&H008CEEFA,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,3,3,33,1
+Style: Yowamushi-main,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Yowamushi-internal/narrator,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Yowamushi-overlap,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Yowamushi-flashback,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Yowamushi-announce,Open Sans Semibold,36,&H00E6F5FD,&H000000FF,&H001E0200,&H00000000,0,1,0,0,100,100,0,0,1,2,1,2,13,13,20,0
+Style: Yowamushi-top,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,0,0,0,100,100,0,0,1,1.7,0,8,0,0,28,0
+Style: Yowamushi-Sticker,Open Sans Semibold,38,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,1,0,2,320,13,33,1
+Style: Yowamushi-MainTitle,Open Sans Semibold,45,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,8,0,0,28,1
+Style: Yowamushi-Toudou,Open Sans Semibold,45,&H00291C1C,&H000000FF,&H00232F42,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,40,40,27,1
+Style: Yowamushi-Call,Open Sans Semibold,18,&H00D6F0C4,&H000000FF,&H0067824B,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,40,40,27,1
+Style: Yowamushi-flashbackannounce,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Yowamushi-comic,Open Sans Semibold,36,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,40,40,27,0
+Style: Yowamushi-comic2,Open Sans Semibold,36,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,1,0,0,0,100,100,0,0,1,4,0,2,40,40,27,0
+Style: Yowamushi-HotSpring,Open Sans Semibold,33,&H001F1C26,&H000000FF,&H00BBEDEE,&H00000000,1,0,0,0,100,100,0,0,1,4,0,8,40,40,53,1
+Style: Yowamushi-Results,Open Sans Semibold,36,&H00FBF9E6,&H000000FF,&H0043451E,&H00000000,1,0,0,0,100,100,0,0,1,2,0,8,13,13,67,1
+Style: Yowamushi-Results2,Open Sans Semibold,36,&H00FBF9E6,&H000000FF,&H0043451E,&H00000000,1,0,0,0,100,100,0,0,1,2,0,5,13,13,20,1
+Style: Yowamushi-Results3,Open Sans Semibold,36,&H00FBF9E6,&H000000FF,&H0043451E,&H00000000,1,0,0,0,100,100,0,0,1,2,0,2,13,13,133,1
+Style: Yowamushi-Distance2,Open Sans Semibold,39,&H0045424A,&H000000FF,&H00E6E3DF,&H00000000,0,0,0,0,100,100,0,0,1,3,0,8,13,13,24,0
+Style: Yowamushi-Whiff,Open Sans Semibold,45,&H00F2D4CD,&H000000FF,&H00D9646B,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,13,13,25,1
+Style: Yowamushi-Results4,Open Sans Semibold,60,&H001A171A,&H000000FF,&H00FCFAF2,&H00000000,1,0,0,0,100,100,0,0,1,3,0,8,24,24,24,1
+Style: Yowamushi-Checkpoint1,Open Sans Semibold,24,&H00000301,&H000000FF,&H00F9FBF6,&H00000000,1,0,0,0,100,100,0,0,1,2,0,9,87,173,113,1
+Style: Yowamushi-Checkpoint2,Open Sans Semibold,24,&H00000301,&H000000FF,&H00F9FBF6,&H00000000,1,0,0,0,100,100,0,0,1,2,0,6,87,173,113,1
+Style: Yowamushi-Checkpoint3,Open Sans Semibold,24,&H00000301,&H000000FF,&H00F9FBF6,&H00000000,1,0,0,0,100,100,0,0,1,2,0,3,87,173,100,1
+Style: Yowamushi-Distance,Open Sans Semibold,33,&H005B516B,&H000000FF,&H00EECED1,&H00000000,0,0,0,0,100,100,0,0,1,3,0,7,233,13,24,0
+Style: Yowamushi-flashbackinternal,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H00020713,&H00000000,-1,1,0,0,100,100,0,0,1,1.7,0,2,0,0,28,0
+Style: Yowamushi-NextEp,Open Sans Semibold,36,&H00FFFFFF,&H000000FF,&H003267DE,&H0000E7E9,0,1,0,0,100,100,0,0,1,2,2,8,13,13,187,1
+Style: Yowamushi-HotSpring2,Open Sans Semibold,24,&H001F1C26,&H000000FF,&H00BBEDEE,&H00000000,1,0,0,0,100,100,0,0,1,2,0,7,100,40,107,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:30.11,0:00:31.61,Yowamushi-Sticker,,0000,0000,0000,,{\fad(982,1)}Royal Forces
+Dialogue: 0,0:00:32.94,0:00:35.99,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Before entering high school,
+Dialogue: 0,0:00:36.75,0:00:40.60,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I never even thought that I, someone who \Nloved anime and manga, and wasn't athletic,
+Dialogue: 0,0:00:40.95,0:00:44.24,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,would join the bicycle racing club.
+Dialogue: 0,0:00:46.28,0:00:50.59,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,But Imaizumi-kun saw me climbing \Nthe rear slope on my mommy bike,
+Dialogue: 0,0:00:50.94,0:00:53.42,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,and for some reason,\Nhe challenged me to a race.
+Dialogue: 0,0:00:55.47,0:00:59.43,Yowamushi-flashback,SAKAMICHI,0000,0000,0000,,I don't have any friends!
+Dialogue: 0,0:01:00.60,0:01:05.10,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Imaizumi-kun gave me an opportunity.
+Dialogue: 0,0:01:06.24,0:01:08.06,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I turned his offer down once,
+Dialogue: 0,0:01:08.36,0:01:11.56,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,but after receiving support from Naruko-kun,\Nwho I met in Akiba,
+Dialogue: 0,0:01:12.22,0:01:12.90,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I...
+Dialogue: 0,0:01:17.39,0:01:19.24,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,...decided to give it a try.
+Dialogue: 0,0:01:20.81,0:01:23.26,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,If I had some kind of potential,
+Dialogue: 0,0:01:23.89,0:01:25.87,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I'd join the bicycle racing club.
+Dialogue: 0,0:01:28.17,0:01:32.42,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I first rode a road racer in the \NFirst-Years' Welcoming Race.
+Dialogue: 0,0:01:34.62,0:01:37.75,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I rode for a spot on the Inter-High \Nteam on the overnight trip.
+Dialogue: 0,0:01:39.98,0:01:42.72,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,The third-years were always \Nriding in front of us,
+Dialogue: 0,0:01:43.51,0:01:46.52,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,pulling us along and supporting us.
+Dialogue: 0,0:01:47.60,0:01:49.69,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,The strong and dependable Tadokoro-san...
+Dialogue: 0,0:01:52.90,0:01:55.44,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,The team's ace and captain, Kinjou-san...
+Dialogue: 0,0:01:58.60,0:02:01.99,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,And the climber I aspire to be like,\NMakishima-san.
+Dialogue: 0,0:02:04.38,0:02:06.36,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Bicycles brought us together.
+Dialogue: 0,0:02:06.82,0:02:08.69,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,They brought me
+Dialogue: 0,0:02:09.36,0:02:11.35,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,to the three-day Inter-High race.
+Dialogue: 0,0:02:12.46,0:02:18.13,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,If I have some kind of potential,\NI'll pedal as hard as I can and follow them.
+Dialogue: 0,0:02:33.19,0:02:36.15,Yowamushi-MainTitle,,0000,0000,0000,,Yowamushi Pedal
+Dialogue: 0,0:04:23.38,0:04:25.88,Yowamushi-Toudou,SIGN,0000,0000,0000,,Toudou Retreat
+Dialogue: 0,0:04:28.10,0:04:29.77,Yowamushi-main,TOUDOU,0000,0000,0000,,Glad you could make it, boys.
+Dialogue: 0,0:04:36.64,0:04:38.55,Yowamushi-main,TOUDOU,0000,0000,0000,,Welcome to the Toudou Retreat.
+Dialogue: 0,0:04:38.55,0:04:39.69,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Toudou-san!
+Dialogue: 0,0:04:40.18,0:04:42.74,Yowamushi-main,TOUDOU,0000,0000,0000,,What do you think of our inn, Four-Eyes?
+Dialogue: 0,0:04:42.74,0:04:44.66,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I-It's incredible!
+Dialogue: 0,0:04:44.66,0:04:49.09,Yowamushi-main,MAKISHIMA,0000,0000,0000,,It might be one of a just a few \Nlong-standing inns in Hakone, but it's your place.
+Dialogue: 0,0:04:49.62,0:04:53.20,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Well, since we get to stay for free,\N it was worth coming.
+Dialogue: 0,0:04:53.62,0:04:57.54,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan, you make it sound \Nlike you didn't want to come.
+Dialogue: 0,0:04:57.54,0:05:00.38,Yowamushi-main,MAKISHIMA,0000,0000,0000,,You're the one who insisted that we come.
+Dialogue: 0,0:05:05.42,0:05:07.00,Yowamushi-Call,TEXT,0000,0000,0000,,Incoming Call\N{\fs16} Toudou Jinpachi
+Dialogue: 0,0:05:13.76,0:05:14.43,Yowamushi-flashback,MAKISHIMA,0000,0000,0000,,Hello?
+Dialogue: 0,0:05:14.43,0:05:15.88,Yowamushi-flashbackannounce,TOUDOU,0000,0000,0000,,How are you, Maki-chan?
+Dialogue: 0,0:05:15.88,0:05:19.46,Yowamushi-flashbackannounce,TOUDOU,0000,0000,0000,,I hope you haven't been relaxing too \Nmuch since the Inter-High ended.
+Dialogue: 0,0:05:19.46,0:05:23.36,Yowamushi-flashbackannounce,TOUDOU,0000,0000,0000,,If you eat ice pops in air conditioned \Nrooms, you'll make yourself too cold.
+Dialogue: 0,0:05:23.70,0:05:28.78,Yowamushi-flashback,TOUDOU,0000,0000,0000,,An athlete should always keep \Nhis body in top condition.
+Dialogue: 0,0:05:28.78,0:05:30.62,Yowamushi-flashback,MAKISHIMA,0000,0000,0000,,What are you, my sister-in-law?
+Dialogue: 0,0:05:30.98,0:05:33.59,Yowamushi-flashbackannounce,MAKISHIMA,0000,0000,0000,,I told you not to call for no reason.
+Dialogue: 0,0:05:33.59,0:05:35.68,Yowamushi-flashback,TOUDOU,0000,0000,0000,,Oh, but I do have a reason.
+Dialogue: 0,0:05:35.98,0:05:37.29,Yowamushi-flashback,TOUDOU,0000,0000,0000,,I know it's sudden,
+Dialogue: 0,0:05:37.29,0:05:41.38,Yowamushi-flashback,TOUDOU,0000,0000,0000,,but you and Four-Eyes should \Ncome to my place this weekend.
+Dialogue: 0,0:05:41.82,0:05:44.25,Yowamushi-flashback,MAKISHIMA,0000,0000,0000,,What? Your place?
+Dialogue: 0,0:05:44.25,0:05:46.50,Yowamushi-flashback,MAKISHIMA,0000,0000,0000,,You mean the hot spring in Hakone?
+Dialogue: 0,0:05:46.50,0:05:48.72,Yowamushi-flashbackannounce,TOUDOU,0000,0000,0000,,Make sure you tell Four-Eyes!
+Dialogue: 0,0:05:48.72,0:05:50.99,Yowamushi-flashbackannounce,TOUDOU,0000,0000,0000,,Thanks. I'll be waiting.
+Dialogue: 0,0:05:51.39,0:05:52.28,Yowamushi-flashback,MAKISHIMA,0000,0000,0000,,What?
+Dialogue: 0,0:05:56.63,0:06:00.97,Yowamushi-main,TOUDOU,0000,0000,0000,,As long as you're here, \Nyou should enjoy yourself.
+Dialogue: 0,0:06:00.97,0:06:03.94,Yowamushi-main,MAKISHIMA,0000,0000,0000,,I'm just accompanying Onoda. He said...
+Dialogue: 0,0:06:04.11,0:06:05.73,Yowamushi-comic,ASIDE,0180,0130,0008,,{\fs20}I-\N{\fs24\c&H3432B3&}I'd love\Nto go\N!!
+Dialogue: 0,0:06:04.11,0:06:05.73,Yowamushi-comic2,ASIDE,0330,0160,0117,,{\fs18}...you're\Nsurprisingly\Nexcited
+Dialogue: 0,0:06:04.11,0:06:05.73,Yowamushi-comic,ASIDE,0150,0340,0059,,{\fs20}Lucky you,\NOnoda-kun
+Dialogue: 0,0:06:04.11,0:06:05.73,Yowamushi-comic,ASIDE,0040,0440,0014,,{\fs20}That's great,\NOnoda
+Dialogue: 0,0:06:04.11,0:06:05.73,Yowamushi-flashback,SAKAMICHI,0010,0010,0015,,I-I'd love to go!
+Dialogue: 0,0:06:05.73,0:06:07.86,Yowamushi-main,MAKISHIMA,0000,0000,0000,,If he hadn't, I wouldn't have bothered.
+Dialogue: 0,0:06:07.86,0:06:09.45,Yowamushi-main,TOUDOU,0000,0000,0000,,I see.
+Dialogue: 0,0:06:09.45,0:06:11.74,Yowamushi-main,TOUDOU,0000,0000,0000,,You wanted to see my face that badly?
+Dialogue: 0,0:06:11.74,0:06:14.43,Yowamushi-main,TOUDOU,0000,0000,0000,,You get lonely so easily, Maki-chan.
+Dialogue: 0,0:06:14.87,0:06:18.81,Yowamushi-HotSpring2,SIGN,0000,0000,0000,,{\fad(1,599)}Roof - Scenic Outdoor Bath  (Private)\N\N\N\N\N\N\N\NOutdoor Baths (Private)\NGuest Rooms (Private)\N\N\N\N\NLarge Outdoor Bath (Sauna)\N\N\N\N\N\N\N\N\NLarge Bath
+Dialogue: 0,0:06:14.87,0:06:23.65,Yowamushi-HotSpring,SIGN,0000,0000,0000,,{\fad(1,500)}Hot Spring Map
+Dialogue: 0,0:06:15.18,0:06:17.73,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I'm just here for the hot springs.
+Dialogue: 0,0:06:17.73,0:06:20.54,Yowamushi-main,SAKAMICHI,0000,0000,0000,,There's even an outdoor bath!
+Dialogue: 0,0:06:20.54,0:06:22.84,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I've never been in one before.
+Dialogue: 0,0:06:22.84,0:06:24.63,Yowamushi-main,TOUDOU,0000,0000,0000,,Don't worry.
+Dialogue: 0,0:06:25.00,0:06:28.02,Yowamushi-main,TOUDOU,0000,0000,0000,,I've prepared hot springs and food for you.
+Dialogue: 0,0:06:28.02,0:06:30.75,Yowamushi-main,TOUDOU,0000,0000,0000,,Normally my friends don't \Nuse the guest rooms,
+Dialogue: 0,0:06:30.75,0:06:32.71,Yowamushi-main,TOUDOU,0000,0000,0000,,but today is special.
+Dialogue: 0,0:06:32.71,0:06:36.51,Yowamushi-main,TOUDOU,0000,0000,0000,,I'll give you the best \Ntreatment we have to offer.
+Dialogue: 0,0:06:36.81,0:06:40.04,Yowamushi-main,TOUDOU,0000,0000,0000,,I'll show you everything!
+Dialogue: 0,0:06:40.99,0:06:42.79,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Onoda, let's go to our room.
+Dialogue: 0,0:06:42.79,0:06:43.56,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Okay.
+Dialogue: 0,0:06:43.96,0:06:46.32,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan!
+Dialogue: 0,0:06:46.32,0:06:47.89,Yowamushi-main,TOUDOU,0000,0000,0000,,Take a right.
+Dialogue: 0,0:06:49.19,0:06:53.60,Yowamushi-main,SAKAMICHI,0000,0000,0000,,This is my first time in an \Nauthentic inn. I'm sort of nervous—
+Dialogue: 0,0:06:54.94,0:06:57.46,Yowamushi-main,TOUDOU,0000,0000,0000,,Are you okay, Four-Eyes?
+Dialogue: 0,0:07:00.78,0:07:04.04,Yowamushi-main,MAKISHIMA,0000,0000,0000,,He'll calm down now that he's tripped.
+Dialogue: 0,0:07:11.78,0:07:12.84,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Besides...
+Dialogue: 0,0:07:13.80,0:07:15.25,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We're still in Hakone,
+Dialogue: 0,0:07:15.25,0:07:19.43,Yowamushi-main,MAKISHIMA,0000,0000,0000,,but this is nothing compared to the \Nanxiety you felt before the Inter-High.
+Dialogue: 0,0:07:19.82,0:07:21.48,Yowamushi-main,TOUDOU,0000,0000,0000,,You can't compare this to a race.
+Dialogue: 0,0:07:21.77,0:07:24.34,Yowamushi-main,TOUDOU,0000,0000,0000,,And the Inter-High didn't start in Hakone.
+Dialogue: 0,0:07:24.34,0:07:25.71,Yowamushi-main,TOUDOU,0000,0000,0000,,It started in Enoshima.
+Dialogue: 0,0:07:25.71,0:07:27.11,Yowamushi-main,MAKISHIMA,0000,0000,0000,,It's just a figure of speech.
+Dialogue: 0,0:07:27.11,0:07:29.58,Yowamushi-main,TOUDOU,0000,0000,0000,,No, they're totally different.
+Dialogue: 0,0:07:29.58,0:07:31.52,Yowamushi-main,TOUDOU,0000,0000,0000,,It's Hakone and Enoshima.
+Dialogue: 0,0:07:31.52,0:07:33.43,Yowamushi-main,MAKISHIMA,0000,0000,0000,,They're both in Kanagawa.
+Dialogue: 0,0:07:33.43,0:07:35.38,Yowamushi-main,TOUDOU,0000,0000,0000,,You're so careless, Maki-chan!
+Dialogue: 0,0:07:36.40,0:07:41.54,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,That's where our Inter-High started...
+Dialogue: 0,0:08:07.11,0:08:10.42,Yowamushi-main,SAKAMICHI,0000,0000,0000,,There are so many people!
+Dialogue: 0,0:08:10.42,0:08:11.03,Yowamushi-main,NARUKO,0000,0000,0000,,Yeah.
+Dialogue: 0,0:08:11.03,0:08:14.59,Yowamushi-main,NARUKO,0000,0000,0000,,The three-day road race starts here.
+Dialogue: 0,0:08:14.95,0:08:17.12,Yowamushi-main,SAKAMICHI,0000,0000,0000,,There are so many bicycles, too.
+Dialogue: 0,0:08:17.64,0:08:20.12,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Is this some kind of festival?
+Dialogue: 0,0:08:21.10,0:08:23.39,Yowamushi-main,SAKAMICHI,0000,0000,0000,,There's even a stage over there!
+Dialogue: 0,0:08:23.39,0:08:25.00,Yowamushi-main,NARUKO,0000,0000,0000,,Calm down, Onoda-kun.
+Dialogue: 0,0:08:27.24,0:08:30.49,Yowamushi-main,NARUKO,0000,0000,0000,,What? Are you nervous, too?
+Dialogue: 0,0:08:30.78,0:08:31.71,Yowamushi-main,IMAIZUMI,0000,0000,0000,,No.
+Dialogue: 0,0:08:32.55,0:08:34.22,Yowamushi-main,TADOKORO,0000,0000,0000,,It's so hot today.
+Dialogue: 0,0:08:35.04,0:08:36.64,Yowamushi-main,TADOKORO,0000,0000,0000,,It's sweltering.
+Dialogue: 0,0:08:39.78,0:08:41.64,Yowamushi-main,KINJOU,0000,0000,0000,,It'll be a difficult race.
+Dialogue: 0,0:08:42.86,0:08:44.38,Yowamushi-main,TADOKORO,0000,0000,0000,,It doesn't matter.
+Dialogue: 0,0:08:44.38,0:08:46.14,Yowamushi-main,TADOKORO,0000,0000,0000,,The conditions are all the same for everyone.
+Dialogue: 0,0:08:46.52,0:08:48.89,Yowamushi-main,TESHIMA,0000,0000,0000,,We'll support you with supplies.
+Dialogue: 0,0:08:48.89,0:08:52.07,Yowamushi-main,TESHIMA,0000,0000,0000,,You should focus on your racing.
+Dialogue: 0,0:08:52.56,0:08:53.40,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Supplies?!
+Dialogue: 0,0:08:54.66,0:08:55.76,Yowamushi-main,TADOKORO,0000,0000,0000,,We're counting on you.
+Dialogue: 0,0:08:55.76,0:08:56.36,Yowamushi-main,TESHIMA,0000,0000,0000,,Yes, sir.
+Dialogue: 0,0:08:56.36,0:08:58.14,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I haven't practiced!
+Dialogue: 0,0:08:59.09,0:09:02.46,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Naruko-kun, I haven't \Npracticed getting supplies!
+Dialogue: 0,0:09:02.87,0:09:04.91,Yowamushi-main,NARUKO,0000,0000,0000,,Oh, is that right?
+Dialogue: 0,0:09:04.91,0:09:08.33,Yowamushi-main,SAKAMICHI,0000,0000,0000,,What if I drop my bottle?
+Dialogue: 0,0:09:08.95,0:09:11.84,Yowamushi-main,MAKISHIMA,0000,0000,0000,,You can worry about that \Nonce you start riding.
+Dialogue: 0,0:09:13.74,0:09:16.88,Yowamushi-main,MAKISHIMA,0000,0000,0000,,If you drop your bottle, pick it up.
+Dialogue: 0,0:09:17.14,0:09:21.01,Yowamushi-main,MAKISHIMA,0000,0000,0000,,As long as you remember our goal, \Nyou can make up for lost time.
+Dialogue: 0,0:09:22.81,0:09:24.14,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Have you forgotten?
+Dialogue: 0,0:09:24.47,0:09:29.10,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We decided that at this year's Inter-High...
+Dialogue: 0,0:09:29.80,0:09:32.11,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We're taking first place.
+Dialogue: 0,0:09:35.33,0:09:36.24,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:09:37.37,0:09:39.70,Yowamushi-announce,MC,0000,0000,0000,,The opening ceremony will now begin.
+Dialogue: 0,0:09:40.11,0:09:43.41,Yowamushi-announce,MC,0000,0000,0000,,First, let's have these \Npeople come up to the stage.
+Dialogue: 0,0:09:51.72,0:09:52.84,Yowamushi-main,MANAMI,0000,0000,0000,,I made it.
+Dialogue: 0,0:09:52.84,0:09:54.67,Yowamushi-main,ARAKITA,0000,0000,0000,,You're late.
+Dialogue: 0,0:09:55.14,0:09:57.01,Yowamushi-internal/narrator,ALL,0000,0000,0000,,Manami's always late.
+Dialogue: 0,0:10:00.37,0:10:01.49,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Manami-kun!
+Dialogue: 0,0:10:02.36,0:10:04.22,Yowamushi-main,TOUDOU,0000,0000,0000,,Oh, excuse me.
+Dialogue: 0,0:10:04.66,0:10:07.81,Yowamushi-main,TOUDOU,0000,0000,0000,,All the girls seem to be looking only at me.
+Dialogue: 0,0:10:07.81,0:10:09.65,Yowamushi-main,ARAKITA,0000,0000,0000,,They're not looking at you.
+Dialogue: 0,0:10:09.65,0:10:12.64,Yowamushi-main,TOUDOU,0000,0000,0000,,No, I can feel their piercing gazes.
+Dialogue: 0,0:10:12.64,0:10:14.48,Yowamushi-main,SHINKAI,0000,0000,0000,,They're just looking at the stage.
+Dialogue: 0,0:10:14.48,0:10:17.03,Yowamushi-main,TOUDOU,0000,0000,0000,,No, they're looking at me on the stage.
+Dialogue: 0,0:10:17.03,0:10:19.11,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Excuse me. Excuse me.
+Dialogue: 0,0:10:19.53,0:10:21.65,Yowamushi-announce,MC,0000,0000,0000,,Let's ask the members \Nof Hakone Academy's team
+Dialogue: 0,0:10:21.65,0:10:24.08,Yowamushi-announce,MC,0000,0000,0000,,abut their hopes for this year's race.
+Dialogue: 0,0:10:27.47,0:10:29.08,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I'm here, Manami-kun!
+Dialogue: 0,0:10:32.56,0:10:34.63,Yowamushi-announce,MANAMI,0000,0000,0000,,You're here, Sakamichi-kun!
+Dialogue: 0,0:10:37.68,0:10:40.80,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,The opening ceremony is simple pageantry.
+Dialogue: 0,0:10:41.16,0:10:43.64,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,It doesn't matter to me.\NWhere are you?
+Dialogue: 0,0:10:44.30,0:10:47.01,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,I'm here to fight you.
+Dialogue: 0,0:10:48.86,0:10:50.24,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,Midousuji!
+Dialogue: 0,0:10:51.22,0:10:54.69,Yowamushi-announce,MC,0000,0000,0000,,Let's hear the aspirations of \Nthe athletes in the audience.
+Dialogue: 0,0:10:54.69,0:10:56.10,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,Where are you?
+Dialogue: 0,0:10:56.34,0:10:57.22,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,Hello.
+Dialogue: 0,0:10:57.22,0:10:58.81,Yowamushi-announce,MC,0000,0000,0000,,Which school are you representing?
+Dialogue: 0,0:10:58.81,0:11:00.23,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,Kyoto Fushimi.
+Dialogue: 0,0:11:01.78,0:11:04.14,Yowamushi-announce,MC,0000,0000,0000,,Is this your friend's bike?
+Dialogue: 0,0:11:04.14,0:11:05.91,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,No, it's mine.
+Dialogue: 0,0:11:05.91,0:11:10.58,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,Bikes with smaller frames have less \Nmass and are therefore lighter.
+Dialogue: 0,0:11:10.58,0:11:13.50,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,It's how I minimize its weight.
+Dialogue: 0,0:11:13.89,0:11:16.44,Yowamushi-announce,MC,0000,0000,0000,,I see. So, what are you aspirations for—
+Dialogue: 0,0:11:16.44,0:11:17.65,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Give me that.
+Dialogue: 0,0:11:24.64,0:11:27.10,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,My aspiration for this year...
+Dialogue: 0,0:11:27.59,0:11:31.06,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,is crushing Hakone Academy.
+Dialogue: 0,0:11:32.10,0:11:33.69,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,Remember, everyone.
+Dialogue: 0,0:11:34.15,0:11:38.11,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,I'm Kyoto Fushimi first-year \NMidousuji Akira-kun.
+Dialogue: 0,0:11:38.65,0:11:43.91,Yowamushi-announce,MIDOUSUJI,0000,0000,0000,,The Inter-High will be my first \Nstep toward international success.
+Dialogue: 0,0:11:43.91,0:11:45.31,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Midousuji!
+Dialogue: 0,0:11:45.66,0:11:46.66,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Imaizumi-kun?
+Dialogue: 0,0:11:47.23,0:11:49.16,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Oh? That guy from Chiba.
+Dialogue: 0,0:11:50.50,0:11:53.80,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Oh, I remember that tryhard gaze.
+Dialogue: 0,0:11:53.80,0:11:55.54,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,It's been a while...
+Dialogue: 0,0:11:56.21,0:11:57.84,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Weakizumi-kun.
+Dialogue: 0,0:11:59.70,0:12:03.60,Yowamushi-main,NARUKO,0000,0000,0000,,What's going on, Hotshot?\NYou know that guy from Kyoto?
+Dialogue: 0,0:12:04.00,0:12:05.39,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Imaizumi-kun...
+Dialogue: 0,0:12:05.75,0:12:07.94,Yowamushi-main,IMAIZUMI,0000,0000,0000,,I only came to say this.
+Dialogue: 0,0:12:08.54,0:12:11.06,Yowamushi-main,IMAIZUMI,0000,0000,0000,,I won't use underhanded \Ntactics like you.
+Dialogue: 0,0:12:11.06,0:12:14.62,Yowamushi-main,IMAIZUMI,0000,0000,0000,,I'll face you fair and \Nsquare in the Inter-High
+Dialogue: 0,0:12:14.62,0:12:16.65,Yowamushi-main,IMAIZUMI,0000,0000,0000,,and get my revenge for that race!
+Dialogue: 0,0:12:16.65,0:12:17.69,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Gross!
+Dialogue: 0,0:12:17.69,0:12:19.46,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Gross, gross, gross, gross...
+Dialogue: 0,0:12:19.46,0:12:22.11,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Gross, gross, gross, gross!
+Dialogue: 0,0:12:22.49,0:12:24.44,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Underhanded?
+Dialogue: 0,0:12:24.44,0:12:25.59,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Hey, hey.
+Dialogue: 0,0:12:25.59,0:12:29.53,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,You lost because you \Nfell five minutes
+Dialogue: 0,0:12:29.53,0:12:32.21,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,and seven seconds behind me.
+Dialogue: 0,0:12:34.62,0:12:39.50,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Who would believe it if they were \Ntold their mother died during a race?
+Dialogue: 0,0:12:41.78,0:12:45.59,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,I wouldn't stop pedaling \Njust because my mother died,
+Dialogue: 0,0:12:45.94,0:12:47.84,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Weakizumi-kun!
+Dialogue: 0,0:12:47.84,0:12:48.75,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Midousuji...
+Dialogue: 0,0:12:48.75,0:12:50.64,Yowamushi-main,NARUKO,0000,0000,0000,,Hey, that's enough!
+Dialogue: 0,0:12:51.68,0:12:53.64,Yowamushi-main,NARUKO,0000,0000,0000,,If you're a cyclist...
+Dialogue: 0,0:12:57.11,0:13:00.11,Yowamushi-main,FUKU,0000,0000,0000,,If you're a cyclist,\Nsettle your scores on the road.
+Dialogue: 0,0:13:04.24,0:13:07.75,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Yeah, you're right. Roger that.
+Dialogue: 0,0:13:11.20,0:13:13.33,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,See you on the road.
+Dialogue: 0,0:13:16.33,0:13:19.04,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,The race will begin in five minutes.
+Dialogue: 0,0:13:19.32,0:13:22.34,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,Racers, please line up at the starting line.
+Dialogue: 0,0:13:22.94,0:13:24.46,Yowamushi-main,NARUKO,0000,0000,0000,,It's almost time.
+Dialogue: 0,0:13:24.93,0:13:26.05,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Yeah.
+Dialogue: 0,0:13:26.05,0:13:28.34,Yowamushi-main,TADOKORO,0000,0000,0000,,You just watch, Hakone Academy.
+Dialogue: 0,0:13:28.34,0:13:30.64,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We'll do it.
+Dialogue: 0,0:13:35.82,0:13:36.77,Yowamushi-main,KINJOU,0000,0000,0000,,Let's go!
+Dialogue: 0,0:13:37.17,0:13:38.18,Yowamushi-main,ALL,0000,0000,0000,,Yeah!
+Dialogue: 0,0:13:39.93,0:13:44.74,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,The first day of the Kanagawa \NInter-High Boys' Road Race
+Dialogue: 0,0:13:44.74,0:13:45.95,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,has begun!
+Dialogue: 0,0:13:48.18,0:13:49.71,Yowamushi-main,MAN,0000,0000,0000,,They're so fast!
+Dialogue: 0,0:13:49.71,0:13:52.33,Yowamushi-main,MAN,0000,0000,0000,,Are you sure those bikes don't have engines?
+Dialogue: 0,0:13:52.71,0:13:55.06,Yowamushi-main,NARUKO,0000,0000,0000,,I'm going on ahead, Onoda-kun.
+Dialogue: 0,0:13:56.24,0:13:57.58,Yowamushi-main,NARUKO,0000,0000,0000,,Sorry.
+Dialogue: 0,0:13:58.02,0:14:00.17,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Naruko-kun! Tadokoro-san!
+Dialogue: 0,0:14:00.17,0:14:02.59,Yowamushi-main,NARUKO,0000,0000,0000,,It's our turn to shine.
+Dialogue: 0,0:14:02.88,0:14:04.88,Yowamushi-main,NARUKO,0000,0000,0000,,I'm so excited, I might soil my pants.
+Dialogue: 0,0:14:06.26,0:14:08.59,Yowamushi-main,TADOKORO,0000,0000,0000,,Let's go, Redhead!
+Dialogue: 0,0:14:09.06,0:14:11.05,Yowamushi-main,NARUKO,0000,0000,0000,,All right! I've been waiting for this!
+Dialogue: 0,0:14:11.05,0:14:13.47,Yowamushi-main,NARUKO,0000,0000,0000,,Naruko Shoukichi's coming!
+Dialogue: 0,0:14:18.90,0:14:20.06,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Hey, Kinjou.
+Dialogue: 0,0:14:21.22,0:14:23.02,Yowamushi-main,MAKISHIMA,0000,0000,0000,,You've got a guest.
+Dialogue: 0,0:14:24.57,0:14:25.53,Yowamushi-main,MAN,0000,0000,0000,,What's going on?
+Dialogue: 0,0:14:25.53,0:14:27.07,Yowamushi-main,MAN,0000,0000,0000,,Someone's coming back!
+Dialogue: 0,0:14:28.30,0:14:30.53,Yowamushi-main,MAN,0000,0000,0000,,It's Hakone Academy's ace, Fukutomi!
+Dialogue: 0,0:14:32.65,0:14:35.81,Yowamushi-main,FUKUTOMI,0000,0000,0000,,Kinjou, I came because there's something
+Dialogue: 0,0:14:36.28,0:14:38.83,Yowamushi-main,FUKUTOMI,0000,0000,0000,,I need to tell you before it all begins.
+Dialogue: 0,0:14:40.11,0:14:40.83,Yowamushi-main,FUKUTOMI,0000,0000,0000,,I...
+Dialogue: 0,0:14:42.43,0:14:45.92,Yowamushi-main,FUKUTOMI,0000,0000,0000,,I will beat you with the full \Nstrength of the greatest team.
+Dialogue: 0,0:14:51.25,0:14:52.64,Yowamushi-main,KINJOU,0000,0000,0000,,I won't lose, either.
+Dialogue: 0,0:14:54.06,0:14:57.10,Yowamushi-main,KINJOU,0000,0000,0000,,I created a flawless team, as well.
+Dialogue: 0,0:14:57.45,0:14:59.67,Yowamushi-main,KINJOU,0000,0000,0000,,We'll start by taking the first checkpoint.
+Dialogue: 0,0:14:59.96,0:15:03.10,Yowamushi-main,KINJOU,0000,0000,0000,,We sent two top sprinters.
+Dialogue: 0,0:15:03.72,0:15:04.79,Yowamushi-main,FUKUTOMI,0000,0000,0000,,Two, huh?
+Dialogue: 0,0:15:05.72,0:15:07.61,Yowamushi-main,FUKUTOMI,0000,0000,0000,,That may not be enough.
+Dialogue: 0,0:15:07.61,0:15:08.67,Yowamushi-main,SAKAMICHI,0000,0000,0000,,What?
+Dialogue: 0,0:15:09.19,0:15:11.15,Yowamushi-main,NARUKO,0000,0000,0000,,The checkpoint is mine!
+Dialogue: 0,0:15:11.15,0:15:12.36,Yowamushi-main,TADOKORO,0000,0000,0000,,No, it's mine!
+Dialogue: 0,0:15:13.40,0:15:14.24,Yowamushi-main,NARUKO,0000,0000,0000,,Who's that?
+Dialogue: 0,0:15:16.85,0:15:20.46,Yowamushi-main,TADOKORO,0000,0000,0000,,I knew you'd come, Hakone sprinter.
+Dialogue: 0,0:15:21.02,0:15:22.62,Yowamushi-main,IZUMIDA,0000,0000,0000,,Nice to meet you.
+Dialogue: 0,0:15:22.92,0:15:25.63,Yowamushi-main,IZUMIDA,0000,0000,0000,,I'm second-year Izumida Touichirou.
+Dialogue: 0,0:15:31.00,0:15:31.76,Yowamushi-main,IZUMIDA,0000,0000,0000,,Abs!
+Dialogue: 0,0:15:32.18,0:15:33.55,Yowamushi-main,IZUMIDA,0000,0000,0000,,Abs!
+Dialogue: 0,0:15:37.72,0:15:39.02,Yowamushi-internal/narrator,NARUKO,0000,0000,0000,,He's pulling ahead!
+Dialogue: 0,0:15:39.40,0:15:41.41,Yowamushi-internal/narrator,TADOKORO,0000,0000,0000,,750 meters left...
+Dialogue: 0,0:15:41.89,0:15:44.10,Yowamushi-main,TADOKORO,0000,0000,0000,,I don't have anything up my sleeve, but...
+Dialogue: 0,0:15:45.38,0:15:46.94,Yowamushi-main,NARUKO,0000,0000,0000,,Neither do I.
+Dialogue: 0,0:15:48.58,0:15:49.69,Yowamushi-main,NARUKO,0000,0000,0000,,But there's no way...
+Dialogue: 0,0:15:50.65,0:15:52.07,Yowamushi-main,BOTH,0000,0000,0000,,We'll lose!
+Dialogue: 0,0:15:53.97,0:15:58.03,Yowamushi-main,NARUKO,0000,0000,0000,,Reducing my wind resistance and weight,
+Dialogue: 0,0:15:58.03,0:16:00.70,Yowamushi-main,NARUKO,0000,0000,0000,,I'll charge straight \Nahead to the finish line!
+Dialogue: 0,0:16:02.18,0:16:05.63,Yowamushi-main,NARUKO,0000,0000,0000,,Check this out! It's Speedman Naruko...
+Dialogue: 0,0:16:06.06,0:16:07.75,Yowamushi-main,NARUKO,0000,0000,0000,,Also known as Rocket Man Naruko's...
+Dialogue: 0,0:16:09.28,0:16:13.43,Yowamushi-main,NARUKO,0000,0000,0000,,Rocket Sprint Style!
+Dialogue: 0,0:16:14.84,0:16:16.50,Yowamushi-main,NARUKO,0000,0000,0000,,I don't need reason.
+Dialogue: 0,0:16:16.50,0:16:19.01,Yowamushi-main,NARUKO,0000,0000,0000,,All I want is speed and attention!
+Dialogue: 0,0:16:19.47,0:16:21.52,Yowamushi-main,NARUKO,0000,0000,0000,,To be fast and flashy!
+Dialogue: 0,0:16:22.64,0:16:24.38,Yowamushi-main,TADOKORO,0000,0000,0000,,Fine, then.
+Dialogue: 0,0:16:24.69,0:16:28.40,Yowamushi-main,TADOKORO,0000,0000,0000,,I can't let you take the best part.
+Dialogue: 0,0:16:30.13,0:16:31.32,Yowamushi-main,TADOKORO,0000,0000,0000,,It's time.
+Dialogue: 0,0:16:36.23,0:16:42.20,Yowamushi-internal/narrator,TADOKORO,0000,0000,0000,,The thickness of my chest comes \Nfrom bone, muscle, and...
+Dialogue: 0,0:16:43.34,0:16:45.46,Yowamushi-main,TADOKORO,0000,0000,0000,,My giant lungs!
+Dialogue: 0,0:16:47.42,0:16:48.92,Yowamushi-main,TADOKORO,0000,0000,0000,,Tadokoro special technique...
+Dialogue: 0,0:16:49.46,0:16:52.51,Yowamushi-main,TADOKORO,0000,0000,0000,,The Mach Speed Oxygen Human Bullet!
+Dialogue: 0,0:16:52.51,0:16:56.80,Yowamushi-main,TADOKORO,0000,0000,0000,,Ox-y-gen!
+Dialogue: 0,0:16:57.18,0:16:59.30,Yowamushi-main,NARUKO,0000,0000,0000,,That's real interesting, old man!
+Dialogue: 0,0:16:59.30,0:17:00.97,Yowamushi-main,TADOKORO,0000,0000,0000,,Don't call me old man!
+Dialogue: 0,0:17:02.71,0:17:04.03,Yowamushi-main,IZUMIDA,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:17:05.66,0:17:08.86,Yowamushi-main,IZUMIDA,0000,0000,0000,,I underestimated you.
+Dialogue: 0,0:17:09.30,0:17:13.36,Yowamushi-main,IZUMIDA,0000,0000,0000,,I jumped to conclusions \Nwhen I called you failures.
+Dialogue: 0,0:17:13.98,0:17:17.86,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,It's time for work, Andy, Frank.
+Dialogue: 0,0:17:18.54,0:17:20.99,Yowamushi-main,IZUMIDA,0000,0000,0000,,I'll give the 400 meters to the checkpoint
+Dialogue: 0,0:17:22.16,0:17:23.98,Yowamushi-main,IZUMIDA,0000,0000,0000,,everything I have.
+Dialogue: 0,0:17:24.54,0:17:27.50,Yowamushi-main,IZUMIDA,0000,0000,0000,,Abs, abs, abs, abs!
+Dialogue: 0,0:17:27.50,0:17:30.09,Yowamushi-main,IZUMIDA,0000,0000,0000,,Abs, abs, abs, abs, abs!
+Dialogue: 0,0:17:30.09,0:17:31.46,Yowamushi-main,IZUMIDA,0000,0000,0000,,Abs!
+Dialogue: 0,0:17:31.82,0:17:32.67,Yowamushi-main,TADOKORO,0000,0000,0000,,He's coming!
+Dialogue: 0,0:17:32.98,0:17:34.05,Yowamushi-main,NARUKO,0000,0000,0000,,Lashes!
+Dialogue: 0,0:17:38.31,0:17:39.18,Yowamushi-main,NARUKO,0000,0000,0000,,Forward!
+Dialogue: 0,0:17:39.48,0:17:40.68,Yowamushi-main,TADOKORO,0000,0000,0000,,Damn it!
+Dialogue: 0,0:17:41.19,0:17:44.56,Yowamushi-main,IZUMIDA,0000,0000,0000,,Sprinters are often compared to spears.
+Dialogue: 0,0:17:45.27,0:17:49.23,Yowamushi-main,IZUMIDA,0000,0000,0000,,If I am a sharp, long, and polished spear,
+Dialogue: 0,0:17:49.54,0:17:54.43,Yowamushi-main,IZUMIDA,0000,0000,0000,,then you are filthy short ones, \Nreckless and underwhelming.
+Dialogue: 0,0:17:55.28,0:17:59.96,Yowamushi-main,IZUMIDA,0000,0000,0000,,The sharper and longer spear \Nwill reach the target first.
+Dialogue: 0,0:18:00.53,0:18:02.03,Yowamushi-main,TADOKORO,0000,0000,0000,,Bring it on.
+Dialogue: 0,0:18:02.40,0:18:07.00,Yowamushi-main,TADOKORO,0000,0000,0000,,I'm filthy because I've been fighting!
+Dialogue: 0,0:18:07.54,0:18:08.16,Yowamushi-main,NARUKO,0000,0000,0000,,Old man...
+Dialogue: 0,0:18:10.44,0:18:13.59,Yowamushi-main,NARUKO,0000,0000,0000,,I've fought real hard until now!
+Dialogue: 0,0:18:14.78,0:18:17.40,Yowamushi-main,TADOKORO,0000,0000,0000,,Good. Let's go!
+Dialogue: 0,0:18:17.40,0:18:18.97,Yowamushi-main,TADOKORO,0000,0000,0000,,Don't let his feelings beat yours!
+Dialogue: 0,0:18:19.40,0:18:20.76,Yowamushi-main,NARUKO,0000,0000,0000,,Of course!
+Dialogue: 0,0:18:20.76,0:18:23.18,Yowamushi-main,IZUMIDA,0000,0000,0000,,Abs, abs, abs, abs!
+Dialogue: 0,0:18:32.06,0:18:34.11,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,If I hit that cone now, I...
+Dialogue: 0,0:18:35.53,0:18:37.32,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,I can't avoid falling!
+Dialogue: 0,0:18:42.86,0:18:44.03,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,A reflex...
+Dialogue: 0,0:18:44.54,0:18:48.33,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,Thank you for the superb \Nresponse, Andy, Frank.
+Dialogue: 0,0:18:48.82,0:18:52.17,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,I recovered with hardly a loss.
+Dialogue: 0,0:18:52.70,0:18:55.17,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,Too bad, Sohoku!
+Dialogue: 0,0:19:00.34,0:19:02.76,Yowamushi-main,TADOKORO,0000,0000,0000,,You're in the way!
+Dialogue: 0,0:19:03.57,0:19:08.56,Yowamushi-main,BOTH,0000,0000,0000,,I am the fastest!
+Dialogue: 0,0:19:18.80,0:19:22.86,Yowamushi-internal/narrator,IZUMIDA,0000,0000,0000,,I lost, despite all my training.
+Dialogue: 0,0:19:22.86,0:19:24.12,Yowamushi-Results,TEXT,0000,0000,0000,,{\fad(231,0)}First Checkpoint Results\N\N\NTadokoro Jin, Chiba, Sohoku High
+Dialogue: 0,0:19:22.86,0:19:24.12,Yowamushi-Results2,TEXT,0000,0000,0000,,{\fad(231,0)}Naruko Shoukichi, Chiba, Sohoku High
+Dialogue: 0,0:19:22.86,0:19:24.12,Yowamushi-Results3,TEXT,0000,0000,0000,,{\fad(231,0)}Izumida Touichirou, Kanagawa, Hakone Academy
+Dialogue: 0,0:19:31.94,0:19:33.58,Yowamushi-main,RIDER C,0000,0000,0000,,The kings let them pass!
+Dialogue: 0,0:19:33.58,0:19:35.95,Yowamushi-main,RIDER E,0000,0000,0000,,The top group is changing!
+Dialogue: 0,0:19:35.95,0:19:37.63,Yowamushi-main,RIDER F,0000,0000,0000,,It's Sohoku from Chiba!
+Dialogue: 0,0:19:37.63,0:19:39.13,Yowamushi-main,RIDER G,0000,0000,0000,,Hakone's falling back!
+Dialogue: 0,0:19:39.90,0:19:43.56,Yowamushi-main,SAKAMICHI,0000,0000,0000,,The top sprinters are coming back.
+Dialogue: 0,0:19:43.88,0:19:44.97,Yowamushi-main,SAKAMICHI,0000,0000,0000,,What's going on?
+Dialogue: 0,0:19:45.38,0:19:47.96,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We're entering the mountains soon.
+Dialogue: 0,0:19:48.25,0:19:50.31,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Now that their job's finished,
+Dialogue: 0,0:19:50.31,0:19:53.35,Yowamushi-main,MAKISHIMA,0000,0000,0000,,the sprinters will return to \Nthe pack and rest their legs.
+Dialogue: 0,0:19:56.20,0:19:57.31,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Naruko-kun!
+Dialogue: 0,0:19:57.60,0:19:58.90,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Tadokorocchi!
+Dialogue: 0,0:20:00.78,0:20:02.29,Yowamushi-main,TADOKORO,0000,0000,0000,,I did it, Kinjou.
+Dialogue: 0,0:20:02.29,0:20:05.10,Yowamushi-main,TADOKORO,0000,0000,0000,,We've made up for one of \Nlast year's failures now.
+Dialogue: 0,0:20:05.10,0:20:05.78,Yowamushi-main,KINJOU,0000,0000,0000,,Yeah.
+Dialogue: 0,0:20:05.78,0:20:07.66,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Naruko-kun, you're amazing!
+Dialogue: 0,0:20:07.66,0:20:11.29,Yowamushi-main,NARUKO,0000,0000,0000,,We wrecked Hakone Academy's eyelash guy.
+Dialogue: 0,0:20:11.62,0:20:13.25,Yowamushi-main,IMAIZUMI,0000,0000,0000,,It really is amazing.
+Dialogue: 0,0:20:14.40,0:20:16.04,Yowamushi-main,TADOKORO,0000,0000,0000,,That's just how good we are.
+Dialogue: 0,0:20:16.43,0:20:19.16,Yowamushi-main,NARUKO,0000,0000,0000,,But, Hotshot, the old man \Npushed himself pretty hard.
+Dialogue: 0,0:20:19.16,0:20:21.13,Yowamushi-main,TADOKORO,0000,0000,0000,,Shut up! Don't you mean you did?
+Dialogue: 0,0:20:21.50,0:20:23.38,Yowamushi-main,NARUKO,0000,0000,0000,,{\a6}I'm one step ahead of you now, Hotshot.
+Dialogue: 0,0:20:21.81,0:20:25.54,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Naruko-kun and Tadokoro-san are drenched in sweat.
+Dialogue: 0,0:20:25.80,0:20:27.18,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Their jerseys are a mess, too.
+Dialogue: 0,0:20:28.04,0:20:29.90,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,They rode for the team.
+Dialogue: 0,0:20:32.66,0:20:33.85,Yowamushi-main,KINJOU,0000,0000,0000,,We'll ride in this order.
+Dialogue: 0,0:20:34.54,0:20:37.61,Yowamushi-main,KINJOU,0000,0000,0000,,Naruko and Tadokoro, stay in \Nthe back and rest your legs.
+Dialogue: 0,0:20:38.26,0:20:41.67,Yowamushi-main,KINJOU,0000,0000,0000,,Imaizumi, stay close. Pull me forward.
+Dialogue: 0,0:20:41.67,0:20:42.40,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Okay.
+Dialogue: 0,0:20:42.82,0:20:44.02,Yowamushi-main,KINJOU,0000,0000,0000,,Makishima,
+Dialogue: 0,0:20:44.38,0:20:47.80,Yowamushi-main,KINJOU,0000,0000,0000,,the other climbers should start coming \Nfor the checkpoint in the mountains.
+Dialogue: 0,0:20:48.80,0:20:51.16,Yowamushi-main,KINJOU,0000,0000,0000,,Blow them all away.
+Dialogue: 0,0:20:51.60,0:20:52.65,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Got it.
+Dialogue: 0,0:20:53.71,0:20:55.08,Yowamushi-main,KINJOU,0000,0000,0000,,And Onoda...
+Dialogue: 0,0:20:55.49,0:20:56.33,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:56.92,0:20:58.79,Yowamushi-main,KINJOU,0000,0000,0000,,When the mountains start, ride in front.
+Dialogue: 0,0:20:59.41,0:21:03.24,Yowamushi-main,KINJOU,0000,0000,0000,,Ride in front of Imaizumi and pull us along.
+Dialogue: 0,0:21:03.24,0:21:05.01,Yowamushi-main,KINJOU,0000,0000,0000,,Lead the way up Mt. Hakone!
+Dialogue: 0,0:21:07.36,0:21:08.33,Yowamushi-main,KINJOU,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:21:09.14,0:21:10.50,Yowamushi-main,KINJOU,0000,0000,0000,,Do you lack confidence?
+Dialogue: 0,0:21:10.96,0:21:11.89,Yowamushi-main,KINJOU,0000,0000,0000,,Can you not do it?
+Dialogue: 0,0:21:12.77,0:21:15.56,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Is that my job?
+Dialogue: 0,0:21:15.96,0:21:16.98,Yowamushi-main,KINJOU,0000,0000,0000,,Yes.
+Dialogue: 0,0:21:17.43,0:21:19.36,Yowamushi-main,KINJOU,0000,0000,0000,,No one else can do it.
+Dialogue: 0,0:21:20.50,0:21:21.44,Yowamushi-main,KINJOU,0000,0000,0000,,Okay.
+Dialogue: 0,0:21:22.39,0:21:23.27,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes.
+Dialogue: 0,0:21:24.02,0:21:26.45,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes! I will do it!
+Dialogue: 0,0:21:26.86,0:21:28.03,Yowamushi-main,KINJOU,0000,0000,0000,,Okay.
+Dialogue: 0,0:21:29.31,0:21:30.28,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,My job...
+Dialogue: 0,0:21:31.18,0:21:33.02,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,My designated job!
+Dialogue: 0,0:21:34.00,0:21:35.40,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Be careful.
+Dialogue: 0,0:21:35.65,0:21:38.16,Yowamushi-main,MAKISHIMA,0000,0000,0000,,While we're riding through the town,
+Dialogue: 0,0:21:38.16,0:21:41.25,Yowamushi-main,MAKISHIMA,0000,0000,0000,,people will jockey for \Nposition for the climb.
+Dialogue: 0,0:21:41.65,0:21:42.63,Yowamushi-main,MAKISHIMA,0000,0000,0000,,They're coming.
+Dialogue: 0,0:21:44.09,0:21:46.51,Yowamushi-main,MAKISHIMA,0000,0000,0000,,All climbers, aiming for the top.
+Dialogue: 0,0:21:46.98,0:21:48.51,Yowamushi-main,TOUDOU,0000,0000,0000,,Did you call me?
+Dialogue: 0,0:21:48.92,0:21:51.51,Yowamushi-main,TOUDOU,0000,0000,0000,,I can climb and talk!
+Dialogue: 0,0:21:51.86,0:21:55.60,Yowamushi-main,TOUDOU,0000,0000,0000,,On top of that, I'm beautiful! \NThe heavens blessed me thrice!
+Dialogue: 0,0:21:56.20,0:22:00.39,Yowamushi-main,TOUDOU,0000,0000,0000,,I am Hakone Academy's Mountain God and prodigy climber, Toudou!
+Dialogue: 0,0:22:00.39,0:22:01.53,Yowamushi-main,TOUDOU,0000,0000,0000,,Nice to meet you!
+Dialogue: 0,0:22:01.98,0:22:03.11,Yowamushi-main,TOUDOU,0000,0000,0000,,What do you think?
+Dialogue: 0,0:22:03.62,0:22:04.61,Yowamushi-main,SAKAMICHI,0000,0000,0000,,O-Okay...
+Dialogue: 0,0:22:05.06,0:22:07.34,Yowamushi-main,TOUDOU,0000,0000,0000,,But Hakone is our home.
+Dialogue: 0,0:22:07.67,0:22:10.11,Yowamushi-main,TOUDOU,0000,0000,0000,,We know it well. We've ridden it thoroughly.
+Dialogue: 0,0:22:10.63,0:22:12.74,Yowamushi-main,TOUDOU,0000,0000,0000,,We won't let you do
+Dialogue: 0,0:22:13.10,0:22:16.50,Yowamushi-main,TOUDOU,0000,0000,0000,,as you please in the mountain stage!
+Dialogue: 0,0:22:17.93,0:22:21.83,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Sorry, but we won't be \Ngiving any ground, either!
+Dialogue: 0,0:22:26.64,0:22:28.05,Yowamushi-main,IMAIZUMI,0000,0000,0000,,We're almost to the feed zone!
+Dialogue: 0,0:22:28.96,0:22:30.72,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,Rise, Onoda!
+Dialogue: 0,0:22:32.70,0:22:35.59,Yowamushi-main,NARUKO,0000,0000,0000,,Crap! Wait, Captain!
+Dialogue: 0,0:22:36.69,0:22:38.14,Yowamushi-main,KINJOU,0000,0000,0000,,Naruko, what's wrong?
+Dialogue: 0,0:22:39.30,0:22:41.42,Yowamushi-main,NARUKO,0000,0000,0000,,Onoda-kun's not here.
+Dialogue: 0,0:22:47.74,0:22:48.77,Yowamushi-main,MAN 3,0000,0000,0000,,Can you stand?
+Dialogue: 0,0:22:49.22,0:22:51.78,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,There's so much noise.
+Dialogue: 0,0:22:53.14,0:22:56.41,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I was supposed to be riding in \Nthe front with everyone else.
+Dialogue: 0,0:22:57.24,0:22:58.60,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,That's odd.
+Dialogue: 0,0:22:59.78,0:23:02.33,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Why isn't the scenery moving?
+Dialogue: 0,0:23:03.33,0:23:04.42,Yowamushi-Results3,TEXT,0000,0000,0000,,Last, 176, Onoda Sakamichi
+Dialogue: 0,0:23:08.79,0:23:09.90,Yowamushi-main,KINJOU,0000,0000,0000,,Makishima!
+Dialogue: 0,0:23:09.90,0:23:10.88,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Yeah.
+Dialogue: 0,0:23:11.36,0:23:13.05,Yowamushi-main,MAKISHIMA,0000,0000,0000,,I know.
+Dialogue: 0,0:23:13.05,0:23:16.35,Yowamushi-main,KINJOU,0000,0000,0000,,I wanted you to keep the \Nother schools in check,
+Dialogue: 0,0:23:16.35,0:23:17.46,Yowamushi-main,KINJOU,0000,0000,0000,,but we have no choice.
+Dialogue: 0,0:23:17.76,0:23:19.06,Yowamushi-main,KINJOU,0000,0000,0000,,Pull us along.
+Dialogue: 0,0:23:20.23,0:23:22.66,Yowamushi-main,KINJOU,0000,0000,0000,,Sorry, Makishima.
+Dialogue: 0,0:23:24.12,0:23:27.94,Yowamushi-main,MAKISHIMA,0000,0000,0000,,You're too considerate, Kinjou.
+Dialogue: 0,0:23:27.94,0:23:32.74,Yowamushi-main,NARUKO,0000,0000,0000,,Captain, the results didn't say \Nthat Onoda-kun dropped out.
+Dialogue: 0,0:23:32.74,0:23:35.58,Yowamushi-main,NARUKO,0000,0000,0000,,He's in last, but he can still ride.
+Dialogue: 0,0:23:35.86,0:23:37.83,Yowamushi-main,NARUKO,0000,0000,0000,,Are we going to abandon a \Nteammate who can still ride?
+Dialogue: 0,0:23:37.83,0:23:39.54,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Whoa, Naruko.
+Dialogue: 0,0:23:40.42,0:23:42.48,Yowamushi-main,MAKISHIMA,0000,0000,0000,,The weak fall in the mountains.
+Dialogue: 0,0:23:42.48,0:23:43.96,Yowamushi-main,MAKISHIMA,0000,0000,0000,,That's just how it is.
+Dialogue: 0,0:23:43.96,0:23:46.46,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We can't help what we've lost.
+Dialogue: 0,0:23:46.46,0:23:49.55,Yowamushi-main,NARUKO,0000,0000,0000,,Makishima-san, you're a climber, too!
+Dialogue: 0,0:23:49.55,0:23:51.52,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Sorry, Naruko.
+Dialogue: 0,0:23:51.52,0:23:54.78,Yowamushi-main,MAKISHIMA,0000,0000,0000,,I'm not much of a friend.
+Dialogue: 0,0:23:55.45,0:23:56.43,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Besides...
+Dialogue: 0,0:23:59.31,0:24:01.98,Yowamushi-main,MAKISHIMA,0000,0000,0000,,This isn't the time.
+Dialogue: 0,0:24:02.78,0:24:03.90,Yowamushi-internal/narrator,NARUKO,0000,0000,0000,,Hakone Academy!
+Dialogue: 0,0:24:04.42,0:24:07.36,Yowamushi-main,MAKISHIMA,0000,0000,0000,,If I don't pull the team, who will?
+Dialogue: 0,0:24:08.08,0:24:08.77,Yowamushi-main,TESHIMA,0000,0000,0000,,Onoda!
+Dialogue: 0,0:24:08.77,0:24:09.65,Yowamushi-main,MIKI,0000,0000,0000,,Onoda-kun!
+Dialogue: 0,0:24:10.58,0:24:11.72,Yowamushi-main,SAKAMICHI,0000,0000,0000,,T-Teshima-san...
+Dialogue: 0,0:24:11.72,0:24:12.78,Yowamushi-main,TESHIMA,0000,0000,0000,,Can you still ride?
+Dialogue: 0,0:24:13.10,0:24:13.84,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes!
+Dialogue: 0,0:24:13.84,0:24:14.57,Yowamushi-main,TESHIMA,0000,0000,0000,,Are you hurt?
+Dialogue: 0,0:24:14.57,0:24:15.36,Yowamushi-main,SAKAMICHI,0000,0000,0000,,A little!
+Dialogue: 0,0:24:15.36,0:24:16.18,Yowamushi-main,TESHIMA,0000,0000,0000,,Can you go?
+Dialogue: 0,0:24:16.18,0:24:16.78,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes!
+Dialogue: 0,0:24:17.21,0:24:18.27,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Teshima-san...
+Dialogue: 0,0:24:18.78,0:24:22.37,Yowamushi-main,SAKAMICHI,0000,0000,0000,,This might not be the time, \Nbut can I ask you something?
+Dialogue: 0,0:24:22.82,0:24:25.03,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I was given a job.
+Dialogue: 0,0:24:25.32,0:24:27.17,Yowamushi-main,SAKAMICHI,0000,0000,0000,,That's why I want to catch up to everyone.
+Dialogue: 0,0:24:27.53,0:24:30.67,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Is it possible for me to catch up?
+Dialogue: 0,0:24:30.67,0:24:32.62,Yowamushi-main,TESHIMA,0000,0000,0000,,Climb past 100 guys!
+Dialogue: 0,0:24:32.62,0:24:34.60,Yowamushi-main,TESHIMA,0000,0000,0000,,Then you'll catch them!
+Dialogue: 0,0:24:34.60,0:24:35.38,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Got it!
+Dialogue: 0,0:24:35.80,0:24:38.80,Yowamushi-main,TESHIMA,0000,0000,0000,,Take our hopes with you, Onoda!
+Dialogue: 0,0:24:38.80,0:24:39.75,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I will!
+Dialogue: 0,0:24:41.97,0:24:43.06,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I'll catch up!
+Dialogue: 0,0:24:43.06,0:24:44.42,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I will! I'll do it!
+Dialogue: 0,0:24:44.42,0:24:46.44,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I'll pass 100 people!
+Dialogue: 0,0:24:47.73,0:24:49.48,Yowamushi-main,IZUMIDA,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:24:49.95,0:24:51.46,Yowamushi-main,IZUMIDA,0000,0000,0000,,Toudou-san, they're attacking!
+Dialogue: 0,0:24:51.46,0:24:54.03,Yowamushi-main,IZUMIDA,0000,0000,0000,,They've been waiting for an opportunity!
+Dialogue: 0,0:24:54.39,0:24:57.03,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,Toudou's going to do it.
+Dialogue: 0,0:24:57.03,0:24:58.86,Yowamushi-main,TOUDOU,0000,0000,0000,,Here we go.
+Dialogue: 0,0:25:02.45,0:25:04.54,Yowamushi-main,TOUDOU,0000,0000,0000,,Toudou Jinpachi...
+Dialogue: 0,0:25:06.86,0:25:08.96,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,The "Sleeping Climb."
+Dialogue: 0,0:25:09.42,0:25:11.64,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I accelerate without making a sound
+Dialogue: 0,0:25:11.94,0:25:13.97,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,because I move with perfect efficiency.
+Dialogue: 0,0:25:14.37,0:25:16.51,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,My enemies don't know they're being followed.
+Dialogue: 0,0:25:17.62,0:25:18.97,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,By the time they notice...
+Dialogue: 0,0:25:21.66,0:25:23.31,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,...I'm far ahead!
+Dialogue: 0,0:25:23.62,0:25:24.56,Yowamushi-main,TATEBAYASHI,0000,0000,0000,,How?
+Dialogue: 0,0:25:25.09,0:25:27.14,Yowamushi-main,TOUDOU,0000,0000,0000,,Even the forest sleeps through my climb!
+Dialogue: 0,0:25:27.42,0:25:29.90,Yowamushi-main,TOUDOU,0000,0000,0000,,That's why they all call me...
+Dialogue: 0,0:25:30.55,0:25:34.17,Yowamushi-main,TOUDOU,0000,0000,0000,,...Sleeping Beauty, the beauty \Nof the sleeping forest!
+Dialogue: 0,0:25:34.17,0:25:36.57,Yowamushi-main,TOUDOU,0000,0000,0000,,Toudou of the Sleeping Climb!
+Dialogue: 0,0:25:37.24,0:25:40.54,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Everyone calls you the \NForest Ninja behind your back.
+Dialogue: 0,0:25:40.54,0:25:41.78,Yowamushi-main,TOUDOU,0000,0000,0000,,What? Seriously?
+Dialogue: 0,0:25:42.29,0:25:43.40,Yowamushi-main,TOUDOU,0000,0000,0000,,Well, whatever.
+Dialogue: 0,0:25:43.70,0:25:46.21,Yowamushi-main,TOUDOU,0000,0000,0000,,As long as I can challenge you, that's fine.
+Dialogue: 0,0:25:46.57,0:25:50.25,Yowamushi-main,TOUDOU,0000,0000,0000,,If it means my wish will come true, \NI don't mind being a lame ninja.
+Dialogue: 0,0:25:56.40,0:25:58.59,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Sorry. It won't come true.
+Dialogue: 0,0:25:58.59,0:25:59.59,Yowamushi-main,TOUDOU,0000,0000,0000,,What?
+Dialogue: 0,0:26:01.26,0:26:02.60,Yowamushi-main,TOUDOU,0000,0000,0000,,What is this?
+Dialogue: 0,0:26:02.60,0:26:03.60,Yowamushi-main,TOUDOU,0000,0000,0000,,Are you serious?
+Dialogue: 0,0:26:04.18,0:26:06.32,Yowamushi-main,TOUDOU,0000,0000,0000,,What are we going to do, then?
+Dialogue: 0,0:26:06.32,0:26:09.02,Yowamushi-main,TOUDOU,0000,0000,0000,,When are we going to settle the score?
+Dialogue: 0,0:26:09.31,0:26:12.94,Yowamushi-flashback,TOUDOU,0000,0000,0000,,We'll settle this next time, \Nat the summer Inter-High!
+Dialogue: 0,0:26:13.49,0:26:16.32,Yowamushi-flashback,TOUDOU,0000,0000,0000,,That's where we'll settle the score!
+Dialogue: 0,0:26:18.04,0:26:19.37,Yowamushi-flashback,MAKISHIMA,0000,0000,0000,,Roger that.
+Dialogue: 0,0:26:20.34,0:26:22.79,Yowamushi-main,TOUDOU,0000,0000,0000,,Why can't it be, Maki-chan?
+Dialogue: 0,0:26:23.07,0:26:25.41,Yowamushi-main,TOUDOU,0000,0000,0000,,Let's ride! Let's aim for the peak!
+Dialogue: 0,0:26:26.12,0:26:27.62,Yowamushi-main,TOUDOU,0000,0000,0000,,This is the last time!
+Dialogue: 0,0:26:28.12,0:26:31.38,Yowamushi-main,TOUDOU,0000,0000,0000,,This is the last time we can fight!
+Dialogue: 0,0:26:32.50,0:26:33.69,Yowamushi-main,TOUDOU,0000,0000,0000,,Because...
+Dialogue: 0,0:26:36.04,0:26:37.53,Yowamushi-main,TOUDOU,0000,0000,0000,,We're third-years!
+Dialogue: 0,0:26:37.53,0:26:40.30,Yowamushi-main,TOUDOU,0000,0000,0000,,This Inter-High is our last race!
+Dialogue: 0,0:26:40.30,0:26:41.34,Yowamushi-main,ARAKITA,0000,0000,0000,,Toudou!
+Dialogue: 0,0:26:43.19,0:26:45.63,Yowamushi-main,ARAKITA,0000,0000,0000,,What are you doing? Go!
+Dialogue: 0,0:26:45.63,0:26:49.27,Yowamushi-main,ARAKITA,0000,0000,0000,,How long are you going to stay \Nhung up on this nonsense?
+Dialogue: 0,0:26:49.64,0:26:51.56,Yowamushi-main,ARAKITA,0000,0000,0000,,You still haven't noticed?
+Dialogue: 0,0:26:51.95,0:26:55.09,Yowamushi-main,ARAKITA,0000,0000,0000,,Makishima isn't going because \Nhe can't, not because he won't.
+Dialogue: 0,0:26:55.80,0:26:59.23,Yowamushi-main,ARAKITA,0000,0000,0000,,Sohoku only has one climber this year.
+Dialogue: 0,0:27:06.92,0:27:08.29,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Idiots.
+Dialogue: 0,0:27:08.82,0:27:11.70,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,You can't win with a single climber.
+Dialogue: 0,0:27:12.25,0:27:14.75,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,There's no good reason why Maki-chan \Ncan't accept my challenge.
+Dialogue: 0,0:27:16.18,0:27:17.62,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Sohoku…
+Dialogue: 0,0:27:18.40,0:27:20.86,Yowamushi-main,TOUDOU,0000,0000,0000,,You should've come prepared, you idiots!
+Dialogue: 0,0:27:20.86,0:27:23.82,Yowamushi-main,TOUDOU,0000,0000,0000,,Damn it!
+Dialogue: 0,0:27:25.92,0:27:29.43,Yowamushi-main,MAKISHIMA,0000,0000,0000,,In three minutes, we'll catch up.
+Dialogue: 0,0:27:31.31,0:27:32.56,Yowamushi-internal/narrator,TADOKORO,0000,0000,0000,,Makishima,
+Dialogue: 0,0:27:33.13,0:27:34.19,Yowamushi-internal/narrator,TADOKORO,0000,0000,0000,,are you...
+Dialogue: 0,0:27:34.61,0:27:35.83,Yowamushi-main,ARAKITA,0000,0000,0000,,Catch up?
+Dialogue: 0,0:27:35.83,0:27:37.37,Yowamushi-main,ARAKITA,0000,0000,0000,,What about your team?
+Dialogue: 0,0:27:37.37,0:27:40.11,Yowamushi-main,ARAKITA,0000,0000,0000,,You can't do that while you're pulling \Nfor your exhausted sprinters.
+Dialogue: 0,0:27:41.68,0:27:45.22,Yowamushi-main,ARAKITA,0000,0000,0000,,You're the only climber on your team.
+Dialogue: 0,0:27:45.58,0:27:47.12,Yowamushi-main,ARAKITA,0000,0000,0000,,We know.
+Dialogue: 0,0:27:48.00,0:27:49.16,Yowamushi-main,MAKISHIMA,0000,0000,0000,,He'll come.
+Dialogue: 0,0:27:49.44,0:27:50.33,Yowamushi-main,ARAKITA,0000,0000,0000,,What?
+Dialogue: 0,0:27:54.02,0:27:57.17,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Sohoku's second climber.
+Dialogue: 0,0:27:59.66,0:28:00.55,Yowamushi-internal/narrator,RIDER 1,0000,0000,0000,,Damn!
+Dialogue: 0,0:28:01.22,0:28:03.10,Yowamushi-main,RIDER 1,0000,0000,0000,,How are you going so fast?
+Dialogue: 0,0:28:03.10,0:28:05.64,Yowamushi-main,SAKAMICHI,0000,0000,0000,,99 more!
+Dialogue: 0,0:28:09.58,0:28:10.93,Yowamushi-main,RIDER 2,0000,0000,0000,,Someone's catching up!
+Dialogue: 0,0:28:14.21,0:28:15.23,Yowamushi-main,ARAKITA,0000,0000,0000,,A second climber?
+Dialogue: 0,0:28:15.85,0:28:19.86,Yowamushi-main,ARAKITA,0000,0000,0000,,You mean the guy in last place who fell?
+Dialogue: 0,0:28:20.35,0:28:23.07,Yowamushi-main,MAKISHIMA,0000,0000,0000,,He said he'd do his job.
+Dialogue: 0,0:28:26.52,0:28:29.12,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Onoda Sakamichi...
+Dialogue: 0,0:28:29.48,0:28:32.66,Yowamushi-main,MAKISHIMA,0000,0000,0000,,always keeps his word.
+Dialogue: 0,0:28:36.29,0:28:39.07,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I'll do it! I'll do it! I'll do it!
+Dialogue: 0,0:28:39.07,0:28:40.09,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I have to!
+Dialogue: 0,0:28:40.64,0:28:42.80,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Three, two...
+Dialogue: 0,0:28:43.36,0:28:44.10,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,One.
+Dialogue: 0,0:28:44.55,0:28:45.84,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,100!
+Dialogue: 0,0:28:48.36,0:28:49.39,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Oh?
+Dialogue: 0,0:28:51.24,0:28:54.60,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Sorry, but I can't just let you break away.
+Dialogue: 0,0:28:54.92,0:28:59.57,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,My Zakus are keeping the pack in check.
+Dialogue: 0,0:29:01.66,0:29:03.99,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,Do you still intend to pass me?
+Dialogue: 0,0:29:07.43,0:29:08.37,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I will!
+Dialogue: 0,0:29:08.76,0:29:10.12,Default,MIDOUSUJI,0000,0000,0000,,Gross!
+Dialogue: 0,0:29:12.75,0:29:16.43,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,The pack is perfect for the likes of you!
+Dialogue: 0,0:29:17.56,0:29:18.95,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,He's pulling away...
+Dialogue: 0,0:29:20.37,0:29:21.51,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Don't hesitate!
+Dialogue: 0,0:29:21.96,0:29:22.82,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Go!
+Dialogue: 0,0:29:23.46,0:29:25.80,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Everyone's waiting!
+Dialogue: 0,0:29:29.97,0:29:32.47,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,That's why I'm here!
+Dialogue: 0,0:29:33.62,0:29:34.90,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,100!
+Dialogue: 0,0:29:36.16,0:29:38.15,Yowamushi-main,MIDOUSUJI,0000,0000,0000,,You pedal so hard...
+Dialogue: 0,0:29:39.22,0:29:42.53,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,He's not a mass-production type.
+Dialogue: 0,0:29:44.34,0:29:47.15,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I'm sorry, everyone.
+Dialogue: 0,0:29:47.59,0:29:48.83,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Is the team all right?
+Dialogue: 0,0:29:49.11,0:29:52.49,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Will I make it in time to do my job?
+Dialogue: 0,0:29:52.90,0:29:54.83,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,If it's even possible...
+Dialogue: 0,0:30:00.91,0:30:04.26,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,...I'll keep pedaling until my legs fall off!
+Dialogue: 0,0:30:06.50,0:30:07.41,Yowamushi-internal/narrator,NARUKO,0000,0000,0000,,He's here.
+Dialogue: 0,0:30:07.41,0:30:08.18,Yowamushi-internal/narrator,NARUKO,0000,0000,0000,,He's here!
+Dialogue: 0,0:30:08.70,0:30:09.89,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,It's him.
+Dialogue: 0,0:30:10.39,0:30:13.39,Yowamushi-internal/narrator,TADOKORO,0000,0000,0000,,He's quite the beginner.
+Dialogue: 0,0:30:17.75,0:30:19.54,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I'm sorry, everyone!
+Dialogue: 0,0:30:19.84,0:30:21.69,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I just caught up!
+Dialogue: 0,0:30:22.28,0:30:23.66,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,We've been waiting for you!
+Dialogue: 0,0:30:23.66,0:30:25.32,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,Three minutes exactly!
+Dialogue: 0,0:30:25.32,0:30:27.78,Yowamushi-internal/narrator,ALL,0000,0000,0000,,He really caught up!
+Dialogue: 0,0:30:28.88,0:30:31.57,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I'm so glad I caught up.
+Dialogue: 0,0:30:39.54,0:30:41.83,Yowamushi-main,MAKISHIMA,0000,0000,0000,,You're here, Sakamichi!
+Dialogue: 0,0:30:44.17,0:30:45.74,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I'm really sorry.
+Dialogue: 0,0:30:46.73,0:30:48.32,Yowamushi-main,KINJOU,0000,0000,0000,,Makishima just left.
+Dialogue: 0,0:30:48.68,0:30:49.93,Yowamushi-main,KINJOU,0000,0000,0000,,Can you start pulling us?
+Dialogue: 0,0:30:50.37,0:30:52.26,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes! That's why I'm here!
+Dialogue: 0,0:30:53.19,0:30:54.18,Yowamushi-main,KINJOU,0000,0000,0000,,Okay.
+Dialogue: 0,0:30:57.93,0:30:58.94,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,Makishima,
+Dialogue: 0,0:30:59.26,0:31:03.44,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,the climber you placed your \Nconfidence in does good work.
+Dialogue: 0,0:31:03.82,0:31:04.84,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Let's go!
+Dialogue: 0,0:31:04.84,0:31:06.32,Yowamushi-main,MAKISHIMA,0000,0000,0000,,You just wait, Toudou!
+Dialogue: 0,0:31:06.32,0:31:08.26,Yowamushi-main,MAKISHIMA,0000,0000,0000,,I'll catch up soon enough!
+Dialogue: 0,0:31:09.30,0:31:12.45,Yowamushi-main,KINJOU,0000,0000,0000,,Onoda, I have a message \Nfor you from Makishima.
+Dialogue: 0,0:31:13.11,0:31:14.52,Yowamushi-main,SAKAMICHI,0000,0000,0000,,A message?
+Dialogue: 0,0:31:15.94,0:31:17.04,Yowamushi-main,KINJOU,0000,0000,0000,,"Thank you.
+Dialogue: 0,0:31:19.20,0:31:21.01,Yowamushi-main,KINJOU,0000,0000,0000,,For being a climber,
+Dialogue: 0,0:31:21.01,0:31:24.88,Yowamushi-main,KINJOU,0000,0000,0000,,and for overcoming your fall \Nand making it this far."
+Dialogue: 0,0:31:25.78,0:31:27.38,Yowamushi-main,KINJOU,0000,0000,0000,,They're words of gratitude.
+Dialogue: 0,0:31:31.10,0:31:33.18,Yowamushi-main,KINJOU,0000,0000,0000,,He knows how you feel.
+Dialogue: 0,0:31:34.61,0:31:35.76,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Okay!
+Dialogue: 0,0:31:36.46,0:31:37.44,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Toudou...
+Dialogue: 0,0:31:38.14,0:31:39.27,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Toudou!
+Dialogue: 0,0:31:42.27,0:31:44.19,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I will take the peak.
+Dialogue: 0,0:31:44.90,0:31:46.11,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,For that...
+Dialogue: 0,0:31:46.88,0:31:48.78,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,...I have abandoned everything!
+Dialogue: 0,0:31:48.78,0:31:49.69,Yowamushi-main,FAN C,0000,0000,0000,,Behind him!
+Dialogue: 0,0:31:49.69,0:31:52.49,Yowamushi-main,FAN D,0000,0000,0000,,There's someone else behind Nagano!
+Dialogue: 0,0:31:53.36,0:31:55.50,Yowamushi-main,TOUDOU,0000,0000,0000,,It's no different whether it's one or two!
+Dialogue: 0,0:31:55.50,0:31:57.66,Yowamushi-main,TOUDOU,0000,0000,0000,,I won't let anyone ride in front of me!
+Dialogue: 0,0:31:58.05,0:31:59.17,Yowamushi-main,FAN C,0000,0000,0000,,Look.
+Dialogue: 0,0:31:59.17,0:32:00.62,Yowamushi-main,FAN D,0000,0000,0000,,He's at his limit.
+Dialogue: 0,0:32:00.62,0:32:03.80,Yowamushi-main,FAN D,0000,0000,0000,,He's leaning sharply while he dances.
+Dialogue: 0,0:32:09.24,0:32:10.68,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,He shouldn't be coming.
+Dialogue: 0,0:32:11.56,0:32:12.34,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,But...
+Dialogue: 0,0:32:13.24,0:32:14.58,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Who is it, then?
+Dialogue: 0,0:32:14.88,0:32:16.30,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Who is that spider?
+Dialogue: 0,0:32:17.38,0:32:19.18,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,The man I know
+Dialogue: 0,0:32:19.18,0:32:20.32,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,always climbs
+Dialogue: 0,0:32:20.82,0:32:24.98,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,grinning, his hair waving to and fro.
+Dialogue: 0,0:32:28.08,0:32:29.54,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Hey, Toudou!
+Dialogue: 0,0:32:29.81,0:32:32.07,Yowamushi-main,MAKISHIMA,0000,0000,0000,,How are you feeling?
+Dialogue: 0,0:32:34.20,0:32:35.24,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan...
+Dialogue: 0,0:32:36.14,0:32:37.12,Yowamushi-main,TOUDOU,0000,0000,0000,,I...
+Dialogue: 0,0:32:38.46,0:32:41.75,Yowamushi-main,TOUDOU,0000,0000,0000,,I feel great now!
+Dialogue: 0,0:32:42.61,0:32:46.00,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan, I can't help but be grateful...
+Dialogue: 0,0:32:46.94,0:32:51.46,Yowamushi-main,TOUDOU,0000,0000,0000,,...to the mountain god who blessed \Nus with this ideal situation!
+Dialogue: 0,0:32:52.81,0:32:54.97,Yowamushi-main,MAKISHIMA,0000,0000,0000,,I thought you were the Mountain God!
+Dialogue: 0,0:32:57.76,0:33:01.22,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I'm grateful, too, Jinpachi.
+Dialogue: 0,0:33:02.06,0:33:06.72,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,You were the only one who could \Ncompete with me on climbs.
+Dialogue: 0,0:33:08.00,0:33:12.07,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I hate to admit it,\Nbut you've been a good rival.
+Dialogue: 0,0:33:14.16,0:33:18.62,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,Our final Inter-High is \Non the steep Mt. Hakone.
+Dialogue: 0,0:33:19.18,0:33:21.49,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,There is no better place...
+Dialogue: 0,0:33:22.01,0:33:24.66,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,...to settle our score!
+Dialogue: 0,0:33:25.65,0:33:30.35,Yowamushi-main,TOUDOU,0000,0000,0000,,Thank you for competing with \Nme until now, Maki-chan.
+Dialogue: 0,0:33:30.92,0:33:32.55,Yowamushi-main,TOUDOU,0000,0000,0000,,This is our last climb.
+Dialogue: 0,0:33:33.02,0:33:34.97,Yowamushi-main,TOUDOU,0000,0000,0000,,Don't hold back.
+Dialogue: 0,0:33:36.16,0:33:40.68,Yowamushi-main,MAKISHIMA,0000,0000,0000,,If I were holding back,\NI wouldn't be here, Jinpachi.
+Dialogue: 0,0:33:45.68,0:33:47.44,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,Jinpachi!
+Dialogue: 0,0:33:50.32,0:33:52.48,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Maki-chan!
+Dialogue: 0,0:33:52.85,0:33:54.82,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,800 meters remaining!
+Dialogue: 0,0:33:57.34,0:33:58.49,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,This is it!
+Dialogue: 0,0:34:00.94,0:34:03.91,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,This is our last climb!
+Dialogue: 0,0:34:22.72,0:34:23.60,Yowamushi-Distance2,SIGN,0000,0000,0000,,{\fad(400,0)}Distance to Mountain Checkpoint\N{\fs40} 400m
+Dialogue: 0,0:34:23.60,0:34:25.02,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Another...
+Dialogue: 0,0:34:25.40,0:34:26.81,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,400 meters!
+Dialogue: 0,0:34:30.07,0:34:31.97,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,It's odd, Jinpachi.
+Dialogue: 0,0:34:32.28,0:34:34.98,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I'm already past my limit.
+Dialogue: 0,0:34:35.88,0:34:40.70,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,But even though I'm out of \Nbreath and my legs are rigid...
+Dialogue: 0,0:34:41.73,0:34:44.70,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,...I'm burning up inside!
+Dialogue: 0,0:34:45.58,0:34:47.70,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,It's strange, Maki-chan.
+Dialogue: 0,0:34:48.28,0:34:49.80,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I think I understand.
+Dialogue: 0,0:34:50.27,0:34:51.71,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,You must feel the same way.
+Dialogue: 0,0:34:52.42,0:34:57.67,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Even though I'm riding hard \Nenough to tear my body apart...
+Dialogue: 0,0:34:57.67,0:34:58.72,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,Yeah.
+Dialogue: 0,0:34:58.92,0:35:02.39,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,My heart wants to ride ahead of you...
+Dialogue: 0,0:35:02.39,0:35:04.35,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,...and keeps on pumping!
+Dialogue: 0,0:35:05.18,0:35:06.93,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan!
+Dialogue: 0,0:35:06.93,0:35:09.18,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Jinpachi!
+Dialogue: 0,0:35:09.62,0:35:11.09,Yowamushi-main,FAN A,0000,0000,0000,,100 meters left!
+Dialogue: 0,0:35:11.09,0:35:12.81,Yowamushi-main,FAN B,0000,0000,0000,,Who will take the summit?
+Dialogue: 0,0:35:12.81,0:35:13.73,Yowamushi-main,FAN C,0000,0000,0000,,Hakone Academy!
+Dialogue: 0,0:35:14.76,0:35:16.30,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I'm numb.
+Dialogue: 0,0:35:16.70,0:35:18.77,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I'm running on empty.
+Dialogue: 0,0:35:19.67,0:35:20.68,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,But...
+Dialogue: 0,0:35:21.49,0:35:24.49,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,one last drop!
+Dialogue: 0,0:35:25.54,0:35:26.70,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I'm beyond my limit.
+Dialogue: 0,0:35:27.12,0:35:28.37,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,My legs...
+Dialogue: 0,0:35:29.10,0:35:31.87,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,are as stiff as iron.
+Dialogue: 0,0:35:32.38,0:35:33.71,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I can't feel anything.
+Dialogue: 0,0:35:34.90,0:35:37.21,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I'm past my limit.
+Dialogue: 0,0:35:38.22,0:35:40.47,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I'm past my limit!
+Dialogue: 0,0:35:41.00,0:35:42.12,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,The finish line...
+Dialogue: 0,0:35:42.12,0:35:43.47,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,The summit...
+Dialogue: 0,0:35:43.47,0:35:45.65,Yowamushi-internal/narrator,BOTH,0000,0000,0000,,Every last drop!
+Dialogue: 0,0:35:46.77,0:35:48.22,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,Jinpachi!
+Dialogue: 0,0:35:48.22,0:35:50.90,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Maki-chan!
+Dialogue: 0,0:36:00.99,0:36:02.76,Yowamushi-main,FAN A,0000,0000,0000,,It's over!
+Dialogue: 0,0:36:02.76,0:36:04.72,Yowamushi-main,FAN A,0000,0000,0000,,Hakone Academy took the peak!
+Dialogue: 0,0:36:04.72,0:36:07.33,Yowamushi-main,FAN B,0000,0000,0000,,It's Toudou the Mountain God!
+Dialogue: 0,0:36:07.33,0:36:12.36,Yowamushi-main,FAN C,0000,0000,0000,,Chiba and Kanagawa took \Nthe mountain checkpoint!
+Dialogue: 0,0:36:17.84,0:36:18.96,Yowamushi-main,TOUDOU,0000,0000,0000,,Thank you.
+Dialogue: 0,0:36:20.08,0:36:21.90,Yowamushi-main,TOUDOU,0000,0000,0000,,These last three years were fun.
+Dialogue: 0,0:36:27.02,0:36:31.73,Yowamushi-main,TOUDOU,0000,0000,0000,,If not for you, I never \Nwould've become this fast.
+Dialogue: 0,0:36:32.80,0:36:34.23,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Is that sarcasm?
+Dialogue: 0,0:36:34.98,0:36:37.77,Yowamushi-main,TOUDOU,0000,0000,0000,,No, it's gratitude.
+Dialogue: 0,0:36:42.92,0:36:44.66,Yowamushi-Whiff,SFX,0000,0000,0000,,Whiff
+Dialogue: 0,0:36:45.36,0:36:46.95,Yowamushi-main,TOUDOU,0000,0000,0000,,I'm exhausted.
+Dialogue: 0,0:36:49.45,0:36:51.00,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We both are.
+Dialogue: 0,0:36:52.16,0:36:53.96,Yowamushi-main,BOTH,0000,0000,0000,,Ready, and...
+Dialogue: 0,0:37:00.36,0:37:01.63,Yowamushi-main,TOUDOU,0000,0000,0000,,One more...
+Dialogue: 0,0:37:02.78,0:37:04.93,Yowamushi-main,TOUDOU,0000,0000,0000,,One more game.
+Dialogue: 0,0:37:11.39,0:37:13.64,Yowamushi-main,TOUDOU,0000,0000,0000,,Okay, Maki-chan?
+Dialogue: 0,0:37:17.15,0:37:18.90,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Bring it on.
+Dialogue: 0,0:37:20.61,0:37:22.14,Yowamushi-main,TOUDOU,0000,0000,0000,,Here we go.
+Dialogue: 0,0:37:25.29,0:37:27.15,Yowamushi-main,TOUDOU,0000,0000,0000,,Toudou Jinpachi...
+Dialogue: 0,0:37:38.16,0:37:41.02,Yowamushi-main,TOUDOU,0000,0000,0000,,Sleeping Beauty Drive!
+Dialogue: 0,0:37:42.57,0:37:45.76,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Peak Spider Smash!
+Dialogue: 0,0:37:55.54,0:37:56.18,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Ow!
+Dialogue: 0,0:37:56.52,0:37:57.85,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Sorry, Onoda.
+Dialogue: 0,0:37:57.85,0:37:59.77,Yowamushi-main,SAKAMICHI,0000,0000,0000,,It's okay.
+Dialogue: 0,0:37:59.77,0:38:03.31,Yowamushi-main,TOUDOU,0000,0000,0000,,Four-Eyes, who's winning?
+Dialogue: 0,0:38:03.31,0:38:04.60,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Uh, um...
+Dialogue: 0,0:38:04.60,0:38:07.11,Yowamushi-main,SAKAMICHI,0000,0000,0000,,That makes exactly seven \Nwins and seven losses.
+Dialogue: 0,0:38:07.60,0:38:11.05,Yowamushi-main,SAKAMICHI,0000,0000,0000,,A tie makes for a good stopping point.
+Dialogue: 0,0:38:11.05,0:38:12.26,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Why don't we stop—
+Dialogue: 0,0:38:12.26,0:38:13.94,Yowamushi-main,TOUDOU,0000,0000,0000,,I can't do that, Four-Eyes.
+Dialogue: 0,0:38:14.37,0:38:15.51,Yowamushi-main,SAKAMICHI,0000,0000,0000,,But...
+Dialogue: 0,0:38:17.90,0:38:19.50,Yowamushi-main,MAKISHIMA,0000,0000,0000,,What's wrong, Toudou?
+Dialogue: 0,0:38:19.78,0:38:21.38,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Flat tire?
+Dialogue: 0,0:38:21.38,0:38:23.12,Yowamushi-main,TOUDOU,0000,0000,0000,,I'm doing great.
+Dialogue: 0,0:38:23.54,0:38:25.64,Yowamushi-main,TOUDOU,0000,0000,0000,,I've been in great condition \Nsince this morning.
+Dialogue: 0,0:38:26.89,0:38:27.80,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan...
+Dialogue: 0,0:38:28.50,0:38:31.26,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Standing before me is \Nthe greatest rival ever.
+Dialogue: 0,0:38:31.60,0:38:32.81,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Jinpachi...
+Dialogue: 0,0:38:33.12,0:38:35.52,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I can't quit now.
+Dialogue: 0,0:38:37.02,0:38:38.23,Yowamushi-main,MAKISHIMA,0000,0000,0000,,We'll settle...
+Dialogue: 0,0:38:38.23,0:38:39.10,Yowamushi-main,TOUDOU,0000,0000,0000,,...the score.
+Dialogue: 0,0:38:43.02,0:38:44.36,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,In all situations...
+Dialogue: 0,0:38:48.08,0:38:49.49,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Against all opponents...
+Dialogue: 0,0:38:51.42,0:38:52.95,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,For any reasons...
+Dialogue: 0,0:38:53.43,0:38:55.08,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,Jinpachi!
+Dialogue: 0,0:38:57.44,0:38:59.63,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,Maki-chan!
+Dialogue: 0,0:39:01.17,0:39:05.00,Yowamushi-main,TOUDOU,0000,0000,0000,,From here on out, Hakone Academy \Nand Sohoku don't matter.
+Dialogue: 0,0:39:06.96,0:39:09.38,Yowamushi-main,MAKISHIMA,0000,0000,0000,,They never had anything to do with today.
+Dialogue: 0,0:39:11.20,0:39:13.07,Yowamushi-main,TOUDOU,0000,0000,0000,,You'd better not hold back!
+Dialogue: 0,0:39:15.72,0:39:16.85,Yowamushi-main,MAKSHIMA,0000,0000,0000,,If I were...
+Dialogue: 0,0:39:17.86,0:39:21.04,Yowamushi-main,MAKISHIMA,0000,0000,0000,,...I wouldn't be here anymore!
+Dialogue: 0,0:39:22.99,0:39:28.44,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Whatever it is, the time to settle \Nthe score always comes eventually. {A: TLC. This line doesn't quite work, either. Something got derailed at 38:51.}
+Dialogue: 0,0:39:35.46,0:39:38.08,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Hakone Academy's ace is breaking away, too.
+Dialogue: 0,0:39:39.08,0:39:40.98,Yowamushi-main,TADOKORO,0000,0000,0000,,The mountain stage has been won.
+Dialogue: 0,0:39:40.98,0:39:42.99,Yowamushi-main,TADOKORO,0000,0000,0000,,I took the sprint.
+Dialogue: 0,0:39:43.30,0:39:48.09,Yowamushi-main,TADOKORO,0000,0000,0000,,But all of that was just preparation
+Dialogue: 0,0:39:48.82,0:39:50.22,Yowamushi-main,TADOKORO,0000,0000,0000,,for these four kilometers.
+Dialogue: 0,0:39:51.04,0:39:52.35,Yowamushi-main,TADOKORO,0000,0000,0000,,It's the finish line.
+Dialogue: 0,0:39:52.35,0:39:53.92,Yowamushi-main,TADOKORO,0000,0000,0000,,The true battle.
+Dialogue: 0,0:39:54.27,0:39:56.68,Yowamushi-main,TADOKORO,0000,0000,0000,,And it's the ace's job
+Dialogue: 0,0:39:57.22,0:39:59.02,Yowamushi-main,TADOKORO,0000,0000,0000,,to cross the finish line.
+Dialogue: 0,0:39:59.36,0:40:01.06,Yowamushi-main,KINJOU,0000,0000,0000,,Let's go, Imaizumi!
+Dialogue: 0,0:40:01.38,0:40:02.14,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:40:03.75,0:40:05.02,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Imaizumi-kun, too...
+Dialogue: 0,0:40:05.50,0:40:07.10,Yowamushi-main,KINJOU,0000,0000,0000,,Remove your limiter.
+Dialogue: 0,0:40:07.36,0:40:09.94,Yowamushi-main,KINJOU,0000,0000,0000,,Ride as hard as you can now.
+Dialogue: 0,0:40:10.90,0:40:12.47,Yowamushi-main,KINJOU,0000,0000,0000,,We'll take the finish line!
+Dialogue: 0,0:40:12.47,0:40:14.85,Yowamushi-main,KINJOU,0000,0000,0000,,Don't let everyone's hard work go to waste! {A: The audio line was edited WAY down for the compilation movie. I trimmed it a bit myself, but it may need to be retranslated entirely by FQC to fit the new context. The original was about twice as long and mentioned most of the team by name. In the compilation audio, it's just the last half of the line, with all the names and the first half of the sentence before the names removed. I'm not actually sure the line is even still technically mentioning hard work...}
+Dialogue: 0,0:40:14.85,0:40:15.45,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:40:17.29,0:40:19.53,Yowamushi-main,ARAKITA,0000,0000,0000,,That's hilarious.
+Dialogue: 0,0:40:19.53,0:40:22.21,Yowamushi-main,ARAKITA,0000,0000,0000,,The mountains and finish line are ours.
+Dialogue: 0,0:40:23.00,0:40:24.88,Yowamushi-main,FUKUTOMI,0000,0000,0000,,You go too far, Arakita.
+Dialogue: 0,0:40:25.26,0:40:27.52,Yowamushi-main,FUKUTOMI,0000,0000,0000,,Strength achieves victory.
+Dialogue: 0,0:40:27.86,0:40:28.59,Yowamushi-main,FUKUTOMI,0000,0000,0000,,That's all.
+Dialogue: 0,0:40:30.38,0:40:31.38,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,We...
+Dialogue: 0,0:40:31.38,0:40:32.51,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,...will take...
+Dialogue: 0,0:40:32.51,0:40:33.38,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,...the finish line!
+Dialogue: 0,0:40:36.91,0:40:38.97,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,We'll take it!
+Dialogue: 0,0:40:39.40,0:40:41.08,Yowamushi-main,FAN A,0000,0000,0000,,Chiba's first!
+Dialogue: 0,0:40:41.08,0:40:44.04,Yowamushi-main,FAN B,0000,0000,0000,,They're 30... no, 50 meters ahead!
+Dialogue: 0,0:40:44.04,0:40:46.81,Yowamushi-main,FAN C,0000,0000,0000,,You can do it! Go for it!
+Dialogue: 0,0:40:46.81,0:40:48.40,Yowamushi-main,FUKUTOMI,0000,0000,0000,,Go, Arakita!
+Dialogue: 0,0:40:48.40,0:40:50.24,Yowamushi-main,ARAKITA,0000,0000,0000,,Don't give me that!
+Dialogue: 0,0:40:50.24,0:40:51.36,Yowamushi-main,ARAKITA,0000,0000,0000,,We let them get too far ahead!
+Dialogue: 0,0:40:51.88,0:40:53.72,Yowamushi-main,ARAKITA,0000,0000,0000,,This blows.
+Dialogue: 0,0:40:54.08,0:40:56.18,Yowamushi-main,ARAKITA,0000,0000,0000,,I've got extra work to do.
+Dialogue: 0,0:40:56.18,0:40:57.73,Yowamushi-main,FUKUTOMI,0000,0000,0000,,But look, Arakita.
+Dialogue: 0,0:40:58.20,0:41:01.41,Yowamushi-main,FUKUTOMI,0000,0000,0000,,We're close enough to see \Nour opponents on every turn.
+Dialogue: 0,0:41:02.15,0:41:03.08,Yowamushi-main,FUKUTOMI,0000,0000,0000,,Fired up yet?
+Dialogue: 0,0:41:05.08,0:41:05.94,Yowamushi-main,ARAKITA,0000,0000,0000,,Sheesh.
+Dialogue: 0,0:41:07.16,0:41:09.95,Yowamushi-main,ARAKITA,0000,0000,0000,,Yeah, I'm on fire!
+Dialogue: 0,0:41:10.84,0:41:14.59,Yowamushi-main,ARAKITA,0000,0000,0000,,Quit dropping in and out of sight, Sohoku!
+Dialogue: 0,0:41:15.14,0:41:16.59,Yowamushi-main,ARAKITA,0000,0000,0000,,I'll stampede you!
+Dialogue: 0,0:41:17.03,0:41:19.10,Yowamushi-main,FAN I,0000,0000,0000,,The aces are here! They're so fast!
+Dialogue: 0,0:41:21.97,0:41:23.68,Yowamushi-main,FAN J,0000,0000,0000,,Oh, man! He passed right in front of me!
+Dialogue: 0,0:41:25.14,0:41:26.38,Yowamushi-main,FAN L,0000,0000,0000,,He's falling!
+Dialogue: 0,0:41:26.38,0:41:27.19,Yowamushi-main,FAN M,0000,0000,0000,,So close!
+Dialogue: 0,0:41:30.57,0:41:33.11,Yowamushi-main,FAN N,0000,0000,0000,,His helmet just hit the guard rail!
+Dialogue: 0,0:41:34.74,0:41:36.72,Yowamushi-main,ARAKITA,0000,0000,0000,,What's wrong?
+Dialogue: 0,0:41:36.72,0:41:39.74,Yowamushi-main,ARAKITA,0000,0000,0000,,Show some spirit, Sohoku!
+Dialogue: 0,0:41:43.41,0:41:45.54,Yowamushi-main,ARAKITA,0000,0000,0000,,You're not bad!
+Dialogue: 0,0:41:46.00,0:41:48.25,Yowamushi-main,ARAKITA,0000,0000,0000,,But you're dreaming!
+Dialogue: 0,0:41:48.25,0:41:52.84,Yowamushi-main,ARAKITA,0000,0000,0000,,You'll cross the finish line \Nwhile staring at our saddles!
+Dialogue: 0,0:41:55.39,0:41:59.03,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,After the downhill section,\Nit's flat until the finish line.
+Dialogue: 0,0:41:59.74,0:42:01.47,Yowamushi-internal/narrator,FUKUTOMI,0000,0000,0000,,1,900 meters left.
+Dialogue: 0,0:42:03.32,0:42:04.64,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,I can smell it.
+Dialogue: 0,0:42:04.64,0:42:07.35,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,All my pores are opening.
+Dialogue: 0,0:42:07.69,0:42:10.27,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,We're close! We're getting closer!
+Dialogue: 0,0:42:10.82,0:42:12.86,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,I can smell the finish line!
+Dialogue: 0,0:42:12.86,0:42:16.44,Yowamushi-main,ARAKITA,0000,0000,0000,,I'll eat the finish line! I'm starving!
+Dialogue: 0,0:42:16.86,0:42:19.78,Yowamushi-main,ARAKITA,0000,0000,0000,,Feed me the title of strongest!
+Dialogue: 0,0:42:22.02,0:42:24.24,Yowamushi-main,ARAKITA,0000,0000,0000,,You're in the way, Sohoku!
+Dialogue: 0,0:42:28.19,0:42:30.92,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,That's a nice reaction.
+Dialogue: 0,0:42:30.92,0:42:34.42,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,He's only a first-year, but he \Nkeeps up with us third-years.
+Dialogue: 0,0:42:34.93,0:42:35.80,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,But...
+Dialogue: 0,0:42:36.21,0:42:38.17,Yowamushi-main,ARAKITA,0000,0000,0000,,You won't cross the finish line.
+Dialogue: 0,0:42:39.12,0:42:41.18,Yowamushi-main,ARAKITA,0000,0000,0000,,Because you're a good boy.
+Dialogue: 0,0:42:41.73,0:42:44.51,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,I'm not like you!
+Dialogue: 0,0:42:45.06,0:42:47.27,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,Fuku-chan's the only one I acknowledge!
+Dialogue: 0,0:42:47.81,0:42:51.49,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,That's why I'll carry him to the finish line!
+Dialogue: 0,0:42:51.49,0:42:54.59,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,I'll shove him across the finish \Nline before anyone else!
+Dialogue: 0,0:43:01.59,0:43:04.32,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,At this rate, he'll pass us.
+Dialogue: 0,0:43:05.54,0:43:07.65,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,No, focus.
+Dialogue: 0,0:43:07.65,0:43:09.57,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,Don't think about anything else.
+Dialogue: 0,0:43:09.57,0:43:11.71,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,Focus only on the finish line.
+Dialogue: 0,0:43:12.34,0:43:15.21,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,Kinjou-san said so before we started.
+Dialogue: 0,0:43:16.09,0:43:19.22,Yowamushi-flashback,KINJOU,0000,0000,0000,,These are your orders \Nthroughout all the stages.
+Dialogue: 0,0:43:20.74,0:43:22.22,Yowamushi-flashback,KINJOU,0000,0000,0000,,Grow.
+Dialogue: 0,0:43:22.84,0:43:24.39,Yowamushi-flashback,KINJOU,0000,0000,0000,,Over these three days.
+Dialogue: 0,0:43:26.40,0:43:28.24,Yowamushi-main,ARAKITA,0000,0000,0000,,You did good, first-year.
+Dialogue: 0,0:43:28.24,0:43:31.06,Yowamushi-main,ARAKITA,0000,0000,0000,,But you're not strong enough!
+Dialogue: 0,0:43:31.96,0:43:35.69,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,From here on out,\Nonly the truly strong can fight.
+Dialogue: 0,0:43:37.80,0:43:39.49,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,Only wild beasts!
+Dialogue: 0,0:43:41.64,0:43:43.95,Yowamushi-main,FAN Q,0000,0000,0000,,Hakone Academy finally passed Chiba!
+Dialogue: 0,0:43:44.86,0:43:46.08,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,I see.
+Dialogue: 0,0:43:47.37,0:43:49.58,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,Now that he's passed me, \NI finally understand.
+Dialogue: 0,0:43:50.76,0:43:51.58,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Move...
+Dialogue: 0,0:43:52.67,0:43:54.58,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Move, squinty!
+Dialogue: 0,0:43:54.58,0:43:56.25,Yowamushi-main,IMAIZUMI,0000,0000,0000,,I hate noisy people!
+Dialogue: 0,0:43:56.98,0:43:59.01,Yowamushi-main,IMAIZUMI,0000,0000,0000,,I'm riding in the front!
+Dialogue: 0,0:43:59.50,0:44:01.28,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,His smell changed!
+Dialogue: 0,0:44:01.95,0:44:03.97,Yowamushi-main,IMAIZUMI,0000,0000,0000,,You're in the way!
+Dialogue: 0,0:44:04.72,0:44:07.72,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,Those aren't the eyes of a good boy!
+Dialogue: 0,0:44:09.21,0:44:10.27,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,He's on me!
+Dialogue: 0,0:44:10.68,0:44:11.69,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,A beast...
+Dialogue: 0,0:44:11.69,0:44:13.69,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Move!
+Dialogue: 0,0:44:13.69,0:44:15.69,Yowamushi-main,ARAKITA,0000,0000,0000,,Don't underestimate me, first-year!
+Dialogue: 0,0:44:15.69,0:44:18.02,Yowamushi-main,FAN S,0000,0000,0000,,Sohoku and Hakone are neck and neck!
+Dialogue: 0,0:44:18.02,0:44:19.07,Yowamushi-Distance2,SIGN,0000,0000,0000,,Distance to Finish Line\N{\fs40}500 m
+Dialogue: 0,0:44:19.46,0:44:22.40,Yowamushi-internal/narrator,ARAKITA,0000,0000,0000,,Damn it! He caught up in the eleventh hour!
+Dialogue: 0,0:44:22.81,0:44:25.36,Yowamushi-internal/narrator,IMAIZUMI,0000,0000,0000,,He's strong! I couldn't pass him!
+Dialogue: 0,0:44:26.47,0:44:27.08,Yowamushi-main,BOTH,0000,0000,0000,,Now...
+Dialogue: 0,0:44:27.72,0:44:29.34,Yowamushi-main,ARAKITA,0000,0000,0000,,It's on you, Fuku-chan!
+Dialogue: 0,0:44:29.34,0:44:30.83,Yowamushi-main,IMAIZUMI,0000,0000,0000,,It's up to you, Kinjou-san!
+Dialogue: 0,0:44:31.56,0:44:34.12,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Take everyone's hopes...
+Dialogue: 0,0:44:34.12,0:44:37.59,Yowamushi-main,IMAIZUMI,0000,0000,0000,,...to the finish line!
+Dialogue: 0,0:44:38.07,0:44:39.21,Yowamushi-main,IMAIZUMI,0000,0000,0000,,Please!
+Dialogue: 0,0:44:39.21,0:44:40.96,Yowamushi-main,ARAKITA,0000,0000,0000,,Go, Fuku-chan!
+Dialogue: 0,0:44:41.46,0:44:42.80,Yowamushi-internal/narrator,FUKUTOMI,0000,0000,0000,,Leave it to me, Arakita!
+Dialogue: 0,0:44:42.80,0:44:44.43,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,Good work, Imaizumi!
+Dialogue: 0,0:44:44.43,0:44:48.18,Yowamushi-main,FAN T,0000,0000,0000,,Kanagawa and Chiba's aces \Nbroke away at 500 meters!
+Dialogue: 0,0:44:52.02,0:44:54.10,Yowamushi-main,IMAIZUMI,0000,0000,0000,,M-Midousuji!
+Dialogue: 0,0:44:54.10,0:44:56.56,Yowamushi-main,ARAKITA,0000,0000,0000,,Are you going after the aces?
+Dialogue: 0,0:45:00.48,0:45:04.07,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,My goal is to win the first, second,
+Dialogue: 0,0:45:04.07,0:45:06.57,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,and third days.
+Dialogue: 0,0:45:07.56,0:45:10.42,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,In other words, total victory.
+Dialogue: 0,0:45:10.95,0:45:15.17,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,Naturally, I'll be taking first place today!
+Dialogue: 0,0:45:15.17,0:45:17.67,Yowamushi-main,FAN,0000,0000,0000,,He's coming for the aces \Nwith 150 meters remaining!
+Dialogue: 0,0:45:24.42,0:45:27.30,Yowamushi-main,KINJOU,0000,0000,0000,,Do you think he'll come?
+Dialogue: 0,0:45:27.72,0:45:29.13,Yowamushi-main,FUKUTOMI,0000,0000,0000,,I would.
+Dialogue: 0,0:45:29.62,0:45:32.18,Yowamushi-main,FUKUTOMI,0000,0000,0000,,He's riding for the finish line.
+Dialogue: 0,0:45:32.70,0:45:35.04,Yowamushi-main,FUKUTOMI,0000,0000,0000,,But it's not a problem.
+Dialogue: 0,0:45:35.32,0:45:37.31,Yowamushi-main,FUKUTOMI,0000,0000,0000,,If he catches up, I'll brush him off.
+Dialogue: 0,0:45:37.60,0:45:39.58,Yowamushi-main,FUKUTOMI,0000,0000,0000,,So will you.
+Dialogue: 0,0:45:40.40,0:45:41.73,Yowamushi-main,KINJOU,0000,0000,0000,,Of course.
+Dialogue: 0,0:45:41.73,0:45:43.43,Yowamushi-main,KINJOU,0000,0000,0000,,The finish line is a battlefield.
+Dialogue: 0,0:45:43.74,0:45:45.36,Yowamushi-main,KINJOU,0000,0000,0000,,Only one survives.
+Dialogue: 0,0:45:46.23,0:45:47.61,Yowamushi-main,FUKUTOMI,0000,0000,0000,,I will win.
+Dialogue: 0,0:45:48.06,0:45:51.49,Yowamushi-main,FUKUTOMI,0000,0000,0000,,To prove the strength of the \Nreigning champions, Hakone Academy!
+Dialogue: 0,0:45:52.32,0:45:55.21,Yowamushi-main,KINJOU,0000,0000,0000,,For the hopes my teammates entrusted to me.
+Dialogue: 0,0:45:55.76,0:45:56.66,Yowamushi-internal/narrator,FUKUTOMI,0000,0000,0000,,Kinjou...
+Dialogue: 0,0:45:57.22,0:45:58.54,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,Fukutomi...
+Dialogue: 0,0:45:58.54,0:46:00.25,Yowamushi-internal/narrator,BOTH,0000,0000,0000,,See you at the finish line!
+Dialogue: 0,0:46:01.85,0:46:07.59,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,On this first day of the Inter-High, \Nwhich team will reach the finish line first?
+Dialogue: 0,0:46:09.56,0:46:11.85,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,I'll pass them at 50 meters.
+Dialogue: 0,0:46:11.85,0:46:13.60,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,And sorry, but...
+Dialogue: 0,0:46:14.70,0:46:17.98,Yowamushi-internal/narrator,MIDOUSUJI,0000,0000,0000,,...I'll win the first day!
+Dialogue: 0,0:46:21.79,0:46:22.65,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,40!
+Dialogue: 0,0:46:24.65,0:46:25.57,Yowamushi-main,MIKI,0000,0000,0000,,30!
+Dialogue: 0,0:46:28.11,0:46:28.99,Yowamushi-main,BOTH,0000,0000,0000,,20!
+Dialogue: 0,0:46:30.49,0:46:31.49,Yowamushi-main,ANNOUNCE,0000,0000,0000,,10!
+Dialogue: 0,0:46:34.79,0:46:37.08,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,Goal!
+Dialogue: 0,0:46:39.29,0:46:41.42,Yowamushi-Results4,SIGN,0000,0000,0000,,Race Headquarters Results
+Dialogue: 0,0:46:40.47,0:46:42.88,Yowamushi-main,MAN 2,0000,0000,0000,,These results are amazing.
+Dialogue: 0,0:46:42.88,0:46:43.96,Yowamushi-main,MAN 1,0000,0000,0000,,Yeah.
+Dialogue: 0,0:46:44.32,0:46:45.55,Yowamushi-main,MAN 1,0000,0000,0000,,I don't believe this.
+Dialogue: 0,0:46:45.55,0:46:49.01,Yowamushi-Distance,TEXT,0000,0000,0000,,Rank       Jersey#                  Name
+Dialogue: 0,0:46:45.55,0:46:49.01,Yowamushi-Checkpoint1,TEXT,0000,0000,0000,,Fukutomi\N Juichi\N\NMidousuji\N Akira
+Dialogue: 0,0:46:45.55,0:46:49.01,Yowamushi-Checkpoint2,TEXT,0000,0000,0000,,Kinjou\N Shingo
+Dialogue: 0,0:46:45.55,0:46:49.01,Yowamushi-Checkpoint3,TEXT,0000,0000,0000,,Arakita\N Yasutomo\N\N Imaizumi\N Shunsuke
+Dialogue: 0,0:46:46.35,0:46:48.53,Yowamushi-main,MAN 1,0000,0000,0000,,Three teams tied for first.
+Dialogue: 0,0:46:52.24,0:46:54.86,Yowamushi-internal/narrator,,0000,0000,0000,,Three strong riders, huh?
+Dialogue: 0,0:47:03.32,0:47:06.53,Yowamushi-main,SAKAMICHI,0000,0000,0000,,The race was incredible from the first day.
+Dialogue: 0,0:47:06.53,0:47:09.79,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Just remembering it makes my heart pound.
+Dialogue: 0,0:47:10.53,0:47:15.48,Yowamushi-main,TOUDOU,0000,0000,0000,,There are many bicycle races, but the \NInter-High is in a class of its own.
+Dialogue: 0,0:47:15.48,0:47:16.58,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Yeah.
+Dialogue: 0,0:47:17.32,0:47:18.29,Yowamushi-main,TOUDOU,0000,0000,0000,,Four-Eyes...
+Dialogue: 0,0:47:18.29,0:47:19.29,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Yes?
+Dialogue: 0,0:47:19.54,0:47:23.16,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan and I were able \Nto race because of you.
+Dialogue: 0,0:47:23.42,0:47:24.66,Yowamushi-main,TOUDOU,0000,0000,0000,,Thanks again.
+Dialogue: 0,0:47:24.66,0:47:25.97,Yowamushi-main,SAKAMICHI,0000,0000,0000,,You don't need to thank me!
+Dialogue: 0,0:47:25.97,0:47:28.30,Yowamushi-main,SAKAMICHI,0000,0000,0000,,I-I didn't do anything.
+Dialogue: 0,0:47:28.82,0:47:30.16,Yowamushi-main,TOUDOU,0000,0000,0000,,I told you.
+Dialogue: 0,0:47:30.63,0:47:32.70,Yowamushi-main,TOUDOU,0000,0000,0000,,The Inter-High was the best possible stage.
+Dialogue: 0,0:47:33.01,0:47:37.06,Yowamushi-main,TOUDOU,0000,0000,0000,,The best opportunity we'd \Never get to settle the score.
+Dialogue: 0,0:47:37.52,0:47:38.78,Yowamushi-main,TOUDOU,0000,0000,0000,,I'm grateful.
+Dialogue: 0,0:47:39.08,0:47:41.44,Yowamushi-main,TOUDOU,0000,0000,0000,,That's why I invited you here.
+Dialogue: 0,0:47:42.48,0:47:43.94,Yowamushi-main,SAKAMICHI,0000,0000,0000,,Toudou-san...
+Dialogue: 0,0:47:44.45,0:47:46.45,Yowamushi-main,TOUDOU,0000,0000,0000,,You, too, Maki-chan.
+Dialogue: 0,0:47:47.16,0:47:47.94,Yowamushi-main,MAKISHIMA,0000,0000,0000,,What?
+Dialogue: 0,0:47:47.94,0:47:49.50,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Why now?
+Dialogue: 0,0:47:49.81,0:47:53.82,Yowamushi-main,MAKISHIMA,0000,0000,0000,,And I had Kinjou thank him for me then.
+Dialogue: 0,0:47:53.82,0:47:56.78,Yowamushi-main,TOUDOU,0000,0000,0000,,No! You can't have someone thank him for you!
+Dialogue: 0,0:47:58.02,0:47:59.29,Yowamushi-main,MAKISHIMA,0000,0000,0000,,I'm getting out.
+Dialogue: 0,0:48:00.14,0:48:01.50,Yowamushi-main,TOUDOU,0000,0000,0000,,You can't, Maki-chan!
+Dialogue: 0,0:48:04.33,0:48:05.80,Yowamushi-main,MAKISHIMA,0000,0000,0000,,What was that for?
+Dialogue: 0,0:48:05.80,0:48:07.81,Yowamushi-main,TOUDOU,0000,0000,0000,,You can't get out yet.
+Dialogue: 0,0:48:08.92,0:48:13.50,Yowamushi-main,TOUDOU,0000,0000,0000,,Our hot springs are famous for \Nproviding relief from fatigue.
+Dialogue: 0,0:48:13.90,0:48:15.88,Yowamushi-main,TOUDOU,0000,0000,0000,,You need to soak up to your shoulders
+Dialogue: 0,0:48:15.88,0:48:18.06,Yowamushi-main,TOUDOU,0000,0000,0000,,and heal your body's Inter-High exhaustion.
+Dialogue: 0,0:48:18.37,0:48:20.64,Yowamushi-main,MAKISHIMA,0000,0000,0000,,You do it, then!
+Dialogue: 0,0:48:20.64,0:48:22.02,Yowamushi-main,TOUDOU,0000,0000,0000,,Of course.
+Dialogue: 0,0:48:22.34,0:48:24.44,Yowamushi-main,TOUDOU,0000,0000,0000,,Let's make it a contest, then.
+Dialogue: 0,0:48:25.15,0:48:28.36,Yowamushi-main,MAKISHIMA,0000,0000,0000,,To see who can stay in longer?
+Dialogue: 0,0:48:36.90,0:48:41.91,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Yes, whatever it is, the time to \Nsettle the score always comes— {A: TLC. I think this is supposed to parallel 39:22, so any changes made there should be reflected here.}
+Dialogue: 0,0:48:41.91,0:48:43.16,Yowamushi-main,SAKAMICHI,0000,0000,0000,,No, no, no...
+Dialogue: 0,0:49:00.51,0:49:03.52,Yowamushi-internal/narrator,MAKISHIMA,0000,0000,0000,,I'm burning up inside.
+Dialogue: 0,0:49:03.95,0:49:08.11,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,I'm at my limit. I'm at my limit!
+Dialogue: 0,0:49:08.11,0:49:10.07,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Jinpachi!
+Dialogue: 0,0:49:10.43,0:49:12.03,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan!
+Dialogue: 0,0:49:15.98,0:49:18.82,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Makishima-san and Toudou-san never change.
+Dialogue: 0,0:49:19.20,0:49:21.04,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,They both get so fired up...
+Dialogue: 0,0:49:22.01,0:49:23.40,Yowamushi-main,MAKISHIMA,0000,0000,0000,,Onoda?
+Dialogue: 0,0:49:24.68,0:49:27.22,Yowamushi-main,TOUDOU,0000,0000,0000,,Don't swim in the tub, Four-Eyes.
+Dialogue: 0,0:49:27.22,0:49:29.29,Yowamushi-main,MAKISHIMA,0000,0000,0000,,He's not! He's dizzy from \Nbeing in the water so long and drowning! {A: TLC? This TL seems a bit too wordy for what's being said (and something shorter would certainly be easier to read here).}
+Dialogue: 0,0:49:29.69,0:49:31.24,Yowamushi-main,TOUDOU,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:49:31.48,0:49:34.20,Yowamushi-main,TOUDOU,0000,0000,0000,,Four-Eyes!
+Dialogue: 0,0:49:32.38,0:49:33.61,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,So hot...
+Dialogue: 0,0:49:34.20,0:49:38.78,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,Come to think of it,\Nthe Inter-High was just as hot...
+Dialogue: 0,0:49:40.92,0:49:45.44,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,The second day of the Inter-High \Nmen's road race will begin shortly!
+Dialogue: 0,0:49:52.30,0:49:54.57,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,Yellow number tags, start!
+Dialogue: 0,0:49:58.36,0:50:01.49,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,Next, fourth and fifth place, start!
+Dialogue: 0,0:50:03.74,0:50:04.79,Yowamushi-main,IMA,0000,0000,0000,,Okay!
+Dialogue: 0,0:50:05.30,0:50:07.75,Yowamushi-announce,ANNOUNCE,0000,0000,0000,,Sixth place and below will start next.
+Dialogue: 0,0:50:08.28,0:50:09.86,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,I need to go, too.
+Dialogue: 0,0:50:10.16,0:50:12.36,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,I need to take everyone to Kinjou-san
+Dialogue: 0,0:50:12.66,0:50:14.71,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,as quickly as possible.
+Dialogue: 0,0:50:16.33,0:50:17.34,Yowamushi-internal/narrator,MAKI,0000,0000,0000,,What?!
+Dialogue: 0,0:50:18.96,0:50:20.42,Yowamushi-main,MAKI,0000,0000,0000,,Hey, Naruko!
+Dialogue: 0,0:50:20.42,0:50:21.43,Yowamushi-main,NARUKO,0000,0000,0000,,What is it?
+Dialogue: 0,0:50:21.94,0:50:24.35,Yowamushi-main,MAKI,0000,0000,0000,,How long have we been missing Tadokorocchi?
+Dialogue: 0,0:50:32.78,0:50:35.82,Yowamushi-main,MAN,0000,0000,0000,,You can start now.
+Dialogue: 0,0:50:40.77,0:50:42.58,Yowamushi-main,TADO,0000,0000,0000,,I know.
+Dialogue: 0,0:50:46.73,0:50:49.46,Yowamushi-main,TADO,0000,0000,0000,,I'm giving a handicap to the guys behind me!
+Dialogue: 0,0:50:52.17,0:50:53.90,Yowamushi-main,TADO,0000,0000,0000,,I've got the green number tag!
+Dialogue: 0,0:50:53.90,0:50:56.05,Yowamushi-main,TADO,0000,0000,0000,,I'm Sohoku's Tadokoro Jin!
+Dialogue: 0,0:50:56.62,0:50:57.67,Yowamushi-main,RIDER B,0000,0000,0000,,Tadokoro!
+Dialogue: 0,0:50:58.20,0:51:00.30,Yowamushi-internal/narrator,ISHI,0000,0000,0000,,Was he shaking?
+Dialogue: 0,0:51:00.30,0:51:02.18,Yowamushi-main,MIZUTA,0000,0000,0000,,He's not feeling well.
+Dialogue: 0,0:51:02.62,0:51:05.81,Yowamushi-main,MIZUTA,0000,0000,0000,,I know because the heat got to me last year.
+Dialogue: 0,0:51:06.24,0:51:08.60,Yowamushi-main,MIZUTA,0000,0000,0000,,Just like Midousuji-kun predicted,
+Dialogue: 0,0:51:08.60,0:51:11.00,Yowamushi-main,MIZUTA,0000,0000,0000,,Sohoku will fall apart quickly.
+Dialogue: 0,0:51:11.60,0:51:13.41,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Damn, damn...
+Dialogue: 0,0:51:13.41,0:51:14.40,Yowamushi-internal/narrator,TADO,0000,0000,0000,,My strength...
+Dialogue: 0,0:51:16.76,0:51:21.28,Yowamushi-internal/narrator,TADO,0000,0000,0000,,My strength's only at 20%...
+Dialogue: 0,0:51:21.73,0:51:23.83,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Makishima! I'm sorry!
+Dialogue: 0,0:51:25.10,0:51:28.12,Yowamushi-internal/narrator,MAKI,0000,0000,0000,,Why do my bad feelings always come true?
+Dialogue: 0,0:51:28.12,0:51:29.25,Yowamushi-main,SAKA,0000,0000,0000,,Makishima-san!
+Dialogue: 0,0:51:29.58,0:51:30.50,Yowamushi-main,MAKI,0000,0000,0000,,Move, Onoda!
+Dialogue: 0,0:51:31.10,0:51:33.40,Yowamushi-main,MAKI,0000,0000,0000,,I'm going to pull the group now!
+Dialogue: 0,0:51:33.40,0:51:34.55,Yowamushi-main,SAKA,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:51:36.23,0:51:37.89,Yowamushi-main,SAKA,0000,0000,0000,,But Tadokoro-san...
+Dialogue: 0,0:51:37.89,0:51:39.17,Yowamushi-main,MAKI,0000,0000,0000,,We're...
+Dialogue: 0,0:51:39.80,0:51:40.97,Yowamushi-main,MAKI,0000,0000,0000,,...leaving Tadokoro.
+Dialogue: 0,0:51:42.39,0:51:44.18,Yowamushi-main,NARUKO,0000,0000,0000,,What are you talking about, Makishima-san?
+Dialogue: 0,0:51:44.66,0:51:47.19,Yowamushi-main,NARUKO,0000,0000,0000,,You actually believe in him, don't you?
+Dialogue: 0,0:51:47.26,0:51:49.48,Yowamushi-main,MAKI,0000,0000,0000,,Shut up, Naruko! Don't say any more!
+Dialogue: 0,0:51:49.94,0:51:52.36,Yowamushi-main,NARUKO,0000,0000,0000,,No, I'll talk!
+Dialogue: 0,0:51:52.36,0:51:54.31,Yowamushi-main,NARUKO,0000,0000,0000,,Are you leaving him because he's slow—
+Dialogue: 0,0:51:56.42,0:51:58.78,Yowamushi-main,MAKI,0000,0000,0000,,Tadokoro told me to abandon him.
+Dialogue: 0,0:51:58.78,0:52:00.47,Yowamushi-main,NARUKO,0000,0000,0000,,There's no way he would!
+Dialogue: 0,0:52:00.47,0:52:01.99,Yowamushi-main,NARUKO,0000,0000,0000,,He's a ball of energy!
+Dialogue: 0,0:52:02.44,0:52:03.94,Yowamushi-main,MAKI,0000,0000,0000,,Damn it!
+Dialogue: 0,0:52:03.94,0:52:05.49,Yowamushi-main,MAKI,0000,0000,0000,,He told me not to tell you...
+Dialogue: 0,0:52:06.13,0:52:07.43,Yowamushi-main,MAKI,0000,0000,0000,,Tadokoro...
+Dialogue: 0,0:52:07.94,0:52:09.50,Yowamushi-main,MAKI,0000,0000,0000,,Tadokorocchi...
+Dialogue: 0,0:52:10.96,0:52:13.89,Yowamushi-main,MAKI,0000,0000,0000,,...collapsed after the \Naward ceremony yesterday!
+Dialogue: 0,0:52:15.18,0:52:17.04,Yowamushi-main,MAKI,0000,0000,0000,,He got an IV and took a two-hour nap,
+Dialogue: 0,0:52:17.47,0:52:21.05,Yowamushi-main,MAKI,0000,0000,0000,,but he still felt awful!
+Dialogue: 0,0:52:24.87,0:52:29.14,Yowamushi-main,SAKA,0000,0000,0000,,Then we have to go help him immediately.
+Dialogue: 0,0:52:31.70,0:52:32.71,Yowamushi-main,SAKA,0000,0000,0000,,Immediately!
+Dialogue: 0,0:52:36.45,0:52:37.47,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Damn...
+Dialogue: 0,0:52:38.19,0:52:41.84,Yowamushi-internal/narrator,TADO,0000,0000,0000,,I'd better not end up in last place...
+Dialogue: 0,0:52:43.85,0:52:46.96,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Can I really catch up?
+Dialogue: 0,0:52:47.58,0:52:49.68,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Kinjou, Makishima...
+Dialogue: 0,0:52:50.10,0:52:54.21,Yowamushi-internal/narrator,TADO,0000,0000,0000,,How encouraging it would be \Nto have Sohoku jerseys here...
+Dialogue: 0,0:52:54.64,0:52:55.70,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Sorry.
+Dialogue: 0,0:52:55.70,0:52:58.21,Yowamushi-internal/narrator,TADO,0000,0000,0000,,I don't think I can go any farther...
+Dialogue: 0,0:53:06.60,0:53:08.76,Yowamushi-main,SAKA,0000,0000,0000,,I'm here to meet you, Tadokoro-san!
+Dialogue: 0,0:53:09.37,0:53:13.14,Yowamushi-main,TADO,0000,0000,0000,,Wh-What are you doing here, Onoda?
+Dialogue: 0,0:53:13.14,0:53:15.62,Yowamushi-main,TADO,0000,0000,0000,,What happened to the team?
+Dialogue: 0,0:53:15.62,0:53:16.73,Yowamushi-main,TADO,0000,0000,0000,,What about Makishima?
+Dialogue: 0,0:53:17.01,0:53:18.44,Yowamushi-main,TADO,0000,0000,0000,,He'd never allow this.
+Dialogue: 0,0:53:18.85,0:53:20.45,Yowamushi-main,SAKA,0000,0000,0000,,I got his permission.
+Dialogue: 0,0:53:20.45,0:53:21.82,Yowamushi-main,SAKA,0000,0000,0000,,I promise we'll catch up.
+Dialogue: 0,0:53:21.82,0:53:23.30,Yowamushi-main,TADO,0000,0000,0000,,Idiot!
+Dialogue: 0,0:53:23.30,0:53:24.53,Yowamushi-main,TADO,0000,0000,0000,,Go back immediately.
+Dialogue: 0,0:53:24.53,0:53:26.89,Yowamushi-main,TADO,0000,0000,0000,,With your legs, you can still catch them!
+Dialogue: 0,0:53:26.89,0:53:27.91,Yowamushi-main,SAKA,0000,0000,0000,,No.
+Dialogue: 0,0:53:27.91,0:53:30.93,Yowamushi-main,SAKA,0000,0000,0000,,Kinjou-san gave me an order.
+Dialogue: 0,0:53:31.36,0:53:34.16,Yowamushi-main,SAKA,0000,0000,0000,,To meet up with him with \Nthe whole team in tow!
+Dialogue: 0,0:53:34.16,0:53:39.67,Yowamushi-internal/narrator,TADO,0000,0000,0000,,He's trying to keep his promise \Nto Kinjou in the eleventh hour.
+Dialogue: 0,0:53:40.92,0:53:42.65,Yowamushi-main,DAI,0000,0000,0000,,Tadokoro!
+Dialogue: 0,0:53:43.48,0:53:45.72,Yowamushi-main,DAI,0000,0000,0000,,The green tag has fallen.
+Dialogue: 0,0:53:46.18,0:53:47.26,Yowamushi-main,TADO,0000,0000,0000,,Daitsubu...
+Dialogue: 0,0:53:47.26,0:53:48.89,Yowamushi-main,DAI,0000,0000,0000,,All right!
+Dialogue: 0,0:53:48.89,0:53:50.57,Yowamushi-main,TADO,0000,0000,0000,,That bastard...
+Dialogue: 0,0:53:50.57,0:53:52.14,Yowamushi-main,TADO,0000,0000,0000,,Hey, Onoda! Let's—
+Dialogue: 0,0:53:52.56,0:53:55.02,Yowamushi-main,SAKA,0000,0000,0000,,Should we pass him back?
+Dialogue: 0,0:53:55.02,0:53:57.96,Yowamushi-main,TADO,0000,0000,0000,,I-It'd be better if we could,
+Dialogue: 0,0:53:57.96,0:54:00.73,Yowamushi-main,TADO,0000,0000,0000,,but the pace we're at has me at my limit.
+Dialogue: 0,0:54:00.73,0:54:02.38,Yowamushi-main,TADO,0000,0000,0000,,How are we going to pass him?
+Dialogue: 0,0:54:02.38,0:54:03.40,Yowamushi-main,SAKA,0000,0000,0000,,Um...
+Dialogue: 0,0:54:04.00,0:54:07.41,Yowamushi-main,SAKA,0000,0000,0000,,Could you say "Princess" with me?
+Dialogue: 0,0:54:07.41,0:54:09.03,Yowamushi-main,TADO,0000,0000,0000,,No way!
+Dialogue: 0,0:54:10.22,0:54:11.74,Yowamushi-main,SAKA,0000,0000,0000,,Y-You won't do it?
+Dialogue: 0,0:54:12.24,0:54:14.26,Yowamushi-main,SAKA,0000,0000,0000,,It doesn't have to be loud...
+Dialogue: 0,0:54:15.16,0:54:17.06,Yowamushi-main,SAKA,0000,0000,0000,,I know! The rhythm.
+Dialogue: 0,0:54:17.06,0:54:20.33,Yowamushi-main,SAKA,0000,0000,0000,,Imaizumi-kun told me \Nclimbing is about rhythm...
+Dialogue: 0,0:54:20.62,0:54:23.25,Yowamushi-internal/narrator,TADO,0000,0000,0000,,I don't understand what he's saying.
+Dialogue: 0,0:54:23.82,0:54:27.11,Yowamushi-internal/narrator,TADO,0000,0000,0000,,But I know he's talking about passing.
+Dialogue: 0,0:54:27.11,0:54:28.72,Yowamushi-internal/narrator,TADO,0000,0000,0000,,That's why he wants me to sing...
+Dialogue: 0,0:54:29.59,0:54:30.43,Yowamushi-main,TADO,0000,0000,0000,,Damn it!
+Dialogue: 0,0:54:32.10,0:54:33.61,Yowamushi-main,SAKA,0000,0000,0000,,I-I'm sorry.
+Dialogue: 0,0:54:34.85,0:54:37.10,Yowamushi-main,TADO,0000,0000,0000,,P-Princess...
+Dialogue: 0,0:54:38.98,0:54:41.50,Yowamushi-main,TADO,0000,0000,0000,,Damn it! Is this good enough?
+Dialogue: 0,0:54:41.50,0:54:42.11,Yowamushi-main,TADO,0000,0000,0000,,Princess!
+Dialogue: 0,0:54:42.65,0:54:43.94,Yowamushi-main,SAKA,0000,0000,0000,,Tadokoro-san!
+Dialogue: 0,0:54:43.94,0:54:45.48,Yowamushi-main,TADO,0000,0000,0000,,Sing, Onoda.
+Dialogue: 0,0:54:45.90,0:54:48.77,Yowamushi-main,TADO,0000,0000,0000,,I have to catch up to the team.
+Dialogue: 0,0:54:49.15,0:54:51.90,Yowamushi-main,TADO,0000,0000,0000,,I'll sing an anime song if it'll help!
+Dialogue: 0,0:54:51.90,0:54:53.24,Yowamushi-main,TADO,0000,0000,0000,,Let's sing it!
+Dialogue: 0,0:54:53.73,0:54:54.49,Yowamushi-main,SAKA,0000,0000,0000,,Yes, sir!
+Dialogue: 0,0:54:54.93,0:54:56.54,Yowamushi-main,SAKA,0000,0000,0000,,Let's go!
+Dialogue: 0,0:54:56.54,0:54:57.62,Yowamushi-main,SAKA,0000,0000,0000,,Princess, Princess!
+Dialogue: 0,0:54:57.62,0:54:58.54,Yowamushi-main,TADO,0000,0000,0000,,Princess!
+Dialogue: 0,0:54:58.54,0:55:00.21,Yowamushi-main,BOTH,0000,0000,0000,,I love, love, love you!
+Dialogue: 0,0:55:00.21,0:55:01.88,Yowamushi-main,SAKA,0000,0000,0000,,Princess!
+Dialogue: 0,0:55:01.88,0:55:03.17,Yowamushi-main,BOTH,0000,0000,0000,,Twinkle, twinkle!
+Dialogue: 0,0:55:03.17,0:55:07.16,Yowamushi-main,SAKA,0000,0000,0000,,As long as I have you and \Nall my friends, I'm...
+Dialogue: 0,0:55:07.16,0:55:09.22,Yowamushi-main,BOTH,0000,0000,0000,,Invincible!
+Dialogue: 0,0:55:09.22,0:55:10.34,Yowamushi-main,SAKA,0000,0000,0000,,Princess, Princess!
+Dialogue: 0,0:55:10.34,0:55:11.55,Yowamushi-main,TADO,0000,0000,0000,,Princess!
+Dialogue: 0,0:55:11.55,0:55:13.03,Yowamushi-main,BOTH,0000,0000,0000,,I love, love, love you!
+Dialogue: 0,0:55:13.03,0:55:14.64,Yowamushi-main,SAKA,0000,0000,0000,,Princess!
+Dialogue: 0,0:55:14.64,0:55:15.97,Yowamushi-main,BOTH,0000,0000,0000,,Twinkle, twinkle!
+Dialogue: 0,0:55:15.97,0:55:19.52,Yowamushi-main,BOTH,0000,0000,0000,,Even with a spell to make you bigger...
+Dialogue: 0,0:55:17.86,0:55:19.52,Yowamushi-internal/narrator,DAI,0000,0000,0000,,Wh-What?
+Dialogue: 0,0:55:19.52,0:55:21.44,Yowamushi-main,BOTH,0000,0000,0000,,You're still my princess!
+Dialogue: 0,0:55:21.44,0:55:24.76,Yowamushi-main,BOTH,0000,0000,0000,,You are who you are!
+Dialogue: 0,0:55:28.65,0:55:30.99,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Hakone Academy has all six members.
+Dialogue: 0,0:55:31.60,0:55:33.66,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Come quickly, guys.
+Dialogue: 0,0:55:34.26,0:55:37.91,Yowamushi-main,MIDOU,0000,0000,0000,,Maybe your team has fallen apart.
+Dialogue: 0,0:55:38.55,0:55:39.33,Yowamushi-main,IMA,0000,0000,0000,,You...
+Dialogue: 0,0:55:40.72,0:55:41.82,Yowamushi-main,KINJOU,0000,0000,0000,,Imaizumi...
+Dialogue: 0,0:55:42.77,0:55:45.17,Yowamushi-main,KINJOU,0000,0000,0000,,Hakone Academy is moving.
+Dialogue: 0,0:55:46.82,0:55:48.62,Yowamushi-internal/narrator,IMA,0000,0000,0000,,This isn't good! We're still not...
+Dialogue: 0,0:55:48.62,0:55:49.80,Yowamushi-main,FAN A,0000,0000,0000,,Someone's catching up!
+Dialogue: 0,0:55:50.20,0:55:51.01,Yowamushi-main,FAN B,0000,0000,0000,,Four of them!
+Dialogue: 0,0:55:51.42,0:55:52.26,Yowamushi-main,IMA,0000,0000,0000,,They made it!
+Dialogue: 0,0:55:52.68,0:55:54.06,Yowamushi-main,FAN B,0000,0000,0000,,No, it's five!
+Dialogue: 0,0:55:55.39,0:55:56.56,Yowamushi-main,FAN A,0000,0000,0000,,That's...
+Dialogue: 0,0:55:57.07,0:55:58.68,Yowamushi-main,FAN A,0000,0000,0000,,Kyoto Fushimi!
+Dialogue: 0,0:55:59.18,0:56:00.94,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Kyoto Fushimi?
+Dialogue: 0,0:56:00.94,0:56:03.65,Yowamushi-main,MIDOU,0000,0000,0000,,There's strength in numbers.
+Dialogue: 0,0:56:03.65,0:56:06.21,Yowamushi-main,MIDOU,0000,0000,0000,,Between us, Hakone Academy, and you,
+Dialogue: 0,0:56:06.21,0:56:08.44,Yowamushi-main,MIDOU,0000,0000,0000,,it's six on six on two.
+Dialogue: 0,0:56:08.94,0:56:12.57,Yowamushi-main,MIDOU,0000,0000,0000,,Unfortunately, you're in no position \Nto challenge Hakone Academy.
+Dialogue: 0,0:56:13.42,0:56:15.74,Yowamushi-main,MIDOU,0000,0000,0000,,"Ride for the team," right?
+Dialogue: 0,0:56:16.85,0:56:19.74,Yowamushi-main,MIDOU,0000,0000,0000,,Gross, gross, gross!
+Dialogue: 0,0:56:20.13,0:56:21.41,Yowamushi-main,MIDOU,0000,0000,0000,,Sorry, but I...
+Dialogue: 0,0:56:22.98,0:56:27.17,Yowamushi-main,MIDOU,0000,0000,0000,,...never considered Sohoku a real opponent.
+Dialogue: 0,0:56:27.80,0:56:28.92,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Wait.
+Dialogue: 0,0:56:30.88,0:56:33.11,Yowamushi-main,MIDOU,0000,0000,0000,,Shifting to phase three.
+Dialogue: 0,0:56:33.11,0:56:34.05,Yowamushi-main,MIDOU,0000,0000,0000,,Accelerate.
+Dialogue: 0,0:56:34.52,0:56:35.64,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Accelerate?
+Dialogue: 0,0:56:35.64,0:56:39.56,Yowamushi-main,MIDOU,0000,0000,0000,,We'll reach Hakone Academy in two minutes.
+Dialogue: 0,0:56:40.02,0:56:41.41,Yowamushi-main,MIDOU,0000,0000,0000,,All green.
+Dialogue: 0,0:56:41.73,0:56:43.41,Yowamushi-main,MIDOU,0000,0000,0000,,Zakus, go!
+Dialogue: 0,0:56:45.81,0:56:47.13,Yowamushi-internal/narrator,IMA,0000,0000,0000,,In an instant...
+Dialogue: 0,0:56:48.01,0:56:51.19,Yowamushi-internal/narrator,IMA,0000,0000,0000,,All I could do was watch them go...
+Dialogue: 0,0:56:52.03,0:56:52.95,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,Imaizumi!
+Dialogue: 0,0:56:53.98,0:56:55.36,Yowamushi-internal/narrator,IMA,0000,0000,0000,,I...
+Dialogue: 0,0:56:57.00,0:56:58.28,Yowamushi-main,KINJOU,0000,0000,0000,,Imaizumi!
+Dialogue: 0,0:57:01.52,0:57:06.38,Yowamushi-main,FUKU,0000,0000,0000,,I didn't expect Kyoto Fushimi to \Nbe the first team to catch us.
+Dialogue: 0,0:57:06.86,0:57:09.63,Yowamushi-main,MIDOU,0000,0000,0000,,I'll crush Hakone Academy!
+Dialogue: 0,0:57:10.38,0:57:11.76,Yowamushi-main,MIDOU,0000,0000,0000,,Starting now.
+Dialogue: 0,0:57:13.82,0:57:18.26,Yowamushi-main,MIDOU,0000,0000,0000,,The second day's first \Nsprint checkpoint is ahead.
+Dialogue: 0,0:57:19.18,0:57:21.39,Yowamushi-main,MIDOU,0000,0000,0000,,Shall I take it and prove to you...
+Dialogue: 0,0:57:23.14,0:57:25.76,Yowamushi-main,MIDOU,0000,0000,0000,,...who the true champion is?
+Dialogue: 0,0:57:28.47,0:57:30.94,Yowamushi-main,IZUMI,0000,0000,0000,,Kyoto Fushimi should send \Ntheir fastest sprinter.
+Dialogue: 0,0:57:31.33,0:57:33.35,Yowamushi-main,IZUMI,0000,0000,0000,,I will leave him far behind
+Dialogue: 0,0:57:33.69,0:57:35.53,Yowamushi-main,IZUMI,0000,0000,0000,,and achieve an overwhelming victory.
+Dialogue: 0,0:57:37.91,0:57:39.43,Yowamushi-main,SHINKAI,0000,0000,0000,,Calm down, Izumida.
+Dialogue: 0,0:57:40.20,0:57:41.41,Yowamushi-main,SHINKAI,0000,0000,0000,,I'm Shinkai.
+Dialogue: 0,0:57:42.02,0:57:43.30,Yowamushi-main,SHINKAI,0000,0000,0000,,Tag #4.
+Dialogue: 0,0:57:43.91,0:57:45.04,Yowamushi-main,SHINKAI,0000,0000,0000,,Hakone Academy's...
+Dialogue: 0,0:57:45.75,0:57:47.37,Yowamushi-main,SHINKAI,0000,0000,0000,,...ace sprinter!
+Dialogue: 0,0:57:49.98,0:57:51.98,Yowamushi-internal/narrator,IZUMI,0000,0000,0000,,Shinkai-san's Kapow Pose!
+Dialogue: 0,0:57:51.98,0:57:53.51,Yowamushi-internal/narrator,IZUMI,0000,0000,0000,,He's signaling he'll win!
+Dialogue: 0,0:57:53.93,0:57:54.91,Yowamushi-main,FUKU,0000,0000,0000,,Shinkai!
+Dialogue: 0,0:57:59.60,0:58:02.89,Yowamushi-main,MIDOU,0000,0000,0000,,Ready, and go!
+Dialogue: 0,0:58:04.82,0:58:06.86,Yowamushi-main,MIDOU,0000,0000,0000,,Look, I caught up.
+Dialogue: 0,0:58:06.86,0:58:08.65,Yowamushi-main,MIDOU,0000,0000,0000,,Weren't you going to ride ahead?
+Dialogue: 0,0:58:09.17,0:58:11.84,Yowamushi-main,SHINKAI,0000,0000,0000,,Midousuji-kun, you're fast.
+Dialogue: 0,0:58:13.00,0:58:14.10,Yowamushi-main,SHINKAI,0000,0000,0000,,But sorry.
+Dialogue: 0,0:58:14.39,0:58:16.07,Yowamushi-main,SHINKAI,0000,0000,0000,,In a sprinter's battle...
+Dialogue: 0,0:58:18.67,0:58:21.58,Yowamushi-main,SHINKAI,0000,0000,0000,,...only the truly fast win.
+Dialogue: 0,0:58:24.40,0:58:25.72,Yowamushi-internal/narrator,SHINKAI,0000,0000,0000,,Sorry.
+Dialogue: 0,0:58:26.07,0:58:29.92,Yowamushi-internal/narrator,SHINKAI,0000,0000,0000,,After all, I'm wearing\N Hakone Academy's tag #4.
+Dialogue: 0,0:58:30.55,0:58:34.13,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,Why are you riding in front of me?
+Dialogue: 0,0:58:37.39,0:58:39.68,Yowamushi-main,MIDOU,0000,0000,0000,,It should be the other way around!
+Dialogue: 0,0:58:46.80,0:58:48.10,Yowamushi-main,SHINKAI,0000,0000,0000,,Midousuji-kun...
+Dialogue: 0,0:58:48.49,0:58:50.87,Yowamushi-main,SHINKAI,0000,0000,0000,,Hakone Academy's tag #4...
+Dialogue: 0,0:58:52.27,0:58:54.28,Yowamushi-main,SHINKAI,0000,0000,0000,,...is that kind of number.
+Dialogue: 0,0:59:00.30,0:59:00.73,Yowamushi-main,FAN A,0000,0000,0000,,Look!
+Dialogue: 0,0:59:01.08,0:59:02.03,Yowamushi-main,FAN A,0000,0000,0000,,More of Sohoku's team!
+Dialogue: 0,0:59:03.19,0:59:04.74,Yowamushi-main,FAN B,0000,0000,0000,,Chiba, you can do it!
+Dialogue: 0,0:59:05.32,0:59:07.75,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,We finally gathered four members.
+Dialogue: 0,0:59:08.34,0:59:11.54,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,Everyone's keeping quiet and working hard,
+Dialogue: 0,0:59:11.93,0:59:13.63,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,but they're all thinking the same thing.
+Dialogue: 0,0:59:14.30,0:59:18.10,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,If we had all six team members...
+Dialogue: 0,0:59:18.55,0:59:24.01,Yowamushi-main,TAURA,0000,0000,0000,,Kumamoto Daiichi, let's go!
+Dialogue: 0,0:59:24.98,0:59:27.27,Yowamushi-main,NARUKO,0000,0000,0000,,Damn! It's the difference in numbers!
+Dialogue: 0,0:59:28.19,0:59:29.52,Yowamushi-main,NARUKO,0000,0000,0000,,Hotshot, move up!
+Dialogue: 0,0:59:31.56,0:59:32.19,Yowamushi-main,NARUKO,0000,0000,0000,,Hey!
+Dialogue: 0,0:59:32.19,0:59:34.06,Yowamushi-main,NARUKO,0000,0000,0000,,What are you doing, Hotshot?
+Dialogue: 0,0:59:34.06,0:59:36.44,Yowamushi-main,NARUKO,0000,0000,0000,,Move up! Pull us!
+Dialogue: 0,0:59:36.92,0:59:37.97,Yowamushi-main,NARUKO,0000,0000,0000,,Come on!
+Dialogue: 0,0:59:37.97,0:59:39.19,Yowamushi-internal/narrator,TAURA,0000,0000,0000,,Imaizumi...
+Dialogue: 0,0:59:39.19,0:59:40.36,Yowamushi-main,TAURA,0000,0000,0000,,Oh, right.
+Dialogue: 0,0:59:40.36,0:59:42.99,Yowamushi-main,TAURA,0000,0000,0000,,Speaking of Sohoku's green number tag...
+Dialogue: 0,0:59:42.99,0:59:48.12,Yowamushi-main,TAURA,0000,0000,0000,,...he was hanging around the \Nback of the pack with #176.
+Dialogue: 0,0:59:51.42,0:59:54.21,Yowamushi-internal/narrator,IMA,0000,0000,0000,,The back of the pack?
+Dialogue: 0,0:59:54.21,0:59:57.88,Yowamushi-main,NARUKO,0000,0000,0000,,Who was riding in front?
+Dialogue: 0,0:59:59.18,1:00:01.82,Yowamushi-main,TAURA,0000,0000,0000,,They were a funny pair!
+Dialogue: 0,1:00:01.82,1:00:04.80,Yowamushi-main,TAURA,0000,0000,0000,,The little kid with glasses \Nwas pulling that big dude!
+Dialogue: 0,1:00:10.99,1:00:12.06,Yowamushi-main,NARUKO,0000,0000,0000,,Makishima-san!
+Dialogue: 0,1:00:12.06,1:00:14.15,Yowamushi-main,MAKI,0000,0000,0000,,Yeah, Naruko.
+Dialogue: 0,1:00:14.15,1:00:17.11,Yowamushi-main,NARUKO,0000,0000,0000,,The old man's made it back to the pack!
+Dialogue: 0,1:00:21.12,1:00:25.74,Yowamushi-internal/narrator,KINJOU,0000,0000,0000,,Onoda, you're a surprising guy.
+Dialogue: 0,1:00:25.74,1:00:27.44,Yowamushi-main,TAURA,0000,0000,0000,,Gross.
+Dialogue: 0,1:00:27.44,1:00:30.40,Yowamushi-main,TAURA,0000,0000,0000,,You're so cornered, you've gone crazy.
+Dialogue: 0,1:00:30.40,1:00:31.41,Yowamushi-main,TAURA,0000,0000,0000,,Let's go!
+Dialogue: 0,1:00:31.41,1:00:32.30,Yowamushi-main,ISE,0000,0000,0000,,Yes, sir!
+Dialogue: 0,1:00:32.96,1:00:35.16,Yowamushi-main,NARUKO,0000,0000,0000,,Damn it! You won't get away!
+Dialogue: 0,1:00:35.92,1:00:38.02,Yowamushi-main,KINJOU,0000,0000,0000,,Naruko, fall back.
+Dialogue: 0,1:00:38.31,1:00:39.59,Yowamushi-main,KINJOU,0000,0000,0000,,Rest your legs.
+Dialogue: 0,1:00:39.59,1:00:40.53,Yowamushi-main,NARUKO,0000,0000,0000,,What?
+Dialogue: 0,1:00:40.78,1:00:42.91,Yowamushi-main,KINJOU,0000,0000,0000,,Now that we know they're coming,
+Dialogue: 0,1:00:43.30,1:00:46.28,Yowamushi-main,KINJOU,0000,0000,0000,,we can't fall any farther behind.
+Dialogue: 0,1:00:46.68,1:00:48.47,Yowamushi-main,KINJOU,0000,0000,0000,,I'll pull us forward.
+Dialogue: 0,1:00:49.80,1:00:53.27,Yowamushi-main,NARUKO,0000,0000,0000,,The ace should stay back to save his \Nenergy and prepare for the finish line!
+Dialogue: 0,1:00:53.27,1:00:56.01,Yowamushi-main,KINJOU,0000,0000,0000,,If there's anything we can do to fight...
+Dialogue: 0,1:00:57.01,1:01:01.86,Yowamushi-main,KINJOU,0000,0000,0000,,...even if it means the ace pulls the team,\Nwe have to do it.
+Dialogue: 0,1:01:03.48,1:01:06.12,Yowamushi-main,KINJOU,0000,0000,0000,,That's how Team Sohoku rides.
+Dialogue: 0,1:01:06.58,1:01:10.24,Yowamushi-main,KINJOU,0000,0000,0000,,If someone's struggling, we do \Neverything we can to support him.
+Dialogue: 0,1:01:14.04,1:01:15.71,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Kinjou-san...
+Dialogue: 0,1:01:16.76,1:01:18.17,Yowamushi-flashback,KINJOU,0000,0000,0000,,These jerseys...
+Dialogue: 0,1:01:19.62,1:01:22.17,Yowamushi-flashback,KINJOU,0000,0000,0000,,...are complete when all six come together.
+Dialogue: 0,1:01:22.65,1:01:24.51,Yowamushi-flashback,KINJOU,0000,0000,0000,,The Inter-High is a team battle.
+Dialogue: 0,1:01:24.88,1:01:30.68,Yowamushi-flashback,KINJOU,0000,0000,0000,,The six of us fight to overcome \Nwalls we can't climb alone.
+Dialogue: 0,1:01:31.24,1:01:33.54,Yowamushi-internal/narrator,IMA,0000,0000,0000,,I can't fall here.
+Dialogue: 0,1:01:34.34,1:01:37.35,Yowamushi-internal/narrator,IMA,0000,0000,0000,,This time, for the team...
+Dialogue: 0,1:01:37.81,1:01:40.23,Yowamushi-main,KINJOU,0000,0000,0000,,Sorry, Kumamoto Daiichi.
+Dialogue: 0,1:01:40.54,1:01:43.74,Yowamushi-main,KINJOU,0000,0000,0000,,I'm Kinjou Shingo,\Nthe Snake of the Stone Path.
+Dialogue: 0,1:01:44.34,1:01:45.71,Yowamushi-main,TAURA,0000,0000,0000,,What?!
+Dialogue: 0,1:01:45.71,1:01:48.24,Yowamushi-main,KINJOU,0000,0000,0000,,I never give up!
+Dialogue: 0,1:01:50.44,1:01:52.61,Yowamushi-main,SHINKAI,0000,0000,0000,,It's two kilometers to the sprint checkpoint.
+Dialogue: 0,1:01:52.99,1:01:55.08,Yowamushi-main,SHINKAI,0000,0000,0000,,This race is over, Midousuji-kun.
+Dialogue: 0,1:01:56.59,1:02:00.42,Yowamushi-main,SHINKAI,0000,0000,0000,,I heard yesterday you were \Nmore of a strategist.
+Dialogue: 0,1:02:04.51,1:02:08.81,Yowamushi-main,MIDOU,0000,0000,0000,,There's no way I'd go for this \Nsprint without any preparation.
+Dialogue: 0,1:02:08.81,1:02:12.16,Yowamushi-main,MIDOU,0000,0000,0000,,You're the one who's finished.
+Dialogue: 0,1:02:18.19,1:02:19.94,Yowamushi-main,SHINKAI,0000,0000,0000,,What's that?
+Dialogue: 0,1:02:20.24,1:02:21.90,Yowamushi-main,SHINKAI,0000,0000,0000,,Is it a feint?
+Dialogue: 0,1:02:23.03,1:02:28.70,Yowamushi-main,MIDOU,0000,0000,0000,,In the mountains where I \Nenjoyed chasing rabbits...
+Dialogue: 0,1:02:29.91,1:02:33.93,Yowamushi-main,MIDOU,0000,0000,0000,,You skinned it, boned it,\N and ate its flesh, didn't you?
+Dialogue: 0,1:02:37.81,1:02:40.63,Yowamushi-main,SHINKAI,0000,0000,0000,,The rumors were right, Midousuji-kun.
+Dialogue: 0,1:02:42.26,1:02:44.91,Yowamushi-main,SHINKAI,0000,0000,0000,,You research your opponents.
+Dialogue: 0,1:02:46.34,1:02:49.64,Yowamushi-main,SHINKAI,0000,0000,0000,,But that won't make up for \Nthe difference in our skill!
+Dialogue: 0,1:02:49.64,1:02:52.22,Yowamushi-main,MIDOU,0000,0000,0000,,You're always riding ahead.
+Dialogue: 0,1:02:52.22,1:02:53.63,Yowamushi-main,MIDOU,0000,0000,0000,,Why?
+Dialogue: 0,1:02:53.94,1:02:58.77,Yowamushi-main,MIDOU,0000,0000,0000,,You're not showing off your powerful \Nsprint to make your opponents despair.
+Dialogue: 0,1:03:02.31,1:03:03.86,Yowamushi-main,MIDOU,0000,0000,0000,,I heard that
+Dialogue: 0,1:03:04.83,1:03:08.53,Yowamushi-main,MIDOU,0000,0000,0000,,since the day you ran over that rabbit...
+Dialogue: 0,1:03:09.66,1:03:12.37,Yowamushi-main,MIDOU,0000,0000,0000,,...you don't pass your opponents on the left.
+Dialogue: 0,1:03:17.34,1:03:20.71,Yowamushi-main,SHINKAI,0000,0000,0000,,But if I just gave up because of that,
+Dialogue: 0,1:03:20.71,1:03:24.16,Yowamushi-main,SHINKAI,0000,0000,0000,,you'd never forgive me, Juichi!
+Dialogue: 0,1:03:25.08,1:03:30.56,Yowamushi-main,MIZUTA,0000,0000,0000,,Midousuji-kun said Shinkai \Nhas a major weakness.
+Dialogue: 0,1:03:32.16,1:03:33.51,Yowamushi-main,FUKUTOMI,0000,0000,0000,,So?
+Dialogue: 0,1:03:34.77,1:03:35.97,Yowamushi-main,MIZUTA,0000,0000,0000,,It's a weakness. A weakness!
+Dialogue: 0,1:03:35.97,1:03:38.23,Yowamushi-main,ARAKITA,0000,0000,0000,,Shut up already, second-year!
+Dialogue: 0,1:03:38.64,1:03:41.60,Yowamushi-main,ARAKITA,0000,0000,0000,,Shinkai will get it done when the time comes!
+Dialogue: 0,1:03:42.38,1:03:44.40,Yowamushi-main,TOUDOU,0000,0000,0000,,You're Mizuta-kun, right?
+Dialogue: 0,1:03:44.79,1:03:46.92,Yowamushi-main,TOUDOU,0000,0000,0000,,Don't get the wrong idea.
+Dialogue: 0,1:03:47.19,1:03:49.57,Yowamushi-main,TOUDOU,0000,0000,0000,,Shinkai won't accept defeat \Njust because he's cornered.
+Dialogue: 0,1:03:50.12,1:03:54.45,Yowamushi-main,TOUDOU,0000,0000,0000,,He didn't make it this far \Nby being half-hearted.
+Dialogue: 0,1:03:54.97,1:03:55.96,Yowamushi-main,FUKU,0000,0000,0000,,He'll do it.
+Dialogue: 0,1:03:56.27,1:03:58.14,Yowamushi-main,FUKU,0000,0000,0000,,He consumes the opponents before him.
+Dialogue: 0,1:03:58.70,1:04:01.67,Yowamushi-main,FUKU,0000,0000,0000,,That is his true worth!
+Dialogue: 0,1:04:02.09,1:04:06.46,Yowamushi-main,SHINKAI,0000,0000,0000,,Have you heard about the demon that appears
+Dialogue: 0,1:04:06.46,1:04:07.71,Yowamushi-main,SHINKAI,0000,0000,0000,,on Hakone's straights?
+Dialogue: 0,1:04:07.71,1:04:09.51,Yowamushi-main,MIDOU,0000,0000,0000,,What? A demon?
+Dialogue: 0,1:04:10.86,1:04:14.57,Yowamushi-main,SHINKAI,0000,0000,0000,,I guess you've never heard of it.
+Dialogue: 0,1:04:23.49,1:04:24.52,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,He {\i0}is{\i1} a demon!
+Dialogue: 0,1:04:27.44,1:04:30.26,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,You won't catch up that easily.
+Dialogue: 0,1:04:30.74,1:04:31.45,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,What?!
+Dialogue: 0,1:04:32.00,1:04:33.28,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,He's on me?
+Dialogue: 0,1:04:33.74,1:04:38.01,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,No matter how ferocious he is,\Nif his limbs are bound,
+Dialogue: 0,1:04:38.01,1:04:39.41,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,he's nothing to fear!
+Dialogue: 0,1:04:39.84,1:04:42.75,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,He can't pass on the left!
+Dialogue: 0,1:04:42.75,1:04:44.58,Yowamushi-main,SHINKAI,0000,0000,0000,,Slow, slow, slow!
+Dialogue: 0,1:04:44.58,1:04:46.60,Yowamushi-main,SHINKAI,0000,0000,0000,,Can't pass on the left?
+Dialogue: 0,1:04:46.60,1:04:47.84,Yowamushi-main,SHINKAI,0000,0000,0000,,I'll pass you!
+Dialogue: 0,1:04:50.80,1:04:53.55,Yowamushi-internal/narrator,SHINKAI,0000,0000,0000,,Juichi, Yasutomo, Jinpachi...
+Dialogue: 0,1:04:53.94,1:04:55.68,Yowamushi-internal/narrator,SHINKAI,0000,0000,0000,,Sorry for making you worry.
+Dialogue: 0,1:04:56.19,1:04:57.26,Yowamushi-internal/narrator,SHINKAI,0000,0000,0000,,I won't lose!
+Dialogue: 0,1:04:59.07,1:05:00.87,Yowamushi-internal/narrator,SHINKAI,0000,0000,0000,,I'm Hakone Academy's #4!
+Dialogue: 0,1:05:00.87,1:05:02.60,Yowamushi-internal/narrator,SHINKAI,0000,0000,0000,,I'm the ace sprinter!
+Dialogue: 0,1:05:03.37,1:05:04.39,Yowamushi-main,FAN U,0000,0000,0000,,He's fast!
+Dialogue: 0,1:05:04.39,1:05:06.44,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,I didn't expect this!
+Dialogue: 0,1:05:06.44,1:05:08.77,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,He's supposed to fall here!
+Dialogue: 0,1:05:09.48,1:05:10.28,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,I am...
+Dialogue: 0,1:05:16.79,1:05:19.79,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,I am the winner!
+Dialogue: 0,1:05:19.79,1:05:20.66,Yowamushi-main,MIDOU,0000,0000,0000,,Kill!
+Dialogue: 0,1:05:21.03,1:05:22.00,Yowamushi-main,SHINKAI,0000,0000,0000,,I'll win!
+Dialogue: 0,1:05:40.36,1:05:41.31,Yowamushi-main,MIDOU,0000,0000,0000,,Just as...
+Dialogue: 0,1:05:42.42,1:05:45.73,Yowamushi-main,MIDOU,0000,0000,0000,,Just as planned!
+Dialogue: 0,1:05:46.57,1:05:50.73,Yowamushi-main,MIDOU,0000,0000,0000,,I stopped the strongest and fastest \Nrider ever at the Inter-High...
+Dialogue: 0,1:05:50.73,1:05:52.70,Yowamushi-main,MIDOU,0000,0000,0000,,Make no mistake.
+Dialogue: 0,1:05:52.70,1:05:57.23,Yowamushi-main,MIDOU,0000,0000,0000,,Every victory at this \NInter-High exists for me!
+Dialogue: 0,1:05:58.78,1:06:00.62,Yowamushi-main,FAN G,0000,0000,0000,,They're coming! It's the leading pack!
+Dialogue: 0,1:06:02.51,1:06:05.04,Yowamushi-main,FAN G,0000,0000,0000,,Kyoto Fushimi's in front!
+Dialogue: 0,1:06:05.60,1:06:07.54,Yowamushi-main,FAN G,0000,0000,0000,,Hakone Academy's following close behind!
+Dialogue: 0,1:06:07.54,1:06:08.98,Yowamushi-main,STUDENTS,0000,0000,0000,,Fukutomi-san, you can do it!
+Dialogue: 0,1:06:08.98,1:06:10.63,Yowamushi-main,STUDENTS,0000,0000,0000,,Toudou-san, you can do it!
+Dialogue: 0,1:06:10.63,1:06:12.17,Yowamushi-main,FAN G,0000,0000,0000,,It's the third-place team!
+Dialogue: 0,1:06:12.73,1:06:13.46,Yowamushi-main,FAN G,0000,0000,0000,,It's Sohoku!
+Dialogue: 0,1:06:13.46,1:06:15.18,Yowamushi-main,FAN G,0000,0000,0000,,Chiba's Sohoku is in third place!
+Dialogue: 0,1:06:15.18,1:06:17.01,Yowamushi-main,TESHIMA,0000,0000,0000,,Kinjou-san's pulling them!
+Dialogue: 0,1:06:17.46,1:06:18.09,Yowamushi-main,TESHIMA,0000,0000,0000,,Kinjou-san!
+Dialogue: 0,1:06:18.52,1:06:19.34,Yowamushi-main,AOYAGI,0000,0000,0000,,Makishima-san!
+Dialogue: 0,1:06:19.34,1:06:19.84,Yowamushi-main,MAKI,0000,0000,0000,,Thanks.
+Dialogue: 0,1:06:19.84,1:06:20.47,Yowamushi-main,SUGI,0000,0000,0000,,Naruko-kun!
+Dialogue: 0,1:06:20.47,1:06:21.41,Yowamushi-main,NARUKO,0000,0000,0000,,Thanks.
+Dialogue: 0,1:06:21.41,1:06:22.10,Yowamushi-main,MIKI,0000,0000,0000,,Imaizumi-kun!
+Dialogue: 0,1:06:22.10,1:06:22.85,Yowamushi-main,IMA,0000,0000,0000,,Thanks.
+Dialogue: 0,1:06:23.24,1:06:26.10,Yowamushi-main,TESHIMA,0000,0000,0000,,Kinjou-san, please catch up to the front!
+Dialogue: 0,1:06:26.94,1:06:27.94,Yowamushi-main,KINJOU,0000,0000,0000,,Yeah.
+Dialogue: 0,1:06:27.94,1:06:31.23,Yowamushi-main,TESHIMA,0000,0000,0000,,Fight, Sohoku!
+Dialogue: 0,1:06:32.04,1:06:34.01,Yowamushi-main,NARUKO,0000,0000,0000,,Do you have a plan to catch up?
+Dialogue: 0,1:06:34.01,1:06:37.03,Yowamushi-main,NARUKO,0000,0000,0000,,Besides, even if the four of us catch up,
+Dialogue: 0,1:06:37.03,1:06:39.74,Yowamushi-main,NARUKO,0000,0000,0000,,we may not be able to match \N their advantage in numbers.
+Dialogue: 0,1:06:41.16,1:06:43.30,Yowamushi-main,KINJOU,0000,0000,0000,,I have no intention of catching \Nup as a team of four.
+Dialogue: 0,1:06:43.30,1:06:45.12,Yowamushi-main,KINJOU,0000,0000,0000,,Isn't that right, Makishima?
+Dialogue: 0,1:06:46.26,1:06:49.00,Yowamushi-main,MAKI,0000,0000,0000,,Good things come to those who wait.
+Dialogue: 0,1:06:49.91,1:06:50.83,Yowamushi-internal/narrator,NARUKO,0000,0000,0000,,Could it be?
+Dialogue: 0,1:06:52.42,1:06:53.63,Yowamushi-main,MAKI,0000,0000,0000,,Look, Naruko.
+Dialogue: 0,1:06:54.59,1:06:56.67,Yowamushi-main,MAKI,0000,0000,0000,,The last 40 kilometers to the finish line...
+Dialogue: 0,1:06:56.67,1:07:00.64,Yowamushi-main,MAKI,0000,0000,0000,,...is a gentle climb up along Route 139!
+Dialogue: 0,1:07:01.57,1:07:02.64,Yowamushi-internal/narrator,NARUKO,0000,0000,0000,,A climb!
+Dialogue: 0,1:07:03.02,1:07:04.72,Yowamushi-main,MAKI,0000,0000,0000,,Nothing will stop
+Dialogue: 0,1:07:04.72,1:07:07.60,Yowamushi-main,MAKI,0000,0000,0000,,Onoda from catching up on a climb!
+Dialogue: 0,1:07:08.67,1:07:12.69,Yowamushi-main,ISE,0000,0000,0000,,Taura-san, Sohoku's on our tail!
+Dialogue: 0,1:07:14.78,1:07:16.86,Yowamushi-main,TAURA,0000,0000,0000,,Why is he smiling?!
+Dialogue: 0,1:07:18.74,1:07:19.92,Yowamushi-main,TAURA,0000,0000,0000,,He's fast!
+Dialogue: 0,1:07:21.06,1:07:21.74,Yowamushi-main,SAKA,0000,0000,0000,,Tadokoro-san!
+Dialogue: 0,1:07:22.16,1:07:23.13,Yowamushi-main,TADO,0000,0000,0000,,What?
+Dialogue: 0,1:07:23.13,1:07:24.99,Yowamushi-main,TADO,0000,0000,0000,,Can you go even faster?
+Dialogue: 0,1:07:26.47,1:07:28.75,Yowamushi-main,TADO,0000,0000,0000,,It's fun climbing together!
+Dialogue: 0,1:07:29.73,1:07:30.92,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Idiot.
+Dialogue: 0,1:07:30.92,1:07:32.25,Yowamushi-internal/narrator,TADO,0000,0000,0000,,I should be saying that.
+Dialogue: 0,1:07:33.25,1:07:35.86,Yowamushi-main,SAKA,0000,0000,0000,,Let's dance up this hill!
+Dialogue: 0,1:07:35.86,1:07:36.85,Yowamushi-main,TADO,0000,0000,0000,,Yeah!
+Dialogue: 0,1:07:36.85,1:07:40.22,Yowamushi-internal/narrator,TADO,0000,0000,0000,,Because you worked so hard to pull me,
+Dialogue: 0,1:07:40.56,1:07:43.14,Yowamushi-internal/narrator,TADO,0000,0000,0000,,I'm here now.
+Dialogue: 0,1:07:44.67,1:07:47.56,Yowamushi-main,SAKA,0000,0000,0000,,Tadokoro-san, there's someone in front of us!
+Dialogue: 0,1:07:48.10,1:07:48.97,Yowamushi-main,SAKA,0000,0000,0000,,Could it be?
+Dialogue: 0,1:07:48.97,1:07:51.16,Yowamushi-main,TADO,0000,0000,0000,,Yeah, I see them.
+Dialogue: 0,1:07:53.45,1:07:55.78,Yowamushi-main,TADO,0000,0000,0000,,Face forward and ride.
+Dialogue: 0,1:07:57.69,1:07:58.59,Yowamushi-main,SAKA,0000,0000,0000,,Yes, sir.
+Dialogue: 0,1:08:00.10,1:08:04.52,Yowamushi-main,TADO,0000,0000,0000,,Onoda, I am eternally grateful to you.
+Dialogue: 0,1:08:05.15,1:08:06.20,Yowamushi-main,TADO,0000,0000,0000,,Onoda...
+Dialogue: 0,1:08:07.40,1:08:08.65,Yowamushi-main,TADO,0000,0000,0000,,Thank you.
+Dialogue: 0,1:08:10.54,1:08:13.79,Yowamushi-main,TADO,0000,0000,0000,,I didn't think...
+Dialogue: 0,1:08:14.44,1:08:18.88,Yowamushi-main,TADO,0000,0000,0000,,...I'd get to see those jerseys \Nwith my own eyes again...
+Dialogue: 0,1:08:20.47,1:08:21.76,Yowamushi-main,TADO,0000,0000,0000,,I'm back!
+Dialogue: 0,1:08:21.76,1:08:23.68,Yowamushi-main,TADO,0000,0000,0000,,Team Sohoku!
+Dialogue: 0,1:08:24.06,1:08:25.89,Yowamushi-main,TADO,0000,0000,0000,,Makishima!
+Dialogue: 0,1:08:27.47,1:08:28.85,Yowamushi-main,MAKI,0000,0000,0000,,Hey!
+Dialogue: 0,1:08:29.58,1:08:31.27,Yowamushi-main,KINJOU,0000,0000,0000,,Tadokoro! Onoda!
+Dialogue: 0,1:08:31.27,1:08:32.69,Yowamushi-main,NARUKO,0000,0000,0000,,Onoda-kun!
+Dialogue: 0,1:08:33.32,1:08:34.98,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Everyone's here...
+Dialogue: 0,1:08:35.81,1:08:39.27,Yowamushi-internal/narrator,IMA,0000,0000,0000,,All six of Team Sohoku's members are here!
+Dialogue: 0,1:08:39.27,1:08:41.50,Yowamushi-main,MAKI,0000,0000,0000,,Good work, Onoda!
+Dialogue: 0,1:08:41.50,1:08:42.78,Yowamushi-main,NARUKO,0000,0000,0000,,Onoda-kun!
+Dialogue: 0,1:08:43.48,1:08:45.82,Yowamushi-main,SAKA,0000,0000,0000,,Kinjou-san, it took me a while.
+Dialogue: 0,1:08:46.26,1:08:49.95,Yowamushi-main,SAKA,0000,0000,0000,,We've got all the team members here now!
+Dialogue: 0,1:08:50.71,1:08:51.63,Yowamushi-main,KINJOU,0000,0000,0000,,I see...
+Dialogue: 0,1:08:57.10,1:08:58.86,Yowamushi-main,KINJOU,0000,0000,0000,,Good work, Onoda!
+Dialogue: 0,1:08:58.86,1:08:59.71,Yowamushi-main,SAKA,0000,0000,0000,,Yes, sir!
+Dialogue: 0,1:08:59.71,1:09:03.18,Yowamushi-main,SAKA,0000,0000,0000,,Tadokoro-san helped me get this far.
+Dialogue: 0,1:09:01.01,1:09:02.02,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Onoda...
+Dialogue: 0,1:09:03.62,1:09:06.20,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Since he caught up to the team,
+Dialogue: 0,1:09:06.20,1:09:09.39,Yowamushi-internal/narrator,IMA,0000,0000,0000,,the atmosphere has changed.
+Dialogue: 0,1:09:10.36,1:09:13.74,Yowamushi-internal/narrator,IMA,0000,0000,0000,,Maybe it's because he just \Naccomplished something amazing.
+Dialogue: 0,1:09:15.36,1:09:18.15,Yowamushi-internal/narrator,IMA,0000,0000,0000,,No, that's not it.
+Dialogue: 0,1:09:18.98,1:09:20.23,Yowamushi-internal/narrator,IMA,0000,0000,0000,,That's right...
+Dialogue: 0,1:09:20.23,1:09:23.95,Yowamushi-internal/narrator,IMA,0000,0000,0000,,This strange guy has been changing \Nthe atmosphere around him
+Dialogue: 0,1:09:24.58,1:09:26.57,Yowamushi-internal/narrator,IMA,0000,0000,0000,,since the day I met him.
+Dialogue: 0,1:09:30.07,1:09:31.66,Yowamushi-main,KINJOU,0000,0000,0000,,All of Team Sohoku is here!
+Dialogue: 0,1:09:32.01,1:09:33.12,Yowamushi-main,KINJOU,0000,0000,0000,,Let's go! Let's move!
+Dialogue: 0,1:09:33.60,1:09:34.71,Yowamushi-main,KINJOU,0000,0000,0000,,In formation!
+Dialogue: 0,1:09:35.30,1:09:36.79,Yowamushi-main,KINJOU,0000,0000,0000,,This is the last 30 kilometers!
+Dialogue: 0,1:09:37.23,1:09:38.01,Yowamushi-main,KINJOU,0000,0000,0000,,Onoda!
+Dialogue: 0,1:09:38.01,1:09:38.75,Yowamushi-main,SAKA,0000,0000,0000,,Yes, sir!
+Dialogue: 0,1:09:38.75,1:09:39.87,Yowamushi-main,KINJOU,0000,0000,0000,,Pedal!
+Dialogue: 0,1:09:40.15,1:09:44.09,Yowamushi-main,KINJOU,0000,0000,0000,,Carry our team up this slope to \Nthe leading pack with Makishima!
+Dialogue: 0,1:09:44.49,1:09:45.10,Yowamushi-main,SAKA,0000,0000,0000,,Yes, sir!
+Dialogue: 0,1:09:45.10,1:09:46.16,Yowamushi-main,MAKI,0000,0000,0000,,Yeah!
+Dialogue: 0,1:09:47.74,1:09:49.60,Yowamushi-main,FAN K,0000,0000,0000,,You can't be serious...
+Dialogue: 0,1:09:49.60,1:09:50.85,Yowamushi-main,FAN L,0000,0000,0000,,Hakone Academy...
+Dialogue: 0,1:09:51.37,1:09:52.95,Yowamushi-main,FAN L,0000,0000,0000,,...is falling apart!
+Dialogue: 0,1:09:56.80,1:09:58.15,Yowamushi-internal/narrator,IZUMI,0000,0000,0000,,Shinkai-san...
+Dialogue: 0,1:09:58.15,1:09:59.19,Yowamushi-Results3,SIGN,0000,0000,0000,,1. #91 Midousuji Akira \N2. #4 Shinkai Hayato
+Dialogue: 0,1:10:02.94,1:10:04.49,Yowamushi-main,MIDOU,0000,0000,0000,,Isn't it frustrating?
+Dialogue: 0,1:10:04.49,1:10:06.12,Yowamushi-main,MIDOU,0000,0000,0000,,You can't believe it, can you?
+Dialogue: 0,1:10:06.12,1:10:07.41,Yowamushi-main,MIDOU,0000,0000,0000,,But those...
+Dialogue: 0,1:10:08.22,1:10:09.28,Yowamushi-main,MIDOU,0000,0000,0000,,...are the results!
+Dialogue: 0,1:10:09.75,1:10:11.35,Yowamushi-main,IZUMI,0000,0000,0000,,I can't take this anymore.
+Dialogue: 0,1:10:11.35,1:10:14.21,Yowamushi-main,IZUMI,0000,0000,0000,,Shinkai-san... Shinkai-san...
+Dialogue: 0,1:10:14.63,1:10:16.58,Yowamushi-main,IZUMI,0000,0000,0000,,...won't be beaten by you!
+Dialogue: 0,1:10:17.41,1:10:18.88,Yowamushi-main,FUKU,0000,0000,0000,,Stop, Izumida.
+Dialogue: 0,1:10:19.82,1:10:21.86,Yowamushi-main,FUKU,0000,0000,0000,,He's right.
+Dialogue: 0,1:10:22.16,1:10:23.51,Yowamushi-main,FUKU,0000,0000,0000,,Results are everything.
+Dialogue: 0,1:10:23.51,1:10:24.34,Yowamushi-main,IZUMI,0000,0000,0000,,Fukutomi-san!
+Dialogue: 0,1:10:25.08,1:10:29.18,Yowamushi-main,FUKU,0000,0000,0000,,Those who lose don't deserve to speak.
+Dialogue: 0,1:10:29.18,1:10:32.56,Yowamushi-main,IZUMI,0000,0000,0000,,Shinkai-san fought with us!
+Dialogue: 0,1:10:34.42,1:10:36.43,Yowamushi-main,MIDOU,0000,0000,0000,,That's what makes me better than you.
+Dialogue: 0,1:10:36.43,1:10:39.10,Yowamushi-main,MIDOU,0000,0000,0000,,Shall we begin phase 13, Zakus?
+Dialogue: 0,1:10:41.06,1:10:43.63,Yowamushi-main,ISHI,0000,0000,0000,,Wait, Midousuji-kun.
+Dialogue: 0,1:10:43.63,1:10:44.99,Yowamushi-main,ISHI,0000,0000,0000,,You're counting wrong.
+Dialogue: 0,1:10:44.99,1:10:47.24,Yowamushi-main,MIDOU,0000,0000,0000,,It's fine, Ishigaki-kun.
+Dialogue: 0,1:10:47.60,1:10:50.12,Yowamushi-main,MIDOU,0000,0000,0000,,We're going to finish this now.
+Dialogue: 0,1:10:52.32,1:10:53.66,Yowamushi-main,MIDOU,0000,0000,0000,,Let's go.
+Dialogue: 0,1:10:56.99,1:10:59.95,Yowamushi-main,MIDOU,0000,0000,0000,,Phase 13 is the number of death.
+Dialogue: 0,1:10:59.95,1:11:02.25,Yowamushi-main,MIDOU,0000,0000,0000,,Our strategy to abandon...
+Dialogue: 0,1:11:03.06,1:11:05.51,Yowamushi-main,MIDOU,0000,0000,0000,,...sprinters that can't handle climbs!
+Dialogue: 0,1:11:06.42,1:11:08.09,Yowamushi-main,IZUMI,0000,0000,0000,,They're leaving their sprinters behind?
+Dialogue: 0,1:11:08.09,1:11:12.78,Yowamushi-main,MIDOU,0000,0000,0000,,Abandon dead weight and \Nadvance to the finish line.
+Dialogue: 0,1:11:12.78,1:11:14.93,Yowamushi-main,MIDOU,0000,0000,0000,,In road racing...
+Dialogue: 0,1:11:16.45,1:11:18.02,Yowamushi-main,MIDOU,0000,0000,0000,,...that's common sense!
+Dialogue: 0,1:11:21.08,1:11:22.22,Yowamushi-main,FUKU,0000,0000,0000,,You're right.
+Dialogue: 0,1:11:22.49,1:11:24.02,Yowamushi-main,FUKU,0000,0000,0000,,You are correct.
+Dialogue: 0,1:11:25.10,1:11:26.32,Yowamushi-main,FUKU,0000,0000,0000,,We don't need dead weight.
+Dialogue: 0,1:11:28.41,1:11:31.24,Yowamushi-main,FAN E,0000,0000,0000,,Hakone Academy's ace is \Nchasing Kyoto Fushimi!
+Dialogue: 0,1:11:31.62,1:11:33.28,Yowamushi-main,FAN F,0000,0000,0000,,The six-on-six formation \Nhas changed completely!
+Dialogue: 0,1:11:33.74,1:11:35.87,Yowamushi-main,FAN F,0000,0000,0000,,They've really fallen apart now!
+Dialogue: 0,1:11:35.87,1:11:37.80,Yowamushi-main,IZUMI,0000,0000,0000,,Fukutomi-san!
+Dialogue: 0,1:11:40.44,1:11:43.08,Yowamushi-internal/narrator,IZUMI,0000,0000,0000,,They left us behind...
+Dialogue: 0,1:11:46.20,1:11:47.05,Yowamushi-internal/narrator,IZUMI,0000,0000,0000,,Oh, no!
+Dialogue: 0,1:11:47.66,1:11:50.63,Yowamushi-main,IZUMI,0000,0000,0000,,Shinkai-san, Arakita-san!
+Dialogue: 0,1:11:53.03,1:11:55.96,Yowamushi-main,MIDOU,0000,0000,0000,,The decisiveness to leave the rear behind...
+Dialogue: 0,1:11:55.96,1:11:57.89,Yowamushi-main,MIDOU,0000,0000,0000,,The ability to make quick \Ndecisions at the last second...
+Dialogue: 0,1:11:58.40,1:12:00.89,Yowamushi-main,MIDOU,0000,0000,0000,,That unchanging, merciless expression...
+Dialogue: 0,1:12:01.36,1:12:02.66,Yowamushi-main,MIDOU,0000,0000,0000,,Good.
+Dialogue: 0,1:12:03.94,1:12:05.73,Yowamushi-main,MIDOU,0000,0000,0000,,You're just...
+Dialogue: 0,1:12:07.05,1:12:09.86,Yowamushi-main,MIDOU,0000,0000,0000,,...like me!
+Dialogue: 0,1:12:10.72,1:12:12.45,Yowamushi-main,MIDOU,0000,0000,0000,,Toudou-kun!
+Dialogue: 0,1:12:12.84,1:12:15.08,Yowamushi-main,MIDOU,0000,0000,0000,,They call you the Mountain God, don't they?
+Dialogue: 0,1:12:15.08,1:12:17.37,Yowamushi-main,MIDOU,0000,0000,0000,,I heard you took the first day's checkpoint.
+Dialogue: 0,1:12:17.37,1:12:18.70,Yowamushi-main,MIDOU,0000,0000,0000,,Shall we go?
+Dialogue: 0,1:12:19.11,1:12:23.18,Yowamushi-main,MIDOU,0000,0000,0000,,It'll be a fair fight between me and you.
+Dialogue: 0,1:12:24.54,1:12:27.36,Yowamushi-main,MIDOU,0000,0000,0000,,No, no. It won't be fair.
+Dialogue: 0,1:12:27.36,1:12:28.82,Yowamushi-main,MIDOU,0000,0000,0000,,Yeah, that's right.
+Dialogue: 0,1:12:28.82,1:12:31.34,Yowamushi-main,MIDOU,0000,0000,0000,,You've got to protect your ace.
+Dialogue: 0,1:12:31.34,1:12:32.98,Yowamushi-main,MIDOU,0000,0000,0000,,Well, then...
+Dialogue: 0,1:12:45.85,1:12:49.21,Yowamushi-main,FAN G,0000,0000,0000,,Kyoto Fushimi's #91 took \Nthe mountain checkpoint!
+Dialogue: 0,1:12:49.21,1:12:54.11,Yowamushi-main,FAN H,0000,0000,0000,,He's taken the green and red tags today!
+Dialogue: 0,1:12:54.11,1:12:55.37,Yowamushi-main,FAN J,0000,0000,0000,,Amazing!
+Dialogue: 0,1:12:55.37,1:12:59.20,Yowamushi-main,FAN J,0000,0000,0000,,The momentum's moved from \NHakone Academy to Kyoto Fushimi!
+Dialogue: 0,1:12:59.67,1:13:00.97,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,This is...
+Dialogue: 0,1:13:01.30,1:13:04.25,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,...the moment the crown passes!
+Dialogue: 0,1:13:06.20,1:13:08.29,Yowamushi-internal/narrator,ISHI,0000,0000,0000,,What an amazing cheer for Kyoto Fushimi.
+Dialogue: 0,1:13:09.02,1:13:11.05,Yowamushi-internal/narrator,ISHI,0000,0000,0000,,It's just like he said...
+Dialogue: 0,1:13:11.92,1:13:13.12,Yowamushi-internal/narrator,ISHI,0000,0000,0000,,Midousuji...
+Dialogue: 0,1:13:13.44,1:13:15.51,Yowamushi-main,MIDOU,0000,0000,0000,,Let's move into the next phase.
+Dialogue: 0,1:13:16.18,1:13:18.39,Yowamushi-main,FAN K,0000,0000,0000,,Kyoto Fushimi's accelerating again!
+Dialogue: 0,1:13:18.39,1:13:20.27,Yowamushi-internal/narrator,TOUDOU,0000,0000,0000,,They're speeding up again?
+Dialogue: 0,1:13:20.27,1:13:21.93,Yowamushi-main,MIDOU,0000,0000,0000,,Phase 14!
+Dialogue: 0,1:13:22.30,1:13:24.85,Yowamushi-main,MIDOU,0000,0000,0000,,We'll accelerate while rotating the lead.
+Dialogue: 0,1:13:24.85,1:13:26.52,Yowamushi-main,MIDOU,0000,0000,0000,,Throw off Hakone Academy!
+Dialogue: 0,1:13:30.11,1:13:32.15,Yowamushi-internal/narrator,ISHI,0000,0000,0000,,You're still coming, Fukutomi?
+Dialogue: 0,1:13:33.93,1:13:35.84,Yowamushi-main,MIDOU,0000,0000,0000,,What a touching chase!
+Dialogue: 0,1:13:35.84,1:13:38.36,Yowamushi-main,MIDOU,0000,0000,0000,,The champions who won't \Ngive up until the end!
+Dialogue: 0,1:13:38.36,1:13:40.29,Yowamushi-main,MIDOU,0000,0000,0000,,How cool!
+Dialogue: 0,1:13:40.95,1:13:43.29,Yowamushi-main,ISHI,0000,0000,0000,,Fukutomi, why are you chasing us?
+Dialogue: 0,1:13:43.72,1:13:44.94,Yowamushi-main,FUKU,0000,0000,0000,,To win.
+Dialogue: 0,1:13:45.26,1:13:46.96,Yowamushi-main,FUKU,0000,0000,0000,,I'm aiming for the finish line.
+Dialogue: 0,1:13:47.70,1:13:49.32,Yowamushi-main,ISHI,0000,0000,0000,,The two of you leapt out on your own.
+Dialogue: 0,1:13:49.81,1:13:51.30,Yowamushi-main,ISHI,0000,0000,0000,,It's obvious if you think calmly about it!
+Dialogue: 0,1:13:51.30,1:13:53.16,Yowamushi-main,ISHI,0000,0000,0000,,It's four on two!
+Dialogue: 0,1:13:53.44,1:13:55.62,Yowamushi-main,ISHI,0000,0000,0000,,Hakone Academy can't win!
+Dialogue: 0,1:13:55.62,1:13:57.22,Yowamushi-main,FUKU,0000,0000,0000,,What makes you say that?
+Dialogue: 0,1:13:57.22,1:13:59.32,Yowamushi-main,ISHI,0000,0000,0000,,You still don't understand?
+Dialogue: 0,1:13:59.32,1:14:01.38,Yowamushi-main,ISHI,0000,0000,0000,,Champions should fall like champions!
+Dialogue: 0,1:14:01.38,1:14:03.50,Yowamushi-main,ISHI,0000,0000,0000,,The moment you abandoned your teammates—
+Dialogue: 0,1:14:03.50,1:14:04.47,Yowamushi-main,FUKU,0000,0000,0000,,Abandoned them?
+Dialogue: 0,1:14:05.57,1:14:07.47,Yowamushi-main,FUKU,0000,0000,0000,,What are you talking about, Ishigaki?
+Dialogue: 0,1:14:07.88,1:14:10.15,Yowamushi-main,FUKU,0000,0000,0000,,I don't remember abandoning them.
+Dialogue: 0,1:14:12.14,1:14:13.85,Yowamushi-main,FUKU,0000,0000,0000,,You don't know
+Dialogue: 0,1:14:14.23,1:14:17.99,Yowamushi-main,FUKU,0000,0000,0000,,how hard Hakone Academy trains.
+Dialogue: 0,1:14:18.75,1:14:20.50,Yowamushi-main,FUKU,0000,0000,0000,,Or how hard we work
+Dialogue: 0,1:14:20.50,1:14:24.05,Yowamushi-main,FUKU,0000,0000,0000,,to fulfill the expectations \Nput before champions.
+Dialogue: 0,1:14:25.11,1:14:27.76,Yowamushi-main,FUKU,0000,0000,0000,,We are already far beyond \Nanything you can imagine.
+Dialogue: 0,1:14:28.30,1:14:30.88,Yowamushi-main,FUKU,0000,0000,0000,,Hakone Academy's team...
+Dialogue: 0,1:14:32.02,1:14:34.38,Yowamushi-main,FUKU,0000,0000,0000,,...has no dead weight to begin with!
+Dialogue: 0,1:14:35.84,1:14:37.94,Yowamushi-main,IZUMI,0000,0000,0000,,Shinkai-san, Arakita-san!
+Dialogue: 0,1:14:37.94,1:14:39.01,Yowamushi-main,IZUMI,0000,0000,0000,,Hang in there! I'm with you!
+Dialogue: 0,1:14:39.34,1:14:43.28,Yowamushi-main,IZUMI,0000,0000,0000,,Stay strong! Shinkai-san! Arakita-san!
+Dialogue: 0,1:14:45.40,1:14:47.48,Yowamushi-main,ARA,0000,0000,0000,,It's so freaking hot...
+Dialogue: 0,1:14:48.06,1:14:50.26,Yowamushi-main,ARA,0000,0000,0000,,Shut up, Izumida!
+Dialogue: 0,1:14:50.26,1:14:52.52,Yowamushi-main,ARA,0000,0000,0000,,You're smothering us, you idiot!
+Dialogue: 0,1:14:53.27,1:14:54.40,Yowamushi-main,IZUMI,0000,0000,0000,,Arakita-san!
+Dialogue: 0,1:14:54.83,1:14:58.91,Yowamushi-main,ARA,0000,0000,0000,,I'm exhausted from pulling Shinkai, \Nwho's also exhausted.
+Dialogue: 0,1:14:59.41,1:15:01.20,Yowamushi-main,IZUMI,0000,0000,0000,,I'm sorry.
+Dialogue: 0,1:15:01.88,1:15:02.66,Yowamushi-main,IZUMI,0000,0000,0000,,Um...
+Dialogue: 0,1:15:04.31,1:15:05.60,Yowamushi-main,IZUMI,0000,0000,0000,,Are you all right?
+Dialogue: 0,1:15:05.60,1:15:07.37,Yowamushi-main,ARA,0000,0000,0000,,I said I'm exhausted!
+Dialogue: 0,1:15:07.82,1:15:10.67,Yowamushi-main,ARA,0000,0000,0000,,It's all his fault for losing.
+Dialogue: 0,1:15:11.79,1:15:14.19,Yowamushi-main,ARA,0000,0000,0000,,Kyoto Fushimi edged him out.
+Dialogue: 0,1:15:14.19,1:15:16.68,Yowamushi-main,ARA,0000,0000,0000,,You shouldn't have jumped ahead just to lose.
+Dialogue: 0,1:15:16.68,1:15:17.51,Yowamushi-main,ARA,0000,0000,0000,,It's lame.
+Dialogue: 0,1:15:17.87,1:15:19.00,Yowamushi-main,IZUMI,0000,0000,0000,,Arakita-san!
+Dialogue: 0,1:15:19.00,1:15:22.10,Yowamushi-main,ARA,0000,0000,0000,,This is all your fault, you worthless #4!
+Dialogue: 0,1:15:28.77,1:15:32.15,Yowamushi-main,SHINKAI,0000,0000,0000,,Thanks you to, I've mostly recovered.
+Dialogue: 0,1:15:34.80,1:15:36.44,Yowamushi-main,IZUMI,0000,0000,0000,,Shinkai-san!
+Dialogue: 0,1:15:37.16,1:15:39.64,Yowamushi-main,ARA,0000,0000,0000,,But we're doing terribly in the race.
+Dialogue: 0,1:15:39.92,1:15:41.93,Yowamushi-main,ARA,0000,0000,0000,,Kyoto Fushimi's got four guys.
+Dialogue: 0,1:15:42.22,1:15:44.70,Yowamushi-main,ARA,0000,0000,0000,,We only have Fuku-chan and Toudou.
+Dialogue: 0,1:15:45.06,1:15:46.83,Yowamushi-main,ARA,0000,0000,0000,,We're clearly outnumbered.
+Dialogue: 0,1:15:50.90,1:15:55.30,Yowamushi-main,SHINKAI,0000,0000,0000,,Then we have to finish \Nour recovery, Yasutomo.
+Dialogue: 0,1:15:55.30,1:15:58.42,Yowamushi-main,ARA,0000,0000,0000,,Yeah, like our lives depend on it.
+Dialogue: 0,1:16:00.69,1:16:01.88,Yowamushi-main,MANA,0000,0000,0000,,Recovery?
+Dialogue: 0,1:16:02.62,1:16:06.39,Yowamushi-main,MANA,0000,0000,0000,,We should start by catching \Nup to Fukutomi-san.
+Dialogue: 0,1:16:07.01,1:16:08.02,Yowamushi-main,IZUMI,0000,0000,0000,,Catching up?
+Dialogue: 0,1:16:08.54,1:16:10.02,Yowamushi-main,MANA,0000,0000,0000,,Yeah, it's fine.
+Dialogue: 0,1:16:10.93,1:16:12.73,Yowamushi-main,MANA,0000,0000,0000,,I'll pull you with all my strength.
+Dialogue: 0,1:16:18.38,1:16:19.32,Yowamushi-main,ARA,0000,0000,0000,,We have no choice, then.
+Dialogue: 0,1:16:20.28,1:16:21.32,Yowamushi-main,ARA,0000,0000,0000,,Let's ride!
+Dialogue: 0,1:16:22.13,1:16:23.59,Yowamushi-main,SHINKAI,0000,0000,0000,,Don't go too hard.
+Dialogue: 0,1:16:23.85,1:16:25.95,Yowamushi-main,SHINKAI,0000,0000,0000,,Sprinters aren't strong climbers.
+Dialogue: 0,1:16:26.44,1:16:29.66,Yowamushi-main,IZUMI,0000,0000,0000,,But Fukutomi-san called us dead weight.
+Dialogue: 0,1:16:30.18,1:16:32.42,Yowamushi-main,IZUMI,0000,0000,0000,,Does that mean he doesn't \Nwant us to follow him?
+Dialogue: 0,1:16:32.83,1:16:34.38,Yowamushi-main,ARA,0000,0000,0000,,It's the opposite, idiot.
+Dialogue: 0,1:16:34.38,1:16:38.80,Yowamushi-main,ARA,0000,0000,0000,,We're wearing Hakone Academy's \Nsingle-digit tags!
+Dialogue: 0,1:16:38.80,1:16:41.63,Yowamushi-main,ARA,0000,0000,0000,,It means you should quit \Ncomplaining and follow him!
+Dialogue: 0,1:16:41.98,1:16:45.51,Yowamushi-main,ARA,0000,0000,0000,,Fuku-chan, you always ask for too much!
+Dialogue: 0,1:16:46.17,1:16:47.56,Yowamushi-main,ARA,0000,0000,0000,,Stone-Face!
+Dialogue: 0,1:16:49.61,1:16:51.02,Yowamushi-main,FUKU,0000,0000,0000,,I'll say it again.
+Dialogue: 0,1:16:51.02,1:16:53.19,Yowamushi-main,FUKU,0000,0000,0000,,Our six Inter-High members...
+Dialogue: 0,1:16:56.21,1:16:57.82,Yowamushi-main,FUKU,0000,0000,0000,,...are truly strong!
+Dialogue: 0,1:17:05.46,1:17:06.62,Yowamushi-main,FUKU,0000,0000,0000,,You're finally here.
+Dialogue: 0,1:17:07.02,1:17:09.66,Yowamushi-main,IZUMI,0000,0000,0000,,Fukutomi-san, we've caught up!
+Dialogue: 0,1:17:10.01,1:17:11.54,Yowamushi-main,TOUDOU,0000,0000,0000,,Shinkai! Arakita!
+Dialogue: 0,1:17:11.90,1:17:14.65,Yowamushi-main,ARA,0000,0000,0000,,Fuku-chan, you pulled too far ahead!
+Dialogue: 0,1:17:14.65,1:17:15.71,Yowamushi-main,ARA,0000,0000,0000,,I'm exhausted!
+Dialogue: 0,1:17:16.44,1:17:19.25,Yowamushi-main,FUKU,0000,0000,0000,,I knew you'd catch up.
+Dialogue: 0,1:17:20.52,1:17:23.92,Yowamushi-main,MANA,0000,0000,0000,,Arakita-san called you "Stone-Face" earlier.
+Dialogue: 0,1:17:25.19,1:17:26.84,Yowamushi-main,ARA,0000,0000,0000,,M-Manami, you jerk!
+Dialogue: 0,1:17:26.84,1:17:28.62,Yowamushi-main,MANA,0000,0000,0000,,Good work, sir.
+Dialogue: 0,1:17:28.94,1:17:30.14,Yowamushi-main,MANA,0000,0000,0000,,Shall we trade?
+Dialogue: 0,1:17:30.14,1:17:31.31,Yowamushi-main,TOUDOU,0000,0000,0000,,Yeah, thanks.
+Dialogue: 0,1:17:32.62,1:17:33.52,Yowamushi-main,SHINKAI,0000,0000,0000,,Juichi...
+Dialogue: 0,1:17:34.00,1:17:35.06,Yowamushi-main,FUKU,0000,0000,0000,,Shinkai...
+Dialogue: 0,1:17:35.88,1:17:38.19,Yowamushi-main,SHINKAI,0000,0000,0000,,I'm sorry for everything.
+Dialogue: 0,1:17:38.59,1:17:39.74,Yowamushi-main,FUKU,0000,0000,0000,,It's fine.
+Dialogue: 0,1:17:40.04,1:17:41.74,Yowamushi-main,FUKU,0000,0000,0000,,The race isn't over yet.
+Dialogue: 0,1:17:42.23,1:17:43.90,Yowamushi-main,FUKU,0000,0000,0000,,Let's go. We're coming up on the finish line.
+Dialogue: 0,1:17:43.90,1:17:45.20,Yowamushi-Distance2,SIGN,0000,0000,0000,,Distance to Finish Line\N{\fs40}6 km
+Dialogue: 0,1:17:46.46,1:17:47.91,Yowamushi-main,FUKU,0000,0000,0000,,Come, challengers!
+Dialogue: 0,1:17:49.90,1:17:51.41,Yowamushi-main,FUKU,0000,0000,0000,,We are the champions!
+Dialogue: 0,1:17:51.79,1:17:55.10,Yowamushi-main,MIDOU,0000,0000,0000,,This situation is still \Nwithin the parameters...
+Dialogue: 0,1:17:55.10,1:17:56.82,Yowamushi-main,MIDOU,0000,0000,0000,,...of my simulation!
+Dialogue: 0,1:17:59.26,1:18:01.82,Yowamushi-main,MIDOU,0000,0000,0000,,They may have caught up, \Nbut they're tired and useless...
+Dialogue: 0,1:18:01.82,1:18:06.13,Yowamushi-main,MIDOU,0000,0000,0000,,Or will you say the four \Nof you can still ride?
+Dialogue: 0,1:18:06.99,1:18:09.80,Yowamushi-main,FUKU,0000,0000,0000,,You don't seem to understand the situation.
+Dialogue: 0,1:18:10.86,1:18:12.30,Yowamushi-main,MIDOU,0000,0000,0000,,You still have something else?
+Dialogue: 0,1:18:14.18,1:18:17.23,Default,FUKU,0000,0000,0000,,You can feel their pressure, can't you?
+Dialogue: 0,1:18:17.64,1:18:19.81,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,No, that's impossible.
+Dialogue: 0,1:18:20.53,1:18:25.07,Yowamushi-main,FUKU,0000,0000,0000,,Another team will challenge us\N before the finish line.
+Dialogue: 0,1:18:26.22,1:18:28.14,Yowamushi-main,FUKU,0000,0000,0000,,And no matter how beat-up they are...
+Dialogue: 0,1:18:28.85,1:18:31.14,Yowamushi-main,FUKU,0000,0000,0000,,...they never give up!
+Dialogue: 0,1:18:37.02,1:18:38.12,Yowamushi-main,KINJOU,0000,0000,0000,,Fukutomi!
+Dialogue: 0,1:18:38.58,1:18:39.63,Yowamushi-main,FUKU,0000,0000,0000,,Kinjou!
+Dialogue: 0,1:18:40.50,1:18:42.00,Yowamushi-main,ARA,0000,0000,0000,,You're persistent!
+Dialogue: 0,1:18:42.43,1:18:44.59,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,No, no, no...
+Dialogue: 0,1:18:45.14,1:18:46.46,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,They can't be coming!
+Dialogue: 0,1:18:46.46,1:18:48.43,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,With their strength...
+Dialogue: 0,1:18:49.53,1:18:50.66,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,Four-Eyes!
+Dialogue: 0,1:18:50.66,1:18:52.43,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,He pulled them!
+Dialogue: 0,1:18:52.82,1:18:56.85,Yowamushi-internal/narrator,MIDOU,0000,0000,0000,,He's really not a mass-production model!
+Dialogue: 0,1:18:59.40,1:19:01.02,Yowamushi-main,TOJI,0000,0000,0000,,They finally caught up!
+Dialogue: 0,1:19:01.82,1:19:04.98,Yowamushi-internal/narrator,MIKI,0000,0000,0000,,Amazing. Onoda-kun, guys...
+Dialogue: 0,1:19:05.95,1:19:11.24,Yowamushi-main,SAKA,0000,0000,0000,,Kinjou-san, Makishima-san and \NI got us to the leading pack!
+Dialogue: 0,1:19:11.72,1:19:12.74,Yowamushi-main,KINJOU,0000,0000,0000,,Good work.
+Dialogue: 0,1:19:12.74,1:19:13.74,Yowamushi-main,KINJOU,0000,0000,0000,,Yeah.
+Dialogue: 0,1:19:15.70,1:19:17.09,Yowamushi-main,KINJOU,0000,0000,0000,,Let's go,
+Dialogue: 0,1:19:17.36,1:19:19.87,Yowamushi-main,KINJOU,0000,0000,0000,,Hakone Academy! And Kyoto Fushimi!
+Dialogue: 0,1:19:20.72,1:19:21.90,Yowamushi-internal/narrator,FUKU,0000,0000,0000,,Bring it on.
+Dialogue: 0,1:19:22.23,1:19:23.38,Yowamushi-internal/narrator,FUKU,0000,0000,0000,,Let's see who...
+Dialogue: 0,1:19:24.05,1:19:26.26,Yowamushi-internal/narrator,FUKU,0000,0000,0000,,...are the truly strong \Nriders of the second day!
+Dialogue: 0,1:19:30.34,1:19:31.72,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,Good.
+Dialogue: 0,1:19:31.72,1:19:33.93,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,We finally made it...
+Dialogue: 0,1:19:40.17,1:19:41.31,Yowamushi-main,NARUKO,0000,0000,0000,,Shall we go, then?
+Dialogue: 0,1:19:42.73,1:19:45.40,Yowamushi-main,NARUKO,0000,0000,0000,,We're close to the finish line.\NThe real race starts here!
+Dialogue: 0,1:19:46.36,1:19:47.19,Yowamushi-main,KINJOU,0000,0000,0000,,Fukutomi...
+Dialogue: 0,1:19:48.84,1:19:50.24,Yowamushi-main,FUKU,0000,0000,0000,,You're here, Kinjou.
+Dialogue: 0,1:19:50.94,1:19:51.74,Yowamushi-main,KINJOU,0000,0000,0000,,I told you.
+Dialogue: 0,1:19:52.20,1:19:54.62,Yowamushi-main,KINJOU,0000,0000,0000,,I created an unbeatable team.
+Dialogue: 0,1:19:55.22,1:19:58.41,Yowamushi-main,KINJOU,0000,0000,0000,,They wouldn't be here \Nwithout the will to win!
+Dialogue: 0,1:20:01.44,1:20:03.67,Yowamushi-main,SAKA,0000,0000,0000,,Thank you, Naruko-kun...
+Dialogue: 0,1:20:04.14,1:20:06.34,Yowamushi-main,NARUKO,0000,0000,0000,,You idiot. We're friends!
+Dialogue: 0,1:20:06.34,1:20:07.76,Yowamushi-main,NARUKO,0000,0000,0000,,Of course I'll help you.
+Dialogue: 0,1:20:08.38,1:20:09.66,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,Friends...
+Dialogue: 0,1:20:10.10,1:20:11.26,Yowamushi-main,SAKA,0000,0000,0000,,Thank you.
+Dialogue: 0,1:20:11.94,1:20:13.86,Yowamushi-main,SAKA,0000,0000,0000,,But I'm sorry...
+Dialogue: 0,1:20:14.94,1:20:17.87,Yowamushi-main,SAKA,0000,0000,0000,,We should've caught up sooner,
+Dialogue: 0,1:20:17.87,1:20:20.77,Yowamushi-main,SAKA,0000,0000,0000,,but my strength was at its limit...
+Dialogue: 0,1:20:21.10,1:20:22.18,Yowamushi-main,NARUKO,0000,0000,0000,,You idiot!
+Dialogue: 0,1:20:22.18,1:20:26.23,Yowamushi-main,NARUKO,0000,0000,0000,,We caught up because of you and \NMakishima-san's insane pulling!
+Dialogue: 0,1:20:26.51,1:20:28.65,Yowamushi-main,NARUKO,0000,0000,0000,,It was super-awesome, Onoda-kun!
+Dialogue: 0,1:20:30.18,1:20:31.11,Yowamushi-main,SAKA,0000,0000,0000,,Thanks.
+Dialogue: 0,1:20:34.88,1:20:37.70,Yowamushi-main,SAKA,0000,0000,0000,,But I can't ride anymore.
+Dialogue: 0,1:20:37.70,1:20:38.87,Yowamushi-main,SAKA,0000,0000,0000,,I'm dropping—
+Dialogue: 0,1:20:39.24,1:20:40.12,Yowamushi-main,NARUKO,0000,0000,0000,,Onoda-kun...
+Dialogue: 0,1:20:43.51,1:20:45.46,Yowamushi-main,TOUDOU,0000,0000,0000,,Hey, Maki-chan.
+Dialogue: 0,1:20:46.00,1:20:47.06,Yowamushi-main,MAKI,0000,0000,0000,,What?
+Dialogue: 0,1:20:48.34,1:20:50.04,Yowamushi-main,TOUDOU,0000,0000,0000,,The Inter-High's over.
+Dialogue: 0,1:20:50.63,1:20:54.93,Yowamushi-main,TOUDOU,0000,0000,0000,,But as long as we keep riding, \Nthere will be no end to our rivals.
+Dialogue: 0,1:20:55.55,1:20:58.93,Yowamushi-main,TOUDOU,0000,0000,0000,,From now on, let's push each other to \Neven greater heights as we compete.
+Dialogue: 0,1:21:01.90,1:21:02.89,Yowamushi-main,TOUDOU,0000,0000,0000,,Maki-chan?
+Dialogue: 0,1:21:05.02,1:21:06.02,Yowamushi-main,MAKI,0000,0000,0000,,Toudou—
+Dialogue: 0,1:21:06.02,1:21:08.36,Yowamushi-main,TOUDOU,0000,0000,0000,,You're awake, Four-Eyes!
+Dialogue: 0,1:21:09.93,1:21:12.28,Yowamushi-main,MAKI,0000,0000,0000,,Onoda, are you okay?
+Dialogue: 0,1:21:13.72,1:21:14.70,Yowamushi-main,SAKA,0000,0000,0000,,I...
+Dialogue: 0,1:21:14.70,1:21:17.49,Yowamushi-main,MAKI,0000,0000,0000,,You got dizzy in the bath and nearly drowned.
+Dialogue: 0,1:21:18.42,1:21:21.69,Yowamushi-main,TOUDOU,0000,0000,0000,,Unconscious humans feel particularly heavy.
+Dialogue: 0,1:21:22.15,1:21:25.96,Yowamushi-main,TOUDOU,0000,0000,0000,,I thought his legs would give out \Nwhile carrying you to your room.
+Dialogue: 0,1:21:25.96,1:21:28.38,Yowamushi-main,SAKA,0000,0000,0000,,You carried me?
+Dialogue: 0,1:21:28.38,1:21:29.48,Yowamushi-main,MAKI,0000,0000,0000,,Actually, no.
+Dialogue: 0,1:21:29.48,1:21:30.88,Yowamushi-main,TOUDOU,0000,0000,0000,,It was the manager Tome-san.
+Dialogue: 0,1:21:30.88,1:21:34.07,Yowamushi-comic,ASIDE,0030,0510,0088,,{\fs18\fad(443,1)}Are\Nyou\Nokay\N??
+Dialogue: 0,1:21:30.88,1:21:34.93,Yowamushi-comic,ASIDE,0490,0010,0040,,{\fs18\fad(443,1)}Tome-san's legs\Nare going\N to give out
+Dialogue: 0,1:21:30.88,1:21:34.93,Yowamushi-comic,ASIDE,0210,0210,0015,,{\fs16\fad(443,1)}I've been employed\N at Toudou Retreat\Nfor 70 years\NI'm the manager, Tome!!
+Dialogue: 0,1:21:33.97,1:21:34.93,Yowamushi-main,SAKA,0000,0000,0000,,Who?
+Dialogue: 0,1:21:34.93,1:21:36.88,Yowamushi-main,SAKA,0000,0000,0000,,Sorry, sorry!
+Dialogue: 0,1:21:37.97,1:21:40.01,Yowamushi-main,TOUDOU,0000,0000,0000,,I'm just glad you're okay. Anyway...
+Dialogue: 0,1:21:40.46,1:21:41.98,Yowamushi-main,TOUDOU,0000,0000,0000,,You were dreaming, weren't you?
+Dialogue: 0,1:21:42.38,1:21:45.22,Yowamushi-main,TOUDOU,0000,0000,0000,,Tell us what you were \Ndreaming about, Four-Eyes.
+Dialogue: 0,1:21:45.62,1:21:46.56,Yowamushi-main,SAKA,0000,0000,0000,,Dreaming?
+Dialogue: 0,1:21:46.56,1:21:47.63,Yowamushi-main,TOUDOU,0000,0000,0000,,Indeed.
+Dialogue: 0,1:21:48.01,1:21:51.39,Yowamushi-main,TOUDOU,0000,0000,0000,,The facial expressions you were making \Nwhile dreaming were so interesting,
+Dialogue: 0,1:21:51.39,1:21:52.58,Yowamushi-main,TOUDOU,0000,0000,0000,,I'm curious.
+Dialogue: 0,1:21:52.58,1:21:54.10,Yowamushi-main,MAKI,0000,0000,0000,,Since you were talking about princess this,
+Dialogue: 0,1:21:54.10,1:21:56.04,Yowamushi-main,MAKI,0000,0000,0000,,princess that, it must've been about anime.
+Dialogue: 0,1:21:56.89,1:21:58.90,Yowamushi-main,TOUDOU,0000,0000,0000,,You can't fool me.
+Dialogue: 0,1:21:59.21,1:22:01.06,Yowamushi-main,TOUDOU,0000,0000,0000,,You were dreaming about a girl.
+Dialogue: 0,1:22:01.06,1:22:02.36,Yowamushi-main,MAKISHIMA,0000,0000,0000,,No, anime.
+Dialogue: 0,1:22:02.36,1:22:03.71,Yowamushi-main,TOUDOU,0000,0000,0000,,No, girls.
+Dialogue: 0,1:22:03.71,1:22:04.68,Yowamushi-main,SAKA,0000,0000,0000,,Um...
+Dialogue: 0,1:22:05.72,1:22:09.34,Yowamushi-main,SAKA,0000,0000,0000,,I've been thinking about the Inter-High.
+Dialogue: 0,1:22:09.78,1:22:11.03,Yowamushi-main,SAKA,0000,0000,0000,,So it wasn't either one.
+Dialogue: 0,1:22:14.12,1:22:17.47,Yowamushi-main,TOUDOU,0000,0000,0000,,You even pedal in your dreams?
+Dialogue: 0,1:22:17.98,1:22:20.03,Yowamushi-main,MAKI,0000,0000,0000,,It's no wonder.
+Dialogue: 0,1:22:22.80,1:22:26.74,Yowamushi-main,MAKI,0000,0000,0000,,You gave everything you \Nhad in just three days.
+Dialogue: 0,1:22:27.28,1:22:31.62,Yowamushi-main,MAKI,0000,0000,0000,,Both you and the team \Ndid that for the summit.
+Dialogue: 0,1:22:34.40,1:22:35.34,Yowamushi-main,SAKA,0000,0000,0000,,Yeah.
+Dialogue: 0,1:22:38.17,1:22:39.28,Yowamushi-main,NARUKO,0000,0000,0000,,Hotshot!
+Dialogue: 0,1:22:40.37,1:22:43.04,Yowamushi-main,IMA,0000,0000,0000,,No. I won't allow it.
+Dialogue: 0,1:22:44.66,1:22:48.59,Yowamushi-main,IMA,0000,0000,0000,,Honestly, I wasn't sure you could do it.
+Dialogue: 0,1:22:48.89,1:22:53.55,Yowamushi-main,IMA,0000,0000,0000,,I wasn't sure you could pull \Nan exhausted team to the front.
+Dialogue: 0,1:22:53.92,1:22:55.55,Yowamushi-main,IMA,0000,0000,0000,,But you did it.
+Dialogue: 0,1:22:56.31,1:22:59.94,Yowamushi-main,IMA,0000,0000,0000,,Watching you from behind, I learned anew.
+Dialogue: 0,1:23:00.82,1:23:02.72,Yowamushi-main,IMA,0000,0000,0000,,I remembered.
+Dialogue: 0,1:23:04.92,1:23:06.31,Yowamushi-main,IMA,0000,0000,0000,,We understand how you feel!
+Dialogue: 0,1:23:09.34,1:23:10.96,Yowamushi-main,IMA,0000,0000,0000,,We're going to the third day!
+Dialogue: 0,1:23:11.26,1:23:12.65,Yowamushi-main,IMA,0000,0000,0000,,We're going to see the finish line!
+Dialogue: 0,1:23:13.16,1:23:15.48,Yowamushi-main,IMA,0000,0000,0000,,Don't make those words a lie.
+Dialogue: 0,1:23:17.09,1:23:21.57,Yowamushi-main,IMA,0000,0000,0000,,But if you say you can't ride and \Nyour legs won't move anymore...
+Dialogue: 0,1:23:22.52,1:23:25.24,Yowamushi-main,IMA,0000,0000,0000,,...then I'll take you to \Nthe finish line myself!
+Dialogue: 0,1:23:25.76,1:23:27.25,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,Imaizumi-kun...
+Dialogue: 0,1:23:30.08,1:23:31.26,Yowamushi-main,TOUDOU,0000,0000,0000,,Fall back, Manami!
+Dialogue: 0,1:23:31.79,1:23:33.13,Yowamushi-main,TOUDOU,0000,0000,0000,,I'll pull!
+Dialogue: 0,1:23:34.67,1:23:37.09,Yowamushi-internal/narrator,SAKAMICHI,0000,0000,0000,,I won't stop. I can't stop.
+Dialogue: 0,1:23:38.59,1:23:39.63,Yowamushi-internal/narrator,MAKI,0000,0000,0000,,Damn it!
+Dialogue: 0,1:23:39.63,1:23:43.33,Yowamushi-main,IMAIZUMI,0000,0000,0000,,If we fall behind now,\Nall our efforts will go to waste!
+Dialogue: 0,1:23:43.85,1:23:46.68,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,It won't end. It can't end.
+Dialogue: 0,1:23:47.05,1:23:48.81,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,They're counting on me.
+Dialogue: 0,1:23:53.23,1:23:54.98,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,They have faith in me...
+Dialogue: 0,1:23:58.08,1:23:59.95,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,With this jersey, until the end...
+Dialogue: 0,1:24:02.95,1:24:05.79,Yowamushi-internal/narrator,SAKA,0000,0000,0000,,...I'll keep on believing \Nand keep on pedaling!
+Dialogue: 0,1:28:10.88,1:28:13.70,Yowamushi-main,SAKA,0000,0000,0000,,What a luxurious morning.
+Dialogue: 0,1:28:13.70,1:28:15.22,Yowamushi-main,MAKI,0000,0000,0000,,Don't get dizzy again.
+Dialogue: 0,1:28:15.22,1:28:18.70,Yowamushi-main,SAKA,0000,0000,0000,,I won't. Sorry for the \Ntroubled I caused yester—
+Dialogue: 0,1:28:19.25,1:28:21.21,Yowamushi-main,IZUMI,0000,0000,0000,,Abs!
+Dialogue: 0,1:28:22.61,1:28:23.88,Yowamushi-main,ALL,0000,0000,0000,,Abs?
+Dialogue: 0,1:28:23.88,1:28:27.30,Yowamushi-NextEp,TEXT,0000,0000,0000,,NEXT RIDE Phase 49
+
