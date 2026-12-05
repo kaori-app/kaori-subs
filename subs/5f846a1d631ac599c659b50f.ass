@@ -1,0 +1,341 @@
+[Script Info]
+Title: Default Aegisub file
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,18,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00013E12,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,18,1
+Style: Ep_Title,Times New Roman,20,&H00FFFFFF,&H000000FF,&HD2000000,&HD2000000,0,0,0,0,100,100,0,0,1,1,1,3,18,42,56,0
+Style: Next_Time,Times New Roman,22,&H00FFFFFF,&H000000FF,&HD2000000,&HD2000000,0,0,0,0,100,100,0,0,1,1,1,7,36,18,43,0
+Style: Next_Ep_Title,Times New Roman,20,&H00FFFFFF,&H000000FF,&HBE000000,&HBE000000,0,0,0,0,100,100,0,0,1,1,1,3,18,41,51,0
+Style: Title,Times New Roman,22,&H00FFFFFF,&H000000FF,&H001F38B6,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,18,18,18,0
+Style: Fiction_Disclaimer,Arial,10,&H00FFFFFF,&H000000FF,&HA7000000,&HAE000000,0,0,0,0,100,100,0,0,1,0.8,0.8,1,143,18,49,0
+Style: sign_27979_249_Verdigris_House,Times New Roman,15,&H0061828A,&H000000FF,&H0045253D,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,185,337,164,0
+Style: sign_12351_111_7,Arial Black,40,&H004D5766,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,24.55,1,0,0,8,224,392,65,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.41,0:00:13.54,Title,Text,0,0,0,,{\fad(439,436)\bord0\clip(210,14.714,357.572,44)\t(773,4485,\clip(210,15,430,44))}The Apothecary Diaries
+Dialogue: 1,0:00:06.41,0:00:13.54,Title,Text,0,0,0,,{\fad(0,436)\blur3\1a&HFF&\clip(210,15,211,44)\t(400,4902,\clip(210,15,430,44))}The Apothecary {\bord1\blur2\c&H000000&\1a&H00&\3c&HFFFFFF&\3a&H56&}Diaries
+Dialogue: 0,0:01:29.99,0:01:32.99,sign_27979_249_Verdigris_House,Sign,0,0,0,,{\an2\fs10\move(320,265,320,217)\3c&H221A35&\c&H2D434D&}Verdigris House
+Dialogue: 0,0:01:31.00,0:01:34.00,Fiction_Disclaimer,Text,0,0,0,,{\fad(277,260)\blur0.5}This story is a work of fiction. The names of all of the characters, organizations, and so on\N are imaginary. It also bears no connection to any specific real-life events.
+Dialogue: 0,0:01:36.29,0:01:40.26,Ep_Title,Text,0,0,0,,{\fad(430,470)\fscx68\blur0.5}Episode 53: The White-Snake Immortal
+Dialogue: 0,0:01:38.94,0:01:40.34,Default,Ukyou,0,0,0,,Welcome.
+Dialogue: 0,0:01:40.78,0:01:44.14,Default,Ukyou,0,0,0,,Oh, that's not who I expected to see.
+Dialogue: 0,0:01:44.51,0:01:46.64,Default,Maomao,0,0,0,,You, of all people.
+Dialogue: 0,0:01:46.64,0:01:48.97,Default,Lahan,0,0,0,,That's quite rude.
+Dialogue: 0,0:01:54.69,0:01:56.19,Default,Maomao,0,0,0,,{\i1}This is Lahan.
+Dialogue: 0,0:01:56.19,0:01:59.79,Default,Maomao,0,0,0,,{\i1}As made obvious by his name, \Nhe's a member of the La clan.
+Dialogue: 0,0:01:59.79,0:02:03.20,Default,Maomao,0,0,0,,{\i1}He's the freak strategist's \Nnephew and adopted son.
+Dialogue: 0,0:02:03.63,0:02:06.53,Default,Maomao,0,0,0,,I didn't know you were \Ninterested in shows.
+Dialogue: 0,0:02:06.90,0:02:12.16,Default,Lahan,0,0,0,,Even I can get curious about \Nwhat interests others.
+Dialogue: 0,0:02:14.42,0:02:18.87,Default,Lahan,0,0,0,,They say that albino person \Nis very beautiful, right?
+Dialogue: 0,0:02:18.87,0:02:22.78,Default,Maomao,0,0,0,,{\i1}Oh, right. This guy is obsessed \Nwith pretty things.
+Dialogue: 0,0:02:22.78,0:02:26.89,Default,Maomao,0,0,0,,{\i1}But, unlike most people, he says \Nhe sees numbers to represent beauty.
+Dialogue: 0,0:02:27.24,0:02:29.66,Default,Maomao,0,0,0,,{\i1}The weirdo's adopted son is also weird.
+Dialogue: 0,0:02:30.32,0:02:33.10,Default,Maomao,0,0,0,,So, you're here to invite me along.
+Dialogue: 0,0:02:33.10,0:02:35.32,Default,Lahan,0,0,0,,You're curious too, aren't you?
+Dialogue: 0,0:02:35.32,0:02:36.73,Default,Maomao,0,0,0,,I won't deny it.
+Dialogue: 0,0:02:37.06,0:02:40.90,Default,Maomao,0,0,0,,{\i1}But what benefit is there \Nfor him to invite me?
+Dialogue: 0,0:02:41.20,0:02:44.36,Default,Maomao,0,0,0,,{\i1}Is he trying to score points \Nwith the weirdo strategist?
+Dialogue: 0,0:02:44.36,0:02:46.07,Default,Lahan,0,0,0,,Father is not here.
+Dialogue: 0,0:02:46.07,0:02:47.10,Default,Maomao,0,0,0,,Really?
+Dialogue: 0,0:02:47.10,0:02:48.66,Default,Lahan,0,0,0,,His subordinate is, though.
+Dialogue: 0,0:02:50.91,0:02:53.37,Default,Rikuson,0,0,0,,Please don't give me that look. \NI'm Master Lakan's—
+Dialogue: 0,0:02:56.49,0:02:59.96,Default,Rikuson,0,0,0,,I'll just call him "master strategist" \Nif that suits you better.
+Dialogue: 0,0:03:01.64,0:03:04.26,Default,Rikuson,0,0,0,,I am the master strategist's \Nsubordinate, Rikuson.
+Dialogue: 0,0:03:05.38,0:03:06.63,Default,Maomao,0,0,0,,I'm Maomao.
+Dialogue: 0,0:03:06.95,0:03:08.57,Default,Rikuson,0,0,0,,I'm honored to finally meet you.
+Dialogue: 0,0:03:09.18,0:03:11.72,Default,Maomao,0,0,0,,Why did he send his men, \Nand not come himself?
+Dialogue: 0,0:03:12.48,0:03:16.40,Default,Lahan,0,0,0,,Father probably won't be leaving \Nthe mansion for a while.
+Dialogue: 0,0:03:16.81,0:03:20.52,Default,Maomao,0,0,0,,Hmm. So, why are you inviting me?
+Dialogue: 0,0:03:21.35,0:03:24.99,Default,Maomao,0,0,0,,{\i1}Lahan wouldn't invite me unless \Nthere was something in it for him.
+Dialogue: 0,0:03:24.99,0:03:29.59,Default,Maomao,0,0,0,,{\i1}To my knowledge, he's a miser \Nalmost on par with the old lady.
+Dialogue: 0,0:03:29.59,0:03:32.41,Default,Lahan,0,0,0,,We're doing some business \Nwith the west soon.
+Dialogue: 0,0:03:32.84,0:03:37.62,Default,Lahan,0,0,0,,We were thinking of asking that traveling \Nperformer to do a show at a party.
+Dialogue: 0,0:03:37.62,0:03:38.57,Default,Maomao,0,0,0,,And?
+Dialogue: 0,0:03:38.57,0:03:41.64,Default,Lahan,0,0,0,,There are women on the guest list.
+Dialogue: 0,0:03:41.64,0:03:44.31,Default,Lahan,0,0,0,,I wanted to get an opinion \Nfrom that point of view.
+Dialogue: 0,0:03:44.31,0:03:45.40,Default,Maomao,0,0,0,,Lies.
+Dialogue: 0,0:03:47.24,0:03:49.22,Default,Maomao,0,0,0,,{\i1}What an annoying gesture.
+Dialogue: 0,0:03:49.22,0:03:54.60,Default,Rikuson,0,0,0,,To tell you the truth, our master, \Nthe strategist, said this about her.
+Dialogue: 0,0:03:56.32,0:03:57.85,Flashback,Lakan,0,0,0,,That's concerning.
+Dialogue: 0,0:03:59.74,0:04:01.27,Default,Rikuson,0,0,0,,That was all, however.
+Dialogue: 0,0:04:01.27,0:04:04.39,Default,Maomao,0,0,0,,{\i1}The weirdo strategist \Nsays things without reason.
+Dialogue: 0,0:04:04.39,0:04:07.78,Default,Maomao,0,0,0,,{\i1}All he's got is an almost \Nsupernatural intuition, but...
+Dialogue: 0,0:04:07.78,0:04:11.12,Default,Rikuson,0,0,0,,We ran some investigations \Ninto the performers,
+Dialogue: 0,0:04:11.12,0:04:14.16,Default,Rikuson,0,0,0,,and ran into some rumors about them.
+Dialogue: 0,0:04:14.16,0:04:14.87,Default,Maomao,0,0,0,,Rumors?
+Dialogue: 0,0:04:15.44,0:04:16.30,Default,Rikuson,0,0,0,,Yes.
+Dialogue: 0,0:04:23.20,0:04:25.92,Default,Maomao,0,0,0,,I hope there isn't any trouble here.
+Dialogue: 0,0:04:29.64,0:04:31.09,Default,Rikuson,0,0,0,,Shall we?
+Dialogue: 0,0:04:37.14,0:04:41.98,Default,Maomao,0,0,0,,{\i1}The theater the sorceress is performing in\N is in the richest part of the city.
+Dialogue: 0,0:04:41.98,0:04:47.15,Default,Maomao,0,0,0,,{\i1}It's near a high-class residential area, \Nand she runs a solo show there.
+Dialogue: 0,0:04:47.15,0:04:48.65,Default,Maomao,0,0,0,,{\i1}How strange.
+Dialogue: 0,0:04:48.65,0:04:53.09,Default,Maomao,0,0,0,,{\i1}Due to her looks, the sorceress \Nis referred to as "The White Lady."
+Dialogue: 0,0:04:53.09,0:04:57.76,Default,Maomao,0,0,0,,{\i1}Worshiped like a goddess. Quite \Nan achievement for a traveling performer.
+Dialogue: 0,0:04:58.54,0:05:00.82,Default,Maomao,0,0,0,,Seems kind of worldly for a sorceress.
+Dialogue: 0,0:05:01.92,0:05:02.85,Default,Lahan,0,0,0,,We're here.
+Dialogue: 0,0:05:08.45,0:05:09.38,Default,Receptionist,0,0,0,,Thank you.
+Dialogue: 0,0:05:10.19,0:05:11.38,Default,Maomao,0,0,0,,What's this?
+Dialogue: 0,0:05:11.38,0:05:15.58,Default,Lahan,0,0,0,,Like you said, worldly. \NSometimes, being able to claim
+Dialogue: 0,0:05:15.58,0:05:19.73,Default,Lahan,0,0,0,,you don't know each other can \Nmake things run more smoothly.
+Dialogue: 0,0:05:24.78,0:05:28.59,Default,Maomao,0,0,0,,{\i1}A traveling performer\Nworking at such a big theater?
+Dialogue: 0,0:05:28.59,0:05:30.75,Default,Maomao,0,0,0,,{\i1}She must have a sponsor.
+Dialogue: 0,0:05:30.75,0:05:32.57,Default,Rikuson,0,0,0,,Our seats are over there.
+Dialogue: 0,0:05:35.25,0:05:36.33,Default,Lahan,0,0,0,,Hmm.
+Dialogue: 0,0:05:37.00,0:05:40.36,Default,Basen,0,0,0,,You didn't need to \Nbother yourself with this.
+Dialogue: 0,0:05:40.36,0:05:43.25,Default,Jinshi,0,0,0,,It's fine. I don't get this type \Nof opportunity often.
+Dialogue: 0,0:05:43.25,0:05:43.96,Default,Basen,0,0,0,,But...
+Dialogue: 0,0:05:44.47,0:05:47.46,Default,Jinshi,0,0,0,,I want to see this "White Lady" \Nwith my own eyes.
+Dialogue: 0,0:05:48.41,0:05:50.09,Default,Rikuson,0,0,0,,This must be the seat.
+Dialogue: 0,0:05:50.09,0:05:52.42,Default,Lahan,0,0,0,,The center seats were popular.
+Dialogue: 0,0:05:52.42,0:05:54.64,Default,Lahan,0,0,0,,They hiked the price way up.
+Dialogue: 0,0:05:56.25,0:05:58.16,Default,Trader,0,0,0,,Don't you think so?
+Dialogue: 0,0:05:58.68,0:06:00.29,Default,Waitress,0,0,0,,Enjoy.
+Dialogue: 0,0:06:01.58,0:06:04.04,Default,Maomao,0,0,0,,{\i1}Baked snacks to go with alcohol?
+Dialogue: 0,0:06:04.65,0:06:06.69,Default,Maomao,0,0,0,,{\i1}A strange combination.
+Dialogue: 0,0:06:10.43,0:06:12.36,Default,Lahan,0,0,0,,It's alcohol, don't you want it?
+Dialogue: 0,0:06:12.68,0:06:14.36,Default,Maomao,0,0,0,,{\i1}I do like booze, but...
+Dialogue: 0,0:06:15.06,0:06:16.75,Default,Maomao,0,0,0,,I'll have some later.
+Dialogue: 0,0:06:16.75,0:06:19.27,Default,Maomao,0,0,0,,Or do you want me to check for poison?
+Dialogue: 0,0:06:19.27,0:06:20.85,Default,Lahan,0,0,0,,No, thanks.
+Dialogue: 0,0:06:20.85,0:06:22.25,Default,Maomao,0,0,0,,Aren't you going to drink?
+Dialogue: 0,0:06:22.50,0:06:25.62,Default,Rikuson,0,0,0,,I can't be the only one making blunders.
+Dialogue: 0,0:06:25.62,0:06:27.80,Default,Audience 1,0,0,0,,Hmm, this actually goes well together.
+Dialogue: 0,0:06:27.80,0:06:29.34,Default,Audience 2,0,0,0,,What a unique taste.
+Dialogue: 0,0:06:56.57,0:06:58.82,Default,Maomao,0,0,0,,{\i1}So, that's the White Lady.
+Dialogue: 0,0:06:59.26,0:07:04.50,Default,Jinshi,0,0,0,,{\i1}Besides her color, that atmosphere... \NIs she from the west?
+Dialogue: 0,0:07:18.49,0:07:21.68,Default,Assistant,0,0,0,,Which visitor is sitting in this seat?
+Dialogue: 0,0:07:22.24,0:07:23.49,Default,Lahan,0,0,0,,That's us.
+Dialogue: 0,0:07:23.49,0:07:24.99,Default,Rikuson,0,0,0,,That is us.
+Dialogue: 0,0:07:24.99,0:07:26.22,Default,Lahan,0,0,0,,What should we do?
+Dialogue: 0,0:07:26.22,0:07:28.44,Default,Rikuson,0,0,0,,What do you mean?
+Dialogue: 0,0:07:28.44,0:07:30.41,Default,Lahan,0,0,0,,Why don't you go?
+Dialogue: 0,0:07:30.94,0:07:33.06,Default,Lahan,0,0,0,,You'll get to see it up close.
+Dialogue: 0,0:07:35.20,0:07:36.99,Default,Maomao,0,0,0,,I'll go, then.
+Dialogue: 0,0:07:39.79,0:07:40.86,Default,Jinshi,0,0,0,,{\i1}Is that...?
+Dialogue: 0,0:07:45.60,0:07:47.93,Default,Jinshi,0,0,0,,{\i1}No, it can't be.
+Dialogue: 0,0:07:52.33,0:07:54.65,Default,Maomao,0,0,0,,{\i1}I can see her veins through her skin.
+Dialogue: 0,0:07:55.10,0:07:57.76,Default,Maomao,0,0,0,,{\i1}She isn't just pale from cosmetics.
+Dialogue: 0,0:07:58.17,0:08:01.22,Default,White Lady,0,0,0,,Please write any number you like.
+Dialogue: 0,0:08:01.74,0:08:04.55,Default,Assistant,0,0,0,,"Please write any number you like!"
+Dialogue: 0,0:08:07.52,0:08:10.13,Default,White Lady,0,0,0,,Make sure I can't see you write it.
+Dialogue: 0,0:08:10.13,0:08:14.11,Default,White Lady,0,0,0,,Then, fold the paper very small, \Nso that nobody can see it.
+Dialogue: 0,0:08:21.52,0:08:23.92,Default,Maomao,0,0,0,,{\i1}On this paper, I guess.
+Dialogue: 0,0:08:23.92,0:08:27.62,Default,Maomao,0,0,0,,{\i1}They even have a board to make sure \Nit doesn't stick on the table.
+Dialogue: 0,0:08:30.04,0:08:34.54,Default,Maomao,0,0,0,,{\i1}That's a lot of ink, it's hard to write.
+Dialogue: 0,0:08:35.13,0:08:39.76,sign_12351_111_7,Text,0,0,0,,7
+Dialogue: 0,0:08:35.13,0:08:37.15,Default,Maomao,0,0,0,,{\i1}It's kind of grainy, too.
+Dialogue: 0,0:08:37.15,0:08:39.31,Default,Maomao,0,0,0,,{\i1}Don't they know how to mix ink properly?
+Dialogue: 0,0:08:42.36,0:08:43.64,Default,Maomao,0,0,0,,I'm done.
+Dialogue: 0,0:08:50.94,0:08:54.85,Default,White Lady,0,0,0,,Please place the paper \Ninside one of those.
+Dialogue: 0,0:08:55.34,0:08:58.39,Default,White Lady,0,0,0,,When you're done, \Nplease cover it with the cloth.
+Dialogue: 0,0:09:06.81,0:09:07.82,Default,Maomao,0,0,0,,I'm done.
+Dialogue: 0,0:09:38.90,0:09:42.47,Default,Maomao,0,0,0,,{\i1}Oh. This person has bad eyesight.
+Dialogue: 0,0:09:42.47,0:09:45.66,Default,White Lady,0,0,0,,The number you wrote is... seven.
+Dialogue: 0,0:09:49.60,0:09:50.83,Default,White Lady,0,0,0,,Was I right?
+Dialogue: 0,0:09:55.16,0:09:58.37,Default,Maomao,0,0,0,,{\i1}She's like a white snake.
+Dialogue: 0,0:10:00.59,0:10:03.22,Flashback,Luomen,0,0,0,,Don't kill it. It serves the gods.
+Dialogue: 0,0:10:04.18,0:10:06.64,Default,Maomao,0,0,0,,{\i1}Gods have nothing to do with anything.
+Dialogue: 0,0:10:06.97,0:10:11.35,Default,Maomao,0,0,0,,{\i1}But Dad sometimes pulls \Nweird morals out of nowhere.
+Dialogue: 0,0:10:12.13,0:10:14.12,Default,Maomao,0,0,0,,{\i1}It's weirdly hot.
+Dialogue: 0,0:10:14.12,0:10:15.77,Default,Maomao,0,0,0,,{\i1}And my head hurts.
+Dialogue: 0,0:10:16.40,0:10:19.36,Default,Maomao,0,0,0,,{\i1}It's like a mosquito is \Nbuzzing around my ear...
+Dialogue: 0,0:10:22.79,0:10:24.91,Default,White Lady,0,0,0,,The one you chose is...
+Dialogue: 0,0:10:24.91,0:10:28.69,Default,White Lady,0,0,0,,Three from the top, two from the left.
+Dialogue: 0,0:10:32.11,0:10:33.33,Default,White Lady,0,0,0,,Is that correct?
+Dialogue: 0,0:10:38.12,0:10:42.12,Default,Assistant,0,0,0,,Three from the top, two from \Nthe left, this is the one!
+Dialogue: 0,0:10:46.68,0:10:48.05,Default,Female Audience,0,0,0,,That's incredible!
+Dialogue: 0,0:10:48.05,0:10:49.81,sign_12351_111_7,Sign,0,0,0,,{\frz354.3\c&H49505C&\pos(343.111,89)}7
+Dialogue: 0,0:10:48.05,0:10:49.81,Default,Assistant,0,0,0,,It says "seven".
+Dialogue: 0,0:10:49.81,0:10:51.43,Default,Audience 1,0,0,0,,It's really seven!
+Dialogue: 0,0:10:51.43,0:10:53.68,Default,Audience 3,0,0,0,,And she guessed the location, too!
+Dialogue: 0,0:10:54.12,0:10:55.87,Default,Basen,0,0,0,,How did she do that?
+Dialogue: 0,0:10:57.33,0:11:01.44,Default,Jinshi,0,0,0,,{\i1}I'd bet Maomao would be able \Nto figure it out.
+Dialogue: 0,0:11:01.90,0:11:04.31,Default,Lahan,0,0,0,,Hey, what was that?
+Dialogue: 0,0:11:04.31,0:11:06.27,Default,Maomao,0,0,0,,What do you mean, what?
+Dialogue: 0,0:11:06.27,0:11:10.22,Default,Lahan,0,0,0,,Did they pay you off or something?
+Dialogue: 0,0:11:10.22,0:11:11.80,Default,Maomao,0,0,0,,I'm not like you.
+Dialogue: 0,0:11:11.80,0:11:15.33,Default,Lahan,0,0,0,,I wouldn't do that, either. \NThere'd be no beauty in it.
+Dialogue: 0,0:11:16.19,0:11:17.81,Default,Lahan,0,0,0,,Did anyone see you?
+Dialogue: 0,0:11:17.81,0:11:20.12,Default,Maomao,0,0,0,,I don't think she saw me...
+Dialogue: 0,0:11:20.77,0:11:24.95,Default,Maomao,0,0,0,,{\i1}Only the White Lady and \Nthe assistant guy were on the stage.
+Dialogue: 0,0:11:24.95,0:11:28.54,Default,Maomao,0,0,0,,{\i1}They didn't see me write it, and they \Nshouldn't know which tube I put it in
+Dialogue: 0,0:11:28.54,0:11:31.39,Default,Maomao,0,0,0,,{\i1}because I put the cloth on top.
+Dialogue: 0,0:11:31.95,0:11:34.72,Default,Maomao,0,0,0,,{\i1}Perhaps if there was a mirror...
+Dialogue: 0,0:11:34.39,0:11:41.27,sign_12351_111_7,Text,0,0,0,,{\fad(522,2810)\c&H4E5059&\t(4026,6862,\c&HE4E4CF&)\frx176\fry10\frz253.1\move(482.3,114,486,124,605,5277)}7
+Dialogue: 0,0:11:35.02,0:11:39.52,Default,Maomao,0,0,0,,{\i1}No, with all that haze in the air, \Nand such low light,
+Dialogue: 0,0:11:39.52,0:11:41.27,Default,Maomao,0,0,0,,{\i1}the mirror would be obscured, too.
+Dialogue: 0,0:11:41.64,0:11:44.81,Default,Maomao,0,0,0,,{\i1}Besides, the White Lady \Nseems to have bad eyesight.
+Dialogue: 0,0:11:44.81,0:11:47.76,Default,Maomao,0,0,0,,{\i1}Everything must be blurry for her, \Neven at relatively short distances.
+Dialogue: 0,0:11:47.76,0:11:49.51,Default,Maomao,0,0,0,,{\i1}Then how...
+Dialogue: 0,0:11:56.25,0:11:58.20,Default,Audience 1,0,0,0,,It's just a piece of copper.
+Dialogue: 0,0:11:58.20,0:11:59.67,Default,Audience 2,0,0,0,,Yes, for sure.
+Dialogue: 0,0:12:27.28,0:12:28.65,Default,Maomao,0,0,0,,{\i1}The color changed.
+Dialogue: 0,0:12:28.65,0:12:30.55,Default,Audience 1,0,0,0,,It changed from copper to silver!
+Dialogue: 0,0:12:30.55,0:12:31.93,Default,Audience 5,0,0,0,,Show me!
+Dialogue: 0,0:12:31.93,0:12:33.53,Default,Audience 6,0,0,0,,It's really silver-colored!
+Dialogue: 0,0:12:44.66,0:12:46.25,Default,Audience 4,0,0,0,,The silver turned into gold!
+Dialogue: 0,0:12:46.25,0:12:48.06,Default,Basen,0,0,0,,Impossible!
+Dialogue: 0,0:12:48.06,0:12:49.37,Default,Jinshi,0,0,0,,Basen.
+Dialogue: 0,0:12:49.37,0:12:50.84,Default,Basen,0,0,0,,M-My apologies.
+Dialogue: 0,0:12:54.48,0:12:56.31,Default,Lahan,0,0,0,,Can you explain that?
+Dialogue: 0,0:12:56.31,0:12:59.96,Default,Maomao,0,0,0,,Later. Let me enjoy the show for now.
+Dialogue: 0,0:13:26.00,0:13:28.14,Default,Audience 2,0,0,0,,A silver-colored fluid?
+Dialogue: 0,0:13:28.14,0:13:29.30,Default,Audience 1,0,0,0,,What's that?
+Dialogue: 0,0:13:32.26,0:13:33.97,Default,Maomao,0,0,0,,Could it be?
+Dialogue: 0,0:13:40.54,0:13:43.21,Default,White Lady,0,0,0,,Did you enjoy the show this evening?
+Dialogue: 0,0:13:43.88,0:13:45.98,Default,White Lady,0,0,0,,I hope to see you again.
+Dialogue: 0,0:13:45.98,0:13:47.83,Default,Audience 1,0,0,0,,What wonderful sorcery!
+Dialogue: 0,0:13:47.83,0:13:49.48,Default,Audience 2,0,0,0,,Truly the real deal!
+Dialogue: 0,0:13:49.48,0:13:52.11,Default,Audience 4,0,0,0,,Oh, White Lady...
+Dialogue: 0,0:13:52.43,0:13:54.82,Default,Basen,0,0,0,,Is it really sorcery?
+Dialogue: 0,0:13:54.82,0:13:58.49,Default,Jinshi,0,0,0,,There must be some kind \Nof trick. We're leaving.
+Dialogue: 0,0:13:58.49,0:13:59.58,Default,Basen,0,0,0,,Yes, sir.
+Dialogue: 0,0:13:59.93,0:14:03.81,Default,Jinshi,0,0,0,,Also, check the high-ranking officials \Nfrequenting this place.
+Dialogue: 0,0:14:03.81,0:14:04.54,Default,Basen,0,0,0,,Understood.
+Dialogue: 0,0:14:05.24,0:14:08.37,Default,Jinshi,0,0,0,,The White Lady... She's dangerous.
+Dialogue: 0,0:14:13.64,0:14:15.55,Default,Rikuson,0,0,0,,Something feels unusual.
+Dialogue: 0,0:14:17.63,0:14:18.68,Default,Rikuson,0,0,0,,Is something wrong?
+Dialogue: 0,0:14:19.13,0:14:19.97,Default,Maomao,0,0,0,,Yes.
+Dialogue: 0,0:14:26.59,0:14:28.86,Default,Maomao,0,0,0,,There's something mixed in.
+Dialogue: 0,0:14:31.12,0:14:33.01,Default,Maomao,0,0,0,,{\i1}The alcohol isn't very strong.
+Dialogue: 0,0:14:33.01,0:14:34.95,Default,Maomao,0,0,0,,{\i1}It's easy to drink, like fruit juice,
+Dialogue: 0,0:14:34.95,0:14:36.97,Default,Maomao,0,0,0,,{\i1}but there's some sort of \Nfaint twist in there.
+Dialogue: 0,0:14:37.42,0:14:40.06,Default,Maomao,0,0,0,,{\i1}There's a bit of salt.
+Dialogue: 0,0:14:40.06,0:14:41.73,Default,Maomao,0,0,0,,It's not poison, but...
+Dialogue: 0,0:14:41.73,0:14:44.43,Default,Maomao,0,0,0,,They've mixed it to make it stronger.
+Dialogue: 0,0:14:45.07,0:14:46.17,Default,Maomao,0,0,0,,{\i1}Also...
+Dialogue: 0,0:14:46.94,0:14:50.25,Default,Maomao,0,0,0,,{\i1}The dark room, the flickering lamps.
+Dialogue: 0,0:14:51.21,0:14:54.42,Default,Maomao,0,0,0,,{\i1}The mysterious haze, \Nand the fantastic sorceress.
+Dialogue: 0,0:14:54.88,0:14:57.80,Default,Maomao,0,0,0,,{\i1}The strange things occurring \Nright before our eyes.
+Dialogue: 0,0:14:57.80,0:15:01.26,Default,Maomao,0,0,0,,{\i1}Seems like more than enough to \Nget someone to worship blindly.
+Dialogue: 0,0:15:02.67,0:15:06.65,Default,Maomao,0,0,0,,{\i1}It's a bit salty. \NIt'd be better without the salt.
+Dialogue: 0,0:15:11.24,0:15:12.28,Default,Lahan,0,0,0,,What are you doing?
+Dialogue: 0,0:15:12.86,0:15:14.62,Default,Maomao,0,0,0,,This must be it.
+Dialogue: 0,0:15:15.05,0:15:18.62,Default,Maomao,0,0,0,,{\i1}If that's how it is, there must\N be some trick there, too.
+Dialogue: 0,0:15:19.24,0:15:23.50,Default,Maomao,0,0,0,,{\i1}The haze is thicker there, \Nand it's hot and headache-inducing.
+Dialogue: 0,0:15:23.91,0:15:26.25,Default,Maomao,0,0,0,,{\i1}That made it hard for me to concentrate.
+Dialogue: 0,0:15:24.87,0:15:26.25,sign_12351_111_7,Text,0,0,0,,{\frz354.3\c&H5F6364&\pos(343.111,89)}7
+Dialogue: 0,0:15:26.98,0:15:30.23,Default,Maomao,0,0,0,,{\i1}The haze... Is it vapor?
+Dialogue: 0,0:15:30.88,0:15:33.88,Default,Maomao,0,0,0,,{\i1}Are they pumping steam \Nfrom behind the stage?
+Dialogue: 0,0:15:33.88,0:15:35.88,Default,Maomao,0,0,0,,{\i1}That explains the heat.
+Dialogue: 0,0:15:36.46,0:15:38.89,Default,Maomao,0,0,0,,{\i1}Then, the headache?
+Dialogue: 0,0:15:38.89,0:15:41.26,Default,Maomao,0,0,0,,{\i1}It was like hearing a mosquito.
+Dialogue: 0,0:15:41.86,0:15:43.81,Default,Maomao,0,0,0,,{\i1}Could it be...
+Dialogue: 0,0:15:43.81,0:15:44.27,Default,Maomao,0,0,0,,Hmm?
+Dialogue: 0,0:15:48.99,0:15:51.66,Default,Lahan,0,0,0,,Why are you whistling?
+Dialogue: 0,0:15:51.66,0:15:53.51,Default,Lahan,0,0,0,,If you're taunting them, that's rude.
+Dialogue: 0,0:15:58.70,0:16:01.42,Default,Maomao,0,0,0,,{\i1}Ah, I get it now.
+Dialogue: 0,0:16:06.79,0:16:11.29,Default,Maomao,0,0,0,,Phew! High-class drinks hit different.
+Dialogue: 0,0:16:11.29,0:16:13.60,Default,Lahan,0,0,0,,Don't you understand modesty?
+Dialogue: 0,0:16:13.60,0:16:15.83,Default,Maomao,0,0,0,,Why should I take that \Nfrom someone with your pay?
+Dialogue: 0,0:16:15.83,0:16:19.57,Default,Lahan,0,0,0,,We made a huge purchase \Nfrom the Verdigris House last year.
+Dialogue: 0,0:16:19.57,0:16:20.82,Default,Lahan,0,0,0,,We're totally strapped.
+Dialogue: 0,0:16:20.82,0:16:23.10,Default,Rikuson,0,0,0,,Well, can you teach us now?
+Dialogue: 0,0:16:24.24,0:16:27.83,Default,Maomao,0,0,0,,First of, to turn copper \Ninto silver and gold...
+Dialogue: 0,0:16:27.83,0:16:30.93,Default,Maomao,0,0,0,,It's similar to something \Ncalled transmutation.
+Dialogue: 0,0:16:30.93,0:16:32.11,Default,Maomao,0,0,0,,Transmutation?
+Dialogue: 0,0:16:32.11,0:16:35.82,Default,Maomao,0,0,0,,You might have heard of "liandan-shu."
+Dialogue: 0,0:16:36.23,0:16:41.07,Default,Maomao,0,0,0,,Transmutation is a subcategory of that, \Nconverting non-metal into metal.
+Dialogue: 0,0:16:41.42,0:16:42.95,Default,Rikuson,0,0,0,,And it's similar to that?
+Dialogue: 0,0:16:42.95,0:16:49.67,Default,Maomao,0,0,0,,Yes. But perhaps it's more similar \Nto "alchemy" from the west.
+Dialogue: 0,0:16:49.67,0:16:51.11,Default,Lahan,0,0,0,,The west?
+Dialogue: 0,0:16:51.11,0:16:54.71,Default,Maomao,0,0,0,,Yeah. I only heard about it from my dad.
+Dialogue: 0,0:16:54.71,0:16:59.03,Default,Maomao,0,0,0,,It didn't actually turn \Ninto silver or gold.
+Dialogue: 0,0:16:59.03,0:17:04.69,Default,Maomao,0,0,0,,It was plated and exposed to fire \Nto change into something else.
+Dialogue: 0,0:17:05.22,0:17:07.99,Default,Lahan,0,0,0,,So, what do you mean by plating?
+Dialogue: 0,0:17:07.99,0:17:11.87,Default,Maomao,0,0,0,,You coat a metal with \Na thin layer of another metal.
+Dialogue: 0,0:17:11.87,0:17:14.44,Default,Maomao,0,0,0,,If you want details, go ask my dad.
+Dialogue: 0,0:17:14.44,0:17:17.69,Default,Maomao,0,0,0,,It would be great if you could \Ntell me what he tells you.
+Dialogue: 0,0:17:17.69,0:17:18.71,Default,Maomao,0,0,0,,In fact, do that.
+Dialogue: 0,0:17:18.71,0:17:20.53,Default,Lahan,0,0,0,,Erm... Uh...
+Dialogue: 0,0:17:20.96,0:17:23.54,Default,Maomao,0,0,0,,Also, the paper burning on its own.
+Dialogue: 0,0:17:23.54,0:17:27.04,Default,Maomao,0,0,0,,That can be done through \Nthe byproducts in the process.
+Dialogue: 0,0:17:27.46,0:17:32.13,Default,Maomao,0,0,0,,The butterflies that appeared can be \Nexplained by high-class paper.
+Dialogue: 0,0:17:32.54,0:17:38.85,Default,Maomao,0,0,0,,It was hard to see clearly in the haze, \Nand the drink was strong too.
+Dialogue: 0,0:17:39.34,0:17:44.37,Default,Maomao,0,0,0,,Even Lahan and the others who didn't\Ndrink were tricked, so it's only natural.
+Dialogue: 0,0:17:44.83,0:17:48.06,Default,Lahan,0,0,0,,Well, what about how she \Nsaw through your mind?
+Dialogue: 0,0:17:48.39,0:17:49.93,Default,Maomao,0,0,0,,About that...
+Dialogue: 0,0:17:52.39,0:17:53.15,Default,Maomao,0,0,0,,Paper.
+Dialogue: 0,0:17:53.56,0:17:55.15,Default,Lahan,0,0,0,,Why are you ordering me around?
+Dialogue: 0,0:18:03.03,0:18:05.39,Default,Lahan,0,0,0,,The wet part is shrinking.
+Dialogue: 0,0:18:05.39,0:18:07.37,Default,Maomao,0,0,0,,Ignore the details.
+Dialogue: 0,0:18:07.37,0:18:09.70,Default,Lahan,0,0,0,,Can't you show respect \Nto your elder brother?
+Dialogue: 0,0:18:09.70,0:18:11.29,Default,Maomao,0,0,0,,{\i1}No way, not ever.
+Dialogue: 0,0:18:11.91,0:18:15.38,Default,Rikuson,0,0,0,,And what does that have to do with this?
+Dialogue: 0,0:18:16.17,0:18:17.74,Default,Maomao,0,0,0,,We do this.
+Dialogue: 0,0:18:21.84,0:18:25.11,Default,Maomao,0,0,0,,{\i1}I did this trick before. \NRevealing writing through heat.
+Dialogue: 0,0:18:25.11,0:18:28.10,Default,Maomao,0,0,0,,{\i1}Master Jinshi would have figured it out \Nwithout the demonstration.
+Dialogue: 0,0:18:28.60,0:18:29.54,Default,Maomao,0,0,0,,Well?
+Dialogue: 0,0:18:29.54,0:18:31.41,Default,Lahan,0,0,0,,What do you mean, "Well?"
+Dialogue: 0,0:18:31.41,0:18:34.48,Default,Lahan,0,0,0,,How is that related to reading minds—
+Dialogue: 0,0:18:35.48,0:18:36.42,Default,Maomao,0,0,0,,How's it taste?
+Dialogue: 0,0:18:37.21,0:18:40.63,Default,Lahan,0,0,0,,The seafood broth has a \Ngood flavor, but it's a bit salty.
+Dialogue: 0,0:18:40.63,0:18:42.41,Default,Maomao,0,0,0,,In other words, it includes salt.
+Dialogue: 0,0:18:42.41,0:18:43.57,Default,Lahan,0,0,0,,What about salt?
+Dialogue: 0,0:18:43.57,0:18:47.07,Default,Maomao,0,0,0,,The ink on the brush had salt in it, too.
+Dialogue: 0,0:18:47.07,0:18:50.58,Default,Maomao,0,0,0,,No wonder it felt grainy \Nand hard to write with.
+Dialogue: 0,0:18:50.58,0:18:52.77,Default,Lahan,0,0,0,,So, they revealed it with heat?
+Dialogue: 0,0:18:52.77,0:18:55.08,Default,Maomao,0,0,0,,No, there are other ways.
+Dialogue: 0,0:18:55.83,0:18:58.71,Default,Maomao,0,0,0,,There was a dark board under the paper.
+Dialogue: 0,0:18:58.71,0:19:02.34,Default,Maomao,0,0,0,,The salty ink must have seeped on to it.
+Dialogue: 0,0:19:02.34,0:19:04.03,Default,Lahan,0,0,0,,So that's how.
+Dialogue: 0,0:19:04.03,0:19:05.27,Default,Rikuson,0,0,0,,I see.
+Dialogue: 0,0:19:05.27,0:19:09.42,Default,Lahan,0,0,0,,Well, how did she know \Nwhich tube had the paper?
+Dialogue: 0,0:19:11.42,0:19:13.93,Default,Maomao,0,0,0,,You know how a flute works, right?
+Dialogue: 0,0:19:14.56,0:19:16.85,Default,Lahan,0,0,0,,Blow air to make sounds.
+Dialogue: 0,0:19:20.06,0:19:21.36,Default,Maomao,0,0,0,,And to change the sound?
+Dialogue: 0,0:19:21.36,0:19:24.51,Default,Lahan,0,0,0,,You change the number of holes \Nthe air blows through.
+Dialogue: 0,0:19:24.51,0:19:26.28,Default,Lahan,0,0,0,,Even I know that much.
+Dialogue: 0,0:19:26.76,0:19:31.97,Default,Maomao,0,0,0,,So, what if the tubes with the paper \Nworked like the holes of a flute?
+Dialogue: 0,0:19:31.97,0:19:35.63,Default,Lahan,0,0,0,,Flute? I didn't hear anything.
+Dialogue: 0,0:19:35.63,0:19:39.33,Default,Maomao,0,0,0,,In that theater, there was \None other important sound,
+Dialogue: 0,0:19:39.33,0:19:41.54,Default,Maomao,0,0,0,,hidden behind the bells and gongs.
+Dialogue: 0,0:19:42.36,0:19:46.17,Default,Maomao,0,0,0,,There must have been a very high-pitched \Nsound, almost unnoticeable.
+Dialogue: 0,0:19:46.54,0:19:47.93,Default,Rikuson,0,0,0,,High pitch?
+Dialogue: 0,0:19:47.93,0:19:51.60,Default,Maomao,0,0,0,,Yes. High-pitched sounds cause headaches.
+Dialogue: 0,0:19:51.60,0:19:53.76,Default,Maomao,0,0,0,,Even if you don't realize \Nthat it's a sound,
+Dialogue: 0,0:19:53.76,0:19:56.23,Default,Maomao,0,0,0,,it causes discomfort, unconsciously.
+Dialogue: 0,0:19:58.73,0:20:00.02,Default,Lahan,0,0,0,,I can hear that.
+Dialogue: 0,0:20:00.02,0:20:00.94,Default,Maomao,0,0,0,,How about this?
+Dialogue: 0,0:20:02.82,0:20:04.01,Default,Lahan,0,0,0,,I can hear that.
+Dialogue: 0,0:20:04.55,0:20:06.32,Default,Rikuson,0,0,0,,I can barely hear it.
+Dialogue: 0,0:20:07.16,0:20:08.67,Default,Niban,0,0,0,,I can't hear anything.
+Dialogue: 0,0:20:08.67,0:20:13.06,Default,Maomao,0,0,0,,That's good. \NHearing gets harder as you age.
+Dialogue: 0,0:20:14.59,0:20:18.29,Default,Maomao,0,0,0,,That sorceress had \Nextremely sensitive hearing.
+Dialogue: 0,0:20:18.75,0:20:22.84,Default,Lahan,0,0,0,,So, she heard the pitch of the flute \Nto figure out which one it was?
+Dialogue: 0,0:20:23.21,0:20:27.50,Default,Maomao,0,0,0,,Yes. The gong and bells were \Nthe cue to blow into the flute.
+Dialogue: 0,0:20:27.50,0:20:30.83,Default,Maomao,0,0,0,,If she could differentiate between \Naround ten sounds, that would do.
+Dialogue: 0,0:20:30.83,0:20:32.35,Default,Lahan,0,0,0,,But how would one blow air into that?
+Dialogue: 0,0:20:32.76,0:20:35.85,Default,Maomao,0,0,0,,That can be explained by that haze.
+Dialogue: 0,0:20:36.52,0:20:41.27,Default,Maomao,0,0,0,,The haze was vapor. It probably blows \Nsteam in from the bottom of the desk.
+Dialogue: 0,0:20:43.15,0:20:45.04,Default,Maomao,0,0,0,,Does that explain it?
+Dialogue: 0,0:20:45.04,0:20:46.61,Default,Lahan,0,0,0,,Yeah.
+Dialogue: 0,0:20:47.52,0:20:48.74,Default,Maomao,0,0,0,,Finally...
+Dialogue: 0,0:20:48.74,0:20:52.67,Default,Maomao,0,0,0,,That silver fluid she drank at the end...
+Dialogue: 0,0:20:52.67,0:20:55.31,Default,Maomao,0,0,0,,That's mercury, a serious poison.
+Dialogue: 0,0:20:56.08,0:20:59.37,Default,Maomao,0,0,0,,I don't know if she actually drank it, \Nbut make sure nobody tries it.
+Dialogue: 0,0:21:00.05,0:21:03.38,Default,Maomao,0,0,0,,You should find a chance to explain\N this to all the high-ranking officials.
+Dialogue: 0,0:21:08.90,0:21:14.30,Default,Maomao,0,0,0,,{\i1}A few days later, the White Lady's \Nshow vanished without a trace.
+Dialogue: 0,0:21:15.08,0:21:18.32,Default,Maomao,0,0,0,,{\i1}The only thing that remained \Nwere a mysterious chain of
+Dialogue: 0,0:21:18.32,0:21:20.81,Default,Maomao,0,0,0,,{\i1}food poisonings among\N merchants in the city.
+Dialogue: 0,0:21:21.89,0:21:26.07,Default,Maomao,0,0,0,,{\i1}What was that white snake-like \Nsorceress trying to achieve?
+Dialogue: 0,0:21:26.78,0:21:31.65,Default,Maomao,0,0,0,,{\i1}Mercury, when inhaled as a vapor \Nor when bound to something else,
+Dialogue: 0,0:21:31.65,0:21:32.91,Default,Maomao,0,0,0,,{\i1}becomes a serious poison.
+Dialogue: 0,0:21:35.56,0:21:39.29,Default,Maomao,0,0,0,,{\i1}But it is occasionally \Nused as medicine, too.
+Dialogue: 0,0:21:47.60,0:21:49.31,Default,Maomao,0,0,0,,{\i1}Poison, medicine,
+Dialogue: 0,0:21:50.58,0:21:52.30,Default,Maomao,0,0,0,,{\i1}it's all about how they're used.
+Dialogue: 0,0:23:45.12,0:24:00.05,Next_Time,Text,0,0,0,,{\fscx105\fsp0.2\blur1}Next Time
+Dialogue: 0,0:23:53.63,0:24:00.01,Next_Ep_Title,Text,0,0,0,,{\fad(479,1)\fscx76}Episode 54: The Paper Village
+Dialogue: 0,0:23:53.58,0:23:55.97,Default,Narrator,0,0,0,,{\i1\an8}Next time: "The Paper Village."
+
