@@ -1,0 +1,422 @@
+[Script Info]
+Title: [Headpatter] Minami Kamakura High School Girls Cycling Club - S00E01
+Original Script: gencojp  [http://www.crunchyroll.com/user/gencojp]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Alt,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00743E15,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: Flashback,Gandhi Sans,25,&H00FFFFFF,&H000000FF,&H00013E12,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,60,60,18,1
+Style: sign_4422_21__1_Entrance_Cere,Trebuchet MS,22,&H00DE4FFB,&H000000FF,&H00FFECFF,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,3,45,50,70,1
+Style: sign_7027_60_Welcome__Minami_,Trebuchet MS,14,&H00473C3A,&H000000FF,&H00F0F1EE,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,2,30,50,230,1
+Style: sign_10957_111_Public_Bicycle_S,Arial,24,&H00DDCDCF,&H000000FF,&H00A4888E,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,30,30,205,1
+Style: sign_19985_216_Sun_Moon_Lake,Times New Roman,12,&H00FFFFD7,&H000000FF,&H00EBBA52,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,30,30,230,1
+Style: sign_31151_326_Fukuo_Yui,Times New Roman,12,&H00389835,&H000000FF,&H00CBDEC7,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,65,510,50,1
+Style: sign_31151_327_Hirose_Yuki,Times New Roman,12,&H002588D9,&H000000FF,&H00D0CBE2,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,180,390,50,1
+Style: sign_31457_331_Kamakura,Trebuchet MS,12,&H000F0692,&H000000FF,&H00D7D7F9,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,150,30,75,1
+Style: sign_32180_337_Wise_Road_Ochano,Times New Roman,12,&H00BC7136,&H000000FF,&H00E2DFD1,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,210,30,100,1
+Style: sign_31791_340_Front_Suspension,Trebuchet MS,24,&H00FAFAFA,&H000000FF,&H00444142,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,30,30,65,1
+Style: sign_31837_341_Front_Suspension,Trebuchet MS,16,&H00080C0D,&H000000FF,&H00CFD3D4,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,2,100,475,75,1
+Style: sign_31837_342_Front_wheel_is_e,Trebuchet MS,16,&H00100383,&H000000FF,&H006BBBE2,&H0025A6BD,-1,0,0,0,100,100,0,0,1,2,3,1,225,30,80,1
+Style: sign_32240_357_Mountain_bikes_a,Trebuchet MS,24,&H00FAFAFA,&H000000FF,&H00444142,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,105,30,100,1
+Style: sign_32689_363_Rental_Fee__1_Da,Trebuchet MS,16,&H003D3D3C,&H000000FF,&H006BBBE2,&H0025A6BD,-1,0,0,0,100,100,0,0,1,2,3,1,70,30,110,1
+Style: sign_32917_366_Helmets__lights_,Trebuchet MS,20,&H00100383,&H000000FF,&H006BBBE2,&H0025A6BD,-1,0,0,0,100,100,0,0,1,2,3,1,105,30,75,1
+Style: sign_21880_234_Missing,Times New Roman,16,&H004B33C2,&H000000FF,&H00BFC9BF,&H00000000,-1,0,0,0,100,100,0,0,1,4,0,1,30,30,265,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.68,0:00:19.88,Default,HIROMI,0,0,0,,{\an8}It's so hot.
+Dialogue: 0,0:00:17.99,0:00:23.02,sign_4422_21__1_Entrance_Cere,EPTITLE,0,0,0,,{\fad(465,1)}#13  We're In Taiwan!!
+Dialogue: 0,0:00:19.88,0:00:23.02,Default,HIROMI,0,0,0,,{\an8}It feels way more like \Nsummer here than in Japan.
+Dialogue: 0,0:00:30.74,0:00:33.03,Default,HIROMI,0,0,0,,Taiwan, huh?
+Dialogue: 0,0:02:03.69,0:02:05.50,Flashback,SHIKI,0,0,0,,Taiwan?
+Dialogue: 0,0:02:05.50,0:02:08.85,Flashback,RYUKO,0,0,0,,Yes. We're actually discussing \Nthe possibility of going
+Dialogue: 0,0:02:08.85,0:02:11.38,Flashback,RYUKO,0,0,0,,to Taiwan for next year's school trip.
+Dialogue: 0,0:02:11.72,0:02:12.84,Flashback,HIROMI,0,0,0,,Taiwan?
+Dialogue: 0,0:02:13.24,0:02:15.07,Flashback,NATSUMI,0,0,0,,They've been friendly \Nwith Japan for a long time.
+Dialogue: 0,0:02:15.07,0:02:18.02,Flashback,NATSUMI,0,0,0,,They're apparently very welcoming \Ntoward Japanese people.
+Dialogue: 0,0:02:18.02,0:02:20.95,Flashback,SANDY,0,0,0,,Their comics culture is well-developed, too.
+Dialogue: 0,0:02:20.95,0:02:25.66,Flashback,FUYUNE,0,0,0,,I went to Kyoto and Nara on school trips \Nin middle school, so Taiwan sounds good.
+Dialogue: 0,0:02:25.66,0:02:26.60,Flashback,SHIKI,0,0,0,,Ahem.
+Dialogue: 0,0:02:29.16,0:02:34.32,Flashback,SHIKI,0,0,0,,How is that related to why you asked \Nthe bicycle club to come here?
+Dialogue: 0,0:02:34.73,0:02:38.32,Flashback,RYUKO,0,0,0,,Did you know Taiwan is \Na major producer of bicycles?
+Dialogue: 0,0:02:39.53,0:02:42.77,Flashback,HIROMI,0,0,0,,Korone might have mentioned that.
+Dialogue: 0,0:02:42.77,0:02:46.23,Flashback,FUYUNE,0,0,0,,The exhibition she went to \Nwas in Taiwan, wasn't it?
+Dialogue: 0,0:02:46.64,0:02:49.66,Flashback,TOMOE,0,0,0,,The bike I ride was made in Taiwan, too.
+Dialogue: 0,0:02:49.66,0:02:53.56,Flashback,RYUKO,0,0,0,,Its bicycle production isn't \Nthe only thing that's amazing.
+Dialogue: 0,0:02:53.56,0:02:57.52,Flashback,RYUKO,0,0,0,,People use bicycles for transportation \N in Taiwan more than they do in Japan.
+Dialogue: 0,0:02:57.52,0:03:00.38,Flashback,RYUKO,0,0,0,,There are even systems established \Nthat allow you to easily rent a bike.
+Dialogue: 0,0:03:00.38,0:03:03.69,Flashback,FUYUNE,0,0,0,,You can rent bikes in Kamakura, too.
+Dialogue: 0,0:03:04.42,0:03:06.79,Flashback,RYUKO,0,0,0,,Their system is a little different.
+Dialogue: 0,0:03:06.79,0:03:08.48,Flashback,HIROMI,0,0,0,,Different how?
+Dialogue: 0,0:03:08.48,0:03:11.64,Flashback,RYUKO,0,0,0,,I want you to go see for yourselves.
+Dialogue: 0,0:03:13.17,0:03:14.72,Flashback,TOMOE,0,0,0,,In other words, you mean...
+Dialogue: 0,0:03:14.72,0:03:18.28,Flashback,FUYUNE,0,0,0,,You want us to conduct a preliminary \Ninspection for the school trip?
+Dialogue: 0,0:03:18.28,0:03:20.93,Flashback,RYUKO,0,0,0,,That's right. We'll cover the costs.
+Dialogue: 0,0:03:20.93,0:03:23.11,Flashback,RYUKO,0,0,0,,While you're gone, you'll be treated \Nas if you were on vacation.
+Dialogue: 0,0:03:23.11,0:03:25.99,Flashback,RYUKO,0,0,0,,Naturally, you'll need to submit a report.
+Dialogue: 0,0:03:26.53,0:03:28.91,Flashback,RYUKO,0,0,0,,But what do you think?\NWould you like to go to Taiwan?
+Dialogue: 0,0:03:31.91,0:03:33.30,Flashback,HIROMI,0,0,0,,Of course.
+Dialogue: 0,0:03:33.30,0:03:34.63,Flashback,ALL,0,0,0,,We'll go!
+Dialogue: 0,0:03:36.25,0:03:39.31,Default,TOMOE,0,0,0,,Sensei, I don't see our guide anywhere.
+Dialogue: 0,0:03:39.31,0:03:41.27,Default,SHIKI,0,0,0,,That's not good.
+Dialogue: 0,0:03:41.27,0:03:44.89,Default,SHIKI,0,0,0,,She were supposed to meet us at the airport.
+Dialogue: 0,0:03:44.89,0:03:49.79,Default,FUYUNE,0,0,0,,Speaking of which, I don't \Nsee Hiromi or Sandy, either.
+Dialogue: 0,0:03:49.79,0:03:50.68,Default,SHIKI,0,0,0,,What?
+Dialogue: 0,0:03:50.68,0:03:52.27,Default,NATSUMI,0,0,0,,When did they disappear?
+Dialogue: 0,0:03:52.27,0:03:55.14,Default,SANDY,0,0,0,,Let's start exploring Taiwan!
+Dialogue: 0,0:03:55.14,0:03:56.15,Default,HIROMI,0,0,0,,Yay!
+Dialogue: 0,0:04:00.47,0:04:03.07,Default,HIROMI,0,0,0,,Look, Sandy. They're selling souvenirs.
+Dialogue: 0,0:04:03.07,0:04:06.43,Default,HIROMI,0,0,0,,Maybe I'll buy something for my mom.
+Dialogue: 0,0:04:06.43,0:04:08.27,Default,SANDY,0,0,0,,No, no, Hiromi.
+Dialogue: 0,0:04:08.27,0:04:12.96,Default,SANDY,0,0,0,,You should buy souvenirs just before you leave,\N or your luggage will be too heavy.
+Dialogue: 0,0:04:13.44,0:04:15.38,Default,HIROMI,0,0,0,,You're so smart, Sandy.
+Dialogue: 0,0:04:16.27,0:04:17.21,Default,HIROMI,0,0,0,,Natsumi-chan!
+Dialogue: 0,0:04:17.21,0:04:18.43,Default,SU,0,0,0,,Shénme?
+Dialogue: 0,0:04:18.43,0:04:20.46,Default,SANDY,0,0,0,,Natsumi, are you adventuring, too?
+Dialogue: 0,0:04:20.46,0:04:22.41,Default,HIROMI,0,0,0,,Come with us.
+Dialogue: 0,0:04:22.41,0:04:24.08,Default,SU,0,0,0,,E-Excuse me...
+Dialogue: 0,0:04:24.08,0:04:24.84,Default,HIROMI,0,0,0,,What?
+Dialogue: 0,0:04:25.29,0:04:27.80,Default,SU,0,0,0,,I think you have the wrong person.
+Dialogue: 0,0:04:27.80,0:04:28.93,Default,HIROMI,0,0,0,,Huh?
+Dialogue: 0,0:04:27.80,0:04:29.17,Default,SANDY,0,0,0,,{\an8}What?
+Dialogue: 0,0:04:38.92,0:04:41.20,Default,FUYUNE,0,0,0,,The more I look, the more they seem alike.
+Dialogue: 0,0:04:41.20,0:04:42.99,Default,SANDY,0,0,0,,It's like you're twins.
+Dialogue: 0,0:04:42.99,0:04:47.58,Default,HIROMI,0,0,0,,If you switched clothes, I wouldn't be \Nable to tell which one is you.
+Dialogue: 0,0:04:47.58,0:04:52.20,Default,SHIKI,0,0,0,,Not only that, but it's even more \N surprising that she's our guide.
+Dialogue: 0,0:04:52.20,0:04:55.34,Default,SU,0,0,0,,Sorry I'm late. I got \Ncaught up in some traffic.
+Dialogue: 0,0:04:53.10,0:04:55.60,sign_7027_60_Welcome__Minami_,TEXT,0,0,0,,{\fad(880,869)}Welcome\N Minami Kamakura Girls Bicycle Club\NAnd Party
+Dialogue: 0,0:04:55.94,0:04:59.79,Default,SU,0,0,0,,My name is Su Jinwan. Please call me Su.
+Dialogue: 0,0:05:05.34,0:05:07.95,Default,HIROMI,0,0,0,,So this is a Taiwanese city, huh?
+Dialogue: 0,0:05:07.95,0:05:11.22,Default,TOMOE,0,0,0,,All the signs full of \Nkanji feel so Taiwanese.
+Dialogue: 0,0:05:11.71,0:05:14.85,Default,FUYUNE,0,0,0,,But they have some of the\N same convenience stores as Japan.
+Dialogue: 0,0:05:14.85,0:05:17.06,Default,NATSUMI,0,0,0,,It's kind of strange.
+Dialogue: 0,0:05:17.06,0:05:19.42,Default,SU,0,0,0,,It's not just convenience stores.
+Dialogue: 0,0:05:19.42,0:05:23.74,Default,SU,0,0,0,,We even have some of the same cafés and \Nfast food restaurants you have in Japan.
+Dialogue: 0,0:05:24.18,0:05:25.65,Default,HIROMI,0,0,0,,Really?
+Dialogue: 0,0:05:25.65,0:05:28.57,Default,HIROMI,0,0,0,,Anyway, Su, your Japanese is really good.
+Dialogue: 0,0:05:28.57,0:05:32.97,Default,SU,0,0,0,,Thanks. I attended college in Tokyo.
+Dialogue: 0,0:05:32.97,0:05:34.45,Default,SHIKI,0,0,0,,Oh, really?
+Dialogue: 0,0:05:34.45,0:05:37.21,Default,FUYUNE,0,0,0,,No wonder you're fluent in Japanese.
+Dialogue: 0,0:05:37.55,0:05:39.55,Default,SU,0,0,0,,Not just Japanese.
+Dialogue: 0,0:05:39.55,0:05:43.52,Default,SU,0,0,0,,Right now, I'm studying \NEnglish, Spanish, and French.
+Dialogue: 0,0:05:43.52,0:05:45.66,Default,HIROMI,0,0,0,,What? That many languages?
+Dialogue: 0,0:05:45.66,0:05:50.39,Default,SU,0,0,0,,Yeah. It's my dream to travel\N around the world someday.
+Dialogue: 0,0:05:50.39,0:05:51.49,Default,TOMOE,0,0,0,,The whole world?
+Dialogue: 0,0:05:51.49,0:05:53.26,Default,HIROMI,0,0,0,,Wow!
+Dialogue: 0,0:05:53.26,0:05:57.64,Default,SU,0,0,0,,I have no idea when that will happen, though.
+Dialogue: 0,0:06:06.17,0:06:08.52,Default,HOTEL,0,0,0,,Is this all of your luggage?
+Dialogue: 0,0:06:08.52,0:06:11.82,Default,SHIKI,0,0,0,,Yes. There are also some packages \Nwe had shipped from Japan.
+Dialogue: 0,0:06:11.82,0:06:13.03,Default,HOTEL,0,0,0,,Your bicycles, right?
+Dialogue: 0,0:06:13.34,0:06:15.08,Default,HOTEL,0,0,0,,They made it here safely.
+Dialogue: 0,0:06:15.87,0:06:20.00,Default,SU,0,0,0,,Now that you've dropped off\N your bags, let's get some lunch.
+Dialogue: 0,0:06:20.00,0:06:21.32,Default,HIROMI,0,0,0,,All right!
+Dialogue: 0,0:06:21.32,0:06:22.96,Default,TOMOE,0,0,0,,I'm hungry.
+Dialogue: 0,0:06:24.96,0:06:26.92,Default,HIROMI,0,0,0,,Wow.
+Dialogue: 0,0:06:27.53,0:06:32.50,Default,SU,0,0,0,,Since this is your first meal, I thought \Nwe could have traditional Taiwanese food.
+Dialogue: 0,0:06:32.50,0:06:34.09,Default,SU,0,0,0,,Bon appétit.
+Dialogue: 0,0:06:34.09,0:06:35.89,Default,ALL,0,0,0,,Thanks for the food!
+Dialogue: 0,0:06:40.05,0:06:41.23,Default,HIROMI,0,0,0,,It's so good.
+Dialogue: 0,0:06:44.75,0:06:46.95,Default,HIROMI,0,0,0,,Hey, Su. What's that?
+Dialogue: 0,0:06:47.75,0:06:49.82,Default,SU,0,0,0,,That's YouBike.
+Dialogue: 0,0:06:49.82,0:06:51.49,Default,FUYUNE,0,0,0,,YouBike?
+Dialogue: 0,0:06:51.49,0:06:55.03,Default,SHIKI,0,0,0,,It must be the bike rental \Nservice the principal mentioned.
+Dialogue: 0,0:06:55.03,0:06:57.63,Default,NATSUMI,0,0,0,,Can anyone rent a bike?
+Dialogue: 0,0:06:57.63,0:06:59.20,Default,SU,0,0,0,,Would you like to check it out later?
+Dialogue: 0,0:07:00.48,0:07:02.96,Default,HIROMI,0,0,0,,What cute bikes.
+Dialogue: 0,0:07:02.96,0:07:06.40,Default,FUYUNE,0,0,0,,They have baskets on them\N like Japanese mommy bikes.
+Dialogue: 0,0:07:06.40,0:07:08.88,Default,TOMOE,0,0,0,,How do you rent a bike?
+Dialogue: 0,0:07:08.88,0:07:10.51,Default,SU,0,0,0,,It's simple.
+Dialogue: 0,0:07:12.09,0:07:16.22,Default,SU,0,0,0,,Use your card to release the lock, \Nand you've rented a bike.
+Dialogue: 0,0:07:16.22,0:07:19.18,Default,HIORMI,0,0,0,,Wow, it really is simple.
+Dialogue: 0,0:07:19.18,0:07:22.69,Default,NATSUMI,0,0,0,,Do we bring them back here to return them?
+Dialogue: 0,0:07:23.10,0:07:25.33,Default,SU,0,0,0,,Here is fine,
+Dialogue: 0,0:07:25.33,0:07:29.57,Default,SU,0,0,0,,but you can return your bike to any of \Nthe roughly 200 stations around Taipei.
+Dialogue: 0,0:07:29.57,0:07:31.97,Default,HIROMI,0,0,0,,Any one of 200 stations?
+Dialogue: 0,0:07:31.97,0:07:34.95,Default,SHIKI,0,0,0,,It certainly is quite a bit different \Nfrom the bike rental places
+Dialogue: 0,0:07:34.95,0:07:36.99,Default,SHIKI,0,0,0,,you see around Japan.
+Dialogue: 0,0:07:36.99,0:07:45.63,sign_10957_111_Public_Bicycle_S,TEXT,0,0,0,,Public Bicycle Station
+Dialogue: 0,0:07:37.46,0:07:40.32,Default,FUYUNE,0,0,0,,Hey, couldn't we use \Nthese on our school trip?
+Dialogue: 0,0:07:40.32,0:07:43.50,Default,NATSUMI,0,0,0,,Yeah, we could go sightseeing \Naround Taipei on bikes.
+Dialogue: 0,0:07:43.50,0:07:45.63,Default,HIROMI,0,0,0,,That sounds fun.
+Dialogue: 0,0:07:45.98,0:07:46.89,Default,SU,0,0,0,,What do you think?
+Dialogue: 0,0:07:46.89,0:07:50.96,Default,SU,0,0,0,,It's a bit early to check into the hotel,\Nso would you like to give YouBike a try?
+Dialogue: 0,0:07:50.96,0:07:52.31,Default,HIROMI,0,0,0,,Yeah!
+Dialogue: 0,0:07:54.17,0:07:58.39,Default,SU,0,0,0,,On Taiwanese bikes, your left \Nhand controls your front brake,
+Dialogue: 0,0:07:58.39,0:08:02.85,Default,SU,0,0,0,,and your right hand controls \Nyour rear brake, so be careful.
+Dialogue: 0,0:08:03.76,0:08:06.42,Default,HIROMI,0,0,0,,So they're the opposite of Japanese bikes.
+Dialogue: 0,0:08:06.42,0:08:08.11,Default,HIROMI,0,0,0,,This feels kind of weird.
+Dialogue: 0,0:08:08.48,0:08:10.78,Default,SU,0,0,0,,Is everyone ready?
+Dialogue: 0,0:08:10.78,0:08:11.83,Default,TOMOE,0,0,0,,Yes.
+Dialogue: 0,0:08:11.83,0:08:14.04,Default,SU,0,0,0,,Then let's go sightseeing.
+Dialogue: 0,0:08:14.04,0:08:15.84,Default,ALL,0,0,0,,Let's go!
+Dialogue: 0,0:08:47.54,0:08:53.82,Default,SU,0,0,0,,True to its name, the Taipei 101 has\N101 stories and is 509.2 meters tall.
+Dialogue: 0,0:08:54.17,0:08:58.12,Default,SU,0,0,0,,When it was completed, it was the \Ntallest building in the world.
+Dialogue: 0,0:08:58.12,0:08:59.07,Default,SHIKI,0,0,0,,Really?
+Dialogue: 0,0:08:59.07,0:09:03.22,Default,SANDY,0,0,0,,Look, Hiromi. The people look like ants.
+Dialogue: 0,0:09:03.22,0:09:04.29,Default,HIROMI,0,0,0,,Really?
+Dialogue: 0,0:09:04.29,0:09:07.67,Default,HIROMI,0,0,0,,They look smaller than ants \Nor even grains of rice.
+Dialogue: 0,0:09:07.67,0:09:10.34,Default,FUYUNE,0,0,0,,I'm surprised you can go \Nall the way to the edge.
+Dialogue: 0,0:09:10.34,0:09:13.13,Default,HIROMI,0,0,0,,Huh? Fuyune-chan, are you scared?
+Dialogue: 0,0:09:13.13,0:09:15.46,Default,FUYUNE,0,0,0,,O-Of course not.
+Dialogue: 0,0:09:15.46,0:09:17.75,Default,HIROMI,0,0,0,,Then come over here and \Ncheck out the view with us.
+Dialogue: 0,0:09:17.75,0:09:19.12,Default,SANDY,0,0,0,,Yeah.
+Dialogue: 0,0:09:19.12,0:09:20.72,Default,FUYUNE,0,0,0,,What? Hey, wait...
+Dialogue: 0,0:09:21.07,0:09:22.60,Default,HIROMI,0,0,0,,Here you go.
+Dialogue: 0,0:09:30.27,0:09:32.15,Default,HIROMI,0,0,0,,Sorry, Fuyune-chan.
+Dialogue: 0,0:09:32.15,0:09:35.11,Default,HIROMI,0,0,0,,I didn't know you were afraid of heights.
+Dialogue: 0,0:09:35.11,0:09:37.82,Default,SANDY,0,0,0,,You should've told us.
+Dialogue: 0,0:09:37.82,0:09:40.16,Default,FUYUNE,0,0,0,,I-I never said that.
+Dialogue: 0,0:09:40.57,0:09:42.67,Default,FUYUNE,0,0,0,,I'm totally fine.
+Dialogue: 0,0:09:42.67,0:09:45.28,Default,FUYUNE,0,0,0,,Let's head to our next stop.
+Dialogue: 0,0:10:17.47,0:10:20.53,Default,HIROMI,0,0,0,,Wow, there are so many people.
+Dialogue: 0,0:10:20.53,0:10:21.89,Default,TOMOE,0,0,0,,The air's so hot.
+Dialogue: 0,0:10:21.89,0:10:24.24,Default,FUYUNE,0,0,0,,It really feels like Asia here.
+Dialogue: 0,0:10:24.24,0:10:28.00,Default,SU,0,0,0,,This is one of Taiwan's iconic\Nnight spots, the night market.
+Dialogue: 0,0:10:28.00,0:10:30.69,Default,SANDY,0,0,0,,Hiromi, are you hungry?
+Dialogue: 0,0:10:30.69,0:10:31.73,Default,HIROMI,0,0,0,,Of course.
+Dialogue: 0,0:10:31.73,0:10:33.28,Default,SANDY,0,0,0,,Do you have money?
+Dialogue: 0,0:10:33.28,0:10:34.32,Default,HIROMI,0,0,0,,Of course.
+Dialogue: 0,0:10:34.32,0:10:35.13,Default,SANDY,0,0,0,,Then...
+Dialogue: 0,0:10:35.13,0:10:37.02,Default,BOTH,0,0,0,,Let's go!
+Dialogue: 0,0:10:37.02,0:10:38.94,Default,SHIKI,0,0,0,,There they go again.
+Dialogue: 0,0:10:38.94,0:10:40.81,Default,FUYUNE,0,0,0,,Let's follow them.
+Dialogue: 0,0:10:40.81,0:10:41.63,Default,TOMOE,0,0,0,,Yeah.
+Dialogue: 0,0:10:42.57,0:10:44.39,Default,SHIKI,0,0,0,,Wait. You girls, too?
+Dialogue: 0,0:10:46.72,0:10:49.31,Default,SHIKI,0,0,0,,I guess there's no point \Nin trying to stop them.
+Dialogue: 0,0:10:49.31,0:10:51.27,Default,SHIKI,0,0,0,,We should enjoy ourselves.
+Dialogue: 0,0:10:51.27,0:10:51.98,Default,SU,0,0,0,,Yes.
+Dialogue: 0,0:11:06.33,0:11:08.06,Default,HIORMI,0,0,0,,Wh-What is this?
+Dialogue: 0,0:11:08.06,0:11:09.78,Default,TOMOE,0,0,0,,It looks like tofu.
+Dialogue: 0,0:11:09.78,0:11:12.42,Default,FUYUNE,0,0,0,,What is this smell? Is it rotten?
+Dialogue: 0,0:11:12.42,0:11:15.83,Default,SU,0,0,0,,It's called stinky tofu.
+Dialogue: 0,0:11:15.83,0:11:17.85,Default,SU,0,0,0,,It's a dish made of fermented tofu.
+Dialogue: 0,0:11:17.85,0:11:20.17,Default,SU,0,0,0,,It's very popular in Taiwan.
+Dialogue: 0,0:11:27.22,0:11:28.14,Default,TOMOE,0,0,0,,Huh?
+Dialogue: 0,0:11:28.14,0:11:31.58,Default,SHIKI,0,0,0,,The smell doesn't bother you \Nthat much when you eat it.
+Dialogue: 0,0:11:31.58,0:11:34.41,Default,NATSUMI,0,0,0,,It's different from Okinawan tofuyo, but...
+Dialogue: 0,0:11:34.41,0:11:36.67,Default,SANDY,0,0,0,,This isn't too bad.
+Dialogue: 0,0:11:36.67,0:11:38.61,Default,FUYUNE,0,0,0,,This is actually pretty good.
+Dialogue: 0,0:11:39.00,0:11:40.44,Default,SU,0,0,0,,Do you like it?
+Dialogue: 0,0:11:40.44,0:11:42.49,Default,HIROMI,0,0,0,,Yes, very much.
+Dialogue: 0,0:11:48.76,0:11:49.69,Default,TOURIST,0,0,0,,Excuse me.
+Dialogue: 0,0:11:49.69,0:11:50.41,Default,NATSUMI,0,0,0,,What?
+Dialogue: 0,0:11:51.10,0:11:53.71,Default,TOURIST,0,0,0,,Are there any good Taiwanese \Nfoods around here?
+Dialogue: 0,0:11:53.71,0:11:55.96,Default,NATSUMI,0,0,0,,Oh, uh...
+Dialogue: 0,0:11:55.96,0:11:56.92,Default,SU,0,0,0,,Sure.
+Dialogue: 0,0:11:57.47,0:11:59.98,Default,SU,0,0,0,,There is a perfect choice for you over there.
+Dialogue: 0,0:11:59.98,0:12:01.34,Default,SU,0,0,0,,Please follow me.
+Dialogue: 0,0:12:02.32,0:12:03.89,Default,SHIKI,0,0,0,,Nice job, Su.
+Dialogue: 0,0:12:03.89,0:12:05.56,Default,TOMOE,0,0,0,,She's so cool.
+Dialogue: 0,0:12:07.67,0:12:08.75,Default,TOURIST,0,0,0,,Thank you.
+Dialogue: 0,0:12:08.75,0:12:10.18,Default,SU,0,0,0,,Careful. It's hot.
+Dialogue: 0,0:12:16.62,0:12:18.23,Default,SU,0,0,0,,I hope you had fun today.
+Dialogue: 0,0:12:18.84,0:12:21.54,Default,SU,0,0,0,,I'll come to get you at \N8:00 tomorrow morning.
+Dialogue: 0,0:12:21.54,0:12:23.45,Default,SU,0,0,0,,Get some rest until then.
+Dialogue: 0,0:12:25.45,0:12:27.59,Default,TOMOE,0,0,0,,Shall we head to our room?
+Dialogue: 0,0:12:27.59,0:12:30.27,Default,SHIKI,0,0,0,,Sorry, but I've got someplace to go.
+Dialogue: 0,0:12:30.27,0:12:31.84,Default,SHIKI,0,0,0,,You girls head to bed.
+Dialogue: 0,0:12:31.84,0:12:34.06,Default,HIROMI,0,0,0,,Where are you going at this hour?
+Dialogue: 0,0:12:35.35,0:12:36.79,Default,SHIKI,0,0,0,,That's not for kids to know.
+Dialogue: 0,0:12:37.12,0:12:38.25,Default,ALL,0,0,0,,What?
+Dialogue: 0,0:12:38.61,0:12:41.17,Default,SHIKI,0,0,0,,I'm just kidding.
+Dialogue: 0,0:12:41.17,0:12:43.83,Default,SHIKI,0,0,0,,Taiwan's famous for its foot massages.
+Dialogue: 0,0:12:43.83,0:12:48.26,Default,SHIKI,0,0,0,,I'm going to release all the exhaustion \NI've built up from working all day.
+Dialogue: 0,0:12:48.26,0:12:49.03,Default,FUYUNE,0,0,0,,Oh.
+Dialogue: 0,0:12:49.03,0:12:50.47,Default,TOMOE,0,0,0,,You're just going for a massage.
+Dialogue: 0,0:12:52.48,0:12:54.15,Default,SHIKI,0,0,0,,Thank you.
+Dialogue: 0,0:12:54.15,0:12:55.02,Default,EMPLOYEE,0,0,0,,Okay.
+Dialogue: 0,0:13:07.53,0:13:10.03,Default,SHIKI,0,0,0,,Sensei, how was your massage?
+Dialogue: 0,0:13:10.03,0:13:12.92,Default,SHIKI,0,0,0,,I feel great now.
+Dialogue: 0,0:13:12.92,0:13:16.50,Default,SHIKI,0,0,0,,{\i1}I didn't think it would \Nbe that painful, though.
+Dialogue: 0,0:13:19.97,0:13:22.30,Default,SU,0,0,0,,Good morning, everyone.
+Dialogue: 0,0:13:22.82,0:13:25.59,Default,SU,0,0,0,,Put your bikes in here.
+Dialogue: 0,0:13:25.59,0:13:27.37,Default,HIROMI,0,0,0,,Huh? What's this?
+Dialogue: 0,0:13:27.37,0:13:29.01,Default,SU,0,0,0,,That's my road bike.
+Dialogue: 0,0:13:29.01,0:13:31.52,Default,TOMOE,0,0,0,,Su, you ride bikes, too?
+Dialogue: 0,0:13:31.52,0:13:34.98,Default,SU,0,0,0,,Yes. Today I'll be joining you.
+Dialogue: 0,0:13:34.98,0:13:38.58,Default,HIORMI,0,0,0,,Su is amazing. She can do anything.
+Dialogue: 0,0:13:38.58,0:13:40.03,Default,NATSUMI,0,0,0,,Yeah...
+Dialogue: 0,0:13:44.88,0:13:48.85,Default,SHIKI,0,0,0,,Hey, Su. The place we're \Ngoing today is a lake, right?
+Dialogue: 0,0:13:48.85,0:13:53.06,Default,SU,0,0,0,,That's right. It's a freshwater lake\N in the mountains, 749 meters above sea level
+Dialogue: 0,0:13:53.06,0:13:54.45,Default,SU,0,0,0,,called Sun Moon Lake.
+Dialogue: 0,0:13:53.54,0:14:00.44,sign_19985_216_Sun_Moon_Lake,TEXT,0,0,0,,Sun Moon Lake
+Dialogue: 0,0:13:54.45,0:14:00.44,Default,SU,0,0,0,,It's called the Sun Moon Lake because \Nit's shaped like the sun and the moon.
+Dialogue: 0,0:14:00.92,0:14:03.55,Default,SU,0,0,0,,It was chosen as one of \Nthe Eight Wonders of Taiwan,
+Dialogue: 0,0:14:03.55,0:14:05.76,Default,SU,0,0,0,,and it's also Taiwan's largest lake.
+Dialogue: 0,0:14:06.23,0:14:08.41,Default,FUYUNE,0,0,0,,What? The largest lake in Taiwan?
+Dialogue: 0,0:14:08.41,0:14:11.34,Default,FUYUEN,0,0,0,,We're going to bike around that?
+Dialogue: 0,0:14:11.34,0:14:13.06,Default,SU,0,0,0,,Don't worry.
+Dialogue: 0,0:14:13.06,0:14:16.80,Default,SU,0,0,0,,It may be the largest, but it's \Nstill only thirty-nine kilometers around.
+Dialogue: 0,0:14:16.80,0:14:18.64,Default,FUYUNE,0,0,0,,Oh, good.
+Dialogue: 0,0:14:32.49,0:14:34.24,Default,SU,0,0,0,,Let's go.
+Dialogue: 0,0:14:47.27,0:14:51.79,Default,TOMOE,0,0,0,,I thought the trail would be\N flatter around a lake.
+Dialogue: 0,0:14:51.79,0:14:53.85,Default,FUYUNE,0,0,0,,There's a lot of ups and downs.
+Dialogue: 0,0:14:53.85,0:14:57.60,Default,HIROMI,0,0,0,,And we can't see the lake at all.
+Dialogue: 0,0:14:57.60,0:15:00.17,Default,SU,0,0,0,,Keep at it, everyone.
+Dialogue: 0,0:15:00.17,0:15:01.77,Default,SU,0,0,0,,We're almost there.
+Dialogue: 0,0:15:05.27,0:15:07.61,Default,SANDY,0,0,0,,Wow, it's beautiful.
+Dialogue: 0,0:15:07.61,0:15:09.35,Default,SHIKI,0,0,0,,No wonder it's one of the Eight Wonders.
+Dialogue: 0,0:15:09.35,0:15:12.57,Default,FUYUNE,0,0,0,,It was worth climbing up those hills.
+Dialogue: 0,0:15:12.57,0:15:17.04,sign_21880_234_Missing,,0,0,0,,Home of Taiwanese\NBlack Tea
+Dialogue: 0,0:15:12.95,0:15:14.62,Default,TOMOE,0,0,0,,Taipei was nice,
+Dialogue: 0,0:15:14.62,0:15:19.00,Default,TOMOE,0,0,0,,but I think cycling around here on \Nthe school trip could be good, too.
+Dialogue: 0,0:15:21.23,0:15:21.85,Default,HIROMI,0,0,0,,Here.
+Dialogue: 0,0:15:23.13,0:15:25.41,Default,HIORMI,0,0,0,,We'd better re-hydrate.
+Dialogue: 0,0:15:25.41,0:15:26.69,Default,NATSUMI,0,0,0,,Thanks.
+Dialogue: 0,0:15:27.40,0:15:35.62,sign_21880_234_Missing,HIROMI,0,0,0,,{\a3}Home of Taiwanese\NBlack Tea
+Dialogue: 0,0:15:30.28,0:15:32.23,Default,HIROMI,0,0,0,,Did something happen, Natsumi-chan?
+Dialogue: 0,0:15:32.23,0:15:34.19,Default,HIROMI,0,0,0,,You seem down.
+Dialogue: 0,0:15:35.60,0:15:39.04,Default,NATSUMI,0,0,0,,Look. Su's talking to some strangers again.
+Dialogue: 0,0:15:39.04,0:15:40.31,Default,HIROMI,0,0,0,,You're right.
+Dialogue: 0,0:15:40.31,0:15:43.35,Default,HIROMI,0,0,0,,Su gets along with everyone.
+Dialogue: 0,0:15:44.16,0:15:45.61,Default,NATSUMI,0,0,0,,I'm jealous.
+Dialogue: 0,0:15:45.61,0:15:46.31,Default,HIROMI,0,0,0,,Huh?
+Dialogue: 0,0:15:46.31,0:15:51.58,Default,NATSUMI,0,0,0,,I want to travel around the\N world someday, like Su does.
+Dialogue: 0,0:15:51.58,0:15:55.32,Default,HIROMI,0,0,0,,What? Natsumi-chan, that's amazing.
+Dialogue: 0,0:15:56.40,0:16:00.50,Default,NATSUMI,0,0,0,,But I don't think I can do it.
+Dialogue: 0,0:16:00.50,0:16:01.95,Default,HIROMI,0,0,0,,Why not?
+Dialogue: 0,0:16:01.95,0:16:06.61,Default,NATSUMI,0,0,0,,I can't get along with strangers like Su can.
+Dialogue: 0,0:16:07.77,0:16:10.67,Default,NATSUMI,0,0,0,,This is my first time \Ntraveling overseas, too.
+Dialogue: 0,0:16:10.67,0:16:13.43,Default,NATSUMI,0,0,0,,I've never even thought \Nabout studying abroad.
+Dialogue: 0,0:16:13.43,0:16:18.00,Default,NATSUMI,0,0,0,,When I think about how may we look alike, \Nbut we're totally different inside,
+Dialogue: 0,0:16:18.00,0:16:18.94,Default,NATSUMI,0,0,0,,I just...
+Dialogue: 0,0:16:19.76,0:16:23.13,Default,NATSUMI,0,0,0,,How can I be like her?
+Dialogue: 0,0:16:23.13,0:16:24.85,Default,HIROMI,0,0,0,,That's all you're worried about?
+Dialogue: 0,0:16:24.85,0:16:25.69,Default,NATSUMI,0,0,0,,What?
+Dialogue: 0,0:16:25.69,0:16:29.07,Default,HIROMI,0,0,0,,Just ask her.
+Dialogue: 0,0:16:34.83,0:16:36.34,Default,HIROMI,0,0,0,,Take your time.
+Dialogue: 0,0:16:37.64,0:16:40.51,Default,NATSUMI,0,0,0,,Uh, sorry about that.
+Dialogue: 0,0:16:40.51,0:16:43.36,Default,SU,0,0,0,,Hiromi is pretty forceful, isn't she?
+Dialogue: 0,0:16:43.36,0:16:44.50,Default,NATSUMI,0,0,0,,Yes.
+Dialogue: 0,0:16:45.79,0:16:47.17,Default,SU,0,0,0,,I'm jealous.
+Dialogue: 0,0:16:47.17,0:16:48.02,Default,NATSUMI,0,0,0,,What?
+Dialogue: 0,0:16:48.02,0:16:51.05,Default,SU,0,0,0,,I'm not as proactive as her.
+Dialogue: 0,0:16:51.42,0:16:53.69,Default,NATSUMI,0,0,0,,Th-That's not true.
+Dialogue: 0,0:16:53.69,0:16:56.14,Default,NATSUMI,0,0,0,,You went to college in Japan,
+Dialogue: 0,0:16:56.14,0:16:59.14,Default,NATSUMI,0,0,0,,and you're studying various languages \Nto make your dream a reality.
+Dialogue: 0,0:16:59.51,0:17:04.35,Default,SU,0,0,0,,I'd never left Taiwan \Nuntil I went to college.
+Dialogue: 0,0:17:04.35,0:17:08.90,Default,SU,0,0,0,,You're far more proactive than me for \Ncoming to Taiwan as high school students.
+Dialogue: 0,0:17:08.90,0:17:09.92,Default,NATSUMI,0,0,0,,But...
+Dialogue: 0,0:17:10.35,0:17:13.26,Default,SU,0,0,0,,I was introverted in high school.
+Dialogue: 0,0:17:13.26,0:17:16.87,Default,SU,0,0,0,,I was nervous around strangers \Nand couldn't talk to them.
+Dialogue: 0,0:17:16.87,0:17:18.38,Default,NATSUMI,0,0,0,,What? You?
+Dialogue: 0,0:17:18.38,0:17:18.91,Default,SU,0,0,0,,Yeah.
+Dialogue: 0,0:17:20.59,0:17:23.04,Default,SU,0,0,0,,But one day, I realized
+Dialogue: 0,0:17:23.04,0:17:26.70,Default,SU,0,0,0,,the people I was meeting for the \Nfirst time must be nervous, too.
+Dialogue: 0,0:17:26.70,0:17:31.50,Default,SU,0,0,0,,So if I don't take the first step \Ntoward them, we'll never be friends.
+Dialogue: 0,0:17:32.85,0:17:36.38,Default,SU,0,0,0,,I was nervous when I met all of you yesterday,
+Dialogue: 0,0:17:36.76,0:17:40.27,Default,SU,0,0,0,,but I'm glad you were there.
+Dialogue: 0,0:17:40.27,0:17:40.85,Default,NATSUMI,0,0,0,,What?
+Dialogue: 0,0:17:41.47,0:17:45.80,Default,SU,0,0,0,,I never dreamed someone who \Nlooked like me would be coming.
+Dialogue: 0,0:17:46.25,0:17:50.52,Default,SU,0,0,0,,When I saw your face, my anxiety disappeared.
+Dialogue: 0,0:17:50.52,0:17:53.90,Default,NATSUMI,0,0,0,,Come to think of it, I didn't \Nhave time to be nervous, either.
+Dialogue: 0,0:17:54.42,0:17:56.16,Default,SU,0,0,0,,You can take it slow.
+Dialogue: 0,0:17:56.16,0:17:59.11,Default,SU,0,0,0,,Go at your own pace and \Ntake it one step at a time.
+Dialogue: 0,0:17:59.54,0:18:02.22,Default,SU,0,0,0,,The world's not going anywhere.
+Dialogue: 0,0:18:02.22,0:18:05.29,Default,NATSUMI,0,0,0,,Slowly, at my own pace...
+Dialogue: 0,0:18:05.91,0:18:09.91,Default,SU,0,0,0,,I'm still on my way up.
+Dialogue: 0,0:18:09.91,0:18:15.26,Default,SU,0,0,0,,My ultimate goal is to tour around \NEurope on my bike someday.
+Dialogue: 0,0:18:15.26,0:18:17.10,Default,NATSUMI,0,0,0,,You want to bike across Europe?
+Dialogue: 0,0:18:17.10,0:18:19.76,Default,SU,0,0,0,,I'm preparing for that right now.
+Dialogue: 0,0:18:19.76,0:18:24.66,Default,SU,0,0,0,,That's why I'm studying foreign languages \Nand working to save up money.
+Dialogue: 0,0:18:25.35,0:18:27.12,Default,NATSUMI,0,0,0,,I hope you get to go.
+Dialogue: 0,0:18:27.12,0:18:28.59,Default,SU,0,0,0,,You should come with me.
+Dialogue: 0,0:18:28.59,0:18:29.48,Default,NATSUMI,0,0,0,,What?
+Dialogue: 0,0:18:32.08,0:18:33.11,Default,NATSUMI,0,0,0,,Me, too?
+Dialogue: 0,0:18:34.44,0:18:36.34,Default,SU,0,0,0,,Let's both do our best.
+Dialogue: 0,0:18:38.01,0:18:39.28,Default,NATSUMI,0,0,0,,Okay.
+Dialogue: 0,0:18:40.25,0:18:43.24,Default,SHIKI,0,0,0,,Those two seem to be getting along.
+Dialogue: 0,0:18:43.24,0:18:44.41,Default,TOMOE,0,0,0,,Yeah.
+Dialogue: 0,0:18:44.41,0:18:46.78,Default,SANDY,0,0,0,,They're like real twins.
+Dialogue: 0,0:18:46.78,0:18:47.93,Default,HIROMI,0,0,0,,Yeah.
+Dialogue: 0,0:18:54.96,0:18:58.34,Default,SU,0,0,0,,If everyone's ready, let's go.
+Dialogue: 0,0:18:58.92,0:19:02.09,Default,NATSUMI,0,0,0,,Su, could I lead the group from here?
+Dialogue: 0,0:19:03.94,0:19:05.81,Default,SU,0,0,0,,Please do.
+Dialogue: 0,0:19:29.76,0:19:31.17,Default,HIROMI,0,0,0,,Hurry, hurry.
+Dialogue: 0,0:19:41.25,0:19:42.88,Default,NATSUMI,0,0,0,,Su, this is for you.
+Dialogue: 0,0:19:44.26,0:19:45.42,Default,SU,0,0,0,,Are you sure?
+Dialogue: 0,0:19:45.42,0:19:48.10,Default,NATSUMI,0,0,0,,Yeah. We discussed it, and everyone agreed.
+Dialogue: 0,0:19:51.16,0:19:54.85,Default,NATSUMI,0,0,0,,Since you rode with us,\Nyou're a member of the bicycle club.
+Dialogue: 0,0:19:55.97,0:19:59.65,Default,SU,0,0,0,,Thank you. I'll treasure it.
+Dialogue: 0,0:20:09.21,0:20:12.42,Default,NATSUMI,0,0,0,,You just wait, Su. Someday I'll make it, too.
+Dialogue: 0,0:20:24.22,0:20:26.21,Default,NATSUMI,0,0,0,,Taiwan was a nice place.
+Dialogue: 0,0:20:26.21,0:20:30.68,Default,SANDY,0,0,0,,Yeah. The food was good,\N and there were lots of great highlights.
+Dialogue: 0,0:20:30.68,0:20:35.52,Default,FUYUNE,0,0,0,,We have to make sure our \Nschool trip is to Taiwan.
+Dialogue: 0,0:20:35.52,0:20:39.60,Default,SHIKI,0,0,0,,Akizuki-san, you'll have \Nto write a good report.
+Dialogue: 0,0:20:39.60,0:20:42.03,Default,TOMOE,0,0,0,,Right, I still have to do that.
+Dialogue: 0,0:20:42.03,0:20:43.78,Default,TOMOE,0,0,0,,You'll help me, right?
+Dialogue: 0,0:20:44.36,0:20:46.62,Default,FUYUNE,0,0,0,,I can provide photos.
+Dialogue: 0,0:20:46.62,0:20:49.19,Default,NATSUMI,0,0,0,,I'm not a very good writer.
+Dialogue: 0,0:20:49.19,0:20:52.25,Default,SANDY,0,0,0,,Oh, I don't understand Japanese.
+Dialogue: 0,0:20:55.81,0:20:58.33,Default,HIROMI,0,0,0,,Tomo-chan, you can do it.
+Dialogue: 0,0:20:58.33,0:21:01.43,Default,TOMOE,0,0,0,,What?
+Dialogue: 0,0:21:31.23,0:21:35.31,Default,NARRATION,0,0,0,,The appeal of road bikes on full display \Nmakes you want to start riding tomorrow.
+Dialogue: 0,0:21:35.31,0:21:38.29,Default,NARRATION,0,0,0,,A-O-P: The first cycling club.
+Dialogue: 0,0:21:39.27,0:21:48.18,sign_31151_326_Fukuo_Yui,TEXT,0,0,0,,{\fad(214,1)}Fukuo Yui
+Dialogue: 0,0:21:39.27,0:21:48.18,sign_31151_327_Hirose_Yuki,TEXT,0,0,0,,{\fad(214,1)}Hirose Yuki
+Dialogue: 0,0:21:39.89,0:21:43.30,Alt,NARRATION,0,0,0,,{\an8}In this episode we'll show you a shop we \Nrecommend for those of you who want to enjoy
+Dialogue: 0,0:21:43.30,0:21:48.18,Alt,NARRATION,0,0,0,,{\an8}cycling around Kamakura, \Nbut don't have a bike.
+Dialogue: 0,0:21:48.93,0:21:54.22,Default,NARRATION,0,0,0,,{\an8}This shop is perfect for renting \Na bike to cycle around Kamakura.
+Dialogue: 0,0:21:52.03,0:21:57.35,sign_31457_331_Kamakura,TEXT,0,0,0,,{\fad(217,1)}Kamakura
+Dialogue: 0,0:21:54.63,0:21:56.51,Default,NARRATION,0,0,0,,{\an8}It's called Grove Kamakura.
+Dialogue: 0,0:21:57.35,0:22:01.97,Default,HIROSE,0,0,0,,{\an8}We heard you can rent mountain bikes here.
+Dialogue: 0,0:22:00.23,0:22:02.52,sign_32180_337_Wise_Road_Ochano,TEXT,0,0,0,,GROVE Kamakura\N{\fs16}Kominamidate Jun-san
+Dialogue: 0,0:22:01.97,0:22:02.52,Default,GROVE,0,0,0,,{\an8}Yes.
+Dialogue: 0,0:22:02.52,0:22:03.76,Default,HIROSE,0,0,0,,What kinds of mountain bikes?
+Dialogue: 0,0:22:03.76,0:22:05.12,Default,GROVE,0,0,0,,We have two types.
+Dialogue: 0,0:22:04.58,0:22:05.12,Default,HIROSE,0,0,0,,Okay.
+Dialogue: 0,0:22:05.12,0:22:07.86,Default,GROVE,0,0,0,,{\an8}This is the front suspension type.
+Dialogue: 0,0:22:05.96,0:22:07.86,sign_31791_340_Front_Suspension,TEXT,0,0,0,,Front Suspension Type
+Dialogue: 0,0:22:07.86,0:22:10.56,Default,GROVE,0,0,0,,{\an8}The front wheel has a suspension system,\Nwhich is like a cushion.
+Dialogue: 0,0:22:07.86,0:22:12.70,sign_31837_341_Front_Suspension,TEXT,0,0,0,,{\fad(403,1}Front\NSuspension
+Dialogue: 0,0:22:07.86,0:22:12.70,sign_31837_342_Front_wheel_is_e,TEXT,0,0,0,,{\fad(403,1)}Front wheel is equipped with\N a cushioning function that suppresses vibrations
+Dialogue: 0,0:22:10.56,0:22:12.70,Default,HIROSE,0,0,0,,{\an8}Oh, wow. What is this?
+Dialogue: 0,0:22:12.70,0:22:15.23,Default,GROVE,0,0,0,,{\an8}The other type is the double suspension type.
+Dialogue: 0,0:22:13.60,0:22:15.62,sign_31791_340_Front_Suspension,TEXT,0,0,0,,Double Suspension Type
+Dialogue: 0,0:22:15.23,0:22:17.23,Default,GROVE,0,0,0,,{\an8}First, the front end is the same.
+Dialogue: 0,0:22:15.62,0:22:22.38,sign_31837_341_Front_Suspension,TEXT,0,0,0,,{\fad(403,1}Double\NSuspension
+Dialogue: 0,0:22:15.62,0:22:22.38,sign_31837_342_Front_wheel_is_e,TEXT,0,0,0,,{\fs14\fad(403,1)}Front and rear wheels are equipped\Nwith a cushioning function that suppresses vibrations
+Dialogue: 0,0:22:16.34,0:22:17.64,Default,HIROSE,0,0,0,,{\an8}It's so cool.
+Dialogue: 0,0:22:17.64,0:22:19.75,Default,GROVE,0,0,0,,{\an8}And there's also a suspension \Nsystem on the back.
+Dialogue: 0,0:22:20.51,0:22:21.26,Default,HIROSE,0,0,0,,{\an8}It bounces.
+Dialogue: 0,0:22:21.26,0:22:22.38,Default,GROVE,0,0,0,,{\an8}That's right. On both wheels.
+Dialogue: 0,0:22:22.38,0:22:24.31,Default,HIROSE,0,0,0,,Why do the bikes have suspension systems?
+Dialogue: 0,0:22:24.31,0:22:28.64,Default,GROVE,0,0,0,,{\an8}Since mountain bikes were \Ndesigned for off-road riding,
+Dialogue: 0,0:22:24.67,0:22:29.09,sign_32240_357_Mountain_bikes_a,TEXT,0,0,0,,Mountain bikes are\N designed for off-road riding
+Dialogue: 0,0:22:28.64,0:22:32.27,Default,GROVE,0,0,0,,{\an8}they're designed to provide a smooth, \Ncomfortable ride on uneven roads.
+Dialogue: 0,0:22:29.09,0:22:32.85,sign_31791_340_Front_Suspension,TEXT,0,0,0,,Ride comfortably on uneven roads
+Dialogue: 0,0:22:32.27,0:22:35.57,Default,HIROSE,0,0,0,,{\an8}So you can easily ride on \Nthe uneven up-and-down roads
+Dialogue: 0,0:22:35.57,0:22:40.22,Default,HIROSE,0,0,0,,of Kamakura on a mountain bike?
+Dialogue: 0,0:22:40.22,0:22:43.40,Default,GROVE,0,0,0,,That's right. You can ride on \Nback alleys or uneven roads.
+Dialogue: 0,0:22:41.27,0:22:42.55,Default,FUKUO,0,0,0,,{\an8}Wow.
+Dialogue: 0,0:22:43.40,0:22:52.91,sign_32689_363_Rental_Fee__1_Da,TEXT,0,0,0,,{\fad(399,1)}Rental Fee (1 Day)\N{\fs22\c&H100383&}Front Suspension Type ¥2500\NDouble Suspension Type ¥3000{\fs14} (includes tax)\N{\fs12}{\c&HF7F5FA&}*As of February 2017
+Dialogue: 0,0:22:44.20,0:22:46.85,Alt,NARRATION,0,0,0,,{\an8}Rental fees start at ¥2500 per day.
+Dialogue: 0,0:22:46.85,0:22:51.40,Alt,NARRATION,0,0,0,,{\an8}You can easily test out a real mountain bike.
+Dialogue: 0,0:22:52.91,0:23:01.29,sign_32917_366_Helmets__lights_,TEXT,0,0,0,,{\fad(356,1)}Helmets, lights, and bags also available for rental
+Dialogue: 0,0:22:53.40,0:23:00.08,Alt,NARRATION,0,0,0,,{\an8}Since you can also rent helmets, lights, \Nand bags, you don't need to bring any equipment.
+Dialogue: 0,0:23:01.29,0:23:05.75,Default,GROVE,0,0,0,,You don't have to worry \Nabout traffic or parking.
+Dialogue: 0,0:23:05.75,0:23:10.68,Default,GROVE,0,0,0,,{\an8}You can immediately park your bike if you \Nwant to visit a shop on a back street,
+Dialogue: 0,0:23:10.68,0:23:12.59,Default,GROVE,0,0,0,,{\an8}so I think they're great for cycling around.
+Dialogue: 0,0:23:12.59,0:23:16.60,Default,HIROSE,0,0,0,,So with a bike, you can enjoy lots \Nof sightseeing spots all over Kamakura
+Dialogue: 0,0:23:16.60,0:23:19.64,Default,HIROSE,0,0,0,,and go to all kinds of places in one day.
+Dialogue: 0,0:23:19.64,0:23:20.75,Default,GROVE,0,0,0,,That's right. Enjoy it all.
+Dialogue: 0,0:23:20.75,0:23:22.36,Default,HIROSE,0,0,0,,It's perfect for Kamakura.
+Dialogue: 0,0:23:22.36,0:23:23.10,Default,GROVE,0,0,0,,Yes.
+
