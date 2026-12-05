@@ -1,0 +1,235 @@
+[Script Info]
+; Edited by ToonsHub
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: screen,Noto Sans,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
+Style: Default,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,96,96,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.60,0:00:32.04,screen,,0,0,0,,{\pos(960,450)\fs60\fad(420,0)\c&H000000&}Adapted from Qidian's novel Ancient Supreme\Nby Tai Yi Sheng Shui
+Dialogue: 0,0:02:15.04,0:02:19.20,screen,,0,0,0,,{\pos(960,270)\fad(740,460)\fs96\t(0,3620,\fs125)\c&HF4FFFF&\b1}Ancient Supreme\N{\fs70\t(0,3620,\fs75)}the Legend of Li Yunxiao
+Dialogue: 0,0:02:20.28,0:02:23.20,screen,,0,0,0,,{\fad(500,460)\b1\c&HDCDBDE&\pos(960,460)}Episode 27
+Dialogue: 0,0:05:55.64,0:05:57.96,screen,,0,0,0,,{\fs40\b1\bord4\c&H375D70&\frz21.47\pos(981.333,228)\3c&H090E1D&}Treasure Pavilion
+Dialogue: 0,0:02:32.18,0:02:32.86,Default,,0,0,0,,Yunxiao.
+Dialogue: 0,0:02:33.17,0:02:35.72,Default,,0,0,0,,The Xingyangs are a great family in the Firecrow Empire.
+Dialogue: 0,0:02:36.18,0:02:37.86,Default,,0,0,0,,We should prepare for war.
+Dialogue: 0,0:02:38.63,0:02:39.38,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:02:39.62,0:02:40.31,Default,,0,0,0,,I have a plan.
+Dialogue: 0,0:02:41.11,0:02:42.14,Default,,0,0,0,,Before we came to Yanwu City,
+Dialogue: 0,0:02:42.29,0:02:43.67,Default,,0,0,0,,I promised to build a cultivation sanctuary
+Dialogue: 0,0:02:44.04,0:02:45.56,Default,,0,0,0,,to help you grow stronger fast.
+Dialogue: 0,0:02:46.27,0:02:48.38,Default,,0,0,0,,With Treasure Pavilion and Tianyuan Commerce's help,
+Dialogue: 0,0:02:48.58,0:02:49.56,Default,,0,0,0,,we can start preparing now.
+Dialogue: 0,0:02:50.35,0:02:50.90,Default,,0,0,0,,Really?
+Dialogue: 0,0:02:51.86,0:02:53.19,Default,,0,0,0,,When have I ever lied?
+Dialogue: 0,0:02:53.81,0:02:55.52,Default,,0,0,0,,Especially you, Ms. Luo, and Xiao Qingwang.
+Dialogue: 0,0:02:55.96,0:02:56.63,Default,,0,0,0,,Within one month,
+Dialogue: 0,0:02:57.18,0:02:58.38,Default,,0,0,0,,I'll help you break through.
+Dialogue: 0,0:02:59.70,0:03:00.20,Default,,0,0,0,,Grandpa.
+Dialogue: 0,0:03:00.60,0:03:03.12,Default,,0,0,0,,I need you to make a trip first.
+Dialogue: 0,0:03:03.77,0:03:06.86,Default,,0,0,0,,Take this jade token to Xu Han in the capital.
+Dialogue: 0,0:03:10.38,0:03:11.02,Default,,0,0,0,,Yunxiao.
+Dialogue: 0,0:03:11.38,0:03:13.47,Default,,0,0,0,,You're getting harder and harder to read.
+Dialogue: 0,0:03:22.26,0:03:22.90,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:03:23.09,0:03:25.40,Default,,0,0,0,,What can we do for you?
+Dialogue: 0,0:03:30.76,0:03:32.52,Default,,0,0,0,,What place is that over there?
+Dialogue: 0,0:03:35.72,0:03:36.65,Default,,0,0,0,,Your Highness,
+Dialogue: 0,0:03:36.80,0:03:38.06,Default,,0,0,0,,that's the Qiyun Mountains.
+Dialogue: 0,0:03:38.46,0:03:39.98,Default,,0,0,0,,I hear they're crawling with Demon Beasts.
+Dialogue: 0,0:03:40.34,0:03:43.11,Default,,0,0,0,,Most hunters only stay near the outskirts.
+Dialogue: 0,0:03:43.52,0:03:44.42,Default,,0,0,0,,Demon Beasts?
+Dialogue: 0,0:03:44.89,0:03:46.90,Default,,0,0,0,,Are there any sects or clans there?
+Dialogue: 0,0:03:47.18,0:03:48.46,Default,,0,0,0,,I'm not sure.
+Dialogue: 0,0:03:48.64,0:03:49.38,Default,,0,0,0,,But
+Dialogue: 0,0:03:49.49,0:03:52.94,Default,,0,0,0,,I heard that people often meet powerful masters there.
+Dialogue: 0,0:03:53.48,0:03:55.03,Default,,0,0,0,,Judging by the spiritual energy there,
+Dialogue: 0,0:03:55.40,0:03:57.01,Default,,0,0,0,,they can't be that powerful.
+Dialogue: 0,0:03:57.54,0:03:59.28,Default,,0,0,0,,We'll borrow their spiritual energy for now.
+Dialogue: 0,0:03:59.82,0:04:00.38,Default,,0,0,0,,Young Master Yunxiao,
+Dialogue: 0,0:04:00.50,0:04:02.07,Default,,0,0,0,,you can borrow spiritual energy?
+Dialogue: 0,0:04:03.76,0:04:04.54,Default,,0,0,0,,Why not?
+Dialogue: 0,0:04:04.96,0:04:06.35,Default,,0,0,0,,The Student Army that came with me
+Dialogue: 0,0:04:06.49,0:04:07.80,Default,,0,0,0,,has been reorganized as the Tianshu Unit.
+Dialogue: 0,0:04:08.12,0:04:10.94,Default,,0,0,0,,Have them set up these three formations.
+Dialogue: 0,0:04:21.48,0:04:21.86,Default,,0,0,0,,Young...
+Dialogue: 0,0:04:21.86,0:04:22.58,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:04:22.81,0:04:24.13,Default,,0,0,0,,These formations are way too advanced.
+Dialogue: 0,0:04:24.27,0:04:27.11,Default,,0,0,0,,I'm only a Second-Tier Alchemist.\NI can barely understand them.
+Dialogue: 0,0:04:27.31,0:04:28.74,Default,,0,0,0,,Can they really set them up?
+Dialogue: 0,0:04:29.19,0:04:30.02,Default,,0,0,0,,You don't need to understand them.
+Dialogue: 0,0:04:30.33,0:04:31.40,Default,,0,0,0,,Just act as the central link.
+Dialogue: 0,0:04:31.78,0:04:33.66,Default,,0,0,0,,Follow my diagrams and instructions exactly.
+Dialogue: 0,0:04:33.80,0:04:35.32,Default,,0,0,0,,Direct the Tianshu Unit
+Dialogue: 0,0:04:35.42,0:04:36.49,Default,,0,0,0,,and have them copy the formations.
+Dialogue: 0,0:04:36.49,0:04:37.14,Default,,0,0,0,,Chief Clerk Wu.
+Dialogue: 0,0:04:37.39,0:04:38.53,Default,,0,0,0,,Give Jia Rong whatever resources he needs.
+Dialogue: 0,0:04:38.73,0:04:40.31,Default,,0,0,0,,Spare no expense.
+Dialogue: 0,0:04:40.34,0:04:42.22,Default,,0,0,0,,- Yes. - I'll do everything I can.
+Dialogue: 0,0:04:51.39,0:04:52.00,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:04:52.83,0:04:54.42,Default,,0,0,0,,Treasure Pavilion and Tianyuan Commerce
+Dialogue: 0,0:04:55.04,0:04:56.50,Default,,0,0,0,,just delivered their first shipments.
+Dialogue: 0,0:04:58.17,0:04:58.62,Default,,0,0,0,,Perfect.
+Dialogue: 0,0:04:58.95,0:05:00.29,Default,,0,0,0,,The City Lord's Manor needs a steward.
+Dialogue: 0,0:05:00.71,0:05:01.78,Default,,0,0,0,,Meng Wu, you'll do it.
+Dialogue: 0,0:05:02.34,0:05:02.59,Default,,0,0,0,,What?
+Dialogue: 0,0:05:03.09,0:05:03.67,Default,,0,0,0,,A steward?
+Dialogue: 0,0:05:03.86,0:05:04.60,Default,,0,0,0,,No, no.
+Dialogue: 0,0:05:04.88,0:05:05.94,Default,,0,0,0,,I can't handle that.
+Dialogue: 0,0:05:06.20,0:05:06.92,Default,,0,0,0,,It's such an important...
+Dialogue: 0,0:05:06.92,0:05:07.50,Default,,0,0,0,,All right.
+Dialogue: 0,0:05:07.80,0:05:09.02,Default,,0,0,0,,If I say you can do it, you can.
+Dialogue: 0,0:05:14.23,0:05:17.44,Default,,0,0,0,,Being his steward means handling his daily needs.
+Dialogue: 0,0:05:17.86,0:05:18.31,Default,,0,0,0,,Wait...
+Dialogue: 0,0:05:18.53,0:05:19.14,Default,,0,0,0,,Could it be...
+Dialogue: 0,0:05:19.62,0:05:20.93,Default,,0,0,0,,Does Young Master Yunxiao like me?
+Dialogue: 0,0:05:21.82,0:05:22.53,Default,,0,0,0,,No, no.
+Dialogue: 0,0:05:22.79,0:05:23.78,Default,,0,0,0,,That's impossible.
+Dialogue: 0,0:05:24.14,0:05:26.20,Default,,0,0,0,,Beauties like Ms. Luo and Princess Ruxue
+Dialogue: 0,0:05:26.56,0:05:28.04,Default,,0,0,0,,are the ones worthy of him.
+Dialogue: 0,0:05:28.16,0:05:29.34,Default,,0,0,0,,Who am I compared to them?
+Dialogue: 0,0:05:30.52,0:05:30.76,Default,,0,0,0,,But...
+Dialogue: 0,0:05:31.23,0:05:32.24,Default,,0,0,0,,What if he likes me?
+Dialogue: 0,0:05:32.93,0:05:33.54,Default,,0,0,0,,Oh, my...
+Dialogue: 0,0:05:33.97,0:05:34.94,Default,,0,0,0,,What if Young Master Yunxiao
+Dialogue: 0,0:05:35.24,0:05:36.92,Default,,0,0,0,,asks me to share his bed?
+Dialogue: 0,0:05:38.18,0:05:38.73,Default,,0,0,0,,Well...
+Dialogue: 0,0:05:39.15,0:05:40.50,Default,,0,0,0,,I guess I'll have to say yes.
+Dialogue: 0,0:05:40.67,0:05:42.06,Default,,0,0,0,,What else can I do?
+Dialogue: 0,0:05:42.17,0:05:42.95,Default,,0,0,0,,Say yes?
+Dialogue: 0,0:05:43.08,0:05:43.66,Default,,0,0,0,,Say yes to who?
+Dialogue: 0,0:05:43.66,0:05:44.18,Default,,0,0,0,,Sis?
+Dialogue: 0,0:05:44.60,0:05:45.25,Default,,0,0,0,,Why is your face so red?
+Dialogue: 0,0:05:45.77,0:05:46.58,Default,,0,0,0,,Got a fever again?
+Dialogue: 0,0:05:46.77,0:05:48.98,Default,,0,0,0,,You've been acting weird lately.
+Dialogue: 0,0:05:50.34,0:05:51.14,Default,,0,0,0,,Meng Bai!
+Dialogue: 0,0:05:51.26,0:05:52.39,Default,,0,0,0,,Are you asking for a beating?
+Dialogue: 0,0:05:53.83,0:05:55.22,Default,,0,0,0,,Come on, sis!
+Dialogue: 0,0:05:59.09,0:06:00.21,Default,,0,0,0,,30,000 mid-grade Origin Stones!
+Dialogue: 0,0:06:02.50,0:06:05.43,Default,,0,0,0,,Old Yin's been acting weird lately.
+Dialogue: 0,0:06:05.84,0:06:07.78,Default,,0,0,0,,A mere kid for a City Lord.
+Dialogue: 0,0:06:07.98,0:06:09.62,Default,,0,0,0,,Why suck up to him this much?
+Dialogue: 0,0:06:10.76,0:06:12.76,Default,,0,0,0,,30,000 mid-grade Origin Stones, going once!
+Dialogue: 0,0:06:13.22,0:06:16.61,Default,,0,0,0,,The Violet Spirit Pill is a rare Tier-Four Pill.
+Dialogue: 0,0:06:16.92,0:06:18.38,Default,,0,0,0,,Any higher bids?
+Dialogue: 0,0:06:19.18,0:06:19.86,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:06:20.13,0:06:21.15,Default,,0,0,0,,You're finally here.
+Dialogue: 0,0:06:21.30,0:06:22.69,Default,,0,0,0,,You almost missed it.
+Dialogue: 0,0:06:22.94,0:06:25.29,Default,,0,0,0,,The next item is the Five Elements Cauldron.
+Dialogue: 0,0:06:25.72,0:06:28.76,Default,,0,0,0,,Guess timing beats being early.
+Dialogue: 0,0:06:29.45,0:06:31.64,Default,,0,0,0,,This is the Tier-Five Five Elements Cauldron.
+Dialogue: 0,0:06:31.93,0:06:33.69,Default,,0,0,0,,It was personally crafted
+Dialogue: 0,0:06:33.69,0:06:35.70,Default,,0,0,0,,by Ninth-Tier Grandmaster Gu Feiyang.
+Dialogue: 0,0:06:35.94,0:06:38.58,Default,,0,0,0,,It holds the complete Five Elements Intent.
+Dialogue: 0,0:06:38.87,0:06:39.74,Default,,0,0,0,,Whether for alchemy
+Dialogue: 0,0:06:39.74,0:06:40.72,Default,,0,0,0,,or cultivation,
+Dialogue: 0,0:06:40.90,0:06:42.47,Default,,0,0,0,,it's an incredible aid.
+Dialogue: 0,0:06:43.02,0:06:43.50,Default,,0,0,0,,What?
+Dialogue: 0,0:06:43.73,0:06:45.08,Default,,0,0,0,,The complete Five Elements Intent?
+Dialogue: 0,0:06:45.36,0:06:46.50,Default,,0,0,0,,That's insane.
+Dialogue: 0,0:06:46.65,0:06:48.02,Default,,0,0,0,,If I could comprehend it,
+Dialogue: 0,0:06:48.27,0:06:50.54,Default,,0,0,0,,I could reach the Peak Five Elements Realm.
+Dialogue: 0,0:06:51.00,0:06:51.90,Default,,0,0,0,,Of course.
+Dialogue: 0,0:06:52.36,0:06:54.52,Default,,0,0,0,,Lord Gu Feiyang, the world's strongest,
+Dialogue: 0,0:06:54.52,0:06:55.53,Default,,0,0,0,,crafted it himself.
+Dialogue: 0,0:06:56.23,0:06:56.82,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:06:57.14,0:06:58.26,Default,,0,0,0,,This Five Elements Cauldron
+Dialogue: 0,0:06:58.26,0:07:01.38,Default,,0,0,0,,is one of today's most prized items.
+Dialogue: 0,0:07:01.85,0:07:03.74,Default,,0,0,0,,Its value is beyond measure.
+Dialogue: 0,0:07:04.11,0:07:04.90,Default,,0,0,0,,There's no opening bid.
+Dialogue: 0,0:07:05.22,0:07:07.06,Default,,0,0,0,,Bid whatever you like.
+Dialogue: 0,0:07:07.57,0:07:09.19,Default,,0,0,0,,So it really belonged to that great lord.
+Dialogue: 0,0:07:11.30,0:07:12.74,Default,,0,0,0,,This Five Elements Cauldron
+Dialogue: 0,0:07:12.86,0:07:14.62,Default,,0,0,0,,will draw some fierce bidding.
+Dialogue: 0,0:07:15.99,0:07:16.90,Default,,0,0,0,,No matter what,
+Dialogue: 0,0:07:17.22,0:07:18.51,Default,,0,0,0,,I'm getting it.
+Dialogue: 0,0:07:19.22,0:07:20.39,Default,,0,0,0,,10,000 mid-grade Origin Stones!
+Dialogue: 0,0:07:21.03,0:07:22.93,Default,,0,0,0,,You think 10,000 will buy it?
+Dialogue: 0,0:07:23.03,0:07:24.94,Default,,0,0,0,,If you're broke, don't embarrass yourself!
+Dialogue: 0,0:07:25.43,0:07:27.02,Default,,0,0,0,,50,000 mid-grade Origin Stones!
+Dialogue: 0,0:07:27.50,0:07:28.90,Default,,0,0,0,,50,000 won't save you from embarrassment.
+Dialogue: 0,0:07:28.90,0:07:31.45,Default,,0,0,0,,You think that can buy the Five Elements Cauldron?
+Dialogue: 0,0:07:31.59,0:07:33.14,Default,,0,0,0,,3,000 high-grade Origin Stones!
+Dialogue: 0,0:07:33.59,0:07:34.28,Default,,0,0,0,,What...
+Dialogue: 0,0:07:34.83,0:07:36.50,Default,,0,0,0,,10,000 high-grade Origin Stones!
+Dialogue: 0,0:07:36.63,0:07:37.26,Default,,0,0,0,,What?
+Dialogue: 0,0:07:37.51,0:07:38.88,Default,,0,0,0,,10,000 high-grade Origin Stones?
+Dialogue: 0,0:07:39.32,0:07:40.54,Default,,0,0,0,,Did I hear that right?
+Dialogue: 0,0:07:40.74,0:07:41.95,Default,,0,0,0,,10,000 high-grade Origin Stones
+Dialogue: 0,0:07:41.95,0:07:43.60,Default,,0,0,0,,are worth over a million mid-grade Origin Stones!
+Dialogue: 0,0:07:44.22,0:07:45.34,Default,,0,0,0,,Who's throwing money around like that?
+Dialogue: 0,0:07:45.58,0:07:46.10,Default,,0,0,0,,Shh!
+Dialogue: 0,0:07:46.10,0:07:46.98,Default,,0,0,0,,Keep your voice down.
+Dialogue: 0,0:07:47.36,0:07:49.08,Default,,0,0,0,,It's the VIP room in the center.
+Dialogue: 0,0:07:49.43,0:07:51.41,Default,,0,0,0,,That's reserved for the Firecrow Empire's royal family.
+Dialogue: 0,0:07:53.56,0:07:55.34,Default,,0,0,0,,Any higher bids?
+Dialogue: 0,0:07:55.67,0:07:57.42,Default,,0,0,0,,10,000 high-grade Origin Stones, going once!
+Dialogue: 0,0:07:57.58,0:07:59.38,Default,,0,0,0,,10,000 high-grade Origin Stones, twice!
+Dialogue: 0,0:07:59.86,0:08:00.54,Default,,0,0,0,,12,000!
+Dialogue: 0,0:08:00.89,0:08:01.54,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:08:01.62,0:08:03.26,Default,,0,0,0,,12,000 high-grade Origin Stones
+Dialogue: 0,0:08:03.42,0:08:04.62,Default,,0,0,0,,is an insane price!
+Dialogue: 0,0:08:04.74,0:08:06.02,Default,,0,0,0,,Think this through.
+Dialogue: 0,0:08:06.34,0:08:09.32,Default,,0,0,0,,If the Firecrow Empire's royal family gets that cauldron,
+Dialogue: 0,0:08:09.61,0:08:10.57,Default,,0,0,0,,I'll never get another chance.
+Dialogue: 0,0:08:11.10,0:08:13.66,Default,,0,0,0,,I'll need Treasure Pavilion to sell some treasures for me
+Dialogue: 0,0:08:13.75,0:08:15.24,Default,,0,0,0,,just to cover the cost.
+Dialogue: 0,0:08:16.02,0:08:18.00,Default,,0,0,0,,15,000 high-grade Origin Stones!
+Dialogue: 0,0:08:19.81,0:08:21.10,Default,,0,0,0,,I really can't go any higher now.
+Dialogue: 0,0:08:21.64,0:08:23.18,Default,,0,0,0,,If I'd known the cauldron was worth this much,
+Dialogue: 0,0:08:23.32,0:08:25.10,Default,,0,0,0,,I'd have made more in my past life.
+Dialogue: 0,0:08:25.63,0:08:26.90,Default,,0,0,0,,15,000, going once!
+Dialogue: 0,0:08:27.42,0:08:28.66,Default,,0,0,0,,15,000, twice!
+Dialogue: 0,0:08:28.66,0:08:29.36,Default,,0,0,0,,18,000!
+Dialogue: 0,0:08:33.82,0:08:35.54,Default,,0,0,0,,Who's in that VIP room?
+Dialogue: 0,0:08:36.10,0:08:38.98,Default,,0,0,0,,The Zhou Family, one of Firecrow Empire's\Nfour great families.
+Dialogue: 0,0:08:39.30,0:08:39.94,Default,,0,0,0,,The Zhou Family?
+Dialogue: 0,0:08:40.45,0:08:41.97,Default,,0,0,0,,Why do they want the Five Elements Cauldron?
+Dialogue: 0,0:08:42.55,0:08:44.50,Default,,0,0,0,,I heard their young heir, Zhou Yushan,
+Dialogue: 0,0:08:44.50,0:08:46.35,Default,,0,0,0,,recently had a major breakthrough.
+Dialogue: 0,0:08:46.67,0:08:48.58,Default,,0,0,0,,Maybe he's aiming for the Five Elements Realm.
+Dialogue: 0,0:08:48.89,0:08:50.10,Default,,0,0,0,,18,000, going once!
+Dialogue: 0,0:08:50.45,0:08:52.44,Default,,0,0,0,,The Zhous are bidding against the royals?
+Dialogue: 0,0:08:52.86,0:08:54.06,Default,,0,0,0,,Now this should be interesting.
+Dialogue: 0,0:08:54.18,0:08:55.30,Default,,0,0,0,,You can say that again.
+Dialogue: 0,0:08:55.62,0:08:57.16,Default,,0,0,0,,Let these big shots tear each other apart.
+Dialogue: 0,0:08:57.22,0:08:58.54,Default,,0,0,0,,The fiercer, the better.
+Dialogue: 0,0:08:58.75,0:09:00.29,Default,,0,0,0,,18,000, twice!
+Dialogue: 0,0:09:02.43,0:09:04.30,Default,,0,0,0,,I didn't expect that the royals want it too.
+Dialogue: 0,0:09:04.51,0:09:05.46,Default,,0,0,0,,But the Master gave us orders.
+Dialogue: 0,0:09:05.85,0:09:08.41,Default,,0,0,0,,We must bring that cauldron back.
+Dialogue: 0,0:09:10.39,0:09:11.42,Default,,0,0,0,,Stay calm.
+Dialogue: 0,0:09:11.79,0:09:13.84,Default,,0,0,0,,When the Zhou Family wants something,
+Dialogue: 0,0:09:13.93,0:09:16.09,Default,,0,0,0,,even the royals may not risk crossing us.
+Dialogue: 0,0:09:16.12,0:09:18.04,Default,,0,0,0,,18,000, three times!
+Dialogue: 0,0:09:20.71,0:09:21.58,Default,,0,0,0,,Sold!
+Dialogue: 0,0:09:25.08,0:09:26.15,Default,,0,0,0,,Finally, it's ours.
+Dialogue: 0,0:09:27.06,0:09:28.73,Default,,0,0,0,,So the Zhou Family bought it.
+Dialogue: 0,0:09:29.20,0:09:30.20,Default,,0,0,0,,Perfect.
+Dialogue: 0,0:09:30.28,0:09:31.05,Default,,0,0,0,,Just perfect.
+Dialogue: 0,0:09:31.85,0:09:33.14,Default,,0,0,0,,Thank you for your hospitality, Guardian Yin.
+Dialogue: 0,0:09:33.46,0:09:34.06,Default,,0,0,0,,I have something to take care of,
+Dialogue: 0,0:09:34.06,0:09:34.90,Default,,0,0,0,,so I'll be leaving.
+Dialogue: 0,0:09:35.18,0:09:36.66,Default,,0,0,0,,The auction isn't over yet.
+Dialogue: 0,0:09:36.77,0:09:38.31,Default,,0,0,0,,You're leaving already?
+Dialogue: 0,0:09:38.70,0:09:39.30,Default,,0,0,0,,Yes.
+Dialogue: 0,0:09:39.75,0:09:40.60,Default,,0,0,0,,Someone else
+Dialogue: 0,0:09:40.85,0:09:42.54,Default,,0,0,0,,already bought what I wanted for me.
+Dialogue: 0,0:09:46.84,0:09:47.34,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:09:47.56,0:09:48.75,Default,,0,0,0,,I need to recruit some people.
+Dialogue: 0,0:09:49.14,0:09:51.06,Default,,0,0,0,,Please post it for me under Treasure Pavilion's name.
+Dialogue: 0,0:09:51.53,0:09:52.55,Default,,0,0,0,,Rest assured, Young Master Yunxiao.
+Dialogue: 0,0:09:52.78,0:09:54.02,Default,,0,0,0,,Leave it to me.
+Dialogue: 0,0:09:54.50,0:09:55.91,Default,,0,0,0,,He just left like that?
+Dialogue: 0,0:09:56.23,0:09:58.02,Default,,0,0,0,,Didn't he leave without buying anything?
+Dialogue: 0,0:09:59.80,0:10:00.42,Default,,0,0,0,,Wait.
+Dialogue: 0,0:10:00.50,0:10:01.74,Default,,0,0,0,,Don't tell me Young Master Yunxiao wants to...
+

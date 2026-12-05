@@ -1,0 +1,123 @@
+[Script Info]
+Title: English (US)
+Original Script: Crunchyroll
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,0010,0010,0010,1
+Style: Main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Main - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Flashback_Italics - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00500000,&H00500000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: Sign_Basic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: sign_1161_25_Rap_is_a_genre_i,Arial,21,&H00F045A8,&H000000FF,&H00FFFFFF,&H00000000,-1,0,0,0,115,115,0,0,1,4,0,8,0010,0010,0018,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:02.10,0:00:05.04,Main,SAKAE,0000,0000,0000,,The bullet train will...
+Dialogue: 0,0:00:05.04,0:00:06.51,Main,SAKAE,0000,0000,0000,,Stop!
+Dialogue: 0,0:00:07.37,0:00:08.44,Sign_Basic,SIGN,0000,0000,0000,,{\fad(0,250)\an8\pos(320,88)\c&HBDEBF0&\3c&H04243D&\bord4\shad0}GRRRRRR
+Dialogue: 0,0:00:08.74,0:00:10.74,Main,SAKAE,0000,0000,0000,,Chin up, lass.
+Dialogue: 0,0:00:10.74,0:00:12.03,Main,SAIKO.J,0000,0000,0000,,Exactly!
+Dialogue: 0,0:00:12.03,0:00:15.98,Main,SAIKO.J,0000,0000,0000,,We're on a trip together as an after-party \Nfor the Railway Quiz Championship.
+Dialogue: 0,0:00:16.35,0:00:17.79,Main,AZUMA,0000,0000,0000,,It's already been a month since then.
+Dialogue: 0,0:00:17.79,0:00:20.38,Main,AZUMA,0000,0000,0000,,It was a hard battle beyond my calculation.
+Dialogue: 0,0:00:20.38,0:00:21.38,Main,SHION,0000,0000,0000,,You betcha.
+Dialogue: 0,0:00:21.38,0:00:25.42,Main,SHION,0000,0000,0000,,We ended up in the second place, \Nbut we sure did our best.
+Dialogue: 0,0:00:25.68,0:00:28.30,Main,NISHIKI,0000,0000,0000,,The pride of Omiya was on the line.
+Dialogue: 0,0:00:28.30,0:00:30.38,Main,NISHIKI,0000,0000,0000,,It's pointless if we didn't come in first.
+Dialogue: 0,0:00:30.38,0:00:33.94,Main,NISHIKI,0000,0000,0000,,Us losing means Omiya doesn't \Nhave anything worth to look at,
+Dialogue: 0,0:00:33.94,0:00:36.23,Main,,0000,0000,0000,,and it also means I'm worthless...
+Dialogue: 0,0:00:36.23,0:00:40.42,Main,SAKAE,0000,0000,0000,,Like I said, Omiya has its good points.
+Dialogue: 0,0:00:40.42,0:00:42.91,Main,SAKAE,0000,0000,0000,,Like the bullet trains stop at Omiya!
+Dialogue: 0,0:00:42.91,0:00:43.82,Main,SAIKO.J,0000,0000,0000,,That's right.
+Dialogue: 0,0:00:43.82,0:00:46.14,Main,SAIKO.J,0000,0000,0000,,At least we're not behind Urawa.
+Dialogue: 0,0:00:46.14,0:00:47.98,Main,NISHIKI,0000,0000,0000,,The prefectural government \Noffice is in Urawa.
+Dialogue: 0,0:00:47.98,0:00:50.03,Main,NISHIKI,0000,0000,0000,,When you think of soccer, \NUrawa Reds is more famous.
+Dialogue: 0,0:00:50.03,0:00:52.86,Main,NISHIKI,0000,0000,0000,,Season 2's protagonists are not us, either...
+Dialogue: 0,0:00:53.39,0:00:54.46,Main,SAKAE,0000,0000,0000,,Oh, no!
+Dialogue: 0,0:00:54.46,0:00:56.49,Main,SAKAE,0000,0000,0000,,There goes lass's bad habit!
+Dialogue: 0,0:00:56.49,0:00:59.58,Main,AZUMA,0000,0000,0000,,Once it starts, she'll be in a \Nbad mood for a week, at least.
+Dialogue: 0,0:00:59.89,0:01:03.53,Main,SHION,0000,0000,0000,,Since she's usually so proud, \Nthe gap is too much to bear.
+Dialogue: 0,0:01:03.53,0:01:06.57,Main,SAIKO.J,0000,0000,0000,,Girls, we'll console her with all our might!
+Dialogue: 0,0:01:06.57,0:01:07.67,Sign_Basic,SIGN,0000,0000,0000,,{\fad(0,225)\c&H022DC2&\3c&HD2FFF9&\shad0\bord4\b1\fs40\frz332.1\pos(216,112)}Yeah!
+Dialogue: 0,0:01:06.57,0:01:08.23,Main,GIRLS,0000,0000,0000,,Yeah!
+Dialogue: 0,0:01:08.23,0:01:12.47,Sign_Basic,Sign,0000,0000,0000,,{\fnImpact\b1\fs30\shad0\3c&H8C6DF7&\fsp3\bord3\pos(320,60)}Episode 13
+Dialogue: 0,0:01:08.23,0:01:12.47,Sign_Basic,Sign,0000,0000,0000,,{\fnImpact\b1\fs30\shad0\3c&H8C6DF7&\fsp3\bord3\pos(320,310)}"A Bonus"
+Dialogue: 0,0:01:08.35,0:01:11.13,Main,SIGN,0000,0000,0000,,Episode 13: "A Bonus."
+Dialogue: 0,0:01:13.02,0:01:14.93,Main,SAIKO.J,0000,0000,0000,,I'll start.
+Dialogue: 0,0:01:14.93,0:01:17.81,Main,SAIKO.J,0000,0000,0000,,Omiya has a lot of great places.
+Dialogue: 0,0:01:17.81,0:01:20.95,Main,SAIKO.J,0000,0000,0000,,We all went to the Omiya Park \Ntogether in the spring, remember?
+Dialogue: 0,0:01:20.95,0:01:23.92,Main,SIGN,0000,0000,0000,,{\pos(196,270.667)\fs40\bord3\shad0\3c&H94F820&\c&HE0FDFC&}Omiya Park
+Dialogue: 0,0:01:20.95,0:01:23.92,Main,SAIKO.J,0000,0000,0000,,It's one of the top 100 cherry \Nblossom spots in Japan!
+Dialogue: 0,0:01:24.53,0:01:28.99,Main,NISHIKI,0000,0000,0000,,Hmph. So are Kumagaya and Nagatoro city.
+Dialogue: 0,0:01:29.49,0:01:30.19,Main,SIGN,0000,0000,0000,,{\fs40\bord3\shad0\3c&H94F820&\c&HE0FDFC&\pos(152.667,174.667)}UGH
+Dialogue: 0,0:01:29.74,0:01:31.14,Main,AZUMA,0000,0000,0000,,It's my turn.
+Dialogue: 0,0:01:31.14,0:01:33.29,Main,AZUMA,0000,0000,0000,,Let's strike with a fact she can't refute.
+Dialogue: 0,0:01:33.29,0:01:37.38,Main,AZUMA,0000,0000,0000,,You can register your car with Omiya numbers, \Nbut not with Urawa numbers.
+Dialogue: 0,0:01:35.09,0:01:38.50,Main,SIGN,0000,0000,0000,,{\pos(239.333,127.333)\c&H26432F&\3c&HF4F5F4&\shad0\b1}Omiya 500
+Dialogue: 0,0:01:37.38,0:01:41.31,Main,AZUMA,0000,0000,0000,,Which means, whether they like it or not, \NUrawa people must use Omiya numbers.
+Dialogue: 0,0:01:41.31,0:01:43.46,Main,AZUMA,0000,0000,0000,,Urawa has yielded to Omiya!
+Dialogue: 0,0:01:43.46,0:01:45.62,Main,SAKAE,0000,0000,0000,,That right there is an irrefutable fact.
+Dialogue: 0,0:01:45.62,0:01:46.54,Main,NISHIKI,0000,0000,0000,,Humph!
+Dialogue: 0,0:01:46.85,0:01:48.64,Main,SAKAE,0000,0000,0000,,I guess I'll go.
+Dialogue: 0,0:01:48.64,0:01:50.59,Main,SAKAE,0000,0000,0000,,There's Seiganji hot spring!
+Dialogue: 0,0:01:50.59,0:01:52.08,Main,SAIKO.J,0000,0000,0000,,Advertising again...
+Dialogue: 0,0:01:53.10,0:01:57.55,Main,SHION,0000,0000,0000,,Well then, I'll use B-grade \Ngourmet everyone's talking about.
+Dialogue: 0,0:01:57.55,0:02:00.51,Main,SHION,0000,0000,0000,,There's Omiya napolitana and eel crackers.
+Dialogue: 0,0:01:59.85,0:02:01.79,Sign_Basic,SIGN (bottle),0000,0000,0000,,{\an8\fnArial\b1\fs20\3c&HAB6D0A&\shad0}Bon Cider
+Dialogue: 0,0:02:00.51,0:02:03.84,Main,SHION,0000,0000,0000,,Bon cider is fashionable, I highly recommend!
+Dialogue: 0,0:02:04.82,0:02:06.12,Main,NKISHIKI,0000,0000,0000,,Girls...
+Dialogue: 0,0:02:07.22,0:02:08.86,Main,NKISHIKI,0000,0000,0000,,I'm sorry for acting silly,
+Dialogue: 0,0:02:08.86,0:02:11.63,Main,,0000,0000,0000,,saying stuff like we weren't first place \Nor Omiya is inferior to Urawa.
+Dialogue: 0,0:02:11.63,0:02:12.78,Main,SAIKO.J,0000,0000,0000,,Lass...
+Dialogue: 0,0:02:12.78,0:02:17.06,Main,NISHIKI,0000,0000,0000,,I have these wonderful friends with me.
+Dialogue: 0,0:02:17.06,0:02:20.37,Main,NISHIKI,0000,0000,0000,,You all are Omiya's pride and my pride!
+Dialogue: 0,0:02:20.37,0:02:22.81,Main,SAKAE,0000,0000,0000,,Shucks, you're going to make me cry.
+Dialogue: 0,0:02:22.81,0:02:28.54,Main,NISHIKI,0000,0000,0000,,We'll win the Railway Quiz Championship next \Nyear for sure, and we'll show those Urawa folks!
+Dialogue: 0,0:02:28.54,0:02:29.98,Main,NISHIKI,0000,0000,0000,,Well, then!
+Dialogue: 0,0:02:29.98,0:02:33.70,Main,NISHIKI,0000,0000,0000,,Cheers for the future of Omiya and us—
+Dialogue: 0,0:02:32.15,0:02:34.85,Sign_Basic,SIGN,0000,0000,0000,,{\pos(358.667,135.333)\fs14\fax.1\frz48.92}Incoming Call
+Dialogue: 0,0:02:35.42,0:02:36.42,Main,NISHIKI,0000,0000,0000,,Who could it be?
+Dialogue: 0,0:02:36.42,0:02:38.46,Main,NISHIKI,0000,0000,0000,,Just a sec! Hello?
+Dialogue: 0,0:02:38.46,0:02:39.73,Italics,USAGI/I,0000,0000,0000,,Oh, Kin-chan?
+Dialogue: 0,0:02:39.73,0:02:40.83,Main,NISHIKI,0000,0000,0000,,Usagi-chan?!
+Dialogue: 0,0:02:40.83,0:02:41.86,Italics,USAGI/I,0000,0000,0000,,I'm sorry to call you out of nowhere.
+Dialogue: 0,0:02:41.86,0:02:42.80,Italics,USAGI/I,0000,0000,0000,,Are you busy?
+Dialogue: 0,0:02:42.80,0:02:44.46,Main,NISHIKI,0000,0000,0000,,No, not at all!
+Dialogue: 0,0:02:44.46,0:02:48.14,Italics,USAGI/I,0000,0000,0000,,Listen, Takasagoya came \Nout with a new product!
+Dialogue: 0,0:02:48.14,0:02:50.19,Italics,USAGI/I,0000,0000,0000,,I was wondering if we could eat it together!
+Dialogue: 0,0:02:50.19,0:02:51.46,Main - Top,NISHIKI,0000,0000,0000,,I'd love to!
+Dialogue: 0,0:02:50.74,0:02:53.37,Main,SAKAE,0000,0000,0000,,"We'll show those Urawa folks," huh?
+Dialogue: 0,0:02:51.46,0:02:53.94,Main - Top,NISHIKI,0000,0000,0000,,Let me arrange a transportation.
+Dialogue: 0,0:02:53.82,0:02:56.01,Main,AZUMA,0000,0000,0000,,We're not likely to win next year, either.
+Dialogue: 0,0:02:53.94,0:02:56.01,Main - Top,NISHIKI,0000,0000,0000,,I should be there by this evening.
+Dialogue: 0,0:02:56.92,0:02:58.28,Main,SAIKO.J,0000,0000,0000,,You traitor!
+Dialogue: 0,0:02:59.43,0:03:00.68,Main,SHION,0000,0000,0000,,Yum!
+Dialogue: 0,0:03:00.74,0:03:06.17,Sign_Basic,SIGN (bottom right),0000,0000,0000,,{\fad(375,775)\pos(572,305)\b1\c&HB400E8&\3c&HFFFFF4&\4c&H9E00DF&}Musasi-no!
+Dialogue: 0,0:03:02.50,0:03:05.72,Narration,NARRATOR,0000,0000,0000,,Let us begin the Usagi-chan Gymnastics.
+Dialogue: 0,0:03:14.67,0:03:18.01,Narration,NARRATOR,0000,0000,0000,,Raise your arms up and start \Nby stretching your whole body.
+Dialogue: 0,0:03:19.64,0:03:23.58,Narration,NARRATOR,0000,0000,0000,,And one, two, three, four...
+Dialogue: 0,0:03:24.63,0:03:28.09,Narration,NARRATOR,0000,0000,0000,,Fully stretch your spine. \NNow, moving on to arms and legs.
+Dialogue: 0,0:03:28.09,0:03:30.01,Narration,NARRATOR,0000,0000,0000,,Let's try and feel how Usagi-chan feels...
+

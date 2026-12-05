@@ -1,0 +1,1438 @@
+[Script Info]
+Title: English (US)
+Original Script: shoprojp  [http://www.crunchyroll.com/user/shoprojp]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,20,20,20,0
+Style: Main - Italics,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,20,20,20,0
+Style: Main - Top,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,8,10,10,20,0
+Style: Main - Top + Italics,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,8,10,10,20,0
+Style: Flashback,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00400000,&HA0400000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,1
+Style: Flashback - Italics,Gandhi Sans,24,&H00FFFFFF,&H000000FF,&H00400000,&HA0400000,-1,-1,0,0,100,100,0,0,1,1.2,0.5,2,10,10,20,1
+Style: Sign_Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&HA0000000,0,0,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:30.93,0:00:33.65,Main - Italics,Narration,0,0,0,,I awaken abruptly.
+Dialogue: 0,0:00:34.52,0:00:36.88,Main - Italics,Narration,0,0,0,,There's a field as far as the eye can see.
+Dialogue: 0,0:00:37.67,0:00:43.59,Main - Italics,Narration,0,0,0,,Next to my shadow, \Na silhouette not mine wavers.
+Dialogue: 0,0:00:44.65,0:00:45.97,Main - Italics,Narration,0,0,0,,That's right...
+Dialogue: 0,0:00:45.97,0:00:47.78,Main - Italics,Narration,0,0,0,,I came here to play.
+Dialogue: 0,0:00:48.89,0:00:52.29,Main - Italics,Narration,0,0,0,,My shadow holds hands with the silhouette.
+Dialogue: 0,0:00:53.58,0:00:57.36,Main - Italics,Narration,0,0,0,,We walk out into the vast field.
+Dialogue: 0,0:01:03.90,0:01:05.24,Default,Umi,0,0,0,,Once more...
+Dialogue: 0,0:02:58.91,0:03:00.56,Default,Umi,0,0,0,,Hello?
+Dialogue: 0,0:03:01.49,0:03:03.56,Default,Umi,0,0,0,,Wake up!
+Dialogue: 0,0:03:03.56,0:03:04.95,Default,Umi,0,0,0,,Come on.
+Dialogue: 0,0:03:05.42,0:03:07.27,Default,Umi,0,0,0,,Hello!
+Dialogue: 0,0:03:12.03,0:03:13.53,Default,Umi,0,0,0,,You're finally up.
+Dialogue: 0,0:03:13.79,0:03:17.29,Default,Umi,0,0,0,,You need to start waking \Nup on your own, Hairi-san.
+Dialogue: 0,0:03:17.29,0:03:19.08,Default,Hairi,0,0,0,,Morning, Umi-chan.
+Dialogue: 0,0:03:19.08,0:03:20.14,Default,Umi,0,0,0,,Hurry up.
+Dialogue: 0,0:03:20.14,0:03:21.89,Default,Umi,0,0,0,,The food's gonna get cold.
+Dialogue: 0,0:03:24.42,0:03:27.34,Default,Hairi,0,0,0,,Has Umi-chan always talked like that?
+Dialogue: 0,0:03:27.34,0:03:31.84,Default,Hairi,0,0,0,,Wait, I just met her yesterday. \NWhat am I even saying?
+Dialogue: 0,0:03:37.66,0:03:39.08,Default,All,0,0,0,,Let's eat.
+Dialogue: 0,0:03:44.87,0:03:46.36,Default,Umi,0,0,0,,It's not good...
+Dialogue: 0,0:03:46.34,0:03:48.63,Default,Kyouko,0,0,0,,You can take a break if you want.
+Dialogue: 0,0:03:51.56,0:03:54.64,Default,Kyouko,0,0,0,,I'll ask you for help with the shed later.
+Dialogue: 0,0:03:55.21,0:03:57.48,Default,Kyouko,0,0,0,,Why not enjoy the island?
+Dialogue: 0,0:03:57.48,0:03:59.98,Default,Kyouko,0,0,0,,You might meet someone special.
+Dialogue: 0,0:04:03.25,0:04:06.37,Default,Hairi,0,0,0,,Someone special, huh?
+Dialogue: 0,0:04:13.95,0:04:16.86,Default,Hairi,0,0,0,,She's just asleep, right?
+Dialogue: 0,0:04:20.47,0:04:21.77,Default,Hairi,0,0,0,,Seriously...
+Dialogue: 0,0:04:21.77,0:04:23.82,Default,Hairi,0,0,0,,How is it so safe out here?
+Dialogue: 0,0:04:28.14,0:04:29.12,Default,Hairi,0,0,0,,A dog?
+Dialogue: 0,0:04:34.68,0:04:35.47,Default,Hairi,0,0,0,,Careful!
+Dialogue: 0,0:04:48.42,0:04:49.62,Default,Hairi,0,0,0,,Uh...
+Dialogue: 0,0:04:51.22,0:04:52.28,Default,Hairi,0,0,0,,Morning.
+Dialogue: 0,0:04:53.26,0:04:55.05,Default,Ai,0,0,0,,Wh-Wh-Wh-Wh-Who are you?!
+Dialogue: 0,0:04:55.05,0:04:57.29,Default,Ai,0,0,0,,Why are you holding me?!
+Dialogue: 0,0:04:58.27,0:05:01.06,Default,Ai,0,0,0,,A-Are you going to have your way with me?
+Dialogue: 0,0:05:01.06,0:05:03.62,Default,Ai,0,0,0,,Please go slow at first!
+Dialogue: 0,0:05:03.62,0:05:06.24,Default,Hairi,0,0,0,,So I can be aggressive eventually?
+Dialogue: 0,0:05:06.24,0:05:08.25,Default,Ai,0,0,0,,Of course not!
+Dialogue: 0,0:05:12.96,0:05:14.94,Default,Ai,0,0,0,,Takahara Hairi?
+Dialogue: 0,0:05:14.94,0:05:16.22,Default,Ai,0,0,0,,Weird name.
+Dialogue: 0,0:05:16.22,0:05:18.47,Default,Hairi,0,0,0,,You can take it up with my parents.
+Dialogue: 0,0:05:18.47,0:05:20.58,Default,Ai,0,0,0,,And you're going through your grandma's stuff?
+Dialogue: 0,0:05:20.58,0:05:22.79,Default,Ai,0,0,0,,You'll be here a long time then, huh?
+Dialogue: 0,0:05:22.79,0:05:23.92,Default,Hairi,0,0,0,,For a while.
+Dialogue: 0,0:05:24.90,0:05:27.66,Default,Hairi,0,0,0,,Do you have to be so blatantly \Ncreeped out by me?
+Dialogue: 0,0:05:27.66,0:05:29.73,Default,Hairi,0,0,0,,I'm not that emotionally secure.
+Dialogue: 0,0:05:29.73,0:05:31.77,Default,Ai,0,0,0,,How could I {\i1}not{\i0} be creeped out?
+Dialogue: 0,0:05:31.77,0:05:34.16,Default,Ai,0,0,0,,You attacked me in my sleep.
+Dialogue: 0,0:05:34.16,0:05:35.31,Default,Hairi,0,0,0,,I never attacked you.
+Dialogue: 0,0:05:35.31,0:05:39.18,Default,Ai,0,0,0,,Anyway, if you see me \Nsleeping, leave me alone.
+Dialogue: 0,0:05:39.95,0:05:41.30,Default,Ai,0,0,0,,Oh, crap!
+Dialogue: 0,0:05:41.30,0:05:42.34,Default,Ai,0,0,0,,It's two!
+Dialogue: 0,0:05:42.34,0:05:43.99,Default,Ai,0,0,0,,I'm late for work!
+Dialogue: 0,0:05:44.57,0:05:46.26,Default,Ai,0,0,0,,Inari! Let's go!
+Dialogue: 0,0:05:46.26,0:05:47.03,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:05:52.14,0:05:53.38,Default,Hairi,0,0,0,,It's two?
+Dialogue: 0,0:05:56.46,0:05:58.24,Default,Hairi,0,0,0,,How did she know?
+Dialogue: 0,0:06:03.06,0:06:05.08,Default,Juliet,0,0,0,,I don't recognize him.
+Dialogue: 0,0:06:06.93,0:06:11.31,Default,Misaki,0,0,0,,Then he must be Shocking Taka,\N the host who lost his charm!
+Dialogue: 0,0:06:11.31,0:06:12.21,Default,Hairi,0,0,0,,What?!
+Dialogue: 0,0:06:12.21,0:06:14.64,Default,Reiko,0,0,0,,I heard that's your professional name.
+Dialogue: 0,0:06:14.64,0:06:15.34,Default,Hairi,0,0,0,,From who?!
+Dialogue: 0,0:06:15.70,0:06:17.22,Default,All,0,0,0,,From Grandma Kido!
+Dialogue: 0,0:06:19.54,0:06:22.60,Flashback,Kido,0,0,0,,Who's the host who's lost his charm?
+Dialogue: 0,0:06:23.06,0:06:24.20,Default,Hairi,0,0,0,,The lady from the ferry!
+Dialogue: 0,0:06:26.13,0:06:28.02,Main - Italics,Miki,0,0,0,,Takahara Hairi-kun.
+Dialogue: 0,0:06:28.51,0:06:32.72,Main - Italics,Miki,0,0,0,,Takahara Hairi-kun, who's been on \Nthe island since the day before yesterday,
+Dialogue: 0,0:06:32.72,0:06:34.36,Main - Italics,Miki,0,0,0,,please come to the office.
+Dialogue: 0,0:06:34.36,0:06:35.96,Default,Hairi,0,0,0,,Huh? Me?
+Dialogue: 0,0:06:35.96,0:06:38.56,Default,Juliet,0,0,0,,She's calling you, Shocking Taka.
+Dialogue: 0,0:06:38.56,0:06:40.70,Default,Misaki,0,0,0,,What have you gotten into, Shocking Taka?
+Dialogue: 0,0:06:40.70,0:06:43.30,Default,Reiko,0,0,0,,You shouldn't make her wait, Shocking Taka.
+Dialogue: 0,0:06:43.30,0:06:45.71,Default,Hairi,0,0,0,,Could you please stop calling me that?
+Dialogue: 0,0:06:47.76,0:06:50.23,Default,Hairi,0,0,0,,A welcome party?
+Dialogue: 0,0:06:50.23,0:06:50.92,Default,Hairi,0,0,0,,For me?
+Dialogue: 0,0:06:50.92,0:06:56.18,Default,Miki,0,0,0,,We call long-time visitors\Nto the island migratory folks.
+Dialogue: 0,0:06:56.18,0:06:58.13,Default,Miki,0,0,0,,A tradition of welcoming people like you.
+Dialogue: 0,0:06:58.13,0:07:00.50,Default,Ryoichi,0,0,0,,So, yeah, just let us do this for you.
+Dialogue: 0,0:07:00.50,0:07:03.03,Default,Ryoichi,0,0,0,,Torishirojima is kind to its guests.
+Dialogue: 0,0:07:03.41,0:07:05.74,Default,Miki,0,0,0,,Shut up and get dressed.
+Dialogue: 0,0:07:09.64,0:07:14.36,Default,Hairi,0,0,0,,Hey, is it all right if I bring \Na plus one to this welcoming party?
+Dialogue: 0,0:07:14.75,0:07:16.02,Default,Miki,0,0,0,,Not a problem.
+Dialogue: 0,0:07:16.02,0:07:19.84,Default,Miki,0,0,0,,Everyone on the island is basically family.
+Dialogue: 0,0:07:19.84,0:07:21.28,Default,Umi,0,0,0,,Excuse me?
+Dialogue: 0,0:07:21.28,0:07:23.22,Default,Umi,0,0,0,,Why would I go?
+Dialogue: 0,0:07:23.22,0:07:25.10,Default,Umi,0,0,0,,You can go by yourself.
+Dialogue: 0,0:07:25.10,0:07:26.55,Default,Hairi,0,0,0,,Oh, don't say that.
+Dialogue: 0,0:07:26.55,0:07:29.12,Default,Hairi,0,0,0,,Let's get to know the islanders better.
+Dialogue: 0,0:07:35.77,0:07:39.51,Sign_Default,Text,0,0,0,,{\fnTimes New Roman\b1\fs20\shad0\move(307.139,235.469,307.139,149.469)\c&H42453E&\3c&HA7B2B3&}Reserved
+Dialogue: 0,0:07:37.30,0:07:39.51,Default,Ao,0,0,0,,Welcome to Torishirojima!
+Dialogue: 0,0:07:39.51,0:07:42.67,Default,Ryoichi,0,0,0,,Welcome to Torishirojima Island!
+Dialogue: 0,0:07:42.67,0:07:43.68,Default,Tenzen,0,0,0,,Greetings.
+Dialogue: 0,0:07:46.93,0:07:48.29,Default,Ao,0,0,0,,Nice to meet you.
+Dialogue: 0,0:07:48.29,0:07:49.99,Default,Ao,0,0,0,,I'm Sorakado Ao.
+Dialogue: 0,0:07:49.99,0:07:51.35,Default,Ao,0,0,0,,Wait, it's you!
+Dialogue: 0,0:07:51.35,0:07:53.80,Default,Ryoichi,0,0,0,,Wait, what? You know each other already?
+Dialogue: 0,0:07:53.80,0:07:56.26,Default,Ao,0,0,0,,He nearly had his way with \Nme while I was asleep!
+Dialogue: 0,0:07:56.26,0:07:56.94,Default,Tenzen,0,0,0,,Oh?
+Dialogue: 0,0:07:56.94,0:07:57.75,Default,Ryoichi,0,0,0,,Nice going.
+Dialogue: 0,0:07:59.06,0:08:00.57,Default,Hairi,0,0,0,,No, I definitely didn't.
+Dialogue: 0,0:08:00.57,0:08:03.07,Default,Ao,0,0,0,,But you grabbed me!
+Dialogue: 0,0:08:03.07,0:08:04.15,Default,Tenzen,0,0,0,,Oh?
+Dialogue: 0,0:08:04.15,0:08:05.16,Default,Ryoichi,0,0,0,,Not bad.
+Dialogue: 0,0:08:06.03,0:08:09.07,Default,Hairi,0,0,0,,Well, things might have gotten\Npretty aggressive in the end.
+Dialogue: 0,0:08:09.07,0:08:10.89,Default,Ao,0,0,0,,You should have taken it slower!
+Dialogue: 0,0:08:10.89,0:08:11.86,Default,Tenzen,0,0,0,,Oh?
+Dialogue: 0,0:08:11.86,0:08:13.00,Default,Ryoichi,0,0,0,,Nice!
+Dialogue: 0,0:08:15.77,0:08:18.17,Default,Hairi; Ao,0,0,0,,No, it wasn't like that!
+Dialogue: 0,0:08:18.17,0:08:19.99,Default,Ryoichi,0,0,0,,You're in perfect sync.
+Dialogue: 0,0:08:19.99,0:08:24.01,Default,Tenzen,0,0,0,,You're like a mixed doubles team \Nthat's been playing together for years.
+Dialogue: 0,0:08:24.01,0:08:25.12,Default,Miki,0,0,0,,Who's she?
+Dialogue: 0,0:08:25.12,0:08:26.75,Default,Hairi,0,0,0,,A relative of mine.
+Dialogue: 0,0:08:26.75,0:08:28.45,Default,Hairi,0,0,0,,We're staying at the same place.
+Dialogue: 0,0:08:33.50,0:08:34.79,Default,Umi,0,0,0,,I'm Katou Umi.
+Dialogue: 0,0:08:34.79,0:08:36.17,Default,Umi,0,0,0,,I brought this for everyone.
+Dialogue: 0,0:08:36.17,0:08:37.71,Default,Miki,0,0,0,,Fried rice, huh?
+Dialogue: 0,0:08:37.71,0:08:38.89,Default,Miki,0,0,0,,You're so polite.
+Dialogue: 0,0:08:38.89,0:08:40.66,Default,Miki,0,0,0,,I can't wait to see how you grow up.
+Dialogue: 0,0:08:42.12,0:08:42.99,Default,Hairi,0,0,0,,What's up?
+Dialogue: 0,0:08:43.62,0:08:44.67,Default,Umi,0,0,0,,Nothing.
+Dialogue: 0,0:08:44.67,0:08:46.09,Default,Umi,0,0,0,,Nothing at all.
+Dialogue: 0,0:09:08.49,0:09:09.90,Default,Hairi,0,0,0,,I'm stuffed.
+Dialogue: 0,0:09:09.90,0:09:11.82,Default,Ao,0,0,0,,Here. Water.
+Dialogue: 0,0:09:11.82,0:09:13.51,Default,Hairi,0,0,0,,Thanks, Sorakado.
+Dialogue: 0,0:09:13.99,0:09:15.36,Default,Ao,0,0,0,,Call me Ao.
+Dialogue: 0,0:09:16.44,0:09:18.48,Default,Hairi,0,0,0,,They're a fun, lively bunch.
+Dialogue: 0,0:09:19.10,0:09:21.61,Default,Ao,0,0,0,,We've been hanging out since we were little.
+Dialogue: 0,0:09:21.61,0:09:23.92,Default,Ao,0,0,0,,We also serve as the island's youth group.
+Dialogue: 0,0:09:23.92,0:09:26.29,Default,Hairi,0,0,0,,There was nothing like that back home.
+Dialogue: 0,0:09:26.29,0:09:27.81,Default,Hairi,0,0,0,,I'm a little jealous.
+Dialogue: 0,0:09:27.81,0:09:31.29,Default,Ao,0,0,0,,You can be part of the youth \Ngroup while you're on the island.
+Dialogue: 0,0:09:31.29,0:09:34.73,Default,Ao,0,0,0,,You're plenty qualified if you're \Nrelated to Grandma Katou.
+Dialogue: 0,0:09:36.42,0:09:37.79,Default,Hairi,0,0,0,,Yeah?
+Dialogue: 0,0:09:37.79,0:09:39.27,Default,Hairi,0,0,0,,That sounds nice.
+Dialogue: 0,0:09:47.95,0:09:50.54,Default,Hairi,0,0,0,,You didn't need to walk me home.
+Dialogue: 0,0:09:50.54,0:09:54.86,Default,Ao,0,0,0,,Don't be silly. What if you were to get lost?
+Dialogue: 0,0:09:54.86,0:09:56.41,Default,Hairi,0,0,0,,Pretty caring, are we?
+Dialogue: 0,0:09:56.41,0:09:58.87,Default,Ao,0,0,0,,I wouldn't want that for Umi-chan.
+Dialogue: 0,0:09:58.87,0:10:01.40,Default,Hairi,0,0,0,,Yeah... You're right.
+Dialogue: 0,0:10:01.40,0:10:04.88,Default,Hairi,0,0,0,,Once I put Umi-chan to bed, \NI'll walk you home next.
+Dialogue: 0,0:10:04.88,0:10:06.88,Default,Ao,0,0,0,,I certainly won't need that.
+Dialogue: 0,0:10:06.88,0:10:09.19,Default,Ao,0,0,0,,I grew up on this island.
+Dialogue: 0,0:10:09.19,0:10:10.66,Default,Ao,0,0,0,,No way would I get lost.
+Dialogue: 0,0:10:10.66,0:10:14.08,Default,Hairi,0,0,0,,I mean, you're a girl. You can't \Nbe walking around alone at night.
+Dialogue: 0,0:10:15.12,0:10:16.97,Default,Ao,0,0,0,,Thanks.
+Dialogue: 0,0:10:16.97,0:10:19.77,Default,Ao,0,0,0,,But there's nowhere safer than this island.
+Dialogue: 0,0:10:20.19,0:10:21.31,Default,Hairi,0,0,0,,Is it safe, though?
+Dialogue: 0,0:10:21.93,0:10:23.48,Default,Ao,0,0,0,,It is indeed.
+Dialogue: 0,0:10:37.58,0:10:38.73,Main - Italics,Hairi,0,0,0,,It's sweet...
+Dialogue: 0,0:10:38.73,0:10:41.41,Main - Italics,Hairi,0,0,0,,She definitely mistook the sugar for salt.
+Dialogue: 0,0:10:41.41,0:10:44.01,Main - Italics,Hairi,0,0,0,,Hang on, this might be her magnum opus.
+Dialogue: 0,0:10:44.01,0:10:47.43,Main - Italics,Hairi,0,0,0,,It could be a revolution for fried rice.
+Dialogue: 0,0:10:49.26,0:10:50.57,Main - Italics,Hairi,0,0,0,,Or not!
+Dialogue: 0,0:10:51.36,0:10:53.66,Default,Umi,0,0,0,,Dad, could you hand me the soy sauce?
+Dialogue: 0,0:10:53.66,0:10:54.44,Default,Hairi,0,0,0,,Wuh?
+Dialogue: 0,0:10:55.89,0:10:57.77,Default,Umi,0,0,0,,I didn't mean to call you that.
+Dialogue: 0,0:10:58.05,0:10:59.10,Default,Hairi,0,0,0,,It happens.
+Dialogue: 0,0:10:59.42,0:11:02.00,Default,Hairi,0,0,0,,Like when you call your teacher "mom."
+Dialogue: 0,0:11:02.00,0:11:03.26,Default,Umi,0,0,0,,Y-Yeah, like that.
+Dialogue: 0,0:11:03.26,0:11:04.28,Default,Umi,0,0,0,,It happens, right?
+Dialogue: 0,0:11:22.50,0:11:23.85,Default,Hairi,0,0,0,,This is only a hundred yen?
+Dialogue: 0,0:11:23.85,0:11:27.50,Default,Granny,0,0,0,,Strawberry, melon, lemon, blue Hawaii...
+Dialogue: 0,0:11:27.50,0:11:29.64,Default,Granny,0,0,0,,They all taste the same, though.
+Dialogue: 0,0:11:29.64,0:11:30.45,Default,Hairi,0,0,0,,Really?!
+Dialogue: 0,0:11:30.45,0:11:33.22,Default,Granny,0,0,0,,Come enjoy it in the living room over here.
+Dialogue: 0,0:11:33.22,0:11:36.32,Default,Granny,0,0,0,,There's a fan there. It's nice and cool.
+Dialogue: 0,0:11:36.58,0:11:39.08,Default,Hairi,0,0,0,,I guess I'll take you up on that.
+Dialogue: 0,0:11:58.31,0:12:01.72,Default,Hairi,0,0,0,,Listen... I go to an all-boys school.
+Dialogue: 0,0:12:01.72,0:12:05.40,Default,Hairi,0,0,0,,I'm not used to seeing \Ngirls in so little clothing.
+Dialogue: 0,0:12:05.40,0:12:07.50,Default,Hairi,0,0,0,,This could be a sign, though.
+Dialogue: 0,0:12:07.50,0:12:11.31,Default,Hairi,0,0,0,,Maybe you could help me build up a tolerance?
+Dialogue: 0,0:12:12.09,0:12:13.54,Default,Ao,0,0,0,,Wh-Wh-What do you mean by that?!
+Dialogue: 0,0:12:13.54,0:12:15.18,Default,Ao,0,0,0,,Are you asking me to undress?
+Dialogue: 0,0:12:15.18,0:12:20.08,Default,Ao,0,0,0,,You want me just barely covered\N to entice your desires?!
+Dialogue: 0,0:12:21.95,0:12:25.32,Default,Ao,0,0,0,,Getting my clothes wet on purpose, \Nlicking it off lustfully,
+Dialogue: 0,0:12:25.32,0:12:27.79,Default,Ao,0,0,0,,getting on top of me when I fall...
+Dialogue: 0,0:12:27.79,0:12:31.55,Default,Ao,0,0,0,,I'm not entirely uninterested \Nin boys myself, but...
+Dialogue: 0,0:12:31.55,0:12:33.83,Main - Italics,Hairi,0,0,0,,Oh boy, we've got a problem.
+Dialogue: 0,0:12:33.83,0:12:36.58,Main - Italics,Hairi,0,0,0,,Sounds like she isn't totally\Nopposed to the idea.
+Dialogue: 0,0:12:37.12,0:12:37.96,Default,Hairi,0,0,0,,By the way...
+Dialogue: 0,0:12:37.96,0:12:38.43,Default,Ao,0,0,0,,Yes?!
+Dialogue: 0,0:12:38.71,0:12:40.68,Default,Hairi,0,0,0,,Could I get some shaved ice?
+Dialogue: 0,0:12:40.68,0:12:43.43,Default,Hairi,0,0,0,,I wasted mine and I'm still thirsty.
+Dialogue: 0,0:12:52.98,0:12:54.71,Default,Ao,0,0,0,,How could you throw it on me {\i1}there{\i0}?!
+Dialogue: 0,0:12:54.71,0:12:55.86,Default,Hairi,0,0,0,,No, no aiming for that!
+Dialogue: 0,0:12:55.86,0:12:57.44,Default,Ao,0,0,0,,You little...
+Dialogue: 0,0:12:57.44,0:12:58.49,Default,Hairi,0,0,0,,Hey!
+Dialogue: 0,0:12:59.76,0:13:00.90,Default,Shiroha,0,0,0,,Scary...
+Dialogue: 0,0:13:11.54,0:13:14.15,Default,Hairi,0,0,0,,I never got my shaved ice.
+Dialogue: 0,0:13:14.76,0:13:16.66,Default,Hairi,0,0,0,,That was kinda fun, though.
+Dialogue: 0,0:13:16.66,0:13:19.44,Default,Hairi,0,0,0,,I feel like I got to let loose and be crazy.
+Dialogue: 0,0:13:23.14,0:13:26.20,Default,Hairi,0,0,0,,Smells like first love.
+Dialogue: 0,0:13:26.97,0:13:29.22,Sign_Default,Sign,0,0,0,,{\shad0\fax.2\fnArial Black\c&H8C7AF1&\3c&HFFFEFF&\pos(372.338,117.962)\frz347}Shaved Ice
+Dialogue: 0,0:13:31.81,0:13:33.61,Default,Hairi,0,0,0,,The shaved ice here is great.
+Dialogue: 0,0:13:33.61,0:13:34.75,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:13:38.01,0:13:40.08,Default,Ao,0,0,0,,Don't you have anything better to do?
+Dialogue: 0,0:13:40.08,0:13:43.62,Default,Hairi,0,0,0,,Kyouko-san won't let me help with the shed.
+Dialogue: 0,0:13:43.62,0:13:46.25,Default,Hairi,0,0,0,,Besides, I've got nowhere else to go.
+Dialogue: 0,0:13:46.25,0:13:47.75,Default,Romio,0,0,0,,Professor!
+Dialogue: 0,0:13:47.75,0:13:49.68,Default,Romio,0,0,0,,Give us an appraisal!
+Dialogue: 0,0:13:50.83,0:13:53.96,Default,Hairi,0,0,0,,You get the kids to call you "professor"?
+Dialogue: 0,0:13:53.96,0:13:54.50,Default,Ao,0,0,0,,Huh?
+Dialogue: 0,0:13:54.82,0:13:57.71,Default,Ao,0,0,0,,Well, I happen to be pretty knowledgeable.
+Dialogue: 0,0:13:57.71,0:14:00.59,Default,Ao,0,0,0,,They started calling me that \Nsince I was teaching them stuff.
+Dialogue: 0,0:14:00.59,0:14:04.87,Default,Ao,0,0,0,,Wait... What are you giving me\N that sad look for?!
+Dialogue: 0,0:14:04.87,0:14:06.52,Default,Hairi,0,0,0,,Hey, it's fine.
+Dialogue: 0,0:14:06.52,0:14:11.01,Default,Hairi,0,0,0,,Everyone needs to feel \Nsuperior once in a while.
+Dialogue: 0,0:14:11.01,0:14:12.77,Default,Romio,0,0,0,,Shocking Taka!
+Dialogue: 0,0:14:12.77,0:14:14.95,Default,Romio,0,0,0,,Have you gotten your charm back yet?
+Dialogue: 0,0:14:14.95,0:14:18.07,Default,Takumi,0,0,0,,You don't need to be a host your whole \Nlife, you know, Shocking Taka.
+Dialogue: 0,0:14:18.07,0:14:20.20,Default,Shigeo,0,0,0,,You got this, Shocking Taka.
+Dialogue: 0,0:14:20.20,0:14:23.42,Main - Italics,Hairi,0,0,0,,How far has that nickname spread?!
+Dialogue: 0,0:14:23.42,0:14:24.49,Default,Ao,0,0,0,,It's okay.
+Dialogue: 0,0:14:25.21,0:14:29.33,Default,Ao,0,0,0,,Everyone wishes they were\N someone else once in a while.
+Dialogue: 0,0:14:29.33,0:14:30.91,Default,Hairi,0,0,0,,That's not it!
+Dialogue: 0,0:14:30.91,0:14:33.99,Default,Romio,0,0,0,,Shocking Taka! I challenge \Nyou to a appraisal-off!
+Dialogue: 0,0:14:33.99,0:14:36.15,Default,Hairi,0,0,0,,Can you at least stop calling me that?
+Dialogue: 0,0:14:36.15,0:14:38.26,Default,Takumi,0,0,0,,You'll have to beat us first!
+Dialogue: 0,0:14:39.32,0:14:43.89,Default,Hairi,0,0,0,,I suppose, since I'm older, it falls on me \Nto teach you how harsh the world can be.
+Dialogue: 0,0:14:43.89,0:14:46.93,Default,Ao,0,0,0,,And I'll be sure to give fair appraisals!
+Dialogue: 0,0:14:46.93,0:14:49.33,Default,Hairi,0,0,0,,I don't want any of you kids sobbing, got it?
+Dialogue: 0,0:14:50.71,0:14:53.60,Sign_Default,Text,0,0,0,,{\fad(250,1)\fnArial Black\fs30\frz14.06\c&H07D9F2&\4c&HD5FD77&\pos(152.191,207.919)}Shocking Taka
+Dialogue: 0,0:14:50.71,0:14:53.60,Sign_Default,Text,0,0,0,,{\fad(250,1)\fnArial Black\an8\c&H07D9F2&\4c&HD5FD77&\pos(551.502,87.919)\frz13.28}Romio
+Dialogue: 0,0:14:50.71,0:14:53.60,Sign_Default,Text,0,0,0,,{\fad(250,1)\fnArial Black\c&H07D9F2&\4c&HD5FD77&\pos(449.837,281.389)\frz13.39}Shigeo
+Dialogue: 0,0:14:50.71,0:14:53.60,Sign_Default,Text,0,0,0,,{\fad(250,1)\fnArial Black\c&H07D9F2&\4c&HD5FD77&\pos(562.526,271.592)\frz11.44}Takumi
+Dialogue: 0,0:14:54.55,0:14:57.32,Default,Romio,0,0,0,,Later, Professor!
+Dialogue: 0,0:14:57.32,0:15:00.74,Default,Shigeo,0,0,0,,You gotta get your charm back, Shocking Taka!
+Dialogue: 0,0:15:00.74,0:15:03.35,Default,Ao,0,0,0,,Get home safe!
+Dialogue: 0,0:15:03.35,0:15:04.62,Default,All,0,0,0,,Okay!
+Dialogue: 0,0:15:17.30,0:15:18.81,Default,Hairi,0,0,0,,What?
+Dialogue: 0,0:15:18.81,0:15:21.57,Default,Ao,0,0,0,,I just realized you're a nice guy.
+Dialogue: 0,0:15:21.57,0:15:25.12,Default,Ao,0,0,0,,Bringing me weird stuff \Non purpose so you'd lose...
+Dialogue: 0,0:15:25.12,0:15:28.01,Default,Ao,0,0,0,,That was kind of cool of you.
+Dialogue: 0,0:15:29.62,0:15:30.62,Default,Hairi,0,0,0,,Right...
+Dialogue: 0,0:15:30.62,0:15:33.35,Default,Ao,0,0,0,,Wait, were you actually trying?
+Dialogue: 0,0:15:33.80,0:15:36.97,Default,Hairi,0,0,0,,D-Damn it!
+Dialogue: 0,0:15:56.76,0:15:58.34,Default,Hairi,0,0,0,,Can I get one of these?
+Dialogue: 0,0:15:58.34,0:15:59.88,Default,Ao,0,0,0,,Oh, welcome.
+Dialogue: 0,0:15:59.88,0:16:01.39,Default,Ryoichi,0,0,0,,Hey, it's Hairi.
+Dialogue: 0,0:16:01.39,0:16:02.00,Default,Hairi,0,0,0,,This one.
+Dialogue: 0,0:16:02.00,0:16:03.42,Default,Ao,0,0,0,,That'll be 200,000 yen.
+Dialogue: 0,0:16:04.98,0:16:05.56,Default,Hairi,0,0,0,,Here.
+Dialogue: 0,0:16:06.00,0:16:09.31,Default,Ao,0,0,0,,You're still short 199,980 yen.
+Dialogue: 0,0:16:09.31,0:16:10.60,Default,Hairi,0,0,0,,Put it on my tab.
+Dialogue: 0,0:16:13.68,0:16:15.83,Default,Hairi,0,0,0,,Why's everyone here? \NYou guys up to something?
+Dialogue: 0,0:16:15.83,0:16:20.48,Default,Miki,0,0,0,,Yeah. We were discussing the \Nfestival that's coming up.
+Dialogue: 0,0:16:20.48,0:16:22.90,Default,Hairi,0,0,0,,Ah, there's a festival, huh?
+Dialogue: 0,0:16:22.90,0:16:26.91,Default,Ryoichi,0,0,0,,The island has both a sea festival\N and a mountain festival.
+Dialogue: 0,0:16:27.19,0:16:29.57,Default,Ryoichi,0,0,0,,The sea festival attracts tourists.
+Dialogue: 0,0:16:29.57,0:16:33.39,Default,Miki,0,0,0,,You should check it out if you're \Ngoing to be here for the summer.
+Dialogue: 0,0:16:33.87,0:16:35.16,Default,Hairi,0,0,0,,What about the mountain one?
+Dialogue: 0,0:16:35.16,0:16:38.54,Default,Miki,0,0,0,,That's more of a custom than a festival.
+Dialogue: 0,0:16:38.84,0:16:42.55,Default,Miki,0,0,0,,So anyway, Hairi, have you \Never been to Starpucks?
+Dialogue: 0,0:16:42.55,0:16:43.99,Default,Hairi,0,0,0,,Yeah, a few times.
+Dialogue: 0,0:16:43.99,0:16:47.13,Default,Hairi,0,0,0,,They're selling Mango Mix \NFrappuccinos right now.
+Dialogue: 0,0:16:48.56,0:16:50.66,Default,Ao,0,0,0,,W-We're working here!
+Dialogue: 0,0:16:50.66,0:16:52.64,Default,Ao,0,0,0,,Take your sexy talk elsewhere!
+Dialogue: 0,0:16:52.93,0:16:55.47,Default,Hairi,0,0,0,,I've had a feeling, but...
+Dialogue: 0,0:16:55.47,0:16:57.10,Default,Hairi,0,0,0,,Is Ao a perv?
+Dialogue: 0,0:16:57.10,0:16:59.31,Default,Ryoichi,0,0,0,,Yeah, she's a perv.
+Dialogue: 0,0:17:00.16,0:17:02.78,Default,Ao,0,0,0,,I... I... I'm not a perv!
+Dialogue: 0,0:17:03.18,0:17:04.50,Default,Miki,0,0,0,,She's just a closeted one.
+Dialogue: 0,0:17:04.50,0:17:06.19,Default,Ao,0,0,0,,I'm not closeted!
+Dialogue: 0,0:17:10.93,0:17:12.47,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:17:15.62,0:17:17.91,Default,Tenzen,0,0,0,,Damn it! Why can't I win?!
+Dialogue: 0,0:17:17.91,0:17:21.00,Default,Tenzen,0,0,0,,Is this all you've got in you, Tenzen?!
+Dialogue: 0,0:17:22.71,0:17:24.99,Default,Ryoichi,0,0,0,,Looks like that's game.
+Dialogue: 0,0:17:24.99,0:17:26.38,Default,Ryoichi,0,0,0,,Guess I'll head home.
+Dialogue: 0,0:17:26.86,0:17:28.20,Default,Miki,0,0,0,,I'm out too.
+Dialogue: 0,0:17:28.20,0:17:30.01,Default,Miki,0,0,0,,I should go patrol the island.
+Dialogue: 0,0:17:30.31,0:17:33.56,Default,Miki,0,0,0,,You seem to have made \Nyourself at home lately.
+Dialogue: 0,0:17:33.56,0:17:37.12,Default,Hairi,0,0,0,,Oh, yeah, it's just kinda comfy here.
+Dialogue: 0,0:17:37.12,0:17:38.02,Default,Miki,0,0,0,,I see.
+Dialogue: 0,0:17:39.57,0:17:41.94,Default,Miki,0,0,0,,We're counting on you \Nto take care of Ao, then.
+Dialogue: 0,0:17:44.04,0:17:46.24,Default,Hairi,0,0,0,,Take care of her? How?
+Dialogue: 0,0:17:53.52,0:17:55.61,Default,Ao,0,0,0,,Work's done.
+Dialogue: 0,0:17:55.61,0:17:57.96,Default,Ao,0,0,0,,Inari, let's go home.
+Dialogue: 0,0:17:57.96,0:18:00.66,Default,Hairi,0,0,0,,You look sleepy as hell. You all right?
+Dialogue: 0,0:18:01.64,0:18:02.63,Default,Ao,0,0,0,,Hairi.
+Dialogue: 0,0:18:05.39,0:18:07.10,Default,Hairi,0,0,0,,I'm fine.
+Dialogue: 0,0:18:07.10,0:18:08.98,Default,Hairi,0,0,0,,See you.
+Dialogue: 0,0:18:13.92,0:18:16.39,Default,Hairi,0,0,0,,So this is what "taking care of her" was about.
+Dialogue: 0,0:18:20.94,0:18:23.08,Default,Hairi,0,0,0,,Ao, you awake?
+Dialogue: 0,0:18:23.08,0:18:25.58,Default,Ao,0,0,0,,Shuf uf...
+Dialogue: 0,0:18:25.58,0:18:27.07,Default,Hairi,0,0,0,,What does that mean?
+Dialogue: 0,0:18:28.54,0:18:29.45,Default,Hairi,0,0,0,,Yikes!
+Dialogue: 0,0:18:31.91,0:18:34.58,Default,Hairi,0,0,0,,There's nothing skeevy \Nabout this, all right?!
+Dialogue: 0,0:18:38.94,0:18:39.96,Default,Hairi,0,0,0,,How pretty.
+Dialogue: 0,0:18:42.18,0:18:43.04,Default,Ao,0,0,0,,What?
+Dialogue: 0,0:18:43.84,0:18:45.25,Default,Hairi,0,0,0,,I said, "How pretty."
+Dialogue: 0,0:18:46.67,0:18:48.35,Default,Hairi,0,0,0,,Mind if I touch?
+Dialogue: 0,0:18:48.35,0:18:50.34,Default,Ao,0,0,0,,I-I've never done this before...
+Dialogue: 0,0:18:50.81,0:18:53.46,Default,Ao,0,0,0,,Just be gentle.
+Dialogue: 0,0:18:55.49,0:18:57.26,Default,Hairi,0,0,0,,Okay, here goes.
+Dialogue: 0,0:19:00.85,0:19:02.31,Default,Hairi,0,0,0,,Wow.
+Dialogue: 0,0:19:02.31,0:19:04.04,Default,Hairi,0,0,0,,It really is pretty.
+Dialogue: 0,0:19:04.04,0:19:05.37,Default,Hairi,0,0,0,,This glass bead.
+Dialogue: 0,0:19:05.96,0:19:07.64,Default,Ao,0,0,0,,It's not just a glass bead.
+Dialogue: 0,0:19:07.64,0:19:09.94,Default,Ao,0,0,0,,It's called a tonbodama.
+Dialogue: 0,0:19:09.94,0:19:12.67,Default,Ao,0,0,0,,Wait, you were talking about {\i1}that{\i0}?!
+Dialogue: 0,0:19:13.20,0:19:15.00,Default,Ao,0,0,0,,Hands off!
+Dialogue: 0,0:19:15.00,0:19:16.74,Default,Hairi,0,0,0,,But you said I could touch it.
+Dialogue: 0,0:19:18.17,0:19:19.46,Default,Ao,0,0,0,,Sh-Shut up!
+Dialogue: 0,0:19:19.46,0:19:21.54,Default,Ao,0,0,0,,Just keep your hands off it!
+Dialogue: 0,0:19:22.22,0:19:23.37,Default,Hairi,0,0,0,,Got it.
+Dialogue: 0,0:19:23.80,0:19:25.67,Default,Hairi,0,0,0,,Anyway, I'm walking you home. Let's go.
+Dialogue: 0,0:19:34.48,0:19:36.52,Default,Hairi,0,0,0,,You really look sleepy.
+Dialogue: 0,0:19:36.52,0:19:38.09,Default,Hairi,0,0,0,,Are you staying up at night?
+Dialogue: 0,0:19:39.47,0:19:41.77,Default,Ao,0,0,0,,My duties are starting.
+Dialogue: 0,0:19:43.69,0:19:45.35,Default,Hairi,0,0,0,,Your duties?!
+Dialogue: 0,0:19:45.35,0:19:46.76,Default,Hairi,0,0,0,,Can you tell me more?!
+Dialogue: 0,0:19:46.76,0:19:49.52,Default,Ao,0,0,0,,It's not a secret or anything.
+Dialogue: 0,0:19:49.52,0:19:54.18,Default,Ao,0,0,0,,My family's in charge of the mountain \Ncustom I mentioned earlier.
+Dialogue: 0,0:19:54.18,0:19:58.95,Default,Hairi,0,0,0,,Does that make you part of some priestess \Nfamily that protects the island?!
+Dialogue: 0,0:19:59.51,0:20:00.95,Default,Hairi,0,0,0,,What all do you do?!
+Dialogue: 0,0:20:00.95,0:20:03.71,Default,Ao,0,0,0,,I don't know what you're expecting,
+Dialogue: 0,0:20:03.71,0:20:08.33,Default,Ao,0,0,0,,but I don't have special powers \Nlike in a manga or anything.
+Dialogue: 0,0:20:09.02,0:20:12.30,Default,Ao,0,0,0,,I just wander around the mountain \Nat night with a lantern.
+Dialogue: 0,0:20:13.49,0:20:15.18,Default,Hairi,0,0,0,,I'm disappointed.
+Dialogue: 0,0:20:15.18,0:20:17.11,Default,Hairi,0,0,0,,That's such a letdown.
+Dialogue: 0,0:20:17.11,0:20:20.12,Default,Ao,0,0,0,,You got your own hopes up! \NYou don't get to be disappointed!
+Dialogue: 0,0:20:22.64,0:20:25.85,Default,Hairi,0,0,0,,So, does your whole family do this stuff?
+Dialogue: 0,0:20:25.85,0:20:27.39,Default,Ao,0,0,0,,Just me.
+Dialogue: 0,0:20:27.39,0:20:32.03,Default,Ao,0,0,0,,No one else on the island is allowed \Non the mountain during the ritual.
+Dialogue: 0,0:20:32.03,0:20:33.56,Default,Hairi,0,0,0,,Is that safe?
+Dialogue: 0,0:20:33.56,0:20:36.24,Default,Hairi,0,0,0,,No one would know\N if something happened to you.
+Dialogue: 0,0:20:36.54,0:20:37.96,Default,Ao,0,0,0,,It's fine.
+Dialogue: 0,0:20:37.96,0:20:41.74,Default,Ao,0,0,0,,Like I said, there's nowhere \Nsafer than this island.
+Dialogue: 0,0:20:42.04,0:20:46.50,Default,Hairi,0,0,0,,I mean, I guess it's fine if you say so.
+Dialogue: 0,0:20:46.50,0:20:47.88,Default,Ao,0,0,0,,Hairi...
+Dialogue: 0,0:20:49.81,0:20:52.50,Default,Ao,0,0,0,,Have you fallen in love with me or something?
+Dialogue: 0,0:20:52.82,0:20:53.71,Default,Hairi,0,0,0,,No, not one bit.
+Dialogue: 0,0:20:53.71,0:20:56.36,Default,Ao,0,0,0,,Just say you have, even if you don't mean it!
+Dialogue: 0,0:20:56.36,0:20:57.62,Default,Hairi,0,0,0,,Okay, I have.
+Dialogue: 0,0:20:58.77,0:21:00.46,Default,Ao,0,0,0,,R-Really?
+Dialogue: 0,0:21:00.46,0:21:04.02,Default,Hairi,0,0,0,,No. You told me to say it even \Nif I didn't mean it, so I did.
+Dialogue: 0,0:21:06.52,0:21:10.14,Default,Ao,0,0,0,,You're totally messing with me!
+Dialogue: 0,0:21:11.27,0:21:13.28,Default,Hairi,0,0,0,,Can I get one of these?
+Dialogue: 0,0:21:13.76,0:21:14.89,Default,Granny,0,0,0,,Welcome.
+Dialogue: 0,0:21:14.89,0:21:16.91,Default,Hairi,0,0,0,,Oh, hello.
+Dialogue: 0,0:21:16.91,0:21:18.82,Default,Hairi,0,0,0,,Is Ao off work today?
+Dialogue: 0,0:21:20.05,0:21:24.62,Default,Hairi,0,0,0,,She must be at Ai-chan's \Nplace today for a checkup.
+Dialogue: 0,0:21:24.98,0:21:26.20,Default,Hairi,0,0,0,,Ai-chan?
+Dialogue: 0,0:21:31.11,0:21:33.16,Default,Hairi,0,0,0,,Ao's still not here.
+Dialogue: 0,0:21:41.61,0:21:42.68,Default,Hairi,0,0,0,,Gotcha!
+Dialogue: 0,0:21:49.88,0:21:51.34,Default,Hairi,0,0,0,,It got away.
+Dialogue: 0,0:21:56.47,0:21:57.60,Default,Hairi,0,0,0,,What's that?
+Dialogue: 0,0:22:00.28,0:22:01.53,Default,Hairi,0,0,0,,Don't tell me...
+Dialogue: 0,0:22:15.86,0:22:18.49,Default,Hairi,0,0,0,,I thought it was around here somewhere.
+Dialogue: 0,0:22:24.77,0:22:25.61,Default,Hairi,0,0,0,,There she is!
+Dialogue: 0,0:22:47.52,0:22:48.67,Default,Hairi,0,0,0,,A butterfly?
+Dialogue: 0,0:22:49.36,0:22:50.69,Default,Hairi,0,0,0,,It's glowing.
+Dialogue: 0,0:22:52.68,0:22:53.57,Default,Ao,0,0,0,,Come.
+Dialogue: 0,0:23:08.26,0:23:08.92,Default,Ao,0,0,0,,Who's there?!
+Dialogue: 0,0:23:08.92,0:23:10.68,Default,Hairi,0,0,0,,Oh, er...
+Dialogue: 0,0:23:11.22,0:23:12.03,Default,Hairi,0,0,0,,Me.
+Dialogue: 0,0:23:12.86,0:23:14.13,Default,Ao,0,0,0,,Hairi?
+Dialogue: 0,0:23:14.13,0:23:16.09,Default,Ao,0,0,0,,Why are you here?
+Dialogue: 0,0:23:17.02,0:23:20.06,Default,Hairi,0,0,0,,What's up with that butterfly?
+Dialogue: 0,0:23:22.51,0:23:25.68,Default,Ao,0,0,0,,You can see the Shichieichou?
+Dialogue: 0,0:23:32.48,0:23:35.41,Main - Italics,Hairi,0,0,0,,She never really told me what was going on.
+Dialogue: 0,0:23:35.41,0:23:37.12,Main - Italics,Hairi,0,0,0,,What was that butterfly?
+Dialogue: 0,0:23:38.15,0:23:39.12,Default,Umi,0,0,0,,What do you think?
+Dialogue: 0,0:23:39.12,0:23:40.12,Default,Hairi,0,0,0,,It's not good.
+Dialogue: 0,0:23:40.12,0:23:41.04,Default,Umi,0,0,0,,How dare you?!
+Dialogue: 0,0:23:41.04,0:23:43.40,Default,Hairi,0,0,0,,Sorry, I didn't mean to say that out loud.
+Dialogue: 0,0:23:43.40,0:23:46.17,Default,Umi,0,0,0,,That doesn't make me feel any better!
+Dialogue: 0,0:23:46.16,0:23:49.17,Sign_Default,Sign,0,0,0,,{\shad0\fax.2\fnArial Black\c&H8C7AF1&\3c&HFFFEFF&\pos(372.338,117.962)\frz347}Shaved Ice
+Dialogue: 0,0:23:46.46,0:23:49.17,Default,Granny,0,0,0,,Ao-chan should be here around noon.
+Dialogue: 0,0:23:49.45,0:23:52.16,Default,Granny,0,0,0,,Have something cold while you wait for her.
+Dialogue: 0,0:23:52.16,0:23:53.55,Default,Hairi,0,0,0,,Thank you.
+Dialogue: 0,0:24:02.55,0:24:04.02,Default,Granny,0,0,0,,That was the last one.
+Dialogue: 0,0:24:08.21,0:24:09.28,Default,Hairi,0,0,0,,Hang on!
+Dialogue: 0,0:24:11.32,0:24:13.07,Default,Shiroha,0,0,0,,Are you curious about Ao?
+Dialogue: 0,0:24:13.07,0:24:14.98,Default,Hairi,0,0,0,,Huh? Wh-Why do you ask?
+Dialogue: 0,0:24:14.98,0:24:17.69,Default,Shiroha,0,0,0,,You seem to be hanging around a lot lately.
+Dialogue: 0,0:24:19.15,0:24:21.69,Default,Hairi,0,0,0,,What do the Sorakado family's duties involve?
+Dialogue: 0,0:24:21.69,0:24:23.08,Default,Shiroha,0,0,0,,Dunno.
+Dialogue: 0,0:24:23.08,0:24:24.92,Default,Hairi,0,0,0,,It's an island thing, though.
+Dialogue: 0,0:24:24.92,0:24:29.25,Default,Shiroha,0,0,0,,We aren't supposed to go up onto \Nthe mountain during the ritual.
+Dialogue: 0,0:24:29.25,0:24:31.43,Default,Hairi,0,0,0,,Ao mentioned something about that.
+Dialogue: 0,0:24:34.59,0:24:39.10,Default,Shiroha,0,0,0,,A long time ago, there were three families\Nhere they called the Three Houses.
+Dialogue: 0,0:24:39.81,0:24:44.77,Default,Shiroha,0,0,0,,The Sorakado family, the Naruse family, \Nand I don't remember the third one.
+Dialogue: 0,0:24:44.77,0:24:48.23,Default,Shiroha,0,0,0,,But the Sorakado family's been\Nperforming their duties all this time.
+Dialogue: 0,0:24:48.23,0:24:49.33,Default,Hairi,0,0,0,,Hang on.
+Dialogue: 0,0:24:49.33,0:24:53.11,Default,Hairi,0,0,0,,Did you just say Naruse?\NIsn't that your family?
+Dialogue: 0,0:24:53.42,0:24:55.02,Default,Shiroha,0,0,0,,It was a long time ago.
+Dialogue: 0,0:24:55.02,0:24:56.86,Default,Shiroha,0,0,0,,We don't do anything anymore.
+Dialogue: 0,0:24:59.71,0:25:02.87,Default,Ao,0,0,0,,Sorakado of the skies, Naruse of the seas,
+Dialogue: 0,0:25:02.87,0:25:04.91,Default,Ao,0,0,0,,something-something of the mountains...
+Dialogue: 0,0:25:05.81,0:25:07.12,Default,Ao,0,0,0,,Huh.
+Dialogue: 0,0:25:07.12,0:25:11.38,Default,Ao,0,0,0,,It's not often that I see you \Nhanging out with anyone, Shiroha.
+Dialogue: 0,0:25:24.79,0:25:27.14,Default,Hairi,0,0,0,,Hey, about last night...
+Dialogue: 0,0:25:27.14,0:25:28.16,Default,Ao,0,0,0,,What do you mean?
+Dialogue: 0,0:25:28.16,0:25:30.57,Default,Ao,0,0,0,,I went to bed early last night.
+Dialogue: 0,0:25:30.57,0:25:31.98,Default,Ao,0,0,0,,You must have been hallucinating.
+Dialogue: 0,0:25:32.29,0:25:33.72,Default,Hairi,0,0,0,,Hallucinating?
+Dialogue: 0,0:25:33.72,0:25:38.91,Default,Hairi,0,0,0,,True, you did look rather \Nbeautiful and divine last night.
+Dialogue: 0,0:25:38.91,0:25:41.86,Default,Ao,0,0,0,,B-Beautiful and divine?
+Dialogue: 0,0:25:41.86,0:25:46.44,Default,Ao,0,0,0,,I-If you think I'll buy\N that flattery, y-you're wrong.
+Dialogue: 0,0:25:46.44,0:25:47.95,Default,Hairi,0,0,0,,So it was you after all.
+Dialogue: 0,0:25:47.95,0:25:51.88,Default,Ao,0,0,0,,I mean, that's what I {\i1}would{\i0} say if was!
+Dialogue: 0,0:25:51.88,0:25:54.38,Default,Hairi,0,0,0,,Could you at least put\Na little effort into the lie?
+Dialogue: 0,0:25:54.38,0:25:56.28,Default,Hairi,0,0,0,,I can't even pretend to be fooled.
+Dialogue: 0,0:25:56.28,0:25:59.10,Default,Ao,0,0,0,,I-I-I'm not lying!
+Dialogue: 0,0:25:59.10,0:26:00.40,Default,Ao,0,0,0,,It's true!
+Dialogue: 0,0:26:00.40,0:26:02.26,Default,Ao,0,0,0,,Honestly, it's really true!
+Dialogue: 0,0:26:02.26,0:26:06.86,Default,Ao,0,0,0,,A-A-Anyway, don't go up on the \Nmountain at night anymore.
+Dialogue: 0,0:26:06.86,0:26:09.34,Default,Ao,0,0,0,,Respect this island's customs, will you?
+Dialogue: 0,0:26:12.53,0:26:15.26,Default,Hairi,0,0,0,,That yawn just now says it all.
+Dialogue: 0,0:26:15.26,0:26:19.03,Default,Hairi,0,0,0,,At least now I know why \Nyou're so sleep-deprived.
+Dialogue: 0,0:26:19.03,0:26:21.99,Default,Ao,0,0,0,,Crap, I'm gonna run out of battery.
+Dialogue: 0,0:26:21.99,0:26:23.78,Default,Hairi,0,0,0,,Wanna lie on my lap?
+Dialogue: 0,0:26:24.68,0:26:27.04,Default,Ao,0,0,0,,Thanks, just for a bit, then.
+Dialogue: 0,0:26:36.76,0:26:37.78,Default,Hairi,0,0,0,,Seriously?
+Dialogue: 0,0:26:39.22,0:26:41.10,Default,Ryoichi,0,0,0,,Hey—
+Dialogue: 0,0:26:48.14,0:26:49.82,Default,Ryoichi,0,0,0,,Let's bounce, Tenzen.
+Dialogue: 0,0:26:49.82,0:26:51.10,Default,Tenzen,0,0,0,,Didn't you want unmaibo?
+Dialogue: 0,0:26:51.10,0:26:55.46,Default,Ryoichi,0,0,0,,Bros know when to give each other some space.
+Dialogue: 0,0:26:55.46,0:26:57.56,Default,Ryoichi,0,0,0,,Later, bud. Have a good time!
+Dialogue: 0,0:26:57.56,0:26:59.51,Default,Ryoichi,0,0,0,,Tenzen, dash!
+Dialogue: 0,0:26:59.51,0:27:01.11,Default,Tenzen,0,0,0,,Sir!
+Dialogue: 0,0:27:03.24,0:27:05.12,Default,Shiroha,0,0,0,,Thanks for the treat.
+Dialogue: 0,0:27:07.16,0:27:08.25,Default,Hairi,0,0,0,,Huh?
+Dialogue: 0,0:27:08.25,0:27:09.21,Default,Hairi,0,0,0,,Wh-What?
+Dialogue: 0,0:27:09.44,0:27:12.69,Default,Shiroha,0,0,0,,You shouldn't go near the mountain at night.
+Dialogue: 0,0:27:12.69,0:27:16.34,Default,Shiroha,0,0,0,,You should probably listen to what Ao says.
+Dialogue: 0,0:27:28.11,0:27:30.68,Default,Hairi,0,0,0,,She really does fall asleep anywhere.
+Dialogue: 0,0:27:46.28,0:27:47.66,Default,Hairi,0,0,0,,This could get ugly.
+Dialogue: 0,0:28:01.80,0:28:03.03,Main - Italics,Hairi,0,0,0,,What's going on?!
+Dialogue: 0,0:28:03.03,0:28:04.30,Main - Italics,Hairi,0,0,0,,Her face is so close!
+Dialogue: 0,0:28:04.30,0:28:06.04,Main - Italics,Hairi,0,0,0,,Everything's so soft!
+Dialogue: 0,0:28:06.04,0:28:08.10,Main - Italics,Hairi,0,0,0,,And something smells nice!
+Dialogue: 0,0:28:14.06,0:28:15.88,Default,Hairi,0,0,0,,Um, this isn't...
+Dialogue: 0,0:28:15.88,0:28:18.02,Default,Shiroha,0,0,0,,Do enjoy yourselves.
+Dialogue: 0,0:28:26.36,0:28:27.31,Default,Hairi,0,0,0,,Morning.
+Dialogue: 0,0:28:29.60,0:28:31.21,Default,Ao,0,0,0,,Wh-Wh-Wh-Wh-What is this?!
+Dialogue: 0,0:28:31.21,0:28:32.04,Default,Ao,0,0,0,,What gives?!
+Dialogue: 0,0:28:32.04,0:28:35.53,Default,Ao,0,0,0,,I-I wanted my first to be a girl!
+Dialogue: 0,0:28:35.53,0:28:36.52,Default,Hairi,0,0,0,,Calm down.
+Dialogue: 0,0:28:36.52,0:28:40.36,Default,Ao,0,0,0,,I-I don't mind it rough, \Nbut we're outside right now!
+Dialogue: 0,0:28:40.36,0:28:42.28,Default,Hairi,0,0,0,,Calm down, I said!
+Dialogue: 0,0:28:42.28,0:28:45.30,Default,Hairi,0,0,0,,You're really holding me tight right now...
+Dialogue: 0,0:28:48.77,0:28:49.64,Default,Ao,0,0,0,,Let me go!
+Dialogue: 0,0:28:49.64,0:28:52.22,Default,Hairi,0,0,0,,{\i1}You{\i0} let {\i1}me{\i0} go!
+Dialogue: 0,0:28:54.88,0:28:57.15,Default,Ao,0,0,0,,U-Um, I'm sorry, I guess.
+Dialogue: 0,0:28:57.15,0:28:59.15,Default,Hairi,0,0,0,,No, it's fine.
+Dialogue: 0,0:28:59.15,0:29:02.09,Default,Hairi,0,0,0,,Were you up late with your \Nduties again last night?
+Dialogue: 0,0:29:02.09,0:29:03.75,Default,Ao,0,0,0,,Something like that.
+Dialogue: 0,0:29:03.75,0:29:04.78,Default,Hairi,0,0,0,,Same tonight?
+Dialogue: 0,0:29:05.94,0:29:09.90,Default,Ao,0,0,0,,I will reiterate. You {\i1}cannot{\i0}\Nenter the mountain at night.
+Dialogue: 0,0:29:09.90,0:29:12.79,Default,Ao,0,0,0,,I'm telling you for your own good, you know?
+Dialogue: 0,0:29:14.81,0:29:17.43,Main - Italics,Hairi,0,0,0,,Or so she said, but here I am.
+Dialogue: 0,0:29:22.50,0:29:23.54,Default,Hairi,0,0,0,,Ao?
+Dialogue: 0,0:29:30.26,0:29:33.10,Default,Hairi,0,0,0,,Oh, hey. Ao was touching this butterfly.
+Dialogue: 0,0:29:36.00,0:29:38.40,Flashback,Man,0,0,0,,How could this have happened?
+Dialogue: 0,0:29:38.40,0:29:39.97,Flashback,Man,0,0,0,,Give her back...
+Dialogue: 0,0:29:39.97,0:29:41.22,Flashback,Man,0,0,0,,Give me back my wife!
+Dialogue: 0,0:29:41.22,0:29:42.65,Flashback,Man,0,0,0,,My daughter!
+Dialogue: 0,0:29:43.09,0:29:45.24,Flashback,Man,0,0,0,,Why did I survive?
+Dialogue: 0,0:29:46.46,0:29:49.32,Flashback,Man,0,0,0,,Relieve me of this suffering.
+Dialogue: 0,0:29:50.92,0:29:52.00,Main - Italics,Hairi,0,0,0,,I'm coming.
+Dialogue: 0,0:29:52.44,0:29:55.71,Main - Italics,Hairi,0,0,0,,I'll be with you soon.
+Dialogue: 0,0:29:54.85,0:29:57.50,Main - Top + Italics,Hairi,0,0,0,,My body's moving on its own.
+Dialogue: 0,0:29:57.50,0:29:59.45,Main - Top + Italics,Hairi,0,0,0,,What's happening?
+Dialogue: 0,0:29:59.45,0:30:01.71,Main - Italics,Hairi,0,0,0,,But now I can...
+Dialogue: 0,0:30:02.61,0:30:04.13,Main - Italics,Hairi,0,0,0,,I can finally be free.
+Dialogue: 0,0:30:04.70,0:30:05.67,Default,Ao,0,0,0,,Hairi!
+Dialogue: 0,0:30:07.24,0:30:08.13,Default,Ao,0,0,0,,You idiot!
+Dialogue: 0,0:30:18.38,0:30:21.21,Default,Ao,0,0,0,,I told you not to come \Nto the mountain at night!
+Dialogue: 0,0:30:21.92,0:30:23.08,Default,Hairi,0,0,0,,Ao?
+Dialogue: 0,0:30:23.08,0:30:23.91,Default,Hairi,0,0,0,,Was I...
+Dialogue: 0,0:30:23.91,0:30:28.03,Default,Ao,0,0,0,,Someone else's memories entered your \Nmind because you touched the Shichieichou.
+Dialogue: 0,0:30:29.82,0:30:32.99,Default,Hairi,0,0,0,,What are the Shichieichou anyway?
+Dialogue: 0,0:30:32.99,0:30:37.80,Default,Ao,0,0,0,,Residual memories of those \Nwith unfinished business.
+Dialogue: 0,0:30:38.51,0:30:42.25,Default,Ao,0,0,0,,Touching one makes you relive their memories.
+Dialogue: 0,0:30:42.65,0:30:47.54,Default,Ao,0,0,0,,These butterflies are normally only visible\Nto animals and emotionally sensitive people.
+Dialogue: 0,0:30:47.80,0:30:48.71,Default,Hairi,0,0,0,,Ao...
+Dialogue: 0,0:30:48.71,0:30:51.86,Default,Hairi,0,0,0,,What exactly are your duties?
+Dialogue: 0,0:30:53.77,0:30:57.97,Default,Ao,0,0,0,,I gather wandering Shichieichou and \Nguide them back to where they belong.
+Dialogue: 0,0:30:58.47,0:31:00.81,Default,Ao,0,0,0,,That is the job of the Sorakados.
+Dialogue: 0,0:31:01.52,0:31:04.55,Default,Ao,0,0,0,,You can make it back \Non your own from here.
+Dialogue: 0,0:31:04.55,0:31:06.23,Default,Hairi,0,0,0,,Are you not leaving yet?
+Dialogue: 0,0:31:06.68,0:31:09.19,Default,Ao,0,0,0,,I have to continue my work.
+Dialogue: 0,0:31:09.19,0:31:12.30,Default,Ao,0,0,0,,Now you know how treacherous \Nthe mountain can be at night.
+Dialogue: 0,0:31:12.30,0:31:13.77,Default,Ao,0,0,0,,Don't come near it anymore.
+Dialogue: 0,0:31:13.77,0:31:15.13,Default,Hairi,0,0,0,,Hang on a second!
+Dialogue: 0,0:31:15.74,0:31:16.70,Default,Ao,0,0,0,,What?
+Dialogue: 0,0:31:17.01,0:31:19.25,Default,Hairi,0,0,0,,Those Shichi-whatsits...
+Dialogue: 0,0:31:19.25,0:31:20.70,Default,Hairi,0,0,0,,You touched them too.
+Dialogue: 0,0:31:21.05,0:31:22.65,Default,Hairi,0,0,0,,Do they not affect you?
+Dialogue: 0,0:31:23.21,0:31:25.54,Default,Ao,0,0,0,,I've been touching them for a long time.
+Dialogue: 0,0:31:25.54,0:31:27.71,Default,Ao,0,0,0,,I've built up a tolerance.
+Dialogue: 0,0:31:28.02,0:31:29.76,Default,Hairi,0,0,0,,Is that part of your duties?
+Dialogue: 0,0:31:31.51,0:31:35.50,Default,Ao,0,0,0,,There's a memory I have to find.
+Dialogue: 0,0:31:35.50,0:31:38.14,Default,Hairi,0,0,0,,Is that really worth endangering yourself?
+Dialogue: 0,0:31:48.60,0:31:51.90,Default,Ao,0,0,0,,Hey, do you have some time tomorrow?
+Dialogue: 0,0:31:54.40,0:31:55.29,Sign_Default,Text,0,0,0,,{\an1\fnArial\fs14\shad0\3c&HE6E8E8&\c&H646766&\b1\pos(340.56,132.497)}Sorakado Ai
+Dialogue: 0,0:31:55.92,0:31:57.80,Sign_Default,Text,0,0,0,,{\an1\fnArial\fs14\shad0\3c&HE6E8E8&\c&H646766&\b1\pos(340.56,132.497)}Sorakado Ai
+Dialogue: 0,0:31:56.78,0:31:57.78,Default,Ao,0,0,0,,This is it.
+Dialogue: 0,0:31:58.68,0:31:59.53,Default,Ao,0,0,0,,It's Ao.
+Dialogue: 0,0:31:59.98,0:32:01.24,Default,Ao,0,0,0,,I'm coming in.
+Dialogue: 0,0:32:04.78,0:32:06.47,Default,Hairi,0,0,0,,Excuse me.
+Dialogue: 0,0:32:08.62,0:32:10.52,Default,Ao,0,0,0,,I'm here, Ai.
+Dialogue: 0,0:32:10.52,0:32:11.31,Default,Hairi,0,0,0,,Ai?
+Dialogue: 0,0:32:11.31,0:32:11.99,Default,Ao,0,0,0,,Yeah.
+Dialogue: 0,0:32:11.99,0:32:13.33,Default,Ao,0,0,0,,Sorakado Ai.
+Dialogue: 0,0:32:13.33,0:32:15.37,Default,Ao,0,0,0,,She's my elder twin sister.
+Dialogue: 0,0:32:22.13,0:32:25.30,Default,Ao,0,0,0,,I brought a friend with me today.
+Dialogue: 0,0:32:25.30,0:32:27.30,Default,Ao,0,0,0,,I told you about him\N the other day, remember?
+Dialogue: 0,0:32:27.30,0:32:30.52,Default,Ao,0,0,0,,Y'know, the late Grandma Katou's relative.
+Dialogue: 0,0:32:32.29,0:32:35.81,Default,Ao,0,0,0,,Ai was in a bit of an accident.
+Dialogue: 0,0:32:35.81,0:32:38.24,Default,Ao,0,0,0,,She's been asleep ever since.
+Dialogue: 0,0:32:38.24,0:32:39.07,Default,Hairi,0,0,0,,Uh...
+Dialogue: 0,0:32:39.37,0:32:44.65,Default,Ao,0,0,0,,I told you yesterday that there's \Na memory I need to find.
+Dialogue: 0,0:32:45.27,0:32:47.83,Default,Ao,0,0,0,,It's Ai's memory.
+Dialogue: 0,0:32:49.05,0:32:54.36,Default,Ao,0,0,0,,Grandma Katou told me an old \Nstory about a strange butterfly
+Dialogue: 0,0:32:54.36,0:32:59.84,Default,Ao,0,0,0,,that woke up someone\Nwho'd been asleep for a long time.
+Dialogue: 0,0:32:59.84,0:33:01.55,Default,Hairi,0,0,0,,My grandma told you that?
+Dialogue: 0,0:33:01.55,0:33:05.19,Default,Ao,0,0,0,,She might've made it up\N to make me feel better.
+Dialogue: 0,0:33:05.69,0:33:11.15,Default,Ao,0,0,0,,But when I think about the Sorakado family \Nduties and about the Shichieichou,
+Dialogue: 0,0:33:11.15,0:33:13.14,Default,Ao,0,0,0,,it's hard for me to dismiss it.
+Dialogue: 0,0:33:13.69,0:33:18.18,Default,Ao,0,0,0,,Which is why I touch the Shichieichou \Nas I'm doing my job.
+Dialogue: 0,0:33:18.18,0:33:20.18,Default,Ao,0,0,0,,I'm looking for Ai's memories.
+Dialogue: 0,0:33:22.00,0:33:23.02,Default,Hairi,0,0,0,,Are you sleepy?
+Dialogue: 0,0:33:23.02,0:33:27.20,Default,Ao,0,0,0,,Sorry, is it all right if I take a nap?
+Dialogue: 0,0:33:27.20,0:33:28.65,Default,Hairi,0,0,0,,Yeah, sure.
+Dialogue: 0,0:33:28.65,0:33:32.54,Default,Ao,0,0,0,,Wake me up in half an hour or so.
+Dialogue: 0,0:33:53.40,0:33:54.90,Default,Hairi,0,0,0,,Hey. Good evening.
+Dialogue: 0,0:33:56.65,0:33:58.14,Default,Hairi,0,0,0,,Heya, Inari.
+Dialogue: 0,0:33:58.14,0:33:59.53,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:33:59.53,0:34:03.03,Default,Ao,0,0,0,,Didn't I tell you not \Nto come near the mountain?
+Dialogue: 0,0:34:03.03,0:34:04.38,Default,Hairi,0,0,0,,You did.
+Dialogue: 0,0:34:04.38,0:34:06.02,Default,Hairi,0,0,0,,But I never said I wouldn't.
+Dialogue: 0,0:34:06.02,0:34:08.41,Default,Ao,0,0,0,,Why can't you get it through your skull?
+Dialogue: 0,0:34:08.41,0:34:11.81,Default,Ao,0,0,0,,Looking for Shichieichou is super dangerous!
+Dialogue: 0,0:34:11.81,0:34:12.86,Default,Hairi,0,0,0,,That's exactly why.
+Dialogue: 0,0:34:13.71,0:34:16.24,Default,Hairi,0,0,0,,If you're putting yourself in danger,
+Dialogue: 0,0:34:16.24,0:34:18.67,Default,Hairi,0,0,0,,I at least want to be nearby.
+Dialogue: 0,0:34:19.54,0:34:20.84,Default,Ao,0,0,0,,I...
+Dialogue: 0,0:34:21.82,0:34:24.52,Default,Ao,0,0,0,,Ah, I see. I get it.
+Dialogue: 0,0:34:24.52,0:34:26.51,Default,Ao,0,0,0,,Have you fallen in love with me?
+Dialogue: 0,0:34:26.51,0:34:28.20,Default,Hairi,0,0,0,,I guess so.
+Dialogue: 0,0:34:28.20,0:34:30.06,Default,Hairi,0,0,0,,More than a little, I think.
+Dialogue: 0,0:34:31.26,0:34:33.89,Default,Ao,0,0,0,,Uh... A-Are you serious?
+Dialogue: 0,0:34:33.89,0:34:34.88,Default,Hairi,0,0,0,,Does that bother you?
+Dialogue: 0,0:34:34.88,0:34:37.31,Default,Ao,0,0,0,,M-More than a little.
+Dialogue: 0,0:34:37.66,0:34:39.82,Default,Hairi,0,0,0,,I'm kind of shocked, to be honest.
+Dialogue: 0,0:34:39.82,0:34:44.60,Default,Ao,0,0,0,,I mean, I don't have the capacity \Nfor that kind of thing right now.
+Dialogue: 0,0:34:44.60,0:34:47.99,Default,Ao,0,0,0,,I'm too preoccupied looking \Nfor Ai's Shichieichou.
+Dialogue: 0,0:34:48.23,0:34:48.96,Default,Hairi,0,0,0,,Yeah.
+Dialogue: 0,0:34:48.96,0:34:51.75,Default,Hairi,0,0,0,,But then, all the better to have \Nsomeone with you, right?
+Dialogue: 0,0:34:53.45,0:34:57.56,Default,Hairi,0,0,0,,The islanders won't come to the mountain \Nbecause of the custom and all.
+Dialogue: 0,0:34:57.56,0:34:59.72,Default,Hairi,0,0,0,,But I'm not an islander.
+Dialogue: 0,0:34:59.72,0:35:01.84,Default,Hairi,0,0,0,,So I can help you out.
+Dialogue: 0,0:35:06.22,0:35:08.10,Default,Ao,0,0,0,,A-All right, fine.
+Dialogue: 0,0:35:08.40,0:35:12.92,Default,Ao,0,0,0,,I don't think I could stop \Nyou if I tried anyway.
+Dialogue: 0,0:35:12.92,0:35:17.35,Default,Ao,0,0,0,,But you have to promise \Nme you'll stay by my side.
+Dialogue: 0,0:35:17.35,0:35:18.57,Default,Hairi,0,0,0,,Got it.
+Dialogue: 0,0:35:23.03,0:35:25.70,Default,Hairi,0,0,0,,I'll never leave your side.
+Dialogue: 0,0:35:30.82,0:35:36.97,Main - Italics,Hairi,0,0,0,,And so, Ao, Inari, and I began \Nsearching for Ai's Shichieichou.
+Dialogue: 0,0:36:16.25,0:36:18.33,Sign_Default,Text,0,0,0,,{\fax.4\fnArial\an1\fs10\shad0\b1\frz34.18\c&H94B6A1&\3c&HAAC0C8&\move(238.08,203.232,232.391,208.919)}Kinky\N\hNude\N\h\hGravure
+Dialogue: 0,0:36:56.35,0:36:59.83,Default,Ao,0,0,0,,Mayoi Tachibana is the Sorakado \Nfamily's sacred tree.
+Dialogue: 0,0:37:00.30,0:37:04.34,Default,Ao,0,0,0,,Tachibana trees normally \Nflower before summer.
+Dialogue: 0,0:37:04.34,0:37:06.70,Default,Ao,0,0,0,,But this one's always a bit late.
+Dialogue: 0,0:37:06.70,0:37:09.02,Default,Ao,0,0,0,,It's slightly offset from the real world.
+Dialogue: 0,0:37:09.02,0:37:11.06,Default,Ao,0,0,0,,Slightly out of sync.
+Dialogue: 0,0:37:11.06,0:37:14.80,Default,Ao,0,0,0,,It was deemed sacred because it sits on the\Nborder between this world and the next.
+Dialogue: 0,0:37:28.04,0:37:33.55,Default,Ao,0,0,0,,I can only guide the Shichieichou with \Nmy lantern while the tree is in bloom.
+Dialogue: 0,0:37:33.55,0:37:36.87,Default,Hairi,0,0,0,,So that's the window for your work.
+Dialogue: 0,0:37:39.90,0:37:40.65,Default,Ao,0,0,0,,Yeah.
+Dialogue: 0,0:37:44.50,0:37:48.63,Default,Ao,0,0,0,,And then Nomiki turned beet red \Nand totally clammed up.
+Dialogue: 0,0:37:48.63,0:37:53.98,Default,Hairi,0,0,0,,Say, what's the goal in talking\N to her while she's asleep like that?
+Dialogue: 0,0:37:55.19,0:37:58.07,Default,Ao,0,0,0,,Sleep-learning, kinda, I guess?
+Dialogue: 0,0:37:58.07,0:38:02.22,Default,Ao,0,0,0,,I figure maybe if she remembers \Nwhat I said when she wakes up,
+Dialogue: 0,0:38:02.22,0:38:04.52,Default,Ao,0,0,0,,it'll be like we were \Nhanging out the whole time.
+Dialogue: 0,0:38:04.52,0:38:06.07,Default,Ao,0,0,0,,Oh, I know!
+Dialogue: 0,0:38:06.07,0:38:08.86,Default,Ao,0,0,0,,Why don't you try talking to her too?
+Dialogue: 0,0:38:09.87,0:38:12.53,Default,Hairi,0,0,0,,I guess I should. Let me introduce myself.
+Dialogue: 0,0:38:14.00,0:38:14.99,Default,Hairi,0,0,0,,I'm Ao's...
+Dialogue: 0,0:38:14.99,0:38:17.53,Default,Hairi,0,0,0,,b-boyfriend, Takahara Hairi!
+Dialogue: 0,0:38:17.53,0:38:19.41,Default,Ao,0,0,0,,H-H-How are you my boyfriend?!
+Dialogue: 0,0:38:19.41,0:38:20.60,Default,Ao,0,0,0,,Not so fast!
+Dialogue: 0,0:38:20.60,0:38:24.29,Default,Hairi,0,0,0,,I thought I'd get her on \Nboard for when she wakes up.
+Dialogue: 0,0:38:25.31,0:38:30.70,Default,Ao,0,0,0,,I mean, I do appreciate you saying that...
+Dialogue: 0,0:38:30.70,0:38:34.51,Default,Ao,0,0,0,,I've properly fallen for you too.
+Dialogue: 0,0:38:34.76,0:38:35.74,Default,Hairi,0,0,0,,Ao...
+Dialogue: 0,0:38:36.71,0:38:38.50,Default,Ao,0,0,0,,But I'm sorry.
+Dialogue: 0,0:38:39.49,0:38:43.85,Default,Ao,0,0,0,,I can't find happiness for myself\Nwhile Ai's still asleep.
+Dialogue: 0,0:38:44.35,0:38:49.45,Default,Ao,0,0,0,,I know this is selfish, but I hope \Nyou can wait until Ai wakes up.
+Dialogue: 0,0:38:50.72,0:38:52.03,Default,Hairi,0,0,0,,Yikes.
+Dialogue: 0,0:38:52.62,0:38:53.51,Default,Ao,0,0,0,,Sorry.
+Dialogue: 0,0:38:53.51,0:38:57.30,Default,Hairi,0,0,0,,Finding Ai's memory isn't \Njust a favor anymore.
+Dialogue: 0,0:38:57.30,0:38:58.55,Default,Ao,0,0,0,,Huh?
+Dialogue: 0,0:38:58.55,0:39:02.81,Default,Hairi,0,0,0,,We can date once she wakes up, right?
+Dialogue: 0,0:39:02.81,0:39:05.54,Default,Hairi,0,0,0,,So that's my goal.
+Dialogue: 0,0:39:05.54,0:39:08.88,Default,Ao,0,0,0,,I-Is that how it works?
+Dialogue: 0,0:39:09.22,0:39:10.23,Default,Hairi,0,0,0,,Yeah.
+Dialogue: 0,0:39:10.23,0:39:11.89,Default,Hairi,0,0,0,,Now I'm {\i1}really{\i0} motivated.
+Dialogue: 0,0:39:19.04,0:39:22.39,Default,Hairi,0,0,0,,Hey, Kyouko-san, could I ask you a question?
+Dialogue: 0,0:39:22.39,0:39:23.82,Default,Kyouko,0,0,0,,How can I help?
+Dialogue: 0,0:39:23.82,0:39:30.54,Default,Hairi,0,0,0,,I heard there's an old island story\Nabout a butterfly that can wake people up.
+Dialogue: 0,0:39:30.54,0:39:32.40,Default,Kyouko,0,0,0,,The Shichieichou?
+Dialogue: 0,0:39:32.40,0:39:34.40,Default,Ao,0,0,0,,You're kidding! There's a book?
+Dialogue: 0,0:39:34.40,0:39:36.06,Default,Hairi,0,0,0,,Apparently.
+Dialogue: 0,0:39:36.06,0:39:39.40,Default,Hairi,0,0,0,,I asked Kyouko-san to dig it out of the shed.
+Dialogue: 0,0:39:39.40,0:39:40.66,Default,Ao,0,0,0,,Of course!
+Dialogue: 0,0:39:40.66,0:39:43.31,Default,Ao,0,0,0,,You mean Grandma Katou's shed. \NThat makes sense.
+Dialogue: 0,0:39:43.31,0:39:44.60,Default,Hairi,0,0,0,,Wanna come over tomorrow?
+Dialogue: 0,0:39:44.60,0:39:46.43,Default,Ao,0,0,0,,Yeah, I'll be there!
+Dialogue: 0,0:39:46.43,0:39:49.61,Default,Ao,0,0,0,,All right, I'm feeling pumped for tonight!
+Dialogue: 0,0:39:49.61,0:39:51.27,Default,Hairi,0,0,0,,Yeah! Let's do this!
+Dialogue: 0,0:39:51.27,0:39:52.17,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:39:55.17,0:39:56.17,Default,Ao,0,0,0,,I'm sleepy...
+Dialogue: 0,0:39:56.17,0:39:58.25,Default,Hairi,0,0,0,,Looks like you're spent for the night.
+Dialogue: 0,0:39:58.25,0:40:00.21,Default,Ao,0,0,0,,I'm not done yet.
+Dialogue: 0,0:40:00.21,0:40:02.18,Default,Ao,0,0,0,,Onward, Inari.
+Dialogue: 0,0:40:04.91,0:40:06.86,Default,Hairi,0,0,0,,Wanna hold hands on our way down?
+Dialogue: 0,0:40:07.58,0:40:10.14,Default,Ao,0,0,0,,That doesn't sound like a bad idea.
+Dialogue: 0,0:40:10.14,0:40:11.78,Default,Hairi,0,0,0,,What? Really?
+Dialogue: 0,0:40:12.86,0:40:15.39,Default,Ao,0,0,0,,Huh? Did I say something?
+Dialogue: 0,0:40:15.39,0:40:17.03,Default,Hairi,0,0,0,,Just how you really feel, I think.
+Dialogue: 0,0:40:17.03,0:40:18.86,Default,Ao,0,0,0,,N-N-No way!
+Dialogue: 0,0:40:18.86,0:40:19.62,Default,Ao,0,0,0,,We're outside!
+Dialogue: 0,0:40:19.62,0:40:21.12,Default,Ao,0,0,0,,That's going too far!
+Dialogue: 0,0:40:21.56,0:40:24.54,Default,Ao,0,0,0,,I need our first time to be\N somewhere with a pillow.
+Dialogue: 0,0:40:24.54,0:40:27.75,Default,Hairi,0,0,0,,Sorry, I think that was more \Nthan just slipping out.
+Dialogue: 0,0:40:27.75,0:40:30.30,Default,Hairi,0,0,0,,You're obviously past your limit, though.
+Dialogue: 0,0:40:30.30,0:40:31.14,Default,Hairi,0,0,0,,Let's go home.
+Dialogue: 0,0:40:33.54,0:40:35.38,Default,Ao,0,0,0,,O-Okay.
+Dialogue: 0,0:40:49.19,0:40:52.30,Flashback,Umi,0,0,0,,Demon Lord Grudge Death Beam Dragon Wave!
+Dialogue: 0,0:40:52.30,0:40:56.23,Default,Hairi,0,0,0,,Huh? Demon Lord... Dragon Wave?
+Dialogue: 0,0:40:56.23,0:40:57.82,Default,Umi,0,0,0,,What are you doing?
+Dialogue: 0,0:40:57.82,0:40:59.05,Default,Hairi,0,0,0,,Umi-chan.
+Dialogue: 0,0:40:59.05,0:41:00.70,Default,Umi,0,0,0,,I kept trying to wake you up.
+Dialogue: 0,0:41:00.70,0:41:02.70,Default,Umi,0,0,0,,Breakfast is all gone now.
+Dialogue: 0,0:41:03.19,0:41:04.48,Default,Hairi,0,0,0,,Sorry.
+Dialogue: 0,0:41:04.48,0:41:06.12,Default,Hairi,0,0,0,,I don't know why I couldn't wake up.
+Dialogue: 0,0:41:06.12,0:41:08.82,Default,Umi,0,0,0,,Because you keep going out at night.
+Dialogue: 0,0:41:12.86,0:41:14.39,Default,Hairi,0,0,0,,A Shichieichou?
+Dialogue: 0,0:41:18.66,0:41:19.91,Default,Kyouko,0,0,0,,Hairi-kun.
+Dialogue: 0,0:41:19.91,0:41:20.68,Default,Hairi,0,0,0,,Yes?
+Dialogue: 0,0:41:20.68,0:41:22.13,Default,Kyouko,0,0,0,,You have a guest.
+Dialogue: 0,0:41:23.11,0:41:24.93,Default,Ao,0,0,0,,U-Um...
+Dialogue: 0,0:41:25.81,0:41:27.58,Default,Ao,0,0,0,,Thanks for having me over.
+Dialogue: 0,0:41:29.64,0:41:31.10,Default,Hairi,0,0,0,,Why are you so tense?
+Dialogue: 0,0:41:31.53,0:41:34.88,Default,Ao,0,0,0,,I've never been in a boy's room before.
+Dialogue: 0,0:41:34.88,0:41:38.32,Default,Ao,0,0,0,,Plus, you already had a futon ready...
+Dialogue: 0,0:41:38.32,0:41:39.53,Default,Hairi,0,0,0,,Hang on.
+Dialogue: 0,0:41:39.53,0:41:41.25,Default,Hairi,0,0,0,,Kyouko-san and Umi-chan are here.
+Dialogue: 0,0:41:41.25,0:41:42.77,Default,Hairi,0,0,0,,What did you think I was doing?
+Dialogue: 0,0:41:42.77,0:41:45.25,Default,Ao,0,0,0,,Huh? R-Right, of course!
+Dialogue: 0,0:41:47.63,0:41:49.01,Default,Hairi,0,0,0,,Anyway, here.
+Dialogue: 0,0:41:47.77,0:41:51.00,Sign_Default,Text,0,0,0,,{\fax.1\fnTimes NEw Roman\fs16\shad0\fad(750,1)\frz17.47\c&H49595C&\3c&HA5ACB1&\pos(319.249,79.418)}Twelve Stories of the Divine Mountain
+Dialogue: 0,0:41:49.01,0:41:51.00,Default,Hairi,0,0,0,,Kyouko-san found the book.
+Dialogue: 0,0:41:51.48,0:41:55.22,Default,Hairi,0,0,0,,It's so old, I couldn't make any sense of it.
+Dialogue: 0,0:42:00.50,0:42:02.38,Default,Ao,0,0,0,,It's from the Tenpo era.
+Dialogue: 0,0:42:02.38,0:42:03.93,Default,Hairi,0,0,0,,You can read it?
+Dialogue: 0,0:42:03.93,0:42:08.56,Default,Ao,0,0,0,,You know how you relive people's memories \Nwhen you touch their Shichieichou?
+Dialogue: 0,0:42:08.56,0:42:11.20,Default,Ao,0,0,0,,You can learn all kinds of things that way.
+Dialogue: 0,0:42:11.20,0:42:12.78,Default,Hairi,0,0,0,,That's kind of amazing.
+Dialogue: 0,0:42:12.78,0:42:13.90,Default,Ao,0,0,0,,Didn't I tell you?
+Dialogue: 0,0:42:14.19,0:42:16.43,Default,Ao,0,0,0,,I'm pretty knowledgeable.
+Dialogue: 0,0:42:21.12,0:42:21.78,Default,Ao,0,0,0,,No way!
+Dialogue: 0,0:42:21.78,0:42:25.91,Default,Ao,0,0,0,,It says how to return a \NShichieichou to a sleeping body!
+Dialogue: 0,0:42:26.33,0:42:27.03,Default,Hairi,0,0,0,,Really?
+Dialogue: 0,0:42:27.98,0:42:30.54,Default,Ao,0,0,0,,This is what I've been \Nlooking for all this time!
+Dialogue: 0,0:42:30.54,0:42:32.06,Default,Ao,0,0,0,,Yes!
+Dialogue: 0,0:42:33.09,0:42:36.04,Default,Hairi,0,0,0,,A-Ao! You're touching me \Nwith all sorts of parts...
+Dialogue: 0,0:42:37.04,0:42:38.84,Default,Ao,0,0,0,,S-Sorry.
+Dialogue: 0,0:42:39.38,0:42:41.68,Default,Ao,0,0,0,,I got a bit too excited.
+Dialogue: 0,0:42:41.68,0:42:44.76,Default,Hairi,0,0,0,,Yeah. I'm thrilled too, so it's all good.
+Dialogue: 0,0:42:45.30,0:42:46.55,Default,Hairi,0,0,0,,So, how does it work?
+Dialogue: 0,0:42:47.71,0:42:49.01,Default,Ao,0,0,0,,Well...
+Dialogue: 0,0:42:49.01,0:42:53.69,Default,Ao,0,0,0,,We find Ai's Shichieichou and have a ro...
+Dialogue: 0,0:42:53.95,0:42:54.89,Default,Hairi,0,0,0,,A ro?
+Dialogue: 0,0:42:54.89,0:42:58.61,Default,Ao,0,0,0,,A-Anyway, we have to find Ai's Shichieichou.
+Dialogue: 0,0:42:58.61,0:43:00.28,Default,Ao,0,0,0,,That'll solve everything.
+Dialogue: 0,0:43:00.66,0:43:01.80,Default,Hairi,0,0,0,,True enough.
+Dialogue: 0,0:43:02.69,0:43:04.93,Default,Ao,0,0,0,,Thank you, Hairi.
+Dialogue: 0,0:43:15.95,0:43:17.53,Default,Ao,0,0,0,,Burn it...
+Dialogue: 0,0:43:17.83,0:43:21.37,Default,Ao,0,0,0,,Burn the tome with the cover swapped \Nfor that of a reference book...
+Dialogue: 0,0:43:21.71,0:43:24.74,Default,Ao,0,0,0,,{\i1}Slippery Sister-Bound MILF Condo Complex{\i0}.
+Dialogue: 0,0:43:27.59,0:43:29.42,Default,Ao,0,0,0,,Such intense regret.
+Dialogue: 0,0:43:29.42,0:43:32.74,Default,Ao,0,0,0,,Having your parents find that \Nwould be like dying twice over.
+Dialogue: 0,0:43:33.96,0:43:35.67,Default,Ai,0,0,0,,That one wasn't Ai's memory!
+Dialogue: 0,0:43:35.67,0:43:38.22,Default,Hairi,0,0,0,,So this is how you ended \Nup becoming a know-it-all.
+Dialogue: 0,0:43:38.22,0:43:40.38,Default,Ao,0,0,0,,D-Don't call me a know-it-all!
+Dialogue: 0,0:43:40.71,0:43:43.32,Default,Ao,0,0,0,,Let's go find the next Shichieichou, Inari!
+Dialogue: 0,0:43:43.32,0:43:43.89,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:43:45.89,0:43:46.72,Default,Inari,0,0,0,,Pon?
+Dialogue: 0,0:43:47.89,0:43:50.48,Default,Ao,0,0,0,,Well, that saves us having to look for one.
+Dialogue: 0,0:43:52.50,0:43:53.23,Default,Hairi,0,0,0,,Ao?
+Dialogue: 0,0:43:53.23,0:43:53.84,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:43:54.60,0:43:55.73,Default,Ao,0,0,0,,No...
+Dialogue: 0,0:43:55.73,0:43:57.23,Default,Ao,0,0,0,,This memory...
+Dialogue: 0,0:43:57.56,0:43:58.99,Default,Ao,0,0,0,,It's of death!
+Dialogue: 0,0:44:07.00,0:44:10.05,Default,Hairi,0,0,0,,I know she wants to find Ai's memories,
+Dialogue: 0,0:44:10.05,0:44:11.57,Default,Hairi,0,0,0,,but she's really pushing it.
+Dialogue: 0,0:44:11.57,0:44:12.37,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:44:16.65,0:44:21.21,Default,Hairi,0,0,0,,I still think we'll find Ai \Nfaster if we search together.
+Dialogue: 0,0:44:21.21,0:44:22.56,Default,Inari,0,0,0,,Pon...
+Dialogue: 0,0:44:25.59,0:44:27.04,Default,Hairi,0,0,0,,This memory...
+Dialogue: 0,0:44:27.04,0:44:29.46,Default,Hairi,0,0,0,,I can feel my chest tightening.
+Dialogue: 0,0:44:29.91,0:44:31.14,Default,Hairi,0,0,0,,Is it sadness?
+Dialogue: 0,0:44:31.80,0:44:34.45,Flashback - Italics,Lightkeeper,0,0,0,,I knew I had no business\Nfeeling the way I did,
+Dialogue: 0,0:44:34.45,0:44:37.34,Flashback - Italics,Lightkeeper,0,0,0,,but I couldn't stop my emotions.
+Dialogue: 0,0:44:37.34,0:44:41.25,Flashback - Italics,Lightkeeper,0,0,0,,So we made a decision.\NWe were going to run away together.
+Dialogue: 0,0:44:42.24,0:44:45.30,Flashback - Italics,Lightkeeper,0,0,0,,But she never came...
+Dialogue: 0,0:44:46.38,0:44:48.03,Flashback,Lightkeeper,0,0,0,,It wasn't that she didn't come.
+Dialogue: 0,0:44:48.03,0:44:49.34,Flashback,Lightkeeper,0,0,0,,She {\i1}couldn't{\i0} come.
+Dialogue: 0,0:44:49.90,0:44:51.35,Flashback - Italics,Lightkeeper,0,0,0,,I was sure of it.
+Dialogue: 0,0:44:52.00,0:44:56.85,Flashback - Italics,Lightkeeper,0,0,0,,And so I left for the war, \Nstill believing that was the case.
+Dialogue: 0,0:44:57.51,0:44:58.31,Flashback,Lightkeeper,0,0,0,,I'm sorry.
+Dialogue: 0,0:44:58.31,0:45:00.85,Flashback,Lightkeeper,0,0,0,,I couldn't keep waiting for you.
+Dialogue: 0,0:45:00.85,0:45:03.00,Flashback,Lightkeeper,0,0,0,,I had to go and die before you.
+Dialogue: 0,0:45:03.81,0:45:05.11,Flashback,Lightkeeper,0,0,0,,I miss you.
+Dialogue: 0,0:45:05.56,0:45:08.53,Flashback,Lightkeeper,0,0,0,,I wanted to see you one last time.
+Dialogue: 0,0:45:10.71,0:45:12.00,Default,Hairi,0,0,0,,I miss you...
+Dialogue: 0,0:45:16.31,0:45:18.16,Default,Ao,0,0,0,,Hairi?
+Dialogue: 0,0:45:19.19,0:45:20.21,Default,Hairi,0,0,0,,Sorry...
+Dialogue: 0,0:45:21.51,0:45:22.40,Default,Hairi,0,0,0,,The butterfly...
+Dialogue: 0,0:45:22.40,0:45:23.55,Default,Ao,0,0,0,,Stupid.
+Dialogue: 0,0:45:23.55,0:45:25.84,Default,Ao,0,0,0,,I told you not to touch them.
+Dialogue: 0,0:45:28.91,0:45:30.23,Default,Ao,0,0,0,,Thanks.
+Dialogue: 0,0:45:31.38,0:45:33.85,Default,Ao,0,0,0,,Let's take them back.
+Dialogue: 0,0:45:34.23,0:45:35.82,Default,Ao,0,0,0,,To where they belong.
+Dialogue: 0,0:45:36.35,0:45:38.35,Default,Ao,0,0,0,,With our hands.
+Dialogue: 0,0:45:39.75,0:45:40.35,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:45:49.84,0:45:50.90,Default,Ao,0,0,0,,What's wrong?
+Dialogue: 0,0:45:50.90,0:45:52.11,Default,Hairi,0,0,0,,Nothing.
+Dialogue: 0,0:45:52.11,0:45:57.30,Default,Hairi,0,0,0,,I just hope the man that memory belongs to \Nis reunited with who he was waiting for.
+Dialogue: 0,0:45:57.30,0:45:58.45,Default,Ao,0,0,0,,Yeah.
+Dialogue: 0,0:45:59.68,0:46:00.63,Default,Ao,0,0,0,,The flowers...
+Dialogue: 0,0:46:01.63,0:46:03.21,Default,Ao,0,0,0,,The flowers are starting to fall.
+Dialogue: 0,0:46:06.63,0:46:08.99,Default,Hairi,0,0,0,,Which means we're running out of time.
+Dialogue: 0,0:46:08.99,0:46:14.43,Default,Ao,0,0,0,,I'll have to wait another year before \NI can gather more Shichieichou again...
+Dialogue: 0,0:46:14.99,0:46:18.53,Default,Ao,0,0,0,,I'm going to find it this summer. \NJust watch me.
+Dialogue: 0,0:46:20.43,0:46:21.97,Default,Hairi,0,0,0,,Don't worry.
+Dialogue: 0,0:46:21.97,0:46:23.52,Default,Hairi,0,0,0,,You have me this year.
+Dialogue: 0,0:46:24.96,0:46:25.66,Default,Ao,0,0,0,,Yeah.
+Dialogue: 0,0:46:28.67,0:46:29.49,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:46:36.22,0:46:38.58,Default,Hairi,0,0,0,,It's pretty late. I'm really getting sleepy.
+Dialogue: 0,0:46:39.98,0:46:42.41,Default,Ao,0,0,0,,That drowsiness is from the Shichieichou.
+Dialogue: 0,0:46:44.07,0:46:47.99,Default,Ao,0,0,0,,When you touch a Shichieichou \Nand witness someone else's memories...
+Dialogue: 0,0:46:47.99,0:46:51.91,Default,Ao,0,0,0,,When you take that in, they're \Neffectively your memories now.
+Dialogue: 0,0:46:51.91,0:46:54.90,Default,Ao,0,0,0,,We organize our memories when we sleep,
+Dialogue: 0,0:46:54.90,0:46:56.80,Default,Ao,0,0,0,,which is why we need so much.
+Dialogue: 0,0:46:57.23,0:47:01.33,Default,Hairi,0,0,0,,Is that why you're dozing off all the time?
+Dialogue: 0,0:47:02.27,0:47:03.47,Default,Ao,0,0,0,,I guess.
+Dialogue: 0,0:47:03.47,0:47:05.88,Default,Hairi,0,0,0,,Then you must be in a bad way too.
+Dialogue: 0,0:47:05.88,0:47:07.77,Default,Ao,0,0,0,,I'm used to it!
+Dialogue: 0,0:47:07.77,0:47:09.75,Default,Ao,0,0,0,,I've been doing this a long time.
+Dialogue: 0,0:47:10.38,0:47:13.61,Default,Ao,0,0,0,,I've gotten good at organizing memories.
+Dialogue: 0,0:47:13.61,0:47:17.62,Default,Hairi,0,0,0,,I get that you're doing this for Ai, \Nbut don't you think it's a bit reckless?
+Dialogue: 0,0:47:18.20,0:47:19.63,Default,Ao,0,0,0,,Well...
+Dialogue: 0,0:47:19.63,0:47:23.66,Default,Ao,0,0,0,,Ai ended up the way she is because of me.
+Dialogue: 0,0:47:25.37,0:47:26.96,Default,Ao,0,0,0,,Ai was smart.
+Dialogue: 0,0:47:27.52,0:47:29.73,Default,Ao,0,0,0,,Not to mention athletic.
+Dialogue: 0,0:47:29.73,0:47:33.24,Default,Ao,0,0,0,,Any time we competed, I'd fall behind.
+Dialogue: 0,0:47:33.79,0:47:35.87,Default,Ao,0,0,0,,She was even good with her hands.
+Dialogue: 0,0:47:35.87,0:47:37.99,Default,Ao,0,0,0,,Mom taught us how to make these.
+Dialogue: 0,0:47:37.99,0:47:40.72,Default,Ao,0,0,0,,She said they ward off evil spirits.
+Dialogue: 0,0:47:41.48,0:47:45.70,Default,Ao,0,0,0,,She wanted us to wear them when we grew up\Nand had to inherit the Sorakado duties.
+Dialogue: 0,0:47:46.41,0:47:48.48,Default,Ao,0,0,0,,We made them together,
+Dialogue: 0,0:47:48.48,0:47:51.45,Default,Ao,0,0,0,,but mine never turned out nice.
+Dialogue: 0,0:47:51.45,0:47:53.45,Default,Ao,0,0,0,,It was so upsetting.
+Dialogue: 0,0:47:53.45,0:47:55.88,Default,Ao,0,0,0,,I got jealous of her and cried.
+Dialogue: 0,0:47:57.20,0:47:59.29,Default,Ao,0,0,0,,When Ai gave me this,
+Dialogue: 0,0:47:59.99,0:48:03.05,Default,Ao,0,0,0,,she asked to have the one I made.
+Dialogue: 0,0:48:03.05,0:48:05.58,Default,Hairi,0,0,0,,So the one around her wrist...
+Dialogue: 0,0:48:05.58,0:48:06.75,Default,Ao,0,0,0,,Yup.
+Dialogue: 0,0:48:06.75,0:48:08.50,Default,Ao,0,0,0,,A bit misshapen, isn't it?
+Dialogue: 0,0:48:08.50,0:48:10.82,Default,Ao,0,0,0,,She said she appreciated it anyway
+Dialogue: 0,0:48:10.82,0:48:13.30,Default,Ao,0,0,0,,because it was something I made.
+Dialogue: 0,0:48:13.30,0:48:16.10,Default,Ao,0,0,0,,Ai really was amazing.
+Dialogue: 0,0:48:16.10,0:48:20.25,Default,Ao,0,0,0,,And I wanted her to tell me I was too.
+Dialogue: 0,0:48:20.25,0:48:23.72,Default,Ao,0,0,0,,One day, I spotted an unusual butterfly.
+Dialogue: 0,0:48:23.72,0:48:26.16,Default,Ao,0,0,0,,A pretty one with a faint glow.
+Dialogue: 0,0:48:26.16,0:48:28.48,Default,Ao,0,0,0,,It was my first time seeing a Shichieichou.
+Dialogue: 0,0:48:29.50,0:48:31.36,Flashback - Italics,Young Ao,0,0,0,,Wow...
+Dialogue: 0,0:48:35.86,0:48:36.97,Flashback,Young Ao,0,0,0,,It's true!
+Dialogue: 0,0:48:36.97,0:48:38.41,Flashback,Young Ao,0,0,0,,I saw one! I swear!
+Dialogue: 0,0:48:38.41,0:48:40.66,Flashback,Ao's Dad,0,0,0,,A glowing butterfly, huh?
+Dialogue: 0,0:48:40.66,0:48:42.62,Flashback,Ao's Mom,0,0,0,,Are you sure it wasn't just the sun on it?
+Dialogue: 0,0:48:42.62,0:48:44.13,Flashback,Young Ao,0,0,0,,I'm not lying!
+Dialogue: 0,0:48:44.13,0:48:45.29,Flashback,Young Ao,0,0,0,,I really saw one!
+Dialogue: 0,0:48:46.90,0:48:48.62,Flashback,Young Ao,0,0,0,,You believe me, right, Ai?
+Dialogue: 0,0:48:50.75,0:48:53.80,Default,Ao,0,0,0,,No one would believe me.
+Dialogue: 0,0:48:53.80,0:48:59.47,Default,Ao,0,0,0,,So I was desperate to find a glowing \Nbutterfly and impress everyone.
+Dialogue: 0,0:49:00.01,0:49:04.01,Default,Ao,0,0,0,,I figured it'd be easier \Nto see the glow at night.
+Dialogue: 0,0:49:21.35,0:49:22.53,Flashback,Ai,0,0,0,,Ao-chan?
+Dialogue: 0,0:49:22.83,0:49:23.78,Flashback,Young Ao,0,0,0,,Ai?
+Dialogue: 0,0:49:23.78,0:49:24.97,Flashback,Ai,0,0,0,,Ao-chan!
+Dialogue: 0,0:49:26.07,0:49:27.08,Flashback,Ai,0,0,0,,Let's go home.
+Dialogue: 0,0:49:28.38,0:49:31.07,Flashback,Young Ao,0,0,0,,I still haven't found a glowing butterfly.
+Dialogue: 0,0:49:31.07,0:49:32.83,Flashback,Ai,0,0,0,,But the mountain's dangerous at night.
+Dialogue: 0,0:49:33.19,0:49:34.78,Flashback,Ao,0,0,0,,No, it's not!
+Dialogue: 0,0:49:34.78,0:49:37.48,Flashback,Young Ao,0,0,0,,You made it up here by yourself too.
+Dialogue: 0,0:49:37.48,0:49:38.95,Flashback,Young Ao,0,0,0,,I'll be fine.
+Dialogue: 0,0:49:38.95,0:49:39.72,Flashback,Ai,0,0,0,,Then let's go toge—
+Dialogue: 0,0:49:39.72,0:49:40.46,Flashback,Young Ao,0,0,0,,No!
+Dialogue: 0,0:49:40.46,0:49:42.14,Flashback,Young Ao,0,0,0,,There's no point if I'm with you!
+Dialogue: 0,0:49:42.53,0:49:44.45,Flashback,Young Ao,0,0,0,,You don't even believe in the butterfly!
+Dialogue: 0,0:49:44.45,0:49:46.77,Flashback,Young Ao,0,0,0,,You think I'm a liar!
+Dialogue: 0,0:49:47.31,0:49:48.31,Flashback,Ai,0,0,0,,Ao-chan...
+Dialogue: 0,0:49:52.48,0:49:53.58,Flashback,Ai,0,0,0,,Ao-chan!
+Dialogue: 0,0:49:57.81,0:49:59.46,Flashback - Italics,Young Ao,0,0,0,,I shouldn't have said that.
+Dialogue: 0,0:49:59.46,0:50:02.20,Flashback - Italics,Young Ao,0,0,0,,I've never seen Ai make a face like that.
+Dialogue: 0,0:50:26.62,0:50:27.65,Flashback,Young Ao,0,0,0,,Ai...
+Dialogue: 0,0:50:31.36,0:50:33.45,Flashback,Young Ao,0,0,0,,Sorry, Ai.
+Dialogue: 0,0:50:33.89,0:50:34.69,Flashback,Young Ao,0,0,0,,Forgive me.
+Dialogue: 0,0:50:35.95,0:50:37.44,Flashback,Young Ao,0,0,0,,I'm sorry.
+Dialogue: 0,0:50:44.99,0:50:45.86,Flashback,Mom; Dad,0,0,0,,Ao!
+Dialogue: 0,0:50:46.95,0:50:48.35,Flashback,Dad,0,0,0,,Ao!
+Dialogue: 0,0:50:48.35,0:50:50.20,Flashback,Mom,0,0,0,,Thank goodness!
+Dialogue: 0,0:50:51.63,0:50:53.06,Flashback,Young Ao,0,0,0,,Dad?
+Dialogue: 0,0:50:53.06,0:50:54.71,Flashback,Young Ao,0,0,0,,Mom?
+Dialogue: 0,0:50:56.15,0:50:58.55,Flashback,Young Ao,0,0,0,,Hey, what about Ai?
+Dialogue: 0,0:50:58.55,0:50:59.94,Flashback,Young Ao,0,0,0,,Where is she?
+Dialogue: 0,0:51:02.09,0:51:06.89,Default,Ao,0,0,0,,They found her at the bottom\N of a cliff that night.
+Dialogue: 0,0:51:07.79,0:51:11.86,Default,Ao,0,0,0,,They immediately took her\Nto the clinic for treatment,
+Dialogue: 0,0:51:11.86,0:51:13.71,Default,Ao,0,0,0,,but she was critically injured.
+Dialogue: 0,0:51:13.71,0:51:15.43,Default,Ao,0,0,0,,She never woke up.
+Dialogue: 0,0:51:17.52,0:51:21.81,Default,Ao,0,0,0,,Apparently, she was clutching\N this in her hand.
+Dialogue: 0,0:51:23.82,0:51:27.24,Default,Ao,0,0,0,,I said something awful to her that night.
+Dialogue: 0,0:51:27.24,0:51:28.81,Default,Ao,0,0,0,,I hurt her.
+Dialogue: 0,0:51:30.11,0:51:33.45,Default,Ao,0,0,0,,I never got a chance to apologize to her.
+Dialogue: 0,0:51:36.81,0:51:40.47,Default,Ao,0,0,0,,I have to wake Ai up, no matter what.
+Dialogue: 0,0:51:40.47,0:51:44.35,Default,Hairi,0,0,0,,Ao, I still want to be of help to you.
+Dialogue: 0,0:51:46.29,0:51:47.30,Default,Ao,0,0,0,,Fallen for me?
+Dialogue: 0,0:51:47.30,0:51:49.35,Default,Hairi,0,0,0,,Yeah. I'm in love with you.
+Dialogue: 0,0:51:49.35,0:51:50.14,Default,Hairi,0,0,0,,You know that.
+Dialogue: 0,0:51:56.18,0:52:00.36,Default,Ao,0,0,0,,I'm not afraid of falling asleep these days.
+Dialogue: 0,0:52:00.36,0:52:05.95,Default,Ao,0,0,0,,I can be myself now that you're with me.
+Dialogue: 0,0:52:06.53,0:52:11.58,Default,Ao,0,0,0,,What I feel for you is what keeps me myself.
+Dialogue: 0,0:52:11.89,0:52:12.82,Default,Hairi,0,0,0,,Ao...
+Dialogue: 0,0:52:28.09,0:52:29.55,Default,Hairi,0,0,0,,So, uh...
+Dialogue: 0,0:52:29.55,0:52:30.78,Default,Hairi,0,0,0,,Are you going to be okay?
+Dialogue: 0,0:52:31.31,0:52:33.60,Default,Ao,0,0,0,,O-Oh, yeah, I'm fine.
+Dialogue: 0,0:52:33.99,0:52:37.10,Default,Ao,0,0,0,,Especially since you were so gentle.
+Dialogue: 0,0:52:37.56,0:52:39.60,Default,Hairi,0,0,0,,No, I mean with your family.
+Dialogue: 0,0:52:39.60,0:52:41.46,Default,Hairi,0,0,0,,You were out all night.
+Dialogue: 0,0:52:43.35,0:52:44.91,Default,Ao,0,0,0,,N-Never mind!
+Dialogue: 0,0:52:44.91,0:52:45.66,Default,Ao,0,0,0,,We're good!
+Dialogue: 0,0:52:45.66,0:52:46.76,Default,Ao,0,0,0,,That's my job!
+Dialogue: 0,0:52:46.76,0:52:49.08,Default,Ao,0,0,0,,Yup, yup! All good!
+Dialogue: 0,0:52:49.08,0:52:51.62,Default,Hairi,0,0,0,,You really are a perv, Ao.
+Dialogue: 0,0:52:51.93,0:52:54.18,Default,Ao,0,0,0,,I-I-I'm a perfectly healthy girl!
+Dialogue: 0,0:52:54.18,0:52:56.62,Default,Ao,0,0,0,,I have dirty thoughts once in a while!
+Dialogue: 0,0:52:56.62,0:53:00.59,Default,Hairi,0,0,0,,Th-That kiss s-sure was intense, though...
+Dialogue: 0,0:53:00.59,0:53:03.44,Default,Ao,0,0,0,,I-I mean, it was a ro...
+Dialogue: 0,0:53:03.44,0:53:06.24,Default,Ao,0,0,0,,I needed you to be my first.
+Dialogue: 0,0:53:06.24,0:53:09.65,Default,Hairi,0,0,0,,So when you said "have a ro," \Nyou meant a deep, romantic kiss.
+Dialogue: 0,0:53:11.46,0:53:12.64,Default,Ao,0,0,0,,Shiroha.
+Dialogue: 0,0:53:17.54,0:53:19.75,Default,Shiroha,0,0,0,,I assume you had a fine night.
+Dialogue: 0,0:53:19.75,0:53:22.14,Default,Ao,0,0,0,,I-I-It's nothing like that!
+Dialogue: 0,0:53:22.14,0:53:22.77,Default,Shiroha,0,0,0,,Ao.
+Dialogue: 0,0:53:22.77,0:53:24.27,Default,Ao,0,0,0,,Y-Yes?
+Dialogue: 0,0:53:25.44,0:53:26.44,Default,Shiroha,0,0,0,,I'm happy for you.
+Dialogue: 0,0:53:29.49,0:53:31.57,Main - Italics,Miki,0,0,0,,I apologize for the early announcement.
+Dialogue: 0,0:53:31.57,0:53:35.33,Main - Italics,Miki,0,0,0,,Sorakado Ao-san, please contact \Nthe clinic immediately.
+Dialogue: 0,0:53:35.33,0:53:39.08,Main - Italics,Miki,0,0,0,,I repeat. Ao, contact the clinic!
+Dialogue: 0,0:53:52.21,0:53:53.91,Default,Ao's Mom,0,0,0,,Doctor, how is Ai?
+Dialogue: 0,0:53:53.91,0:53:55.92,Default,Doctor,0,0,0,,Out of the woods for now.
+Dialogue: 0,0:53:56.46,0:53:59.61,Default,Doctor,0,0,0,,I'd like to discuss what happened \Nand our options going forward.
+Dialogue: 0,0:53:59.61,0:54:01.79,Default,Doctor,0,0,0,,With the family, if you don't mind.
+Dialogue: 0,0:54:05.23,0:54:06.66,Default,Hairi,0,0,0,,I'm home.
+Dialogue: 0,0:54:07.93,0:54:09.94,Default,Kyouko,0,0,0,,Sounds like you had a rough day.
+Dialogue: 0,0:54:09.94,0:54:10.87,Default,Hairi,0,0,0,,Nah.
+Dialogue: 0,0:54:10.87,0:54:13.04,Default,Hairi,0,0,0,,Nothing compared\Nto what Ao's going through.
+Dialogue: 0,0:54:13.99,0:54:16.05,Default,Umi,0,0,0,,Hairi-san, are you all right?
+Dialogue: 0,0:54:16.05,0:54:16.89,Default,Hairi,0,0,0,,Huh?
+Dialogue: 0,0:54:19.05,0:54:19.91,Default,Hairi,0,0,0,,What...?
+Dialogue: 0,0:54:19.91,0:54:20.88,Default,Umi/Kyouko,0,0,0,,
+Dialogue: 0,0:54:21.19,0:54:23.98,Main - Italics,Hairi,0,0,0,,I'm suddenly sleepy...
+Dialogue: 0,0:54:28.79,0:54:31.14,Default,Hairi,0,0,0,,Where am I?
+Dialogue: 0,0:54:33.31,0:54:36.57,Flashback,Umi,0,0,0,,Takahara-san, you suck!
+Dialogue: 0,0:54:37.39,0:54:40.44,Flashback,Man,0,0,0,,Relieve me of this suffering.
+Dialogue: 0,0:54:41.32,0:54:42.59,Flashback,Lightkeeper,0,0,0,,I'm sorry.
+Dialogue: 0,0:54:42.59,0:54:45.39,Flashback,Lightkeeper,0,0,0,,I couldn't keep waiting for you.
+Dialogue: 0,0:54:46.93,0:54:48.45,Flashback,Umi,0,0,0,,Good morning.
+Dialogue: 0,0:54:48.45,0:54:51.04,Flashback,Man,0,0,0,,Give me back my wife! My daughter!
+Dialogue: 0,0:54:51.04,0:54:52.33,Flashback,Lightkeeper,0,0,0,,I lost my life.
+Dialogue: 0,0:54:52.33,0:54:54.44,Flashback,Umi,0,0,0,,I don't want to grow up!
+Dialogue: 0,0:54:54.44,0:54:56.38,Flashback,Man,0,0,0,,I can finally be free.
+Dialogue: 0,0:54:56.38,0:54:59.01,Flashback,Lightkeeper,0,0,0,,I wanted to see you one last time.
+Dialogue: 0,0:55:03.79,0:55:05.54,Default,Hairi,0,0,0,,What the hell was that dream?
+Dialogue: 0,0:55:06.35,0:55:07.44,Default,Hairi,0,0,0,,Wait, it's night?
+Dialogue: 0,0:55:09.23,0:55:11.33,Default,Hairi,0,0,0,,How long was I out for?
+Dialogue: 0,0:55:11.33,0:55:11.89,Default,Hairi,0,0,0,,Huh?
+Dialogue: 0,0:55:13.39,0:55:14.65,Default,Hairi,0,0,0,,She isn't...
+Dialogue: 0,0:55:17.10,0:55:18.34,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,0:55:19.17,0:55:20.10,Default,Hairi,0,0,0,,Where are you?!
+Dialogue: 0,0:55:20.10,0:55:21.19,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,0:55:21.40,0:55:22.94,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:55:23.40,0:55:23.95,Default,Hairi,0,0,0,,Inari?
+Dialogue: 0,0:55:29.56,0:55:30.24,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:55:33.22,0:55:33.96,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,0:55:34.24,0:55:34.98,Default,Hairi,0,0,0,,Hey!
+Dialogue: 0,0:55:35.85,0:55:36.93,Default,Hairi,0,0,0,,Are you all right?
+Dialogue: 0,0:55:41.59,0:55:44.09,Default,Hairi,0,0,0,,How many memories did you go through?
+Dialogue: 0,0:55:46.34,0:55:48.08,Default,Hairi,0,0,0,,Ao, are you all right?
+Dialogue: 0,0:55:50.30,0:55:51.84,Default,Ao,0,0,0,,Mom...
+Dialogue: 0,0:55:51.84,0:55:53.28,Default,Ao,0,0,0,,I miss you...
+Dialogue: 0,0:55:53.54,0:55:54.84,Default,Ao,0,0,0,,I miss you...
+Dialogue: 0,0:55:55.18,0:55:56.21,Main - Top,Hairi,0,0,0,,Ao?
+Dialogue: 0,0:55:55.18,0:55:57.02,Default,Ao,0,0,0,,I miss you...
+Dialogue: 0,0:55:57.02,0:55:58.34,Default,Ao,0,0,0,,It's dark...
+Dialogue: 0,0:55:58.34,0:56:00.07,Default,Ao,0,0,0,,It's dark here...
+Dialogue: 0,0:56:00.07,0:56:01.09,Default,Ao,0,0,0,,I'm scared.
+Dialogue: 0,0:56:01.09,0:56:03.55,Default,Ao,0,0,0,,Cold... So cold...
+Dialogue: 0,0:56:03.55,0:56:08.30,Default,Ao,0,0,0,,I'd rather kill you than belong to someone.
+Dialogue: 0,0:56:08.30,0:56:10.65,Default,Ao,0,0,0,,I hope she gets my letter.
+Dialogue: 0,0:56:11.71,0:56:14.04,Default,Ao,0,0,0,,I can't wait for a reply.
+Dialogue: 0,0:56:14.87,0:56:15.74,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,0:56:16.76,0:56:18.86,Default,Ao,0,0,0,,My cheek...
+Dialogue: 0,0:56:18.86,0:56:20.17,Default,Ao,0,0,0,,Ouch.
+Dialogue: 0,0:56:20.60,0:56:22.16,Default,Ao,0,0,0,,Um...
+Dialogue: 0,0:56:22.16,0:56:23.59,Default,Ao,0,0,0,,How did...
+Dialogue: 0,0:56:23.59,0:56:24.84,Default,Ao,0,0,0,,Oh, right.
+Dialogue: 0,0:56:24.84,0:56:28.03,Default,Ao,0,0,0,,I have to hurry and find Ai's memory.
+Dialogue: 0,0:56:28.03,0:56:29.05,Default,Hairi,0,0,0,,Hey!
+Dialogue: 0,0:56:29.52,0:56:31.72,Default,Hairi,0,0,0,,Sit down! You can't even walk straight!
+Dialogue: 0,0:56:32.14,0:56:33.72,Default,Ao,0,0,0,,I don't have time!
+Dialogue: 0,0:56:34.16,0:56:36.23,Default,Ao,0,0,0,,I'm going to lose Ai!
+Dialogue: 0,0:56:37.26,0:56:40.73,Default,Ao,0,0,0,,The doctor said we should\N prepare for the worst.
+Dialogue: 0,0:56:41.09,0:56:44.67,Default,Ao,0,0,0,,I don't have another year!
+Dialogue: 0,0:56:44.67,0:56:46.24,Default,Hairi,0,0,0,,It's too risky!
+Dialogue: 0,0:56:46.76,0:56:49.04,Default,Ao,0,0,0,,When am I supposed to take risks if not now?!
+Dialogue: 0,0:56:49.04,0:56:53.12,Default,Ao,0,0,0,,I won't even have anything \N{\i1}to{\i0} risk without Ai!
+Dialogue: 0,0:56:53.12,0:56:55.65,Default,Hairi,0,0,0,,I get it, but...
+Dialogue: 0,0:56:56.96,0:56:59.00,Default,Hairi,0,0,0,,At least take a break. Please.
+Dialogue: 0,0:56:59.60,0:57:01.13,Default,Hairi,0,0,0,,I'll wake you up.
+Dialogue: 0,0:57:03.41,0:57:06.61,Default,Ao,0,0,0,,You promise you'll wake me up?
+Dialogue: 0,0:57:06.61,0:57:07.38,Default,Hairi,0,0,0,,Yeah.
+Dialogue: 0,0:57:07.38,0:57:08.40,Default,Hairi,0,0,0,,I will.
+Dialogue: 0,0:57:09.40,0:57:10.39,Default,Ao,0,0,0,,Okay.
+Dialogue: 0,0:57:10.39,0:57:12.58,Default,Ao,0,0,0,,Just for a bit, then...
+Dialogue: 0,0:57:13.26,0:57:15.08,Default,Ao,0,0,0,,Thanks...
+Dialogue: 0,0:57:29.11,0:57:30.64,Default,Hairi,0,0,0,,Hey, Ai...
+Dialogue: 0,0:57:30.64,0:57:32.81,Default,Hairi,0,0,0,,Look at how hard Ao's trying.
+Dialogue: 0,0:57:33.41,0:57:35.81,Default,Hairi,0,0,0,,You care about her, don't you?
+Dialogue: 0,0:57:35.81,0:57:37.29,Default,Hairi,0,0,0,,Please come out.
+Dialogue: 0,0:57:39.76,0:57:40.84,Default,Hairi,0,0,0,,Inari?
+Dialogue: 0,0:57:40.84,0:57:41.46,Default,Hairi,0,0,0,,What's wrong?
+Dialogue: 0,0:57:46.08,0:57:46.96,Default,Hairi,0,0,0,,No way.
+Dialogue: 0,0:57:47.64,0:57:49.80,Default,Hairi,0,0,0,,She can't touch the Shichieichou now.
+Dialogue: 0,0:57:49.80,0:57:50.82,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:57:52.30,0:57:53.50,Default,Hairi,0,0,0,,Damn it!
+Dialogue: 0,0:57:53.50,0:57:54.51,Default,Hairi,0,0,0,,Stay away!
+Dialogue: 0,0:57:57.41,0:57:58.10,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:58:08.88,0:58:09.80,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,0:58:14.37,0:58:15.24,Default,Hairi,0,0,0,,What's this?
+Dialogue: 0,0:58:19.28,0:58:21.62,Default,Hairi,0,0,0,,Did you protect her?
+Dialogue: 0,0:58:39.10,0:58:40.48,Default,Ao,0,0,0,,It's morning?
+Dialogue: 0,0:58:41.87,0:58:43.15,Default,Ao,0,0,0,,Wh-Why?!
+Dialogue: 0,0:58:43.15,0:58:45.28,Default,Ao,0,0,0,,You said you'd wake me up!
+Dialogue: 0,0:58:45.28,0:58:46.29,Default,Hairi,0,0,0,,It's okay.
+Dialogue: 0,0:58:46.29,0:58:47.80,Default,Ao,0,0,0,,It's not okay!
+Dialogue: 0,0:58:47.80,0:58:49.86,Default,Ao,0,0,0,,What if something happens to Ai?!
+Dialogue: 0,0:58:50.34,0:58:52.36,Default,Hairi,0,0,0,,Ai's right here.
+Dialogue: 0,0:58:53.71,0:58:54.50,Default,Hairi,0,0,0,,See?
+Dialogue: 0,0:58:54.50,0:58:55.37,Default,Hairi,0,0,0,,Here.
+Dialogue: 0,0:58:55.86,0:58:57.12,Default,Ao,0,0,0,,Where?
+Dialogue: 0,0:58:58.68,0:59:00.18,Default,Ao,0,0,0,,I don't see her.
+Dialogue: 0,0:59:02.01,0:59:03.58,Default,Ao,0,0,0,,Oh...
+Dialogue: 0,0:59:04.16,0:59:06.13,Default,Ao,0,0,0,,I guess I can't see her.
+Dialogue: 0,0:59:06.79,0:59:08.94,Default,Ao,0,0,0,,No wonder I couldn't find her.
+Dialogue: 0,0:59:08.94,0:59:12.00,Default,Ao,0,0,0,,I had my eyes closed to her.
+Dialogue: 0,0:59:12.00,0:59:14.47,Default,Ao,0,0,0,,For how much I tell myself \NI want to help her,
+Dialogue: 0,0:59:14.47,0:59:17.32,Default,Ao,0,0,0,,I'm afraid of what she really thinks.
+Dialogue: 0,0:59:17.32,0:59:20.51,Default,Ao,0,0,0,,I've only been thinking about myself.
+Dialogue: 0,0:59:21.03,0:59:22.69,Default,Ao,0,0,0,,I'm so low.
+Dialogue: 0,0:59:22.69,0:59:24.28,Default,Hairi,0,0,0,,That's not true!
+Dialogue: 0,0:59:25.63,0:59:29.90,Default,Hairi,0,0,0,,You put yourself through the wringer \Nwith reckless abandon, all for her.
+Dialogue: 0,0:59:29.90,0:59:31.22,Default,Hairi,0,0,0,,You've done so much!
+Dialogue: 0,0:59:31.22,0:59:32.88,Default,Hairi,0,0,0,,Don't say you're low.
+Dialogue: 0,0:59:32.88,0:59:34.28,Default,Hairi,0,0,0,,You've done admirably.
+Dialogue: 0,0:59:34.60,0:59:35.86,Default,Ao,0,0,0,,Hairi...
+Dialogue: 0,0:59:36.62,0:59:39.45,Default,Ao,0,0,0,,But I can't see Ai!
+Dialogue: 0,0:59:40.35,0:59:42.90,Default,Hairi,0,0,0,,Then I'll help you see her.
+Dialogue: 0,0:59:43.37,0:59:45.34,Default,Ao,0,0,0,,You'll help me?
+Dialogue: 0,0:59:45.34,0:59:46.76,Default,Ao,0,0,0,,How?
+Dialogue: 0,0:59:59.04,1:00:01.77,Flashback,Ao,0,0,0,,You think I'm a liar!
+Dialogue: 0,1:00:02.58,1:00:03.87,Flashback,Ai,0,0,0,,Ao-chan!
+Dialogue: 0,1:00:03.87,1:00:05.52,Flashback - Italics,Ai,0,0,0,,It's my fault.
+Dialogue: 0,1:00:06.04,1:00:10.15,Flashback - Italics,Ai,0,0,0,,I should have believed in the glowing \Nbutterfly Ao-chan said she saw.
+Dialogue: 0,1:00:10.15,1:00:12.71,Flashback - Italics,Ai,0,0,0,,Ao-chan would never lie.
+Dialogue: 0,1:00:13.34,1:00:16.25,Flashback - Italics,Ai,0,0,0,,She hates that kind of thing.
+Dialogue: 0,1:00:17.59,1:00:20.35,Flashback - Italics,Ai,0,0,0,,I need to find a glowing butterfly.
+Dialogue: 0,1:00:20.35,1:00:22.48,Flashback - Italics,Ai,0,0,0,,I can find one for her.
+Dialogue: 0,1:00:22.48,1:00:25.93,Flashback - Italics,Ai,0,0,0,,That way, no one'll think she's lying anymore.
+Dialogue: 0,1:00:26.75,1:00:31.05,Flashback - Italics,Ai,0,0,0,,I can't be happy when Ao-chan isn't.
+Dialogue: 0,1:00:31.57,1:00:35.53,Flashback - Italics,Ai,0,0,0,,I can't smile when Ao-chan can't.
+Dialogue: 0,1:00:36.00,1:00:39.38,Flashback - Italics,Ai,0,0,0,,I'm Ao-chan's big sister.
+Dialogue: 0,1:00:40.06,1:00:44.68,Flashback - Italics,Ai,0,0,0,,I can keep going because \NAo-chan says I'm amazing.
+Dialogue: 0,1:00:54.32,1:00:57.50,Flashback - Italics,Ai,0,0,0,,I still need to find a butterfly.
+Dialogue: 0,1:00:57.50,1:00:59.87,Flashback - Italics,Ai,0,0,0,,I still need to make up with Ao-chan.
+Dialogue: 0,1:01:00.49,1:01:01.68,Flashback - Italics,Ai,0,0,0,,Ao-chan...
+Dialogue: 0,1:01:02.54,1:01:03.77,Flashback - Italics,Ai,0,0,0,,Ao-chan...
+Dialogue: 0,1:01:06.11,1:01:07.21,Default,Ao,0,0,0,,Ai...
+Dialogue: 0,1:01:07.72,1:01:13.21,Default,Ao,0,0,0,,Ai was always thinking of me.
+Dialogue: 0,1:01:13.21,1:01:16.55,Default,Hairi,0,0,0,,Your sister truly was amazing.
+Dialogue: 0,1:01:17.55,1:01:18.47,Default,Ao,0,0,0,,Yeah.
+Dialogue: 0,1:01:19.03,1:01:22.15,Default,Ao,0,0,0,,I'm so proud of her.
+Dialogue: 0,1:01:25.35,1:01:26.25,Default,Ao,0,0,0,,What's wrong?
+Dialogue: 0,1:01:27.66,1:01:29.05,Default,Ao,0,0,0,,I see it.
+Dialogue: 0,1:01:31.06,1:01:32.15,Default,Ao,0,0,0,,Ai...
+Dialogue: 0,1:01:32.15,1:01:33.45,Default,Ao,0,0,0,,That's you, isn't it?
+Dialogue: 0,1:01:36.73,1:01:39.27,Default,Ao,0,0,0,,Let's go home, Ai.
+Dialogue: 0,1:01:47.52,1:01:48.46,Default,Hairi,0,0,0,,Now then...
+Dialogue: 0,1:01:49.18,1:01:50.24,Default,Hairi,0,0,0,,Are you gonna do it?
+Dialogue: 0,1:01:50.24,1:01:52.04,Default,Ao,0,0,0,,Obviously.
+Dialogue: 0,1:01:55.50,1:01:58.51,Default,Ao,0,0,0,,Ai, wake up.
+Dialogue: 0,1:02:12.85,1:02:14.94,Default,Hairi,0,0,0,,Is Ai going to wake up now?
+Dialogue: 0,1:02:15.52,1:02:18.61,Default,Ao,0,0,0,,I think her memories are back, at least.
+Dialogue: 0,1:02:19.32,1:02:20.57,Default,Ao,0,0,0,,Now...
+Dialogue: 0,1:02:23.30,1:02:25.10,Default,Hairi,0,0,0,,I'll keep an eye on Ai.
+Dialogue: 0,1:02:25.10,1:02:25.95,Default,Hairi,0,0,0,,Take a nap.
+Dialogue: 0,1:02:26.83,1:02:28.41,Default,Ao,0,0,0,,I'll do that.
+Dialogue: 0,1:02:29.20,1:02:31.27,Default,Hairi,0,0,0,,I promise I'll wake you up this time.
+Dialogue: 0,1:02:34.67,1:02:35.94,Default,Ao,0,0,0,,Ai...
+Dialogue: 0,1:02:37.23,1:02:39.00,Default,Ao,0,0,0,,Good night.
+Dialogue: 0,1:02:50.50,1:02:52.85,Default,Ao,0,0,0,,That tickles...
+Dialogue: 0,1:02:54.09,1:02:55.24,Default,Ai,0,0,0,,Ao-chan.
+Dialogue: 0,1:03:01.95,1:03:02.60,Default,Ao,0,0,0,,Ai?!
+Dialogue: 0,1:03:13.48,1:03:14.92,Default,Ai,0,0,0,,Ao-chan...
+Dialogue: 0,1:03:14.92,1:03:16.98,Default,Ai,0,0,0,,You're seriously hurting me.
+Dialogue: 0,1:03:16.98,1:03:17.99,Default,Ao,0,0,0,,Ai!
+Dialogue: 0,1:03:19.55,1:03:21.61,Default,Ai,0,0,0,,I can't breathe, Ao-chan.
+Dialogue: 0,1:03:21.61,1:03:23.37,Default,Ao,0,0,0,,Ai! Ai!
+Dialogue: 0,1:03:23.93,1:03:26.55,Default,Ao,0,0,0,,There's so much I want to tell you.
+Dialogue: 0,1:03:26.55,1:03:29.30,Default,Ao,0,0,0,,I've wanted to apologize \Nto you all this time.
+Dialogue: 0,1:03:29.30,1:03:30.00,Default,Ao,0,0,0,,But...
+Dialogue: 0,1:03:30.30,1:03:31.87,Default,Ao,0,0,0,,Thank you.
+Dialogue: 0,1:03:31.87,1:03:34.28,Default,Ao,0,0,0,,For believing in me.
+Dialogue: 0,1:03:34.28,1:03:37.65,Default,Ao,0,0,0,,All this time.
+Dialogue: 0,1:03:37.65,1:03:38.80,Default,Ao,0,0,0,,Thank you.
+Dialogue: 0,1:03:38.80,1:03:39.92,Default,Ai,0,0,0,,No.
+Dialogue: 0,1:03:40.52,1:03:44.56,Default,Ai,0,0,0,,You're the one who's done so much for me.
+Dialogue: 0,1:03:44.56,1:03:46.85,Default,Ai,0,0,0,,I heard your voice the whole time.
+Dialogue: 0,1:03:47.27,1:03:50.14,Default,Ai,0,0,0,,You kept me together.
+Dialogue: 0,1:03:50.65,1:03:54.65,Default,Ai,0,0,0,,I'm back because of you.
+Dialogue: 0,1:03:55.09,1:03:57.92,Default,Ai,0,0,0,,Thank you, Ao-chan.
+Dialogue: 0,1:04:01.26,1:04:04.52,Default,Ai,0,0,0,,Takahara Hairi-san, correct?
+Dialogue: 0,1:04:04.52,1:04:05.54,Default,Hairi,0,0,0,,You know me?
+Dialogue: 0,1:04:05.93,1:04:09.03,Default,Ai,0,0,0,,Ao-chan's been telling me \Nabout you all along.
+Dialogue: 0,1:04:09.03,1:04:12.33,Default,Ai,0,0,0,,Thank you for supporting her.
+Dialogue: 0,1:04:12.33,1:04:13.80,Default,Hairi,0,0,0,,I was just doing the right thing.
+Dialogue: 0,1:04:13.80,1:04:15.51,Default,Ai,0,0,0,,But I don't approve of you dating.
+Dialogue: 0,1:04:16.43,1:04:20.20,Default,Ai,0,0,0,,Ao-chan is my darling, precious sister.
+Dialogue: 0,1:04:20.20,1:04:22.58,Default,Ai,0,0,0,,I can't let her date someone\Nunworthy of her.
+Dialogue: 0,1:04:22.58,1:04:25.39,Default,Ao,0,0,0,,I guess I can't go against what Ai says.
+Dialogue: 0,1:04:27.08,1:04:30.48,Default,Ao,0,0,0,,You know, though, Ai... \NHairi's a really good guy.
+Dialogue: 0,1:04:30.81,1:04:33.19,Default,Ao,0,0,0,,Even I fell for him.
+Dialogue: 0,1:04:33.19,1:04:35.24,Default,Ai,0,0,0,,Yes, I know.
+Dialogue: 0,1:04:35.24,1:04:36.70,Default,Ai,0,0,0,,So I won't stop you.
+Dialogue: 0,1:04:38.30,1:04:41.48,Default,Ao,0,0,0,,Now that I'm relieved, I'm getting sleepy.
+Dialogue: 0,1:04:41.95,1:04:46.71,Default,Ao,0,0,0,,Sorry, Hairi, I'm going \Nto nap a little longer...
+Dialogue: 0,1:04:46.71,1:04:48.52,Default,Hairi,0,0,0,,Yeah, all right.
+Dialogue: 0,1:04:48.52,1:04:50.68,Default,Ai,0,0,0,,Me too.
+Dialogue: 0,1:04:52.23,1:04:57.05,Default,Ao,0,0,0,,Ai, let's talk lots when we wake up.
+Dialogue: 0,1:04:57.55,1:04:58.71,Default,Ai,0,0,0,,Yeah.
+Dialogue: 0,1:04:58.71,1:05:00.47,Default,Ai,0,0,0,,Lots.
+Dialogue: 0,1:05:00.91,1:05:03.39,Default,Ao,0,0,0,,Good night, Ai.
+Dialogue: 0,1:05:03.74,1:05:06.39,Default,Ai,0,0,0,,Good night, Ao-chan.
+Dialogue: 0,1:05:06.74,1:05:10.75,Default,Ao,0,0,0,,Hairi, wake me up again.
+Dialogue: 0,1:05:11.92,1:05:15.98,Main - Italics,Hairi,0,0,0,,Ai waking up was big news on the island.
+Dialogue: 0,1:05:16.81,1:05:19.38,Main - Italics,Hairi,0,0,0,,The doctors were shocked. \NThey said it was a miracle.
+Dialogue: 0,1:05:19.38,1:05:22.60,Main - Italics,Hairi,0,0,0,,But I knew it was more than that.
+Dialogue: 0,1:05:24.50,1:05:25.46,Default,Miki,0,0,0,,Ai...
+Dialogue: 0,1:05:26.01,1:05:28.33,Default,Miki,0,0,0,,You really did wake up.
+Dialogue: 0,1:05:28.33,1:05:29.62,Default,Miki,0,0,0,,Do you recognize me?
+Dialogue: 0,1:05:29.62,1:05:30.50,Default,Ai,0,0,0,,Yeah.
+Dialogue: 0,1:05:31.17,1:05:32.92,Default,Ai,0,0,0,,Miki-chan, right?
+Dialogue: 0,1:05:32.92,1:05:35.42,Default,Ryoichi,0,0,0,,Ai, what about me?
+Dialogue: 0,1:05:35.42,1:05:36.48,Default,Ai,0,0,0,,Sure.
+Dialogue: 0,1:05:36.48,1:05:38.05,Default,Ai,0,0,0,,Been a while, Tenzen-chan.
+Dialogue: 0,1:05:38.05,1:05:40.67,Default,Ryoichi,0,0,0,,A swing and a miss!
+Dialogue: 0,1:05:40.67,1:05:43.76,Default,Tenzen,0,0,0,,I simply made a stronger impression on her.
+Dialogue: 0,1:05:43.76,1:05:48.27,Default,Ai,0,0,0,,To be honest, I just remember\N that there were two boys around.
+Dialogue: 0,1:05:48.27,1:05:50.06,Default,Ai,0,0,0,,I've never cared who was who.
+Dialogue: 0,1:05:51.54,1:05:54.46,Default,Ryoichi,0,0,0,,We were friends as kids, weren't we?
+Dialogue: 0,1:05:54.46,1:05:55.19,Default,Ryoichi,0,0,0,,Right?
+Dialogue: 0,1:05:55.19,1:05:57.27,Default,Ai,0,0,0,,You're Ao-chan's goofy minions.
+Dialogue: 0,1:05:57.27,1:05:58.57,Default,Ryoichi; Tenzen,0,0,0,,Not even her pals?!
+Dialogue: 0,1:06:00.12,1:06:01.41,Default,Shiroha,0,0,0,,She's actually awake.
+Dialogue: 0,1:06:01.41,1:06:03.24,Default,Ai,0,0,0,,Shiroha-chan...
+Dialogue: 0,1:06:03.24,1:06:04.87,Default,Ai,0,0,0,,It's been so long.
+Dialogue: 0,1:06:05.18,1:06:06.50,Default,Shiroha,0,0,0,,It has.
+Dialogue: 0,1:06:06.96,1:06:07.89,Default,Shiroha,0,0,0,,See you around.
+Dialogue: 0,1:06:07.89,1:06:09.40,Default,Hairi,0,0,0,,Wait, that's it?
+Dialogue: 0,1:06:09.40,1:06:10.32,Default,Shiroha,0,0,0,,I mean...
+Dialogue: 0,1:06:10.32,1:06:12.79,Default,Shiroha,0,0,0,,There're so many people here.
+Dialogue: 0,1:06:12.79,1:06:16.37,Default,Miki,0,0,0,,Just pretend the men are\Nfrog-shaped paperweights.
+Dialogue: 0,1:06:16.37,1:06:17.42,Default,Ryoichi; Tenzen,0,0,0,,Ouch!
+Dialogue: 0,1:06:19.05,1:06:20.67,Default,Shiroha,0,0,0,,Ao's asleep, huh?
+Dialogue: 0,1:06:20.67,1:06:21.80,Default,Hairi,0,0,0,,Yeah.
+Dialogue: 0,1:06:21.80,1:06:24.68,Default,Hairi,0,0,0,,Can't believe she's sleeping in\Nat a time like this.
+Dialogue: 0,1:06:24.95,1:06:25.97,Default,Ai,0,0,0,,Yeah.
+Dialogue: 0,1:06:25.97,1:06:27.93,Default,Ai,0,0,0,,I can't wait for her to wake up.
+Dialogue: 0,1:06:28.52,1:06:34.27,Main - Italics,Hairi,0,0,0,,And so we continued to banter\Nin the sisters' hospital room.
+Dialogue: 0,1:06:35.23,1:06:37.52,Main - Italics,Hairi,0,0,0,,We waited for Ao to wake up...
+Dialogue: 0,1:06:38.93,1:06:43.53,Main - Italics,Hairi,0,0,0,,but she never did that day.
+Dialogue: 0,1:06:48.91,1:06:51.42,Default,Ai,0,0,0,,You should wait longer after you knock.
+Dialogue: 0,1:06:51.42,1:06:52.42,Default,Ai,0,0,0,,That's just impolite.
+Dialogue: 0,1:06:52.42,1:06:54.03,Default,Hairi,0,0,0,,Uh, sorry.
+Dialogue: 0,1:06:54.03,1:06:56.30,Default,Ai,0,0,0,,Were you hoping to catch a peek or something?
+Dialogue: 0,1:06:56.30,1:06:57.75,Default,Hairi,0,0,0,,Er...
+Dialogue: 0,1:07:00.59,1:07:04.91,Default,Ai,0,0,0,,I'm not sure why, \Nbut I can't help resenting you.
+Dialogue: 0,1:07:04.91,1:07:06.46,Default,Hairi,0,0,0,,I'm sure it's nothing.
+Dialogue: 0,1:07:06.46,1:07:07.97,Default,Hairi,0,0,0,,Anyway, how's Ao?
+Dialogue: 0,1:07:07.97,1:07:09.68,Default,Ai,0,0,0,,As cute as ever.
+Dialogue: 0,1:07:09.98,1:07:11.46,Default,Hairi,0,0,0,,I know that.
+Dialogue: 0,1:07:11.46,1:07:12.48,Default,Hairi,0,0,0,,I mean...
+Dialogue: 0,1:07:14.98,1:07:16.40,Default,Hairi,0,0,0,,I see.
+Dialogue: 0,1:07:16.40,1:07:18.13,Default,Ai,0,0,0,,It's been two whole days.
+Dialogue: 0,1:07:18.13,1:07:20.78,Default,Ai,0,0,0,,For her to stay asleep for so long...
+Dialogue: 0,1:07:20.78,1:07:23.74,Default,Hairi,0,0,0,,This hasn't happened since \NI met her, at least.
+Dialogue: 0,1:07:24.09,1:07:28.53,Default,Ai,0,0,0,,The doctor says the cause is \Nunknown, just as it was for me.
+Dialogue: 0,1:07:28.99,1:07:32.75,Default,Ai,0,0,0,,But it has to be the Shichieichou, doesn't it?
+Dialogue: 0,1:07:32.75,1:07:34.25,Default,Hairi,0,0,0,,Ao told you?
+Dialogue: 0,1:07:34.57,1:07:35.39,Default,Ai,0,0,0,,Yes.
+Dialogue: 0,1:07:35.90,1:07:37.46,Default,Ai,0,0,0,,As I slept.
+Dialogue: 0,1:07:37.46,1:07:40.97,Default,Hairi,0,0,0,,Apparently, you need sleep in \Norder to organize your memories.
+Dialogue: 0,1:07:40.97,1:07:45.47,Default,Hairi,0,0,0,,Maybe she just hasn't been able \Nto catch up on organizing.
+Dialogue: 0,1:07:47.61,1:07:49.06,Default,Ai,0,0,0,,This is my fault.
+Dialogue: 0,1:07:49.35,1:07:51.11,Default,Hairi,0,0,0,,Don't say that.
+Dialogue: 0,1:07:51.11,1:07:53.35,Default,Hairi,0,0,0,,It'd be denying all the work she put in.
+Dialogue: 0,1:07:53.85,1:07:55.31,Default,Ai,0,0,0,,Sorry.
+Dialogue: 0,1:07:55.31,1:07:57.58,Default,Hairi,0,0,0,,Ao's going to wake up.
+Dialogue: 0,1:07:57.58,1:08:00.59,Default,Hairi,0,0,0,,You can just thank her when she does.
+Dialogue: 0,1:08:00.59,1:08:02.73,Default,Hairi,0,0,0,,That'll be enough to make it up to her.
+Dialogue: 0,1:08:02.73,1:08:04.07,Default,Ai,0,0,0,,Hairi-san...
+Dialogue: 0,1:08:04.43,1:08:06.37,Default,Hairi,0,0,0,,Come back to us soon, please.
+Dialogue: 0,1:08:06.37,1:08:10.62,Default,Hairi,0,0,0,,We promised we'd date for real\Nonce we found Ai's memories, remember?
+Dialogue: 0,1:08:10.62,1:08:11.27,Default,Ai,0,0,0,,What?
+Dialogue: 0,1:08:11.27,1:08:13.69,Default,Hairi,0,0,0,,We're having a moment here. Shush.
+Dialogue: 0,1:08:13.69,1:08:15.03,Default,Ai,0,0,0,,Apologies.
+Dialogue: 0,1:08:15.03,1:08:17.58,Default,Ai,0,0,0,,I just heard something \NI'm having trouble accepting.
+Dialogue: 0,1:08:17.87,1:08:21.11,Default,Ai,0,0,0,,Given that Ao-chan is your type\N and I'm her twin sister,
+Dialogue: 0,1:08:21.11,1:08:23.50,Default,Ai,0,0,0,,are you perhaps in love with me as well?
+Dialogue: 0,1:08:23.50,1:08:24.75,Default,Hairi,0,0,0,,What makes you think that?
+Dialogue: 0,1:08:24.75,1:08:26.31,Default,Ai,0,0,0,,Well, you see...
+Dialogue: 0,1:08:26.31,1:08:29.10,Default,Ai,0,0,0,,I'd be open to it if it's with Ao-chan.
+Dialogue: 0,1:08:29.10,1:08:30.72,Default,Ai,0,0,0,,You'd have two beautiful women.
+Dialogue: 0,1:08:30.72,1:08:32.27,Default,Hairi,0,0,0,,That's not a nice joke.
+Dialogue: 0,1:08:32.27,1:08:33.27,Default,Ai,0,0,0,,I'm hardly joking.
+Dialogue: 0,1:08:35.93,1:08:38.73,Default,Hairi,0,0,0,,I'd like to be faithful to Ao-chan, \Nfor now, at least.
+Dialogue: 0,1:08:38.73,1:08:41.86,Default,Ai,0,0,0,,Then I'd like to be faithful to her as well.
+Dialogue: 0,1:08:43.20,1:08:47.44,Default,Hairi,0,0,0,,Well, we're going to need her \Nto wake up before anything else.
+Dialogue: 0,1:08:47.44,1:08:48.87,Default,Ai,0,0,0,,You're right.
+Dialogue: 0,1:08:52.62,1:08:53.31,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,1:08:54.60,1:08:55.54,Default,Ai,0,0,0,,A tanuki?
+Dialogue: 0,1:08:55.89,1:08:57.13,Default,Hairi,0,0,0,,No, a fox.
+Dialogue: 0,1:08:57.13,1:09:00.40,Default,Hairi,0,0,0,,It's been helping us look for \Nthe Shichieichou all this while.
+Dialogue: 0,1:09:00.40,1:09:01.51,Default,Hairi,0,0,0,,Its name is Inari.
+Dialogue: 0,1:09:01.51,1:09:03.77,Default,Ai,0,0,0,,I've heard the name before.
+Dialogue: 0,1:09:03.77,1:09:06.19,Default,Hairi,0,0,0,,I thought it might be missing Ao.
+Dialogue: 0,1:09:06.19,1:09:08.64,Default,Hairi,0,0,0,,Don't tell the doctors, though.
+Dialogue: 0,1:09:11.03,1:09:12.77,Default,Hairi,0,0,0,,You can't wake her up either, huh?
+Dialogue: 0,1:09:16.92,1:09:20.61,Default,Ai,0,0,0,,Ao-chan is talking in her \Nsleep more often, though.
+Dialogue: 0,1:09:20.94,1:09:22.28,Default,Hairi,0,0,0,,She is?
+Dialogue: 0,1:09:22.28,1:09:24.91,Default,Ai,0,0,0,,She was mumbling your name.
+Dialogue: 0,1:09:25.48,1:09:26.36,Default,Hairi,0,0,0,,Mine?
+Dialogue: 0,1:09:26.36,1:09:30.32,Default,Hairi,0,0,0,,Man, she's seeing me even in her dreams, huh?
+Dialogue: 0,1:09:31.41,1:09:33.91,Default,Ai,0,0,0,,What did she mean by "we can't outside"?
+Dialogue: 0,1:09:34.46,1:09:35.65,Default,Hairi,0,0,0,,She's just dreaming.
+Dialogue: 0,1:09:35.65,1:09:38.46,Default,Ai,0,0,0,,And what was she so "thrilled" about?
+Dialogue: 0,1:09:38.46,1:09:39.69,Default,Hairi,0,0,0,,It's a dream.
+Dialogue: 0,1:09:39.69,1:09:42.08,Default,Ai,0,0,0,,And what does she want to "do again"?
+Dialogue: 0,1:09:42.08,1:09:43.96,Default,Hairi,0,0,0,,She's dreaming!
+Dialogue: 0,1:09:45.21,1:09:46.80,Default,Ai,0,0,0,,Ao-chan's been tainted!
+Dialogue: 0,1:09:46.80,1:09:49.80,Default,Hairi,0,0,0,,Hang on! If anything, she was the one who...
+Dialogue: 0,1:09:50.55,1:09:51.51,Default,Hairi,0,0,0,,Moop.
+Dialogue: 0,1:09:54.99,1:10:00.36,Default,Ai,0,0,0,,Hairi-san, if you wouldn't mind, \Ncould you please talk to her?
+Dialogue: 0,1:10:00.36,1:10:03.52,Default,Hairi,0,0,0,,Talk to her? I don't know... About what?
+Dialogue: 0,1:10:03.52,1:10:08.40,Default,Ai,0,0,0,,Anything to convince her that the\N real world is more fun than her dreams.
+Dialogue: 0,1:10:08.84,1:10:10.06,Default,Hairi,0,0,0,,All right.
+Dialogue: 0,1:10:10.06,1:10:12.78,Default,Hairi,0,0,0,,Well, I don't know about fun, but...
+Dialogue: 0,1:10:13.71,1:10:16.54,Default,Hairi,0,0,0,,You see, I used to swim.
+Dialogue: 0,1:10:16.54,1:10:22.06,Default,Hairi,0,0,0,,And I got tapped to compete in the \Nrelay as soon as I hit high school.
+Dialogue: 0,1:10:22.81,1:10:24.28,Default,Hairi,0,0,0,,Not bad, right?
+Dialogue: 0,1:10:24.28,1:10:27.60,Default,Hairi,0,0,0,,But during a meet that summer...
+Dialogue: 0,1:10:28.88,1:10:32.87,Default,Ai,0,0,0,,Thank you for talking to Ao.
+Dialogue: 0,1:10:32.87,1:10:36.24,Default,Hairi,0,0,0,,Nah, it was a nice chance for me too.
+Dialogue: 0,1:10:36.24,1:10:38.31,Default,Hairi,0,0,0,,I don't know if that did any good, though.
+Dialogue: 0,1:10:38.59,1:10:42.94,Default,Ai,0,0,0,,I'm sure she's happy to learn more about you.
+Dialogue: 0,1:10:43.30,1:10:48.17,Default,Hairi,0,0,0,,I've been so touched by Ao's \Nstraightforward tenacity.
+Dialogue: 0,1:10:48.17,1:10:50.36,Default,Hairi,0,0,0,,She has a strength that I don't.
+Dialogue: 0,1:10:50.80,1:10:53.21,Default,Hairi,0,0,0,,I think that's what attracted me to her.
+Dialogue: 0,1:10:53.21,1:10:54.08,Default,Ai,0,0,0,,Yes.
+Dialogue: 0,1:10:54.08,1:10:55.80,Default,Ai,0,0,0,,I'm proud of her.
+Dialogue: 0,1:11:00.18,1:11:01.75,Default,Ao,0,0,0,,Hairi...
+Dialogue: 0,1:11:02.32,1:11:03.41,Default,Hairi,0,0,0,,Ao?
+Dialogue: 0,1:11:03.41,1:11:07.45,Default,Ao,0,0,0,,Together forever...
+Dialogue: 0,1:11:07.45,1:11:09.01,Default,Ai,0,0,0,,She's dreaming, isn't she?
+Dialogue: 0,1:11:09.29,1:11:13.59,Default,Ao,0,0,0,,Coffee at sunrise...
+Dialogue: 0,1:11:14.97,1:11:16.47,Default,Hairi,0,0,0,,Yeah, let's try it.
+Dialogue: 0,1:11:16.47,1:11:17.39,Default,Ai,0,0,0,,Excuse me?
+Dialogue: 0,1:11:17.76,1:11:20.89,Default,Hairi,0,0,0,,So just skip all the good stuff.
+Dialogue: 0,1:11:21.83,1:11:23.40,Default,Hairi,0,0,0,,I tried the service myself.
+Dialogue: 0,1:11:24.04,1:11:26.65,Default,Hairi,0,0,0,,I guess even I can do it.
+Dialogue: 0,1:11:26.65,1:11:27.73,Default,Inari,0,0,0,,Pon.
+Dialogue: 0,1:11:30.42,1:11:32.90,Default,Hairi,0,0,0,,That's another one.
+Dialogue: 0,1:11:33.24,1:11:36.79,Default,Hairi,0,0,0,,I don't even need to touch them like Ao.
+Dialogue: 0,1:11:36.79,1:11:37.91,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,1:11:47.07,1:11:50.88,Default,Hairi,0,0,0,,The flowers have nearly all fallen.
+Dialogue: 0,1:11:51.53,1:11:55.39,Default,Hairi,0,0,0,,Guess that means the mountain \Nritual's almost over.
+Dialogue: 0,1:11:55.39,1:11:56.67,Default,Hairi,0,0,0,,No...
+Dialogue: 0,1:11:56.67,1:11:58.63,Default,Hairi,0,0,0,,It isn't just the end of the festival.
+Dialogue: 0,1:11:59.52,1:12:02.35,Default,Hairi,0,0,0,,Summer break's about to end too.
+Dialogue: 0,1:12:03.45,1:12:07.52,Default,Hairi,0,0,0,,Once summer is over, I have to go home.
+Dialogue: 0,1:12:08.82,1:12:11.94,Default,Hairi,0,0,0,,You'll wake up by then, right, Ao?
+Dialogue: 0,1:12:18.44,1:12:19.20,Default,Ao,0,0,0,,Yes?
+Dialogue: 0,1:12:20.76,1:12:21.49,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,1:12:24.17,1:12:25.58,Default,Ao,0,0,0,,Did I sleep too much?
+Dialogue: 0,1:12:27.20,1:12:28.37,Default,Ai,0,0,0,,Ao-chan?
+Dialogue: 0,1:12:28.84,1:12:30.52,Default,Ao,0,0,0,,Sorry, Ai.
+Dialogue: 0,1:12:30.52,1:12:34.71,Default,Ao,0,0,0,,You finally woke up, and now \NI've been asleep for so long.
+Dialogue: 0,1:12:35.00,1:12:36.09,Default,Ai,0,0,0,,It's okay.
+Dialogue: 0,1:12:36.92,1:12:40.06,Default,Ai,0,0,0,,I got to hear your voice.
+Dialogue: 0,1:12:40.73,1:12:42.01,Default,Ai,0,0,0,,I'm all good now.
+Dialogue: 0,1:12:43.02,1:12:44.47,Default,Hairi,0,0,0,,I'll go get the doctor.
+Dialogue: 0,1:12:44.47,1:12:45.62,Default,Ao,0,0,0,,Wait.
+Dialogue: 0,1:12:46.44,1:12:50.08,Default,Ao,0,0,0,,I want a breath of fresh air first.
+Dialogue: 0,1:12:50.08,1:12:51.08,Default,Hairi,0,0,0,,Oh.
+Dialogue: 0,1:12:51.08,1:12:52.44,Default,Hairi,0,0,0,,Shall I open the window?
+Dialogue: 0,1:12:52.70,1:12:56.19,Default,Ao,0,0,0,,No, I mean I want to go for a walk.
+Dialogue: 0,1:12:57.88,1:12:59.06,Default,Ao,0,0,0,,So...
+Dialogue: 0,1:13:00.73,1:13:02.16,Default,Ao,0,0,0,,Carry me.
+Dialogue: 0,1:13:04.66,1:13:08.80,Default,Ai,0,0,0,,I remember everything you did for me.
+Dialogue: 0,1:13:08.80,1:13:10.41,Default,Ao,0,0,0,,Where's this coming from?
+Dialogue: 0,1:13:11.21,1:13:14.42,Default,Ai,0,0,0,,I can't move around very well yet,\N but I'll do my best.
+Dialogue: 0,1:13:16.28,1:13:18.38,Default,Ai,0,0,0,,I'll do the same things you do.
+Dialogue: 0,1:13:19.54,1:13:20.79,Default,Ao,0,0,0,,All right.
+Dialogue: 0,1:13:22.28,1:13:23.94,Default,Ao,0,0,0,,That's something to look forward to.
+Dialogue: 0,1:13:25.04,1:13:28.19,Default,Hairi,0,0,0,,I don't mind going outside, \Nbut not for long.
+Dialogue: 0,1:13:28.19,1:13:29.69,Default,Hairi,0,0,0,,You've been asleep for so long.
+Dialogue: 0,1:13:29.69,1:13:30.77,Default,Hairi,0,0,0,,Don't push it.
+Dialogue: 0,1:13:30.77,1:13:33.90,Default,Ai,0,0,0,,Please do this for her, if only for a bit.
+Dialogue: 0,1:13:34.28,1:13:37.32,Default,Ao,0,0,0,,While she can still stay awake.
+Dialogue: 0,1:13:37.32,1:13:40.34,Default,Hairi,0,0,0,,Huh? What are you talking about?
+Dialogue: 0,1:13:42.08,1:13:43.78,Default,Hairi,0,0,0,,What are they doing here?
+Dialogue: 0,1:13:43.78,1:13:45.83,Default,Hairi,0,0,0,,Wait, Ao...
+Dialogue: 0,1:13:45.83,1:13:46.95,Default,Hairi,0,0,0,,Are these...
+Dialogue: 0,1:13:47.53,1:13:50.25,Default,Ao,0,0,0,,I've touched so many memories.
+Dialogue: 0,1:13:50.25,1:13:52.71,Default,Ao,0,0,0,,My head's kind of a mess.
+Dialogue: 0,1:13:53.13,1:13:55.96,Default,Ao,0,0,0,,I can hear people's voices all the time.
+Dialogue: 0,1:13:55.96,1:13:58.21,Default,Ao,0,0,0,,It's hard to hold on to myself.
+Dialogue: 0,1:13:58.51,1:13:59.53,Default,Hairi,0,0,0,,Ao...
+Dialogue: 0,1:13:59.53,1:14:00.59,Default,Hairi,0,0,0,,No...
+Dialogue: 0,1:14:01.06,1:14:06.59,Default,Ao,0,0,0,,I have to take these little ones \Nhome while I can stay awake.
+Dialogue: 0,1:14:07.48,1:14:09.35,Default,Ao,0,0,0,,You're the only one I can ask.
+Dialogue: 0,1:14:09.35,1:14:10.68,Default,Hairi,0,0,0,,No...
+Dialogue: 0,1:14:10.68,1:14:12.39,Default,Hairi,0,0,0,,Never mind that.
+Dialogue: 0,1:14:12.39,1:14:13.73,Default,Hairi,0,0,0,,We have to do something for you!
+Dialogue: 0,1:14:13.73,1:14:14.64,Default,Ai,0,0,0,,Hairi-san.
+Dialogue: 0,1:14:15.93,1:14:17.59,Default,Ai,0,0,0,,Please.
+Dialogue: 0,1:14:17.59,1:14:20.86,Default,Ai,0,0,0,,Please grant her wish.
+Dialogue: 0,1:14:23.25,1:14:25.69,Default,Hairi,0,0,0,,We just have to go to the \NMayoi Tachibana, right?
+Dialogue: 0,1:14:27.20,1:14:30.28,Default,Ao,0,0,0,,Maybe we can take a few\N detours along the way.
+Dialogue: 0,1:14:30.28,1:14:31.66,Default,Hairi,0,0,0,,Detours?
+Dialogue: 0,1:15:23.17,1:15:24.58,Default,Hairi,0,0,0,,So then...
+Dialogue: 0,1:15:25.13,1:15:25.67,Default,Hairi,0,0,0,,Ao?
+Dialogue: 0,1:15:29.97,1:15:31.68,Default,Ao,0,0,0,,I-I'm okay.
+Dialogue: 0,1:15:32.92,1:15:36.77,Default,Ao,0,0,0,,But I might need you to hurry a little.
+Dialogue: 0,1:15:42.44,1:15:43.61,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,1:15:43.61,1:15:45.89,Default,Hairi,0,0,0,,Ao, it's Inari.
+Dialogue: 0,1:15:46.90,1:15:47.89,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,1:15:49.21,1:15:50.66,Default,Ao,0,0,0,,Inari.
+Dialogue: 0,1:15:52.75,1:15:56.20,Default,Ao,0,0,0,,I had you worried too, huh?
+Dialogue: 0,1:15:57.84,1:16:01.16,Default,Ao,0,0,0,,Thanks for helping me so much.
+Dialogue: 0,1:16:02.79,1:16:05.85,Default,Hairi,0,0,0,,Inari, can you take us \Nto the Mayoi Tachibana?
+Dialogue: 0,1:16:05.85,1:16:07.85,Default,Inari,0,0,0,,Pon!
+Dialogue: 0,1:16:20.19,1:16:25.86,Default,Hairi,0,0,0,,I think it was around here that I saw \Nyou doing the ritual the first time.
+Dialogue: 0,1:16:25.86,1:16:30.95,Default,Ao,0,0,0,,I told you not to come in here, and...
+Dialogue: 0,1:16:32.52,1:16:36.65,Default,Ao,0,0,0,,you wouldn't listen to me at all.
+Dialogue: 0,1:16:36.65,1:16:39.83,Default,Ao,0,0,0,,But I had fun this summer.
+Dialogue: 0,1:16:39.83,1:16:46.74,Default,Ao,0,0,0,,We hung out every day, \Ndid stupid stuff, got reckless...
+Dialogue: 0,1:16:46.74,1:16:50.97,Default,Ao,0,0,0,,and you always stuck \Naround when I dozed off.
+Dialogue: 0,1:16:51.64,1:16:52.84,Default,Ao,0,0,0,,Thanks.
+Dialogue: 0,1:16:53.13,1:16:57.21,Default,Hairi,0,0,0,,You know, I have to go home\N after summer break.
+Dialogue: 0,1:16:59.11,1:17:02.49,Default,Hairi,0,0,0,,But I'll get a job and come back\N here on the weekends.
+Dialogue: 0,1:17:03.90,1:17:08.89,Default,Hairi,0,0,0,,Fall, winter, spring...\NI'll spend them with you on the island.
+Dialogue: 0,1:17:08.89,1:17:12.36,Default,Hairi,0,0,0,,And we can hang out all \Nsummer again next year.
+Dialogue: 0,1:17:13.79,1:17:16.05,Default,Ao,0,0,0,,That makes me so happy.
+Dialogue: 0,1:17:16.05,1:17:18.24,Default,Ao,0,0,0,,But I'll be...
+Dialogue: 0,1:17:18.24,1:17:24.13,Default,Hairi,0,0,0,,Even if you're still asleep, \NI'll be here on this island.
+Dialogue: 0,1:17:24.13,1:17:25.38,Default,Ao,0,0,0,,Hairi.
+Dialogue: 0,1:17:25.87,1:17:29.05,Default,Hairi,0,0,0,,It'll be my duty to wake you up.
+Dialogue: 0,1:17:29.32,1:17:32.26,Default,Ao,0,0,0,,Go slow at first.
+Dialogue: 0,1:17:32.51,1:17:34.36,Default,Hairi,0,0,0,,I'll always be gentle.
+Dialogue: 0,1:17:34.36,1:17:38.06,Default,Ao,0,0,0,,That might get a bit stale, though.
+Dialogue: 0,1:17:54.46,1:17:56.04,Default,Hairi,0,0,0,,We're here, Ao.
+Dialogue: 0,1:17:56.74,1:17:58.24,Default,Hairi,0,0,0,,The Mayoi Tachibana.
+Dialogue: 0,1:18:01.84,1:18:02.50,Default,Hairi,0,0,0,,Ao?
+Dialogue: 0,1:18:05.58,1:18:07.08,Default,Hairi,0,0,0,,So many...
+Dialogue: 0,1:18:07.08,1:18:08.17,Default,Hairi,0,0,0,,Since when?
+Dialogue: 0,1:18:10.17,1:18:11.32,Default,Hairi,0,0,0,,H-Hey!
+Dialogue: 0,1:18:11.32,1:18:12.57,Default,Hairi,0,0,0,,What are you—
+Dialogue: 0,1:18:17.00,1:18:18.22,Default,Hairi,0,0,0,,What is...
+Dialogue: 0,1:18:20.13,1:18:24.73,Default,Hairi,0,0,0,,Are these all the memories she can't get\Nthrough in her sleep flowing out of her?
+Dialogue: 0,1:18:24.73,1:18:29.97,Main - Italics,Hairi,0,0,0,,In that case, maybe if all the Shicheichou \Nkeep leaving her, Ao will wake up.
+Dialogue: 0,1:18:33.73,1:18:34.45,Default,Hairi,0,0,0,,Inari?
+Dialogue: 0,1:18:37.92,1:18:38.85,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,1:18:38.85,1:18:39.81,Default,Hairi,0,0,0,,Wake up!
+Dialogue: 0,1:18:39.81,1:18:42.54,Default,Hairi,0,0,0,,You still have your memories\N inside you, don't you?
+Dialogue: 0,1:18:43.05,1:18:43.92,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,1:18:47.14,1:18:48.26,Default,Hairi,0,0,0,,Don't tell me...
+Dialogue: 0,1:18:48.26,1:18:49.53,Default,Hairi,0,0,0,,Is she among them?
+Dialogue: 0,1:18:50.46,1:18:51.46,Default,Hairi,0,0,0,,You can't be serious!
+Dialogue: 0,1:18:51.77,1:18:52.84,Default,Hairi,0,0,0,,Wait up!
+Dialogue: 0,1:18:52.84,1:18:53.72,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,1:18:53.82,1:18:55.01,Default,Hairi,0,0,0,,Ao!
+Dialogue: 0,1:18:57.80,1:19:00.61,Flashback - Italics,Ao,0,0,0,,He attacked me in my sleep.
+Dialogue: 0,1:19:00.61,1:19:04.06,Flashback - Italics,Ao,0,0,0,,But he was worried? About me?
+Dialogue: 0,1:19:04.34,1:19:05.98,Flashback - Italics,Ao,0,0,0,,What a weirdo.
+Dialogue: 0,1:19:05.98,1:19:09.70,Flashback - Italics,Ao,0,0,0,,He saw me undressing\N {\i0}and{\i1} he threw shaved ice on me!
+Dialogue: 0,1:19:09.70,1:19:10.87,Flashback - Italics,Ao,0,0,0,,What the hell?!
+Dialogue: 0,1:19:11.85,1:19:14.19,Flashback - Italics,Ao,0,0,0,,I kinda had fun, but...
+Dialogue: 0,1:19:14.19,1:19:17.07,Flashback - Italics,Ao,0,0,0,,Look at him, getting so worked up\Nover a bunch of kids. What a brat.
+Dialogue: 0,1:19:17.07,1:19:20.95,Flashback - Italics,Ao,0,0,0,,But you really did intend to lose, didn't you?
+Dialogue: 0,1:19:20.95,1:19:23.53,Flashback - Italics,Ao,0,0,0,,At least I know you're not a bad guy.
+Dialogue: 0,1:19:24.12,1:19:26.29,Flashback - Italics,Ao,0,0,0,,H-He said I'm pretty!
+Dialogue: 0,1:19:26.29,1:19:28.58,Flashback - Italics,Ao,0,0,0,,And he asked if he could touch me...
+Dialogue: 0,1:19:28.58,1:19:30.29,Flashback - Italics,Ao,0,0,0,,He meant my tonbodama?!
+Dialogue: 0,1:19:30.29,1:19:32.13,Flashback - Italics,Ao,0,0,0,,My heart was racing!
+Dialogue: 0,1:19:32.13,1:19:34.80,Flashback - Italics,Ao,0,0,0,,I can't believe I heard that!
+Dialogue: 0,1:19:34.80,1:19:36.27,Flashback - Italics,Ao,0,0,0,,What do I do?
+Dialogue: 0,1:19:36.27,1:19:38.10,Flashback - Italics,Ao,0,0,0,,He said he's in love with me!
+Dialogue: 0,1:19:38.10,1:19:39.63,Flashback - Italics,Ao,0,0,0,,How do I feel?
+Dialogue: 0,1:19:39.63,1:19:41.33,Flashback - Italics,Ao,0,0,0,,Er, um...
+Dialogue: 0,1:19:41.33,1:19:43.68,Flashback - Italics,Ao,0,0,0,,I don't know yet.
+Dialogue: 0,1:19:43.68,1:19:45.33,Flashback - Italics,Ao,0,0,0,,We're embracing!
+Dialogue: 0,1:19:45.33,1:19:46.18,Flashback - Italics,Ao,0,0,0,,He's so warm!
+Dialogue: 0,1:19:46.18,1:19:47.23,Flashback - Italics,Ao,0,0,0,,And strong!
+Dialogue: 0,1:19:47.49,1:19:49.40,Flashback - Italics,Ao,0,0,0,,My heart's pounding!
+Dialogue: 0,1:19:49.40,1:19:50.84,Flashback - Italics,Ao,0,0,0,,Thank goodness!
+Dialogue: 0,1:19:50.84,1:19:52.15,Flashback - Italics,Ao,0,0,0,,Hairi's safe.
+Dialogue: 0,1:19:52.15,1:19:54.69,Flashback - Italics,Ao,0,0,0,,I'm so relieved...
+Dialogue: 0,1:19:54.69,1:19:55.78,Flashback - Italics,Ao,0,0,0,,No fair.
+Dialogue: 0,1:19:55.78,1:19:58.61,Flashback - Italics,Ao,0,0,0,,How can I say no to that?
+Dialogue: 0,1:19:59.72,1:20:01.78,Flashback - Italics,Ao,0,0,0,,Crap, this is bad.
+Dialogue: 0,1:20:01.78,1:20:04.02,Flashback - Italics,Ao,0,0,0,,I'm getting tickled about this.
+Dialogue: 0,1:20:04.66,1:20:06.37,Flashback - Italics,Ao,0,0,0,,I'm so happy.
+Dialogue: 0,1:20:06.78,1:20:08.59,Flashback - Italics,Ao,0,0,0,,This is bliss.
+Dialogue: 0,1:20:08.59,1:20:11.73,Flashback - Italics,Ao,0,0,0,,I feel safe with Hairi here.
+Dialogue: 0,1:20:12.13,1:20:13.63,Flashback - Italics,Ao,0,0,0,,I love him.
+Dialogue: 0,1:20:14.28,1:20:16.21,Flashback - Italics,Ao,0,0,0,,We just kissed.
+Dialogue: 0,1:20:16.93,1:20:19.09,Flashback - Italics,Ao,0,0,0,,I want to be with Hairi.
+Dialogue: 0,1:20:19.64,1:20:20.80,Flashback - Italics,Ao,0,0,0,,Even after the summer.
+Dialogue: 0,1:20:20.80,1:20:22.60,Flashback - Italics,Ao,0,0,0,,I want to be with him forever.
+Dialogue: 0,1:20:22.60,1:20:25.65,Main - Italics,Ao,0,0,0,,Hairi... Hairi...
+Dialogue: 0,1:20:26.68,1:20:28.31,Main - Italics,Ao,0,0,0,,I'm sorry.
+Dialogue: 0,1:20:28.31,1:20:31.15,Main - Italics,Ao,0,0,0,,I'll always love you.
+Dialogue: 0,1:20:37.48,1:20:38.71,Default,Hairi,0,0,0,,Ao...
+Dialogue: 0,1:20:38.71,1:20:41.09,Default,Hairi,0,0,0,,Were those your memories?
+Dialogue: 0,1:20:41.83,1:20:43.66,Default,Hairi,0,0,0,,You thought of me that much?
+Dialogue: 0,1:20:48.31,1:20:50.45,Default,Hairi,0,0,0,,This isn't goodbye.
+Dialogue: 0,1:20:50.45,1:20:51.54,Default,Hairi,0,0,0,,Don't apologize.
+Dialogue: 0,1:20:53.00,1:20:55.06,Default,Hairi,0,0,0,,You're just going to sleep, aren't you?
+Dialogue: 0,1:20:57.17,1:20:59.39,Default,Hairi,0,0,0,,Let's go home, Ao.
+Dialogue: 0,1:21:05.64,1:21:06.76,Default,Ai,0,0,0,,Ao-chan...
+Dialogue: 0,1:21:07.59,1:21:09.31,Default,Hairi,0,0,0,,Give me a year.
+Dialogue: 0,1:21:09.31,1:21:12.15,Default,Hairi,0,0,0,,The Mayoi Tachibana will bloom again.
+Dialogue: 0,1:21:12.15,1:21:15.31,Default,Hairi,0,0,0,,And then I'll find Ao during\N the mountain ritual.
+Dialogue: 0,1:21:16.67,1:21:19.28,Default,Hairi,0,0,0,,You're thinking the same thing, aren't you?
+Dialogue: 0,1:21:19.28,1:21:22.12,Default,Ai,0,0,0,,I'll just be doing what Ao-chan did.
+Dialogue: 0,1:21:22.12,1:21:24.20,Default,Ai,0,0,0,,I'm simply returning the favor.
+Dialogue: 0,1:21:24.49,1:21:27.20,Default,Hairi,0,0,0,,Okay. You're gonna have \Nto work hard on your PT.
+Dialogue: 0,1:21:30.19,1:21:32.96,Default,Ai,0,0,0,,Hairi-san, I'd like to ask you a favor.
+Dialogue: 0,1:21:34.26,1:21:37.75,Default,Ai,0,0,0,,Please continue to come visit Ao-chan.
+Dialogue: 0,1:21:38.19,1:21:42.52,Default,Ai,0,0,0,,Tell her what you see, \Nwhat you hear, what you experience.
+Dialogue: 0,1:21:42.52,1:21:46.89,Default,Ai,0,0,0,,Fill in the gaps for her while she's asleep.
+Dialogue: 0,1:21:47.61,1:21:53.41,Default,Ai,0,0,0,,I'd prefer to give her back \Nthe time she gave me.
+Dialogue: 0,1:21:54.04,1:21:56.77,Default,Ai,0,0,0,,But I can't walk too well yet.
+Dialogue: 0,1:21:57.48,1:21:58.89,Default,Hairi,0,0,0,,No worries.
+Dialogue: 0,1:21:58.89,1:22:00.49,Default,Hairi,0,0,0,,I was talking to Ao about it.
+Dialogue: 0,1:22:01.17,1:22:04.14,Default,Hairi,0,0,0,,I'll head home once summer break is over,
+Dialogue: 0,1:22:04.14,1:22:07.91,Default,Hairi,0,0,0,,but I'll find a part-time job, save \Nup money, and spend my weekends here.
+Dialogue: 0,1:22:07.91,1:22:12.29,Default,Hairi,0,0,0,,I'll spend the fall, winter, and \Nspring here on this island with her.
+Dialogue: 0,1:22:12.29,1:22:15.92,Default,Hairi,0,0,0,,Then we'll spend the next \Nsummer together again.
+Dialogue: 0,1:22:15.92,1:22:17.54,Default,Ai,0,0,0,,Hairi-san...
+Dialogue: 0,1:22:17.92,1:22:21.55,Default,Hairi,0,0,0,,Besides, there's something I've \Npromised her even before that.
+Dialogue: 0,1:22:22.04,1:22:25.54,Default,Hairi,0,0,0,,It's always my job to wake her up.
+Dialogue: 0,1:22:30.93,1:22:32.38,Default,Umi,0,0,0,,Don't worry.
+Dialogue: 0,1:22:32.38,1:22:34.44,Default,Umi,0,0,0,,I'm sure he'll find you.
+Dialogue: 0,1:22:38.83,1:22:40.13,Default,Umi,0,0,0,,I'll be...
+Dialogue: 0,1:22:40.67,1:22:41.38,Default,Umi,0,0,0,,Yeah.
+Dialogue: 0,1:22:41.89,1:22:43.38,Default,Umi,0,0,0,,I'm okay still.
+Dialogue: 0,1:27:38.90,1:27:41.04,Default,Hairi,0,0,0,,Well, wanna get started?
+Dialogue: 0,1:27:50.59,1:27:53.00,Main - Italics,Ao,0,0,0,,I heard a voice all the while.
+Dialogue: 0,1:27:54.16,1:27:56.87,Main - Italics,Ao,0,0,0,,A voice that kept me at ease.
+Dialogue: 0,1:27:56.87,1:27:58.83,Main - Italics,Ao,0,0,0,,A voice I loved.
+Dialogue: 0,1:27:58.83,1:28:01.58,Main - Italics,Ao,0,0,0,,A voice that brought a smile out of me.
+Dialogue: 0,1:28:01.58,1:28:05.01,Main - Italics,Ao,0,0,0,,A gentle light swaying my heart.
+Dialogue: 0,1:28:05.52,1:28:08.27,Main - Italics,Ao,0,0,0,,It was the tiniest bit smothering...
+Dialogue: 0,1:28:09.84,1:28:12.79,Main - Italics,Ao,0,0,0,,Warmth is filling my body.
+Dialogue: 0,1:28:13.40,1:28:16.48,Main - Italics,Ao,0,0,0,,I know what I would say first.
+Dialogue: 0,1:28:16.48,1:28:18.81,Main - Italics,Ao,0,0,0,,What I've been saying all this time.
+Dialogue: 0,1:28:18.81,1:28:21.51,Main - Italics,Ao,0,0,0,,What I've been wanting to say all along.
+Dialogue: 0,1:28:21.51,1:28:22.77,Default,Ao,0,0,0,,Good morning.
+

@@ -1,0 +1,436 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: subtitles
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Actor, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:03.02,Default,,0,0,0,,Tabi no Fansub
+Dialogue: 0,0:00:00.02,0:00:03.02,Default,,0,0,0,,Translation, Timing, Karaoke and Encoding: Crow
+Dialogue: 0,0:00:02.23,0:00:05.48,Default,,0,0,0,,Meiji 28
+Dialogue: 0,0:00:11.61,0:00:13.95,Default,,0,0,0,,Miss, are you alright?
+Dialogue: 0,0:00:15.95,0:00:17.95,Default,,0,0,0,,It looks to be in bad condition.
+Dialogue: 0,0:00:18.32,0:00:19.95,Default,,0,0,0,,Should I call someone?
+Dialogue: 0,0:00:20.25,0:00:21.95,Default,,0,0,0,,They are cramps caused by a chronic illness.
+Dialogue: 0,0:00:22.45,0:00:24.92,Default,,0,0,0,,If I rest, they'll pass in a little while.
+Dialogue: 0,0:00:25.62,0:00:28.13,Default,,0,0,0,,If he rests here he will catch a cold.
+Dialogue: 0,0:00:28.83,0:00:33.13,Default,,0,0,0,,Did he perhaps... want to cross the river?
+Dialogue: 0,0:00:33.43,0:00:34.52,Default,,0,0,0,,Yeah...
+Dialogue: 0,0:00:34.52,0:00:36.52,Default,,0,0,0,,There is a clinic on the other side.
+Dialogue: 0,0:00:38.42,0:00:42.52,Default,,0,0,0,,Get in, I'm a traveler and I have to cross it too.
+Dialogue: 0,0:00:42.92,0:00:44.02,Default,,0,0,0,,But...
+Dialogue: 0,0:00:44.32,0:00:46.02,Default,,0,0,0,,Don't feel ashamed.
+Dialogue: 0,0:00:52.31,0:00:53.99,Default,,0,0,0,,Thank you so much.
+Dialogue: 0,0:00:54.79,0:00:57.32,Default,,0,0,0,,Thank you so much.
+Dialogue: 0,0:01:09.54,0:01:12.34,Default,,0,0,0,,This is this woman's modus operandi.
+Dialogue: 0,0:01:13.46,0:01:15.01,Default,,0,0,0,,O-gin, la víbora.
+Dialogue: 0,0:01:15.31,0:01:18.02,Default,,0,0,0,,He lived in Hokkaido during the Meiji period.
+Dialogue: 0,0:01:18.12,0:01:22.60,Default,,0,0,0,,This wicked bandit killed countless travelers.
+Dialogue: 0,0:01:23.89,0:01:25.18,Default,,0,0,0,,Around the same time,
+Dialogue: 0,0:01:25.48,0:01:29.19,Default,,0,0,0,,A man was fleeing through the wastelands of Hokkaido.
+Dialogue: 0,0:01:29.79,0:01:33.28,Default,,0,0,0,,He was sentenced to life imprisonment after several assaults.
+Dialogue: 0,0:01:33.28,0:01:35.68,Default,,0,0,0,,And they locked him up in Kabato prison.
+Dialogue: 0,0:01:36.18,0:01:37.68,Default,,0,0,0,,But in Meiji Year 28,
+Dialogue: 0,0:01:37.88,0:01:39.68,Default,,0,0,0,,He escaped while working outdoors.
+Dialogue: 0,0:01:40.42,0:01:43.24,Default,,0,0,0,,He caused a train to crush his companion
+Dialogue: 0,0:01:43.44,0:01:46.20,Default,,0,0,0,,to break free from the chains and thus escape.
+Dialogue: 0,0:01:46.70,0:01:50.96,Default,,0,0,0,,He then ran 200km in a single day.
+Dialogue: 0,0:01:50.96,0:01:54.09,Default,,0,0,0,,There is no doubt that he was a natural runner.
+Dialogue: 0,0:01:54.89,0:01:56.55,Default,,0,0,0,,As he always walked barefoot
+Dialogue: 0,0:01:56.55,0:02:00.26,Default,,0,0,0,,The skin on his feet hardened like an elephant's.
+Dialogue: 0,0:02:00.66,0:02:04.39,Default,,0,0,0,,Quick as lightning, he would appear to steal and kill when they least expected it.
+Dialogue: 0,0:02:04.39,0:02:07.18,Default,,0,0,0,,looting everything from east to west.
+Dialogue: 0,0:02:07.78,0:02:12.73,Default,,0,0,0,,This man was a bloodthirsty criminal from the Meiji era.
+Dialogue: 0,0:02:21.62,0:02:23.58,Default,,0,0,0,,They called him the "Lightning Thief".
+Dialogue: 0,0:02:23.78,0:02:25.98,Default,,0,0,0,,Sakamoto Keiichiro
+Dialogue: 0,0:02:30.02,0:02:33.50,Default,,0,0,0,,It was this evil that united them.
+Dialogue: 0,0:02:37.84,0:02:41.89,Default,,0,0,0,,From that day on, they began to earn a living through their misdeeds.
+Dialogue: 0,0:02:42.89,0:02:43.89,Default,,0,0,0,,They robbed the bank!
+Dialogue: 0,0:02:44.01,0:02:45.89,Default,,0,0,0,,They fled in that direction!
+Dialogue: 0,0:02:48.72,0:02:49.64,Default,,0,0,0,,¡ Kei-san!
+Dialogue: 0,0:02:53.65,0:02:55.57,Default,,0,0,0,,"A man and a woman rob the bank."
+Dialogue: 0,0:02:59.61,0:03:02.57,Default,,0,0,0,,"The Lightning Thief and the O-gin Viper."
+Dialogue: 0,0:03:04.27,0:03:08.37,Default,,0,0,0,,This couple became an emblem of crime.
+Dialogue: 0,0:03:08.37,0:03:11.04,Default,,0,0,0,,robbing banks and post offices.
+Dialogue: 0,0:03:11.24,0:03:14.50,Default,,0,0,0,,Let's run, let's run and keep going like this.
+Dialogue: 0,0:03:14.60,0:03:16.80,Default,,0,0,0,,Until someone kills us.
+Dialogue: 0,0:03:17.01,0:03:20.05,Default,,0,0,0,,Let's escape by jumping into the sea.
+Dialogue: 0,0:03:20.55,0:03:23.72,Default,,0,0,0,,Our blood will mingle with the waters
+Dialogue: 0,0:03:23.72,0:03:25.72,Default,,0,0,0,,and will give birth to a new life.
+Dialogue: 0,0:03:26.01,0:03:28.01,Default,,0,0,0,,Do you think it looks like us?
+Dialogue: 0,0:03:28.61,0:03:31.64,Default,,0,0,0,,How wonderful. I want to see it.
+Dialogue: 0,0:03:32.98,0:03:34.98,Default,,0,0,0,,The couple's terrible activities continued for another ten years,
+Dialogue: 0,0:03:34.98,0:03:38.86,Default,,0,0,0,,But eventually there was a period of inactivity.
+Dialogue: 0,0:03:39.64,0:03:45.41,Default,,0,0,0,,This was when they arrested the lightning thief and locked him up in Abashiri prison.
+Dialogue: 0,0:03:51.62,0:03:54.62,Default,,0,0,0,,I missed you so much... Kei-san...
+Dialogue: 0,0:03:55.82,0:04:00.21,Default,,0,0,0,,Did you think of me while you were in Abashiri?
+Dialogue: 0,0:04:02.02,0:04:05.89,Default,,0,0,0,,Yes. I thought about you every day.
+Dialogue: 0,0:04:07.30,0:04:11.93,Default,,0,0,0,,The Lightning Thief and the O-gin Viper.
+Dialogue: 0,0:04:13.60,0:04:15.98,Default,,0,0,0,,Otaru
+Dialogue: 0,0:04:16.31,0:04:17.65,Default,,0,0,0,,Hey, Kamezo.
+Dialogue: 0,0:04:18.01,0:04:20.15,Default,,0,0,0,,Do you know the Higashimatsu store?
+Dialogue: 0,0:04:20.45,0:04:23.41,Default,,0,0,0,,The oil distributor in the Hanazono district?
+Dialogue: 0,0:04:24.41,0:04:27.45,Default,,0,0,0,,Did you know they opened a betting shop there?
+Dialogue: 0,0:04:27.65,0:04:29.02,Default,,0,0,0,,Oh, so what?
+Dialogue: 0,0:04:29.22,0:04:30.72,Default,,0,0,0,,I heard a rumor.
+Dialogue: 0,0:04:31.24,0:04:35.04,Default,,0,0,0,,After losing several times, one player gave them something.
+Dialogue: 0,0:04:36.01,0:04:39.67,Default,,0,0,0,,They can sell it to whoever is looking for it.
+Dialogue: 0,0:04:40.01,0:04:45.05,Default,,0,0,0,,Or they can look for the other tattoos and find the treasure on their own.
+Dialogue: 0,0:04:46.35,0:04:48.39,Default,,0,0,0,,That sounds familiar.
+Dialogue: 0,0:04:50.39,0:04:52.06,Default,,0,0,0,,Come on, Kantarou.
+Dialogue: 0,0:04:52.86,0:04:55.23,Default,,0,0,0,,Guarding the house is a dog's job.
+Dialogue: 0,0:04:55.83,0:05:00.27,Default,,0,0,0,,If we manage to do this, Hijikata will see our true worth.
+Dialogue: 0,0:05:02.27,0:05:03.74,Default,,0,0,0,,It would have to be done at night.
+Dialogue: 0,0:05:04.01,0:05:05.74,Default,,0,0,0,,We can take advantage of the calm to infiltrate.
+Dialogue: 0,0:05:07.54,0:05:10.95,Default,,0,0,0,,Hey, handsome, your face looks familiar.
+Dialogue: 0,0:05:12.85,0:05:15.08,Default,,0,0,0,,Who were you?
+Dialogue: 0,0:05:15.08,0:05:17.02,Default,,0,0,0,,O-gin, la víbora!
+Dialogue: 0,0:05:18.42,0:05:20.01,Default,,0,0,0,,Did we hook up or something?
+Dialogue: 0,0:05:21.01,0:05:23.42,Default,,0,0,0,,Did they have sex with my wife?
+Dialogue: 0,0:05:23.72,0:05:25.02,Default,,0,0,0,,Of course not!
+Dialogue: 0,0:05:25.02,0:05:27.42,Default,,0,0,0,,Why wouldn't they want to sleep with this beautiful woman?!
+Dialogue: 0,0:05:28.01,0:05:29.59,Default,,0,0,0,,I remember now.
+Dialogue: 0,0:05:30.01,0:05:32.51,Default,,0,0,0,,Aren't they Barato's thugs?
+Dialogue: 0,0:05:32.81,0:05:34.60,Default,,0,0,0,,They worked for the Hidoro family.
+Dialogue: 0,0:05:35.80,0:05:41.40,Default,,0,0,0,,I heard there was an altercation and the managers ended up dead.
+Dialogue: 0,0:05:44.03,0:05:47.20,Default,,0,0,0,,Yes, it was a massacre.
+Dialogue: 0,0:05:47.40,0:05:50.12,Default,,0,0,0,,By the way, we killed Umakichi.
+Dialogue: 0,0:05:50.12,0:05:51.49,Default,,0,0,0,,Right, Kamezo?
+Dialogue: 0,0:05:51.49,0:05:54.08,Default,,0,0,0,,He? Ah, yes.
+Dialogue: 0,0:05:55.91,0:05:58.75,Default,,0,0,0,,They are bolder than they appear.
+Dialogue: 0,0:05:59.65,0:06:04.21,Default,,0,0,0,,It seemed to me they were watching the oil delivery man. Are they his bodyguards?
+Dialogue: 0,0:06:04.71,0:06:06.51,Default,,0,0,0,,Uh… N-No.
+Dialogue: 0,0:06:07.01,0:06:08.51,Default,,0,0,0,,Do they want to attack the betting shop?
+Dialogue: 0,0:06:08.51,0:06:12.47,Default,,0,0,0,,Were they planning to return at night?
+Dialogue: 0,0:06:15.93,0:06:17.43,Default,,0,0,0,,Shall we do it together?
+Dialogue: 0,0:06:17.63,0:06:18.23,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:18.73,0:06:21.65,Default,,0,0,0,,It's good to do it in a group from time to time.
+Dialogue: 0,0:06:21.95,0:06:24.94,Default,,0,0,0,,If that makes you happy, O-gin, I have no objection.
+Dialogue: 0,0:06:28.11,0:06:29.99,Default,,0,0,0,,We're talking about the betting house, right?
+Dialogue: 0,0:06:34.12,0:06:35.99,Default,,0,0,0,,It's hot today.
+Dialogue: 0,0:06:36.39,0:06:38.33,Default,,0,0,0,,Summer here is short.
+Dialogue: 0,0:06:38.73,0:06:41.08,Default,,0,0,0,,After Obon, it starts to get cold again.
+Dialogue: 0,0:06:49.01,0:06:53.14,Default,,0,0,0,,Let's sweep through like a storm and flee like lightning.
+Dialogue: 0,0:06:54.54,0:06:57.93,Default,,0,0,0,,The golden rule in this business
+Dialogue: 0,0:06:58.23,0:07:01.14,Default,,0,0,0,,It's about attacking while the confusion lasts.
+Dialogue: 0,0:07:01.14,0:07:04.19,Default,,0,0,0,,If anyone resists, kill him.
+Dialogue: 0,0:07:04.39,0:07:06.69,Default,,0,0,0,,Huh? So we're going to do it now?
+Dialogue: 0,0:07:06.89,0:07:08.69,Default,,0,0,0,,Aren't we going to attack while they sleep?
+Dialogue: 0,0:07:09.01,0:07:12.86,Default,,0,0,0,,Huh? Who attacks a betting shop when there are no customers?
+Dialogue: 0,0:07:13.46,0:07:15.66,Default,,0,0,0,,Doing it while they're asleep would be boring.
+Dialogue: 0,0:07:15.96,0:07:17.91,Default,,0,0,0,,If we're going to do this, let's make it unforgettable.
+Dialogue: 0,0:07:18.21,0:07:21.54,Default,,0,0,0,,That's my wife, O-gin.
+Dialogue: 0,0:07:24.01,0:07:25.25,Default,,0,0,0,,¡ Kei-san!
+Dialogue: 0,0:07:27.05,0:07:29.26,Default,,0,0,0,,Are they seriously going to do it here?!
+Dialogue: 0,0:07:29.26,0:07:30.52,Default,,0,0,0,,Stop shouting!
+Dialogue: 0,0:07:31.02,0:07:31.88,Default,,0,0,0,,Do you hear that?
+Dialogue: 0,0:07:32.01,0:07:35.05,Default,,0,0,0,,Yes, someone is getting laid.
+Dialogue: 0,0:07:35.65,0:07:37.05,Default,,0,0,0,,The guards are approaching.
+Dialogue: 0,0:07:41.06,0:07:43.27,Default,,0,0,0,,If they want to shout, let them do it somewhere else.
+Dialogue: 0,0:07:54.86,0:07:56.37,Default,,0,0,0,,It's all yours, O-gin.
+Dialogue: 0,0:08:02.52,0:08:04.42,Default,,0,0,0,,They're psychotics.
+Dialogue: 0,0:08:04.72,0:08:07.01,Default,,0,0,0,,Can we really trust them?
+Dialogue: 0,0:08:07.31,0:08:09.84,Default,,0,0,0,,Not at all!
+Dialogue: 0,0:08:11.01,0:08:13.47,Default,,0,0,0,,Wow, this face brings back memories.
+Dialogue: 0,0:08:15.41,0:08:17.30,Default,,0,0,0,,Sakamoto Keiichiro.
+Dialogue: 0,0:08:17.80,0:08:20.10,Default,,0,0,0,,One of the criminals who escaped from Abashiri.
+Dialogue: 0,0:08:20.60,0:08:23.69,Default,,0,0,0,,His wife is also well-known.
+Dialogue: 0,0:08:24.01,0:08:26.31,Default,,0,0,0,,They seem to get along well.
+Dialogue: 0,0:08:26.61,0:08:28.44,Default,,0,0,0,,Shall we go after them, Hijikata-san?
+Dialogue: 0,0:08:29.02,0:08:33.45,Default,,0,0,0,,Given that couple, it's possible they're after the Ainu gold.
+Dialogue: 0,0:08:33.85,0:08:38.49,Default,,0,0,0,,There is also the possibility that they have collected some skins.
+Dialogue: 0,0:08:40.32,0:08:42.58,Default,,0,0,0,,They're going to make a mess.
+Dialogue: 0,0:08:43.98,0:08:47.83,Default,,0,0,0,,This is our chance to get the Oil Dealer tattoo and the Lightning Thief tattoo!
+Dialogue: 0,0:08:49.01,0:08:51.00,Default,,0,0,0,,We'll take both!
+Dialogue: 0,0:08:53.00,0:08:54.34,Default,,0,0,0,,Hey, you bastard!
+Dialogue: 0,0:09:00.42,0:09:02.68,Default,,0,0,0,,Don't stand still! Gather the money!
+Dialogue: 0,0:09:03.01,0:09:05.01,Default,,0,0,0,,You're in charge, aren't you?
+Dialogue: 0,0:09:05.51,0:09:06.71,Default,,0,0,0,,Accompany me.
+Dialogue: 0,0:09:06.71,0:09:07.44,Default,,0,0,0,,Because?
+Dialogue: 0,0:09:09.61,0:09:11.15,Default,,0,0,0,,D-Don't do it!
+Dialogue: 0,0:09:11.15,0:09:13.69,Default,,0,0,0,,No sudden movements or I'll pierce your spinal cord.
+Dialogue: 0,0:09:14.59,0:09:15.95,Default,,0,0,0,,You...
+Dialogue: 0,0:09:16.22,0:09:18.85,Default,,0,0,0,,...are the Lightning Thief and O-gin, the viper.
+Dialogue: 0,0:09:19.15,0:09:22.01,Default,,0,0,0,,Didn't they rob banks?
+Dialogue: 0,0:09:22.31,0:09:24.01,Default,,0,0,0,,This is a betting parlor!
+Dialogue: 0,0:09:24.41,0:09:26.71,Default,,0,0,0,,You know exactly what I want.
+Dialogue: 0,0:09:32.50,0:09:35.22,Default,,0,0,0,,Is this what you're looking for? Take it away, thieves!
+Dialogue: 0,0:09:36.01,0:09:37.34,Default,,0,0,0,,I found her, Kei-san!
+Dialogue: 0,0:09:41.47,0:09:44.77,Default,,0,0,0,,I knew it, they're looking for the convicts' tattoos.
+Dialogue: 0,0:09:45.47,0:09:46.77,Default,,0,0,0,,Do you have more?
+Dialogue: 0,0:09:50.82,0:09:52.77,Default,,0,0,0,,Like moths...
+Dialogue: 0,0:09:54.47,0:09:56.49,Default,,0,0,0,,...into the light.
+Dialogue: 0,0:10:12.42,0:10:14.50,Default,,0,0,0,,We have the building surrounded.
+Dialogue: 0,0:10:15.01,0:10:19.05,Default,,0,0,0,,Good job falling into our trap.
+Dialogue: 0,0:10:19.45,0:10:20.35,Default,,0,0,0,,Lightning.
+Dialogue: 0,0:10:22.21,0:10:24.47,Default,,0,0,0,,Something's wrong...
+Dialogue: 0,0:10:25.41,0:10:26.47,Default,,0,0,0,,This is bad.
+Dialogue: 0,0:10:27.27,0:10:29.56,Default,,0,0,0,,If you don't want to die, give me a hand, handsome.
+Dialogue: 0,0:10:30.56,0:10:32.52,Default,,0,0,0,,I have just one question.
+Dialogue: 0,0:10:32.72,0:10:37.24,Default,,0,0,0,,Before coming here, did you get another tattoo?
+Dialogue: 0,0:10:37.64,0:10:40.32,Default,,0,0,0,,It would be a nuisance to discover that they hid them somewhere else.
+Dialogue: 0,0:10:40.82,0:10:45.03,Default,,0,0,0,,If that were the case, you and your wife would end up with more holes than a cheese.
+Dialogue: 0,0:10:46.83,0:10:51.12,Default,,0,0,0,,Sorry, Lightning, but we're going to skin you alive.
+Dialogue: 0,0:10:51.92,0:10:57.80,Default,,0,0,0,,But if you tell us where you hid the other tattoos, we'll spare your wife's life.
+Dialogue: 0,0:10:58.60,0:11:01.59,Default,,0,0,0,,I don't think they know what kind of woman O-gin is.
+Dialogue: 0,0:11:02.01,0:11:05.14,Default,,0,0,0,,If they leave her alive, she will make them pay.
+Dialogue: 0,0:11:09.64,0:11:10.98,Default,,0,0,0,,Hey! B-Basta!
+Dialogue: 0,0:11:11.28,0:11:12.13,Default,,0,0,0,,Shoot!
+Dialogue: 0,0:11:21.24,0:11:25.03,Default,,0,0,0,,He went upstairs! Watch out for his shotgun!
+Dialogue: 0,0:11:25.63,0:11:27.03,Default,,0,0,0,,Lieutenant Koito!
+Dialogue: 0,0:11:27.03,0:11:28.03,Default,,0,0,0,,Do not go up!
+Dialogue: 0,0:11:30.03,0:11:33.17,Default,,0,0,0,,They spilled oil down the stairs! It's slippery!
+Dialogue: 0,0:11:35.68,0:11:37.92,Default,,0,0,0,,Go for it! Empty it all!
+Dialogue: 0,0:11:40.92,0:11:45.72,Default,,0,0,0,,¡Tsukishima!
+Dialogue: 0,0:11:49.71,0:11:54.85,Default,,0,0,0,,The Lightning is fast! This building has several annexes and staircases!
+Dialogue: 0,0:11:55.41,0:11:57.52,Default,,0,0,0,,It's a labyrinth, don't get lost!
+Dialogue: 0,0:12:04.41,0:12:07.28,Default,,0,0,0,,Get out of my way! I'll take care of it!
+Dialogue: 0,0:12:07.58,0:12:09.02,Default,,0,0,0,,You can do it, Nikaido!
+Dialogue: 0,0:12:09.22,0:12:11.50,Default,,0,0,0,,This way, follow me!
+Dialogue: 0,0:12:20.02,0:12:22.13,Default,,0,0,0,,We won't make progress this way.
+Dialogue: 0,0:12:24.59,0:12:25.22,Default,,0,0,0,,¡O-gin!
+Dialogue: 0,0:12:26.01,0:12:27.22,Default,,0,0,0,,¡ Kei-san!
+Dialogue: 0,0:12:29.22,0:12:30.22,Default,,0,0,0,,And Kamezo?
+Dialogue: 0,0:12:30.42,0:12:31.02,Default,,0,0,0,,Dead.
+Dialogue: 0,0:12:35.40,0:12:36.69,Default,,0,0,0,,Don't go near the windows!
+Dialogue: 0,0:12:37.01,0:12:38.11,Default,,0,0,0,,They have us surrounded.
+Dialogue: 0,0:12:40.38,0:12:41.82,Default,,0,0,0,,There's a smell of smoke.
+Dialogue: 0,0:12:42.90,0:12:47.53,Default,,0,0,0,,There's mugwort growing in front of the lot!
+Dialogue: 0,0:12:47.91,0:12:50.24,Default,,0,0,0,,Let's make the snakes come out of hiding!
+Dialogue: 0,0:12:51.22,0:12:52.24,Default,,0,0,0,,¡Nikaido!
+Dialogue: 0,0:12:52.44,0:12:53.24,Default,,0,0,0,,Low!
+Dialogue: 0,0:12:54.01,0:12:55.02,Default,,0,0,0,,Withdrawal!
+Dialogue: 0,0:12:55.32,0:12:57.02,Default,,0,0,0,,Should we shoot O-gin too?
+Dialogue: 0,0:12:57.42,0:13:02.38,Default,,0,0,0,,If that couple has more than one skin, it would complicate our lives.
+Dialogue: 0,0:13:03.01,0:13:05.22,Default,,0,0,0,,They are stray dogs.
+Dialogue: 0,0:13:05.52,0:13:08.80,Default,,0,0,0,,They wouldn't hide them somewhere they don't know. They must have them on them.
+Dialogue: 0,0:13:09.01,0:13:12.31,Default,,0,0,0,,O-gin was carrying a suspicious package on his back.
+Dialogue: 0,0:13:13.67,0:13:17.44,Default,,0,0,0,,What if we jump out the window and let them riddle us with bullets?
+Dialogue: 0,0:13:18.01,0:13:20.02,Default,,0,0,0,,I think it's wonderful.
+Dialogue: 0,0:13:20.42,0:13:22.22,Default,,0,0,0,,Don't be dramatic.
+Dialogue: 0,0:13:22.42,0:13:24.22,Default,,0,0,0,,Look!
+Dialogue: 0,0:13:24.62,0:13:26.22,Default,,0,0,0,,It's a dumbwaiter.
+Dialogue: 0,0:13:26.52,0:13:30.28,Default,,0,0,0,,If we use it, it will probably lead to the kitchen.
+Dialogue: 0,0:13:31.88,0:13:35.37,Default,,0,0,0,,Unlike you, Gin has a huge body and an equally big cock!
+Dialogue: 0,0:13:35.77,0:13:38.08,Default,,0,0,0,,He won't be able to get through there!
+Dialogue: 0,0:13:38.68,0:13:39.50,Default,,0,0,0,,O-gin.
+Dialogue: 0,0:13:40.31,0:13:42.30,Default,,0,0,0,,I'll act as a decoy.
+Dialogue: 0,0:13:42.80,0:13:44.60,Default,,0,0,0,,See you on the Otaru channel.
+Dialogue: 0,0:13:45.80,0:13:46.60,Default,,0,0,0,,Keikoku-san...
+Dialogue: 0,0:13:47.90,0:13:50.18,Default,,0,0,0,,Don't even think about dying without me.
+Dialogue: 0,0:13:53.56,0:13:55.22,Default,,0,0,0,,I am Lightning.
+Dialogue: 0,0:13:55.92,0:13:58.94,Default,,0,0,0,,I move faster than their bullets.
+Dialogue: 0,0:14:04.94,0:14:06.40,Default,,0,0,0,,It's the Lightning Thief!
+Dialogue: 0,0:14:14.70,0:14:17.00,Default,,0,0,0,,I missed! I'm out of ammo!
+Dialogue: 0,0:14:34.89,0:14:36.56,Default,,0,0,0,,¡Nikaido! ¡Dispatch!
+Dialogue: 0,0:14:40.49,0:14:42.06,Default,,0,0,0,,A hidden weapon...?
+Dialogue: 0,0:14:48.32,0:14:49.40,Default,,0,0,0,,Wait, Lieutenant Koito!
+Dialogue: 0,0:14:49.70,0:14:50.70,Default,,0,0,0,,Don't follow them alone!
+Dialogue: 0,0:14:55.23,0:14:56.16,Default,,0,0,0,,It's Lightning!
+Dialogue: 0,0:14:56.16,0:14:57.83,Default,,0,0,0,,He's fleeing this way!
+Dialogue: 0,0:15:03.34,0:15:07.34,Default,,0,0,0,,I have a horse, guide me to the Otaru canal.
+Dialogue: 0,0:15:07.74,0:15:09.54,Default,,0,0,0,,¡Camezo!
+Dialogue: 0,0:15:09.81,0:15:12.91,Default,,0,0,0,,This is no time for tears! Do you want me to kill you?
+Dialogue: 0,0:15:13.41,0:15:14.91,Default,,0,0,0,,Where did Lightning go?
+Dialogue: 0,0:15:15.01,0:15:17.89,Default,,0,0,0,,No idea! Lieutenant Koito was chasing him.
+Dialogue: 0,0:15:21.58,0:15:23.02,Default,,0,0,0,,It's O-gin, shoot!
+Dialogue: 0,0:15:33.12,0:15:36.49,Default,,0,0,0,,This is the first time anyone has made me run so much!
+Dialogue: 0,0:15:36.79,0:15:40.58,Default,,0,0,0,,You're a good hunting dog! See you later, little soldier!
+Dialogue: 0,0:15:49.38,0:15:55.05,Default,,0,0,0,,I think he has what we're looking for! I'm so sorry, First Lieutenant Tsurumi!
+Dialogue: 0,0:16:03.10,0:16:06.77,Default,,0,0,0,,Lieutenant Koito's shots led us here.
+Dialogue: 0,0:16:08.77,0:16:13.61,Default,,0,0,0,,Good job running after him, Lieutenant Koito.
+Dialogue: 0,0:16:15.01,0:16:18.62,Default,,0,0,0,,Let's see if you're faster than the bullets from this automatic weapon.
+Dialogue: 0,0:16:19.52,0:16:21.01,Default,,0,0,0,,Lightning!
+Dialogue: 0,0:16:24.02,0:16:25.37,Default,,0,0,0,,We've arrived at the channel!
+Dialogue: 0,0:16:27.22,0:16:28.46,Default,,0,0,0,,Where is the Lightning?
+Dialogue: 0,0:16:31.01,0:16:34.22,Default,,0,0,0,,What's wrong, O-gin? Did they get you?
+Dialogue: 0,0:16:35.01,0:16:36.22,Default,,0,0,0,,Keep going.
+Dialogue: 0,0:16:45.31,0:16:47.98,Default,,0,0,0,,There he is, O-gin! It's Lightning!
+Dialogue: 0,0:16:51.28,0:16:52.07,Default,,0,0,0,,¡ Kei-san!
+Dialogue: 0,0:16:57.33,0:16:58.16,Default,,0,0,0,,O-gin...
+Dialogue: 0,0:17:10.80,0:17:12.00,Default,,0,0,0,,O-gin, wait!
+Dialogue: 0,0:17:12.40,0:17:14.88,Default,,0,0,0,,If you go with him, you'll die!
+Dialogue: 0,0:17:16.47,0:17:19.26,Default,,0,0,0,,I want to die happy.
+Dialogue: 0,0:17:24.93,0:17:26.73,Default,,0,0,0,,O-gin, this is...
+Dialogue: 0,0:17:34.28,0:17:35.90,Default,,0,0,0,,A lot came out.
+Dialogue: 0,0:17:39.62,0:17:41.03,Default,,0,0,0,,The viper.
+Dialogue: 0,0:17:41.73,0:17:44.00,Default,,0,0,0,,I love you, Kei-san...
+Dialogue: 0,0:17:44.62,0:17:47.00,Default,,0,0,0,,I love you... O-gin...
+Dialogue: 0,0:17:50.92,0:17:53.75,Default,,0,0,0,,I am your shinigami, a pair of lovebirds.
+Dialogue: 0,0:17:55.85,0:17:58.55,Default,,0,0,0,,Lightning, don't worry.
+Dialogue: 0,0:17:59.01,0:18:02.51,Default,,0,0,0,,Soon O-gin will accompany you to hell.
+Dialogue: 0,0:18:11.27,0:18:13.19,Default,,0,0,0,,You're the one who's going to hell!
+Dialogue: 0,0:18:23.95,0:18:28.00,Default,,0,0,0,,It bit me even after its head was cut off, it's a real viper!
+Dialogue: 0,0:18:28.70,0:18:32.50,Default,,0,0,0,,Lightning was right, he didn't die easily.
+Dialogue: 0,0:18:33.80,0:18:40.22,Default,,0,0,0,,What a beautiful way to die, lightning thief and O-gin, the viper.
+Dialogue: 0,0:18:40.82,0:18:43.68,Default,,0,0,0,,Lieutenant Koito, check O-gin's belongings.
+Dialogue: 0,0:18:44.01,0:18:47.18,Default,,0,0,0,,They may have tattooed skin.
+Dialogue: 0,0:18:59.57,0:19:01.57,Default,,0,0,0,,Children cannot choose their parents.
+Dialogue: 0,0:19:02.27,0:19:05.74,Default,,0,0,0,,That couple was evil personified, but they loved each other.
+Dialogue: 0,0:19:07.32,0:19:11.79,Default,,0,0,0,,It would have been interesting to see what kind of person
+Dialogue: 0,0:19:12.01,0:19:14.21,Default,,0,0,0,,He would have turned out that way if they had raised him.
+Dialogue: 0,0:19:14.91,0:19:17.55,Default,,0,0,0,,He was sure to become a terrible killer.
+Dialogue: 0,0:19:18.35,0:19:19.80,Default,,0,0,0,,I already put the diaper on him!
+Dialogue: 0,0:19:20.80,0:19:21.80,Default,,0,0,0,,Huh?
+Dialogue: 0,0:19:26.18,0:19:30.85,Default,,0,0,0,,Had he been born at the right time, he could have been a hero.
+Dialogue: 0,0:19:31.55,0:19:34.48,Default,,0,0,0,,We can't take care of him.
+Dialogue: 0,0:19:35.48,0:19:39.82,Default,,0,0,0,,We should let someone we trust take care of him.
+Dialogue: 0,0:19:57.38,0:20:06.85,Default,,0,0,0,,Sleep without crying, Mom and Dad work so you don't go hungry.
+Dialogue: 0,0:20:08.81,0:20:18.94,Default,,0,0,0,,The gods will take care of you so that you become a good person.
+Dialogue: 0,0:20:20.82,0:20:34.28,Default,,0,0,0,,So sleep, sleep without crying.
+Dialogue: 0,0:20:44.01,0:20:47.89,Default,,0,0,0,,Tokeidai no kane ga natteiru
+Dialogue: 0,0:20:47.89,0:20:50.39,Default,,0,0,0,,At the bottom of my lungs
+Dialogue: 0,0:20:50.39,0:20:53.64,Default,,0,0,0,,Yorokobi mo kanashimi mo
+Dialogue: 0,0:20:53.64,0:20:56.81,Default,,0,0,0,,Kodoku mo nannimo nakatta
+Dialogue: 0,0:20:56.81,0:21:00.11,Default,,0,0,0,,Kousaten ni tatasarete
+Dialogue: 0,0:21:00.11,0:21:03.44,Default,,0,0,0,,Shoumei wo semarareru
+Dialogue: 0,0:21:03.44,0:21:10.41,Default,,0,0,0,,It's like a hay oy na yuki ga futte kuru
+Dialogue: 0,0:21:11.41,0:21:17.42,Default,,0,0,0,,Hontou wa yuki nante futteinakatta
+Dialogue: 0,0:21:18.01,0:21:23.17,Default,,0,0,0,,Toiki dake ga futteita
+Dialogue: 0,0:21:24.31,0:21:30.26,Default,,0,0,0,,Tokeidai no kane ga natteinakatta
+Dialogue: 0,0:21:30.86,0:21:36.10,Default,,0,0,0,,It was just a child.
+Dialogue: 0,0:21:37.50,0:21:42.65,Default,,0,0,0,,I only listened to Kodou dake wo kiiteita
+Dialogue: 0,0:21:44.09,0:21:50.16,Default,,0,0,0,,That's all I believed
+Dialogue: 0,0:20:44.01,0:20:47.89,Default,,0,0,0,,The clock tower is ringing
+Dialogue: 0,0:20:47.89,0:20:50.39,Default,,0,0,0,,my lowest point.
+Dialogue: 0,0:20:50.39,0:20:53.64,Default,,0,0,0,,There is no happiness here, nor sadness,
+Dialogue: 0,0:20:53.64,0:20:56.81,Default,,0,0,0,,There is no loneliness either.
+Dialogue: 0,0:20:56.81,0:21:00.11,Default,,0,0,0,,I am forced to stop at the intersection.
+Dialogue: 0,0:21:00.11,0:21:03.44,Default,,0,0,0,,And I end up pushing something.
+Dialogue: 0,0:21:03.44,0:21:10.41,Default,,0,0,0,,The ash rains down like snow falling from the sky.
+Dialogue: 0,0:21:11.41,0:21:17.42,Default,,0,0,0,,It wasn't actually snow.
+Dialogue: 0,0:21:18.01,0:21:23.17,Default,,0,0,0,,It was actually someone's breath.
+Dialogue: 0,0:21:24.31,0:21:30.26,Default,,0,0,0,,There was no bell ringing.
+Dialogue: 0,0:21:30.86,0:21:36.10,Default,,0,0,0,,It was just the beating of a heart.
+Dialogue: 0,0:21:37.50,0:21:42.65,Default,,0,0,0,,I was just listening to a heartbeat.
+Dialogue: 0,0:21:44.09,0:21:50.16,Default,,0,0,0,,It's the only thing I can trust.
+Dialogue: 0,0:22:05.46,0:22:10.09,Default,,0,0,0,,Shima-nanny
+Dialogue: 0,0:22:09.02,0:22:10.22,Default,,0,0,0,,There is a lot of fog.
+Dialogue: 0,0:22:11.22,0:22:15.64,Default,,0,0,0,,Sugimoto, it would be better to return to the kotan and wait for it to dissipate.
+Dialogue: 0,0:22:16.01,0:22:18.81,Default,,0,0,0,,We can't walk through the mountains with that arm like that.
+Dialogue: 0,0:22:19.01,0:22:21.61,Default,,0,0,0,,If you trip, it will break again.
+Dialogue: 0,0:22:22.31,0:22:24.19,Default,,0,0,0,,Don't worry. I'm fine.
+Dialogue: 0,0:22:29.41,0:22:32.66,Default,,0,0,0,,Well, well, what are you doing here?
+Dialogue: 0,0:22:33.26,0:22:34.36,Default,,0,0,0,,Can't you fly?
+Dialogue: 0,0:22:35.51,0:22:37.41,Default,,0,0,0,,Did you hurt your wing?
+Dialogue: 0,0:22:39.72,0:22:43.42,Default,,0,0,0,,I hurt my arm too. See? We're in the same boat.
+Dialogue: 0,0:22:44.02,0:22:46.88,Default,,0,0,0,,What beautiful eyes!
+Dialogue: 0,0:22:47.38,0:22:48.58,Default,,0,0,0,,Shima-nanny.
+Dialogue: 0,0:22:48.88,0:22:52.47,Default,,0,0,0,,A bird native to Hokkaido.
+Dialogue: 0,0:22:52.97,0:22:56.77,Default,,0,0,0,,According to Asirpa, your name would be Upacchir.
+Dialogue: 0,0:22:57.01,0:22:58.77,Default,,0,0,0,,It means snow bird.
+Dialogue: 0,0:22:59.27,0:23:01.85,Default,,0,0,0,,They named you that because you appear with the first snowfalls.
+Dialogue: 0,0:23:02.35,0:23:04.23,Default,,0,0,0,,Right, Asirpa-sa-
+Dialogue: 0,0:23:06.02,0:23:08.02,Default,,0,0,0,,¡Asirpa-san!
+Dialogue: 0,0:23:08.02,0:23:09.45,Default,,0,0,0,,This way, Sugimoto!
+Dialogue: 0,0:23:11.72,0:23:12.56,Default,,0,0,0,,This way?
+Dialogue: 0,0:23:18.33,0:23:21.21,Default,,0,0,0,,Hey, Sugimoto! Where have you been?
+Dialogue: 0,0:23:21.51,0:23:22.91,Default,,0,0,0,,Let's look for their footprints.
+Dialogue: 0,0:23:24.81,0:23:26.42,Default,,0,0,0,,I slipped quite far.
+Dialogue: 0,0:23:26.92,0:23:27.84,Default,,0,0,0,,Are you OK?
+Dialogue: 0,0:23:31.38,0:23:32.80,Default,,0,0,0,,¡Asirpa-san!
+Dialogue: 0,0:23:33.70,0:23:35.47,Default,,0,0,0,,¡Asirpa-san!
+Dialogue: 0,0:23:36.76,0:23:40.14,Default,,0,0,0,,If I go up the other way, I could meet up with them.
+Dialogue: 0,0:23:41.94,0:23:45.56,Default,,0,0,0,,It appears he walked on the bamboo, so he left no footprints.
+Dialogue: 0,0:23:45.86,0:23:47.56,Default,,0,0,0,,¡Sugimoto!
+Dialogue: 0,0:23:47.96,0:23:49.56,Default,,0,0,0,,Where are you?
+Dialogue: 0,0:23:50.01,0:23:51.56,Default,,0,0,0,,Damn it all...
+Dialogue: 0,0:23:52.36,0:23:54.07,Default,,0,0,0,,I'm completely lost.
+Dialogue: 0,0:23:54.77,0:23:56.70,Default,,0,0,0,,Perhaps it would be better if I didn't move anymore.
+Dialogue: 0,0:23:58.00,0:24:01.71,Default,,0,0,0,,Seriously...? I ended up alone.
+Dialogue: 0,0:24:02.91,0:24:05.46,Default,,0,0,0,,Sorry, sorry, you're with me.
+Dialogue: 0,0:24:06.96,0:24:08.30,Default,,0,0,0,,This is wonderful!
+Dialogue: 0,0:24:09.22,0:24:10.80,Default,,0,0,0,,This tree is leaning against a rock.
+Dialogue: 0,0:24:11.22,0:24:13.88,Default,,0,0,0,,If we light a campfire, the rock will help to retain the heat.
+Dialogue: 0,0:24:15.98,0:24:18.39,Default,,0,0,0,,Great! Let's hurry and gather firewood!
+Dialogue: 0,0:24:20.29,0:24:22.14,Default,,0,0,0,,This dry tree is a good choice.
+Dialogue: 0,0:24:22.64,0:24:24.14,Default,,0,0,0,,It's sure to light up.
+Dialogue: 0,0:24:24.74,0:24:28.32,Default,,0,0,0,,The problem is that this wood quickly turns to ash.
+Dialogue: 0,0:24:29.01,0:24:32.53,Default,,0,0,0,,If we're going to spend the night, it's best to get green wood.
+Dialogue: 0,0:24:33.01,0:24:35.95,Default,,0,0,0,,Green wood burns for longer.
+Dialogue: 0,0:24:36.65,0:24:39.95,Default,,0,0,0,,And once it's reduced to ashes, it's still hot.
+Dialogue: 0,0:24:40.45,0:24:44.77,Default,,0,0,0,,To cut it, a small axe is best, but I don't have one.
+Dialogue: 0,0:24:46.21,0:24:49.84,Default,,0,0,0,,Bayonets are made to stab the enemy,
+Dialogue: 0,0:24:49.84,0:24:51.55,Default,,0,0,0,,so they're not even good for peeling apples.
+Dialogue: 0,0:24:51.85,0:24:56.33,Default,,0,0,0,,But Asirpa-san convinced me to sharpen it to make citatap.
+Dialogue: 0,0:24:56.33,0:24:59.22,Default,,0,0,0,,So now you can cut through a bone.
+Dialogue: 0,0:25:00.89,0:25:02.81,Default,,0,0,0,,Okay, that's enough.
+Dialogue: 0,0:25:03.51,0:25:08.06,Default,,0,0,0,,But if I turn it on on top of the snow, it will go out.
+Dialogue: 0,0:25:09.94,0:25:11.12,Default,,0,0,0,,But don't worry!
+Dialogue: 0,0:25:11.52,0:25:15.71,Default,,0,0,0,,In times like these, a bed is made with rowan wood!
+Dialogue: 0,0:25:17.91,0:25:23.66,Default,,0,0,0,,And if we can't find rowan wood, any other wood covered with river sand will do.
+Dialogue: 0,0:25:23.66,0:25:25.00,Default,,0,0,0,,That way it doesn't turn off.
+Dialogue: 0,0:25:25.50,0:25:27.96,Default,,0,0,0,,But there are no rivers nearby!
+Dialogue: 0,0:25:31.02,0:25:31.71,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:25:32.22,0:25:34.59,Default,,0,0,0,,This katsura has a dry bark.
+Dialogue: 0,0:25:35.01,0:25:38.59,Default,,0,0,0,,If we burn it first, we get ashes.
+Dialogue: 0,0:25:39.01,0:25:43.56,Default,,0,0,0,,If we use it to cover the logs, they won't catch fire.
+Dialogue: 0,0:25:46.56,0:25:50.31,Default,,0,0,0,,It's nice and warm... I learned all this from Asirpa.
+Dialogue: 0,0:25:51.01,0:25:53.40,Default,,0,0,0,,Thanks to his teachings I am still alive.
+Dialogue: 0,0:25:54.20,0:25:55.40,Default,,0,0,0,,Finally we can rest.
+Dialogue: 0,0:25:57.53,0:25:59.36,Default,,0,0,0,,Now that we've calmed down, are you hungry?
+Dialogue: 0,0:25:59.86,0:26:03.37,Default,,0,0,0,,True, Asirpa made some food.
+Dialogue: 0,0:26:04.01,0:26:06.79,Default,,0,0,0,,If we toast it a little, it becomes richer.
+Dialogue: 0,0:26:09.67,0:26:10.96,Default,,0,0,0,,What an impatient little bird.
+Dialogue: 0,0:26:11.66,0:26:12.96,Default,,0,0,0,,Were you hungry?
+Dialogue: 0,0:26:13.26,0:26:14.36,Default,,0,0,0,,Eat as much as you want.
+Dialogue: 0,0:26:15.36,0:26:20.39,Default,,0,0,0,,Once the fog clears, Asirpa will follow my tracks and find us.
+Dialogue: 0,0:26:21.01,0:26:22.55,Default,,0,0,0,,Good evening, upacchir-chan.
+Dialogue: 0,0:26:24.22,0:26:26.06,Default,,0,0,0,,The next day
+Dialogue: 0,0:26:30.16,0:26:32.90,Default,,0,0,0,,¡Asirpa-san! ¡Asirpa-san!
+Dialogue: 0,0:26:35.88,0:26:36.74,Default,,0,0,0,,A brown bear!
+Dialogue: 0,0:26:37.01,0:26:38.74,Default,,0,0,0,,Did he get that close?
+Dialogue: 0,0:26:39.01,0:26:42.62,Default,,0,0,0,,Based on its size, it must be a female or a young male.
+Dialogue: 0,0:26:43.99,0:26:46.16,Default,,0,0,0,,I didn't see the bear cub's footprints.
+Dialogue: 0,0:26:46.76,0:26:51.17,Default,,0,0,0,,Be careful with young males. They fear nothing and are quite aggressive.
+Dialogue: 0,0:26:52.01,0:26:55.09,Default,,0,0,0,,They are capable of attacking a human even if they are not hungry.
+Dialogue: 0,0:26:56.01,0:26:57.09,Default,,0,0,0,,That's how it is!
+Dialogue: 0,0:26:57.29,0:26:59.09,Default,,0,0,0,,They are just like young humans!
+Dialogue: 0,0:26:59.49,0:27:02.97,Default,,0,0,0,,Older bears don't tend to get into fights.
+Dialogue: 0,0:27:03.87,0:27:06.93,Default,,0,0,0,,The elderly must fight on the front lines.
+Dialogue: 0,0:27:07.43,0:27:12.65,Default,,0,0,0,,They don't surrender to orders, but to exhaustion.
+Dialogue: 0,0:27:14.14,0:27:16.61,Default,,0,0,0,,It is preferable to the death of young people with a future ahead of them.
+Dialogue: 0,0:27:17.61,0:27:21.28,Default,,0,0,0,,Married men with children shouldn't fight either.
+Dialogue: 0,0:27:22.31,0:27:24.58,Default,,0,0,0,,Imagine leaving such a good wife alone...
+Dialogue: 0,0:27:25.88,0:27:26.58,Default,,0,0,0,,In any case...
+Dialogue: 0,0:27:27.38,0:27:29.96,Default,,0,0,0,,It's dangerous to walk through the fog with a bear on the loose.
+Dialogue: 0,0:27:30.57,0:27:31.96,Default,,0,0,0,,With my arm like this, I can't fight.
+Dialogue: 0,0:27:32.36,0:27:37.00,Default,,0,0,0,,We'll have to wait for it to dissipate and for Asirpa to find us, upacchir-chan.
+Dialogue: 0,0:27:38.66,0:27:40.84,Default,,0,0,0,,Two days have passed, but it's still the same.
+Dialogue: 0,0:27:41.74,0:27:43.68,Default,,0,0,0,,So, Asirpa won't be able to come and get me.
+Dialogue: 0,0:27:44.38,0:27:45.68,Default,,0,0,0,,It will surely dissipate tomorrow.
+Dialogue: 0,0:27:47.42,0:27:48.35,Default,,0,0,0,,Three days...
+Dialogue: 0,0:27:49.43,0:27:50.35,Default,,0,0,0,,He didn't come.
+Dialogue: 0,0:27:51.01,0:27:53.02,Default,,0,0,0,,He'll definitely come tomorrow.
+Dialogue: 0,0:27:54.01,0:27:55.61,Default,,0,0,0,,A week...
+Dialogue: 0,0:27:56.02,0:27:57.02,Default,,0,0,0,,Everything remains the same.
+Dialogue: 0,0:27:57.72,0:27:59.02,Default,,0,0,0,,Will it last forever?
+Dialogue: 0,0:28:00.02,0:28:01.02,Default,,0,0,0,,Don't tell me...
+Dialogue: 0,0:28:02.28,0:28:03.61,Default,,0,0,0,,Huh? What?
+Dialogue: 0,0:28:04.01,0:28:06.95,Default,,0,0,0,,Should we have left while we were having the dango cream?
+Dialogue: 0,0:28:07.99,0:28:10.20,Default,,0,0,0,,And why did you eat it, you glutton?!
+Dialogue: 0,0:28:10.70,0:28:12.33,Default,,0,0,0,,Don't complain if you don't want me to eat you!
+Dialogue: 0,0:28:14.75,0:28:17.46,Default,,0,0,0,,Oh, just kidding, I was just kidding.
+Dialogue: 0,0:28:18.01,0:28:21.02,Default,,0,0,0,,We're both going to survive and get off this mountain!
+Dialogue: 0,0:28:21.92,0:28:26.09,Default,,0,0,0,,Asirpa probably knows how to heal your wing.
+Dialogue: 0,0:28:28.76,0:28:30.97,Default,,0,0,0,,I don't care if there's a bear lurking around.
+Dialogue: 0,0:28:31.37,0:28:34.94,Default,,0,0,0,,Or that I'm starving to death.
+Dialogue: 0,0:28:36.02,0:28:38.65,Default,,0,0,0,,I have no food and no strength...
+Dialogue: 0,0:28:38.95,0:28:42.19,Default,,0,0,0,,I'm going to squeeze out every last drop of stamina!
+Dialogue: 0,0:28:42.69,0:28:46.03,Default,,0,0,0,,I am Sugimoto, the immortal!
+Dialogue: 0,0:28:51.24,0:28:53.25,Default,,0,0,0,,Sorry, sorry!
+Dialogue: 0,0:28:53.25,0:28:56.46,Default,,0,0,0,,You reminded me of the yakitori I ate in Kyoto.
+Dialogue: 0,0:28:57.02,0:29:02.09,Default,,0,0,0,,I think we should have opened his chest, pierced his wings...
+Dialogue: 0,0:29:02.39,0:29:05.55,Default,,0,0,0,,And pierce his head through the eyes...
+Dialogue: 0,0:29:06.15,0:29:07.75,Default,,0,0,0,,Yes, perfect.
+Dialogue: 0,0:29:09.26,0:29:11.85,Default,,0,0,0,,Then I'm going to make citatap with his insides.
+Dialogue: 0,0:29:12.35,0:29:14.44,Default,,0,0,0,,And when I've regained my strength...
+Dialogue: 0,0:29:14.44,0:29:17.01,Default,,0,0,0,,I'm leaving now, enjoy your meal!
+Dialogue: 0,0:29:18.06,0:29:20.07,Default,,0,0,0,,¡Sugimoto!
+Dialogue: 0,0:29:24.57,0:29:26.07,Default,,0,0,0,,Sugimoto's voice!

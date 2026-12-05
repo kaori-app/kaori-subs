@@ -1,0 +1,450 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: DCMain,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: DCItalic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,20,20,18,0
+Style: DCFlashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: DCOverlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: DCMainTop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: DCItalicTop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,20,20,18,0
+Style: DCFlashbackTop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: DCOverlapTop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: DCFlashbackItalic,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,1
+Style: DCFlashbackItalicTop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: DCOverlapItalic,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: DCOverlapItalicTop,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: sign_episode_title,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00FCFFFF,&H00D4A947,-1,0,0,0,100,100,0,0,1,0,0,8,10,10,60,0
+Style: sign_episode_preview,Roboto Medium,21,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,7,20,20,23,0
+Style: sign_suspect,Trebuchet MS,18,&H00FFFFFF,&H000000FF,&H409D434C,&H40000000,0,0,0,0,100,100,0,0,1,2,0,5,10,10,10,0
+Style: sign_next_episode,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00464646,&H00D4A947,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,60,0
+Style: sign_hint_label,Impact,30,&H00191919,&H00A9A9A9,&H00E4E4E4,&H006D6D6D,0,0,0,0,100,90,0,0,3,3,0,5,10,10,10,0
+Style: sign_dont_miss,Trebuchet MS,20,&H00FFFFFF,&H000000FF,&H003B3B3B,&H00FFFFFF,-1,0,0,0,100,100,0,0,1,2,0,4,10,10,10,0
+Style: sign_song_op_1187,Verdana,14,&H00FFFFFF,&H007F7F7F,&H00000000,&H40232323,0,0,0,0,105,90,1,0,1,0,1,5,10,10,10,0
+Style: sign_song_ed_1188,Verdana,14,&H00FFFFFF,&H007F7F7F,&H00000000,&H40232323,0,0,0,0,105,80,0,0,1,0,1,1,10,10,10,0
+Style: sign_later,Verdana,16,&H10FFFFFF,&H000000FF,&H80000000,&HA0000000,-1,0,0,0,100,100,0,0,1,0,1,5,10,10,10,0
+Style: sign_1202_agency_real_estate,Arial Black,38,&H00ECECEC,&H000000FF,&H00000000,&HE4000000,0,0,0,0,105,100,0,0,1,0,0,5,10,10,10,0
+Style: sign_1202_condemned,Arial Black,38,&H603E379B,&H003E379C,&H00FEFEFE,&H00848484,0,0,0,0,100,100,0,0,3,3,0,5,10,10,10,0
+Style: sign_1202_note,Comic Sans MS,16,&H00646464,&H00000000,&H00E2E1E0,&H206C8091,-1,0,0,0,100,100,0,0,3,3,0,5,10,10,10,0
+Style: sign_v9001_newspaper,Roboto Medium,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,5,20,20,23,0
+Style: sign_v9001_phone_article,Trebuchet MS,14,&H00634129,&H00E6C883,&H00EFEAE4,&H0092644C,-1,0,0,0,100,100,0,0,1,0,0,5,10,10,10,0
+Style: sign_v9001_jewelry_kaneko,Times New Roman,20,&H0082D2E6,&H0062321F,&H00544539,&H20F0F0F0,0,0,0,0,100,100,0,0,3,2,0,5,10,10,10,0
+Style: sign_v9001_note_kaito,Comic Sans MS,18,&H006B6B6B,&H00807E7C,&H00EDECE9,&H00716F6D,-1,0,0,0,100,100,0,0,1,0,0,5,10,10,10,0
+Style: sign_v9001_news_article,Roboto Medium,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,5,20,20,23,0
+Style: sign_v9001_text_messages,Trebuchet MS,20,&H0060391B,&H00462DC7,&H00FEECBF,&H20F7F3F2,-1,0,0,0,100,100,0,0,1,0,0,5,10,10,10,0
+Style: sign_v9001_beanie_thieves,impact,20,&H008B3E10,&H003E379C,&H00A7865E,&H00262424,0,0,0,0,100,100,1,0,1,2,0,5,10,10,10,0
+Style: sign_v9001_police_dept_mpd,Georgia,24,&H0058BFD2,&H000000FF,&H00579498,&H00294F50,0,0,0,0,90,100,0,0,1,0,1,5,10,10,10,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.76,0:00:07.34,DCMain,ANNA,0,0,0,,Based on that reasoning, only one person\Ncould've touched the aquarium.
+Dialogue: 0,0:00:07.34,0:00:09.16,DCMain,ANNA,0,0,0,,In other words, the culprit...
+Dialogue: 0,0:00:10.53,0:00:11.68,DCMain,ANNA,0,0,0,,is you!
+Dialogue: 0,0:00:13.62,0:00:16.32,DCMain,HOSHO,0,0,0,,Impressive as always.
+Dialogue: 0,0:00:17.88,0:00:21.81,DCMain,HOSHO,0,0,0,,But I won't be returning\Nthese glass slippers!
+Dialogue: 0,0:00:21.81,0:00:23.24,DCMain,ANNA,0,0,0,,Nijee!
+Dialogue: 0,0:00:23.24,0:00:26.59,DCMain,NIJEE,0,0,0,,Go, Hanninda!
+Dialogue: 0,0:00:28.63,0:00:30.24,DCMain,HANNINDA,0,0,0,,Hanninda!
+Dialogue: 0,0:00:31.09,0:00:32.43,DCMain,ANNA,0,0,0,,You won't get away!
+Dialogue: 0,0:00:39.42,0:00:42.36,DCMain,CURE ANSWER,0,0,0,,Gold-star closing the case\Non any mystery!
+Dialogue: 0,0:00:42.36,0:00:45.48,DCItalic,CURE ANSWER,0,0,0,,Star Detective, Cure Answer!
+Dialogue: 0,0:00:47.19,0:00:49.76,DCItalic,CURE ANSWER,0,0,0,,I'll show you my answer!
+Dialogue: 0,0:00:49.76,0:00:53.09,DCMain,AYUMI,0,0,0,,Precure really is a great detective!
+Dialogue: 0,0:00:53.09,0:00:55.82,DCMain,GENTA,0,0,0,,Yeah, she PREtto closes\Nthe case on any mystery.
+Dialogue: 0,0:00:55.82,0:00:59.15,DCMain,MITSUHIKO,0,0,0,,It's "CUREtto case closed."
+Dialogue: 0,0:00:59.15,0:01:03.02,DCMain,HAIBARA,0,0,0,,Didn't she just say\N"gold-star case closed?"
+Dialogue: 0,0:01:04.37,0:01:09.85,DCMain,CONAN,0,0,0,,We wouldn't need detectives\Nif magic powers could solve cases.
+Dialogue: 0,0:01:11.50,0:01:13.36,DCItalic,CONAN,0,0,0,,In the face of an unexpected mystery,
+Dialogue: 0,0:01:13.36,0:01:15.23,DCItalic,CONAN,0,0,0,,the only solution is\Nthe ultimate detective skills!
+Dialogue: 0,0:01:15.23,0:01:16.83,DCItalic,CONAN,0,0,0,,A group of thieves target a jewel!
+Dialogue: 0,0:01:16.83,0:01:18.91,DCItalic,CONAN,0,0,0,,A girl uses magic\Nto CUREtto close the case!
+Dialogue: 0,0:01:18.91,0:01:20.70,DCItalic,CONAN,0,0,0,,Always determining the one truth
+Dialogue: 0,0:01:20.70,0:01:22.54,DCItalic,CONAN,0,0,0,,with the body of a child\Nand the mind of an adult,
+Dialogue: 0,0:01:22.54,0:01:24.75,DCItalic,CONAN,0,0,0,,his name is Detective Conan!
+Dialogue: 0,0:03:07.10,0:03:12.98,sign_episode_title,SIGN,0,0,0,,{\fad(400,1)}The Gold-Star Answer
+Dialogue: 0,0:03:07.23,0:03:09.53,DCItalic,CONAN,0,0,0,,"The Gold-Star Answer!"
+Dialogue: 0,0:03:13.54,0:03:15.49,DCMain,GENTA,0,0,0,,Hey, did you hear?
+Dialogue: 0,0:03:15.49,0:03:19.71,DCMain,GENTA,0,0,0,,My dad was reading\Nthe paper this morning
+Dialogue: 0,0:03:19.71,0:03:26.38,DCMain,GENTA,0,0,0,,and said some jewel thieves\Nare causing a disturbance.
+Dialogue: 0,0:03:26.38,0:03:30.72,DCMain,AYUMI,0,0,0,,You mean the Phantom Thieves'\NGuild, right? From Precure.
+Dialogue: 0,0:03:30.72,0:03:35.93,DCMain,HAIBARA,0,0,0,,No, it's the robberies that have\Nbeen happening in Beika City.
+Dialogue: 0,0:03:32.00,0:03:40.01,sign_v9001_newspaper,SIGN TOP,0,0,0,,{\pos(94,72)\an7\fs26\3c&H414141&\c&HCFCFCF&\fnGeorgia}Jewel Thieves Strike Again!!
+Dialogue: 0,0:03:32.00,0:03:40.01,sign_v9001_newspaper,SIGN RIGHT,0,0,0,,{\an7\fs18\frz270\fnGeorgia\c&H6B6B6B&\pos(485,88)}Is It the Theatrical\NSantos Thieves' Guild?
+Dialogue: 0,0:03:35.93,0:03:40.01,DCMain,MITSUHIKO,0,0,0,,The culprits call themselves\Nthe Santos Thieves' Guild.
+Dialogue: 0,0:03:40.01,0:03:43.69,DCMain,AYUMI,0,0,0,,They're trying to steal Makoto Jewels.
+Dialogue: 0,0:03:43.69,0:03:48.89,DCMain,HAIBARA,0,0,0,,I don't know about that,\Nbut they {\i1}are{\i0} jewel thieves.
+Dialogue: 0,0:03:48.89,0:03:55.90,sign_v9001_phone_article,SIGN,0,0,0,,{\an7\fad(1,1)\fscx100\fscy100\p1\shad0\bord1\c&HEFEAE4&\3c&H553723&\4c&HFFFFFF&\pos(15,15)}m 180 -05 l -05 -05 -05 190 180 190
+Dialogue: 1,0:03:48.89,0:03:55.90,sign_v9001_phone_article,SIGN,0,0,0,,{\an7\pos(15,15)\fs14\b1}The So-Called\NSantos Thieves' Guild{\fs12\b0}\N\NThe Santos Thieves' Guild\Nhas struck for the fourth time\Nin Beika City. Specializing in\Ntheatrical crimes, they'll do\Nanything to achieve their goals.\N\NIn the first robbery they claimed\Ncredit for, they disguised\Nthemselves as police officers\Nto deceive store employees\Nand stole jewels before fleeing.\N\NIn the second robbery--
+Dialogue: 0,0:03:49.47,0:03:51.92,DCMain,HAIBARA,0,0,0,,It says they specialize\Nin theatrical crimes
+Dialogue: 0,0:03:51.92,0:03:55.90,DCMain,HAIBARA,0,0,0,,and will do anything\Nto achieve their goals.
+Dialogue: 0,0:03:55.90,0:03:58.85,DCMain,GENTA,0,0,0,,Theatrical? What's that mean?
+Dialogue: 0,0:03:58.85,0:04:00.88,DCMain,CONAN,0,0,0,,Theatrical crimes.
+Dialogue: 0,0:04:00.88,0:04:06.16,DCMain,CONAN,0,0,0,,The culprits play roles and carry out\Ncrimes that seem like performances.
+Dialogue: 0,0:04:06.16,0:04:08.72,DCMain,HAIBARA,0,0,0,,In the first robbery\Nthey claimed credit for,
+Dialogue: 0,0:04:08.72,0:04:13.04,DCMain,HAIBARA,0,0,0,,they used police officer disguises\Nand walked right out with the jewels.
+Dialogue: 0,0:04:13.04,0:04:16.31,DCMain,HAIBARA,0,0,0,,In the following robbery,\Nthey pretended to be Kamen Yaiba.
+Dialogue: 0,0:04:16.31,0:04:17.67,DCMain,AYUMI,0,0,0,,Yaiba?
+Dialogue: 0,0:04:18.04,0:04:22.89,DCMain,HAIBARA,0,0,0,,After that, they pretended to be\Nthe kaiju Gomera, and went on a rampage.
+Dialogue: 0,0:04:22.89,0:04:24.18,DCMain,MITSUHIKO & GENTA,0,0,0,,Gomera?
+Dialogue: 0,0:04:24.18,0:04:28.21,DCMain,HAIBARA,0,0,0,,They were immediately exposed,
+Dialogue: 0,0:04:28.21,0:04:32.20,DCMain,HAIBARA,0,0,0,,but in their next crime, they pretended\Nto be Kaito Kid and tried to frame him.
+Dialogue: 0,0:04:33.19,0:04:35.16,DCItalic,CONAN/ID,0,0,0,,Kid was probably pissed.
+Dialogue: 0,0:04:33.19,0:04:36.19,sign_v9001_newspaper,SIGN,0,0,0,,{\fs12\fnGeorgia\an2\frz-15\c&HE0DDDD&\3c&H686868&\pos(449,153)}Kaito Kid?!
+Dialogue: 0,0:04:35.16,0:04:36.19,DCItalic,KID,0,0,0,,Harrumph!
+Dialogue: 0,0:04:36.19,0:04:41.62,DCMain,HAIBARA,0,0,0,,They're targeting big jewels\Nin Beika City one after another.
+Dialogue: 0,0:04:41.62,0:04:44.70,DCMain,HAIBARA,0,0,0,,Their next target is rumored to be
+Dialogue: 0,0:04:45.05,0:04:50.54,DCMain,HAIBARA,0,0,0,,one of up-and-coming female artist\NShindo Misako-san's works
+Dialogue: 0,0:04:50.54,0:04:55.94,DCMain,HAIBARA,0,0,0,,based on Cinderella, called\N{\i1}The Pum-pum-pum-pum-pumpkin{\i0}.
+Dialogue: 0,0:04:55.94,0:05:00.72,DCMain,HAIBARA,0,0,0,,It looks like there's a 30-carat ruby\Nin the center of a pumpkin.
+Dialogue: 0,0:05:01.79,0:05:04.35,DCMain,HAIBARA,0,0,0,,Also, it's on display at...
+Dialogue: 0,0:05:05.85,0:05:11.73,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\pos(312,75)\an8\3c&H4C4238&\c&H94CDF2&}KANEKO JEWELRY STORE
+Dialogue: 0,0:05:06.58,0:05:08.56,DCMain,GENTA,0,0,0,,The Kaneko Jewelry Store.
+Dialogue: 0,0:05:08.56,0:05:10.16,DCMain,MITSUHIKO,0,0,0,,Again?
+Dialogue: 0,0:05:10.16,0:05:11.73,DCMain,CONAN,0,0,0,,Isn't this the sixth time?
+Dialogue: 0,0:05:12.06,0:05:13.72,DCMain,AYUMI,0,0,0,,Hey, Conan-kun.
+Dialogue: 0,0:05:13.72,0:05:14.47,DCMain,CONAN,0,0,0,,Huh?
+Dialogue: 0,0:05:14.47,0:05:18.03,DCMain,AYUMI,0,0,0,,Let's catch the Phantom Thieves' Guild.
+Dialogue: 0,0:05:18.03,0:05:19.91,DCMain,HAIBARA,0,0,0,,You mean\Nthe {\i1}Santos{\i0} Thieves' Guild.
+Dialogue: 0,0:05:19.91,0:05:24.43,DCMain,GENTA,0,0,0,,They can't get away with committing\Ncrimes as Yaiba and Gomera.
+Dialogue: 0,0:05:24.43,0:05:28.00,DCMain,MITSUHIKO,0,0,0,,Let's solve this series of robberies.
+Dialogue: 0,0:05:28.00,0:05:31.25,DCMain,AYUMI,0,0,0,,We might even get to meet Precure!
+Dialogue: 0,0:05:31.25,0:05:33.21,DCMain,CONAN,0,0,0,,Yeah, that's not going to happen...
+Dialogue: 0,0:05:34.04,0:05:36.03,DCMain,ALL,0,0,0,,Come on, Conan-kun!
+Dialogue: 0,0:05:36.90,0:05:39.79,DCMain,CONAN,0,0,0,,Don't do anything dangerous.
+Dialogue: 0,0:05:39.79,0:05:43.95,DCMain,CONAN,0,0,0,,If anything happens,\Nlet the cops handle it. Got it?
+Dialogue: 0,0:05:43.95,0:05:45.34,DCMain,ALL,0,0,0,,Okay!
+Dialogue: 0,0:05:46.50,0:05:51.60,DCMain,KANEKO,0,0,0,,Hello, Detective Boys.\NIt's good to see you again.
+Dialogue: 0,0:05:51.60,0:05:53.42,DCMain,ALL,0,0,0,,Hello!
+Dialogue: 0,0:05:53.42,0:05:59.48,DCMain,KANEKO,0,0,0,,Behold. I acquired another incredible\Njewel to revitalize the town.
+Dialogue: 0,0:06:01.55,0:06:03.34,DCMain,HAIBARA,0,0,0,,You're revitalizing the town again?
+Dialogue: 0,0:06:03.34,0:06:05.55,DCMain,KANEKO,0,0,0,,Starting tomorrow, I'm putting on display
+Dialogue: 0,0:06:05.55,0:06:10.12,DCMain,KANEKO,0,0,0,,Shindo Misako-san's new work,\N{\i1}The Pum-pum-pum-pum-pumpkin{\i0}.
+Dialogue: 0,0:06:11.77,0:06:15.00,DCMain,MITUSHIKO,0,0,0,,It's so much more lustrous in person.
+Dialogue: 0,0:06:15.00,0:06:18.63,DCMain,CONAN,0,0,0,,So, what's your security setup this time?
+Dialogue: 0,0:06:18.63,0:06:21.13,DCMain,KANEKO,0,0,0,,I'm glad you asked.
+Dialogue: 0,0:06:21.60,0:06:24.81,DCMain,KANEKO,0,0,0,,Learning from previous robberies,
+Dialogue: 0,0:06:24.81,0:06:31.31,DCMain,KANEKO,0,0,0,,this time, I've strengthened both\Nmy analog and digital security.
+Dialogue: 0,0:06:31.31,0:06:33.89,DCMain,KANEKO,0,0,0,,Steel doors and bolted locks,
+Dialogue: 0,0:06:33.89,0:06:36.40,DCMain,KANEKO,0,0,0,,digitally managed security cameras,
+Dialogue: 0,0:06:36.40,0:06:40.58,DCMain,KANEKO,0,0,0,,security robots, {\i1}and{\i0} security drones.
+Dialogue: 0,0:06:40.58,0:06:45.26,DCMain,KANEKO,0,0,0,,They're equipped with standard\Nvideo and infrared sensors
+Dialogue: 0,0:06:45.26,0:06:48.41,DCMain,KANEKO,0,0,0,,to deal with nighttime intruders.
+Dialogue: 0,0:06:48.41,0:06:51.91,DCMain,KANEKO,0,0,0,,Additionally, learning\Nfrom past mistakes...
+Dialogue: 0,0:07:00.21,0:07:07.03,DCMain,KANEKO,0,0,0,,I've hired a personal bodyguard\Nto protect myself from attacks.
+Dialogue: 0,0:07:08.05,0:07:09.72,DCMain,AYUMI,0,0,0,,He's so muscular.
+Dialogue: 0,0:07:09.72,0:07:11.92,DCMain,GENTA,0,0,0,,He does look strong.
+Dialogue: 0,0:07:11.92,0:07:16.44,DCMain,KANEKO,0,0,0,,Right? I chose the strongest-looking\Ncandidate I interviewed.
+Dialogue: 0,0:07:16.44,0:07:18.65,DCMain,MITSUHIKO,0,0,0,,He should be safe with all this.
+Dialogue: 0,0:07:18.65,0:07:20.28,DCMain,HAIBARA,0,0,0,,I hope you're right.
+Dialogue: 0,0:07:23.03,0:07:28.41,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\pos(312,75)\an8\3c&H2D314E&\c&H64A8E7&}KANEKO JEWELRY STORE
+Dialogue: 0,0:07:23.34,0:07:25.90,DCMain,MITSUHIKO,0,0,0,,His security setup seems perfect.
+Dialogue: 0,0:07:25.90,0:07:28.41,DCMain,GENTA,0,0,0,,But this is the Kaneko Jewelry Store.
+Dialogue: 0,0:07:28.88,0:07:34.16,DCMain,MITSUHIKO,0,0,0,,Let's watch the store in shifts\Nin case anything happens.
+Dialogue: 0,0:07:34.16,0:07:36.38,DCMain,AYUMI,0,0,0,,Let's do this, guys!
+Dialogue: 0,0:07:36.38,0:07:37.87,DCMain,GENTA & MITSUHIKO,0,0,0,,Yeah!
+Dialogue: 0,0:07:37.87,0:07:39.17,DCMain,CONAN & HAIBARA,0,0,0,,Yeah...
+Dialogue: 0,0:07:39.92,0:07:42.17,sign_later,SIGN,0,0,0,,{\an2\pos(320,310)\fad(400,1)}Day 1
+Dialogue: 0,0:07:42.17,0:07:46.17,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\an8\move(312,76,650,76,1250,3800)\fs22\3c&H4C4238&\yshad2\4c&H332C26&\c&H94CDF2&}KANEKO JEWELRY STORE
+Dialogue: 0,0:07:46.17,0:07:48.77,DCMain,MITSUHIKO,0,0,0,,Do you think the thieves will show up?
+Dialogue: 0,0:07:48.77,0:07:50.28,DCMain,AYUMI,0,0,0,,Of course they will.
+Dialogue: 0,0:07:50.28,0:07:53.24,DCMain,AYUMI,0,0,0,,Otherwise, we won't\Nget to meet Precure...
+Dialogue: 0,0:07:56.61,0:07:57.94,DCMain,AYUMI,0,0,0,,Hey, look.
+Dialogue: 0,0:07:57.94,0:08:02.25,DCMain,MITSUHIKO,0,0,0,,He's behaving suspiciously.\NCould he be one of the thieves?
+Dialogue: 0,0:08:03.25,0:08:05.19,DCMain,AYUMI,0,0,0,,He's entering the store.
+Dialogue: 0,0:08:06.69,0:08:09.20,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\an2\3c&H4C4238&\c&H94CDF2&\fad(500,1)\pos(430,115)\4c&H396A95&\yshad-3}KANEKO JEWELRY STORE
+Dialogue: 0,0:08:12.26,0:08:14.74,DCMain,KANEKO,0,0,0,,Thank you. Come again.
+Dialogue: 0,0:08:15.12,0:08:17.56,DCMain,MITSUHIKO,0,0,0,,He was just a customer.
+Dialogue: 0,0:08:17.56,0:08:18.87,DCMain,AYUMI,0,0,0,,Aw, darn.
+Dialogue: 0,0:08:19.62,0:08:21.88,sign_later,SIGN,0,0,0,,{\an2\pos(320,310)\fad(400,1)}Day 2
+Dialogue: 0,0:08:23.99,0:08:30.95,DCMain,HAIBARA,0,0,0,,Hey, apparently, the Santos Thieves'\NGuild's previous theft was pretty sloppy.
+Dialogue: 0,0:08:30.95,0:08:32.39,DCMain,CONAN,0,0,0,,Sloppy?
+Dialogue: 0,0:08:32.39,0:08:39.23,sign_v9001_note_kaito,SIGN,0,0,0,,{\an1\frz9.5\move(73,100,35,110,0,5700)\fad(1,100)}Tomorrow nite
+Dialogue: 0,0:08:32.39,0:08:39.23,sign_v9001_note_kaito,SIGN,0,0,0,,{\an4\frz9.5\fad(1,100)\move(83,144,42,138,0,5700)}at 12 o'clock,
+Dialogue: 0,0:08:32.39,0:08:39.23,sign_v9001_note_kaito,SIGN,0,0,0,,{\an4\frz9.5\fad(1,100)\move(98,187,48,170,0,5700)}I shall come to steal
+Dialogue: 0,0:08:32.39,0:08:39.23,sign_v9001_note_kaito,SIGN,0,0,0,,{\an4\frz9.5\fad(1,100)\move(103,234,55,205,0,5700)}this building's bigest
+Dialogue: 0,0:08:32.39,0:08:39.23,sign_v9001_note_kaito,SIGN,0,0,0,,{\an4\frz9.5\fad(1,100)\move(118,286,60,240,0,5700)}diamond...
+Dialogue: 0,0:08:32.39,0:08:39.23,sign_v9001_note_kaito,SIGN,0,0,0,,{\an8\frz9.5\fs24\fad(1,100)\move(369,289,243,235,0,5700)}Kaito KID
+Dialogue: 1,0:08:32.74,0:08:36.95,DCMainTop,HAIBARA,0,0,0,,Their note in Kid's style\Nwas full of misspellings...
+Dialogue: 0,0:08:36.95,0:08:39.06,DCMain,HAIBARA,0,0,0,,and was delivered after the theft.
+Dialogue: 0,0:08:39.06,0:08:43.41,DCMain,HAIBARA,0,0,0,,The disguises weren't quite right either.
+Dialogue: 0,0:08:39.23,0:08:50.40,sign_v9001_news_article,SIGN HEADLINE,0,0,0,,{\pos(150,45)\an2\frz9\fad(600,1)\b1\bord0}Kaito Kid Appears!\N...But He's an Obvious Fake?
+Dialogue: 0,0:08:39.23,0:08:50.40,sign_v9001_news_article,SIGN CAPTION,0,0,0,,{\an8\frz9\fad(600,1)\b0\fs10\pos(206,277)\bord0}"Yes, that clearly wasn't him..." says Sanada-san (Photo)
+Dialogue: 0,0:08:43.41,0:08:46.41,DCMain,HAIBARA,0,0,0,,The thieves were doing their best,
+Dialogue: 0,0:08:46.41,0:08:49.17,DCMain,HAIBARA,0,0,0,,but they were immediately\Nidentified as impostors.
+Dialogue: 0,0:08:49.17,0:08:50.40,DCMain,CONAN,0,0,0,,Huh.
+Dialogue: 0,0:08:50.40,0:08:53.20,DCMain,CONAN,0,0,0,,Sounds like they didn't\Nneed Inspector Nakamori.
+Dialogue: 0,0:08:53.20,0:08:56.08,DCMain,HAIBARA,0,0,0,,Even for copycats, this is bad.
+Dialogue: 0,0:08:56.08,0:09:00.49,DCMain,CONAN,0,0,0,,Yeah. That said,\Nhe must still be pretty mad.
+Dialogue: 0,0:09:00.49,0:09:01.96,DCMain,HAIBARA,0,0,0,,Because they copied him?
+Dialogue: 0,0:09:01.96,0:09:05.26,DCMain,CONAN,0,0,0,,Because it was such a low-quality copy.
+Dialogue: 0,0:09:05.26,0:09:07.09,DCMain,ANNA,0,0,0,,Excuse me.
+Dialogue: 0,0:09:07.09,0:09:08.24,DCMain,CONAN,0,0,0,,Yes?
+Dialogue: 0,0:09:08.59,0:09:10.68,DCMain,ANNA,0,0,0,,Could I get some directions?
+Dialogue: 0,0:09:10.68,0:09:12.92,DCMain,CONAN,0,0,0,,Where are you trying to go?
+Dialogue: 0,0:09:12.92,0:09:14.64,DCMain,ANNA,0,0,0,,The Kaneko Jewelry Store.
+Dialogue: 0,0:09:14.64,0:09:16.93,DCMain,HAIBARA,0,0,0,,That's right over there.
+Dialogue: 0,0:09:16.93,0:09:17.64,DCMain,ANNA,0,0,0,,What?
+Dialogue: 0,0:09:17.64,0:09:20.02,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\an2\fs20\fry20\fax0.7\4c&H3F6887&\frz327\move(144,121,393,121,0,850)}KANEKO JEWELRY STORE
+Dialogue: 0,0:09:18.37,0:09:21.77,DCMain,ANNA,0,0,0,,Oh, you're right. Thanks.
+Dialogue: 0,0:09:26.52,0:09:28.78,sign_later,SIGN,0,0,0,,{\an2\pos(320,310)\fad(400,1)}Day 3
+Dialogue: 0,0:09:28.78,0:09:32.77,DCMain,GENTA,0,0,0,,Now then, will the bad guys\Nshow up today?
+Dialogue: 0,0:09:32.77,0:09:36.72,DCMain,AYUMI,0,0,0,,They will. Otherwise,\Nwe won't get to meet Precure.
+Dialogue: 0,0:09:36.72,0:09:39.39,DCMain,GENTA,0,0,0,,Hey, there's someone\Nin front of the store.
+Dialogue: 0,0:09:39.39,0:09:40.53,DCMain,AYUMI,0,0,0,,Hide.
+Dialogue: 0,0:09:42.50,0:09:45.25,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\pos(145,148)\an2\yshad-4\fs16\4c&H3F6887&}KANEKO JEWELRY STORE
+Dialogue: 0,0:09:45.25,0:09:48.54,DCMain,AYUMI,0,0,0,,She's not taking pictures of the jewels.
+Dialogue: 0,0:09:48.54,0:09:51.68,DCMain,GENTA,0,0,0,,No, she's taking pictures\Nof the store from various angles.
+Dialogue: 0,0:09:51.68,0:09:53.49,DCMain,GENTA,0,0,0,,That's suspicious.
+Dialogue: 0,0:09:53.49,0:09:55.51,DCMain,AYUMI,0,0,0,,I'll send a message to Conan-kun.
+Dialogue: 1,0:09:55.51,0:09:59.08,DCMain,AYUMI,0,0,0,,"Suspicious possible suspect spotted!"
+Dialogue: 0,0:09:55.51,0:09:59.35,sign_v9001_text_messages,SIGN,0,0,0,,{\an7\move(305,250,255,90,410,620)\frz17}Watching the store\Nagain today
+Dialogue: 0,0:09:55.92,0:09:57.67,sign_v9001_text_messages,SIGN,0,0,0,,{\an7\move(368,405,308,262,0,200)\frz17}Suspicious possible\Nsuspect spotted!
+Dialogue: 0,0:09:57.67,0:10:01.52,sign_v9001_text_messages,SIGN,0,0,0,,{\an7\move(308,262,245,70,1620,1830)\frz17}Suspicious possible\Nsuspect spotted!
+Dialogue: 1,0:09:59.08,0:10:01.51,DCItalic,CONAN,0,0,0,,Got it. I'll head there right away.
+Dialogue: 0,0:09:59.31,0:10:01.52,sign_v9001_text_messages,SIGN,0,0,0,,{\an4\fs16\move(365,275,320,120,20,180)\frz17}EDOGAWA CONAN
+Dialogue: 0,0:09:59.31,0:10:01.52,sign_v9001_text_messages,SIGN,0,0,0,,{\an7\move(343,395,283,252,0,200)\frz17}Got it\NI'll head there right away
+Dialogue: 0,0:10:01.51,0:10:02.53,DCMain,GENTA,0,0,0,,Okay.
+Dialogue: 1,0:10:04.67,0:10:06.56,DCMain,AYUMI,0,0,0,,The suspect is on the move.
+Dialogue: 0,0:10:05.64,0:10:07.65,sign_v9001_text_messages,SIGN,0,0,0,,{\an7\move(283,252,220,80,319,500)\frz17}Got it\NI'll head there right away
+Dialogue: 0,0:10:05.90,0:10:07.65,sign_v9001_text_messages,SIGN,0,0,0,,{\an7\frz17\move(360,390,300,210,0,230)}We'll follow her!
+Dialogue: 1,0:10:06.56,0:10:08.07,DCMain,AYUMI,0,0,0,,"We'll follow her!"
+Dialogue: 0,0:10:07.65,0:10:10.53,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\pos(145,148)\an2\yshad-4\fs16\4c&H3F6887&}KANEKO JEWELRY STORE
+Dialogue: 0,0:10:08.07,0:10:10.53,DCMain,AYUMI,0,0,0,,Precure, Precure!
+Dialogue: 0,0:10:12.53,0:10:15.03,DCMain,AYUMI,0,0,0,,Precure, Precure!
+Dialogue: 0,0:10:25.62,0:10:27.32,DCMain,AYUMI,0,0,0,,Where do you think she's going?
+Dialogue: 0,0:10:27.32,0:10:30.25,DCMain,GENTA,0,0,0,,I don't know. Let's keep following her.
+Dialogue: 0,0:10:30.25,0:10:31.30,DCMain,AYUMI,0,0,0,,Okay.
+Dialogue: 0,0:10:36.27,0:10:38.09,DCMain,AYUMI,0,0,0,,She's entering the store.
+Dialogue: 0,0:10:38.47,0:10:40.62,DCMain,GENTA,0,0,0,,I want something to eat, too.
+Dialogue: 0,0:10:40.62,0:10:41.88,DCMain,AYUMI,0,0,0,,Focus!
+Dialogue: 0,0:10:49.69,0:10:51.79,DCMain,AYUMI,0,0,0,,Those are big bags.
+Dialogue: 0,0:10:51.79,0:10:53.98,DCMain,GENTA,0,0,0,,She bought a ton of stuff.
+Dialogue: 0,0:10:53.98,0:10:58.70,DCMain,GENTA,0,0,0,,I bet she's taking it back\Nto her hideout so the whole guild can eat.
+Dialogue: 0,0:11:05.43,0:11:08.94,DCMain,SUSPECT,0,0,0,,Yeah, it's me. Everything's\Ngoing according to plan.
+Dialogue: 0,0:11:09.30,0:11:11.90,DCMain,SUSPECT,0,0,0,,Yeah. Yeah, no problem.
+Dialogue: 0,0:11:12.29,0:11:14.98,DCMain,SUSPECT,0,0,0,,We'll strike tomorrow.
+Dialogue: 0,0:11:14.98,0:11:16.81,DCMain,AYUMI,0,0,0,,She said they'd strike tomorrow.
+Dialogue: 0,0:11:16.81,0:11:19.80,DCMain,GENTA,0,0,0,,She must be talking about the robbery.
+Dialogue: 0,0:11:21.90,0:11:23.81,DCMain,AYUMI,0,0,0,,Precure, Precure!
+Dialogue: 0,0:11:33.53,0:11:35.54,DCMain,GENTA,0,0,0,,Huh? She's gone.
+Dialogue: 0,0:11:35.54,0:11:37.87,DCMain,AYUMI,0,0,0,,Did she go inside this factory?
+Dialogue: 0,0:11:37.87,0:11:40.56,DCMain,GENTA,0,0,0,,Maybe this is their hideout.
+Dialogue: 0,0:11:40.56,0:11:42.58,DCMain,AYUMI,0,0,0,,Let's take a peek inside.
+Dialogue: 0,0:11:45.02,0:11:46.37,DCMain,GENTA,0,0,0,,Are those her accomplices?
+Dialogue: 0,0:11:46.37,0:11:49.83,DCMain,AYUMI,0,0,0,,Like you said, this\Nmust be their hideout.
+Dialogue: 0,0:11:49.83,0:11:51.21,DCMain,AYUMI,0,0,0,,What should we do?
+Dialogue: 0,0:11:51.21,0:11:52.73,DCMain,GENTA,0,0,0,,Only one thing {\i1}to{\i0} do.
+Dialogue: 0,0:11:52.73,0:11:54.04,DCMain,CONAN,0,0,0,,That's as far as you go.
+Dialogue: 0,0:11:54.77,0:11:56.88,DCMain,CONAN,0,0,0,,We'll let the police take it from here.
+Dialogue: 0,0:11:57.57,0:11:59.09,DCMain,AYUMI & GENTA,0,0,0,,Okay...
+Dialogue: 0,0:12:06.19,0:12:07.23,DCMain,CHIBA,0,0,0,,Go!
+Dialogue: 0,0:12:11.02,0:12:15.44,DCMain,CHIBA,0,0,0,,Police! Stop resisting,\Nand raise your arms!
+Dialogue: 0,0:12:17.76,0:12:19.57,DCMain,MAN A,0,0,0,,H-Hey, wait!
+Dialogue: 0,0:12:19.57,0:12:20.99,DCMain,CHIBA,0,0,0,,Arms in the air!
+Dialogue: 0,0:12:20.99,0:12:23.18,DCMain,MAN A,0,0,0,,Nobody warned us about this!
+Dialogue: 0,0:12:23.56,0:12:25.70,DCMain,CHIBA,0,0,0,,Weapons and masks.
+Dialogue: 0,0:12:26.03,0:12:29.45,DCMain,CHIBA,0,0,0,,We'll have a lot\Nto discuss at the station.
+Dialogue: 0,0:12:29.45,0:12:33.34,DCMain,MAN A,0,0,0,,Wait! We've been framed!
+Dialogue: 0,0:12:33.64,0:12:35.39,DCMain,MAN A,0,0,0,,We're innocent!
+Dialogue: 0,0:12:35.39,0:12:38.34,DCMain,CHIBA,0,0,0,,Yeah, yeah. That's what all culprits say.
+Dialogue: 0,0:12:38.34,0:12:40.59,sign_v9001_beanie_thieves,SIGN,0,0,0,,{\an8\frz27\pos(128,127)}SANTOS THIEVES' GUILD
+Dialogue: 0,0:12:40.59,0:12:43.25,DCMain,HAIBARA,0,0,0,,All the thieves have been arrested.
+Dialogue: 0,0:12:43.56,0:12:45.60,DCMain,HAIBARA,0,0,0,,The case is closed.
+Dialogue: 0,0:12:45.60,0:12:46.97,DCMain,CONAN,0,0,0,,Yeah...
+Dialogue: 0,0:12:47.59,0:12:51.61,DCMain,CONAN,0,0,0,,The Kaneko Jewelry Store\Nis no longer in danger.
+Dialogue: 0,0:12:51.61,0:12:54.61,DCMain,MITSUHIKO,0,0,0,,We didn't get to meet Precure, though.
+Dialogue: 0,0:12:55.04,0:12:57.23,DCMain,AYUMI,0,0,0,,I'm kind of disappointed.
+Dialogue: 0,0:12:57.23,0:13:04.17,DCMain,AYUMI,0,0,0,,Normally, Hanninda would've shown up,\Nand then Precure would've arrived.
+Dialogue: 0,0:13:04.52,0:13:06.26,DCMain,HAIBARA,0,0,0,,It can't be helped.
+Dialogue: 0,0:13:06.26,0:13:09.25,DCMain,HAIBARA,0,0,0,,This is real life.\NThere's no Precure.
+Dialogue: 0,0:13:09.63,0:13:12.13,DCMain,AYUMI,0,0,0,,Is this really the end?
+Dialogue: 0,0:13:13.82,0:13:17.33,DCMain,AYUMI,0,0,0,,Conan-kun, call Detective Chiba!
+Dialogue: 0,0:13:17.33,0:13:18.21,DCMain,CONAN,0,0,0,,What?
+Dialogue: 0,0:13:18.21,0:13:19.77,DCMain,AYUMI,0,0,0,,Just do it! Hurry!
+Dialogue: 0,0:13:19.77,0:13:21.38,DCMain,CONAN,0,0,0,,Sure.
+Dialogue: 0,0:13:21.38,0:13:23.13,sign_v9001_police_dept_mpd,SIGN,0,0,0,,{\pos(320,145)\frx15\blur0.2}MPD BEIKA POLICE STATION
+Dialogue: 0,0:13:23.13,0:13:24.48,DCMain,CHIBA,0,0,0,,Hello?
+Dialogue: 0,0:13:24.48,0:13:26.18,DCItalic,CONAN,0,0,0,,Hey, Detective Chiba?
+Dialogue: 0,0:13:26.18,0:13:29.20,DCItalic,AYUMI,0,0,0,,Show me the faces\Nof the people you just arrested!
+Dialogue: 0,0:13:29.20,0:13:30.02,DCMain,CHIBA,0,0,0,,What?
+Dialogue: 0,0:13:31.97,0:13:33.56,DCMain,CHIBA,0,0,0,,This is what they look like.
+Dialogue: 0,0:13:36.75,0:13:38.18,DCMain,AYUMI,0,0,0,,Hey, Genta-kun.
+Dialogue: 0,0:13:40.25,0:13:41.59,DCMain,CONAN,0,0,0,,What is it?
+Dialogue: 0,0:13:41.59,0:13:42.72,DCMain,AYUMI,0,0,0,,She's not there.
+Dialogue: 0,0:13:42.72,0:13:44.82,DCMain,MITSUHIKO,0,0,0,,Who's not there?
+Dialogue: 0,0:13:44.82,0:13:47.74,DCMain,GENTA,0,0,0,,The lady we followed.
+Dialogue: 0,0:13:47.74,0:13:49.08,DCMain,CONAN,0,0,0,,What?
+Dialogue: 0,0:13:49.08,0:13:51.83,DCMain,MITSUHIKO,0,0,0,,What does that mean?
+Dialogue: 0,0:13:52.85,0:13:55.33,DCMain,CONAN,0,0,0,,I see. So {\i1}that's{\i0} how it is.
+Dialogue: 0,0:13:55.33,0:13:56.64,DCMain,ALL,0,0,0,,What?
+Dialogue: 0,0:13:56.64,0:13:59.04,DCMain,CONAN,0,0,0,,The thieves they arrested\Nwere a decoy.
+Dialogue: 0,0:13:59.04,0:14:01.16,DCMain,CONAN,0,0,0,,The rest of the group\Nis somewhere else.
+Dialogue: 0,0:14:01.16,0:14:03.37,DCMain,MITSUHIKO,0,0,0,,What makes you say that?
+Dialogue: 0,0:14:03.37,0:14:07.31,DCMain,CONAN,0,0,0,,The woman Ayumi-chan and Genta-chan\Nwere following disappeared.
+Dialogue: 0,0:14:07.31,0:14:12.34,DCMain,CONAN,0,0,0,,The thieves that were arrested\Nsaid they weren't warned about this.
+Dialogue: 0,0:14:12.34,0:14:16.61,DCMain,CONAN,0,0,0,,They're probably disposable\Npawns recruited just for this job.
+Dialogue: 0,0:14:16.61,0:14:18.57,DCMain,HAIBARA,0,0,0,,How do you know that?
+Dialogue: 0,0:14:18.57,0:14:23.24,DCMain,CONAN,0,0,0,,There were masks with "Santos Thieves'\NGuild" written on them at their hideout.
+Dialogue: 0,0:14:23.24,0:14:29.44,DCMain,CONAN,0,0,0,,A theatrical group that always disguises\Nthemselves to frame someone else
+Dialogue: 0,0:14:23.24,0:14:31.49,sign_v9001_beanie_thieves,SIGN,0,0,0,,{\an8\frz26\move(285,75,140,90,0,1700)\fnImpact\fs14\t(0,1600,\fs14,\fs10)\3c&H956954&\c&H84432F&}SANTOS THIEVES' GUILD
+Dialogue: 0,0:14:29.44,0:14:31.49,DCMain,CONAN,0,0,0,,would never use those.
+Dialogue: 0,0:14:31.49,0:14:34.16,DCMain,HAIBARA,0,0,0,,So those were too obvious.
+Dialogue: 0,0:14:34.16,0:14:35.57,DCMain,CONAN,0,0,0,,Exactly.
+Dialogue: 0,0:14:35.57,0:14:36.81,DCMain,AYUMI,0,0,0,,Then...
+Dialogue: 0,0:14:36.81,0:14:39.50,DCMain,CONAN,0,0,0,,Yeah, this case isn't over yet.
+Dialogue: 0,0:14:39.82,0:14:42.77,DCMain,CONAN,0,0,0,,Hurry! To the Kaneko Jewelry Store!
+Dialogue: 0,0:14:42.77,0:14:45.87,DCMain,AYUMI,0,0,0,,This time, we might really\Nget to meet Precure!
+Dialogue: 0,0:14:50.47,0:14:55.48,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\an2\fad(400,1)\pos(208,68)\yshad-4\c&H2D2620&\3c&H917F84&\4c&H2A2E46&}KANEKO JEWELRY STORE
+Dialogue: 0,0:15:03.16,0:15:04.72,DCMain,HAIBARA,0,0,0,,Will they really come?
+Dialogue: 0,0:15:04.72,0:15:08.54,DCMain,CONAN,0,0,0,,Yeah. They might be\Nrobbing the store right now.
+Dialogue: 0,0:15:08.54,0:15:12.11,DCMain,AYUMI,0,0,0,,But wait! She said\Nthey'd strike {\i1}tomorrow{\i0}.
+Dialogue: 0,0:15:12.11,0:15:15.07,DCMain,CONAN,0,0,0,,Don't you think she was\Nspeaking so you'd hear her?
+Dialogue: 0,0:15:15.07,0:15:19.00,DCMain,MITSUHIKO,0,0,0,,So she knew she was being followed?
+Dialogue: 0,0:15:19.00,0:15:21.06,DCMain,CONAN,0,0,0,,It's likely.
+Dialogue: 0,0:15:21.06,0:15:26.25,DCMain,CONAN,0,0,0,,They probably knew we were watching\Nand tried to use that against us.
+Dialogue: 0,0:15:26.25,0:15:30.89,DCMain,AYUMI,0,0,0,,So they let us find their hideout\Nso we'd call the police?
+Dialogue: 0,0:15:30.89,0:15:32.54,DCMain,CONAN,0,0,0,,Exactly.
+Dialogue: 0,0:15:32.54,0:15:37.02,DCMain,CONAN,0,0,0,,In other words, their best chance\Nto hit the Kaneko Jewelry store
+Dialogue: 0,0:15:37.02,0:15:40.48,DCMain,CONAN,0,0,0,,is while the police's attention\Nis on the guys at the hideout.
+Dialogue: 0,0:15:40.48,0:15:42.99,DCMain,HAIBARA,0,0,0,,Why go through all the trouble?
+Dialogue: 0,0:15:42.99,0:15:47.12,DCMain,CONAN,0,0,0,,Probably because they're\Na theatrical thieves' guild.
+Dialogue: 0,0:15:47.12,0:15:50.34,DCMain,CONAN,0,0,0,,First, they were police.\NSecond was Kamen Yaiba.
+Dialogue: 0,0:15:50.34,0:15:53.01,DCMain,CONAN,0,0,0,,Third was Gomera.\NAnd before that was...
+Dialogue: 0,0:15:53.01,0:15:54.29,DCMain,HAIBARA,0,0,0,,Kaito Kid.
+Dialogue: 0,0:15:54.29,0:15:57.84,DCMain,CONAN,0,0,0,,Yeah. I don't know what\Nthey plan to be next,
+Dialogue: 0,0:15:57.84,0:16:00.83,DCMain,CONAN,0,0,0,,but they're definitely up to something.
+Dialogue: 0,0:16:01.37,0:16:02.50,DCMain,HANNINDA,0,0,0,,Hanninda.
+Dialogue: 0,0:16:02.50,0:16:03.21,DCMain,KANEKO,0,0,0,,What?
+Dialogue: 0,0:16:05.04,0:16:07.59,DCMain,KANEKO,0,0,0,,Wh-Why are you dressed like that?
+Dialogue: 0,0:16:07.59,0:16:08.94,DCMain,HANNINDA,0,0,0,,Hanninda!
+Dialogue: 0,0:16:08.94,0:16:11.59,DCMain,KANEKO,0,0,0,,Uh, can I help you?
+Dialogue: 0,0:16:13.60,0:16:16.90,DCMain,HANNINDA,0,0,0,,Just give me the jewel!
+Dialogue: 0,0:16:16.90,0:16:20.73,DCMain,KANEKO,0,0,0,,You're supposed to be my bodyguard.
+Dialogue: 0,0:16:20.73,0:16:22.56,DCMain,HANNINDA,0,0,0,,Hurry it up!
+Dialogue: 0,0:16:28.69,0:16:31.11,DCMain,HANNINDA,0,0,0,,It's finally mine!
+Dialogue: 0,0:16:32.92,0:16:33.95,DCMain,HANNINDA,0,0,0,,Hanninda!
+Dialogue: 0,0:16:33.95,0:16:35.01,DCMain,FAKE PRECURE,0,0,0,,Hold it right there!
+Dialogue: 0,0:16:35.87,0:16:37.37,DCMain,KANEKO,0,0,0,,Wh-Who are you?
+Dialogue: 0,0:16:37.37,0:16:41.01,DCMain,FAKE PRECURE,0,0,0,,PREtto closing the case on any mystery!
+Dialogue: 0,0:16:43.47,0:16:45.46,DCMain,FAKE PRECURE,0,0,0,,Detective Precure!
+Dialogue: 0,0:16:50.55,0:16:51.67,DCMain,HAIBARA,0,0,0,,What is that?
+Dialogue: 0,0:16:51.67,0:16:53.83,DCMain,GENTA,0,0,0,,Precure, right?
+Dialogue: 0,0:16:54.51,0:16:57.85,DCMain,AYUMI,0,0,0,,No! That's wrong! It's not!
+Dialogue: 0,0:16:57.85,0:17:00.64,DCMain,AYUMI,0,0,0,,That's! Not! Precure!
+Dialogue: 0,0:17:00.64,0:17:04.32,DCMain,CONAN,0,0,0,,Yeah, yeah. Let's catch them\Nand put an end to this.
+Dialogue: 0,0:17:04.32,0:17:05.62,DCMain,CURE ANSWER,0,0,0,,Hold it right there!
+Dialogue: 0,0:17:05.62,0:17:06.50,DCMain,CONAN,0,0,0,,What?
+Dialogue: 0,0:17:28.62,0:17:31.30,DCMain,AYUMI,0,0,0,,It's the real Cure Answer!
+Dialogue: 0,0:17:31.87,0:17:33.33,DCMain,FAKE PRECURE,0,0,0,,Who are you?
+Dialogue: 0,0:17:33.33,0:17:35.80,DCMain,HANNINDA,0,0,0,,This isn't a game!\NStay out of this!
+Dialogue: 0,0:17:35.80,0:17:39.10,DCMain,CURE ANSWER,0,0,0,,Gold-star closing the case\Non any mystery!
+Dialogue: 0,0:17:39.10,0:17:42.16,DCMain,CURE ANSWER,0,0,0,,Star Detective, Cure Answer!
+Dialogue: 0,0:17:44.31,0:17:47.57,DCMain,CURE ANSWER,0,0,0,,I'll show you my answer!
+Dialogue: 0,0:17:47.57,0:17:51.12,DCMain,FAKE PRECURE,0,0,0,,Y-You don't scare us!
+Dialogue: 0,0:17:51.12,0:17:52.61,DCMain,FAKE PRECURE,0,0,0,,Get her, Hanninda!
+Dialogue: 0,0:17:52.61,0:17:53.36,DCMain,HANNINDA,0,0,0,,Hanninda!
+Dialogue: 0,0:17:53.74,0:17:56.24,DCMain,HANNINDA,0,0,0,,I'll take you down, dummy!
+Dialogue: 0,0:18:04.46,0:18:06.66,DCMain,HANNINDA,0,0,0,,I've got you now!
+Dialogue: 0,0:18:15.68,0:18:16.84,DCMain,HANNINDA,0,0,0,,Damn!
+Dialogue: 0,0:18:20.93,0:18:22.99,DCMain,AYUMI,0,0,0,,Wow!
+Dialogue: 0,0:18:25.56,0:18:27.71,DCMain,KANEKO,0,0,0,,There're two Precure?
+Dialogue: 0,0:18:27.71,0:18:29.36,DCMain,AYUMI,0,0,0,,That one's fake!
+Dialogue: 0,0:18:30.69,0:18:31.78,DCMain,CURE ANSWER,0,0,0,,Stop right there!
+Dialogue: 0,0:18:33.53,0:18:35.08,DCMain,FAKE PRECURE,0,0,0,,Fooled you!
+Dialogue: 0,0:18:37.60,0:18:40.16,DCMain,FAKE PRECURE,0,0,0,,Eat lead!
+Dialogue: 0,0:18:46.69,0:18:47.79,DCMain,CURE ANSWER,0,0,0,,Thank you.
+Dialogue: 0,0:18:47.79,0:18:51.17,DCMain,CONAN,0,0,0,,What are you doing here, Kid?
+Dialogue: 0,0:18:52.58,0:18:55.68,DCMain,CURE ANSWER,0,0,0,,What are you talking about?\NI'm Cure Answer.
+Dialogue: 0,0:18:56.23,0:18:59.66,DCMain,CONAN,0,0,0,,Come on, give it up. It's obviously you.
+Dialogue: 0,0:19:00.86,0:19:03.35,DCMain,CONAN,0,0,0,,Are you after that jewel, too?
+Dialogue: 0,0:19:03.77,0:19:09.44,DCMain,CURE ANSWER,0,0,0,,Nah, I just came to warn people\Nabout copyright infringement.
+Dialogue: 0,0:19:09.44,0:19:11.42,DCMain,CONAN,0,0,0,,Yeah, I figured.
+Dialogue: 0,0:19:11.79,0:19:14.85,DCMain,CURE ANSWER,0,0,0,,The people you copy\Nhave rights, too, you know.
+Dialogue: 0,0:19:15.19,0:19:16.70,DCMain,CURE ANSWER,0,0,0,,Plus...
+Dialogue: 0,0:19:16.70,0:19:17.70,DCMain,CONAN,0,0,0,,Plus?
+Dialogue: 0,0:19:25.60,0:19:28.25,DCMain,CURE ANSWER,0,0,0,,...I'm also protecting\Nthe dreams of children.
+Dialogue: 0,0:19:28.25,0:19:30.46,DCMain,CONAN,0,0,0,,Fine with me.
+Dialogue: 0,0:19:33.48,0:19:35.26,DCMain,GENTA,0,0,0,,H-He's getting away!
+Dialogue: 0,0:19:35.26,0:19:38.46,DCMain,AYUMI,0,0,0,,You can do it, Precure!
+Dialogue: 0,0:19:38.89,0:19:40.59,DCMain,CURE ANSWER,0,0,0,,Come on, Conan-kun!
+Dialogue: 0,0:19:40.59,0:19:44.83,DCMain,CURE ANSWER,0,0,0,,Together, let's defeat Hanninda\Nand take back the Makoto Jewel!
+Dialogue: 0,0:19:44.83,0:19:45.80,DCMain,CONAN,0,0,0,,What?
+Dialogue: 0,0:19:45.80,0:19:47.69,DCMain,CURE ANSWER,0,0,0,,Just play along.
+Dialogue: 0,0:19:47.69,0:19:49.19,DCMain,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&}Look!
+Dialogue: 0,0:19:49.19,0:19:50.67,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&}Feel!
+Dialogue: 0,0:19:51.34,0:19:52.94,DCMainTop,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&}Solve the mystery!
+Dialogue: 0,0:19:51.34,0:19:52.94,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&}Solve the mystery!
+Dialogue: 0,0:19:53.71,0:19:56.44,DCMain,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&}There is always one truth!
+Dialogue: 0,0:19:56.44,0:19:57.69,DCMainTop,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&}This is...
+Dialogue: 0,0:19:56.44,0:19:57.69,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&}This is...
+Dialogue: 0,0:19:57.69,0:19:58.94,DCMainTop,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&}our...
+Dialogue: 0,0:19:57.69,0:19:58.94,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&}our...
+Dialogue: 0,0:19:58.94,0:20:00.70,DCMainTop,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&}answer!
+Dialogue: 0,0:19:58.94,0:20:00.70,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&}answer!
+Dialogue: 0,0:20:01.37,0:20:02.95,DCMain,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&\fad(1,600)}Conan Cure!
+Dialogue: 0,0:20:02.95,0:20:04.62,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&}Double {\3c&HA54A6B&\4c&HB1509D&\alphaFF}Flying Spectrum!
+Dialogue: 0,0:20:04.62,0:20:06.94,DCMain,CURE ANSWER,0,0,0,,{\3c&H70493B&\4c&H402825&\fad(1,600)}Double {\3c&HA54A6B&\4c&HB1509D&}Flying Spectrum!
+Dialogue: 0,0:20:08.21,0:20:09.96,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&\fad(1,200)}Wiz Soccer Ball!
+Dialogue: 0,0:20:18.63,0:20:22.60,DCMain,CONAN,0,0,0,,{\3c&H70493B&\4c&H402825&\fad(1,1700)}Go!
+Dialogue: 0,0:20:18.63,0:20:22.60,DCMainTop,CURE ANSWER,0,0,0,,{\3c&HA54A6B&\4c&HB1509D&\fad(1,1700)}Go!
+Dialogue: 0,0:20:27.64,0:20:31.40,DCMain,HANNINDA,0,0,0,,{\fad(1,400)}Han-nin-da...
+Dialogue: 0,0:20:33.23,0:20:36.72,DCMain,CURE ANSWER,0,0,0,,Here. Don't let it get stolen again.
+Dialogue: 0,0:20:37.07,0:20:38.74,DCMain,KANEKO,0,0,0,,Thank you.
+Dialogue: 0,0:20:41.24,0:20:43.49,sign_v9001_jewelry_kaneko,SIGN,0,0,0,,{\an2\fs18\fsp0.7\c&H1F181A&\3c&H8D7C7F&\4c&H2A2E46&\pos(129,20)}KANEKO JEWELRY STORE
+Dialogue: 0,0:20:43.49,0:20:47.40,DCMain,AYUMI,0,0,0,,We actually met the {\i1}real{\i0} Precure.
+Dialogue: 0,0:20:48.48,0:20:54.73,DCItalic,CONAN/NA,0,0,0,,The fake Precure turned out to be\Nthe woman Ayumi-chan and Genta tailed,
+Dialogue: 0,0:20:54.73,0:20:59.80,DCItalic,CONAN/NA,0,0,0,,and she and the bodyguard pretending\Nto be Hanninda were arrested.
+Dialogue: 0,0:21:00.34,0:21:03.30,DCItalic,CONAN/NA,0,0,0,,But by the time the police arrived,
+Dialogue: 0,0:21:03.30,0:21:08.51,DCItalic,CONAN/NA,0,0,0,,Cure Answer had vanished without a trace.
+Dialogue: 0,0:21:10.48,0:21:14.19,DCMain,AYUMI,0,0,0,,Isn't Precure cool?
+Dialogue: 0,0:21:14.19,0:21:16.96,DCMain,GENTA,0,0,0,,Yeah. I'm a fan now.
+Dialogue: 0,0:21:16.96,0:21:20.19,DCMain,MITSUHIKO,0,0,0,,After seeing her in action\Nyesterday, who {\i1}wouldn't{\i0} be?
+Dialogue: 0,0:21:21.25,0:21:22.74,DCMain,HAIBARA,0,0,0,,Kid, huh?
+Dialogue: 0,0:21:22.74,0:21:27.68,DCMain,HAIBARA,0,0,0,,But why disguise himself as Precure?
+Dialogue: 0,0:21:27.68,0:21:33.46,DCMain,CONAN,0,0,0,,He didn't like being copied, but after\Ndiscovering the thieves' guild's plan,
+Dialogue: 0,0:21:33.46,0:21:38.46,DCMain,CONAN,0,0,0,,he probably wanted to\Nshow them how it's done.
+Dialogue: 0,0:21:38.46,0:21:43.22,DCMain,HAIBARA,0,0,0,,Their Kid disguise\Nwas probably just as bad.
+Dialogue: 0,0:21:43.22,0:21:49.22,DCMain,CONAN,0,0,0,,Well, Precure helped us solve the case,\Nso all's well that ends well.
+Dialogue: 0,0:21:49.60,0:21:50.47,DCMain,HAIBARA,0,0,0,,Hey.
+Dialogue: 0,0:21:51.40,0:21:55.73,DCMain,HAIBARA,0,0,0,,What if Kid is actually a Precure fan?
+Dialogue: 0,0:21:57.31,0:21:59.48,DCMain,CONAN,0,0,0,,Maybe he is.
+Dialogue: 0,0:23:32.61,0:23:35.96,DCItalic,CURE ANSWER,0,0,0,,Gold-star closing the case\Non any mystery!
+Dialogue: 0,0:23:35.96,0:23:38.84,DCItalic,CURE ANSWER,0,0,0,,Star Detective, Cure Answer!
+Dialogue: 0,0:23:37.39,0:23:40.08,DCMainTop,KAITO,0,0,0,,So like this, and then this, and...
+Dialogue: 0,0:23:40.08,0:23:43.06,DCItalic,CURE ANSWER,0,0,0,,I'll show you my answer!
+Dialogue: 0,0:23:40.44,0:23:43.98,DCMainTop,KAITO,0,0,0,,"I'll show you my answer!"
+Dialogue: 0,0:23:43.98,0:23:44.96,DCMain,KAITO,0,0,0,,Like that?
+Dialogue: 0,0:23:44.96,0:24:08.99,sign_episode_preview,SIGN,0,0,0,,Episode Preview
+Dialogue: 0,0:23:45.48,0:23:47.12,DCMain,SONOKO,0,0,0,,Ran, stay away!
+Dialogue: 0,0:23:47.12,0:23:48.34,DCMain,CONAN,0,0,0,,Stay away!
+Dialogue: 0,0:23:51.58,0:23:52.81,DCMain,RAN,0,0,0,,Sonoko?
+Dialogue: 0,0:23:52.81,0:23:54.51,DCMain,HAT,0,0,0,,A H-Hannya?
+Dialogue: 0,0:23:54.51,0:23:58.85,DCMain,MUSTACHE,0,0,0,,It's the monster that lives in these\Nwoods. I'm sure you've heard the rumors.
+Dialogue: 0,0:23:58.85,0:24:01.73,DCMain,CONAN,0,0,0,,Is that really your ring?
+Dialogue: 0,0:24:01.73,0:24:03.86,DCMain,WOMAN,0,0,0,,Wh-What are you talking about?
+Dialogue: 0,0:24:03.86,0:24:04.86,DCItalic,CONAN/ID,0,0,0,,Crud!
+Dialogue: 0,0:24:07.22,0:24:08.99,DCItalic,RAN,0,0,0,,Where did they go?
+Dialogue: 0,0:24:08.99,0:24:14.99,sign_next_episode,SIGN,0,0,0,,{\pos(320,55)}Sonoko and Conan's Spooky Story Night
+Dialogue: 0,0:24:09.48,0:24:14.05,DCItalic,CONAN,0,0,0,,The next episode of Conan is\N"Sonoko and Conan's Spooky Story Night!"
+Dialogue: 0,0:24:30.01,0:24:34.93,sign_hint_label,SIGN,0,0,0,,{\an2\fnImpact\pos(320,300)}{\3c&HAAA4A2&}\h{\3c&HA9A6A3&}H{\3c&HB1ACAB&}A{\3c&HBFB9B7&}N{\3c&HCCC6C3&}N{\3c&HE2DCD9&}Y{\3c&HEDE9E7&}A{\3c&HECE7E7&}\h{\3c&HDFDAD8&}M{\3c&HCAC2C1&}A{\3c&HBAB5B2&}S{\3c&HB9B6B4&}K{\3c&HB8B2B1&}\h
+Dialogue: 0,0:24:30.45,0:24:32.71,DCItalicTop,KID,0,0,0,,Next Conan's hint!
+Dialogue: 0,0:24:32.71,0:24:34.37,DCItalicTop,CONAN,0,0,0,,A Hannya mask!
+Dialogue: 0,0:24:34.93,0:24:36.91,DCMainTop,CONAN,0,0,0,,How long do you\Nplan to stay like that?
+Dialogue: 0,0:24:34.93,0:24:39.94,sign_dont_miss,SIGN,0,0,0,,{\pos(245,304)}Don't miss the next episode.
+Dialogue: 0,0:24:36.91,0:24:38.73,DCMainTop,CURE ANSWER,0,0,0,,We'll meet again, detective.
+Dialogue: 0,0:24:38.73,0:24:39.91,DCMainTop,CONAN,0,0,0,,Actually, you're kind of cute.
+
