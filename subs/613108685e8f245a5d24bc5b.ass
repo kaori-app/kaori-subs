@@ -1,0 +1,787 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: Q0,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q1,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q2,Swis721 BT,29,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+Style: Q3,Swis721 BT,34,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2.6,1,2,20,20,46,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:22.90,0:00:24.23,Q0,,0,0,0,,That's it, gently!
+Dialogue: 1,0:00:24.44,0:00:25.40,Q0,,0,0,0,,Bring her down!
+Dialogue: 1,0:00:25.77,0:00:26.56,Q0,,0,0,0,,There!
+Dialogue: 1,0:00:50.02,0:00:52.48,Q0,,0,0,0,,The internal pressure will be\Nreaching critical levels momentarily.
+Dialogue: 1,0:01:35.02,0:01:36.98,Q0,,0,0,0,,Destruction of target ship, confirmed!
+Dialogue: 1,0:01:37.40,0:01:38.90,Q0,,0,0,0,,The experiment is a success!
+Dialogue: 1,0:01:40.19,0:01:42.73,Q0,,0,0,0,,An entire battleship in one blow...
+Dialogue: 1,0:01:44.10,0:01:45.19,Q0,,0,0,0,,We did it!
+Dialogue: 1,0:01:45.19,0:01:46.60,Q0,,0,0,0,,Success!
+Dialogue: 1,0:01:46.60,0:01:48.73,Q0,,0,0,0,,Victory over the Kingdom is ours!
+Dialogue: 1,0:03:50.73,0:03:51.60,Q0,,0,0,0,,Prince Richard!
+Dialogue: 1,0:03:51.60,0:03:52.73,Q0,,0,0,0,,Over here!
+Dialogue: 1,0:03:52.73,0:03:54.44,Q0,,0,0,0,,Oh, isn't he handsome?!
+Dialogue: 1,0:03:55.35,0:03:57.52,Q0,,0,0,0,,I don't understand what the big fuss is about...
+Dialogue: 1,0:03:57.69,0:03:59.65,Q0,,0,0,0,,They say it's a homecoming parade.
+Dialogue: 1,0:03:59.90,0:04:00.60,Q0,,0,0,0,,Look there.
+Dialogue: 1,0:04:01.56,0:04:04.94,Q1,,0,0,0,,Hello, hello! Yes, I've returned!
+Dialogue: 1,0:04:02.40,0:04:04.73,Q0,,0,0,0,,Third in line to the throne.
+Dialogue: 1,0:04:05.23,0:04:06.94,Q1,,0,0,0,,It's great to be back!
+Dialogue: 1,0:04:05.23,0:04:07.52,Q0,,0,0,0,,Prince Richard, Duke of Arkham.
+Dialogue: 1,0:04:06.94,0:04:07.98,Q1,,0,0,0,,Greetings!
+Dialogue: 1,0:04:08.56,0:04:13.48,Q0,,0,0,0,,He's acting as a viceroy in the New World.\NApparently, this is his first trip home in five years.
+Dialogue: 1,0:04:13.48,0:04:14.69,Q0,,0,0,0,,I see...
+Dialogue: 1,0:04:15.19,0:04:16.19,Q0,,0,0,0,,For Pete's sake...
+Dialogue: 1,0:04:16.48,0:04:19.02,Q0,,0,0,0,,That flamboyance of his never fails to irritate me.
+Dialogue: 1,0:04:21.31,0:04:24.31,Q0,,0,0,0,,He's had a difficult time with his duties in the New World.
+Dialogue: 1,0:04:24.31,0:04:26.15,Q0,,0,0,0,,Let him enjoy himself.
+Dialogue: 1,0:04:26.69,0:04:27.90,Q0,,0,0,0,,Yes, but...
+Dialogue: 1,0:04:58.52,0:04:59.10,Q0,,0,0,0,,Your Highness!
+Dialogue: 1,0:04:59.10,0:04:59.65,Q0,,0,0,0,,Lord Arkham!
+Dialogue: 1,0:04:59.65,0:05:00.56,Q0,,0,0,0,,Prince Richard was shot!
+Dialogue: 1,0:05:00.94,0:05:01.94,Q0,,0,0,0,,Did you see where it came from?!
+Dialogue: 1,0:05:01.94,0:05:03.27,Q0,,0,0,0,,The perpetrator must be nearby! Find him!
+Dialogue: 1,0:05:03.27,0:05:04.73,Q0,,0,0,0,,The gunshot came from that direction!
+Dialogue: 1,0:05:04.85,0:05:06.40,Q0,,0,0,0,,Get His Highness to safety!
+Dialogue: 1,0:05:07.56,0:05:09.15,Q0,,0,0,0,,Your Majesty!
+Dialogue: 1,0:05:11.65,0:05:13.35,Q0,,0,0,0,,There's been an incident.
+Dialogue: 1,0:05:13.65,0:05:15.65,Q0,,0,0,0,,Moments ago, Prince Richard was...!
+Dialogue: 1,0:05:18.85,0:05:20.40,Q0,,0,0,0,,Is he alive?
+Dialogue: 1,0:05:20.73,0:05:24.15,Q0,,0,0,0,,He was taken to the hospital,\Nbut his current condition is unknown.
+Dialogue: 1,0:05:24.77,0:05:26.73,Q0,,0,0,0,,The culprit escaped along the rooftops.
+Dialogue: 1,0:05:26.73,0:05:28.23,Q0,,0,0,0,,A manhunt is underway.
+Dialogue: 1,0:05:28.81,0:05:29.60,Q0,,0,0,0,,Very well.
+Dialogue: 1,0:05:29.81,0:05:31.81,Q0,,0,0,0,,Keep me informed of any developments.
+Dialogue: 1,0:05:32.27,0:05:33.44,Q0,,0,0,0,,You're dismissed.
+Dialogue: 1,0:05:33.44,0:05:34.23,Q0,,0,0,0,,Milord.
+Dialogue: 1,0:05:44.98,0:05:48.90,Q0,,0,0,0,,My deepest apologies for calling you\Nhere on such short notice.
+Dialogue: 1,0:05:49.56,0:05:51.85,Q0,,0,0,0,,There's no need to apologize, Uncle.
+Dialogue: 1,0:05:52.48,0:05:54.69,Q0,,0,0,0,,Tell me, how is Richard?
+Dialogue: 1,0:05:55.35,0:05:58.44,Q0,,0,0,0,,Fortunately, the bullet merely pierced his right shoulder.
+Dialogue: 1,0:05:58.44,0:06:00.40,Q0,,0,0,0,,His injuries are non-life-threatening.
+Dialogue: 1,0:06:01.02,0:06:03.10,Q0,,0,0,0,,We should be able to visit him soon.
+Dialogue: 1,0:06:04.40,0:06:07.27,Q0,,0,0,0,,Then that leaves the question of the culprit's identity.
+Dialogue: 1,0:06:07.81,0:06:10.35,Q0,,0,0,0,,Are we to assume that yet another dissident has-
+Dialogue: 1,0:06:10.35,0:06:12.06,Q0,,0,0,0,,That's enough, Edward!
+Dialogue: 1,0:06:12.94,0:06:14.48,Q0,,0,0,0,,There are children present.
+Dialogue: 1,0:06:18.81,0:06:21.23,Q0,,0,0,0,,But they ought to understand the present situation.
+Dialogue: 1,0:06:21.73,0:06:24.98,Q0,,0,0,0,,All members of the royal family are\Nsubject to threats of this nature.
+Dialogue: 1,0:06:25.48,0:06:28.23,Q0,,0,0,0,,Just look at what happened to their parents.
+Dialogue: 1,0:06:31.40,0:06:32.56,Q0,,0,0,0,,Edward!
+Dialogue: 1,0:06:34.31,0:06:39.69,Q0,,0,0,0,,We have identified the sniper's position and\Ntaken several suspicious persons into custody.
+Dialogue: 1,0:06:40.35,0:06:44.06,Q0,,0,0,0,,If this was a coordinated attack,\Nwe will find out sooner or later.
+Dialogue: 1,0:06:44.60,0:06:46.60,Q0,,0,0,0,,Could this be the work of the Commonwealth?
+Dialogue: 1,0:06:47.98,0:06:50.90,Q0,,0,0,0,,We have considered as much,\Nand our investigation is underway.
+Dialogue: 1,0:06:51.31,0:06:53.98,Q0,,0,0,0,,What's more, these crimes are liable to continue.
+Dialogue: 1,0:06:54.60,0:06:58.06,Q0,,0,0,0,,It's very possible that everyone\Nin this room will become a target.
+Dialogue: 1,0:06:58.81,0:07:01.10,Q0,,0,0,0,,Proceed with the utmost caution.
+Dialogue: 1,0:07:04.56,0:07:05.85,Q0,,0,0,0,,Don't worry.
+Dialogue: 1,0:07:20.98,0:07:23.02,Q0,,0,0,0,,Pub's not open yet, miss.
+Dialogue: 1,0:07:23.81,0:07:27.85,Q0,,0,0,0,,I was told that I could order a glass\Nof Lockroy Single Grain Whiskey here...
+Dialogue: 1,0:07:30.44,0:07:32.31,Q0,,0,0,0,,Booth in the back.
+Dialogue: 1,0:07:45.35,0:07:49.48,Q0,,0,0,0,,Is this about the assassination\Nattempt on the Third Prince?
+Dialogue: 1,0:07:49.48,0:07:50.40,Q0,,0,0,0,,No.
+Dialogue: 1,0:07:50.69,0:07:53.60,Q0,,0,0,0,,The Commonwealth is not involved with said incident.
+Dialogue: 1,0:07:54.77,0:07:55.90,Q0,,0,0,0,,What's this?
+Dialogue: 1,0:07:56.10,0:07:57.60,Q0,,0,0,0,,A Cavorite bomb.
+Dialogue: 1,0:07:58.48,0:08:02.27,Q0,,0,0,0,,The Kingdom and the Commonwealth\Nbegan its development at the same time,
+Dialogue: 1,0:08:02.27,0:08:05.35,Q0,,0,0,0,,but we reached the practical application stage first.
+Dialogue: 1,0:08:05.94,0:08:08.23,Q0,,0,0,0,,And then, four weeks ago,
+Dialogue: 1,0:08:08.48,0:08:14.19,Q0,,0,0,0,,three of the completed Cavorite bombs\Nwere stolen and smuggled into the Kingdom.
+Dialogue: 1,0:08:14.90,0:08:17.27,Q0,,0,0,0,,That's as far as we've managed to trace them.
+Dialogue: 1,0:08:17.85,0:08:19.48,Q0,,0,0,0,,Was it the Kingdom's doing?
+Dialogue: 1,0:08:20.40,0:08:21.73,Q0,,0,0,0,,Can't say for certain.
+Dialogue: 1,0:08:22.10,0:08:25.94,Q0,,0,0,0,,The Royal Army has shown no signs\Nof unusual activity thus far.
+Dialogue: 1,0:08:26.35,0:08:29.81,Q0,,0,0,0,,Our main concern at the moment\Nis that the bomb bandits
+Dialogue: 1,0:08:30.19,0:08:35.31,Q0,,0,0,0,,and those behind the assassination attempt on\Nthe Third Prince may be one and the same.
+Dialogue: 1,0:08:35.94,0:08:40.81,Q0,,0,0,0,,If the bombs were used as part of an assassination,\Nthe Commonwealth would be their prime suspect.
+Dialogue: 1,0:08:41.31,0:08:48.10,Q0,,0,0,0,,Precisely. Headquarters is afraid that\Nthese bombs are going to trigger an all-out war.
+Dialogue: 1,0:08:51.27,0:08:51.94,Q0,,0,0,0,,Who's this?
+Dialogue: 1,0:08:52.15,0:08:56.23,Q0,,0,0,0,,A man believed to have been involved in transporting\Nthe bombs across the Kingdom's border.
+Dialogue: 1,0:08:57.40,0:09:00.44,Q0,,0,0,0,,As far as his whereabouts,\Nwe've already located his address.
+Dialogue: 1,0:09:00.81,0:09:04.60,Q0,,0,0,0,,However, the credibility of the intel\Nis questionable at best.
+Dialogue: 1,0:09:04.94,0:09:07.60,Q0,,0,0,0,,Because it seems a little... too easy?
+Dialogue: 1,0:09:07.98,0:09:09.15,Q0,,0,0,0,,Precisely.
+Dialogue: 1,0:09:09.60,0:09:14.44,Q0,,0,0,0,,Your team's mission is to track down and\Nrecover the bombs as well as the control units.
+Dialogue: 1,0:09:14.44,0:09:16.40,Q0,,0,0,0,,Start with a visit to his house.
+Dialogue: 1,0:09:16.81,0:09:17.90,Q0,,0,0,0,,Understood.
+Dialogue: 1,0:09:21.94,0:09:24.02,Q0,,0,0,0,,We're looking for bombs?
+Dialogue: 1,0:09:24.02,0:09:24.77,Q0,,0,0,0,,Yup.
+Dialogue: 1,0:09:25.40,0:09:29.77,Q0,,0,0,0,,The very thought of someone targeting\NHer Highness with one of those bombs is just...
+Dialogue: 1,0:09:30.23,0:09:32.73,Q0,,0,0,0,,This mission is meant to keep that from happening.
+Dialogue: 1,0:09:35.06,0:09:37.27,Q0,,0,0,0,,Johnson Carter. An impresario.
+Dialogue: 1,0:09:37.60,0:09:40.69,Q0,,0,0,0,,His address is 52B Chestnut Lane.
+Dialogue: 1,0:09:41.35,0:09:44.81,Q0,,0,0,0,,It would seem that he's associated\Nwith the bomb thieves.
+Dialogue: 1,0:09:45.06,0:09:47.56,Q0,,0,0,0,,We know an awful lot about him, don't we?
+Dialogue: 1,0:09:48.15,0:09:50.81,Q0,,0,0,0,,Yes, but that's the tricky part.
+Dialogue: 1,0:09:51.31,0:09:53.94,Q0,,0,0,0,,Control is approaching this one\Nwith an abundance of caution.
+Dialogue: 1,0:09:54.15,0:09:57.48,Q0,,0,0,0,,If we know where he lives, then that saves us time, right?
+Dialogue: 1,0:09:57.77,0:09:59.44,Q0,,0,0,0,,We should sneak in and force him to talk.
+Dialogue: 1,0:09:59.77,0:10:01.35,Q0,,0,0,0,,If things go as planned.
+Dialogue: 1,0:10:02.35,0:10:06.27,Q0,,0,0,0,,For now, Chise, Ange, and I are\Ngoing to scope out his house.
+Dialogue: 1,0:10:06.27,0:10:07.10,Q0,,0,0,0,,Understood.
+Dialogue: 1,0:10:08.23,0:10:10.90,Q0,,0,0,0,,We don't need the two of you in the field this time.
+Dialogue: 1,0:10:11.52,0:10:12.90,Q0,,0,0,0,,Oh, I see...
+Dialogue: 1,0:10:13.40,0:10:18.69,Q0,,0,0,0,,Until the assassination attempt blows over, the royal\Nfamily's security detail is going to be tighter than usual.
+Dialogue: 1,0:10:18.85,0:10:21.85,Q0,,0,0,0,,We had best avoid attracting any unnecessary attention.
+Dialogue: 1,0:10:23.15,0:10:24.85,Q0,,0,0,0,,Well, there you have it.
+Dialogue: 1,0:10:25.27,0:10:29.02,Q0,,0,0,0,,Beatrice, keep an eye on Princess\Nfor us while we're gone.
+Dialogue: 1,0:10:29.40,0:10:30.94,Q0,,0,0,0,,You can count on me!
+Dialogue: 1,0:10:33.85,0:10:36.35,Q0,,0,0,0,,I'm glad to hear that the Duke of Arkham is feeling better.
+Dialogue: 1,0:10:36.69,0:10:37.44,Q0,,0,0,0,,Me, too.
+Dialogue: 1,0:10:37.73,0:10:40.52,Q0,,0,0,0,,I haven't had the pleasure of meeting him...
+Dialogue: 1,0:10:40.73,0:10:43.31,Q0,,0,0,0,,What type of person would you say he is?
+Dialogue: 1,0:10:44.06,0:10:46.35,Q0,,0,0,0,,He's very kind and outgoing.
+Dialogue: 1,0:10:46.90,0:10:51.02,Q0,,0,0,0,,But he left for his journey overseas\Nwhen I was just a child...
+Dialogue: 1,0:10:51.60,0:10:54.10,Q0,,0,0,0,,So you don't get to see each other very often?
+Dialogue: 1,0:10:54.56,0:10:55.35,Q0,,0,0,0,,No.
+Dialogue: 1,0:10:56.15,0:10:59.15,Q0,,0,0,0,,In fact, I can't remember the last time I spoke with him...
+Dialogue: 1,0:11:00.06,0:11:02.73,Q0,,0,0,0,,Normally, he acts as a viceroy in the New World.
+Dialogue: 1,0:11:02.73,0:11:04.06,Q0,,0,0,0,,He's a fine gentleman.
+Dialogue: 1,0:11:04.40,0:11:05.56,Q0,,0,0,0,,Is that so?
+Dialogue: 1,0:11:07.56,0:11:08.94,Q0,,0,0,0,,You've gotten careless.
+Dialogue: 1,0:11:08.94,0:11:12.69,Q0,,0,0,0,,I thought you would have been somewhat\Nhardened by your trip to the New World.
+Dialogue: 1,0:11:13.15,0:11:15.60,Q0,,0,0,0,,It could have been worse than my shoulder.
+Dialogue: 1,0:11:15.94,0:11:17.02,Q0,,0,0,0,,That must count for something!
+Dialogue: 1,0:11:17.02,0:11:17.94,Q0,,0,0,0,,Ouch...
+Dialogue: 1,0:11:18.40,0:11:20.40,Q0,,0,0,0,,Your Highness, please relax!
+Dialogue: 1,0:11:20.65,0:11:23.10,Q0,,0,0,0,,As usual, you have a talent for making excuses.
+Dialogue: 1,0:11:23.35,0:11:28.06,Q0,,0,0,0,,Grandmother was feeling under the weather,\Nso she asked me to deliver a message.
+Dialogue: 1,0:11:28.77,0:11:33.85,Q0,,0,0,0,,"I'm glad you're alright. Be sure\Nto get plenty of rest," she said.
+Dialogue: 1,0:11:34.48,0:11:36.19,Q0,,0,0,0,,Thank you, Charlotte.
+Dialogue: 1,0:11:36.65,0:11:39.52,Q0,,0,0,0,,It sounds like I gave Grandmother a bit of a fright.
+Dialogue: 1,0:11:42.27,0:11:43.60,Q0,,0,0,0,,Hello, Mary.
+Dialogue: 1,0:11:43.98,0:11:45.31,Q0,,0,0,0,,It's been a long time.
+Dialogue: 1,0:11:49.60,0:11:52.06,Q0,,0,0,0,,Just as shy as always, I see.
+Dialogue: 1,0:11:53.52,0:11:56.15,Q0,,0,0,0,,My deepest apologies, Prince Richard.
+Dialogue: 1,0:11:56.44,0:12:01.98,Q0,,0,0,0,,Had I put more stringent security measures in place,\Nthis tragedy could have been avoided altogether...
+Dialogue: 1,0:12:02.40,0:12:05.19,Q0,,0,0,0,,Wow, I never thought I'd hear you apologize, Uncle.
+Dialogue: 1,0:12:06.27,0:12:08.90,Q0,,0,0,0,,Though I wish you'd say it even when I haven't been shot.
+Dialogue: 1,0:12:09.69,0:12:11.73,Q0,,0,0,0,,Watch your tongue, Richard!
+Dialogue: 1,0:12:12.23,0:12:14.81,Q0,,0,0,0,,Well it's not my fault he's intimidating.
+Dialogue: 1,0:12:14.81,0:12:16.40,Q0,,0,0,0,,In more ways than one, am I right?
+Dialogue: 1,0:12:17.85,0:12:19.19,Q0,,0,0,0,,Oh Richard...
+Dialogue: 1,0:12:19.56,0:12:22.98,Q0,,0,0,0,,Moving forward, I shall expedite\Nour efforts to identify the culprit
+Dialogue: 1,0:12:22.98,0:12:27.60,Q0,,0,0,0,,and arrange for a stronger security presence\Nto ensure that nothing like this happens again.
+Dialogue: 1,0:12:27.60,0:12:30.81,Q0,,0,0,0,,Well, then... It's a start, I suppose.
+Dialogue: 1,0:12:31.40,0:12:32.44,Q0,,0,0,0,,Richard!
+Dialogue: 1,0:12:37.85,0:12:41.10,Q0,,0,0,0,,Your Highness, the number of security staff\Nwill increase beginning tonight.
+Dialogue: 1,0:12:41.40,0:12:44.06,Q0,,0,0,0,,I realize that this is inconvenient, but please bear with us.
+Dialogue: 1,0:12:44.44,0:12:45.60,Q0,,0,0,0,,So be it.
+Dialogue: 1,0:12:49.56,0:12:50.60,Q0,,0,0,0,,Your Highness...
+Dialogue: 1,0:12:50.90,0:12:52.48,Q0,,0,0,0,,Thanks for waiting, Beatrice.
+Dialogue: 1,0:12:53.10,0:12:55.31,Q0,,0,0,0,,The future is beginning to look awfully bleak.
+Dialogue: 1,0:12:55.65,0:12:57.31,Q0,,0,0,0,,First it was the Grand Chamberlain's death...
+Dialogue: 1,0:12:57.31,0:12:59.65,Q0,,0,0,0,,This family is a magnet for bad news.
+Dialogue: 1,0:13:01.35,0:13:03.23,Q0,,0,0,0,,Return to your room immediately.
+Dialogue: 1,0:13:14.40,0:13:15.27,Q0,,0,0,0,,Mary?
+Dialogue: 1,0:13:16.94,0:13:18.90,Q0,,0,0,0,,Let's walk to your room together.
+Dialogue: 1,0:13:18.90,0:13:19.69,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:13:21.44,0:13:23.77,Q0,,0,0,0,,I'd like to speak with you for a little longer.
+Dialogue: 1,0:13:24.90,0:13:25.69,Q0,,0,0,0,,Okay.
+Dialogue: 1,0:13:27.94,0:13:31.94,Q0,,0,0,0,,You don't exactly have what\NI'd call an amicable relationship.
+Dialogue: 1,0:13:32.23,0:13:34.90,Q0,,0,0,0,,Being liked is not of great importance to me.
+Dialogue: 1,0:13:36.10,0:13:38.81,Q0,,0,0,0,,You haven't changed in these last 40 years.
+Dialogue: 1,0:13:39.15,0:13:45.65,Q0,,0,0,0,,It would seem that the Commonwealth completed their\Nnew toy, only to have it stolen out from underneath them.
+Dialogue: 1,0:13:46.15,0:13:48.73,Q0,,0,0,0,,They do so love being a thorn in our side...
+Dialogue: 1,0:13:48.90,0:13:51.23,Q0,,0,0,0,,Your ears are sharp as ever.
+Dialogue: 1,0:13:51.56,0:13:54.52,Q0,,0,0,0,,My taste for gossip is world-famous, remember?
+Dialogue: 1,0:13:55.06,0:13:57.94,Q0,,0,0,0,,Which reminds me, the most peculiar insects
+Dialogue: 1,0:13:57.94,0:14:01.15,Q0,,0,0,0,,have begun invading the royal family's garden\Nas of late, isn't that right?
+Dialogue: 1,0:14:02.69,0:14:05.81,Q0,,0,0,0,,Then I shall investigate the source of said insect invasion.
+Dialogue: 1,0:14:06.23,0:14:08.10,Q0,,0,0,0,,We had better exterminate the nest...
+Dialogue: 1,0:14:09.19,0:14:12.85,Q0,,0,0,0,,It's useful, isn't it? Being worthy of others' trust.
+Dialogue: 1,0:14:13.48,0:14:17.19,Q0,,0,0,0,,I'm surprised anyone would trust the likes of you.
+Dialogue: 1,0:14:26.56,0:14:27.56,Q0,,0,0,0,,Here you go.
+Dialogue: 1,0:14:30.65,0:14:33.85,Q0,,0,0,0,,Olivia, Beatrice. Would you like to have tea with us?
+Dialogue: 1,0:14:35.15,0:14:36.02,Q0,,0,0,0,,Of course!
+Dialogue: 1,0:14:43.56,0:14:44.60,Q0,,0,0,0,,It's delicious.
+Dialogue: 1,0:14:44.81,0:14:45.81,Q0,,0,0,0,,I'm glad.
+Dialogue: 1,0:14:47.69,0:14:50.56,Q0,,0,0,0,,Mary, do you dislike Uncle?
+Dialogue: 1,0:14:51.69,0:14:55.52,Q0,,0,0,0,,I find him a bit disagreeable. I get nervous when-
+Dialogue: 1,0:15:03.48,0:15:04.52,Q0,,0,0,0,,Uncle-
+Dialogue: 1,0:15:05.06,0:15:09.02,Q0,,0,0,0,,The Minister of Domestic Affairs\Nis very important to our nation.
+Dialogue: 1,0:15:09.98,0:15:12.65,Q0,,0,0,0,,His masterful business practices
+Dialogue: 1,0:15:12.65,0:15:16.65,Q0,,0,0,0,,and expert handling of internal affairs are\Nresponsible for the Kingdom's current peaceful-
+Dialogue: 1,0:15:16.65,0:15:17.52,Q0,,0,0,0,,Mary?
+Dialogue: 1,0:15:20.02,0:15:20.98,Q0,,0,0,0,,I'm sorry.
+Dialogue: 1,0:15:21.35,0:15:22.27,Q0,,0,0,0,,Um...
+Dialogue: 1,0:15:22.27,0:15:24.73,Q0,,0,0,0,,It wasn't my intention to speak ill of him.
+Dialogue: 1,0:15:25.27,0:15:26.94,Q0,,0,0,0,,Perhaps I should've been more considerate...
+Dialogue: 1,0:15:27.77,0:15:31.77,Q0,,0,0,0,,Princess Mary, you can trust Princess Charlotte.
+Dialogue: 1,0:15:33.19,0:15:34.15,Q0,,0,0,0,,I...
+Dialogue: 1,0:15:34.60,0:15:39.19,Q0,,0,0,0,,As the Second Princess... I must\Nbe knowledgeable and cultured...
+Dialogue: 1,0:15:41.98,0:15:43.06,Q0,,0,0,0,,It's okay.
+Dialogue: 1,0:15:43.65,0:15:46.23,Q0,,0,0,0,,No one in this room is going to scold you.
+Dialogue: 1,0:15:46.81,0:15:48.60,Q0,,0,0,0,,You can be yourself, alright?
+Dialogue: 1,0:15:49.06,0:15:51.02,Q0,,0,0,0,,Let's talk about something fun, shall we?
+Dialogue: 1,0:16:11.60,0:16:12.48,Q0,,0,0,0,,Sorry I'm late.
+Dialogue: 1,0:16:13.10,0:16:13.98,Q0,,0,0,0,,Let's go.
+Dialogue: 1,0:16:17.98,0:16:21.31,Q0,,0,0,0,,The building appears to have been\Nempty for the past couple of days.
+Dialogue: 1,0:16:21.56,0:16:23.65,Q0,,0,0,0,,Wait, so there's nobody home?
+Dialogue: 1,0:16:23.90,0:16:26.02,Q0,,0,0,0,,Chise, stay on your toes.
+Dialogue: 1,0:16:27.65,0:16:29.77,Q0,,0,0,0,,Well, we won't know until we find out.
+Dialogue: 1,0:16:30.15,0:16:30.85,Q0,,0,0,0,,Right.
+Dialogue: 1,0:16:34.40,0:16:36.52,Q0,,0,0,0,,There's a bomb inside this place?
+Dialogue: 1,0:16:36.77,0:16:38.27,Q0,,0,0,0,,That's the big question.
+Dialogue: 1,0:16:40.31,0:16:42.81,Q0,,0,0,0,,Cavorite bombs are quite large.
+Dialogue: 1,0:16:43.15,0:16:45.06,Q0,,0,0,0,,Doesn't seem likely, does it?
+Dialogue: 1,0:16:45.52,0:16:46.48,Q0,,0,0,0,,It's open.
+Dialogue: 1,0:16:55.56,0:16:57.56,Q0,,0,0,0,,Alright, let's search for clues.
+Dialogue: 1,0:16:58.02,0:16:59.44,Q0,,0,0,0,,Ange, you take the upper floor.
+Dialogue: 1,0:16:59.90,0:17:01.44,Q0,,0,0,0,,Chise and I will take the ground floor.
+Dialogue: 1,0:17:01.44,0:17:02.19,Q0,,0,0,0,,Got it.
+Dialogue: 1,0:17:02.19,0:17:03.19,Q0,,0,0,0,,Understood.
+Dialogue: 1,0:17:26.23,0:17:28.52,Q0,,0,0,0,,It doesn't seem like anyone lives here...
+Dialogue: 1,0:17:28.52,0:17:29.27,Q0,,0,0,0,,No...
+Dialogue: 1,0:17:41.90,0:17:42.85,Q0,,0,0,0,,Chise!
+Dialogue: 1,0:17:43.27,0:17:44.23,Q0,,0,0,0,,I know.
+Dialogue: 1,0:17:53.35,0:17:54.73,Q0,,0,0,0,,Ange! It's booby-trapped!
+Dialogue: 1,0:17:54.73,0:17:57.73,Q0,,0,0,0,,I noticed. There's one planted above the door.
+Dialogue: 1,0:18:10.73,0:18:11.85,Q0,,0,0,0,,That binding...
+Dialogue: 1,0:18:31.60,0:18:32.85,Q0,,0,0,0,,Under here, too?
+Dialogue: 1,0:18:32.85,0:18:37.19,Q0,,0,0,0,,Yeah. And I'm willing to bet they've got a few more\Nhidden in even trickier places...
+Dialogue: 1,0:18:38.19,0:18:40.90,Q0,,0,0,0,,Well, at any rate, this place is a bust.
+Dialogue: 1,0:18:41.35,0:18:43.15,Q0,,0,0,0,,This isn't their hideout?
+Dialogue: 1,0:18:43.23,0:18:47.98,Q0,,0,0,0,,No. The fact that it's laden with traps means\Nthey've probably abandoned it already.
+Dialogue: 1,0:18:48.40,0:18:50.40,Q0,,0,0,0,,We might have been given bogus information.
+Dialogue: 1,0:18:50.94,0:18:53.73,Q0,,0,0,0,,Regardless, the way that these explosives\Nwere planted isn't normal.
+Dialogue: 1,0:18:54.02,0:18:55.15,Q0,,0,0,0,,What should we do?
+Dialogue: 1,0:18:55.56,0:18:56.98,Q0,,0,0,0,,We'll fall back for now.
+Dialogue: 1,0:18:58.40,0:19:01.65,Q0,,0,0,0,,Ange, let's try again later!\NThere are too many booby traps!
+Dialogue: 1,0:19:01.65,0:19:02.52,Q0,,0,0,0,,Wait.
+Dialogue: 1,0:19:02.85,0:19:04.06,Q0,,0,0,0,,I found something.
+Dialogue: 1,0:19:32.94,0:19:33.77,Q0,,0,0,0,,Ange!
+Dialogue: 1,0:19:53.90,0:19:54.73,Q0,,0,0,0,,Hold it-!
+Dialogue: 1,0:20:04.19,0:20:05.23,Q0,,0,0,0,,Damn it...
+Dialogue: 1,0:20:07.65,0:20:09.52,Q0,,0,0,0,,Ange! Chise!
+Dialogue: 1,0:20:17.52,0:20:19.35,Q0,,0,0,0,,Over here, Dorothy.
+Dialogue: 1,0:20:23.69,0:20:25.19,Q0,,0,0,0,,Are you two alright?
+Dialogue: 1,0:20:25.69,0:20:26.23,Q0,,0,0,0,,Yes.
+Dialogue: 1,0:20:26.60,0:20:28.23,Q0,,0,0,0,,We were completely outmatched...
+Dialogue: 1,0:20:28.65,0:20:30.85,Q0,,0,0,0,,That man... He is no ordinary warrior.
+Dialogue: 1,0:20:31.35,0:20:32.15,Q0,,0,0,0,,I'm sorry.
+Dialogue: 1,0:20:32.56,0:20:34.52,Q0,,0,0,0,,It seems we've been sent on a wild-goose chase.
+Dialogue: 1,0:20:34.85,0:20:36.56,Q0,,0,0,0,,And we waltzed straight into an ambush...
+Dialogue: 1,0:20:37.35,0:20:38.77,Q0,,0,0,0,,We'll close up shop for now.
+Dialogue: 1,0:20:39.23,0:20:40.85,Q0,,0,0,0,,The noise is sure to attract a crowd.
+Dialogue: 1,0:20:42.10,0:20:43.35,Q0,,0,0,0,,What happened?
+Dialogue: 1,0:20:43.35,0:20:43.90,Q0,,0,0,0,,A fire?
+Dialogue: 1,0:20:43.90,0:20:45.02,Q0,,0,0,0,,Some sort of explosion?
+Dialogue: 1,0:20:56.31,0:20:57.19,Q0,,0,0,0,,A letter?
+Dialogue: 1,0:20:57.52,0:20:58.15,Q0,,0,0,0,,Yes.
+Dialogue: 1,0:20:58.94,0:21:00.48,Q0,,0,0,0,,Sandwiched between the pages of a book.
+Dialogue: 1,0:21:00.90,0:21:01.85,Q0,,0,0,0,,Curious...
+Dialogue: 1,0:21:02.27,0:21:03.85,Q0,,0,0,0,,They went so far as to rig explosives.
+Dialogue: 1,0:21:03.85,0:21:06.19,Q0,,0,0,0,,Isn't it odd that they would leave clues behind?
+Dialogue: 1,0:21:06.56,0:21:10.15,Q0,,0,0,0,,Perhaps they forgot about it,\Nand that man came to steal it?
+Dialogue: 1,0:21:10.48,0:21:13.77,Q0,,0,0,0,,Could be. He did seem somewhat\Npreoccupied with the letter...
+Dialogue: 1,0:21:14.60,0:21:18.06,Q0,,0,0,0,,Does this mean that someone else\Nis looking for the bombs, too?
+Dialogue: 1,0:21:18.48,0:21:20.31,Q0,,0,0,0,,This is getting complicated...
+Dialogue: 1,0:21:21.06,0:21:23.65,Q0,,0,0,0,,I just wish we had been able to recover the letter.
+Dialogue: 1,0:21:23.65,0:21:25.27,Q0,,0,0,0,,We could've planned our next move...
+Dialogue: 1,0:21:25.81,0:21:26.94,Q0,,0,0,0,,That won't be a problem.
+Dialogue: 1,0:21:37.35,0:21:39.06,Q0,,0,0,0,,These were the contents of the letter.
+Dialogue: 1,0:21:39.40,0:21:42.23,Q0,,0,0,0,,You memorized it? That quickly?
+Dialogue: 1,0:21:42.65,0:21:44.15,Q0,,0,0,0,,It's only natural for a spy.
+Dialogue: 1,0:21:45.77,0:21:47.56,Q0,,0,0,0,,A convenient skill, indeed.
+Dialogue: 1,0:21:47.98,0:21:51.10,Q0,,0,0,0,,What sort of training is required\Nto learn something like that?
+Dialogue: 1,0:21:51.52,0:21:53.27,Q0,,0,0,0,,That's what I'd like to know.
+Dialogue: 1,0:21:53.69,0:21:54.31,Q0,,0,0,0,,Well?
+Dialogue: 1,0:21:54.56,0:21:56.69,Q0,,0,0,0,,If we assume the letter is a cryptogram...
+Dialogue: 1,0:21:58.35,0:22:01.48,Q0,,0,0,0,,Princess, does this cover look familiar?
+Dialogue: 1,0:22:01.77,0:22:05.98,Q0,,0,0,0,,Why, it's... the same as the books\Non the Grand Chamberlain's desk.
+Dialogue: 1,0:22:06.81,0:22:07.85,Q0,,0,0,0,,That's right.
+Dialogue: 1,0:22:08.15,0:22:09.98,Q0,,0,0,0,,A letter was hidden between its pages.
+Dialogue: 1,0:22:09.98,0:22:13.15,Q0,,0,0,0,,In other words, this is the person\Nthat Bishop had dealings with?
+Dialogue: 1,0:22:13.90,0:22:14.81,Q0,,0,0,0,,Let's find out.
+Dialogue: 1,0:22:15.44,0:22:16.56,Q0,,0,0,0,,What are you going to do?
+Dialogue: 1,0:22:16.98,0:22:23.06,Q0,,0,0,0,,This is the key that I wrote for Bishop's code.\NIf we can use it to decipher the letter, then he's our man.
+Dialogue: 1,0:22:34.56,0:22:35.48,Q0,,0,0,0,,Finished.
+Dialogue: 1,0:22:36.65,0:22:37.69,Q0,,0,0,0,,Let's see...
+Dialogue: 1,0:22:38.56,0:22:41.02,Q0,,0,0,0,,"Andy & David Co."
+Dialogue: 1,0:22:41.27,0:22:44.19,Q0,,0,0,0,,"The Fairy Queen and the Fiery Mountain Dragon."
+Dialogue: 1,0:22:44.35,0:22:46.85,Q0,,0,0,0,,"Large boxes, 3. Medium boxes, 3."
+Dialogue: 1,0:22:47.23,0:22:49.90,Q0,,0,0,0,,"The third Thursday. Six o'clock in the morning."
+Dialogue: 1,0:22:49.90,0:22:52.40,Q0,,0,0,0,,"Port of Thames. The 8th wharf."
+Dialogue: 1,0:22:52.85,0:22:54.40,Q0,,0,0,0,,But what does it mean?
+Dialogue: 1,0:22:55.90,0:22:58.77,Q0,,0,0,0,,This one is the name of a stage design company, isn't it?
+Dialogue: 1,0:22:58.77,0:22:59.85,Q0,,0,0,0,,Of course!
+Dialogue: 1,0:23:00.56,0:23:03.27,Q0,,0,0,0,,A Cavorite bomb would stick out like a sore thumb.
+Dialogue: 1,0:23:03.27,0:23:06.60,Q0,,0,0,0,,They transported it by passing it off\Nas part of a stage setting.
+Dialogue: 1,0:23:07.48,0:23:08.77,Q0,,0,0,0,,So that means...
+Dialogue: 1,0:23:09.56,0:23:14.06,Q0,,0,0,0,,If we search the theatre in London where\Nthey're putting on this particular performance...
+Dialogue: 1,0:23:25.52,0:23:28.40,Q0,,0,0,0,,Yet more mysterious-looking creatures!
+Dialogue: 1,0:23:28.65,0:23:31.81,Q0,,0,0,0,,They're dinosaurs. Creatures from a prehistoric era.
+Dialogue: 1,0:23:31.81,0:23:34.10,Q0,,0,0,0,,Ancestors of the Black Lizard people.
+Dialogue: 1,0:23:35.81,0:23:37.98,Q0,,0,0,0,,You mustn't believe anything she says, Chise.
+Dialogue: 1,0:23:38.35,0:23:39.02,Q0,,0,0,0,,Huh?!
+Dialogue: 1,0:23:40.65,0:23:44.56,Q0,,0,0,0,,What a surprise, Princess.
+Dialogue: 1,0:23:44.77,0:23:46.90,Q0,,0,0,0,,'Tis a pleasure to have you join us.
+Dialogue: 1,0:23:46.90,0:23:50.52,Q0,,0,0,0,,I do apologize for the short notice.\NIt was very kind of you to reserve seats for us.
+Dialogue: 1,0:23:51.06,0:23:55.02,Q0,,0,0,0,,Not at all, Your Highness. It's no trouble, I assure you.
+Dialogue: 1,0:23:55.23,0:23:56.81,Q0,,0,0,0,,Please, right this way.
+Dialogue: 1,0:23:59.27,0:24:01.02,Q0,,0,0,0,,That's our Princess.
+Dialogue: 1,0:24:01.02,0:24:03.06,Q0,,0,0,0,,The power of the royal family is astonishing, isn't it?
+Dialogue: 1,0:24:03.44,0:24:04.48,Q0,,0,0,0,,But of course.
+Dialogue: 1,0:24:04.94,0:24:08.02,Q0,,0,0,0,,She's a very well-known princess,\Neven on the Black Lizard Planet.
+Dialogue: 1,0:24:08.77,0:24:11.94,Q0,,0,0,0,,Yes, well, I'm talking about this country.
+Dialogue: 1,0:24:11.94,0:24:14.02,Q0,,0,0,0,,What a coincidence. So am I.
+Dialogue: 1,0:24:20.02,0:24:22.10,Q0,,0,0,0,,O accursed Dragon of Steam!
+Dialogue: 1,0:24:22.73,0:24:27.27,Q2,,0,0,0,,I shall drag the scorching entrails from thine hideous iron body!
+Dialogue: 1,0:24:24.90,0:24:25.81,Q0,,0,0,0,,Excuse me, sir!
+Dialogue: 1,0:24:25.81,0:24:28.52,Q0,,0,0,0,,Is that also the creature known as a "dinosaur"?
+Dialogue: 1,0:24:27.81,0:24:32.60,Q2,,0,0,0,,Neither flames of coal gas nor breath of sulphur can dissuade me!
+Dialogue: 1,0:24:28.85,0:24:31.81,Q0,,0,0,0,,No, miss. That is a dragon.
+Dialogue: 1,0:24:31.81,0:24:32.81,Q0,,0,0,0,,A dragon...
+Dialogue: 1,0:24:33.23,0:24:37.52,Q1,,0,0,0,,For thine corpse, the shining halls of Valhalla await!
+Dialogue: 1,0:24:33.44,0:24:35.02,Q0,,0,0,0,,So that's the type of creature
+Dialogue: 1,0:24:35.02,0:24:37.60,Q0,,0,0,0,,this country's warriors did battle with...
+Dialogue: 1,0:24:37.73,0:24:39.19,Q1,,0,0,0,,And for mine-
+Dialogue: 1,0:24:45.02,0:24:47.52,Q0,,0,0,0,,C'mon, what's a quick bite to eat?
+Dialogue: 1,0:24:47.69,0:24:49.02,Q0,,0,0,0,,It's my treat.
+Dialogue: 1,0:24:49.02,0:24:50.60,Q0,,0,0,0,,Oh, give it a rest!
+Dialogue: 1,0:24:51.06,0:24:55.94,Q0,,0,0,0,,You've got an awful lot of nerve trying to seduce women\Nlike that despite being up to your ears in debt!
+Dialogue: 1,0:24:57.19,0:24:58.35,Q2,,0,0,0,,How did you know-
+Dialogue: 1,0:24:58.35,0:25:01.69,Q2,,0,0,0,,Because a debt collector found his way to the dressing rooms!
+Dialogue: 1,0:24:58.35,0:25:01.81,Q0,,0,0,0,,What's this? A lovers' quarrel?
+Dialogue: 1,0:25:00.56,0:25:01.69,Q0,,0,0,0,,It's a problem.
+Dialogue: 1,0:25:01.69,0:25:04.48,Q2,,0,0,0,,I swear, you're nothing but a nuisance!
+Dialogue: 1,0:25:01.90,0:25:04.48,Q0,,0,0,0,,That hallway is the only entrance to the warehouse.
+Dialogue: 1,0:25:04.94,0:25:06.27,Q0,,0,0,0,,Now, buzz off!
+Dialogue: 1,0:25:06.27,0:25:07.65,Q0,,0,0,0,,My scene is coming up.
+Dialogue: 1,0:25:07.98,0:25:09.02,Q0,,0,0,0,,Marie...!
+Dialogue: 1,0:25:15.31,0:25:17.48,Q0,,0,0,0,,Aw, poor bugger...
+Dialogue: 1,0:25:18.23,0:25:19.60,Q0,,0,0,0,,Let's go, Dorothy.
+Dialogue: 1,0:25:20.06,0:25:20.94,Q0,,0,0,0,,Sure thing.
+Dialogue: 1,0:25:37.19,0:25:38.81,Q0,,0,0,0,,How long can we keep it here?
+Dialogue: 1,0:25:39.35,0:25:40.65,Q0,,0,0,0,,Long as you like.
+Dialogue: 1,0:25:40.65,0:25:42.40,Q0,,0,0,0,,No one has any idea.
+Dialogue: 1,0:25:43.15,0:25:46.19,Q0,,0,0,0,,The place has always been used\Nas a storage area of sorts.
+Dialogue: 1,0:25:46.69,0:25:47.60,Q0,,0,0,0,,I see.
+Dialogue: 1,0:25:48.02,0:25:50.73,Q0,,0,0,0,,Very well, then. We won't be here long.
+Dialogue: 1,0:25:51.48,0:25:52.90,Q0,,0,0,0,,Hey, isn't that...?
+Dialogue: 1,0:25:53.31,0:25:55.27,Q0,,0,0,0,,Yes, the man from the photograph.
+Dialogue: 1,0:25:53.69,0:25:55.27,Q3,,0,0,0,,Show me the item in question.
+Dialogue: 1,0:25:55.52,0:25:56.48,Q0,,0,0,0,,Yessir.
+Dialogue: 1,0:26:07.10,0:26:08.27,Q0,,0,0,0,,Jackpot.
+Dialogue: 1,0:26:08.52,0:26:10.52,Q0,,0,0,0,,All of the missing bombs ought to be here...
+Dialogue: 1,0:26:10.98,0:26:13.23,Q0,,0,0,0,,I see three boxes of each size.
+Dialogue: 1,0:26:13.60,0:26:15.35,Q0,,0,0,0,,We'll check the contents later.
+Dialogue: 1,0:26:15.73,0:26:16.85,Q0,,0,0,0,,Hey, Boss!
+Dialogue: 1,0:26:18.77,0:26:20.31,Q0,,0,0,0,,Were you in the middle of something?
+Dialogue: 1,0:26:20.31,0:26:22.52,Q0,,0,0,0,,Billy! What are you doing here?!
+Dialogue: 1,0:26:22.65,0:26:26.19,Q0,,0,0,0,,Uh, I was wondering if I could get\Nan advance on my wages...
+Dialogue: 1,0:26:26.40,0:26:27.40,Q0,,0,0,0,,What?!
+Dialogue: 1,0:26:27.65,0:26:28.94,Q0,,0,0,0,,Enough of this nonsense!
+Dialogue: 1,0:26:29.23,0:26:31.10,Q0,,0,0,0,,I told you, not until after they've been moved!
+Dialogue: 1,0:26:31.10,0:26:32.10,Q0,,0,0,0,,You blithering-
+Dialogue: 1,0:26:32.81,0:26:33.98,Q0,,0,0,0,,It's alright.
+Dialogue: 1,0:26:34.31,0:26:35.85,Q0,,0,0,0,,Billy, was it?
+Dialogue: 1,0:26:36.19,0:26:37.15,Q0,,0,0,0,,Fair enough.
+Dialogue: 1,0:26:37.48,0:26:39.19,Q0,,0,0,0,,Let's hear him out, shall we?
+Dialogue: 1,0:26:40.85,0:26:42.27,Q0,,0,0,0,,That's more like it!
+Dialogue: 1,0:26:42.27,0:26:46.44,Q0,,0,0,0,,Per D's report, both the control units\Nand the bombs have been located.
+Dialogue: 1,0:26:46.85,0:26:49.35,Q0,,0,0,0,,All three stolen devices are confirmed present.
+Dialogue: 1,0:26:49.65,0:26:52.77,Q0,,0,0,0,,The subject of our investigation\Nmade an appearance as well.
+Dialogue: 1,0:26:53.06,0:26:55.40,Q0,,0,0,0,,Vickers Steam Theatre, eh?
+Dialogue: 1,0:26:55.40,0:26:58.85,Q0,,0,0,0,,An excellent hiding place.\NOur enemy must've thought so, too.
+Dialogue: 1,0:26:59.23,0:27:02.23,Q0,,0,0,0,,If you knew, then why didn't\Nyou send out a recovery team?!
+Dialogue: 1,0:27:02.40,0:27:06.90,Q0,,0,0,0,,If they manage to analyze those control units,\Nthe Commonwealth loses its tactical advantage!
+Dialogue: 1,0:27:07.19,0:27:10.02,Q0,,0,0,0,,They're far too large for covert retrieval\Nfrom a facility inside the Kingdom.
+Dialogue: 1,0:27:10.23,0:27:13.77,Q0,,0,0,0,,We must destroy and dispose of them accordingly.
+Dialogue: 1,0:27:13.77,0:27:17.69,Q0,,0,0,0,,Headquarters authorized their recovery.\NNot their destruction.
+Dialogue: 1,0:27:20.06,0:27:23.31,Q0,,0,0,0,,We are well aware of the military's orders.
+Dialogue: 1,0:27:24.23,0:27:26.31,Q0,,0,0,0,,Look into the theatre's schedule.
+Dialogue: 1,0:27:27.40,0:27:30.06,Q0,,0,0,0,,We'll organize a team to recover the bombs.
+Dialogue: 1,0:27:30.31,0:27:31.35,Q0,,0,0,0,,Understood.
+Dialogue: 1,0:27:43.77,0:27:44.85,Q0,,0,0,0,,Dorothy?
+Dialogue: 1,0:27:45.31,0:27:47.94,Q0,,0,0,0,,How long are we going to stake out the theatre?
+Dialogue: 1,0:27:48.19,0:27:52.65,Q0,,0,0,0,,The current program ends in a week,\Nand then they'll start preparing for the next one.
+Dialogue: 1,0:27:53.02,0:27:57.60,Q0,,0,0,0,,That's when several of our teams will coordinate\Nto carry out the recovery operation.
+Dialogue: 1,0:27:58.06,0:28:00.15,Q0,,0,0,0,,Is that... a smart idea?
+Dialogue: 1,0:28:00.65,0:28:05.77,Q0,,0,0,0,,It would seem Headquarters wants to recover the bombs,\Neven if it means causing a scene.
+Dialogue: 1,0:28:06.60,0:28:08.81,Q0,,0,0,0,,The three of you aren't going, are you?
+Dialogue: 1,0:28:11.40,0:28:12.40,Q0,,0,0,0,,Well, we're-
+Dialogue: 1,0:28:21.60,0:28:22.69,Q0,,0,0,0,,Who is it?
+Dialogue: 1,0:28:22.69,0:28:24.31,Q0,,0,0,0,,Wedgewood Insurance.
+Dialogue: 1,0:28:25.40,0:28:27.23,Q0,,0,0,0,,My husband is out at the moment.
+Dialogue: 1,0:28:27.94,0:28:30.19,Q0,,0,0,0,,In that case, may we wait for him inside?
+Dialogue: 1,0:28:35.81,0:28:37.40,Q0,,0,0,0,,Time to change shifts.
+Dialogue: 1,0:28:37.40,0:28:38.48,Q0,,0,0,0,,O-okay.
+Dialogue: 1,0:28:45.40,0:28:48.65,Q0,,0,0,0,,Your Royal Highness, thirty minutes\Nuntil your next engagement.
+Dialogue: 1,0:28:49.19,0:28:50.60,Q0,,0,0,0,,Yes, I realize.
+Dialogue: 1,0:28:50.98,0:28:54.85,Q0,,0,0,0,,First, there's the address at the Seafarer's Society,\Nfollowed by the conferment ceremony.
+Dialogue: 1,0:28:54.85,0:28:57.52,Q0,,0,0,0,,Tonight, there's the dinner with the Sultan of Zanzibar.
+Dialogue: 1,0:28:59.02,0:29:02.69,Q0,,0,0,0,,Ever since Richard was shot, tensions have\Nbeen steadily rising across the Kingdom.
+Dialogue: 1,0:29:03.56,0:29:05.69,Q0,,0,0,0,,No time for complaints, I suppose...
+Dialogue: 1,0:29:06.19,0:29:09.73,Q0,,0,0,0,,As for the Seafarer's Society, why not let Mary handle it?
+Dialogue: 1,0:29:10.23,0:29:14.52,Q0,,0,0,0,,No. I'd like her first exposure to be\Nthe shipboard ceremony three days from now.
+Dialogue: 1,0:29:15.15,0:29:17.60,Q0,,0,0,0,,I'll handle everything else as planned.
+Dialogue: 1,0:29:18.77,0:29:23.56,Q0,,0,0,0,,It will be a much more pleasant experience\Nthan your Draconian-style lessons, Uncle.
+Dialogue: 1,0:29:24.15,0:29:27.85,Q0,,0,0,0,,You were a tenacious young man, Edward.
+Dialogue: 1,0:29:28.60,0:29:30.52,Q0,,0,0,0,,Well, then. Thirty minutes.
+Dialogue: 1,0:29:30.85,0:29:31.69,Q0,,0,0,0,,Right.
+Dialogue: 1,0:29:34.27,0:29:35.85,Q0,,0,0,0,,Please forgive me.
+Dialogue: 1,0:29:36.15,0:29:38.52,Q0,,0,0,0,,You must be in more pain than I am.
+Dialogue: 1,0:29:38.90,0:29:41.10,Q0,,0,0,0,,This doesn't bother me one bit.
+Dialogue: 1,0:29:41.52,0:29:43.23,Q0,,0,0,0,,It's only my shoulder that's sore.
+Dialogue: 1,0:29:43.73,0:29:46.98,Q0,,0,0,0,,You're the one who ought to focus\Non getting well, Grandmother.
+Dialogue: 1,0:29:47.48,0:29:52.85,Q0,,0,0,0,,I've felt rather spry lately.\NPerhaps it's because I got to see you.
+Dialogue: 1,0:29:53.35,0:29:56.60,Q0,,0,0,0,,I'm glad to hear it. My trip home was worthwhile, after all.
+Dialogue: 1,0:29:57.40,0:30:00.98,Q0,,0,0,0,,I never wanted to send you overseas to the New World...
+Dialogue: 1,0:30:01.48,0:30:04.94,Q0,,0,0,0,,It was Uncle's decision. What's done is done.
+Dialogue: 1,0:30:05.98,0:30:08.98,Q0,,0,0,0,,I've asked Charlotte to attend the banquet for me.
+Dialogue: 1,0:30:09.40,0:30:13.60,Q0,,0,0,0,,I feel guilty for always burdening her\Nwith these types of things...
+Dialogue: 1,0:30:14.06,0:30:17.52,Q0,,0,0,0,,It's a necessary evil. She understands that.
+Dialogue: 1,0:30:19.69,0:30:22.44,Q0,,0,0,0,,Like Uncle mentioned before, these assassins...
+Dialogue: 1,0:30:23.06,0:30:24.90,Q0,,0,0,0,,I hardly think they're going to back down.
+Dialogue: 1,0:30:25.81,0:30:27.40,Q0,,0,0,0,,We don't know who's behind it...
+Dialogue: 1,0:30:28.02,0:30:30.40,Q0,,0,0,0,,They may very well target somebody else.
+Dialogue: 1,0:30:31.23,0:30:33.73,Q0,,0,0,0,,That is William's job.
+Dialogue: 1,0:30:34.31,0:30:36.60,Q0,,0,0,0,,You needn't worry about it.
+Dialogue: 1,0:30:38.15,0:30:41.81,Q0,,0,0,0,,I have the army that conquered\Nthe New World at my disposal.
+Dialogue: 1,0:30:43.48,0:30:47.60,Q0,,0,0,0,,And should anyone bring harm\Nto this country or my family...
+Dialogue: 1,0:30:48.31,0:30:51.23,Q0,,0,0,0,,I will not hesitate to use it.
+Dialogue: 1,0:30:55.69,0:30:57.65,Q0,,0,0,0,,Nerve-racking, wasn't it?
+Dialogue: 1,0:30:57.65,0:30:58.48,Q0,,0,0,0,,Quite.
+Dialogue: 1,0:30:59.69,0:31:00.94,Q0,,0,0,0,,Princess Charlotte.
+Dialogue: 1,0:31:04.31,0:31:05.31,Q0,,0,0,0,,She has?
+Dialogue: 1,0:31:05.69,0:31:06.56,Q0,,0,0,0,,Yes.
+Dialogue: 1,0:31:07.60,0:31:12.52,Q0,,0,0,0,,Mary's become increasingly depressed as of late,\Neven more so following Prince Richard's injury...
+Dialogue: 1,0:31:13.77,0:31:19.15,Q0,,0,0,0,,More and more of her official duties must be handled\Nalone, so I can't even stay close by for support...
+Dialogue: 1,0:31:23.48,0:31:27.10,Q0,,0,0,0,,Accompany her to tomorrow's ceremony\Naboard the royal yacht?
+Dialogue: 1,0:31:27.52,0:31:28.44,Q0,,0,0,0,,That's right.
+Dialogue: 1,0:31:29.19,0:31:31.35,Q0,,0,0,0,,I have no prior engagements that day, anyway.
+Dialogue: 1,0:31:31.48,0:31:34.60,Q0,,0,0,0,,So I thought to myself,\N"Why don't I attend the ceremony?"
+Dialogue: 1,0:31:34.98,0:31:36.85,Q0,,0,0,0,,Right? Does that sound good?
+Dialogue: 1,0:31:37.85,0:31:39.06,Q0,,0,0,0,,Y-yes!
+Dialogue: 1,0:31:41.73,0:31:42.98,Q0,,0,0,0,,Understood.
+Dialogue: 1,0:31:42.98,0:31:45.98,Q0,,0,0,0,,I shall see to it that the number of\Nsecurity staff is increased tomorrow.
+Dialogue: 1,0:31:46.60,0:31:50.94,Q0,,0,0,0,,Now, allow me to explain the order in which\Nthe ceremony will proceed. Please have a seat.
+Dialogue: 1,0:31:51.23,0:31:51.85,Q0,,0,0,0,,Of course.
+Dialogue: 1,0:31:55.65,0:31:59.44,Q0,,0,0,0,,...An unscheduled ceremony aboard the royal yacht?
+Dialogue: 1,0:32:00.23,0:32:03.23,Q0,,0,0,0,,I'm sorry for not discussing it with you beforehand.
+Dialogue: 1,0:32:03.65,0:32:04.94,Q0,,0,0,0,,I don't mind.
+Dialogue: 1,0:32:05.73,0:32:07.69,Q0,,0,0,0,,We can keep watch on our own.
+Dialogue: 1,0:32:08.02,0:32:09.85,Q0,,0,0,0,,Thank you, Ange.
+Dialogue: 1,0:32:10.81,0:32:13.23,Q0,,0,0,0,,I just couldn't bear to let Mary suffer.
+Dialogue: 1,0:32:14.35,0:32:16.31,Q0,,0,0,0,,Ever since she lost her family,
+Dialogue: 1,0:32:16.77,0:32:20.90,Q0,,0,0,0,,she's been forced to endure the immense pressures\Nand hardships of royal life all alone.
+Dialogue: 1,0:32:21.60,0:32:24.48,Q0,,0,0,0,,She reminds me of a younger version of you...
+Dialogue: 1,0:32:25.60,0:32:28.31,Q0,,0,0,0,,It's a harsh environment for a young child...
+Dialogue: 1,0:32:30.56,0:32:36.65,Q0,,0,0,0,,If I'd had a big sister like you, then perhaps\NI could've braved life inside the palace walls, myself.
+Dialogue: 1,0:32:38.60,0:32:42.44,Q0,,0,0,0,,I'm... not the ideal big sister you seem to think I am.
+Dialogue: 1,0:32:56.27,0:32:58.23,Q0,,0,0,0,,This lot again?
+Dialogue: 1,0:33:00.19,0:33:01.94,Q0,,0,0,0,,Time to change shifts.
+Dialogue: 1,0:33:24.69,0:33:28.35,Q0,,0,0,0,,The periodic reports from our operatives\Nmonitoring the theatre have stopped.
+Dialogue: 1,0:33:28.77,0:33:34.02,Q0,,0,0,0,,There's a strong possibility that all of our\Nsurveillance locations have been compromised.
+Dialogue: 1,0:33:34.35,0:33:37.31,Q0,,0,0,0,,This is exactly why I said we ought\Nto recover them immediately!
+Dialogue: 1,0:33:37.60,0:33:39.10,Q0,,0,0,0,,How do you intend to proceed?
+Dialogue: 1,0:33:39.69,0:33:42.94,Q0,,0,0,0,,We'll contact the recovery team\Nand move up the operation.
+Dialogue: 1,0:33:42.94,0:33:45.44,Q0,,0,0,0,,But we don't know the extent of our enemy's firepower!
+Dialogue: 1,0:33:45.90,0:33:48.60,Q0,,0,0,0,,The longer we wait, the more difficult\Nit will be to pursue them.
+Dialogue: 1,0:33:48.94,0:33:54.19,Q0,,0,0,0,,If a Cavorite bomb were to explode inside the Kingdom,\Nit would launch an all-out war.
+Dialogue: 1,0:33:54.73,0:33:58.35,Q0,,0,0,0,,What we need right now is a deterrent, not a catalyst.
+Dialogue: 1,0:33:59.02,0:34:02.10,Q0,,0,0,0,,As soon as the preparations have been made,\Nwe'll carry out the operation.
+Dialogue: 1,0:34:02.56,0:34:05.15,Q0,,0,0,0,,Recovering those bombs is our top priority.
+Dialogue: 1,0:34:31.44,0:34:33.15,Q0,,0,0,0,,Chise, it's time.
+Dialogue: 1,0:34:39.31,0:34:41.10,Q0,,0,0,0,,They killed the surveillance team?
+Dialogue: 1,0:34:41.65,0:34:42.40,Q0,,0,0,0,,Yeah.
+Dialogue: 1,0:34:42.73,0:34:44.48,Q0,,0,0,0,,Something just doesn't sit right with me...
+Dialogue: 1,0:34:44.85,0:34:47.06,Q0,,0,0,0,,Control is handling the investigation.
+Dialogue: 1,0:34:47.48,0:34:50.77,Q0,,0,0,0,,Well? How are we going to recover the bombs?
+Dialogue: 1,0:34:51.31,0:34:53.48,Q0,,0,0,0,,One of the other teams is going to create a diversion.
+Dialogue: 1,0:34:53.69,0:34:57.10,Q0,,0,0,0,,While the staff is distracted, we're going to confirm\Nwhether or not the bombs are present.
+Dialogue: 1,0:34:57.60,0:35:01.19,Q0,,0,0,0,,If they're still inside, we'll transport them out.
+Dialogue: 1,0:35:01.19,0:35:03.44,Q0,,0,0,0,,Doesn't that seem a little aggressive?
+Dialogue: 1,0:35:03.85,0:35:05.73,Q0,,0,0,0,,It is what it is.
+Dialogue: 1,0:35:05.94,0:35:09.06,Q0,,0,0,0,,Our enemy isn't the only one willing\Nto take desperate measures.
+Dialogue: 1,0:35:12.52,0:35:13.65,Q0,,0,0,0,,It's starting.
+Dialogue: 1,0:35:31.69,0:35:33.40,Q0,,0,0,0,,Why hello, Billy!
+Dialogue: 1,0:35:34.10,0:35:36.10,Q0,,0,0,0,,You're in an awfully good mood, aren't you?
+Dialogue: 1,0:35:37.10,0:35:39.60,Q0,,0,0,0,,And it looks to me like you've got quite the fat purse.
+Dialogue: 1,0:35:40.85,0:35:41.94,Q0,,0,0,0,,Your bills are past due.
+Dialogue: 1,0:35:41.94,0:35:43.56,Q0,,0,0,0,,Do us both a favor and pay me in full-
+Dialogue: 1,0:35:44.31,0:35:45.19,Q0,,0,0,0,,Gah, roses?!
+Dialogue: 1,0:35:46.69,0:35:47.27,Q0,,0,0,0,,Bastard!
+Dialogue: 1,0:35:47.27,0:35:48.44,Q0,,0,0,0,,I won't let you get away this time!
+Dialogue: 1,0:35:48.81,0:35:49.31,Q0,,0,0,0,,Oi!
+Dialogue: 1,0:35:49.31,0:35:50.06,Q0,,0,0,0,,Ouch!
+Dialogue: 1,0:35:50.06,0:35:50.77,Q0,,0,0,0,,C'mere!
+Dialogue: 1,0:35:53.44,0:35:54.81,Q0,,0,0,0,,That's the guy! Grab him!
+Dialogue: 1,0:35:56.85,0:35:58.02,Q0,,0,0,0,,What in God's name-?!
+Dialogue: 1,0:35:58.02,0:36:00.02,Q0,,0,0,0,,Eek, that's a lot of bullets!
+Dialogue: 1,0:36:25.94,0:36:27.52,Q0,,0,0,0,,We're one box short.
+Dialogue: 1,0:36:27.90,0:36:30.19,Q0,,0,0,0,,So they have moved one of the bombs already...
+Dialogue: 1,0:36:31.15,0:36:32.44,Q0,,0,0,0,,B-Boss!
+Dialogue: 1,0:36:32.69,0:36:34.69,Q0,,0,0,0,,There are men with guns at the backdoor!
+Dialogue: 1,0:36:34.69,0:36:35.77,Q0,,0,0,0,,What?!
+Dialogue: 1,0:36:37.48,0:36:38.81,Q0,,0,0,0,,Hey, where's the boss?
+Dialogue: 1,0:36:39.35,0:36:40.85,Q0,,0,0,0,,He promised I'd get paid...
+Dialogue: 1,0:36:41.10,0:36:43.15,Q0,,0,0,0,,He's gone to deal with an incident at the front entrance!
+Dialogue: 1,0:36:44.10,0:36:45.65,Q0,,0,0,0,,Slow down, lad.
+Dialogue: 1,0:36:46.02,0:36:47.94,Q0,,0,0,0,,Getting paid, you say?
+Dialogue: 1,0:36:47.94,0:36:48.98,Q0,,0,0,0,,Uh...
+Dialogue: 1,0:36:49.27,0:36:50.85,Q0,,0,0,0,,What's going on out here?!
+Dialogue: 1,0:36:50.85,0:36:51.85,Q0,,0,0,0,,Erm...
+Dialogue: 1,0:36:53.27,0:36:54.85,Q0,,0,0,0,,The Commonwealth, perhaps?
+Dialogue: 1,0:36:55.06,0:36:56.19,Q0,,0,0,0,,I haven't a clue.
+Dialogue: 1,0:36:56.19,0:36:57.65,Q0,,0,0,0,,Either way, it doesn't matter.
+Dialogue: 1,0:36:58.02,0:37:00.15,Q0,,0,0,0,,We cannot wait for His Highness' orders any longer.
+Dialogue: 1,0:37:00.52,0:37:02.94,Q0,,0,0,0,,We must move the remaining bombs immediately.
+Dialogue: 1,0:37:02.94,0:37:03.85,Q0,,0,0,0,,Yessir.
+Dialogue: 1,0:37:07.77,0:37:08.81,Q0,,0,0,0,,Boss!
+Dialogue: 1,0:37:10.19,0:37:12.94,Q0,,0,0,0,,Boss, we're under attack by armed thugs!
+Dialogue: 1,0:37:12.94,0:37:13.85,Q0,,0,0,0,,What?
+Dialogue: 1,0:37:14.10,0:37:16.10,Q0,,0,0,0,,There's a shootout going on down below!
+Dialogue: 1,0:37:16.52,0:37:17.56,Q0,,0,0,0,,What do we do?!
+Dialogue: 1,0:37:17.69,0:37:18.48,Q0,,0,0,0,,Retreat.
+Dialogue: 1,0:37:18.48,0:37:19.06,Q0,,0,0,0,,Huh?!
+Dialogue: 1,0:37:19.73,0:37:22.31,Q0,,0,0,0,,We were not ordered to risk our lives for the bombs.
+Dialogue: 1,0:37:22.90,0:37:24.19,Q0,,0,0,0,,Tell your men to withdraw.
+Dialogue: 1,0:37:24.56,0:37:25.15,Q0,,0,0,0,,Yessir!
+Dialogue: 1,0:37:26.10,0:37:27.44,Q0,,0,0,0,,U-uh...
+Dialogue: 1,0:37:27.90,0:37:29.90,Q0,,0,0,0,,This doesn't seem like the best time...
+Dialogue: 1,0:37:27.90,0:37:28.85,Q1,,0,0,0,,Wait a minute!
+Dialogue: 1,0:37:29.90,0:37:31.19,Q0,,0,0,0,,Shall we come back later?
+Dialogue: 1,0:37:31.19,0:37:32.48,Q0,,0,0,0,,Don't be ridiculous!
+Dialogue: 1,0:37:32.77,0:37:34.98,Q0,,0,0,0,,We aren't going anywhere until we get what we came for!
+Dialogue: 1,0:37:39.31,0:37:41.02,Q0,,0,0,0,,H-hang on a second!
+Dialogue: 1,0:37:41.94,0:37:44.60,Q0,,0,0,0,,If you're going to leave anyway,\Ncan I have my wages first?
+Dialogue: 1,0:37:45.10,0:37:46.77,Q0,,0,0,0,,I already delivered the goods...
+Dialogue: 1,0:37:47.31,0:37:50.48,Q0,,0,0,0,,You will receive compensation if and\Nwhen our operation proves successful.
+Dialogue: 1,0:37:50.48,0:37:51.81,Q0,,0,0,0,,You're joking...
+Dialogue: 1,0:37:52.15,0:37:52.81,Q0,,0,0,0,,Let's go.
+Dialogue: 1,0:37:59.48,0:38:01.56,Q0,,0,0,0,,"Johnson Carter," was it?
+Dialogue: 1,0:38:01.69,0:38:03.44,Q0,,0,0,0,,He doesn't look like an impresario, does he?
+Dialogue: 1,0:38:05.02,0:38:07.06,Q0,,0,0,0,,One of the bombs has gone missing from the basement.
+Dialogue: 1,0:38:07.31,0:38:08.35,Q0,,0,0,0,,Where is it?
+Dialogue: 1,0:38:13.77,0:38:14.81,Q0,,0,0,0,,I see.
+Dialogue: 1,0:38:15.02,0:38:17.31,Q0,,0,0,0,,You've come to ransack our hideout.
+Dialogue: 1,0:38:18.35,0:38:19.27,Q0,,0,0,0,,Tell me...
+Dialogue: 1,0:38:19.60,0:38:23.85,Q0,,0,0,0,,Kingdom or Commonwealth?\NWhich side are you working for?
+Dialogue: 1,0:38:28.23,0:38:29.27,Q0,,0,0,0,,Hold it right there!
+Dialogue: 1,0:38:31.48,0:38:32.98,Q0,,0,0,0,,You dimwitted cretin!
+Dialogue: 1,0:38:33.15,0:38:35.27,Q0,,0,0,0,,What happened to the money?!
+Dialogue: 1,0:38:35.27,0:38:38.19,Q0,,0,0,0,,The boss got captured by some girl with a gun!
+Dialogue: 1,0:38:38.73,0:38:40.94,Q0,,0,0,0,,I can't get the money, okay?!
+Dialogue: 1,0:38:41.40,0:38:43.65,Q0,,0,0,0,,We'll hand him over to the recovery team.
+Dialogue: 1,0:38:44.06,0:38:45.56,Q0,,0,0,0,,Let's leave the rest to Headquarters.
+Dialogue: 1,0:38:45.90,0:38:48.27,Q0,,0,0,0,,Oh? Your bosses?
+Dialogue: 1,0:38:48.85,0:38:51.10,Q0,,0,0,0,,Here's hoping they're a sensible lot.
+Dialogue: 1,0:38:52.69,0:38:54.69,Q0,,0,0,0,,You're rather calm, aren't you?
+Dialogue: 1,0:39:06.94,0:39:07.85,Q0,,0,0,0,,What the-?!
+Dialogue: 1,0:39:13.65,0:39:14.44,Q0,,0,0,0,,Stop!
+Dialogue: 1,0:39:18.44,0:39:19.19,Q0,,0,0,0,,Damn it!
+Dialogue: 1,0:39:26.10,0:39:27.27,Q0,,0,0,0,,Bunch of bastards!
+Dialogue: 1,0:39:37.19,0:39:39.77,Q0,,0,0,0,,Don't move! The next one won't miss!
+Dialogue: 1,0:39:41.81,0:39:44.35,Q0,,0,0,0,,What in the world is going on now?
+Dialogue: 1,0:39:47.15,0:39:47.77,Q0,,0,0,0,,What are you-?!
+Dialogue: 1,0:40:00.73,0:40:01.85,Q0,,0,0,0,,He's escaping outside.
+Dialogue: 1,0:40:02.23,0:40:03.15,Q0,,0,0,0,,Yeah, I noticed.
+Dialogue: 1,0:40:05.77,0:40:06.48,Q0,,0,0,0,,Outta the way!
+Dialogue: 1,0:40:17.35,0:40:19.27,Q0,,0,0,0,,The team that came in through the backdoor.
+Dialogue: 1,0:40:19.69,0:40:20.85,Q0,,0,0,0,,We'll let them handle this.
+Dialogue: 1,0:40:20.85,0:40:21.77,Q0,,0,0,0,,Let's head back.
+Dialogue: 1,0:40:23.44,0:40:24.27,Q0,,0,0,0,,Go on without me.
+Dialogue: 1,0:40:24.27,0:40:25.02,Q0,,0,0,0,,Understood.
+Dialogue: 1,0:40:32.44,0:40:34.06,Q0,,0,0,0,,Did I do it?! Is she dead?!
+Dialogue: 1,0:40:34.06,0:40:35.02,Q0,,0,0,0,,You buffoon!
+Dialogue: 1,0:40:35.02,0:40:35.85,Q0,,0,0,0,,Ouch!
+Dialogue: 1,0:40:35.85,0:40:40.10,Q0,,0,0,0,,Your boss already owes you enough as it is!\NCut your losses and-
+Dialogue: 1,0:40:42.10,0:40:44.44,Q0,,0,0,0,,You saved me the trouble of having\Nto track you down later.
+Dialogue: 1,0:40:45.02,0:40:47.85,Q0,,0,0,0,,I've got a few questions for you as well.
+Dialogue: 1,0:40:49.40,0:40:50.06,Q0,,0,0,0,,Please, no!
+Dialogue: 1,0:40:50.06,0:40:50.35,Q0,,0,0,0,,Ouch!
+Dialogue: 1,0:40:50.35,0:40:51.06,Q0,,0,0,0,,Boss!
+Dialogue: 1,0:40:51.06,0:40:52.94,Q0,,0,0,0,,I had nothing to do with this!
+Dialogue: 1,0:40:54.73,0:40:56.52,Q0,,0,0,0,,Where did you take the bomb?
+Dialogue: 1,0:40:56.94,0:40:58.44,Q0,,0,0,0,,I haven't the foggiest-
+Dialogue: 1,0:40:59.90,0:41:02.98,Q0,,0,0,0,,Earlier, you said that you had "delivered the goods."
+Dialogue: 1,0:41:03.40,0:41:06.10,Q0,,0,0,0,,If you answer me now, I'll let you off the hook.
+Dialogue: 1,0:41:06.52,0:41:07.15,Q0,,0,0,0,,Huh?
+Dialogue: 1,0:41:07.31,0:41:10.69,Q0,,0,0,0,,You heard the lady! Just do as she says, you idiot!
+Dialogue: 1,0:41:10.69,0:41:12.27,Q0,,0,0,0,,Th-the harbor!
+Dialogue: 1,0:41:12.65,0:41:14.48,Q0,,0,0,0,,I brought the goods to the harbor!
+Dialogue: 1,0:41:14.48,0:41:15.44,Q0,,0,0,0,,Which one?
+Dialogue: 1,0:41:15.85,0:41:17.44,Q0,,0,0,0,,The Port of London!
+Dialogue: 1,0:41:17.44,0:41:19.85,Q0,,0,0,0,,They said something about using it at a ceremony!
+Dialogue: 1,0:41:20.94,0:41:22.19,Q0,,0,0,0,,The shipboard ceremony.
+Dialogue: 1,0:41:22.19,0:41:22.90,Q0,,0,0,0,,Yeah.
+Dialogue: 1,0:41:23.23,0:41:23.85,Q0,,0,0,0,,Let's go!
+Dialogue: 1,0:41:24.44,0:41:27.10,Q0,,0,0,0,,W-wait! What about us?!
+Dialogue: 1,0:41:30.27,0:41:32.15,Q0,,0,0,0,,How did we not realize it sooner?!
+Dialogue: 1,0:41:32.85,0:41:35.06,Q0,,0,0,0,,Their target is Princess Mary.
+Dialogue: 1,0:41:35.52,0:41:38.73,Q0,,0,0,0,,They were waiting for the ceremony\Nin order to use the bomb!
+Dialogue: 1,0:41:38.73,0:41:40.02,Q0,,0,0,0,,What do you mean?
+Dialogue: 1,0:41:40.27,0:41:42.94,Q0,,0,0,0,,Cavorite bombs are exceedingly powerful.
+Dialogue: 1,0:41:43.35,0:41:46.44,Q0,,0,0,0,,They intend to detonate it once the ship goes out to sea.
+Dialogue: 1,0:41:46.44,0:41:48.44,Q0,,0,0,0,,Taking the passengers along with it...
+Dialogue: 1,0:41:48.69,0:41:49.77,Q0,,0,0,0,,How despicable...
+Dialogue: 1,0:41:53.35,0:41:56.02,Q0,,0,0,0,,Three hundred key figures\Nfrom several different nations...
+Dialogue: 1,0:41:56.40,0:41:58.94,Q0,,0,0,0,,It's the worst possible timing for us, too.
+Dialogue: 1,0:41:58.94,0:41:59.98,Q0,,0,0,0,,How come?
+Dialogue: 1,0:42:00.44,0:42:03.85,Q0,,0,0,0,,The HMS Londonium is carrying Princess and Beatrice.
+Dialogue: 1,0:42:17.73,0:42:19.77,Q0,,0,0,0,,The ship moves at a speed of 16 knots.
+Dialogue: 1,0:42:20.06,0:42:22.48,Q0,,0,0,0,,We have less than an hour until it reaches open waters.
+Dialogue: 1,0:42:22.69,0:42:24.10,Q0,,0,0,0,,Dorothy, hurry!
+Dialogue: 1,0:42:24.10,0:42:25.06,Q0,,0,0,0,,I'm on it!
+Dialogue: 1,0:42:33.40,0:42:35.56,Q0,,0,0,0,,I wonder how Mary's faring at the ceremony...
+Dialogue: 1,0:42:35.94,0:42:38.81,Q0,,0,0,0,,They ought to be nearing Tilbury any minute now.
+Dialogue: 1,0:42:39.40,0:42:40.56,Q0,,0,0,0,,Are you concerned?
+Dialogue: 1,0:42:41.40,0:42:45.73,Q0,,0,0,0,,She's going to have more duties from here on out.\NI need her to be practiced and reliable.
+Dialogue: 1,0:42:46.19,0:42:48.65,Q0,,0,0,0,,Princess Charlotte has elected to join her this time.
+Dialogue: 1,0:42:48.90,0:42:50.23,Q0,,0,0,0,,I'm sure she'll be fine.
+Dialogue: 1,0:42:50.85,0:42:52.19,Q0,,0,0,0,,Charlotte?
+Dialogue: 1,0:42:53.02,0:42:54.15,Q0,,0,0,0,,For Pete's sake...
+Dialogue: 1,0:42:54.15,0:42:56.06,Q0,,0,0,0,,Everyone loves to spoil that child.
+Dialogue: 1,0:43:11.52,0:43:12.56,Q0,,0,0,0,,There's the ship.
+Dialogue: 1,0:43:12.56,0:43:13.81,Q0,,0,0,0,,At least it's still afloat.
+Dialogue: 1,0:43:14.31,0:43:15.60,Q0,,0,0,0,,They're about to leave the harbor.
+Dialogue: 1,0:43:16.10,0:43:17.44,Q0,,0,0,0,,We'll make the jump from here.
+Dialogue: 1,0:43:18.15,0:43:19.65,Q0,,0,0,0,,Chise, time to go.
+Dialogue: 1,0:43:19.85,0:43:21.15,Q0,,0,0,0,,I'm ready when you are.
+Dialogue: 1,0:43:31.02,0:43:32.23,Q0,,0,0,0,,Where should we look?
+Dialogue: 1,0:43:32.60,0:43:35.02,Q0,,0,0,0,,Cavorite bombs utilize steam.
+Dialogue: 1,0:43:35.02,0:43:36.69,Q0,,0,0,0,,It's probably somewhere near the boiler.
+Dialogue: 1,0:43:51.06,0:43:51.90,Q0,,0,0,0,,There it is.
+Dialogue: 1,0:43:55.10,0:43:57.65,Q0,,0,0,0,,It seems we made it through\Nthe ceremony without incident.
+Dialogue: 1,0:43:57.85,0:43:58.77,Q0,,0,0,0,,Indeed.
+Dialogue: 1,0:43:58.77,0:43:59.69,Q0,,0,0,0,,Charlotte.
+Dialogue: 1,0:44:00.35,0:44:01.85,Q0,,0,0,0,,Hello, Mary.
+Dialogue: 1,0:44:02.31,0:44:06.35,Q0,,0,0,0,,Um... Thank you for coming with me today.
+Dialogue: 1,0:44:06.81,0:44:09.69,Q0,,0,0,0,,I was uneasy at the thought of doing this alone...
+Dialogue: 1,0:44:10.23,0:44:11.56,Q0,,0,0,0,,Don't worry about it.
+Dialogue: 1,0:44:11.94,0:44:15.10,Q0,,0,0,0,,When I was your age, I was quite anxious, myself.
+Dialogue: 1,0:44:15.65,0:44:16.69,Q0,,0,0,0,,You were?
+Dialogue: 1,0:44:16.94,0:44:17.77,Q0,,0,0,0,,Of course.
+Dialogue: 1,0:44:18.65,0:44:20.31,Q0,,0,0,0,,U-um, Your Highness...
+Dialogue: 1,0:44:27.15,0:44:28.60,Q0,,0,0,0,,Do excuse me, Mary.
+Dialogue: 1,0:44:29.15,0:44:31.06,Q0,,0,0,0,,I need to step outside for a moment.
+Dialogue: 1,0:44:31.98,0:44:32.90,Q0,,0,0,0,,Beatrice.
+Dialogue: 1,0:44:32.90,0:44:33.73,Q0,,0,0,0,,Right.
+Dialogue: 1,0:44:38.02,0:44:39.48,Q0,,0,0,0,,There's a bomb on the shi-?!
+Dialogue: 1,0:44:39.48,0:44:42.90,Q0,,0,0,0,,They've rigged a bomb to the ship?!
+Dialogue: 1,0:44:43.02,0:44:47.73,Q0,,0,0,0,,It's planted above the boiler room, and the countdown\Ntimer has already been activated.
+Dialogue: 1,0:44:47.73,0:44:48.81,Q0,,0,0,0,,Oh, my word!
+Dialogue: 1,0:44:49.19,0:44:51.60,Q0,,0,0,0,,It's going to explode in twenty minutes,\Nafter we've left the harbor.
+Dialogue: 1,0:44:51.90,0:44:56.23,Q0,,0,0,0,,First things first- we need to evacuate\Nthe two of you to shore using the C-ball.
+Dialogue: 1,0:44:56.23,0:44:59.27,Q0,,0,0,0,,No, Ange! I'm staying behind with you!
+Dialogue: 1,0:44:59.60,0:45:01.44,Q0,,0,0,0,,There's no time! Please be reasonable!
+Dialogue: 1,0:45:01.90,0:45:04.85,Q0,,0,0,0,,The boiler can't be shut off\Nwhile it's connected to the bomb.
+Dialogue: 1,0:45:05.10,0:45:08.73,Q0,,0,0,0,,Even if we stop the countdown timer,\Nthere's no guarantee that we can keep it from exploding.
+Dialogue: 1,0:45:09.85,0:45:12.85,Q0,,0,0,0,,Then we'll just have to evacuate\Nand disarm at the same time.
+Dialogue: 1,0:45:16.90,0:45:17.94,Q0,,0,0,0,,What's your plan?
+Dialogue: 1,0:45:18.56,0:45:22.02,Q0,,0,0,0,,I'll make arrangements with the captain\Nand evacuate the passengers.
+Dialogue: 1,0:45:22.27,0:45:26.06,Q0,,0,0,0,,But what will you tell them?\NSurely you can't mention the bomb!
+Dialogue: 1,0:45:26.31,0:45:29.27,Q0,,0,0,0,,Well, I'll leave that part to Chise.
+Dialogue: 1,0:45:33.35,0:45:34.94,Q0,,0,0,0,,Thank you for waiting, Mary.
+Dialogue: 1,0:45:35.60,0:45:36.77,Q0,,0,0,0,,Please forgive me.
+Dialogue: 1,0:45:37.10,0:45:39.23,Q0,,0,0,0,,The ship is so large, I got lost along the way.
+Dialogue: 1,0:45:39.69,0:45:42.77,Q0,,0,0,0,,Oh dear! And here I thought I was the only one.
+Dialogue: 1,0:45:48.98,0:45:51.10,Q0,,0,0,0,,Perhaps I overdid it...
+Dialogue: 1,0:45:56.02,0:45:57.06,Q0,,0,0,0,,Where is this smoke coming from?
+Dialogue: 1,0:45:57.06,0:45:58.06,Q0,,0,0,0,,Is there a fire?
+Dialogue: 1,0:45:58.06,0:46:00.06,Q0,,0,0,0,,How dreadful! Are we going to sink?
+Dialogue: 1,0:46:00.15,0:46:02.02,Q0,,0,0,0,,Not to worry, ladies and gentlemen.
+Dialogue: 1,0:46:02.56,0:46:06.48,Q0,,0,0,0,,We are investigating the source of the smoke,\Nso we ask that you please remain calm.
+Dialogue: 1,0:46:06.73,0:46:09.31,Q0,,0,0,0,,We must get Princess Mary\Nand Princess Charlotte off the ship.
+Dialogue: 1,0:46:07.90,0:46:10.44,Q1,,0,0,0,,The crew are disabling the alarms as we speak.
+Dialogue: 1,0:46:09.52,0:46:10.60,Q0,,0,0,0,,Make arrangements immediately.
+Dialogue: 1,0:46:10.60,0:46:12.19,Q0,,0,0,0,,What are you saying?!
+Dialogue: 1,0:46:12.60,0:46:14.69,Q0,,0,0,0,,There's royalty aboard this ship, you know!
+Dialogue: 1,0:46:14.85,0:46:16.85,Q0,,0,0,0,,If anything should happen to them...!
+Dialogue: 1,0:46:16.85,0:46:18.10,Q0,,0,0,0,,Er, well...
+Dialogue: 1,0:46:18.48,0:46:19.27,Q0,,0,0,0,,Princess.
+Dialogue: 1,0:46:19.90,0:46:21.23,Q0,,0,0,0,,We shall prepare a lifeboat.
+Dialogue: 1,0:46:21.23,0:46:23.77,Q0,,0,0,0,,Please see to it that you and\NPrincess Mary evacuate the ship first.
+Dialogue: 1,0:46:24.69,0:46:27.85,Q0,,0,0,0,,No. Prioritize Mary along with the other passengers.
+Dialogue: 1,0:46:28.19,0:46:30.27,Q0,,0,0,0,,I shall disembark once I'm certain that they're safe.
+Dialogue: 1,0:46:33.73,0:46:34.65,Q0,,0,0,0,,What was that?
+Dialogue: 1,0:46:35.77,0:46:36.77,Q0,,0,0,0,,What's that noise?!
+Dialogue: 1,0:46:36.77,0:46:38.15,Q0,,0,0,0,,Have we collided with something?
+Dialogue: 1,0:46:38.15,0:46:39.27,Q0,,0,0,0,,That sounded serious...
+Dialogue: 1,0:46:39.27,0:46:40.77,Q0,,0,0,0,,Are you sure we aren't in any danger?
+Dialogue: 1,0:46:43.23,0:46:44.23,Q0,,0,0,0,,How's it coming along-
+Dialogue: 1,0:46:44.23,0:46:45.31,Q0,,0,0,0,,Whoa!
+Dialogue: 1,0:46:57.85,0:46:58.77,Q0,,0,0,0,,Ange!
+Dialogue: 1,0:47:04.27,0:47:05.27,Q0,,0,0,0,,That's a lot of smoke!
+Dialogue: 1,0:47:05.52,0:47:06.44,Q0,,0,0,0,,Are we on fire?!
+Dialogue: 1,0:47:06.44,0:47:08.19,Q0,,0,0,0,,That's not a good sign...
+Dialogue: 1,0:47:08.40,0:47:10.27,Q0,,0,0,0,,Shouldn't we abandon ship?!
+Dialogue: 1,0:47:37.40,0:47:38.19,Q0,,0,0,0,,Ange!
+Dialogue: 1,0:47:38.65,0:47:40.69,Q0,,0,0,0,,It's no use. I can't lower the pressure.
+Dialogue: 1,0:47:41.06,0:47:42.65,Q0,,0,0,0,,Is there another way to stop it?
+Dialogue: 1,0:47:51.19,0:47:52.40,Q0,,0,0,0,,What are you going to do with that?!
+Dialogue: 1,0:47:52.40,0:47:53.60,Q0,,0,0,0,,Tie it to the bomb!
+Dialogue: 1,0:47:53.60,0:47:54.94,Q0,,0,0,0,,Pull the hose off the wall!
+Dialogue: 1,0:47:55.94,0:47:58.90,Q0,,0,0,0,,We'll go and check it out. Carry on with on your work.
+Dialogue: 1,0:48:14.06,0:48:15.48,Q0,,0,0,0,,What in God's name...?!
+Dialogue: 1,0:48:15.94,0:48:17.40,Q0,,0,0,0,,Did one of the pipes burst?!
+Dialogue: 1,0:48:17.81,0:48:19.40,Q0,,0,0,0,,We have to shut off the boiler!
+Dialogue: 1,0:48:27.27,0:48:28.44,Q0,,0,0,0,,Throw the hose into the cogs!
+Dialogue: 1,0:48:28.44,0:48:29.69,Q0,,0,0,0,,We're going to tear the bomb out!
+Dialogue: 1,0:48:30.73,0:48:31.69,Q0,,0,0,0,,"Bomb"?!
+Dialogue: 1,0:48:32.69,0:48:33.44,Q0,,0,0,0,,What the-?!
+Dialogue: 1,0:48:39.31,0:48:40.31,Q0,,0,0,0,,Hey, wait-!
+Dialogue: 1,0:48:51.65,0:48:53.77,Q0,,0,0,0,,Move, or else you're going to get crushed!
+Dialogue: 1,0:48:53.77,0:48:54.52,Q0,,0,0,0,,Huh?!
+Dialogue: 1,0:49:17.40,0:49:19.60,Q0,,0,0,0,,All passengers and personnel have been evacuated.
+Dialogue: 1,0:49:19.81,0:49:21.48,Q0,,0,0,0,,Please be on your way, Princess.
+Dialogue: 1,0:49:21.90,0:49:22.65,Q0,,0,0,0,,Of course.
+Dialogue: 1,0:49:39.56,0:49:43.69,Q0,,0,0,0,,All of the stolen bombs have\Nbeen successfully recovered.
+Dialogue: 1,0:49:44.23,0:49:46.27,Q0,,0,0,0,,Does this look like a success to you?!
+Dialogue: 1,0:49:46.60,0:49:48.10,Q0,,0,0,0,,It's a pile of rubbish!
+Dialogue: 1,0:49:48.56,0:49:52.19,Q0,,0,0,0,,Yes, but we managed to avoid\Nhaving our technology stolen.
+Dialogue: 1,0:49:52.98,0:49:53.90,Q0,,0,0,0,,Great work.
+Dialogue: 1,0:49:53.90,0:49:56.90,Q0,,0,0,0,,Let our teams know that they've done an excellent job.
+Dialogue: 1,0:49:57.94,0:50:00.23,Q0,,0,0,0,,For a while there, I wasn't sure\Nwhat was going to happen.
+Dialogue: 1,0:50:00.56,0:50:03.23,Q0,,0,0,0,,But I'm glad it wasn't anything too serious.
+Dialogue: 1,0:50:03.60,0:50:09.56,Q0,,0,0,0,,Me, too. And from now on, if you're ever\Nfeeling anxious, you can talk to me, okay?
+Dialogue: 1,0:50:10.19,0:50:12.27,Q0,,0,0,0,,I'll do everything I can to help.
+Dialogue: 1,0:50:12.56,0:50:13.40,Q0,,0,0,0,,Okay!
+Dialogue: 1,0:50:22.48,0:50:23.10,Q0,,0,0,0,,Right.
+Dialogue: 1,0:50:27.65,0:50:28.90,Q0,,0,0,0,,Princess Charlotte!
+Dialogue: 1,0:50:29.27,0:50:31.27,Q0,,0,0,0,,Olivia. Is something the matter?
+Dialogue: 1,0:50:31.52,0:50:32.52,Q0,,0,0,0,,Well...
+Dialogue: 1,0:50:33.65,0:50:36.48,Q0,,0,0,0,,The police arrived just a few moments ago.
+Dialogue: 1,0:50:36.69,0:50:40.98,Q0,,0,0,0,,They say that His Royal Highness Prince Edward\Nwas attacked and killed by an unknown assailant.
+Dialogue: 1,0:50:41.85,0:50:42.56,Q0,,0,0,0,,What?!
+Dialogue: 1,0:50:43.52,0:50:47.23,Q0,,0,0,0,,They say that he was targeted\Nwhile working alone in his study.
+Dialogue: 1,0:50:48.23,0:50:50.90,Q0,,0,0,0,,When his secretary found him, he was already...
+Dialogue: 1,0:50:52.52,0:50:53.48,Q0,,0,0,0,,Charlotte?
+Dialogue: 1,0:50:54.90,0:50:56.06,Q0,,0,0,0,,My apologies!
+Dialogue: 1,0:50:56.27,0:50:58.73,Q0,,0,0,0,,Why don't you head back to your room with Olivia?
+Dialogue: 1,0:50:59.10,0:51:00.85,Q0,,0,0,0,,Accompany them, won't you, Beatrice?
+Dialogue: 1,0:51:01.23,0:51:02.44,Q0,,0,0,0,,A-alright...
+Dialogue: 1,0:51:03.06,0:51:05.10,Q0,,0,0,0,,Please take care of the rest, Olivia.
+Dialogue: 1,0:51:05.10,0:51:05.94,Q0,,0,0,0,,Of course.
+Dialogue: 1,0:51:09.44,0:51:11.65,Q0,,0,0,0,,Surely this must be some sort of mistake?
+Dialogue: 1,0:51:12.60,0:51:14.65,Q0,,0,0,0,,No, I'm afraid not...
+Dialogue: 1,0:51:15.31,0:51:16.56,Q0,,0,0,0,,It can't be...
+Dialogue: 1,0:51:28.35,0:51:29.60,Q0,,0,0,0,,Richard?
+Dialogue: 1,0:51:32.69,0:51:34.31,Q0,,0,0,0,,Oops, what a shame.
+Dialogue: 1,0:51:34.69,0:51:36.19,Q0,,0,0,0,,Got careless, didn't he?
+Dialogue: 1,0:51:37.19,0:51:41.73,Q0,,0,0,0,,If you're here, Charlotte, then\NI assume Mary made it out alive, too.
+Dialogue: 1,0:51:42.19,0:51:44.23,Q0,,0,0,0,,Well, I suppose I shouldn't get greedy.
+Dialogue: 1,0:51:45.69,0:51:48.56,Q0,,0,0,0,,Richard... What are you talking about?
+Dialogue: 1,0:51:48.81,0:51:53.27,Q0,,0,0,0,,When I heard that you were going to accompany\NMary to the ceremony, I was quite distraught.
+Dialogue: 1,0:51:54.06,0:51:56.77,Q0,,0,0,0,,I think rather highly of you, after all.
+Dialogue: 1,0:51:57.60,0:51:59.65,Q0,,0,0,0,,Thank goodness I didn't lose you.
+Dialogue: 1,0:52:01.35,0:52:02.40,Q0,,0,0,0,,Richard...
+Dialogue: 1,0:52:13.90,0:52:16.65,Q0,,0,0,0,,Do you feel that, Charlotte?
+Dialogue: 1,0:52:17.10,0:52:19.77,Q0,,0,0,0,,The winds of change, wafting across the Kingdom!
+Dialogue: 1,0:52:20.73,0:52:25.31,Q0,,0,0,0,,But... we've built a judgmental wall\Nthat stands in the way.
+Dialogue: 1,0:52:25.94,0:52:29.73,Q0,,0,0,0,,A wall called "tradition" that's only purpose\Nis to ensure the Kingdom's survival.
+Dialogue: 1,0:52:31.40,0:52:35.73,Q0,,0,0,0,,And I am the innovative wind that wishes\Nto see our nation evolve even further.
+Dialogue: 1,0:52:36.94,0:52:40.48,Q0,,0,0,0,,So Charlotte, which side will you take?
+

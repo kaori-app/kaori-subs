@@ -1,0 +1,418 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Top Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Flashback Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Flashback Top,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Flashback Top Italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+Style: Overlap,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,8,20,20,23,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:15.43,0:00:16.52,Italics,TARO/I,0,0,0,,The yips.
+Dialogue: 0,0:00:17.42,0:00:21.77,Italics,TARO/I,0,0,0,,A condition where you're unable to do \Nsomething you could easily do before.
+Dialogue: 0,0:00:24.38,0:00:26.32,Italics,TARO/I,0,0,0,,It's not limited to sportspeople.
+Dialogue: 0,0:00:28.24,0:00:32.23,Italics,TARO/I,0,0,0,,Sometimes, a person just forgets \Nhow to hold chopsticks.
+Dialogue: 0,0:00:33.78,0:00:35.28,Default,SIGN,0,0,0,,{\bord0\shad0\b1\fnArial\blur0.3\fs13\fax-0.36\pos(446,78)\fry350\frz18.65}Insert Coins
+Dialogue: 0,0:00:37.74,0:00:42.21,Italics,TARO/I,0,0,0,,The cause of the condition is unknown, \Nand there's no treatment. Even pros...
+Dialogue: 0,0:00:43.04,0:00:45.01,Italics,TARO/I,0,0,0,,can have their careers ruined.
+Dialogue: 0,0:00:56.88,0:01:01.22,Default,SIGN,0,0,0,,{\fad(0,1500)\bord0\shad0\fsp1\fs60\blur0.3\move(320,125,320,134)\t(\fscx90\fscy90)}Oblivion Battery
+Dialogue: 0,0:02:21.51,0:02:22.98,Default,TODO,0,0,0,,I have the yips.
+Dialogue: 0,0:02:23.43,0:02:28.27,Default,TODO,0,0,0,,There's no telling when I'll be over it, \Nand worst case, I might never recover.
+Dialogue: 0,0:02:28.95,0:02:32.28,Default,TODO,0,0,0,,If you really intend to defeat Teitoku, \Nthen find someone else.
+Dialogue: 0,0:02:33.27,0:02:39.27,Default,SIGN,0,0,0,,{\fad(500,500)\fs20\bord2\blur2\shad0\3c&H333334&\pos(162.667,312)}Interesting Guys
+Dialogue: 1,0:02:33.27,0:02:39.27,Default,SIGN,0,0,0,,{\fad(500,500)\fs20\bord1.5\blur0.3\shad0\3c&H303033&\c&HFBFDFE&\pos(162.667,312)}Interesting Guys
+Dialogue: 0,0:02:34.22,0:02:36.44,Top,TODO,0,0,0,,You must have noticed, Chihaya.
+Dialogue: 0,0:02:36.44,0:02:39.66,Top,CHIHAYA,0,0,0,,Nope. I just felt something was a bit off.
+Dialogue: 0,0:02:39.99,0:02:41.64,Default,CHIHAYA,0,0,0,,I didn't think it was the yips.
+Dialogue: 0,0:02:42.20,0:02:43.17,Default,TODO,0,0,0,,I see.
+Dialogue: 0,0:02:44.41,0:02:47.42,Default,TODO,0,0,0,,I'm sorry I can't help you.
+Dialogue: 0,0:02:47.98,0:02:49.20,Default,KEI,0,0,0,,Aoi-chan...
+Dialogue: 0,0:02:50.98,0:02:52.40,Default,KEI,0,0,0,,What are "yips"?
+Dialogue: 0,0:02:53.86,0:02:57.06,Default,CHIHAYA,0,0,0,,Remember how, out of the blue, \Nyou couldn't catch a single ball?
+Dialogue: 0,0:02:57.06,0:02:58.47,Default,CHIHAYA,0,0,0,,It's that.
+Dialogue: 0,0:02:58.47,0:02:59.48,Italics,TARO/I,0,0,0,,Oh, right.
+Dialogue: 0,0:02:59.96,0:03:03.68,Italics,TARO/I,0,0,0,,He means the day Kaname-kun\N got a foul tip to the mask,
+Dialogue: 0,0:03:03.68,0:03:06.81,Italics,TARO/I,0,0,0,,and afterwards, \Ncouldn't catch the ball at all.
+Dialogue: 0,0:03:06.81,0:03:09.50,Italics,TARO/I,0,0,0,,Yeah, you could call that \Na mild case of the yips.
+Dialogue: 0,0:03:10.19,0:03:14.88,Italics,TARO/I,0,0,0,,It didn't become severe, \Nbut if things had gone wrong,
+Dialogue: 0,0:03:14.88,0:03:17.95,Italics,TARO/I,0,0,0,,Kaname-kun might never \Nhave caught a ball again.
+Dialogue: 0,0:03:18.71,0:03:22.66,Italics,TARO/I,0,0,0,,Like a disaster, \Nthe yips hit you out of nowhere.
+Dialogue: 0,0:03:23.17,0:03:26.23,Default,BIG SISTER,0,0,0,,Will those boys want sweets?
+Dialogue: 0,0:03:26.23,0:03:29.33,Default,BIG SISTER,0,0,0,,They might prefer salami\N and dried stingray fins.
+Dialogue: 0,0:03:33.65,0:03:35.04,Default,BIG SISTER,0,0,0,,What are you up to?
+Dialogue: 0,0:03:35.74,0:03:37.63,Default,LITTLE SISTER,0,0,0,,Big Sis, shhh!
+Dialogue: 0,0:03:37.97,0:03:39.76,Default,LITTLE SISTER,0,0,0,,They're talking about the yips.
+Dialogue: 0,0:03:40.78,0:03:42.76,Default,KEI,0,0,0,,Oh, {\i1}that{\i0}!
+Dialogue: 0,0:03:42.76,0:03:47.65,Default,KEI,0,0,0,,Yeah, that really came out of nowhere. \NIt took me by surprise.
+Dialogue: 0,0:03:48.06,0:03:50.40,Default,KEI,0,0,0,,Okay, let's all practice together again.
+Dialogue: 0,0:03:50.40,0:03:52.65,Default,KEI,0,0,0,,That'll make Aoi-chan better, too.
+Dialogue: 0,0:03:53.00,0:03:54.04,Default,KEI,0,0,0,,It'll be all right.
+Dialogue: 0,0:03:54.04,0:03:57.28,Default,TODO,0,0,0,,Mine can't be healed so easily.
+Dialogue: 0,0:03:58.59,0:04:00.38,Default,TODO,0,0,0,,Can we call it a day?
+Dialogue: 0,0:04:09.16,0:04:11.79,Default,KEI,0,0,0,,You trying to one-up my yips?
+Dialogue: 0,0:04:12.63,0:04:13.79,Default,TODO,0,0,0,,Huh?
+Dialogue: 0,0:04:13.79,0:04:17.95,Default,KEI,0,0,0,,Since mine went away in a few days, \NI'm a yips amateur? Is that it?
+Dialogue: 0,0:04:18.73,0:04:22.18,Default,KEI,0,0,0,,Is this yips discrimination, \Nwhere amateurs are silenced?
+Dialogue: 0,0:04:22.18,0:04:26.93,Default,KEI,0,0,0,,Are these really the words of our \Nleadoff and shortstop, Mr. Aoi Todo?
+Dialogue: 0,0:04:23.10,0:04:26.93,Top,BIG SISTER,0,0,0,,H-He brought his pals, \Nand he... What the heck?
+Dialogue: 0,0:04:26.93,0:04:29.00,Default,TODO,0,0,0,,Th-That's not what I mean!
+Dialogue: 0,0:04:29.00,0:04:29.81,Default,TODO,0,0,0,,I just—
+Dialogue: 0,0:04:29.81,0:04:32.03,Default,KEI,0,0,0,,You mean your yips level's\Nhigher than mine.
+Dialogue: 0,0:04:32.03,0:04:34.32,Default,KEI,0,0,0,,You're playing the yips card.
+Dialogue: 0,0:04:34.32,0:04:36.19,Default,TODO,0,0,0,,Don't treat it like a seniority card!
+Dialogue: 0,0:04:36.19,0:04:38.50,Default,KEI,0,0,0,,Ah, this is just appalling!
+Dialogue: 0,0:04:38.50,0:04:42.27,Default,KEI,0,0,0,,Aoi-chan, "It's all in your head,"\N is what you said to me,
+Dialogue: 0,0:04:42.27,0:04:45.22,Default,KEI,0,0,0,,but when it comes to {\i1}you{\i0}, \Nyou just run away!
+Dialogue: 0,0:04:45.22,0:04:46.61,Default,TODO,0,0,0,,Say that again!
+Dialogue: 0,0:04:46.98,0:04:49.94,Default,CHIHAYA,0,0,0,,An amateur knows no fear \Nin a situation like this.
+Dialogue: 0,0:04:49.94,0:04:52.08,Default,TARO,0,0,0,,Yeah. That sums up Kaname-kun.
+Dialogue: 0,0:04:52.08,0:04:54.96,Default,KIE,0,0,0,,I, too, am experienced \Nin the way of the yips.
+Dialogue: 0,0:04:54.96,0:04:57.42,Default,KIE,0,0,0,,I'm a "yipster"!
+Dialogue: 0,0:04:57.83,0:04:59.82,Default,TODO,0,0,0,,Don't just make up a word!
+Dialogue: 0,0:05:02.99,0:05:04.01,Default,TODO,0,0,0,,Sis?
+Dialogue: 0,0:05:04.01,0:05:05.87,Default,TODO,0,0,0,,Why the hell are you eavesdropping?!
+Dialogue: 0,0:05:05.87,0:05:08.24,Default,BIG SISTER,0,0,0,,S-Sorry. That was just {\i1}too{\i0} funny.
+Dialogue: 0,0:05:08.24,0:05:09.27,Default,KEI,0,0,0,,Funny?!
+Dialogue: 0,0:05:09.63,0:05:11.05,Default,KEI,0,0,0,,Am I funny?
+Dialogue: 0,0:05:11.05,0:05:12.20,Default,HARUKA,0,0,0,,You're funny.
+Dialogue: 0,0:05:12.20,0:05:13.15,Default,KEI,0,0,0,,I knew it!
+Dialogue: 0,0:05:13.15,0:05:16.65,Default,TODO,0,0,0,,Bah! Okay, fine! I'll do it!
+Dialogue: 0,0:05:16.96,0:05:19.15,Default,TODO,0,0,0,,So, for now, just go home!
+Dialogue: 0,0:05:19.15,0:05:22.78,Default,KEI,0,0,0,,Let's get you fixed up tomorrow, \Nthen all go to Kichijoji!
+Dialogue: 0,0:05:23.14,0:05:24.80,Default,TODO,0,0,0,,Buzz off!
+Dialogue: 0,0:05:25.16,0:05:26.84,Default,KEI,0,0,0,,I'll come visit again!
+Dialogue: 0,0:05:26.84,0:05:28.66,Default,TODO,0,0,0,,Don't {\i1}ever{\i0} come back!
+Dialogue: 0,0:05:29.11,0:05:32.10,Default,LITTLE SISTER,0,0,0,,Big Bro's friends were funny.
+Dialogue: 0,0:05:32.10,0:05:33.67,Default,BIG SISTER,0,0,0,,Yeah, they were.
+Dialogue: 0,0:05:33.67,0:05:35.42,Default,KEI,0,0,0,,Hey, by the way, Yama-chan...
+Dialogue: 0,0:05:35.42,0:05:37.89,Top,KEI,0,0,0,,Do you know what a "yipster" is?
+Dialogue: 0,0:05:35.81,0:05:37.89,Default,BIG SISTER,0,0,0,,He's got some nice friends.
+Dialogue: 0,0:05:37.89,0:05:39.67,Top,TARO,0,0,0,,Huh? But {\i1}you{\i0} came up with it...
+Dialogue: 0,0:05:42.98,0:05:46.55,Default,KEI,0,0,0,,Let's fix it right up and \Ngo to Kichijoji to get ramen.
+Dialogue: 0,0:05:46.91,0:05:48.80,Default,TODO,0,0,0,,Now listen here, ex-Commander.
+Dialogue: 0,0:05:48.80,0:05:51.57,Default,TODO,0,0,0,,I told you it's not something \Nyou can fix in a day.
+Dialogue: 0,0:05:51.57,0:05:53.22,Default,KEI,0,0,0,,What? Really?
+Dialogue: 0,0:05:53.22,0:05:53.94,Default,HARUKA,0,0,0,,Kei.
+Dialogue: 0,0:05:53.94,0:05:56.21,Default,KEI,0,0,0,,When do you think we can go to Kichijoji?
+Dialogue: 0,0:05:56.21,0:05:58.09,Default,TODO,0,0,0,,That's what I'd like to know.
+Dialogue: 0,0:05:58.09,0:05:58.69,Default,HARUKA,0,0,0,,Kei.
+Dialogue: 0,0:05:58.69,0:06:00.72,Default,KEI,0,0,0,,Maybe you're just being too sensitive?
+Dialogue: 0,0:06:00.72,0:06:01.44,Default,HARUKA,0,0,0,,Kei.
+Dialogue: 0,0:06:01.44,0:06:03.09,Default,KEI,0,0,0,,It'll be fine. Just fine.
+Dialogue: 0,0:06:03.09,0:06:04.32,Default,HARUKA,0,0,0,,Kei, catch the ball.
+Dialogue: 0,0:06:04.32,0:06:07.57,Default,KEI,0,0,0,,Ah, shut up, man! I'll catch it! Jeez!
+Dialogue: 0,0:06:09.83,0:06:12.88,Default,CHIHAYA,0,0,0,,Want to try throwing from your position?
+Dialogue: 0,0:06:12.88,0:06:13.58,Default,TODO,0,0,0,,'Kay.
+Dialogue: 0,0:06:29.06,0:06:32.39,Default,CHIHAYA,0,0,0,,Well, it's not impossible to catch.
+Dialogue: 0,0:06:33.04,0:06:35.34,Default,TODO,0,0,0,,Hah, sorry.
+Dialogue: 0,0:06:35.34,0:06:38.16,Default,TODO,0,0,0,,I don't think it's possible. \NTalk about lame.
+Dialogue: 0,0:06:38.16,0:06:40.07,Default,TODO,0,0,0,,Even at practice, I'm like this.
+Dialogue: 0,0:06:40.07,0:06:42.40,Default,CHIHAYA,0,0,0,,You were able to play catch, though.
+Dialogue: 0,0:06:43.49,0:06:46.63,Default,TODO,0,0,0,,Yeah, and I can throw from the outfield.
+Dialogue: 0,0:06:46.63,0:06:49.72,Default,TODO,0,0,0,,But from the shortstop \Nposition, it veers off.
+Dialogue: 0,0:06:50.33,0:06:52.09,Default,TODO,0,0,0,,I did practice a whole lot.
+Dialogue: 0,0:06:52.09,0:06:53.95,Flashback,OIZUMI PLAYER,0,0,0,,Todo, that's enough!
+Dialogue: 0,0:06:53.95,0:06:55.70,Flashback,OIZUMI PLAYER,0,0,0,,You'll hurt your shoulder!
+Dialogue: 0,0:06:55.70,0:06:58.40,Flashback,OIZUMI PLAYER,0,0,0,,You can't get over the yips\N just by practicing lots!
+Dialogue: 0,0:06:58.71,0:07:01.34,Flashback,TODO,0,0,0,,Please, just one more hour.
+Dialogue: 0,0:07:01.72,0:07:03.04,Flashback,TODO,0,0,0,,Or else, I'll...
+Dialogue: 0,0:07:04.21,0:07:06.16,Flashback,COACH A,0,0,0,,This will drag on.
+Dialogue: 0,0:07:06.16,0:07:07.97,Flashback,COACH B,0,0,0,,I've never seen it so severe.
+Dialogue: 0,0:07:08.27,0:07:09.97,Flashback,OIZUMI MANAGER,0,0,0,,Our connection with Teitoku...
+Dialogue: 0,0:07:09.97,0:07:11.80,Flashback,OIZUMI COACH,0,0,0,,Let's move him into the outfield.
+Dialogue: 0,0:07:11.80,0:07:13.51,Flashback,OIZUMI MANAGER,0,0,0,,He's useless.
+Dialogue: 0,0:07:18.05,0:07:20.47,Default,TODO,0,0,0,,But I never got better.
+Dialogue: 0,0:07:21.57,0:07:23.72,Default,TODO,0,0,0,,No matter how hard I tried, it didn't work.
+Dialogue: 0,0:07:23.72,0:07:25.94,Default,TODO,0,0,0,,So let's just find another shortstop—
+Dialogue: 0,0:07:25.94,0:07:27.38,Default,HARUKA,0,0,0,,Why can't you do it?
+Dialogue: 0,0:07:27.38,0:07:28.40,Default,TODO,0,0,0,,Huh?
+Dialogue: 0,0:07:28.40,0:07:30.57,Default,HARAUKA,0,0,0,,Maybe you're not \Nmaking enough of an effort.
+Dialogue: 0,0:07:34.12,0:07:37.21,Italics,TARO/I,0,0,0,,Kiyomine-kun is stoic and hardworking.
+Dialogue: 0,0:07:37.88,0:07:41.71,Italics,TARO/I,0,0,0,,He practices more than anyone, \Nworks harder than anyone.
+Dialogue: 0,0:07:42.67,0:07:46.97,Italics,TARO/I,0,0,0,,And his efforts are repaid 120%.
+Dialogue: 0,0:07:47.58,0:07:54.31,Italics,TARO/I,0,0,0,,So he can't even imagine that there are some \Nin this world whose efforts don't pay off.
+Dialogue: 0,0:07:58.18,0:08:01.96,Default,TODO,0,0,0,,You're right. Making an effort \Nmeans doing it until you can do it.
+Dialogue: 0,0:08:03.00,0:08:06.55,Default,TODO,0,0,0,,I gave up halfway. Kiyomine's right.
+Dialogue: 0,0:08:07.56,0:08:11.58,Italics,TARO/I,0,0,0,,Todo-kun's incredible. \NHe's not even gonna make an excuse.
+Dialogue: 0,0:08:12.39,0:08:17.09,Italics,TARO/I,0,0,0,,To him, results are everything, \Nand that's the type of world he lives in.
+Dialogue: 0,0:08:18.96,0:08:19.96,Default,KEI,0,0,0,,Hey, now.
+Dialogue: 0,0:08:20.61,0:08:23.58,Default,KEI,0,0,0,,Don't you go denying\N other people's efforts.
+Dialogue: 0,0:08:25.00,0:08:25.84,Default,HARUKA,0,0,0,,Why not?
+Dialogue: 0,0:08:25.84,0:08:27.27,Default,KEI,0,0,0,,Because!
+Dialogue: 0,0:08:27.27,0:08:28.83,Default,HARUKA,0,0,0,,Okay. I won't.
+Dialogue: 0,0:08:29.21,0:08:32.55,Default,CHIHAYA,0,0,0,,But in reality, it's not that easy.
+Dialogue: 0,0:08:33.38,0:08:38.02,Default,CHIHAYA,0,0,0,,The distance between shortstop \Nand first base is farther than you think.
+Dialogue: 0,0:08:38.02,0:08:39.02,Default,KEI,0,0,0,,Oh, yeah?
+Dialogue: 0,0:08:39.02,0:08:44.08,Default,CHIHAYA,0,0,0,,If it's a crunch moment when you're \Nthrowing hard, you'll miss your target.
+Dialogue: 0,0:08:44.08,0:08:46.66,Default,CHIHAYA,0,0,0,,Though your arm is strong to begin with,
+Dialogue: 0,0:08:46.66,0:08:49.33,Default,CHIHAYA,0,0,0,,so you probably don't have to throw \Nso hard to reach first.
+Dialogue: 0,0:08:51.15,0:08:52.53,Default,KEI,0,0,0,,"Distance"?
+Dialogue: 0,0:08:56.49,0:08:58.50,Flashback,CHIHAYA,0,0,0,,My arm's not strong, so it's a one hop.
+Dialogue: 0,0:08:58.88,0:09:00.50,Default,KEI,0,0,0,,Why not try a one hop?
+Dialogue: 0,0:09:00.50,0:09:02.56,Default,KEI,0,0,0,,It might change things up a bit!
+Dialogue: 0,0:09:03.00,0:09:05.71,Default,TODO,0,0,0,,A one hop? You can't be serious.
+Dialogue: 0,0:09:05.71,0:09:07.92,Default,TODO,0,0,0,,I'm not an old man \Nplaying sandlot baseball.
+Dialogue: 0,0:09:07.92,0:09:11.24,Top,KEI,0,0,0,,Why not? Let's give it a try!
+Dialogue: 0,0:09:09.13,0:09:13.51,Italics,TARO/I,0,0,0,,Still, it's a novel idea that only Kaname-kun \Ncould come up with because he's an amateur.
+Dialogue: 0,0:09:11.24,0:09:11.93,Top,TODO,0,0,0,,Seriously?
+Dialogue: 0,0:09:11.93,0:09:13.25,Top,KEI,0,0,0,,You won't know until you try!
+Dialogue: 0,0:09:13.25,0:09:15.26,Top,TODO,0,0,0,,Oh, c'mon. One hop is super lame.
+Dialogue: 0,0:09:13.51,0:09:16.46,Italics,TARO/I,0,0,0,,I wouldn't do it, though. \NOr rather, I couldn't.
+Dialogue: 0,0:09:15.26,0:09:16.46,Top,KEI,0,0,0,,Let's try it!
+Dialogue: 0,0:09:17.25,0:09:20.92,Italics,TARO/I,0,0,0,,You try it over and over and over,
+Dialogue: 0,0:09:21.39,0:09:25.06,Italics,TARO/I,0,0,0,,but in the end, you realize \Nyou're still no good at it. That's the yips.
+Dialogue: 0,0:09:25.63,0:09:28.85,Italics,TARO/I,0,0,0,,You even fear the possibility \Nof getting better.
+Dialogue: 0,0:09:29.27,0:09:34.03,Italics,TARO/I,0,0,0,,Because if it doesn't work, \Nyour heart will truly be broken.
+Dialogue: 0,0:09:34.87,0:09:35.82,Default,TODO,0,0,0,,Actually...
+Dialogue: 0,0:09:36.67,0:09:37.67,Default,TODO,0,0,0,,I'll try it.
+Dialogue: 0,0:09:37.67,0:09:42.13,Default,TODO,0,0,0,,If there's even a 1% chance, \NI want to stop running away.
+Dialogue: 0,0:09:43.60,0:09:48.68,Italics,TARO/I,0,0,0,,Shortstop is considered \Nan important, highly skilled position.
+Dialogue: 0,0:09:48.68,0:09:51.58,Italics,TARO/I,0,0,0,,Shortstops would do well \Nin any other fielding position.
+Dialogue: 0,0:09:52.25,0:09:56.08,Italics,TARO/I,0,0,0,,Being a shortstop, trying to one hop \Na throw must be humiliating for Todo-kun.
+Dialogue: 0,0:09:56.59,0:10:01.00,Italics,TARO/I,0,0,0,,I can't imagine the despair he might end up\N feeling if he tries it and it doesn't work.
+Dialogue: 0,0:10:01.45,0:10:02.44,Italics,TARO/I,0,0,0,,Still...
+Dialogue: 0,0:10:02.44,0:10:03.70,Default,KEI,0,0,0,,Great!
+Dialogue: 0,0:10:04.19,0:10:06.22,Default,KEI,0,0,0,,I'm sure it'll work out.
+Dialogue: 0,0:10:06.22,0:10:08.28,Default,TODO,0,0,0,,How do you know?
+Dialogue: 0,0:10:08.28,0:10:09.52,Default,TODO,0,0,0,,You're an amateur.
+Dialogue: 0,0:10:10.94,0:10:12.28,Default,KEI,0,0,0,,I've got a feeling.
+Dialogue: 0,0:10:13.69,0:10:15.62,Default,TODO,0,0,0,,Hah, you're crazy.
+Dialogue: 0,0:10:16.69,0:10:20.54,Italics,TARO/I,0,0,0,,If we support each other, \Nmaybe we can overcome it together.
+Dialogue: 0,0:10:22.04,0:10:25.04,Default,SIGN,0,0,0,,{\fad(1400,0)\bord0\shad0\fsp2\fs54\blur0.3\pos(320,132)\t(0,650,\c&HD47BC4&)\t(650,1066,\c&HB483D5&)\t(1067,1233,\c&H6CA1B7&)\t(1234,1349,\c&H65A275&)\t(1350,1810,\c&H23252D&)}Oblivion Battery
+Dialogue: 0,0:10:26.10,0:10:27.29,Default,TODO,0,0,0,,Here goes!
+Dialogue: 0,0:10:36.90,0:10:38.93,Default,TODO,0,0,0,,I'm sorry, Suzuki-senpai.
+Dialogue: 0,0:10:39.41,0:10:41.98,Default,TODO,0,0,0,,My control's still not all that good.
+Dialogue: 0,0:10:41.98,0:10:44.94,Default,SUZUKI,0,0,0,,Oh, no. I just suck at this, that's all.
+Dialogue: 0,0:10:44.94,0:10:48.43,Default,SATO,0,0,0,,There's no way Todo-kun \Nwould make an error like that.
+Dialogue: 0,0:10:47.19,0:10:54.19,Default,SIGN,0,0,0,,{\fnImpact\bord3\blur0.3\fsp0.5\shad0\frz357.7\3c&HF4D372&\c&H443820&\pos(40.666,100.667)}Error
+Dialogue: 0,0:10:48.43,0:10:50.90,Default,SATO,0,0,0,,I mean, you were scouted by Teitoku, right?
+Dialogue: 0,0:10:50.02,0:10:50.10,Default,SIGN,0,0,0,,{\fnImpact\bord3\blur2\fsp0.5\shad0\3c&HF48290&\c&H443820&\frz20.71\pos(475.334,29.333)}Teitoku
+Dialogue: 0,0:10:50.10,0:10:54.19,Default,SIGN,0,0,0,,{\fnImpact\bord3\blur0.3\fsp0.5\shad0\3c&HF48290&\c&H443820&\pos(333.334,102)\frz20.71}Teitoku
+Dialogue: 0,0:10:50.90,0:10:54.19,Italics,TARO/I,0,0,0,,They're stepping on land mines\N left and right!
+Dialogue: 0,0:10:54.19,0:10:59.70,Default,KEI,0,0,0,,The jerkwad seniors were out of the question,\N so I asked the nice seniors for help.
+Dialogue: 0,0:10:59.70,0:11:02.57,Default,KEI,0,0,0,,But maybe they can't catch it \Nlike Shun-chan did.
+Dialogue: 0,0:11:06.10,0:11:08.69,Default,KEI,0,0,0,,He's turning paler and paler.
+Dialogue: 0,0:11:08.69,0:11:11.89,Default,KEI,0,0,0,,I think I'll go and explain \Nthe situation to the seniors.
+Dialogue: 0,0:11:11.89,0:11:13.77,Default,KEI,0,0,0,,If they can't catch the ball—
+Dialogue: 0,0:11:14.26,0:11:15.34,Default,CHIHAYA,0,0,0,,You can't.
+Dialogue: 0,0:11:15.34,0:11:17.84,Default,CHIHAYA,0,0,0,,That creates responsibility.
+Dialogue: 0,0:11:17.84,0:11:18.97,Default,KEI,0,0,0,,Huh?
+Dialogue: 0,0:11:18.97,0:11:22.94,Default,CHIHAYA,0,0,0,,If they learn that Todo-kun is\Nhurting every time he throws,
+Dialogue: 0,0:11:21.95,0:11:24.78,Top,SUZUKI,0,0,0,,I gotta just go for it, don't I?
+Dialogue: 0,0:11:22.94,0:11:25.35,Default,CHIHAYA,0,0,0,,it puts pressure on \Nwhoever's catching it.
+Dialogue: 0,0:11:25.35,0:11:28.47,Default,CHIHAYA,0,0,0,,Do you really think that \Nwould lead to a positive result?
+Dialogue: 0,0:11:28.82,0:11:30.88,Default,KEI,0,0,0,,Oh, I see.
+Dialogue: 0,0:11:30.88,0:11:32.86,Default,KEI,0,0,0,,Then, maybe you can go catch it, Shun-chan?
+Dialogue: 0,0:11:32.86,0:11:38.11,Default,CHIHAYA,0,0,0,,It's fine to do that in practice, but I can't \Nleave second base open for a game.
+Dialogue: 0,0:11:38.11,0:11:40.45,Default,CHIHAYA,0,0,0,,Our seniors will just \Nhave to get used to it.
+Dialogue: 0,0:11:44.95,0:11:46.01,Default,TARO,0,0,0,,Todo-kun.
+Dialogue: 0,0:11:46.01,0:11:46.62,Default,TODO,0,0,0,,Yeah?
+Dialogue: 0,0:11:46.62,0:11:48.92,Default,TARO,0,0,0,,Can I do the catching?
+Dialogue: 0,0:11:49.45,0:11:51.38,Default,TODO,0,0,0,,S-Sure.
+Dialogue: 0,0:11:53.07,0:11:54.13,Default,KEI,0,0,0,,Yama-chan?
+Dialogue: 0,0:11:56.38,0:11:57.63,Default,TARO,0,0,0,,Let's do it.
+Dialogue: 0,0:11:57.63,0:11:59.36,Default,TODO,0,0,0,,Yeah, thanks.
+Dialogue: 0,0:11:59.89,0:12:02.39,Italics,TARO/I,0,0,0,,It'll be fine. I'll catch it at all costs.
+Dialogue: 0,0:12:08.49,0:12:09.86,Default,TODO,0,0,0,,My bad. It's still off!
+Dialogue: 0,0:12:09.86,0:12:12.19,Default,TARO,0,0,0,,No worries. One more!
+Dialogue: 0,0:12:12.19,0:12:13.52,Default,SATO,0,0,0,,That was tough.
+Dialogue: 0,0:12:13.52,0:12:14.94,Default,SUZUKI,0,0,0,,Not so easy, huh?
+Dialogue: 0,0:12:20.70,0:12:21.95,Default,KEI,0,0,0,,Whatcha doing?
+Dialogue: 0,0:12:21.95,0:12:24.10,Default,CHIHAYA,0,0,0,,Oh, don't mind me.
+Dialogue: 0,0:12:29.99,0:12:32.71,Default,KEI,0,0,0,,Don't you think it's starting to look better?
+Dialogue: 0,0:12:33.37,0:12:34.70,Default,CHIHAYA,0,0,0,,Seems so.
+Dialogue: 0,0:12:34.70,0:12:36.51,Default,CHIHAYA,0,0,0,,His aim's improving.
+Dialogue: 0,0:12:36.89,0:12:41.43,Default,CHIHAYA,0,0,0,,Yamada-kun's good. He can predict \Nthe trajectory of those one hops very well.
+Dialogue: 0,0:12:42.18,0:12:45.22,Default,CHIHAYA,0,0,0,,I can tell he's practiced \Ndiligently for a long time.
+Dialogue: 0,0:12:42.91,0:12:45.22,Top,TARO,0,0,0,,Really good! Let's keep going!
+Dialogue: 0,0:12:45.59,0:12:47.18,Default,CHIHAYA,0,0,0,,He's got solid skills.
+Dialogue: 0,0:12:47.18,0:12:49.18,Default,KEI,0,0,0,,Oh, yeah?
+Dialogue: 0,0:12:49.18,0:12:53.51,Default,CHIHAYA,0,0,0,,That's having a positive effect on Todo-kun, \Nand his form is more relaxed now.
+Dialogue: 0,0:12:54.56,0:12:58.19,Default,CHIHAYA,0,0,0,,But I think Yamada-kun's personality\N is playing the biggest role.
+Dialogue: 0,0:12:58.19,0:13:00.40,Default,TARO,0,0,0,,That was really good, Todo-kun!
+Dialogue: 0,0:13:00.80,0:13:04.23,Default,CHIHAYA,0,0,0,,You get a sense of security with him,\Nwithout feeling pressured.
+Dialogue: 0,0:13:04.23,0:13:06.54,Default,CHIHAYA,0,0,0,,I'd say he's our best infield catcher.
+Dialogue: 0,0:13:06.54,0:13:09.01,Default,CHIHAYA,0,0,0,,He might be the perfect \Nchoice for first base.
+Dialogue: 0,0:13:12.35,0:13:14.26,Default,HARUKA,0,0,0,,Yama, I wanna give it a go, too.
+Dialogue: 0,0:13:14.26,0:13:15.27,Default,KEI,0,0,0,,Why should you?
+Dialogue: 0,0:13:15.27,0:13:18.17,Default,CHIHAYA,0,0,0,,Kiyomine-kun, \Nyou're the epitome of pressure.
+Dialogue: 0,0:13:19.05,0:13:23.80,Default,CHIHAYA,0,0,0,,I'd been thinking about other options, \Nbut I didn't consider the one hop.
+Dialogue: 0,0:13:24.35,0:13:28.13,Default,CHIHAYA,0,0,0,,The chances of getting a bad bounce \Nare high, and it takes longer.
+Dialogue: 0,0:13:28.81,0:13:32.13,Default,CHIHAYA,0,0,0,,Since there are no benefits to it, \Nthe idea didn't even occur to me.
+Dialogue: 0,0:13:32.13,0:13:35.52,Default,CHIHAYA,0,0,0,,But for Todo-kun, \Nit was apparently beneficial.
+Dialogue: 0,0:13:35.52,0:13:40.07,Default,CHIHAYA,0,0,0,,This may provide him with \Na good base to shift to a regular throw.
+Dialogue: 0,0:13:40.40,0:13:45.82,Default,CHIHAYA,0,0,0,,Even if it doesn't, Todo-kun may be able to \Nreduce the extra time it takes to one hop it.
+Dialogue: 0,0:13:46.94,0:13:48.28,Default,CHIHAYA,0,0,0,,It's thanks to you, Kaname-kun.
+Dialogue: 0,0:13:48.28,0:13:51.08,Default,KEI,0,0,0,,Huh? Uh...
+Dialogue: 0,0:13:51.08,0:13:53.13,Default,KEI,0,0,0,,What's a "bad bounce"?
+Dialogue: 0,0:13:53.13,0:13:57.34,Default,CHIHAYA,0,0,0,,It means the ball might bounce in an \Nunexpected way off the grass or the ground.
+Dialogue: 0,0:13:57.65,0:13:59.81,Default,KEI,0,0,0,,Ah, makes sense.
+Dialogue: 0,0:13:59.81,0:14:05.84,Italics,CHIHAYA/I,0,0,0,,I'm impressed, but that flexible thinking\Nis only possible because he's an amateur.
+Dialogue: 0,0:14:06.70,0:14:09.35,Italics,CHIHAYA/I,0,0,0,,Maybe he'll end up being\N even more formidable
+Dialogue: 0,0:14:09.35,0:14:12.94,Italics,CHIHAYA/I,0,0,0,,than he was as "Commander" Kei Kaname,\Nbefore the memory loss.
+Dialogue: 0,0:14:14.03,0:14:17.87,Italics,CHIHAYA/I,0,0,0,,No, that's a bit too far-fetched.
+Dialogue: 0,0:14:18.61,0:14:23.11,Default,TARO,0,0,0,,If you can send the ball into this area, \Nthat'll totally work in an actual game!
+Dialogue: 0,0:14:23.11,0:14:25.52,Default,TARO,0,0,0,,I'll catch it if it kills me!
+Dialogue: 0,0:14:25.52,0:14:27.87,Default,TARO,0,0,0,,Your throw's 40% on the right line!
+Dialogue: 0,0:14:28.49,0:14:30.12,Default,TODO,0,0,0,,So, 40%?
+Dialogue: 0,0:14:30.51,0:14:32.25,Default,TODO,0,0,0,,Only 40%, huh?
+Dialogue: 0,0:14:32.25,0:14:33.49,Default,TODO,0,0,0,,So low.
+Dialogue: 0,0:14:34.64,0:14:37.79,Default,TODO,0,0,0,,But it used to be zero.
+Dialogue: 0,0:14:38.50,0:14:41.22,Default,TODO,0,0,0,,If I try harder, maybe it'll work out.
+Dialogue: 0,0:14:41.61,0:14:42.55,Default,TARO,0,0,0,,I know it will!
+Dialogue: 0,0:14:42.95,0:14:44.80,Default,CHIHAYA,0,0,0,,"Working hard" won't be enough.
+Dialogue: 0,0:14:45.46,0:14:48.32,Default,TODO,0,0,0,,And here comes the party pooper.
+Dialogue: 0,0:14:48.32,0:14:49.05,Default,TODO,0,0,0,,Hmm?
+Dialogue: 0,0:14:49.05,0:14:51.12,Default,CHIHAYA,0,0,0,,I recorded your form on all your throws.
+Dialogue: 0,0:14:52.54,0:14:53.88,Default,TODO,0,0,0,,What are you doing?
+Dialogue: 0,0:14:53.88,0:14:58.14,Default,CHIHAYA,0,0,0,,Aw, man! This one here is pathetic.
+Dialogue: 0,0:14:58.14,0:14:59.94,Default,TODO,0,0,0,,Stop that, you jerk!
+Dialogue: 0,0:15:00.47,0:15:03.19,Default,CHIHAYA,0,0,0,,Simply put, your form is off.
+Dialogue: 0,0:15:03.19,0:15:07.70,Default,CHIHAYA,0,0,0,,Get your brain to understand it, see it \Nin the mirror, then adjust physically.
+Dialogue: 0,0:15:07.70,0:15:10.40,Default,CHIHAYA,0,0,0,,That's faster and more reliable.
+Dialogue: 0,0:15:10.40,0:15:12.66,Default,CHIHAYA,0,0,0,,Let's do this with theory, not emotion.
+Dialogue: 0,0:15:13.02,0:15:14.17,Default,TODO,0,0,0,,Why?
+Dialogue: 0,0:15:15.40,0:15:17.23,Default,TODO,0,0,0,,Why would you all go this far?
+Dialogue: 0,0:15:17.23,0:15:18.58,Flashback,YOUNG TODO,0,0,0,,I'll fix it!
+Dialogue: 0,0:15:18.58,0:15:21.34,Flashback,YOUNG TODO,0,0,0,,So please just give me a little more time!
+Dialogue: 0,0:15:21.34,0:15:22.70,Flashback,MANAGER,0,0,0,,No.
+Dialogue: 0,0:15:22.70,0:15:23.98,Flashback,MANAGER,0,0,0,,Stop trying now.
+Dialogue: 0,0:15:24.30,0:15:27.09,Flashback,MANAGER,0,0,0,,It wouldn't be fair to let you do \Na special training regimen.
+Dialogue: 0,0:15:27.61,0:15:29.71,Flashback,MANAGER,0,0,0,,How long are you going\N to dwell on that error?
+Dialogue: 0,0:15:29.71,0:15:30.57,Flashback,TODO,0,0,0,,But...
+Dialogue: 0,0:15:30.57,0:15:32.12,Flashback,MANAGER,0,0,0,,Forget about shortstop.
+Dialogue: 0,0:15:32.12,0:15:34.23,Flashback,MANAGER,0,0,0,,Be an outfielder and focus on your batting.
+Dialogue: 0,0:15:34.23,0:15:36.23,Flashback,MANAGER,0,0,0,,Or you'll lose your ticket to Teitoku.
+Dialogue: 0,0:15:38.69,0:15:41.19,Default,SIGN,0,0,0,,{\fnGeorgia\blur3\t(0,500,\blur1)\t(501,1000,\blur2)\t(1001,1200,\blur0.6)\t(1201,1500,\blur2)\t(1501,1800\blur0.4)\t(1801,2000,\blur2)\t(2001,2200,\blur0.7)\t(2201,2400,\blur3)\bord0\shad0\fs36\pos(322.667,107.333)}He's useless as a shortstop
+Dialogue: 0,0:15:42.97,0:15:44.69,Default,HARUKA,0,0,0,,Todo is our shortstop.
+Dialogue: 0,0:15:49.26,0:15:50.95,Default,HARUKA,0,0,0,,I have no plans to change that.
+Dialogue: 0,0:15:51.35,0:15:52.70,Default,HARUKA,0,0,0,,So make it work.
+Dialogue: 0,0:15:56.99,0:15:59.08,Default,TODO,0,0,0,,Bring it on, you jerk.
+Dialogue: 0,0:15:59.43,0:16:02.46,Default,TODO,0,0,0,,Making an effort means \Ndoing it until you can do it.
+Dialogue: 0,0:16:02.98,0:16:04.02,Default,TODO,0,0,0,,Yama, let's go!
+Dialogue: 0,0:16:04.02,0:16:05.47,Default,TARO,0,0,0,,Of course!
+Dialogue: 0,0:16:05.95,0:16:08.34,Default,CHIHAYA,0,0,0,,Want to try fungoes next?
+Dialogue: 0,0:16:08.34,0:16:09.72,Default,TODO,0,0,0,,S-Sure.
+Dialogue: 0,0:16:16.18,0:16:19.89,Italics,TARO/I,0,0,0,,Spraying fungoes around and having him \Nthrow to first from various places.
+Dialogue: 0,0:16:21.94,0:16:24.40,Italics,TODO/I,0,0,0,,Maybe make the ball hop there?
+Dialogue: 0,0:16:24.81,0:16:26.90,Italics,TODO/I,0,0,0,,I think I'm getting the hang of this.
+Dialogue: 0,0:16:28.65,0:16:31.72,Default,CHIHAYA,0,0,0,,This one hop plan is going really well.
+Dialogue: 0,0:16:31.72,0:16:34.58,Default,CHIHAYA,0,0,0,,When throwing it long\Nor in a pressure situation,
+Dialogue: 0,0:16:35.04,0:16:39.89,Default,CHIHAYA,0,0,0,,it may be a safer bet to use \Nthe one hop even if it's not to first.
+Dialogue: 0,0:16:39.89,0:16:41.33,Default,TODO,0,0,0,,You might be right.
+Dialogue: 0,0:16:42.13,0:16:44.09,Default,KEI,0,0,0,,Next: with a baserunner!
+Dialogue: 0,0:16:51.26,0:16:53.50,Default,TODO,0,0,0,,Bah, I didn't make it!
+Dialogue: 0,0:16:53.50,0:16:55.51,Default,TODO,0,0,0,,If I don't make it, this is pointless!
+Dialogue: 0,0:16:55.51,0:16:57.22,Default,TARO,0,0,0,,No worries! It's all right!
+Dialogue: 0,0:16:57.22,0:16:58.57,Default,TARO,0,0,0,,Let's try that again!
+Dialogue: 0,0:16:58.93,0:17:01.42,Default,KEI,0,0,0,,Don't worry, Aoi-chan!
+Dialogue: 0,0:17:01.85,0:17:04.16,Default,TARO,0,0,0,,We'll do it again and again\N until you get it!
+Dialogue: 0,0:17:04.16,0:17:04.90,Default,KEI,0,0,0,,What?!
+Dialogue: 0,0:17:10.40,0:17:12.94,Default,SIGN,0,0,0,,{\fad(600,600)\fnArial\shad0\blur0.3\pos(139.334,134.667)\c&HE4E7BF&\3c&HB4B28D&}Pant
+Dialogue: 0,0:17:10.40,0:17:12.94,Default,SIGN,0,0,0,,{\fad(600,600)\fnArial\shad0\blur0.3\c&HE4E7BF&\3c&HB4B28D&\pos(344,54)}Pant
+Dialogue: 0,0:17:10.40,0:17:12.94,Default,SIGN,0,0,0,,{\fad(600,600)\fnArial\shad0\blur0.3\c&HE4E7BF&\3c&HB4B28D&\pos(464,167.333)}Pant
+Dialogue: 0,0:17:10.40,0:17:12.94,Default,SIGN,0,0,0,,{\fad(600,600)\fnArial\shad0\blur0.3\c&HE4E7BF&\3c&HB4B28D&\pos(272,270.667)}Pant
+Dialogue: 0,0:17:11.27,0:17:13.38,Default,KEI,0,0,0,,I'm pooped! I'm dying!
+Dialogue: 0,0:17:14.69,0:17:15.77,Default,HARUKA,0,0,0,,I'll run.
+Dialogue: 0,0:17:15.77,0:17:16.60,Default,TARO,0,0,0,,What?!
+Dialogue: 0,0:17:22.68,0:17:24.36,Default,KEI,0,0,0,,Don't make him tense up!
+Dialogue: 0,0:17:24.29,0:17:25.00,Default,SIGN,0,0,0,,{\fnArial\shad0\bord1\blur0.3\c&HE3E997&\3c&H957C54&\pos(206,249.333)}Bah...
+Dialogue: 0,0:17:27.01,0:17:28.76,Default,SUZUKI,0,0,0,,I can hit the fungoes.
+Dialogue: 0,0:17:29.10,0:17:30.62,Default,CHIHAYA,0,0,0,,Thank you very much.
+Dialogue: 0,0:17:30.62,0:17:33.51,Default,SATO,0,0,0,,Why don't you be the baserunner,\N Chihaya-kun? You're fast.
+Dialogue: 0,0:17:33.91,0:17:36.72,Default,CHIHAYA,0,0,0,,Oh, not a bad idea.
+Dialogue: 0,0:17:36.72,0:17:39.59,Italics,TARO/I,0,0,0,,Sato-san is so fast,
+Dialogue: 0,0:17:39.59,0:17:45.02,Italics,TARO/I,0,0,0,,it might be too soon to use him while \Nwe're building up Todo-kun's confidence.
+Dialogue: 0,0:17:45.70,0:17:48.23,Default,CHIHAYA,0,0,0,,I won't hold back when I'm running.
+Dialogue: 0,0:17:48.63,0:17:51.73,Default,TODO,0,0,0,,There's no need. I'll nail you.
+Dialogue: 0,0:17:52.70,0:17:54.32,Default,SUZUKI,0,0,0,,Okay, here we go.
+Dialogue: 0,0:17:54.32,0:17:55.75,Default,TODO,0,0,0,,Thank you!
+Dialogue: 0,0:17:55.75,0:17:57.08,Default,SATO,0,0,0,,You can do it!
+Dialogue: 0,0:17:58.33,0:18:00.58,Default,SATO,0,0,0,,Oops! I messed up.
+Dialogue: 0,0:18:01.04,0:18:02.29,Default,SATO,0,0,0,,Sorry! Lemme do it again—
+Dialogue: 0,0:18:02.29,0:18:03.46,Italics,TARO/I,0,0,0,,He's running forward?
+Dialogue: 0,0:18:03.46,0:18:05.08,Italics,TARO/I,0,0,0,,Chihaya-kun, too?
+Dialogue: 0,0:18:05.08,0:18:06.65,Italics,TARO/I,0,0,0,,They're both so fast!
+Dialogue: 0,0:18:18.23,0:18:19.47,Default,KEI,0,0,0,,O-Out.
+Dialogue: 0,0:18:19.47,0:18:21.22,Default,KEI,0,0,0,,Out! Out!
+Dialogue: 0,0:18:21.22,0:18:22.80,Default,KEI,0,0,0,,Out!
+Dialogue: 0,0:18:22.80,0:18:24.22,Default,HARUKA,0,0,0,,That's "safe."
+Dialogue: 0,0:18:25.41,0:18:27.45,Default,TODO,0,0,0,,Don't go easy on me, idiot.
+Dialogue: 0,0:18:27.81,0:18:29.72,Default,TODO,0,0,0,,That was obviously safe.
+Dialogue: 0,0:18:30.91,0:18:35.28,Italics,TODO/I,0,0,0,,But the throw wasn't wild,\Neven with a baserunner.
+Dialogue: 0,0:18:36.51,0:18:40.45,Italics,TODO/I,0,0,0,,Until now, it felt like \Nno matter what I tried,
+Dialogue: 0,0:18:41.28,0:18:44.67,Italics,TODO/I,0,0,0,,the ball would sink and \Ndisappear into a bottomless pit.
+Dialogue: 0,0:18:46.67,0:18:50.38,Italics,TODO/I,0,0,0,,There really is a path \NI can move forward on.
+Dialogue: 0,0:18:50.38,0:18:52.00,Italics,TODO/I,0,0,0,,It's okay to move on.
+Dialogue: 0,0:18:53.63,0:18:55.21,Italics,TODO/I,0,0,0,,The rest is simple addition.
+Dialogue: 0,0:18:59.97,0:19:02.22,Default,SIGN,0,0,0,,{\bord0\shad0\b1\fnArial\blur0.3\fs13\fax-0.36\pos(446,78)\fry350\frz18.65}Insert Coins
+Dialogue: 0,0:19:01.55,0:19:04.74,Default,TAKASU,0,0,0,,Wow. What a batter.
+Dialogue: 0,0:19:04.73,0:19:07.73,Default,SIGN,0,0,0,,{\shad0\bord1.5\fay0.09\blur0.3\fs10\3c&HE8E8E2&\c&H777872&\pos(466,320.666)}Batting Place
+Dialogue: 0,0:19:04.74,0:19:06.06,Default,TAKASU,0,0,0,,He's crazy good.
+Dialogue: 0,0:19:31.73,0:19:35.87,Default,TAKASU,0,0,0,,Um, sorry if I'm wrong about this, but...
+Dialogue: 0,0:19:38.83,0:19:39.97,Default,TAKASU,0,0,0,,Is that you, Todo?
+Dialogue: 0,0:19:47.92,0:19:49.52,Default,TODO,0,0,0,,Takasu-senpai?
+Dialogue: 0,0:19:49.52,0:19:51.54,Default,TAKASU,0,0,0,,Yeah. It's been a while.
+Dialogue: 0,0:19:54.92,0:19:55.93,Default,TODO,0,0,0,,Yeah.
+Dialogue: 0,0:20:05.34,0:20:07.98,Default,TAKASU,0,0,0,,You turned Teitoku down, right?
+Dialogue: 0,0:20:08.60,0:20:11.78,Default,TAKASU,0,0,0,,I heard you got, like, 20 more offers.
+Dialogue: 0,0:20:11.78,0:20:13.74,Default,TAKASU,0,0,0,,Where are you now?
+Dialogue: 0,0:20:14.92,0:20:18.14,Default,TODO,0,0,0,,A public school called Kotesashi.
+Dialogue: 0,0:20:18.14,0:20:19.26,Default,TAKASU,0,0,0,,Oh.
+Dialogue: 0,0:20:19.26,0:20:20.80,Default,TAKASU,0,0,0,,Huh?! A {\i1}public{\i0} school?!
+Dialogue: 0,0:20:21.24,0:20:24.29,Default,TAKASU,0,0,0,,Kote-what?! Where even is that?
+Dialogue: 0,0:20:24.90,0:20:26.81,Default,TODO,0,0,0,,It's on the western edge of Tokyo.
+Dialogue: 0,0:20:27.20,0:20:29.39,Default,TAKASU,0,0,0,,What a waste!
+Dialogue: 0,0:20:29.39,0:20:32.49,Default,TAKASU,0,0,0,,Are you a dumbass?!\NTeitoku's manager must be bawling!
+Dialogue: 0,0:20:32.49,0:20:33.31,Default,TODO,0,0,0,,I'm sorry.
+Dialogue: 0,0:20:33.76,0:20:37.78,Default,TAKASU,0,0,0,,But you're here, so you're playing again?
+Dialogue: 0,0:20:38.53,0:20:41.31,Default,TODO,0,0,0,,Yeah. I'm playing again.
+Dialogue: 0,0:20:41.82,0:20:44.95,Default,TODO,0,0,0,,It really was pure coincidence, but...
+Dialogue: 0,0:20:48.68,0:20:51.31,Default,TODO,0,0,0,,I've met some interesting guys.
+Dialogue: 0,0:20:51.83,0:20:55.75,Default,TAKASU,0,0,0,,Man, you can still rip it\N like no one's business.
+Dialogue: 0,0:20:57.92,0:21:00.09,Default,TAKASU,0,0,0,,Okay, good.
+Dialogue: 0,0:21:00.55,0:21:03.67,Default,TAKASU,0,0,0,,I'm glad you have new friends.
+Dialogue: 0,0:21:03.67,0:21:06.60,Default,TAKASU,0,0,0,,The guys in my year \Nall went to different schools.
+Dialogue: 0,0:21:06.60,0:21:09.91,Default,TAKASU,0,0,0,,Some managed to be starters \Non their teams. Some didn't.
+Dialogue: 0,0:21:10.48,0:21:13.46,Default,TAKASU,0,0,0,,It's tough, but we all\N enjoy playing baseball.
+Dialogue: 0,0:21:13.79,0:21:17.33,Default,TAKASU,0,0,0,,And we made a promise to aim for Koshien.
+Dialogue: 0,0:21:19.41,0:21:23.31,Default,TAKASU,0,0,0,,To tell the truth, \NI was worried about you.
+Dialogue: 0,0:21:23.82,0:21:26.97,Default,TAKASU,0,0,0,,We couldn't get a hold of you \Nafter you left the team.
+Dialogue: 0,0:21:27.63,0:21:30.03,Default,TAKASU,0,0,0,,We've all been worried about you.
+Dialogue: 0,0:21:32.20,0:21:34.83,Default,TAKASU,0,0,0,,It was no one's fault, right?
+Dialogue: 0,0:21:36.20,0:21:39.86,Default,TAKASU,0,0,0,,So I might get a chance to face you\N in the championship, huh?
+Dialogue: 0,0:21:39.86,0:21:41.22,Default,TAKASU,0,0,0,,That's great news.
+Dialogue: 0,0:21:42.70,0:21:47.60,Default,TAKASU,0,0,0,,C'mon, public school player. \NLook at me already.
+Dialogue: 0,0:21:48.07,0:21:49.55,Default,TAKASU,0,0,0,,You gotta say it again.
+Dialogue: 0,0:21:49.55,0:21:52.85,Default,TAKASU,0,0,0,,"That's {\i1}Mr.{\i0} Aoi Todo to you, dunce!"
+Dialogue: 0,0:21:53.43,0:21:56.72,Default,TAKASU,0,0,0,,You'd better give me your digits later.
+Dialogue: 0,0:21:58.42,0:22:01.87,Default,TAKASU,0,0,0,,I'm your senior, you know. \NDon't just ignore me.
+Dialogue: 0,0:22:05.44,0:22:06.97,Default,TODO,0,0,0,,I'm sorry.
+Dialogue: 0,0:23:40.54,0:23:41.96,Default,KEI,0,0,0,,Center fielder?
+Dialogue: 0,0:23:41.96,0:23:45.30,Default,KEI,0,0,0,,Where can I find a lively center fielder?
+Dialogue: 0,0:23:45.30,0:23:47.68,Default,CHIHAYA,0,0,0,,Want to observe? \NWe have a rental glove, too.
+Dialogue: 0,0:23:47.68,0:23:48.71,Default,TSUCHIYA,0,0,0,,Oh, no, I don't...
+Dialogue: 0,0:23:48.71,0:23:51.09,Default,TODO,0,0,0,,Okay, let's start with some training runs!
+Dialogue: 0,0:23:51.34,0:23:54.97,Default,SIGN,0,0,0,,{\fad(500,0)\fs20\bord1\blur3\shad0\1c&H1F1F20&\3c&H1F1F20&\pos(224.667,311.333)}3D Baseball Isn't Really My Thing...
+Dialogue: 1,0:23:51.34,0:23:54.97,Default,SIGN,0,0,0,,{\fad(500,0)\fs20\bord1.2\blur0.3\shad0\3c&H1F1F20&\c&HFBFDFE&\pos(224.667,311.333)}3D Baseball Isn't Really My Thing...
+Dialogue: 0,0:23:51.65,0:23:54.93,Top,TSUCHIYA,0,0,0,,N-Next time: "3D Baseball \NIsn't Really My Thing..."
+
