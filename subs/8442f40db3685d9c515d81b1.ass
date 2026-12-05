@@ -1,0 +1,199 @@
+[Script Info]
+; Edited by ToonsHub
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: screen,Noto Sans,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
+Style: 5-normal,Noto Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,0,5,10,10,5,1
+Style: Default,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,96,96,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.56,0:00:32.08,screen,,0,0,0,,{\pos(960,390)\an5\fs60\fad(0,0)\c&H000000&\b1}Adapted from Qidian's novel Ancient Supreme\Nby Tai Yi Sheng Shui
+Dialogue: 0,0:02:15.00,0:02:19.16,screen,,0,0,0,,{\pos(960,270)\fad(740,460)\fs96\t(0,3620,\fs125)\c&HF4FFFF&\b1}Ancient Supreme\N{\fs70\t(0,3620,\fs75)}the Legend of Li Yunxiao
+Dialogue: 0,0:02:20.24,0:02:23.24,screen,,0,0,0,,{\fad(480,480)\fs72\an5\bord0\shad0\pos(960,420)\c&HE5E5E5&\b1}Episode 3
+Dialogue: 0,0:02:49.00,0:02:49.56,5-normal,,0,0,0,,{\fs80\fad(50,0)\bord0\shad0\pos(960,98)\b1}Three
+Dialogue: 0,0:02:57.48,0:03:02.00,5-normal,,0,0,0,,{\c&HDDF6FF&\fad(600,0)\b1\bord3\3c&H5089AA&\pos(1366.4,300.4)\frz358.5}Tyrant Body Art\N{\fs64}First Form: Moon Sun
+Dialogue: 0,0:03:48.04,0:03:48.64,5-normal,signs,0,0,0,,{\fs80\fad(0,0)\bord0\shad0\pos(960,80)\b1}Three
+Dialogue: 0,0:03:48.72,0:03:49.84,5-normal,signs,0,0,0,,{\fs80\fad(0,0)\bord0\shad0\pos(960,80)\b1}Ten
+Dialogue: 0,0:04:28.12,0:04:29.44,5-normal,signs,0,0,0,,{\an6\fs64\fad(450,0)\bord0\shad0\c&HEEEFED&\pos(492.143,658)\b1}Meng Wu\N{\fs65}a student of\Nthe Luolan Academy
+Dialogue: 0,0:04:45.28,0:04:47.64,5-normal,signs,0,0,0,,{\fs60\bord0\shad0\c&H2A6BCC&\move(966,249,966,193.6,20,2340)\3c&H20294A&\b1}Gravity Training Room
+Dialogue: 0,0:08:08.44,0:08:10.68,5-normal,signs,0,0,0,,{\fs72\bord4\shad0\c&HDBEAFC&\3c&H4746EC&\move(891.2,145.2,873.6,95.6,20,2220)\b1}Thirteen
+Dialogue: 0,0:08:54.40,0:08:56.12,5-normal,signs,0,0,0,,{\an6\fs64\fad(570,0)\bord0\shad0\c&HF7F4F9&\pos(544.714,634.571)\b1}Lan Xuan\N{\fs65}of the Lan Family
+Dialogue: 0,0:09:17.04,0:09:18.92,5-normal,signs,0,0,0,,{\fad(0,400)\fs56\bord3\shad0\c&H060611&\3c&H6197C7&\pos(969.6,48.8)\b1}Challenge Letter
+Dialogue: 0,0:02:30.92,0:02:31.98,Default,,0,0,0,,This demonic energy
+Dialogue: 0,0:02:32.14,0:02:33.82,Default,,0,0,0,,has completely fused with my soul.
+Dialogue: 0,0:02:34.52,0:02:36.04,Default,,0,0,0,,If not for the Great Divine Art protecting me,
+Dialogue: 0,0:02:36.46,0:02:37.72,Default,,0,0,0,,I could not have recovered my past memories
+Dialogue: 0,0:02:38.14,0:02:39.63,Default,,0,0,0,,even after another fifteen years.
+Dialogue: 0,0:02:39.97,0:02:41.21,Default,,0,0,0,,This body's too weak.
+Dialogue: 0,0:02:41.51,0:02:42.44,Default,,0,0,0,,My meridians aren't open.
+Dialogue: 0,0:02:42.70,0:02:43.92,Default,,0,0,0,,I can't cultivate energy yet.
+Dialogue: 0,0:02:44.14,0:02:45.32,Default,,0,0,0,,I'd better temper my body first.
+Dialogue: 0,0:02:52.06,0:02:53.30,Default,,0,0,0,,Triple gravity.
+Dialogue: 0,0:02:53.72,0:02:54.38,Default,,0,0,0,,Not bad.
+Dialogue: 0,0:03:16.62,0:03:17.45,Default,,0,0,0,,It hurts...
+Dialogue: 0,0:03:23.22,0:03:25.27,Default,,0,0,0,,No wonder it's the ultimate body-tempering technique.
+Dialogue: 0,0:03:25.47,0:03:26.63,Default,,0,0,0,,This thing is brutal.
+Dialogue: 0,0:03:27.35,0:03:29.36,Default,,0,0,0,,It felt like my whole body was tearing apart.
+Dialogue: 0,0:03:30.63,0:03:34.06,Default,,0,0,0,,Everyone knows the Ten Martial Emperors
+Dialogue: 0,0:03:34.70,0:03:35.74,Default,,0,0,0,,ruled their era.
+Dialogue: 0,0:03:36.18,0:03:38.02,Default,,0,0,0,,But they don't know Old Tyrant
+Dialogue: 0,0:03:38.02,0:03:39.85,Default,,0,0,0,,was the strongest of them all.
+Dialogue: 0,0:03:40.02,0:03:40.94,Default,,0,0,0,,With this technique,
+Dialogue: 0,0:03:41.14,0:03:42.37,Default,,0,0,0,,he could shatter stars with a single punch.
+Dialogue: 0,0:03:42.74,0:03:43.35,Default,,0,0,0,,Not enough.
+Dialogue: 0,0:03:43.48,0:03:44.54,Default,,0,0,0,,Nowhere near enough.
+Dialogue: 0,0:03:45.30,0:03:46.46,Default,,0,0,0,,Tenfold gravity!
+Dialogue: 0,0:04:07.25,0:04:08.27,Default,,0,0,0,,If Tyrant could master it,
+Dialogue: 0,0:04:08.72,0:04:09.34,Default,,0,0,0,,so can I!
+Dialogue: 0,0:04:12.38,0:04:13.31,Default,,0,0,0,,Again!
+Dialogue: 0,0:04:16.06,0:04:18.88,Default,,0,0,0,,Getting a Gravity Room is harder than leveling up.
+Dialogue: 0,0:04:19.08,0:04:20.54,Default,,0,0,0,,I've been waiting all day.
+Dialogue: 0,0:04:21.95,0:04:22.74,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:04:23.00,0:04:23.92,Default,,0,0,0,,This is ridiculous.
+Dialogue: 0,0:04:31.32,0:04:32.03,Default,,0,0,0,,Hey, junior Meng Wu.
+Dialogue: 0,0:04:33.15,0:04:34.14,Default,,0,0,0,,I'm up next.
+Dialogue: 0,0:04:34.42,0:04:34.94,Default,,0,0,0,,You can have my spot.
+Dialogue: 0,0:04:36.53,0:04:37.70,Default,,0,0,0,,Thanks,
+Dialogue: 0,0:04:38.10,0:04:39.46,Default,,0,0,0,,but I'll wait my turn.
+Dialogue: 0,0:04:40.22,0:04:40.74,Default,,0,0,0,,Come on.
+Dialogue: 0,0:04:41.14,0:04:43.14,Default,,0,0,0,,I'd be happy to save you some time.
+Dialogue: 0,0:04:43.77,0:04:44.77,Default,,0,0,0,,I'm not in a rush anyway.
+Dialogue: 0,0:04:48.29,0:04:48.90,Default,,0,0,0,,Look!
+Dialogue: 0,0:04:49.10,0:04:51.49,Default,,0,0,0,,Training Room 13 finally opened!
+Dialogue: 0,0:04:53.00,0:04:54.78,Default,,0,0,0,,That room's been occupied for three days.
+Dialogue: 0,0:04:54.98,0:04:56.02,Default,,0,0,0,,Who's inside?
+Dialogue: 0,0:04:58.95,0:04:59.50,Default,,0,0,0,,That's impossible.
+Dialogue: 0,0:05:00.02,0:05:01.22,Default,,0,0,0,,Guild rules say
+Dialogue: 0,0:05:01.40,0:05:03.70,Default,,0,0,0,,no one can use it more than four hours.
+Dialogue: 0,0:05:03.85,0:05:05.13,Default,,0,0,0,,How could anyone stay for three whole days?
+Dialogue: 0,0:05:05.13,0:05:05.94,Default,,0,0,0,,Quiet!
+Dialogue: 0,0:05:06.34,0:05:07.31,Default,,0,0,0,,You don't know anything.
+Dialogue: 0,0:05:07.94,0:05:09.36,Default,,0,0,0,,Only honored alchemists
+Dialogue: 0,0:05:09.78,0:05:11.30,Default,,0,0,0,,can get that kind of privilege.
+Dialogue: 0,0:05:11.94,0:05:13.09,Default,,0,0,0,,The Gravity Training Room
+Dialogue: 0,0:05:13.46,0:05:16.06,Default,,0,0,0,,was built by alchemists using supreme runes.
+Dialogue: 0,0:05:16.58,0:05:18.55,Default,,0,0,0,,We're fortunate, as they even allow
+Dialogue: 0,0:05:18.82,0:05:20.06,Default,,0,0,0,,warriors like us to use it.
+Dialogue: 0,0:05:21.96,0:05:22.65,Default,,0,0,0,,Stay in line.
+Dialogue: 0,0:05:23.15,0:05:25.82,Default,,0,0,0,,Don't let the alchemists think we have no manners.
+Dialogue: 0,0:05:33.90,0:05:35.26,Default,,0,0,0,,Greetings, Master Alchemist.
+Dialogue: 0,0:05:42.17,0:05:43.00,Default,,0,0,0,,Li Yunxiao?
+Dialogue: 0,0:05:47.61,0:05:48.43,Default,,0,0,0,,Li Yunxiao!
+Dialogue: 0,0:05:48.61,0:05:49.54,Default,,0,0,0,,What happened to you?
+Dialogue: 0,0:05:49.94,0:05:50.94,Default,,0,0,0,,Are you hurt?
+Dialogue: 0,0:05:52.35,0:05:53.06,Default,,0,0,0,,She is...
+Dialogue: 0,0:05:53.56,0:05:54.20,Default,,0,0,0,,Meng Wu?
+Dialogue: 0,0:05:58.08,0:05:59.27,Default,,0,0,0,,Before I regained my memories,
+Dialogue: 0,0:05:59.50,0:06:00.85,Default,,0,0,0,,I think I saved her once.
+Dialogue: 0,0:06:01.63,0:06:02.46,Default,,0,0,0,,Looks like
+Dialogue: 0,0:06:02.66,0:06:03.82,Default,,0,0,0,,she's got a thing for me.
+Dialogue: 0,0:06:05.94,0:06:07.02,Default,,0,0,0,,Why is it you?
+Dialogue: 0,0:06:07.22,0:06:08.42,Default,,0,0,0,,Got a problem with that?
+Dialogue: 0,0:06:09.43,0:06:10.62,Default,,0,0,0,,You're not even an alchemist.
+Dialogue: 0,0:06:10.89,0:06:12.35,Default,,0,0,0,,How dare you hog the room for three days?
+Dialogue: 0,0:06:13.06,0:06:14.21,Default,,0,0,0,,Mind your own business.
+Dialogue: 0,0:06:14.56,0:06:15.22,Default,,0,0,0,,You!
+Dialogue: 0,0:06:15.94,0:06:16.66,Default,,0,0,0,,Enough.
+Dialogue: 0,0:06:17.18,0:06:18.79,Default,,0,0,0,,I'm sure Li Yunxiao has his reasons.
+Dialogue: 0,0:06:19.36,0:06:20.06,Default,,0,0,0,,Li Yunxiao,
+Dialogue: 0,0:06:20.41,0:06:22.98,Default,,0,0,0,,you must have used your family's pull to hog the room!
+Dialogue: 0,0:06:23.39,0:06:24.98,Default,,0,0,0,,You owe everyone an explanation.
+Dialogue: 0,0:06:27.25,0:06:27.90,Default,,0,0,0,,That's right!
+Dialogue: 0,0:06:28.06,0:06:29.46,Default,,0,0,0,,Explain yourself!
+Dialogue: 0,0:06:30.94,0:06:33.15,Default,,0,0,0,,You openly broke the Alchemist Guild's rules.
+Dialogue: 0,0:06:33.69,0:06:35.77,Default,,0,0,0,,Even the Li family can't protect you now!
+Dialogue: 0,0:06:38.34,0:06:39.18,Default,,0,0,0,,So what do you want?
+Dialogue: 0,0:06:39.66,0:06:40.51,Default,,0,0,0,,Get on your knees and apologize.
+Dialogue: 0,0:06:40.99,0:06:42.28,Default,,0,0,0,,Or I'll drag you to the guild supervisor!
+Dialogue: 0,0:06:42.58,0:06:43.42,Default,,0,0,0,,You know what will happen then.
+Dialogue: 0,0:06:48.50,0:06:49.81,Default,,0,0,0,,Once this punk kneels,
+Dialogue: 0,0:06:50.06,0:06:51.14,Default,,0,0,0,,he'll be humiliated for good.
+Dialogue: 0,0:06:51.62,0:06:53.06,Default,,0,0,0,,Meng Wu will definitely want nothing to do with him.
+Dialogue: 0,0:06:53.68,0:06:54.34,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:06:54.54,0:06:55.90,Default,,0,0,0,,I was born with stubborn knees.
+Dialogue: 0,0:06:56.18,0:06:56.86,Default,,0,0,0,,They don't bend.
+Dialogue: 0,0:06:58.58,0:06:59.38,Default,,0,0,0,,I'll help you with that.
+Dialogue: 0,0:07:01.42,0:07:02.23,Default,,0,0,0,,Tiger Taming Fist?
+Dialogue: 0,0:07:02.95,0:07:04.14,Default,,0,0,0,,Looks impressive.
+Dialogue: 0,0:07:04.58,0:07:05.94,Default,,0,0,0,,But it's all show. No substance.
+Dialogue: 0,0:07:06.36,0:07:07.02,Default,,0,0,0,,It's not lethal at all.
+Dialogue: 0,0:07:07.90,0:07:08.48,Default,,0,0,0,,Trash!
+Dialogue: 0,0:07:08.70,0:07:10.22,Default,,0,0,0,,You're about to die, yet you're still talking big!
+Dialogue: 0,0:07:10.51,0:07:12.09,Default,,0,0,0,,Watch my Tiger's Roar Shakes the Mountains!
+Dialogue: 0,0:07:12.30,0:07:13.74,Default,,0,0,0,,I'll shatter every meridian in your body!
+Dialogue: 0,0:07:14.94,0:07:15.74,Default,,0,0,0,,Watch out!
+Dialogue: 0,0:07:20.14,0:07:20.75,Default,,0,0,0,,What's
+Dialogue: 0,0:07:20.98,0:07:21.66,Default,,0,0,0,,going on?
+Dialogue: 0,0:07:22.02,0:07:23.06,Default,,0,0,0,,Why do I suddenly feel like something's wrong?
+Dialogue: 0,0:07:23.22,0:07:24.94,Default,,0,0,0,,It's like I'm walking into a trap.
+Dialogue: 0,0:07:25.45,0:07:25.83,Default,,0,0,0,,Right...
+Dialogue: 0,0:07:26.02,0:07:26.66,Default,,0,0,0,,Just my imagination.
+Dialogue: 0,0:07:26.79,0:07:27.66,Default,,0,0,0,,It has to be.
+Dialogue: 0,0:07:27.78,0:07:28.74,Default,,0,0,0,,Die now!
+Dialogue: 0,0:07:29.06,0:07:29.93,Default,,0,0,0,,Tiger's Roar!
+Dialogue: 0,0:07:35.90,0:07:37.17,Default,,0,0,0,,If you love kneeling so much,
+Dialogue: 0,0:07:37.38,0:07:38.79,Default,,0,0,0,,then kneel for everyone to see!
+Dialogue: 0,0:07:42.23,0:07:42.91,Default,,0,0,0,,That's...
+Dialogue: 0,0:07:43.24,0:07:44.06,Default,,0,0,0,,Impossible!
+Dialogue: 0,0:07:44.81,0:07:45.82,Default,,0,0,0,,I'm at the One Origin Realm!
+Dialogue: 0,0:07:46.30,0:07:47.45,Default,,0,0,0,,How could I lose?
+Dialogue: 0,0:07:48.58,0:07:49.53,Default,,0,0,0,,Li Yunxiao!
+Dialogue: 0,0:07:49.86,0:07:50.82,Default,,0,0,0,,I will never let...
+Dialogue: 0,0:07:51.33,0:07:51.87,Default,,0,0,0,,Hmph.
+Dialogue: 0,0:07:52.94,0:07:53.65,Default,,0,0,0,,That look...
+Dialogue: 0,0:07:54.02,0:07:54.86,Default,,0,0,0,,What was that?
+Dialogue: 0,0:07:55.09,0:07:56.26,Default,,0,0,0,,Just one glance,
+Dialogue: 0,0:07:56.49,0:07:57.74,Default,,0,0,0,,and it felt like I was staring into the abyss.
+Dialogue: 0,0:07:57.74,0:07:58.30,Default,,0,0,0,,Meng Wu.
+Dialogue: 0,0:07:59.42,0:07:59.96,Default,,0,0,0,,See you around.
+Dialogue: 0,0:08:00.90,0:08:02.34,Default,,0,0,0,,How is he this strong?
+Dialogue: 0,0:08:02.76,0:08:03.28,Default,,0,0,0,,Could it be
+Dialogue: 0,0:08:03.62,0:08:04.64,Default,,0,0,0,,he's already a warrior?
+Dialogue: 0,0:08:15.60,0:08:16.86,Default,,0,0,0,,What kind of monster is he?
+Dialogue: 0,0:08:17.50,0:08:19.56,Default,,0,0,0,,What happened to him over the last three days?
+Dialogue: 0,0:08:30.74,0:08:31.26,Default,,0,0,0,,Young Master Yunxiao!
+Dialogue: 0,0:08:31.57,0:08:31.99,Default,,0,0,0,,You must leave now!
+Dialogue: 0,0:08:32.52,0:08:33.20,Default,,0,0,0,,What's got you
+Dialogue: 0,0:08:33.20,0:08:33.74,Default,,0,0,0,,so worked up?
+Dialogue: 0,0:08:34.55,0:08:36.04,Default,,0,0,0,,Three days ago, you crippled Lan Fei.
+Dialogue: 0,0:08:36.23,0:08:38.50,Default,,0,0,0,,Lan Xuan, his elder brother, has been looking\Nall over for you.
+Dialogue: 0,0:08:38.50,0:08:39.90,Default,,0,0,0,,Beat the little one, the big one shows up.
+Dialogue: 0,0:08:39.90,0:08:41.25,Default,,0,0,0,,Beat the big one, the old one comes next.
+Dialogue: 0,0:08:41.46,0:08:43.26,Default,,0,0,0,,Why is it always the same old routine?
+Dialogue: 0,0:08:46.31,0:08:47.22,Default,,0,0,0,,Is that all?
+Dialogue: 0,0:08:47.60,0:08:48.78,Default,,0,0,0,,Li Yunxiao!
+Dialogue: 0,0:08:56.49,0:08:56.98,Default,,0,0,0,,What?
+Dialogue: 0,0:08:57.20,0:08:58.46,Default,,0,0,0,,Your Lan family can't handle losing?
+Dialogue: 0,0:08:58.94,0:09:00.00,Default,,0,0,0,,His aura is steady.
+Dialogue: 0,0:09:00.25,0:09:01.20,Default,,0,0,0,,He's at the Peak of One Origin Realm.
+Dialogue: 0,0:09:01.74,0:09:02.58,Default,,0,0,0,,Of course not.
+Dialogue: 0,0:09:02.84,0:09:03.87,Default,,0,0,0,,A fair fight is a fair fight.
+Dialogue: 0,0:09:03.93,0:09:04.76,Default,,0,0,0,,Everyone accepts the outcome.
+Dialogue: 0,0:09:04.76,0:09:06.26,Default,,0,0,0,,Even if Lan Fei
+Dialogue: 0,0:09:06.38,0:09:07.34,Default,,0,0,0,,had died instead,
+Dialogue: 0,0:09:07.34,0:09:08.58,Default,,0,0,0,,I wouldn't complain.
+Dialogue: 0,0:09:08.70,0:09:09.54,Default,,0,0,0,,But...
+Dialogue: 0,0:09:09.68,0:09:10.66,Default,,0,0,0,,The Lan family's honor
+Dialogue: 0,0:09:10.80,0:09:11.95,Default,,0,0,0,,must be upheld.
+Dialogue: 0,0:09:12.11,0:09:13.44,Default,,0,0,0,,Today, I stand for the Lan family
+Dialogue: 0,0:09:13.49,0:09:14.50,Default,,0,0,0,,and challenge you!
+Dialogue: 0,0:09:15.98,0:09:16.86,Default,,0,0,0,,Will you accept
+Dialogue: 0,0:09:17.15,0:09:18.36,Default,,0,0,0,,this challenge?
+Comment: 0,0:03:37.98,0:03:40.82,screen,,0,0,0,,{\c&HDDF6FF&\b1\bord2\blur4\3c&H5089AA&\frz357.7\move(1972,324,1300,314,20,260)}Tyrant Body Art\N{\fs64}First Form: Moon Sun
+Comment: 0,0:04:02.50,0:04:03.62,screen,,0,0,0,,{\c&HDDF6FF&\b1\bord2\blur4\fs64\3c&H5089AA&\pos(1576,280)}Tyrant Body Art\N{\fs60}First Form: Moon Sun
+Comment: 0,0:04:15.70,0:04:18.62,screen,,0,0,0,,{\shad3\fs64\c&H162A6D&\b0\pos(792,164.667)\frz1.726\4c&H0D143B&}Gravity Training Room
+Comment: 0,0:04:45.26,0:04:47.62,screen,,0,0,0,,{\fs56\bord3\c&HBDD0FC&\3c&H565AEC&\t(500,540,\c&H88F5C7&\3c&H48C19B&)\move(682.971,504,638.171,500.8,20,2340)\b1}Thirteen
+Comment: 0,0:04:56.14,0:04:59.82,screen,,0,0,0,,{\fs56\bord3\c&HEEFFF8&\3c&H46DE9C&\move(577.6,444.8,683.2,489.6,540,1820)\b1}Thirteen
+Comment: 0,0:04:57.34,0:04:59.82,screen,,0,0,0,,{\fs64\c&H1759B9&\frz359.3\move(1028.8,121.6,1008,267.2,20,620)}Gravity Training Room
+Comment: 0,0:08:06.74,0:08:07.14,screen,,0,0,0,,{\fs56\bord2\blur2\c&H9FFFCC&\3c&H6CD3A1&\frz345.7\pos(1059.2,248)}Thirteen
+Comment: 0,0:08:07.86,0:08:10.66,screen,,0,0,0,,{\fs56\bord2\blur2\c&H9FFFCC&\3c&H6CD3A1&\frz347\t(540,580,\frz0\c&HD7E7FB&\3c&H494BEF&\fs100)\b1\move(1057.6,235.2,875.2,134.4,540,580)}Thirteen
+

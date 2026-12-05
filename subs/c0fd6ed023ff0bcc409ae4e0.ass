@@ -1,0 +1,206 @@
+[Script Info]
+; Edited by ToonsHub
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: screen,Noto Sans,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
+Style: 4-normal,Noto Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,0,4,10,10,5,1
+Style: 5-normal,Noto Sans,52,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.6,0,5,10,10,5,1
+Style: Default,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,96,96,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.56,0:00:32.08,screen,,0,0,0,,{\pos(960,390)\an5\fs60\fad(0,0)\c&H000000&\b1}Adapted from Qidian's novel Ancient Supreme\Nby Tai Yi Sheng Shui
+Dialogue: 0,0:02:15.00,0:02:19.16,screen,,0,0,0,,{\pos(960,270)\fad(740,460)\fs96\t(0,3620,\fs125)\c&HF4FFFF&\b1}Ancient Supreme\N{\fs70\t(0,3620,\fs75)}the Legend of Li Yunxiao
+Dialogue: 0,0:02:20.24,0:02:23.24,screen,,0,0,0,,{\fad(480,480)\fs72\an5\bord0\shad0\pos(960,420)\c&HE5E5E5&\b1}Episode 2
+Dialogue: 0,0:05:05.16,0:05:08.04,5-normal,signs,0,0,0,,{\an4\fs56\bord3\shad0\c&HE3C731&\3c&H726760&\move(898,576,1000,576,20,2860)\b1}Alchemist Guild\NTianshui Branch
+Dialogue: 0,0:05:54.76,0:05:55.80,4-normal,,0,0,0,,{\c&H1C2F3C&\fad(0,300)\bord3\fs56\3c&H95B6C5&\b1\pos(404.571,82.571)}Herb List
+Dialogue: 0,0:06:00.84,0:06:03.60,5-normal,signs,0,0,0,,{\an6\fs64\fad(610,0)\bord0\shad0\c&HDDDDDD&\pos(1547.4,182)\b1}Jia Rong\N{\fs65}First-Tier Alchemist
+Dialogue: 0,0:06:33.40,0:06:34.68,screen,,0,0,0,,{\b1\bord5\c&H9ED0EA&\frz352.8\fs80\move(1100.8,344,1038.4,212.8,340,900)\3c&H222146&}One
+Dialogue: 0,0:08:33.88,0:08:35.72,5-normal,,0,0,0,,{\bord3\fs64\shad0\c&H215063&\3c&HB1AD6E&\move(958.666,515.333,958.666,566.333,20,1820)\b1}Li Residence
+Dialogue: 0,0:08:39.00,0:08:42.04,5-normal,signs,0,0,0,,{\an6\fs64\fad(610,610)\bord0\shad0\c&HEBEBEC&\pos(1628,650)\b1}Li Yi\N{\fs65}the Acting Head\Nof the Li Family
+Dialogue: 0,0:02:27.46,0:02:29.62,Default,,0,0,0,,I didn't expect this body to be this weak.
+Dialogue: 0,0:02:29.88,0:02:31.29,Default,,0,0,0,,Even dodging that attack took everything I had.
+Dialogue: 0,0:02:31.90,0:02:32.77,Default,,0,0,0,,Well, Young Master Li.
+Dialogue: 0,0:02:32.90,0:02:34.62,Default,,0,0,0,,So you've been studying alchemy, too.
+Dialogue: 0,0:02:34.87,0:02:35.92,Default,,0,0,0,,Now that's a surprise.
+Dialogue: 0,0:02:35.92,0:02:38.29,Default,,0,0,0,,You don't actually think a cripple with blocked meridians
+Dialogue: 0,0:02:38.29,0:02:39.49,Default,,0,0,0,,can become an alchemist, do you?
+Dialogue: 0,0:02:40.24,0:02:42.22,Default,,0,0,0,,Who's got nothing better to do?
+Dialogue: 0,0:02:42.70,0:02:43.02,Default,,0,0,0,,He...
+Dialogue: 0,0:02:43.14,0:02:44.14,Default,,0,0,0,,He's dissing you, boss!
+Dialogue: 0,0:02:45.74,0:02:47.14,Default,,0,0,0,,He called you a bored little b*stard.
+Dialogue: 0,0:02:47.74,0:02:48.58,Default,,0,0,0,,You're asking for it!
+Dialogue: 0,0:02:51.87,0:02:52.38,Default,,0,0,0,,Stop!
+Dialogue: 0,0:02:53.49,0:02:53.94,Default,,0,0,0,,Lan Fei.
+Dialogue: 0,0:02:54.62,0:02:55.46,Default,,0,0,0,,Don't forget
+Dialogue: 0,0:02:55.54,0:02:56.60,Default,,0,0,0,,Rule Three of the academy.
+Dialogue: 0,0:02:56.86,0:02:58.06,Default,,0,0,0,,Anyone who fights will be expelled.
+Dialogue: 0,0:02:58.22,0:02:59.22,Default,,0,0,0,,Your Highness.
+Dialogue: 0,0:02:59.38,0:03:01.26,Default,,0,0,0,,I only wanted a friendly spar with Li Yunxiao.
+Dialogue: 0,0:03:02.46,0:03:04.18,Default,,0,0,0,,A Five-Color Void Stone?
+Dialogue: 0,0:03:04.72,0:03:07.30,Default,,0,0,0,,This will be a huge help to my body.
+Dialogue: 0,0:03:07.66,0:03:08.58,Default,,0,0,0,,A spar is fine,
+Dialogue: 0,0:03:08.93,0:03:10.22,Default,,0,0,0,,but let's make it interesting.
+Dialogue: 0,0:03:10.64,0:03:11.40,Default,,0,0,0,,If you lose,
+Dialogue: 0,0:03:11.70,0:03:12.66,Default,,0,0,0,,that jade pendant is mine.
+Dialogue: 0,0:03:13.22,0:03:14.18,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:03:14.86,0:03:16.84,Default,,0,0,0,,That's my family's heirloom.
+Dialogue: 0,0:03:17.30,0:03:18.50,Default,,0,0,0,,Who do you think you are
+Dialogue: 0,0:03:19.05,0:03:20.35,Default,,0,0,0,,to ask for it?
+Dialogue: 0,0:03:21.38,0:03:22.46,Default,,0,0,0,,If you're too scared,
+Dialogue: 0,0:03:22.84,0:03:24.08,Default,,0,0,0,,then get lost.
+Dialogue: 0,0:03:24.62,0:03:26.18,Default,,0,0,0,,If you lay a hand on me,
+Dialogue: 0,0:03:26.38,0:03:27.44,Default,,0,0,0,,I'll report you to the headmaster.
+Dialogue: 0,0:03:28.74,0:03:30.81,Default,,0,0,0,,The Lan and Li families have always been enemies.
+Dialogue: 0,0:03:31.42,0:03:33.38,Default,,0,0,0,,I couldn't touch you before,
+Dialogue: 0,0:03:33.76,0:03:35.63,Default,,0,0,0,,but since you're asking for it...
+Dialogue: 0,0:03:35.98,0:03:36.78,Default,,0,0,0,,Fine.
+Dialogue: 0,0:03:37.26,0:03:38.38,Default,,0,0,0,,I'll take the bet!
+Dialogue: 0,0:03:40.36,0:03:41.06,Default,,0,0,0,,Li Yunxiao,
+Dialogue: 0,0:03:41.06,0:03:41.74,Default,,0,0,0,,have you lost your mind?
+Dialogue: 0,0:03:41.94,0:03:42.98,Default,,0,0,0,,He's at the Seven Meridian Realm.
+Dialogue: 0,0:03:44.47,0:03:45.02,Default,,0,0,0,,Relax.
+Dialogue: 0,0:03:45.53,0:03:46.23,Default,,0,0,0,,I'll be fine.
+Dialogue: 0,0:03:51.98,0:03:52.78,Default,,0,0,0,,Li Yunxiao,
+Dialogue: 0,0:03:53.01,0:03:54.76,Default,,0,0,0,,if you kneel and beg now...
+Dialogue: 0,0:03:54.76,0:03:55.84,Default,,0,0,0,,You sure talk a lot.
+Dialogue: 0,0:03:57.46,0:03:58.34,Default,,0,0,0,,This strike
+Dialogue: 0,0:03:58.70,0:04:00.01,Default,,0,0,0,,will be your last!
+Dialogue: 0,0:04:03.46,0:04:05.49,Default,,0,0,0,,The boss is using the Lan family's signature move!
+Dialogue: 0,0:04:05.86,0:04:07.11,Default,,0,0,0,,Li Yunxiao's dead.
+Dialogue: 0,0:04:07.95,0:04:09.19,Default,,0,0,0,,My cultivation is gone,
+Dialogue: 0,0:04:09.60,0:04:10.86,Default,,0,0,0,,but my eyes aren't.
+Dialogue: 0,0:04:13.00,0:04:14.79,Default,,0,0,0,,A rookie below the One Origin Realm...
+Dialogue: 0,0:04:15.42,0:04:16.26,Default,,0,0,0,,This sword technique
+Dialogue: 0,0:04:16.30,0:04:17.57,Default,,0,0,0,,is full of openings.
+Dialogue: 0,0:04:19.76,0:04:21.36,Default,,0,0,0,,My path to invincibility
+Dialogue: 0,0:04:21.71,0:04:23.66,Default,,0,0,0,,starts with crushing you.
+Dialogue: 0,0:04:55.58,0:04:56.27,Default,,0,0,0,,This jade pendant...
+Dialogue: 0,0:04:56.62,0:04:57.18,Default,,0,0,0,,It belongs to me now.
+Dialogue: 0,0:05:16.46,0:05:18.37,Default,,0,0,0,,Welcome to the Alchemist Guild.
+Dialogue: 0,0:05:18.78,0:05:19.97,Default,,0,0,0,,How may I assist you?
+Dialogue: 0,0:05:20.90,0:05:21.63,Default,,0,0,0,,I'm looking for Yang Di.
+Dialogue: 0,0:05:22.02,0:05:22.67,Default,,0,0,0,,Yang Di?
+Dialogue: 0,0:05:22.98,0:05:23.57,Default,,0,0,0,,Yang...
+Dialogue: 0,0:05:23.70,0:05:24.02,Default,,0,0,0,,You...
+Dialogue: 0,0:05:24.02,0:05:24.38,Default,,0,0,0,,You mean...
+Dialogue: 0,0:05:24.50,0:05:26.85,Default,,0,0,0,,Former Guild President Yang Di?
+Dialogue: 0,0:05:26.98,0:05:27.87,Default,,0,0,0,,Former president?
+Dialogue: 0,0:05:28.74,0:05:29.89,Default,,0,0,0,,So he's not here?
+Dialogue: 0,0:05:30.80,0:05:32.26,Default,,0,0,0,,He was the guild president
+Dialogue: 0,0:05:32.26,0:05:33.89,Default,,0,0,0,,fifteen years ago.
+Dialogue: 0,0:05:34.82,0:05:36.02,Default,,0,0,0,,Fifteen years ago?
+Dialogue: 0,0:05:36.50,0:05:38.61,Default,,0,0,0,,So he left
+Dialogue: 0,0:05:39.22,0:05:40.08,Default,,0,0,0,,right after I was reborn.
+Dialogue: 0,0:05:40.66,0:05:42.06,Default,,0,0,0,,What was Yang Di thinking?
+Dialogue: 0,0:05:43.02,0:05:44.15,Default,,0,0,0,,I told him over and over,
+Dialogue: 0,0:05:44.44,0:05:45.50,Default,,0,0,0,,no matter what happened,
+Dialogue: 0,0:05:45.78,0:05:47.14,Default,,0,0,0,,he was never to leave Tianshui Kingdom.
+Dialogue: 0,0:05:47.42,0:05:48.36,Default,,0,0,0,,What an idiot.
+Dialogue: 0,0:05:48.78,0:05:49.64,Default,,0,0,0,,He ruined everything.
+Dialogue: 0,0:05:50.82,0:05:51.44,Default,,0,0,0,,Sir?
+Dialogue: 0,0:05:53.78,0:05:54.88,Default,,0,0,0,,Here's my herb list.
+Dialogue: 0,0:05:55.62,0:05:56.61,Default,,0,0,0,,Get me everything on it.
+Dialogue: 0,0:05:58.54,0:05:59.17,Default,,0,0,0,,Certainly.
+Dialogue: 0,0:06:00.20,0:06:00.71,Default,,0,0,0,,Lu Yao!
+Dialogue: 0,0:06:00.99,0:06:01.94,Default,,0,0,0,,I'm making pills.
+Dialogue: 0,0:06:02.09,0:06:03.89,Default,,0,0,0,,Prepare an alchemy room for me.
+Dialogue: 0,0:06:05.45,0:06:05.85,Default,,0,0,0,,Right away.
+Dialogue: 0,0:06:06.41,0:06:07.34,Default,,0,0,0,,Sir Jia Rong,
+Dialogue: 0,0:06:07.58,0:06:09.34,Default,,0,0,0,,what about this gentleman's herbs...
+Dialogue: 0,0:06:12.02,0:06:13.26,Default,,0,0,0,,What is all this nonsense?
+Dialogue: 0,0:06:13.36,0:06:13.80,Default,,0,0,0,,No time!
+Dialogue: 0,0:06:13.98,0:06:15.48,Default,,0,0,0,,Get my alchemy room ready first.
+Dialogue: 0,0:06:17.66,0:06:19.41,Default,,0,0,0,,If Darkwind Stone really worked that well,
+Dialogue: 0,0:06:20.64,0:06:22.59,Default,,0,0,0,,everyone would be an alchemist.
+Dialogue: 0,0:06:22.97,0:06:23.98,Default,,0,0,0,,Every day at noon,
+Dialogue: 0,0:06:24.22,0:06:26.42,Default,,0,0,0,,your brow acupoint feels like ants are eating your bones.
+Dialogue: 0,0:06:26.78,0:06:27.82,Default,,0,0,0,,Must be unbearable, huh?
+Dialogue: 0,0:06:28.10,0:06:29.22,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:06:30.52,0:06:32.73,Default,,0,0,0,,How do you think you made First-Tier Alchemist?
+Dialogue: 0,0:06:33.44,0:06:34.26,Default,,0,0,0,,Do I really need to spell it out?
+Dialogue: 0,0:06:35.05,0:06:36.70,Default,,0,0,0,,Your hand's already corroded this badly.
+Dialogue: 0,0:06:37.06,0:06:39.02,Default,,0,0,0,,Looks like you've used plenty of Darkwind Stones.
+Dialogue: 0,0:06:40.90,0:06:41.93,Default,,0,0,0,,That's nonsense!
+Dialogue: 0,0:06:42.10,0:06:43.38,Default,,0,0,0,,This is bad.
+Dialogue: 0,0:06:43.46,0:06:44.70,Default,,0,0,0,,How does he know?
+Dialogue: 0,0:06:45.07,0:06:46.22,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:06:46.61,0:06:47.78,Default,,0,0,0,,What do you want?
+Dialogue: 0,0:06:48.54,0:06:49.64,Default,,0,0,0,,Judging by your aura,
+Dialogue: 0,0:06:49.83,0:06:51.04,Default,,0,0,0,,you've got three days left to live.
+Dialogue: 0,0:06:51.38,0:06:52.84,Default,,0,0,0,,Once the poison reaches your bone marrow,
+Dialogue: 0,0:06:53.14,0:06:54.17,Default,,0,0,0,,no one can save you.
+Dialogue: 0,0:06:54.74,0:06:55.19,Default,,0,0,0,,You...
+Dialogue: 0,0:06:55.50,0:06:57.04,Default,,0,0,0,,Don't try to scare me.
+Dialogue: 0,0:06:57.10,0:06:57.69,Default,,0,0,0,,Forget it.
+Dialogue: 0,0:06:58.00,0:06:59.53,Default,,0,0,0,,I was going to tell you how to cure it.
+Dialogue: 0,0:06:59.94,0:07:01.38,Default,,0,0,0,,But since you're so stubborn...
+Dialogue: 0,0:07:01.98,0:07:02.58,Default,,0,0,0,,Never mind.
+Dialogue: 0,0:07:03.54,0:07:05.02,Default,,0,0,0,,You know how to cure it?
+Dialogue: 0,0:07:05.31,0:07:06.78,Default,,0,0,0,,Please tell me!
+Dialogue: 0,0:07:10.10,0:07:11.45,Default,,0,0,0,,Where's my
+Dialogue: 0,0:07:11.45,0:07:12.14,Default,,0,0,0,,herb list?
+Dialogue: 0,0:07:13.98,0:07:14.84,Default,,0,0,0,,Here it is!
+Dialogue: 0,0:07:14.84,0:07:15.52,Default,,0,0,0,,Wait.
+Dialogue: 0,0:07:16.02,0:07:16.96,Default,,0,0,0,,Have someone else pick it up.
+Dialogue: 0,0:07:18.14,0:07:19.34,Default,,0,0,0,,You want me to do it?
+Dialogue: 0,0:07:19.74,0:07:21.25,Default,,0,0,0,,People tend to forget things
+Dialogue: 0,0:07:21.34,0:07:22.29,Default,,0,0,0,,when they're in a bad mood.
+Dialogue: 0,0:07:22.70,0:07:24.64,Default,,0,0,0,,Things like antidotes
+Dialogue: 0,0:07:24.82,0:07:25.67,Default,,0,0,0,,just slip my mind.
+Dialogue: 0,0:07:29.66,0:07:30.33,Default,,0,0,0,,One moment.
+Dialogue: 0,0:07:30.41,0:07:31.52,Default,,0,0,0,,I'll pick it up myself.
+Dialogue: 0,0:07:35.10,0:07:35.63,Default,,0,0,0,,Sir.
+Dialogue: 0,0:07:35.94,0:07:36.69,Default,,0,0,0,,Your list.
+Dialogue: 0,0:07:40.23,0:07:42.54,Default,,0,0,0,,I want ten sets of everything on this list.
+Dialogue: 0,0:07:42.98,0:07:44.48,Default,,0,0,0,,When they are ready, come find me at Luolan Academy.
+Dialogue: 0,0:07:44.98,0:07:45.81,Default,,0,0,0,,My name is Li Yunxiao.
+Dialogue: 0,0:07:47.98,0:07:48.67,Default,,0,0,0,,Remember it.
+Dialogue: 0,0:07:49.02,0:07:50.14,Default,,0,0,0,,You only have three days.
+Dialogue: 0,0:07:51.86,0:07:52.19,Default,,0,0,0,,You...
+Dialogue: 0,0:07:56.22,0:07:57.06,Default,,0,0,0,,D*mn it!
+Dialogue: 0,0:07:57.29,0:07:59.11,Default,,0,0,0,,Once I get the cure,
+Dialogue: 0,0:07:59.38,0:08:01.34,Default,,0,0,0,,I'll skin you alive!
+Dialogue: 0,0:08:01.46,0:08:02.63,Default,,0,0,0,,As a First-Tier Alchemist,
+Dialogue: 0,0:08:02.63,0:08:04.53,Default,,0,0,0,,I can use the guild's Gravity Training Room, right?
+Dialogue: 0,0:08:05.02,0:08:05.62,Default,,0,0,0,,Yes,
+Dialogue: 0,0:08:05.90,0:08:06.22,Default,,0,0,0,,s-
+Dialogue: 0,0:08:06.70,0:08:07.25,Default,,0,0,0,,sir.
+Dialogue: 0,0:08:08.10,0:08:10.71,Default,,0,0,0,,The Gravity Training Room must be booked and paid for.
+Dialogue: 0,0:08:11.16,0:08:12.80,Default,,0,0,0,,The fee can't be waived,
+Dialogue: 0,0:08:13.10,0:08:15.48,Default,,0,0,0,,but alchemists get priority access.
+Dialogue: 0,0:08:16.50,0:08:16.93,Default,,0,0,0,,Good.
+Dialogue: 0,0:08:17.10,0:08:17.80,Default,,0,0,0,,Get one ready for me.
+Dialogue: 0,0:08:18.30,0:08:19.00,Default,,0,0,0,,Charge it to his account.
+Dialogue: 0,0:08:19.74,0:08:21.06,Default,,0,0,0,,No objections, Master Jia?
+Dialogue: 0,0:08:21.44,0:08:22.08,Default,,0,0,0,,No.
+Dialogue: 0,0:08:22.30,0:08:22.73,Default,,0,0,0,,None.
+Dialogue: 0,0:08:22.73,0:08:23.78,Default,,0,0,0,,None at all.
+Dialogue: 0,0:08:40.90,0:08:41.54,Default,,0,0,0,,Good kitty.
+Dialogue: 0,0:08:43.30,0:08:43.81,Default,,0,0,0,,Second Master!
+Dialogue: 0,0:08:44.14,0:08:44.66,Default,,0,0,0,,Bad news!
+Dialogue: 0,0:08:45.14,0:08:46.85,Default,,0,0,0,,You told me to keep an eye on Luolan Academy.
+Dialogue: 0,0:08:47.66,0:08:49.22,Default,,0,0,0,,Young Master Yunxiao
+Dialogue: 0,0:08:49.22,0:08:51.10,Default,,0,0,0,,crippled the Lan family's heir
+Dialogue: 0,0:08:51.34,0:08:52.90,Default,,0,0,0,,and took his family heirloom!
+Dialogue: 0,0:08:53.66,0:08:54.74,Default,,0,0,0,,Are you sure?
+Dialogue: 0,0:08:57.22,0:09:00.17,Default,,0,0,0,,Wasn't Li Yunxiao supposed to be a useless cripple?
+Dialogue: 0,0:09:00.46,0:09:01.02,Default,,0,0,0,,No mistake.
+Dialogue: 0,0:09:01.46,0:09:02.94,Default,,0,0,0,,I saw it myself.
+Dialogue: 0,0:09:04.18,0:09:04.98,Default,,0,0,0,,Interesting.
+Dialogue: 0,0:09:05.26,0:09:06.15,Default,,0,0,0,,Li Yunxiao...
+Dialogue: 0,0:09:06.40,0:09:08.56,Default,,0,0,0,,I hope you don't ruin my plans.
+Dialogue: 0,0:09:08.76,0:09:09.60,Default,,0,0,0,,Or else...
+Dialogue: 0,0:09:14.94,0:09:16.98,Default,,0,0,0,,Stupid beast. You never learn!
+Comment: 0,0:05:56.22,0:05:58.58,screen,,0,0,0,,{\c&H243E4E&\bord4\fs64\3c&H7A94A5&\b1\frz126.7\move(958.4,249.6,984,636.8,20,420)}Herb List
+Comment: 0,0:05:58.58,0:06:00.78,screen,,0,0,0,,{\c&H243E4E&\bord4\fs64\3c&H708793&\b1\frz134\move(984,636.8,662.4,772.8,20,420)}Herb List
+Comment: 0,0:08:30.30,0:08:33.86,screen,,0,0,0,,{\c&H56B4C7&\b1\fs64\bord2\3c&HC0BA76&\move(979.2,188.8,984,36.8,20,3540)\frz8.266}Li Residence
+

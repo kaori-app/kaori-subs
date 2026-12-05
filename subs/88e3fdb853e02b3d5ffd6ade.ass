@@ -1,0 +1,203 @@
+[Script Info]
+; Edited by ToonsHub
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: screen,Noto Sans,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
+Style: Default,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,96,96,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.60,0:00:32.04,screen,,0,0,0,,{\pos(960,390)\an5\fs60\fad(0,0)\c&H000000&\b1}Adapted from Qidian's novel Ancient Supreme\Nby Tai Yi Sheng Shui
+Dialogue: 0,0:02:15.00,0:02:19.20,screen,,0,0,0,,{\pos(960,270)\fad(740,460)\fs96\t(0,3620,\fs125)\c&HF4FFFF&\b1}Ancient Supreme\N{\fs70\t(0,3620,\fs75)}the Legend of Li Yunxiao
+Dialogue: 0,0:02:20.24,0:02:23.24,screen,,0,0,0,,{\fad(480,480)\fs72\an5\bord0\shad0\pos(960,420)\c&HE5E5E5&\b1}Episode 13
+Dialogue: 0,0:02:30.08,0:02:32.60,screen,,0,0,0,,{\fad(720,0)\c&HFCF5F1&\fs64\b1\an6\pos(1194,616)}Chen Dasheng\N{\fs65}General under Li Chunyang
+Dialogue: 0,0:06:29.96,0:06:30.68,screen,,0,0,0,,{\an5\c&H73D3F3&\frz3.236\b1\move(940,180,950,180)}World God
+Dialogue: 0,0:09:25.32,0:09:27.12,screen,,0,0,0,,{\c&HE1F8FE&\an5\frz0\bord3\fs56\b1\3c&H2E476C&\pos(881.2,995.6)}Peach Blossom Hall by Peach Blossom Bay, where the Peach Blossom Sage stays.\NHe tends peach trees day by day, then trades the blossoms for wine.
+Dialogue: 0,0:02:27.69,0:02:28.78,Default,,0,0,0,,What terrifying cold poison.
+Dialogue: 0,0:02:29.46,0:02:31.31,Default,,0,0,0,,Dasheng has served me for decades
+Dialogue: 0,0:02:31.45,0:02:32.88,Default,,0,0,0,,and won countless battles.
+Dialogue: 0,0:02:33.31,0:02:34.84,Default,,0,0,0,,But since he was poisoned,
+Dialogue: 0,0:02:35.18,0:02:37.14,Default,,0,0,0,,I've consulted countless Alchemists.
+Dialogue: 0,0:02:37.26,0:02:38.31,Default,,0,0,0,,None could help.
+Dialogue: 0,0:02:38.76,0:02:40.55,Default,,0,0,0,,The cold poison can only be temporarily suppressed
+Dialogue: 0,0:02:40.66,0:02:42.28,Default,,0,0,0,,with the power of Fire Spirit Stones.
+Dialogue: 0,0:02:42.63,0:02:44.11,Default,,0,0,0,,That's how I keep him alive.
+Dialogue: 0,0:02:44.72,0:02:45.72,Default,,0,0,0,,Three months ago,
+Dialogue: 0,0:02:45.83,0:02:47.22,Default,,0,0,0,,that traitor Li Yi ambushed me.
+Dialogue: 0,0:02:47.22,0:02:49.00,Default,,0,0,0,,I couldn't get Dasheng the stones in time.
+Dialogue: 0,0:02:49.00,0:02:50.03,Default,,0,0,0,,I'm afraid Dasheng is already...
+Dialogue: 0,0:02:50.99,0:02:51.74,Default,,0,0,0,,He can still be saved.
+Dialogue: 0,0:02:52.29,0:02:52.94,Default,,0,0,0,,Really?
+Dialogue: 0,0:03:14.18,0:03:14.93,Default,,0,0,0,,Marshal!
+Dialogue: 0,0:03:16.26,0:03:16.88,Default,,0,0,0,,Don't move.
+Dialogue: 0,0:03:17.10,0:03:18.58,Default,,0,0,0,,The Golden Needles only suppress it for now.
+Dialogue: 0,0:03:18.98,0:03:20.17,Default,,0,0,0,,We can talk later.
+Dialogue: 0,0:03:24.14,0:03:24.70,Default,,0,0,0,,Grandpa.
+Dialogue: 0,0:03:25.04,0:03:26.02,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:03:26.57,0:03:28.16,Default,,0,0,0,,Xiao Qingwang's and Mr. Chen's cold poison
+Dialogue: 0,0:03:28.37,0:03:30.45,Default,,0,0,0,,and Li Yi's cold cultivation art
+Dialogue: 0,0:03:30.70,0:03:31.58,Default,,0,0,0,,all come from the same source.
+Dialogue: 0,0:03:32.09,0:03:33.01,Default,,0,0,0,,Five years ago,
+Dialogue: 0,0:03:33.01,0:03:35.88,Default,,0,0,0,,Baizhan Kingdom invaded Tianshui Kingdom,
+Dialogue: 0,0:03:35.88,0:03:37.71,Default,,0,0,0,,sparking a brutal war.
+Dialogue: 0,0:03:37.90,0:03:39.90,Default,,0,0,0,,We paid a terrible price
+Dialogue: 0,0:03:39.90,0:03:41.54,Default,,0,0,0,,and were about to win.
+Dialogue: 0,0:03:42.14,0:03:43.59,Default,,0,0,0,,But suddenly, a Six Harmonies Realm Grandmaster appeared,
+Dialogue: 0,0:03:43.59,0:03:46.92,Default,,0,0,0,,using a powerful cold cultivation art.
+Dialogue: 0,0:03:47.14,0:03:49.22,Default,,0,0,0,,He killed many of our best warriors.
+Dialogue: 0,0:03:49.67,0:03:53.02,Default,,0,0,0,,He also wounded Xiao Qingwang and Dasheng.
+Dialogue: 0,0:03:54.70,0:03:56.20,Default,,0,0,0,,Had it not been for the Firecrow Empire,
+Dialogue: 0,0:03:56.30,0:03:58.42,Default,,0,0,0,,which timely sent experts to defeat him,
+Dialogue: 0,0:03:58.78,0:04:01.35,Default,,0,0,0,,our Tianshui Kingdom would have already fallen.
+Dialogue: 0,0:04:02.05,0:04:04.50,Default,,0,0,0,,A Grandmaster meddling in a kingdom's war
+Dialogue: 0,0:04:04.97,0:04:06.37,Default,,0,0,0,,is forbidden by the Firecrow Empire.
+Dialogue: 0,0:04:06.82,0:04:08.23,Default,,0,0,0,,Why would he take that risk?
+Dialogue: 0,0:04:08.97,0:04:11.05,Default,,0,0,0,,We never found out.
+Dialogue: 0,0:04:12.46,0:04:12.98,Default,,0,0,0,,Oh, right.
+Dialogue: 0,0:04:13.32,0:04:15.94,Default,,0,0,0,,That Grandmaster made one demand.
+Dialogue: 0,0:04:16.23,0:04:17.59,Default,,0,0,0,,He wanted us to admit defeat
+Dialogue: 0,0:04:17.95,0:04:21.02,Default,,0,0,0,,and cede everything north of Luofeng Mountain to Baizhan Kingdom.
+Dialogue: 0,0:04:21.39,0:04:22.24,Default,,0,0,0,,Luofeng Mountain?
+Dialogue: 0,0:04:22.76,0:04:23.30,Default,,0,0,0,,Looks like
+Dialogue: 0,0:04:23.46,0:04:25.80,Default,,0,0,0,,he discovered the secret of Phoenix True Flame.
+Dialogue: 0,0:04:26.41,0:04:27.32,Default,,0,0,0,,And he still hasn't given up.
+Dialogue: 0,0:04:27.71,0:04:29.26,Default,,0,0,0,,That's why he sent Li Yi to infiltrate us.
+Dialogue: 0,0:04:30.11,0:04:31.38,Default,,0,0,0,,My rebirth plan depends on this flame.
+Dialogue: 0,0:04:31.87,0:04:33.50,Default,,0,0,0,,I must reach Luofeng Mountain soon.
+Dialogue: 0,0:04:34.62,0:04:35.14,Default,,0,0,0,,Yunxiao.
+Dialogue: 0,0:04:35.58,0:04:36.96,Default,,0,0,0,,Can Dasheng's cold poison
+Dialogue: 0,0:04:37.18,0:04:38.74,Default,,0,0,0,,be cured for good?
+Dialogue: 0,0:04:39.30,0:04:39.78,Default,,0,0,0,,Of course.
+Dialogue: 0,0:04:40.38,0:04:41.01,Default,,0,0,0,,Really?
+Dialogue: 0,0:04:41.22,0:04:42.98,Default,,0,0,0,,Don't lie to your grandpa!
+Dialogue: 0,0:04:44.09,0:04:45.38,Default,,0,0,0,,If I say I can cure him, I can.
+Dialogue: 0,0:04:45.62,0:04:46.47,Default,,0,0,0,,Why would I lie?
+Dialogue: 0,0:04:47.13,0:04:47.77,Default,,0,0,0,,But
+Dialogue: 0,0:04:47.90,0:04:49.55,Default,,0,0,0,,I need herbs to make the pills.
+Dialogue: 0,0:04:50.11,0:04:51.47,Default,,0,0,0,,Herbs are easy.
+Dialogue: 0,0:04:52.10,0:04:53.00,Default,,0,0,0,,Come with me.
+Dialogue: 0,0:04:58.14,0:05:00.78,Default,,0,0,0,,This is the Li Family's ancestral vault.
+Dialogue: 0,0:05:11.58,0:05:13.06,Default,,0,0,0,,Vermilion Bird Divine Flame Formation.
+Dialogue: 0,0:05:13.69,0:05:17.45,Default,,0,0,0,,Our ancestor found this vault 1,000 years ago.
+Dialogue: 0,0:05:17.83,0:05:19.96,Default,,0,0,0,,These runes on the wall are ancient and mysterious.
+Dialogue: 0,0:05:20.24,0:05:22.36,Default,,0,0,0,,No one knows how old they are.
+Dialogue: 0,0:05:31.50,0:05:32.59,Default,,0,0,0,,I'll wait out here.
+Dialogue: 0,0:05:32.86,0:05:33.89,Default,,0,0,0,,Take whatever herbs
+Dialogue: 0,0:05:34.31,0:05:35.32,Default,,0,0,0,,you need.
+Dialogue: 0,0:05:40.53,0:05:41.06,Default,,0,0,0,,This...
+Dialogue: 0,0:05:41.36,0:05:41.90,Default,,0,0,0,,This...
+Dialogue: 0,0:05:45.66,0:05:46.38,Default,,0,0,0,,Ha!
+Dialogue: 0,0:05:46.65,0:05:48.10,Default,,0,0,0,,It's actually a pocket dimension.
+Dialogue: 0,0:05:48.42,0:05:50.47,Default,,0,0,0,,It must be sustained by a powerful artifact.
+Dialogue: 0,0:06:25.67,0:06:26.82,Default,,0,0,0,,Like a dream, like an illusion.
+Dialogue: 0,0:06:27.37,0:06:28.81,Default,,0,0,0,,Flowers in a mirror, moon on the water!
+Dialogue: 0,0:06:32.22,0:06:33.28,Default,,0,0,0,,World God Monument?
+Dialogue: 0,0:06:34.24,0:06:35.50,Default,,0,0,0,,Its aura is completely concealed,
+Dialogue: 0,0:06:35.91,0:06:37.30,Default,,0,0,0,,yet divine light flows within it.
+Dialogue: 0,0:06:37.88,0:06:40.02,Default,,0,0,0,,Could it be a Tenfold Divine Realm artifact?
+Dialogue: 0,0:06:40.52,0:06:42.15,Default,,0,0,0,,I used a reincarnation art in my past life.
+Dialogue: 0,0:06:42.46,0:06:43.92,Default,,0,0,0,,I should've been reborn
+Dialogue: 0,0:06:44.14,0:06:46.94,Default,,0,0,0,,within 100 miles of Luofeng Mountain.
+Dialogue: 0,0:06:47.16,0:06:50.28,Default,,0,0,0,,Yet I woke up thousands of miles away in Tianshui.
+Dialogue: 0,0:06:51.24,0:06:53.08,Default,,0,0,0,,Was this World God Monument behind it?
+Dialogue: 0,0:06:53.86,0:06:56.03,Default,,0,0,0,,I wonder if I can bind it to myself
+Dialogue: 0,0:06:56.24,0:06:57.17,Default,,0,0,0,,and make it mine.
+Dialogue: 0,0:07:20.29,0:07:21.10,Default,,0,0,0,,It worked!
+Dialogue: 0,0:07:23.19,0:07:24.62,Default,,0,0,0,,There's a hidden realm inside the monument.
+Dialogue: 0,0:07:24.98,0:07:26.04,Default,,0,0,0,,Now that I've taken it,
+Dialogue: 0,0:07:26.38,0:07:28.74,Default,,0,0,0,,the cave has returned to its original state.
+Dialogue: 0,0:07:29.55,0:07:30.83,Default,,0,0,0,,At least this place is hidden and secure.
+Dialogue: 0,0:07:31.18,0:07:32.99,Default,,0,0,0,,I can use it
+Dialogue: 0,0:07:32.99,0:07:34.69,Default,,0,0,0,,to treat Xiao Qingwang and Chen Dasheng.
+Dialogue: 0,0:07:34.96,0:07:35.90,Default,,0,0,0,,I've got all the herbs I need.
+Dialogue: 0,0:07:36.27,0:07:37.73,Default,,0,0,0,,Time to make the pills.
+Dialogue: 0,0:07:40.26,0:07:40.88,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:07:41.11,0:07:42.53,Default,,0,0,0,,Before Master Jia went into seclusion,
+Dialogue: 0,0:07:42.53,0:07:43.60,Default,,0,0,0,,he specifically told us
+Dialogue: 0,0:07:44.18,0:07:45.13,Default,,0,0,0,,he was attempting a breakthrough.
+Dialogue: 0,0:07:45.13,0:07:46.69,Default,,0,0,0,,No one is to disturb him.
+Dialogue: 0,0:07:48.61,0:07:48.98,Default,,0,0,0,,It's fine.
+Dialogue: 0,0:07:49.42,0:07:50.22,Default,,0,0,0,,Go get him.
+Dialogue: 0,0:07:50.51,0:07:51.31,Default,,0,0,0,,He won't blame you.
+Dialogue: 0,0:07:52.08,0:07:52.70,Default,,0,0,0,,But...
+Dialogue: 0,0:07:52.89,0:07:53.30,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:07:53.90,0:07:55.74,Default,,0,0,0,,Seclusion is even riskier for an Alchemist than a warrior.
+Dialogue: 0,0:07:56.19,0:07:57.01,Default,,0,0,0,,If he's disturbed,
+Dialogue: 0,0:07:57.49,0:07:59.05,Default,,0,0,0,,his cultivation could go out of control.
+Dialogue: 0,0:07:59.50,0:08:00.22,Default,,0,0,0,,He's right.
+Dialogue: 0,0:08:00.50,0:08:02.36,Default,,0,0,0,,Maybe we should wait.
+Dialogue: 0,0:08:02.66,0:08:03.10,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:08:03.62,0:08:05.20,Default,,0,0,0,,Jia Rong won't lose control that easily.
+Dialogue: 0,0:08:05.73,0:08:06.85,Default,,0,0,0,,And even if something goes wrong,
+Dialogue: 0,0:08:07.30,0:08:08.32,Default,,0,0,0,,I can save him.
+Dialogue: 0,0:08:08.94,0:08:09.21,Default,,0,0,0,,Lu Yao,
+Dialogue: 0,0:08:09.56,0:08:10.19,Default,,0,0,0,,go get him.
+Dialogue: 0,0:08:13.11,0:08:14.01,Default,,0,0,0,,Master Jia.
+Dialogue: 0,0:08:14.18,0:08:15.50,Default,,0,0,0,,Please come out. It's urgent.
+Dialogue: 0,0:08:16.46,0:08:17.35,Default,,0,0,0,,Master Jia!
+Dialogue: 0,0:08:17.35,0:08:18.61,Default,,0,0,0,,Please come out. It's urgent!
+Dialogue: 0,0:08:18.61,0:08:19.75,Default,,0,0,0,,You wretch!
+Dialogue: 0,0:08:19.75,0:08:22.58,Default,,0,0,0,,Do you know how important this seclusion was to me?
+Dialogue: 0,0:08:22.58,0:08:23.53,Default,,0,0,0,,I was one step away!
+Dialogue: 0,0:08:23.53,0:08:24.68,Default,,0,0,0,,Just one step!
+Dialogue: 0,0:08:24.68,0:08:27.37,Default,,0,0,0,,I would've become a Second-Tier Alchemist!
+Dialogue: 0,0:08:27.37,0:08:28.50,Default,,0,0,0,,Second-Tier!
+Dialogue: 0,0:08:28.50,0:08:29.68,Default,,0,0,0,,Now all my work is ruined!
+Dialogue: 0,0:08:29.68,0:08:31.83,Default,,0,0,0,,Even killing you wouldn't calm me down!
+Dialogue: 0,0:08:31.83,0:08:33.16,Default,,0,0,0,,I told Lu Yao to get you.
+Dialogue: 0,0:08:34.44,0:08:35.53,Default,,0,0,0,,Got a problem with that?
+Dialogue: 0,0:08:36.23,0:08:36.78,Default,,0,0,0,,Young...
+Dialogue: 0,0:08:36.87,0:08:37.98,Default,,0,0,0,,Young Master Yunxiao!
+Dialogue: 0,0:08:40.30,0:08:41.35,Default,,0,0,0,,Of course not!
+Dialogue: 0,0:08:41.61,0:08:42.25,Default,,0,0,0,,Lu Yao.
+Dialogue: 0,0:08:42.25,0:08:43.39,Default,,0,0,0,,You should've known better.
+Dialogue: 0,0:08:43.54,0:08:44.36,Default,,0,0,0,,Young Master Yunxiao is here.
+Dialogue: 0,0:08:44.36,0:08:45.87,Default,,0,0,0,,Why didn't you get me right away?
+Dialogue: 0,0:08:46.29,0:08:48.87,Default,,0,0,0,,Don't you know how valuable his time is?
+Dialogue: 0,0:08:51.16,0:08:52.53,Default,,0,0,0,,If I'd known Young Master Yunxiao was coming,
+Dialogue: 0,0:08:52.53,0:08:53.99,Default,,0,0,0,,I never would've gone into seclusion.
+Dialogue: 0,0:08:53.99,0:08:55.62,Default,,0,0,0,,I'd have had tea waiting for him.
+Dialogue: 0,0:08:55.82,0:08:56.92,Default,,0,0,0,,I wouldn't dare.
+Dialogue: 0,0:08:56.92,0:08:58.36,Default,,0,0,0,,You were about to reach the Second Tier.
+Dialogue: 0,0:08:58.36,0:08:59.70,Default,,0,0,0,,Now all your work is ruined.
+Dialogue: 0,0:08:59.74,0:09:02.10,Default,,0,0,0,,Even killing me wouldn't calm you down, right?
+Dialogue: 0,0:09:02.24,0:09:03.01,Default,,0,0,0,,Oh, come on!
+Dialogue: 0,0:09:03.01,0:09:04.62,Default,,0,0,0,,It's just the Second Tier.
+Dialogue: 0,0:09:04.62,0:09:06.26,Default,,0,0,0,,I can try again anytime.
+Dialogue: 0,0:09:06.57,0:09:07.09,Default,,0,0,0,,Man,
+Dialogue: 0,0:09:07.10,0:09:08.18,Default,,0,0,0,,I'm such an idiot.
+Dialogue: 0,0:09:08.18,0:09:09.69,Default,,0,0,0,,I picked the worst time for seclusion.
+Dialogue: 0,0:09:09.69,0:09:11.15,Default,,0,0,0,,I deserved to be interrupted.
+Dialogue: 0,0:09:11.15,0:09:12.25,Default,,0,0,0,,Good thing you stopped me.
+Dialogue: 0,0:09:12.25,0:09:13.47,Default,,0,0,0,,Perfect timing!
+Dialogue: 0,0:09:14.72,0:09:15.14,Default,,0,0,0,,Ji Meng.
+Dialogue: 0,0:09:21.30,0:09:23.52,Default,,0,0,0,,Train on your own while I'm in seclusion.
+Dialogue: 0,0:09:28.18,0:09:29.72,Default,,0,0,0,,This poem holds Peach Blossom Sword Intent.
+Dialogue: 0,0:09:30.18,0:09:31.22,Default,,0,0,0,,When I come out,
+Dialogue: 0,0:09:31.46,0:09:32.65,Default,,0,0,0,,if you still haven't grasped it,
+Dialogue: 0,0:09:33.15,0:09:34.30,Default,,0,0,0,,it means you simply lack talent.
+Dialogue: 0,0:09:34.50,0:09:35.88,Default,,0,0,0,,You won't need to follow me anymore.
+Dialogue: 0,0:09:44.41,0:09:44.85,Default,,0,0,0,,Quick!
+Dialogue: 0,0:09:44.85,0:09:45.82,Default,,0,0,0,,There's an assassin!
+Dialogue: 0,0:09:49.06,0:09:49.68,Default,,0,0,0,,Who's there?
+Dialogue: 0,0:09:53.90,0:09:56.34,Default,,0,0,0,,You're a Baizhan spy wanted across the city,
+Dialogue: 0,0:09:56.67,0:09:57.94,Default,,0,0,0,,yet you dare come see me?
+Dialogue: 0,0:09:58.30,0:09:59.34,Default,,0,0,0,,Are you truly not afraid of death?
+Dialogue: 0,0:09:59.77,0:10:01.50,Default,,0,0,0,,I may be in a bad spot,
+Dialogue: 0,0:10:01.85,0:10:04.38,Default,,0,0,0,,but you're not doing much better, Your Highness.
+Dialogue: 0,0:10:04.61,0:10:05.81,Default,,0,0,0,,With things as they are,
+Dialogue: 0,0:10:05.81,0:10:07.90,Default,,0,0,0,,how can you possibly take the throne?
+Dialogue: 0,0:10:14.49,0:10:15.02,Default,,0,0,0,,What?
+Dialogue: 0,0:10:15.35,0:10:16.19,Default,,0,0,0,,You have a plan?
+Dialogue: 0,0:10:16.46,0:10:18.03,Default,,0,0,0,,I dared come before you
+Dialogue: 0,0:10:18.30,0:10:20.80,Default,,0,0,0,,because I have three plans to offer.
+Comment: 0,0:09:39.34,0:09:42.62,screen,,0,0,0,,{\c&HE1F8FE&\fad(0,1060)\bord3\fs32\blur4\3c&H8BC2D8&\b1\move(264,297.6,307.2,292.8,20,2740)}Peach Blossom Hall\Nby Peach Blossom Bay,\N where the Peach Blossom Sage stays.\NHe tends peach trees day by day, \Nthen trades the blossoms for wine.
+

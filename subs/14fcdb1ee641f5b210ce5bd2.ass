@@ -1,0 +1,207 @@
+[Script Info]
+; Edited by ToonsHub
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+ScriptType: v4.00+
+Title: Bilibili Subtitle
+WrapStyle: 0
+YCbCr Matrix: TV.601
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: screen,Noto Sans,80,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,2,96,96,32,1
+Style: Default,Noto Sans,80,&H00FFFFFF,&H00FFFFFF,&H00002208,&H80000000,-1,0,0,0,100,100,0,0,1,4,1.5,2,96,96,32,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.60,0:00:32.04,screen,,0,0,0,,{\pos(960,450)\fs60\fad(420,0)\c&H000000&}Adapted from Qidian's novel Ancient Supreme\Nby Tai Yi Sheng Shui
+Dialogue: 0,0:02:15.04,0:02:19.16,screen,,0,0,0,,{\pos(960,270)\fad(740,460)\fs96\t(0,3620,\fs125)\c&HF4FFFF&\b1}Ancient Supreme\N{\fs70\t(0,3620,\fs75)}the Legend of Li Yunxiao
+Dialogue: 0,0:02:20.28,0:02:23.20,screen,,0,0,0,,{\fad(500,460)\pos(960,462.4)\b1\c&HDCDBDE&}Episode 11
+Dialogue: 0,0:04:40.52,0:04:42.76,screen,,0,0,0,,{\fad(500,0)\c&HE3E5F3&\fs64\b1\an1\pos(860.572,153.143)}Gao Feng\N{\fs60}Commander of the Royal Guard
+Dialogue: 0,0:05:00.72,0:05:04.04,screen,,0,0,0,,{\fad(700,0)\c&HE4E5E7&\fs64\b1\an1\pos(435.2,135.2)}Qin Yue\N{\fs55}Second Prince of Tianshui Kingdom
+Dialogue: 0,0:09:39.24,0:09:41.60,screen,,0,0,0,,{\b1\bord4\fs64\c&H498E99&\3c&HB4962A&\frz341.1\move(918.4,427.2,875.2,441.6,1260,2340)}Li Residence
+Dialogue: 0,0:02:35.90,0:02:37.00,Default,,0,0,0,,Martial King Xiao.
+Dialogue: 0,0:02:37.18,0:02:38.45,Default,,0,0,0,,Quite the show of power.
+Dialogue: 0,0:02:41.66,0:02:44.65,Default,,0,0,0,,Li Chunyang's grandson has guts, alright.
+Dialogue: 0,0:02:44.94,0:02:46.06,Default,,0,0,0,,Young Master Yunxiao it is.
+Dialogue: 0,0:02:46.34,0:02:46.87,Default,,0,0,0,,From now on,
+Dialogue: 0,0:02:47.12,0:02:48.29,Default,,0,0,0,,I'll call you Young Master Yunxiao.
+Dialogue: 0,0:02:48.50,0:02:49.22,Default,,0,0,0,,Young Master Yunxiao,
+Dialogue: 0,0:02:49.50,0:02:50.34,Default,,0,0,0,,can my old injuries
+Dialogue: 0,0:02:50.48,0:02:51.65,Default,,0,0,0,,be cured?
+Dialogue: 0,0:02:52.00,0:02:53.70,Default,,0,0,0,,Cold poison has seeped into your bones.
+Dialogue: 0,0:02:53.98,0:02:55.33,Default,,0,0,0,,It's not hard to cure.
+Dialogue: 0,0:02:55.71,0:02:57.06,Default,,0,0,0,,But why should I help you?
+Dialogue: 0,0:02:58.12,0:02:58.50,Default,,0,0,0,,Well...
+Dialogue: 0,0:02:59.02,0:02:59.77,Default,,0,0,0,,Yunxiao.
+Dialogue: 0,0:03:00.26,0:03:01.42,Default,,0,0,0,,I'll save your life.
+Dialogue: 0,0:03:01.78,0:03:03.24,Default,,0,0,0,,In return, you'll help me three times.
+Dialogue: 0,0:03:03.66,0:03:04.21,Default,,0,0,0,,Deal?
+Dialogue: 0,0:03:08.91,0:03:09.50,Default,,0,0,0,,Young Master Yunxiao,
+Dialogue: 0,0:03:09.74,0:03:11.98,Default,,0,0,0,,I'm truly in awe of you.
+Dialogue: 0,0:03:12.13,0:03:13.90,Default,,0,0,0,,Even Xiao Qingwang bowed to you.
+Dialogue: 0,0:03:14.12,0:03:14.90,Default,,0,0,0,,Yeah, Master.
+Dialogue: 0,0:03:15.21,0:03:16.32,Default,,0,0,0,,You're incredible!
+Dialogue: 0,0:03:16.61,0:03:17.94,Default,,0,0,0,,Especially when you dealt with that Azure Dragon Eye Pill.
+Dialogue: 0,0:03:18.18,0:03:19.70,Default,,0,0,0,,One look and you knew it was poisoned.
+Dialogue: 0,0:03:20.98,0:03:22.80,Default,,0,0,0,,That Azure Dragon Eye Pill was real.
+Dialogue: 0,0:03:23.03,0:03:23.96,Default,,0,0,0,,And it wasn't poisoned.
+Dialogue: 0,0:03:23.96,0:03:24.69,Default,,0,0,0,,What?
+Dialogue: 0,0:03:24.69,0:03:25.66,Default,,0,0,0,,The pill wasn't poisoned.
+Dialogue: 0,0:03:25.88,0:03:26.98,Default,,0,0,0,,But once it touched your blood,
+Dialogue: 0,0:03:27.31,0:03:28.78,Default,,0,0,0,,it became deadly poison.
+Dialogue: 0,0:03:37.65,0:03:39.96,Default,,0,0,0,,Are you Young Master Li Yunxiao?
+Dialogue: 0,0:03:40.65,0:03:42.60,Default,,0,0,0,,My master would like a word with you.
+Dialogue: 0,0:03:46.82,0:03:47.38,Default,,0,0,0,,Young Master Yunxiao.
+Dialogue: 0,0:03:47.69,0:03:49.06,Default,,0,0,0,,That's the Second Prince's carriage.
+Dialogue: 0,0:03:50.37,0:03:51.25,Default,,0,0,0,,It's getting late,
+Dialogue: 0,0:03:51.65,0:03:52.54,Default,,0,0,0,,and I'm tired.
+Dialogue: 0,0:03:52.82,0:03:53.55,Default,,0,0,0,,Maybe another day.
+Dialogue: 0,0:03:56.66,0:03:58.06,Default,,0,0,0,,After tonight's banquet,
+Dialogue: 0,0:03:58.30,0:04:00.38,Default,,0,0,0,,Young Master Yunxiao, you're already in the spotlight.
+Dialogue: 0,0:04:00.82,0:04:02.33,Default,,0,0,0,,Why not hear me out?
+Dialogue: 0,0:04:06.26,0:04:07.39,Default,,0,0,0,,In that case,
+Dialogue: 0,0:04:08.79,0:04:10.87,Default,,0,0,0,,I'll come with you.
+Dialogue: 0,0:04:11.62,0:04:12.54,Default,,0,0,0,,You two head back first.
+Dialogue: 0,0:04:12.82,0:04:13.54,Default,,0,0,0,,I won't be long.
+Dialogue: 0,0:04:15.85,0:04:16.67,Default,,0,0,0,,This way, please.
+Dialogue: 0,0:04:20.48,0:04:20.95,Default,,0,0,0,,Your Highness.
+Dialogue: 0,0:04:21.30,0:04:22.84,Default,,0,0,0,,Li Yunxiao just left the palace.
+Dialogue: 0,0:04:23.38,0:04:24.54,Default,,0,0,0,,He can't have gone far.
+Dialogue: 0,0:04:24.57,0:04:25.15,Default,,0,0,0,,Good.
+Dialogue: 0,0:04:25.49,0:04:26.98,Default,,0,0,0,,Once I win Li Yunxiao over,
+Dialogue: 0,0:04:27.37,0:04:28.49,Default,,0,0,0,,you'll be richly rewarded.
+Dialogue: 0,0:04:35.54,0:04:36.45,Default,,0,0,0,,Darn it!
+Dialogue: 0,0:04:36.66,0:04:37.79,Default,,0,0,0,,I'm one step too late.
+Dialogue: 0,0:04:38.58,0:04:39.02,Default,,0,0,0,,Your Highness.
+Dialogue: 0,0:04:39.39,0:04:41.84,Default,,0,0,0,,Li Yunxiao has Commander Xiao's three favors.
+Dialogue: 0,0:04:42.18,0:04:43.64,Default,,0,0,0,,If he joins forces with the Second Prince,
+Dialogue: 0,0:04:43.93,0:04:45.00,Default,,0,0,0,,we'll be at a serious disadvantage.
+Dialogue: 0,0:04:45.36,0:04:45.92,Default,,0,0,0,,Obviously!
+Dialogue: 0,0:04:46.33,0:04:47.30,Default,,0,0,0,,You think I don't know that?
+Dialogue: 0,0:04:47.80,0:04:48.84,Default,,0,0,0,,Keep a close eye on Li Yunxiao.
+Dialogue: 0,0:04:49.23,0:04:50.38,Default,,0,0,0,,The moment you get a chance,
+Dialogue: 0,0:04:50.71,0:04:51.78,Default,,0,0,0,,kill him.
+Dialogue: 0,0:04:52.36,0:04:53.47,Default,,0,0,0,,If I can't have him,
+Dialogue: 0,0:04:53.50,0:04:54.50,Default,,0,0,0,,then no one will!
+Dialogue: 0,0:04:59.15,0:05:00.66,Default,,0,0,0,,Brahma Sea Cloud Banner.
+Dialogue: 0,0:05:01.03,0:05:02.83,Default,,0,0,0,,You're every bit as impressive as they say.
+Dialogue: 0,0:05:03.06,0:05:03.98,Default,,0,0,0,,And full of surprises.
+Dialogue: 0,0:05:04.38,0:05:05.38,Default,,0,0,0,,You're too kind, Your Highness.
+Dialogue: 0,0:05:06.87,0:05:07.98,Default,,0,0,0,,No wonder Commander Bai said
+Dialogue: 0,0:05:08.21,0:05:09.35,Default,,0,0,0,,that after tonight,
+Dialogue: 0,0:05:09.52,0:05:10.66,Default,,0,0,0,,I'd gain a powerful ally
+Dialogue: 0,0:05:10.81,0:05:11.55,Default,,0,0,0,,who would help me
+Dialogue: 0,0:05:11.60,0:05:12.71,Default,,0,0,0,,claim the throne.
+Dialogue: 0,0:05:12.71,0:05:15.28,Default,,0,0,0,,Commander of the Royal Guard's secretive Third Squad,
+Dialogue: 0,0:05:15.47,0:05:15.99,Default,,0,0,0,,Bai Mou.
+Dialogue: 0,0:05:16.23,0:05:18.16,Default,,0,0,0,,They say he can read faces, predict fate,
+Dialogue: 0,0:05:18.83,0:05:20.10,Default,,0,0,0,,and even read the stars.
+Dialogue: 0,0:05:20.75,0:05:21.54,Default,,0,0,0,,Who knows if it's true?
+Dialogue: 0,0:05:22.08,0:05:23.10,Default,,0,0,0,,Oh, it's true.
+Dialogue: 0,0:05:28.16,0:05:30.20,Default,,0,0,0,,So Commander Bai is a woman.
+Dialogue: 0,0:05:30.95,0:05:33.96,Default,,0,0,0,,With someone like her on your side, you're set.
+Dialogue: 0,0:05:34.38,0:05:36.86,Default,,0,0,0,,I want no part in fighting over the throne.
+Dialogue: 0,0:05:45.00,0:05:46.59,Default,,0,0,0,,You've got nerves of steel, Young Master Yunxiao.
+Dialogue: 0,0:05:46.88,0:05:48.68,Default,,0,0,0,,If Prince Yue takes the throne,
+Dialogue: 0,0:05:49.00,0:05:50.14,Default,,0,0,0,,your support
+Dialogue: 0,0:05:50.31,0:05:51.88,Default,,0,0,0,,would also secure the Li Family's future
+Dialogue: 0,0:05:52.05,0:05:53.50,Default,,0,0,0,,for generations.
+Dialogue: 0,0:05:54.93,0:05:56.16,Default,,0,0,0,,You're giving me too much credit, Commander Bai.
+Dialogue: 0,0:05:56.71,0:05:57.46,Default,,0,0,0,,For martial artists like us,
+Dialogue: 0,0:05:57.78,0:05:58.98,Default,,0,0,0,,true power comes from within.
+Dialogue: 0,0:05:59.66,0:06:00.86,Default,,0,0,0,,Wealth and royalty
+Dialogue: 0,0:06:01.10,0:06:02.44,Default,,0,0,0,,mean nothing to us.
+Dialogue: 0,0:06:02.90,0:06:03.67,Default,,0,0,0,,Who's there?
+Dialogue: 0,0:06:03.71,0:06:04.74,Default,,0,0,0,,Watch out! Assassins!
+Dialogue: 0,0:06:24.26,0:06:25.06,Default,,0,0,0,,How dare you!
+Dialogue: 0,0:06:25.34,0:06:26.62,Default,,0,0,0,,You dare attack the Second Prince?
+Dialogue: 0,0:06:26.90,0:06:27.76,Default,,0,0,0,,You're dead!
+Dialogue: 0,0:06:28.87,0:06:29.69,Default,,0,0,0,,The four of you,
+Dialogue: 0,0:06:30.22,0:06:32.50,Default,,0,0,0,,kill Li Yunxiao and the Second Prince now.
+Dialogue: 0,0:06:32.50,0:06:34.42,Default,,0,0,0,,Then come help me kill Bai Mou.
+Dialogue: 0,0:06:34.42,0:06:34.85,Default,,0,0,0,,Yes, Sir!
+Dialogue: 0,0:06:38.24,0:06:38.92,Default,,0,0,0,,Your Highness!
+Dialogue: 0,0:06:38.92,0:06:39.50,Default,,0,0,0,,Young Master Yunxiao!
+Dialogue: 0,0:06:39.50,0:06:40.26,Default,,0,0,0,,Go! Now!
+Dialogue: 0,0:06:45.04,0:06:45.82,Default,,0,0,0,,What do we do?
+Dialogue: 0,0:06:45.91,0:06:47.38,Default,,0,0,0,,They have four experts in the Three Powers Realm.
+Dialogue: 0,0:06:47.55,0:06:48.86,Default,,0,0,0,,We can't beat them.
+Dialogue: 0,0:06:49.35,0:06:49.86,Default,,0,0,0,,Your Highness,
+Dialogue: 0,0:06:49.89,0:06:51.28,Default,,0,0,0,,let me borrow your battle banner.
+Dialogue: 0,0:06:52.22,0:06:52.70,Default,,0,0,0,,What?
+Dialogue: 0,0:07:18.20,0:07:19.25,Default,,0,0,0,,This battle banner
+Dialogue: 0,0:07:19.34,0:07:20.46,Default,,0,0,0,,is a royal treasure.
+Dialogue: 0,0:07:20.50,0:07:21.56,Default,,0,0,0,,Without a Martial King's power,
+Dialogue: 0,0:07:21.56,0:07:23.30,Default,,0,0,0,,you won't break through it for an hour.
+Dialogue: 0,0:07:23.44,0:07:24.58,Default,,0,0,0,,You should leave now!
+Dialogue: 0,0:07:24.84,0:07:26.62,Default,,0,0,0,,Since when was this banner so powerful?
+Dialogue: 0,0:07:26.62,0:07:27.44,Default,,0,0,0,,Who are you?
+Dialogue: 0,0:07:27.44,0:07:28.66,Default,,0,0,0,,How dare you attempt an assassination?
+Dialogue: 0,0:07:31.94,0:07:32.70,Default,,0,0,0,,Fall back!
+Dialogue: 0,0:07:47.05,0:07:47.58,Default,,0,0,0,,Yunxiao.
+Dialogue: 0,0:07:48.00,0:07:48.62,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:07:52.66,0:07:53.29,Default,,0,0,0,,I'm fine.
+Dialogue: 0,0:07:53.83,0:07:54.34,Default,,0,0,0,,Ms. Luo.
+Dialogue: 0,0:07:54.92,0:07:55.56,Default,,0,0,0,,What are you doing here?
+Dialogue: 0,0:07:56.42,0:07:57.94,Default,,0,0,0,,The Headmaster feared you'd be attacked,
+Dialogue: 0,0:07:58.46,0:07:59.50,Default,,0,0,0,,so he sent me to protect you.
+Dialogue: 0,0:08:01.49,0:08:02.26,Default,,0,0,0,,Commander Luo.
+Dialogue: 0,0:08:02.70,0:08:03.90,Default,,0,0,0,,Thank you for coming to our rescue.
+Dialogue: 0,0:08:04.72,0:08:05.70,Default,,0,0,0,,Think nothing of it, Your Highness.
+Dialogue: 0,0:08:06.50,0:08:07.50,Default,,0,0,0,,If I'm right,
+Dialogue: 0,0:08:07.65,0:08:09.57,Default,,0,0,0,,that assassin was Gao Feng,
+Dialogue: 0,0:08:10.03,0:08:11.46,Default,,0,0,0,,Commander of the Royal Guard's First Squad.
+Dialogue: 0,0:08:11.86,0:08:13.62,Default,,0,0,0,,He has secretly sided with the First Prince.
+Dialogue: 0,0:08:14.94,0:08:16.69,Default,,0,0,0,,Judging by the aura he left behind,
+Dialogue: 0,0:08:16.98,0:08:17.83,Default,,0,0,0,,it was definitely him.
+Dialogue: 0,0:08:19.30,0:08:21.42,Default,,0,0,0,,If the First Prince wants to play dirty,
+Dialogue: 0,0:08:21.82,0:08:22.98,Default,,0,0,0,,then I'll play dirty too.
+Dialogue: 0,0:08:23.07,0:08:23.70,Default,,0,0,0,,Yunxiao,
+Dialogue: 0,0:08:23.92,0:08:24.76,Default,,0,0,0,,it's getting late.
+Dialogue: 0,0:08:25.03,0:08:26.24,Default,,0,0,0,,I'll escort you back to the Academy.
+Dialogue: 0,0:08:26.50,0:08:28.21,Default,,0,0,0,,Stay out of this fight for the throne.
+Dialogue: 0,0:08:28.71,0:08:29.90,Default,,0,0,0,,The First Prince may be ruthless,
+Dialogue: 0,0:08:30.26,0:08:31.57,Default,,0,0,0,,but if you make it clear
+Dialogue: 0,0:08:31.76,0:08:32.62,Default,,0,0,0,,that you won't take either side,
+Dialogue: 0,0:08:32.88,0:08:34.06,Default,,0,0,0,,he'll leave you alone.
+Dialogue: 0,0:08:35.77,0:08:36.90,Default,,0,0,0,,Don't worry, Ms. Luo.
+Dialogue: 0,0:08:37.27,0:08:38.05,Default,,0,0,0,,I know what I'm doing.
+Dialogue: 0,0:08:38.43,0:08:39.26,Default,,0,0,0,,Your Highness.
+Dialogue: 0,0:08:39.60,0:08:40.46,Default,,0,0,0,,If you want my help,
+Dialogue: 0,0:08:40.83,0:08:42.18,Default,,0,0,0,,you'll have to agree to one condition.
+Dialogue: 0,0:08:42.67,0:08:43.62,Default,,0,0,0,,Once you take the throne,
+Dialogue: 0,0:08:44.21,0:08:46.06,Default,,0,0,0,,give me Yanwu City as my domain.
+Dialogue: 0,0:08:46.26,0:08:48.18,Default,,0,0,0,,Everything in the city will be mine.
+Dialogue: 0,0:08:48.86,0:08:50.02,Default,,0,0,0,,You have my word.
+Dialogue: 0,0:08:50.10,0:08:51.58,Default,,0,0,0,,If you help me take the throne,
+Dialogue: 0,0:08:51.86,0:08:53.60,Default,,0,0,0,,I'll give you more than one city.
+Dialogue: 0,0:08:53.78,0:08:55.30,Default,,0,0,0,,I'll even make you a king
+Dialogue: 0,0:08:55.60,0:08:56.50,Default,,0,0,0,,with a realm of your own.
+Dialogue: 0,0:08:57.07,0:08:57.62,Default,,0,0,0,,Your Highness.
+Dialogue: 0,0:08:58.10,0:08:59.59,Default,,0,0,0,,Yunxiao is still a student.
+Dialogue: 0,0:08:59.86,0:09:01.42,Default,,0,0,0,,That agreement can't stand.
+Dialogue: 0,0:09:01.82,0:09:02.46,Default,,0,0,0,,Ms. Luo,
+Dialogue: 0,0:09:02.86,0:09:03.78,Default,,0,0,0,,you don't have to convince me.
+Dialogue: 0,0:09:04.23,0:09:05.12,Default,,0,0,0,,I've made my decision.
+Dialogue: 0,0:09:05.67,0:09:08.33,Default,,0,0,0,,Tianshui City is too barren.
+Dialogue: 0,0:09:08.78,0:09:09.86,Default,,0,0,0,,Once I claim the Phoenix True Flame
+Dialogue: 0,0:09:10.07,0:09:11.44,Default,,0,0,0,,and lay the foundation for the Divine Realm,
+Dialogue: 0,0:09:12.03,0:09:14.34,Default,,0,0,0,,I'll need a new place to train.
+Dialogue: 0,0:09:14.73,0:09:16.86,Default,,0,0,0,,Only then can I regain my former life's power.
+Dialogue: 0,0:09:17.76,0:09:18.59,Default,,0,0,0,,Yanwu City
+Dialogue: 0,0:09:18.87,0:09:20.08,Default,,0,0,0,,is the perfect choice.
+Dialogue: 0,0:09:22.83,0:09:23.38,Default,,0,0,0,,Commander!
+Dialogue: 0,0:09:23.72,0:09:25.24,Default,,0,0,0,,Forgive us for arriving too late.
+Dialogue: 0,0:09:25.46,0:09:26.40,Default,,0,0,0,,Please punish us.
+Dialogue: 0,0:09:28.82,0:09:30.02,Default,,0,0,0,,Bai Mou's men,
+Dialogue: 0,0:09:30.31,0:09:32.28,Default,,0,0,0,,the Royal Guard's Third Squad,
+Dialogue: 0,0:09:32.54,0:09:34.10,Default,,0,0,0,,plus Luo Yunshang's Fourth Squad...
+Dialogue: 0,0:09:35.30,0:09:35.91,Default,,0,0,0,,Then...
+Dialogue: 0,0:09:36.42,0:09:37.06,Default,,0,0,0,,Your Highness,
+Dialogue: 0,0:09:37.46,0:09:38.12,Default,,0,0,0,,I have a plan.
+Dialogue: 0,0:09:41.25,0:09:42.00,Default,,0,0,0,,Who's there?
+Dialogue: 0,0:09:50.06,0:09:51.54,Default,,0,0,0,,Li Yunxiao, heir to the Li Family,
+Dialogue: 0,0:09:51.60,0:09:52.94,Default,,0,0,0,,here to take control of Li Residence.
+
