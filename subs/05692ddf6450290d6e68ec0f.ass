@@ -1,0 +1,300 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,2,10,10,20,1
+Style: Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,8,10,10,20,1
+Style: Italic,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2.5,0,2,10,10,20,0
+Style: Signs,Arial,16,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,20,1
+Style: Flashback,Trebuchet MS,24,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,0,0,0,0,100,100,0,0,1,2.5,0,2,10,10,20,0
+Style: Flashback Italics,Trebuchet MS,24,&H00F7ECEB,&H000000FF,&H004D0701,&H00000000,0,-1,0,0,100,100,0,0,1,2.5,0,2,10,10,20,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.49,0:00:07.62,Default,ROGER,0,0,0,,Collecting debt too aggressively \Ncan cause trouble.
+Dialogue: 0,0:00:08.51,0:00:11.53,Default,ROGER,0,0,0,,Then how about this?
+Dialogue: 0,0:00:13.04,0:00:17.00,Default,ROGER,0,0,0,,You'll duel to settle the matter.
+Dialogue: 0,0:00:41.41,0:00:42.43,Signs,ROGER,0,0,0,,{\fad(500,200)\fnGeorgia\bord2\blur5\pos(108.445,114.222)\c&H98905C&\3c&HFFED6A&}Magic\NRepo Man
+Dialogue: 0,0:00:41.41,0:00:42.43,Signs,ROGER,0,0,0,,{\fad(500,200)\fnGeorgia\bord2\blur5\c&H98905C&\3c&HFFED6A&\pos(343.445,112.222)}Dumped by My Party, I'll Cash In With a\NCute Support Fairy to Become the Strongest!
+Dialogue: 0,0:00:42.43,0:00:44.06,Signs,ROGER,0,0,0,,{\fad(200,000)\fnGeorgia\pos(108.445,114.222)}Magic\N{\c&H1D1EFF&}Repo {\c&HFFFFFF&}Man
+Dialogue: 0,0:00:42.43,0:00:44.06,Signs,ROGER,0,0,0,,{\fad(200,000)\fnGeorgia\c&H1D1EFF&\pos(356.132,115.838)}Dumped {\c&HFFFFFF&}by My Party, I'll Cash In {\c&H1D1EFF&}With a\NCute {\c&HFFFFFF&}Support Fairy to Become the {\c&H1D1EFF&}Strongest!
+Dialogue: 0,0:02:00.16,0:02:05.04,Signs,,0,0,0,,{\fad(700,500)\blur1\3c&H2E2E2E&\4c&H848487&\fnGeorgia\alpha20\bord1\pos(553,275)}Duel
+Dialogue: 0,0:02:00.37,0:02:02.19,Default,LENT,0,0,0,,It's finally happening tomorrow.
+Dialogue: 0,0:02:02.58,0:02:06.84,Default,EMPEE,0,0,0,,I'm excited to see those scumbags' \Ndespairing expressions.
+Dialogue: 0,0:02:06.84,0:02:11.19,Default,LENT,0,0,0,,I'm not sure I'll be able \Nto go all out against them.
+Dialogue: 0,0:02:11.19,0:02:13.33,Default,EMPEE,0,0,0,,You're still saying things like that?
+Dialogue: 0,0:02:15.33,0:02:19.47,Flashback,LENT,0,0,0,,I-I actually have a request \Nfor Meteor Shower.
+Dialogue: 0,0:02:19.47,0:02:21.96,Flashback,ROGER,0,0,0,,You want us to do something for you?
+Dialogue: 0,0:02:23.58,0:02:28.05,Flashback,LENT,0,0,0,,I'd like you to witness my duel tomorrow.
+Dialogue: 0,0:02:28.84,0:02:32.75,Flashback,LENT,0,0,0,,I'll be dueling the Skypiercers.
+Dialogue: 0,0:02:33.50,0:02:35.99,Flashback,ROGER,0,0,0,,You're taking them on by yourself?
+Dialogue: 0,0:02:37.32,0:02:38.35,Flashback,LENT,0,0,0,,Yes.
+Dialogue: 0,0:02:38.98,0:02:42.41,Flashback Italics,LENT,0,0,0,,They'll arrive in Melva \Ntomorrow before dawn.
+Dialogue: 0,0:02:42.66,0:02:46.59,Flashback Italics,LENT,0,0,0,,When they do, they'll come \Nfind me and pick a fight.
+Dialogue: 0,0:02:47.33,0:02:50.59,Flashback,LENT,0,0,0,,I'd like you to suggest a duel.
+Dialogue: 0,0:02:51.76,0:02:55.91,Flashback,LENT,0,0,0,,They won't listen to me,
+Dialogue: 0,0:02:55.91,0:02:59.21,Flashback,LENT,0,0,0,,but it'll be different \Nif you're involved.
+Dialogue: 0,0:03:04.92,0:03:07.12,Flashback,ROGER,0,0,0,,Sounds interesting.
+Dialogue: 0,0:03:17.54,0:03:20.93,Default,EMPEE,0,0,0,,To help motivate you,
+Dialogue: 0,0:03:20.93,0:03:26.04,Default,EMPEE,0,0,0,,let's review their situation \Nbefore your duel tomorrow.
+Dialogue: 0,0:03:26.04,0:03:28.07,Default,EMPEE,0,0,0,,Check your parchment.
+Dialogue: 0,0:03:30.08,0:03:32.71,Default,EMPEE,0,0,0,,I'll go nice and slow.
+Dialogue: 0,0:03:32.70,0:03:38.34,Signs,SIGN,0,0,0,,{\fs20\bord0\c&H939F89&\3c&HFFFFFF&\frz359.6\pos(322,113)}Slow Revolving Payment {\b0}Breakdown{\b1}
+Dialogue: 0,0:03:32.71,0:03:34.82,Default,EMPEE,0,0,0,,Let's begin.
+Dialogue: 0,0:03:35.44,0:03:37.56,Default,EMPEE,0,0,0,,That's not much of a reaction.
+Dialogue: 0,0:03:37.56,0:03:42.37,Default,EMPEE,0,0,0,,Once again, you loaned them
+Dialogue: 0,0:03:42.37,0:03:46.29,Default,EMPEE,0,0,0,,a total of 2,678,087 MP.
+Dialogue: 0,0:03:46.29,0:03:52.14,Default,EMPEE,0,0,0,,Of that, you can currently \Ncollect on 1,435,837 MP,
+Dialogue: 0,0:03:52.14,0:03:55.76,Default,EMPEE,0,0,0,,as it's been at least a year\N from the initial loan.
+Dialogue: 0,0:03:55.76,0:03:56.87,Default,LENT,0,0,0,,Okay.
+Dialogue: 0,0:03:56.87,0:04:01.66,Default,EMPEE,0,0,0,,Every ten days, 8% interest\Nis applied to this amount.
+Dialogue: 0,0:04:01.66,0:04:05.61,Default,EMPEE,0,0,0,,Let's round that up to 115,000 MP.
+Dialogue: 0,0:04:05.92,0:04:12.62,Default,EMPEE,0,0,0,,You can collect 116,400 MP at \Nmost from them every ten days.
+Dialogue: 0,0:04:12.62,0:04:14.50,Default,EMPEE,0,0,0,,When you subtract the interest…
+Dialogue: 0,0:04:14.50,0:04:17.71,Default,LENT,0,0,0,,Yeah. The interest is practically \Nall they're paying.
+Dialogue: 0,0:04:17.71,0:04:23.10,Default,EMPEE,0,0,0,,Exactly. They're hovering right on \Nthe line between life and death.
+Dialogue: 0,0:04:23.10,0:04:24.51,Default,EMPEE,0,0,0,,However…
+Dialogue: 0,0:04:26.87,0:04:30.14,Default,EMPEE,0,0,0,,Suppose you raised their interest.
+Dialogue: 0,0:04:31.14,0:04:36.73,Default,EMPEE,0,0,0,,If you raised it from 8% to 10%,\N the maximum rate…
+Dialogue: 0,0:04:38.38,0:04:42.41,Default,EMPEE,0,0,0,,they'd burst before long.
+Dialogue: 0,0:04:44.38,0:04:46.23,Default,EMPEE,0,0,0,,Come on, Master.
+Dialogue: 0,0:04:46.23,0:04:49.90,Default,EMPEE,0,0,0,,You can't afford to show \Nthem any sympathy.
+Dialogue: 0,0:04:49.90,0:04:52.73,Default,LENT,0,0,0,,I know, but…
+Dialogue: 0,0:04:54.94,0:04:59.45,Default,EMPEE,0,0,0,,They've had plenty of opportunities \Nto repay you until now,
+Dialogue: 0,0:04:59.45,0:05:01.83,Default,EMPEE,0,0,0,,but those scum kept ignoring them.
+Dialogue: 0,0:05:01.83,0:05:03.86,Default,EMPEE,0,0,0,,It's all their fault.
+Dialogue: 0,0:05:03.86,0:05:04.80,Default,LENT,0,0,0,,Yeah.
+Dialogue: 0,0:05:04.80,0:05:07.55,Signs,,0,0,0,,{\fnTimes New Roman\bord0\fs26\c&H333354&\frx18\fry2\frz338.7\move(249.969,87.494,323.969,127.494,24,2735)}MP Borrowed by Party
+Dialogue: 0,0:05:05.04,0:05:10.04,Default,EMPEE,0,0,0,,The amount borrowed by the party \Nis displayed on their parchments.
+Dialogue: 0,0:05:10.04,0:05:13.36,Default,EMPEE,0,0,0,,They could even enable \Nautomatic payments.
+Dialogue: 0,0:05:13.77,0:05:18.04,Default,EMPEE,0,0,0,,And their repayments don't have \Nto come solely from their own MP.
+Dialogue: 0,0:05:18.04,0:05:19.14,Default,LENT,0,0,0,,Really?
+Dialogue: 0,0:05:19.43,0:05:24.43,Default,EMPEE,0,0,0,,They could've applied MP recovery \Nusing potions to repayments as well.
+Dialogue: 0,0:05:28.18,0:05:30.89,Default,EMPEE,0,0,0,,If they'd been paying \Nyou back from the start,
+Dialogue: 0,0:05:30.89,0:05:34.54,Default,EMPEE,0,0,0,,they could've paid it \Noff in under a year.
+Dialogue: 0,0:05:35.70,0:05:38.40,Default,EMPEE,0,0,0,,You gave them a choice.
+Dialogue: 0,0:05:40.33,0:05:43.58,Default,EMPEE,0,0,0,,But they chose not to repay you.
+Dialogue: 0,0:05:47.30,0:05:53.69,Default,EMPEE,0,0,0,,That said, what you'll wager on \Ntomorrow's duel is up to you.
+Dialogue: 0,0:05:54.02,0:05:58.63,Italic,LENT/ID,0,0,0,,If I raise their interest rate,\N then those three…
+Dialogue: 0,0:06:11.94,0:06:14.36,Default,MISA,0,0,0,,This is a huge crowd.
+Dialogue: 0,0:06:14.36,0:06:16.83,Default,GUY,0,0,0,,It's the perfect stage.
+Dialogue: 0,0:06:16.83,0:06:21.07,Default,GUY,0,0,0,,We'll show off our strength \Nin front of all these people.
+Dialogue: 0,0:06:31.29,0:06:34.92,Italic,LENT/ID,0,0,0,,Mr. Roger really is an influential person.
+Dialogue: 0,0:06:34.92,0:06:37.18,Default,JIN,0,0,0,,Good luck, kid!
+Dialogue: 0,0:06:38.96,0:06:40.10,Default,LENT,0,0,0,,Mr. Jin!
+Dialogue: 0,0:06:40.38,0:06:44.08,Default,JIN,0,0,0,,I bet a week's worth of earnings on you!
+Dialogue: 0,0:06:44.08,0:06:46.41,Default,JIN,0,0,0,,Don't expect any mercy if you lose!
+Dialogue: 0,0:06:46.41,0:06:48.25,Default,MOB A,0,0,0,,Isn't it three against one?
+Dialogue: 0,0:06:48.25,0:06:50.36,Default,MOB B,0,0,0,,Jin's made a bold bet.
+Dialogue: 0,0:06:51.42,0:06:54.37,Italic,LENT/ID,0,0,0,,He's gambling again.
+Dialogue: 0,0:06:55.07,0:07:01.88,Default,TIRAMI,0,0,0,,Mr. Lent and the Skypiercers, please \Ndeclare what you'll wager on the duel.
+Dialogue: 0,0:07:03.40,0:07:06.25,Default,TIRAMI,0,0,0,,We'll start with Mr. Guy \Nrepresenting his party.
+Dialogue: 0,0:07:07.75,0:07:12.01,Default,GUY,0,0,0,,If we win, stop collecting MP from us!
+Dialogue: 0,0:07:12.27,0:07:13.52,Default,TIRAMI,0,0,0,,Go ahead, Mr. Lent.
+Dialogue: 0,0:07:13.52,0:07:14.13,Default,LENT,0,0,0,,Okay.
+Dialogue: 0,0:07:15.11,0:07:20.21,Default,LENT,0,0,0,,If I win, I'll raise \Nyour interest rate.
+Dialogue: 0,0:07:22.02,0:07:23.04,Default,ELLE,0,0,0,,What?
+Dialogue: 0,0:07:23.04,0:07:24.63,Default,GUY,0,0,0,,Interest rate?
+Dialogue: 0,0:07:24.63,0:07:29.79,Default,LENT,0,0,0,,Currently, your interest rate is 8% \Nover 10 days. I'll raise that to 10%.
+Dialogue: 0,0:07:30.38,0:07:32.53,Default,LENT,0,0,0,,MP loans are calculated monthly.
+Dialogue: 0,0:07:32.78,0:07:36.45,Default,LENT,0,0,0,,Starting tomorrow, the amount I can \Ncollect will increase by 90,000 MP.
+Dialogue: 0,0:07:36.79,0:07:40.18,Default,MOB C,0,0,0,,They're fighting over money?
+Dialogue: 0,0:07:40.18,0:07:42.28,Default,MOB D,0,0,0,,No, it's something to do with MP.
+Dialogue: 0,0:07:42.28,0:07:45.58,Default,LENT,0,0,0,,You'll owe 10% interest on top \Nof that. In other words—
+Dialogue: 0,0:07:45.58,0:07:48.04,Default,MISA,0,0,0,,Wait a minute. \NWhat's this about interest?
+Dialogue: 0,0:07:49.21,0:07:50.88,Default,MISA,0,0,0,,C-Could it be…
+Dialogue: 0,0:07:51.67,0:07:55.56,Default,MISA,0,0,0,,Is the reason our amount \Nborrowed barely went down…
+Dialogue: 0,0:07:55.56,0:08:00.15,Default,LENT,0,0,0,,That's right. I was collecting \NMP with interest every day.
+Dialogue: 0,0:08:01.05,0:08:01.89,Default,LENT,0,0,0,,In other words,
+Dialogue: 0,0:08:02.45,0:08:06.58,Default,LENT,0,0,0,,I was collecting revolving payments \Non the MP you borrowed.
+Dialogue: 0,0:08:07.78,0:08:11.80,Default,GUY,0,0,0,,You've been saying a lot of crap,
+Dialogue: 0,0:08:11.80,0:08:14.78,Default,GUY,0,0,0,,but your life ends today!
+Dialogue: 0,0:08:14.78,0:08:17.14,Default,TIRAMI,0,0,0,,If there are no objections,
+Dialogue: 0,0:08:18.16,0:08:20.19,Default,TIRAMI,0,0,0,,please swear the oath.
+Dialogue: 0,0:08:25.16,0:08:27.92,Signs,,0,0,0,,{\fnTimes New Roman\fs15\c&H000000&\pos(324.667,90.556)\3c&HDDF4FC&}Duel Oath
+Dialogue: 0,0:08:31.48,0:08:36.85,Default,LENT & GUY,0,0,0,,I hereby swear to obey the \Nresult of this sacred duel.
+Dialogue: 0,0:08:37.76,0:08:41.60,Default,ROGER,0,0,0,,I, Roger of Meteor Shower, \Nwill serve as their witness.
+Dialogue: 0,0:08:51.80,0:08:53.37,Default,NAMILIA,0,0,0,,You seem anxious.
+Dialogue: 0,0:08:54.15,0:08:56.85,Default,NAMILIA,0,0,0,,Is this your first time watching a duel?
+Dialogue: 0,0:08:59.56,0:09:03.27,Default,NAMILIA,0,0,0,,That oath they just swore is ironclad.
+Dialogue: 0,0:09:03.27,0:09:05.99,Default,NAMILIA,0,0,0,,It's not just a verbal promise.
+Dialogue: 0,0:09:06.00,0:09:07.71,Signs,,0,0,0,,{\fnTimes New Roman\fs15\c&H000000&\pos(324.667,90.556)\3c&HDDF4FC&}Duel Oath
+Dialogue: 0,0:09:06.31,0:09:11.76,Default,NAMILIA,0,0,0,,Anyone who breaks it is put through hell.
+Dialogue: 0,0:09:15.14,0:09:19.05,Default,NAMILIA,0,0,0,,You're Linka, right? Lent's party member.
+Dialogue: 0,0:09:19.22,0:09:21.55,Default,LINKA,0,0,0,,What? How do you know about me?
+Dialogue: 0,0:09:27.45,0:09:30.76,Default,LINKA,0,0,0,,Oh, you're Meteor Shower's sexy lady.
+Dialogue: 0,0:09:30.76,0:09:32.18,Default,NAMILIA,0,0,0,,It's Namilia.
+Dialogue: 0,0:09:36.21,0:09:39.17,Default,NAMILIA,0,0,0,,I spent last night with him.
+Dialogue: 0,0:09:39.17,0:09:41.28,Default,LINKA,0,0,0,,Oh, right. You went drinking together.
+Dialogue: 0,0:09:41.28,0:09:44.24,Default,NAMILIA,0,0,0,,He's actually much manlier than he looks.
+Dialogue: 0,0:09:44.70,0:09:47.63,Default,NAMILIA,0,0,0,,I haven't been that excited in a while.
+Dialogue: 0,0:09:47.93,0:09:49.86,Default,LINKA,0,0,0,,You were just drinking, right?
+Dialogue: 0,0:09:49.86,0:09:51.60,Default,LINKA,0,0,0,,Did you do something else?
+Dialogue: 0,0:09:51.60,0:09:53.59,Default,NAMILIA,0,0,0,,I'm just kidding.
+Dialogue: 0,0:09:53.95,0:09:58.91,Default,NAMILIA,0,0,0,,But you probably know \Nhim better than I do.
+Dialogue: 0,0:09:59.47,0:10:03.84,Default,NAMILIA,0,0,0,,So believe in him. Trust that he'll win.
+Dialogue: 0,0:10:04.06,0:10:04.94,Default,LINKA,0,0,0,,Right.
+Dialogue: 0,0:10:04.94,0:10:08.84,Default,EMPEE,0,0,0,,Allow me to underline that point.
+Dialogue: 0,0:10:09.26,0:10:13.60,Default,EMPEE,0,0,0,,My master will not lose \Nthis duel no matter what.
+Dialogue: 0,0:10:13.87,0:10:15.35,Default,LINKA,0,0,0,,No matter what?
+Dialogue: 0,0:10:27.36,0:10:29.37,Default,ROGER,0,0,0,,Okay, let's get started.
+Dialogue: 0,0:10:30.10,0:10:33.04,Default,ROGER,0,0,0,,Let the duel begin!
+Dialogue: 0,0:10:37.91,0:10:40.55,Default,ROGER,0,0,0,,Let the duel begin!
+Dialogue: 0,0:10:43.18,0:10:45.46,Default,MOB E,0,0,0,,What are they doing?
+Dialogue: 0,0:10:45.46,0:10:50.11,Default,MOB F,0,0,0,,The duel just started, and they're \Ndrinking recovery potions.
+Dialogue: 0,0:10:56.26,0:10:57.14,Default,MISA,0,0,0,,Elle…
+Dialogue: 0,0:10:57.14,0:10:58.06,Default,GUY,0,0,0,,You…
+Dialogue: 0,0:10:58.79,0:11:04.07,Default,ELLE,0,0,0,,I can put up with this if it \Nmeans killing that idiot.
+Dialogue: 0,0:11:04.07,0:11:08.24,Default,LENT,0,0,0,,Those will just go towards \Ntoday's payment.
+Dialogue: 0,0:11:08.24,0:11:12.22,Default,GUY,0,0,0,,You won't be talking \Nlike that much longer!
+Dialogue: 0,0:11:12.44,0:11:15.71,Default,LENT,0,0,0,,I'll wait for you.\NHurry up and finish them.
+Dialogue: 0,0:11:15.71,0:11:17.84,Default,GUY,0,0,0,,Let's go, guys.
+Dialogue: 0,0:11:18.74,0:11:21.21,Default,GUY,0,0,0,,We'll use our regular \Nunbeatable formation!
+Dialogue: 0,0:11:21.21,0:11:24.69,Default,ELLE,0,0,0,,Get ready to receive buffs!
+Dialogue: 0,0:11:28.39,0:11:30.14,Default,ELLE,0,0,0,,Dual Boost!
+Dialogue: 0,0:11:37.05,0:11:38.10,Default,ELLE,0,0,0,,What?
+Dialogue: 0,0:11:39.19,0:11:41.40,Top,LENT,0,0,0,,Enchant Break.
+Dialogue: 0,0:11:39.69,0:11:41.40,Signs,SIGN,0,0,0,,{\fad(600,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\fscx136\fscy38\pos(311.242,323.054)}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:11:39.69,0:11:41.40,Signs,SIGN,0,0,0,,{\fad(600,000)\bord0\fs15\c&H151515&\fnTimes New Roman\pos(313.661,332.497)}Dark Magic Level 2 - Enchant Break - Price: 10,000 MP
+Dialogue: 0,0:11:41.78,0:11:44.45,Default,GUY,0,0,0,,Quit screwing around!
+Dialogue: 0,0:11:45.65,0:11:48.41,Default,GUY,0,0,0,,You can't do anything by yourself!
+Dialogue: 0,0:11:49.46,0:11:50.79,Default,GUY,0,0,0,,Die!
+Dialogue: 0,0:11:57.42,0:11:58.57,Default,GUY,0,0,0,,What are you—
+Dialogue: 0,0:11:59.46,0:12:01.42,Default,MISA,0,0,0,,Fireball!
+Dialogue: 0,0:12:10.57,0:12:12.13,Default,LENT,0,0,0,,Water Flow!
+Dialogue: 0,0:12:12.60,0:12:13.81,Signs,SIGN,0,0,0,,{\fad(600,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\fscx60\fscy64\pos(319.243,185.912)}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:12:12.60,0:12:13.81,Signs,SIGN,0,0,0,,{\fad(600,000)\bord0\fs15\c&H151515&\fnTimes New Roman\pos(319.375,190.782)}Water Magic Level 2\NWater Flow\NPrice: 1,000 MP
+Dialogue: 0,0:12:18.15,0:12:19.79,Default,GUY,0,0,0,,Vacuum Slash!
+Dialogue: 0,0:12:20.44,0:12:21.87,Default,LENT,0,0,0,,Wind Cutter!
+Dialogue: 0,0:12:22.23,0:12:23.44,Signs,SIGN,0,0,0,,{\fad(600,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\fscx60\fscy64\pos(319.243,185.912)}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:12:22.23,0:12:23.44,Signs,SIGN,0,0,0,,{\fad(600,000)\bord0\fs15\c&H151515&\fnTimes New Roman\pos(319.375,190.782)}Wind Magic Level 1\NWind Cutter\NPrice: 1,000 MP
+Dialogue: 0,0:12:24.94,0:12:27.15,Default,MISA,0,0,0,,When did he learn spells?
+Dialogue: 0,0:12:27.51,0:12:28.83,Default,GUY,0,0,0,,That bastard.
+Dialogue: 0,0:12:30.14,0:12:33.46,Default,NAMILIA,0,0,0,,I had no idea he was that strong.
+Dialogue: 0,0:12:38.58,0:12:42.33,Italic,LENT/ID,0,0,0,,Even now, they're relying on MP.
+Dialogue: 0,0:12:42.86,0:12:46.23,Italic,LENT/ID,0,0,0,,Come to think of it, they \Nused to force me to…
+Dialogue: 0,0:12:46.81,0:12:49.47,Flashback,LENT,0,0,0,,I'm out of MP already.
+Dialogue: 0,0:12:49.47,0:12:50.79,Flashback,GUY,0,0,0,,What?
+Dialogue: 0,0:12:50.79,0:12:54.47,Flashback,MISA,0,0,0,,Then drink this to recover.
+Dialogue: 0,0:12:54.99,0:12:58.15,Flashback,MISA,0,0,0,,Give us your MP as soon \Nas you have enough.
+Dialogue: 0,0:12:59.82,0:13:02.20,Default,GUY,0,0,0,,Ugh, he puked.
+Dialogue: 0,0:13:02.20,0:13:04.53,Default,ELLE,0,0,0,,Pathetic.
+Dialogue: 0,0:13:04.53,0:13:07.24,Italic,LENT/ID,0,0,0,,Things were really tough back then.
+Dialogue: 0,0:13:07.48,0:13:08.25,Default,GOROU,0,0,0,,Lent!
+Dialogue: 0,0:13:08.25,0:13:10.00,Default,JIN,0,0,0,,Don't just stand there!
+Dialogue: 0,0:13:10.00,0:13:11.63,Default,JIN,0,0,0,,You're in the middle of a duel!
+Dialogue: 0,0:13:16.13,0:13:17.99,Default,GUY,0,0,0,,Explosive Slash!
+Dialogue: 0,0:13:20.13,0:13:21.62,Default,LINKA,0,0,0,,Mr. Lent!
+Dialogue: 0,0:13:25.25,0:13:28.75,Default,LINKA,0,0,0,,No… Mr. Lent…
+Dialogue: 0,0:13:29.86,0:13:32.38,Default,MOB A,0,0,0,,Too bad, Jin.
+Dialogue: 0,0:13:32.38,0:13:35.14,Default,JIN,0,0,0,,Seriously?
+Dialogue: 0,0:13:35.14,0:13:36.27,Default,GOROU,0,0,0,,Lent…
+Dialogue: 0,0:13:36.69,0:13:38.89,Default,GUY,0,0,0,,Duel's over.
+Dialogue: 0,0:13:39.23,0:13:41.22,Default,MISA,0,0,0,,Come on, Guy.
+Dialogue: 0,0:13:41.22,0:13:43.90,Default,MISA,0,0,0,,You went too hard on that loser.
+Dialogue: 0,0:13:43.90,0:13:48.75,Default,GUY,0,0,0,,It's been so long since Elle \Nbuffed me that I went overboard.
+Dialogue: 0,0:13:48.75,0:13:50.65,Default,ELLE,0,0,0,,He got what he deserved.
+Dialogue: 0,0:13:51.20,0:13:55.16,Default,GUY,0,0,0,,Did you see how strong I am, Mr. Roger?
+Dialogue: 0,0:13:58.83,0:14:02.59,Default,GUY,0,0,0,,Huh? Why are you scowling like that?
+Dialogue: 0,0:14:16.85,0:14:18.56,Signs,,0,0,0,,{\fad(600,000)\shad1\bord2\p1\alpha&H50&\c&HFFFFFF&\3c&H000000&\4c&HB7B7B7&\pos(319.243,185.912)\fscx70\fscy62}m 0 0 l 268 0 268 88 0 88
+Dialogue: 0,0:14:16.85,0:14:18.56,Signs,,0,0,0,,{\fad(600,000)\bord0\fs15\c&H151515&\fnTimes New Roman\pos(319.375,190.782)}Illusion Magic\NPhantom Escape\NPrice: 10,000 MP
+Dialogue: 0,0:14:23.57,0:14:26.57,Default,LENT,0,0,0,,I saw them countless \Ntimes over five years.
+Dialogue: 0,0:14:26.57,0:14:29.20,Default,LENT,0,0,0,,Explosive Slash. Vacuum Slash.
+Dialogue: 0,0:14:29.46,0:14:30.95,Default,LENT,0,0,0,,Fireball.
+Dialogue: 0,0:14:31.15,0:14:32.71,Default,LENT,0,0,0,,Dual Boost.
+Dialogue: 0,0:14:32.90,0:14:35.58,Default,LENT,0,0,0,,You really haven't changed at all.
+Dialogue: 0,0:14:41.90,0:14:43.34,Default,GUY,0,0,0,,What do you think you're doing?
+Dialogue: 0,0:14:43.34,0:14:44.85,Default,LENT,0,0,0,,You can drink them.
+Dialogue: 0,0:14:48.83,0:14:52.92,Default,LENT,0,0,0,,I don't want you to claim you only lost \Nbecause you didn't have enough MP.
+Dialogue: 0,0:14:53.27,0:14:54.47,Default,GUY,0,0,0,,What was that?
+Dialogue: 0,0:14:55.05,0:14:58.10,Default,LENT,0,0,0,,I'll refute everything you claim to be.
+Dialogue: 0,0:15:00.04,0:15:02.30,Default,GUY,0,0,0,,You'll regret this in hell.
+Dialogue: 0,0:15:02.76,0:15:04.73,Default,LINKA,0,0,0,,Mr. Lent?
+Dialogue: 0,0:15:06.45,0:15:07.73,Default,LENT,0,0,0,,Finished drinking?
+Dialogue: 0,0:15:09.24,0:15:10.43,Default,GUY,0,0,0,,Yeah.
+Dialogue: 0,0:15:10.86,0:15:14.49,Default,GUY,0,0,0,,We weren't planning on using \Nthis, but we'll show you.
+Dialogue: 0,0:15:14.86,0:15:18.90,Default,GUY,0,0,0,,This is our killer three-man formation.
+Dialogue: 0,0:15:21.21,0:15:22.49,Default,GUY,0,0,0,,Do it, Elle!
+Dialogue: 0,0:15:22.74,0:15:24.85,Default,ELLE,0,0,0,,Spiral Boost!
+Dialogue: 0,0:15:30.83,0:15:33.01,Default,MISA,0,0,0,,Fire Tornado!
+Dialogue: 0,0:15:33.56,0:15:35.33,Default,MISA,0,0,0,,Flame Aura!
+Dialogue: 0,0:15:41.76,0:15:42.52,Default,GUY,0,0,0,,Sky!
+Dialogue: 0,0:15:42.06,0:15:42.56,Signs,SIGN,0,0,0,,{\fs30\blur5\c&H000000&\3c&HFFFFFF&\fnTimes New Roman}Sky
+Dialogue: 0,0:15:42.52,0:15:43.01,Default,MISA,0,0,0,,Blaze!
+Dialogue: 0,0:15:42.56,0:15:43.06,Signs,SIGN,0,0,0,,{\fs30\blur5\c&H000000&\3c&HFFFFFF&\fnTimes New Roman}Blaze
+Dialogue: 0,0:15:43.01,0:15:43.66,Default,ELLE,0,0,0,,Hell!
+Dialogue: 0,0:15:43.06,0:15:43.56,Signs,SIGN,0,0,0,,{\fs30\blur5\c&H000000&\3c&HFFFFFF&\fnTimes New Roman}Hell
+Dialogue: 0,0:15:43.56,0:15:44.06,Signs,SIGN,0,0,0,,{\fs30\blur5\c&H000000&\3c&HFFFFFF&\fnTimes New Roman}Fire
+Dialogue: 0,0:15:43.66,0:15:44.54,Default,ALL,0,0,0,,Fire!
+Dialogue: 0,0:15:44.19,0:15:45.77,Signs,SIGN,0,0,0,,{\fad(200,000)\fs30\blur5\c&H57D9FF&\3c&H316BD4&\fnTimes New Roman\pos(297.143,12)}Skyblaze Hellfire
+Dialogue: 0,0:15:45.77,0:15:49.40,Default,GUY,0,0,0,,Vortex Breaker!
+Dialogue: 0,0:15:53.40,0:15:58.16,Default,GUY,0,0,0,,Die!
+Dialogue: 0,0:16:18.03,0:16:19.72,Default,MISA,0,0,0,,Fire Tornado!
+Dialogue: 0,0:16:30.73,0:16:31.88,Default,GUY,0,0,0,,Misa!
+Dialogue: 0,0:16:32.60,0:16:35.24,Default,GUY,0,0,0,,Elle, heal me now!
+Dialogue: 0,0:16:42.67,0:16:43.70,Default,LENT,0,0,0,,You're in my way.
+Dialogue: 0,0:16:54.38,0:16:56.63,Default,MOB E,0,0,0,,What was that six-hit spell?
+Dialogue: 0,0:16:56.63,0:16:58.92,Default,MOB F,0,0,0,,A high-level version of Fireball?
+Dialogue: 0,0:16:59.25,0:17:01.91,Default,COMET,0,0,0,,He just cast consecutive spells!
+Dialogue: 0,0:17:01.91,0:17:06.02,Default,COMET,0,0,0,,Not even I can do that! No fair!
+Dialogue: 0,0:17:06.78,0:17:10.77,Default,GUY,0,0,0,,How the hell can you cast spells?
+Dialogue: 0,0:17:11.42,0:17:18.12,Italic,GUY/ID,0,0,0,,Vortex Breaker involves a slashing charge \Nthat pours explosive flames into the cuts.
+Dialogue: 0,0:17:18.12,0:17:21.80,Italic,GUY/ID,0,0,0,,It's a one-hit-kill technique that \Ndestroys its target from the inside.
+Dialogue: 0,0:17:21.80,0:17:24.66,Italic,GUY/ID,0,0,0,,Even a scratch should \Nkill someone instantly.
+Dialogue: 0,0:17:24.98,0:17:27.42,Italic,GUY/ID,0,0,0,,I know I touched him,
+Dialogue: 0,0:17:28.04,0:17:30.80,Italic,GUY/ID,0,0,0,,so why is he unharmed?
+Dialogue: 0,0:17:30.80,0:17:34.31,Italic,GUY/ID,0,0,0,,What happened since we kicked him out?
+Dialogue: 0,0:17:34.31,0:17:36.48,Default,LINKA,0,0,0,,Mr. Lent is amazing.
+Dialogue: 0,0:17:36.48,0:17:40.18,Default,LINKA,0,0,0,,Is Infinite Magic Storage \Nthe reason he's unharmed?
+Dialogue: 0,0:17:40.18,0:17:43.80,Default,EMPEE,0,0,0,,Affording that wasn't easy.
+Dialogue: 0,0:17:43.80,0:17:44.93,Default,LINKA,0,0,0,,Affording what?
+Dialogue: 0,0:17:45.73,0:17:49.48,Flashback,LENT,0,0,0,,I finally saved up 150,000 MP.
+Dialogue: 0,0:17:50.10,0:17:52.31,Flashback,LENT,0,0,0,,I'm buying it now.
+Dialogue: 0,0:17:52.31,0:17:53.55,Signs,SIGN,0,0,0,,{\fad(000,200)\fnTimes New Roman\bord0\fs26\c&H000000&\frz11.61\pos(166.857,85.143)\frx20\fry358}Creditor Protection
+Dialogue: 0,0:17:53.55,0:17:54.57,Signs,SIGN,0,0,0,,{\fad(200,000)\fnTimes New Roman\bord0\fs26\c&HFFFFFF&\frx14\fry356\frz11.61\pos(166.857,85.143)}Creditor Protection
+Dialogue: 0,0:17:54.56,0:17:58.19,Flashback Italics,YGGDRASIL,0,0,0,,Creditor Protection skill \Nhas been purchased.
+Dialogue: 0,0:17:58.95,0:18:01.73,Flashback Italics,YGGDRASIL,0,0,0,,Effect is now active at all times.
+Dialogue: 0,0:18:02.59,0:18:05.95,Flashback,EMPEE,0,0,0,,Now you'll completely shut \Nthem down at tomorrow's duel.
+Dialogue: 0,0:18:08.09,0:18:11.05,Flashback,EMPEE,0,0,0,,Even if your debtors \Nget mad and attack you,
+Dialogue: 0,0:18:11.05,0:18:13.84,Flashback,EMPEE,0,0,0,,you can protect yourself with this skill.
+Dialogue: 0,0:18:14.83,0:18:20.67,Default,EMPEE,0,0,0,,His skill negates up to a certain amount \Nof damage from attacks by debtors.
+Dialogue: 0,0:18:20.67,0:18:22.81,Default,EMPEE,0,0,0,,The amount negated…
+Dialogue: 0,0:18:26.53,0:18:29.82,Default,EMPEE,0,0,0,,is proportional to how much they owe.
+Dialogue: 0,0:18:31.48,0:18:35.32,Default,LENT,0,0,0,,Aw, man. Your mithril \Nsword's looking shabby.
+Dialogue: 0,0:18:35.52,0:18:37.21,Default,LENT,0,0,0,,Have you been maintaining it properly?
+Dialogue: 0,0:18:37.69,0:18:43.45,Default,EMPEE,0,0,0,,Those idiots who have borrowed \Nmillions won't be able to hurt him.
+Dialogue: 0,0:18:43.82,0:18:45.42,Default,LENT,0,0,0,,Oh, right.
+Dialogue: 0,0:18:45.42,0:18:51.45,Default,LENT,0,0,0,,You can't afford repair liquid since \Nyou've been prioritizing buying potions.
+Dialogue: 0,0:18:58.47,0:18:59.59,Default,MOB G,0,0,0,,It's coming this way!
+Dialogue: 0,0:19:05.46,0:19:08.17,Default,FUUGA,0,0,0,,Could I sell this?
+Dialogue: 0,0:19:17.23,0:19:19.23,Default,GUY,0,0,0,,Lent!
+Dialogue: 0,0:19:19.43,0:19:21.90,Default,GUY,0,0,0,,There's no way I'd lose to—
+Dialogue: 0,0:19:41.34,0:19:42.77,Default,MOB G,0,0,0,,We have a winner!
+Dialogue: 0,0:19:42.77,0:19:44.76,Default,MOB H,0,0,0,,That guy's super strong!
+Dialogue: 0,0:19:44.76,0:19:46.37,Default,JIN,0,0,0,,Hell yeah!
+Dialogue: 0,0:19:46.37,0:19:49.26,Default,COMET,0,0,0,,That's not fair either! No fair, no fair!
+Dialogue: 0,0:19:53.55,0:19:54.93,Default,LENT,0,0,0,,Give it back.
+Dialogue: 0,0:19:55.53,0:19:58.63,Default,LENT,0,0,0,,Give me back my MP.
+Dialogue: 0,0:19:59.59,0:20:02.98,Default,GUY,0,0,0,,I'm all out right now.
+Dialogue: 0,0:20:03.44,0:20:06.28,Default,GUY,0,0,0,,I used it all on skills.
+Dialogue: 0,0:20:10.50,0:20:12.03,Default,LINKA,0,0,0,,Mr. Lent!
+Dialogue: 0,0:20:13.02,0:20:17.74,Default,LENT,0,0,0,,Don't be stupid, you incompetent idiot!
+Dialogue: 0,0:20:25.42,0:20:30.06,Default,LENT,0,0,0,,You've got a nice fresh soul right here.
+Dialogue: 0,0:20:30.53,0:20:34.31,Default,LENT,0,0,0,,I don't know how much MP it'd be worth,
+Dialogue: 0,0:20:34.31,0:20:37.46,Default,LENT,0,0,0,,but it might reduce your debt a little!
+Dialogue: 0,0:20:43.11,0:20:45.44,Default,LENT,0,0,0,,If I did that…
+Dialogue: 0,0:20:47.38,0:20:49.52,Default,LENT,0,0,0,,your soul…
+Dialogue: 0,0:20:50.88,0:20:57.04,Default,LENT,0,0,0,,would be removed from the cycle of \Nrebirth to wander the void for eternity.
+Dialogue: 0,0:20:58.70,0:21:02.97,Default,LENT,0,0,0,,But that's not my problem.
+Dialogue: 0,0:21:05.33,0:21:08.10,Default,GUY,0,0,0,,Don't do this, Lent.
+Dialogue: 0,0:21:10.37,0:21:13.27,Default,GUY,0,0,0,,No, wait…
+Dialogue: 0,0:21:16.88,0:21:18.22,Default,GUY,0,0,0,,Who the hell are you?
+

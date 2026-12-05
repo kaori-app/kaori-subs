@@ -1,0 +1,266 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,18,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: sign_generic,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.19,0:00:19.80,main,Sara,0,0,0,,Well, this certainly is a problem.
+Dialogue: 0,0:00:22.65,0:00:24.42,main,hitman 1,0,0,0,,You messed up bad!
+Dialogue: 0,0:00:24.42,0:00:28.17,main,hitman 1,0,0,0,,You went and holed up in there, \Nand now there's nowhere to run!
+Dialogue: 0,0:00:35.58,0:00:37.04,main,hitman 1,0,0,0,,Asami!
+Dialogue: 0,0:00:37.04,0:00:40.04,sign_generic,Sign,0,0,0,,{\c&HE3E6E4&\bord0\blur0.25\b1\fnTimes New Roman\an1\fs15\pos(150,235.6)}Not human; like a monster
+Dialogue: 0,0:00:37.04,0:00:40.04,sign_generic,Sign,0,0,0,,{\c&HE3E6E4&\bord0\blur0.25\b1\fnTimes New Roman\an1\fs15\pos(150,275.4)}Lacking human kindness or weakness
+Dialogue: 0,0:00:37.04,0:00:40.04,sign_generic,Sign,0,0,0,,{\c&HE3E6E4&\bord0\blur0.25\b1\fnTimes New Roman\an1\fs15\pos(150,319.6)}Ruthless; cruel
+Dialogue: 0,0:00:37.04,0:00:40.04,sign_generic,Sign,0,0,0,,{\c&HE8EBE9&\blur0.5\fnTimes New Roman\b1\fs40\bord0\pos(320,60)}Inhuman
+Dialogue: 0,0:03:11.05,0:03:12.17,italics,Sara,0,0,0,,There are five of them.
+Dialogue: 0,0:03:14.08,0:03:18.50,sign_generic,Sign,0,0,0,,{\c&HDEDEDE&\3c&H181818&\bord0.1\shad0.5\blur1\b1\fnTimes New Roman\an1\fad(509,0)\pos(162.333,314.666)}Don't Cry, Baby
+Dialogue: 0,0:03:25.59,0:03:27.50,italics,Koshiba,0,0,0,,Sara-senpai! This is Koshiba.
+Dialogue: 0,0:03:27.50,0:03:28.73,italics,Sara,0,0,0,,Koshiba.
+Dialogue: 0,0:03:28.73,0:03:30.50,main,Koshiba,0,0,0,,I'm headed to you now.
+Dialogue: 0,0:03:30.50,0:03:33.50,italics,Koshiba,0,0,0,,It'll take me twenty minutes \Nto get to the warehouse.
+Dialogue: 0,0:03:33.50,0:03:36.34,main,Koshiba,0,0,0,,Please buy time until I get there.
+Dialogue: 0,0:03:37.03,0:03:38.69,main,Sara,0,0,0,,Twenty minutes?
+Dialogue: 0,0:03:50.77,0:03:52.24,main,Sara,0,0,0,,Understood.
+Dialogue: 0,0:03:52.65,0:03:57.27,main,Sara,0,0,0,,Asami-sama's strength will likely hit \Nthe tipping point around that time, too.
+Dialogue: 0,0:03:59.09,0:04:02.86,italics,Sara,0,0,0,,I can't simply sit here and wait.
+Dialogue: 0,0:04:19.36,0:04:21.84,main,Sara,0,0,0,,I see you're awake now.
+Dialogue: 0,0:04:24.64,0:04:26.05,main,Sara,0,0,0,,Please stop.
+Dialogue: 0,0:04:26.51,0:04:29.20,main,Sara,0,0,0,,You and your father \Nare in danger right now.
+Dialogue: 0,0:04:30.23,0:04:32.44,main,Ikuro,0,0,0,,Sara-san, I figured it out!
+Dialogue: 0,0:04:32.44,0:04:35.90,main,Ikuro,0,0,0,,I know why Asami-sama was attacked \Nwhen you went out to pick him up.
+Dialogue: 0,0:05:13.35,0:05:14.98,italics,Ikuro,0,0,0,,He failed his mission.
+Dialogue: 0,0:05:14.98,0:05:16.02,italics,Ikuro,0,0,0,,On top of that,
+Dialogue: 0,0:05:16.02,0:05:18.60,main,Ikuro,0,0,0,,he seems to have intentionally \Nlet his target get away.
+Dialogue: 0,0:05:20.17,0:05:22.03,main,hitman 1,0,0,0,,Hey, Asami!
+Dialogue: 0,0:05:22.03,0:05:26.87,main,hitman 1,0,0,0,,If you've taken on a job and cancel \Nlast minute, you've gotta pay the price!
+Dialogue: 0,0:05:27.18,0:05:30.52,main,hitman 1,0,0,0,,Sorry, but taking care of you is our job.
+Dialogue: 0,0:05:31.00,0:05:34.02,main,Sara,0,0,0,,I see. This is retaliation.
+Dialogue: 0,0:05:34.46,0:05:37.59,italics,Sara,0,0,0,,However, if it's a mere five of them…
+Dialogue: 0,0:06:19.09,0:06:21.18,main,Sara,0,0,0,,Are you {\i1}trying{\i0} to die?
+Dialogue: 0,0:06:29.53,0:06:31.56,italics,Ikuro,0,0,0,,S-Sara-san? Are you okay?
+Dialogue: 0,0:06:31.56,0:06:33.59,italics,Sara,0,0,0,,I am not okay.
+Dialogue: 0,0:06:33.59,0:06:34.87,italics,Sara,0,0,0,,I nearly died.
+Dialogue: 0,0:06:34.87,0:06:35.66,main,Ikuro,0,0,0,,Died?
+Dialogue: 0,0:06:35.66,0:06:39.31,italics,Sara,0,0,0,,That aside, make preparations \Nfor when we arrive back safely.
+Dialogue: 0,0:06:39.69,0:06:41.00,italics,Ikuro,0,0,0,,About that…
+Dialogue: 0,0:06:41.00,0:06:44.94,italics,Ikuro,0,0,0,,Um, I had some thoughts \Nabout Asami-sama and—
+Dialogue: 0,0:06:44.94,0:06:45.82,main,Sara,0,0,0,,I'll leave it to you.
+Dialogue: 0,0:06:47.57,0:06:51.20,main,Sara,0,0,0,,You're thinking of something \Nsweet again, aren't you?
+Dialogue: 0,0:06:53.37,0:06:56.66,main,Sara,0,0,0,,You do what you can do.
+Dialogue: 0,0:06:56.66,0:06:59.88,main,Sara,0,0,0,,I'll do what I can do.
+Dialogue: 0,0:07:01.03,0:07:02.20,main,Ikuro,0,0,0,,Will do!
+Dialogue: 0,0:07:16.05,0:07:19.97,main,hitman 1,0,0,0,,Don't you think it's time \Nyou gave up, Asami?
+Dialogue: 0,0:07:20.28,0:07:22.69,main,hitman 1,0,0,0,,Hey! I know you can hear me!
+Dialogue: 0,0:07:23.21,0:07:26.60,main,hitman 1,0,0,0,,You let the person you were \Nsupposed to kill get away.
+Dialogue: 0,0:07:27.02,0:07:30.10,main,hitman 1,0,0,0,,Just own up to it and let us \Nkill you fair and square.
+Dialogue: 0,0:07:30.66,0:07:33.94,main,hitman 1,0,0,0,,While we're at it, we'll give \Nyour brat a painful death.
+Dialogue: 0,0:07:39.37,0:07:43.01,italics,Sara,0,0,0,,Out of ammo. That's not good.
+Dialogue: 0,0:07:43.51,0:07:46.76,italics,Sara,0,0,0,,I can't believe I misjudged the \Nweight of the remaining bullets.
+Dialogue: 0,0:07:46.76,0:07:52.20,main,hitman 1,0,0,0,,I don't know whose extraction expert \Nyou are, but I'll shoot you full of holes!
+Dialogue: 0,0:08:07.80,0:08:10.54,main,Asami,0,0,0,,Y-You're a lifesaver.
+Dialogue: 0,0:08:10.95,0:08:15.16,main,Asami,0,0,0,,Well… I guess we're not saved yet.
+Dialogue: 0,0:08:15.47,0:08:18.50,main,Asami,0,0,0,,Please, the baby…
+Dialogue: 0,0:08:19.11,0:08:20.87,main,Asami,0,0,0,,Even if it's only Chisato…
+Dialogue: 0,0:08:29.67,0:08:33.39,italics,Sara,0,0,0,,Out of ammo. And I can't \Nleave the child on his own.
+Dialogue: 0,0:08:34.03,0:08:36.18,italics,Sara,0,0,0,,I can't fight while carrying him.
+Dialogue: 0,0:08:38.06,0:08:40.04,italics,Sara,0,0,0,,Asami-sama's bag…
+Dialogue: 0,0:08:40.87,0:08:43.02,italics,Sara,0,0,0,,If he has extra magazines in there…
+Dialogue: 0,0:08:47.75,0:08:48.84,main,Sara,0,0,0,,This is…
+Dialogue: 0,0:08:51.61,0:08:53.51,top,Sara,0,0,0,,{\i1}Hotel Inhumans{\i0}.
+Dialogue: 0,0:08:58.00,0:08:59.87,main,hitman 5,0,0,0,,It's crying its lungs out.
+Dialogue: 0,0:09:00.19,0:09:02.67,main,hitman 1,0,0,0,,It's likely they're out of ammo.
+Dialogue: 0,0:09:02.67,0:09:03.96,main,hitman 1,0,0,0,,Take 'em all out.
+Dialogue: 0,0:09:06.15,0:09:08.00,italics,hitman 5,0,0,0,,The crying stopped?
+Dialogue: 0,0:09:21.36,0:09:22.77,main,hitman 5,0,0,0,,Are they screwing with us?
+Dialogue: 0,0:09:36.33,0:09:38.40,italicstop,toy,0,0,0,,Dashing through the snow
+Dialogue: 0,0:09:37.91,0:09:39.12,main,hitman 5,0,0,0,,She's—
+Dialogue: 0,0:09:38.40,0:09:40.87,italicstop,toy,0,0,0,,In a one-horse open sleigh
+Dialogue: 0,0:09:40.87,0:09:43.13,italicstop,toy,0,0,0,,O'er the fields we go
+Dialogue: 0,0:09:43.13,0:09:45.49,italicstop,toy,0,0,0,,Laughing all the way
+Dialogue: 0,0:09:45.49,0:09:47.73,italicstop,toy,0,0,0,,Bells on bobtails ring
+Dialogue: 0,0:09:47.73,0:09:50.34,italicstop,toy,0,0,0,,Making spirits bright
+Dialogue: 0,0:09:48.38,0:09:49.50,main,hitman 2,0,0,0,,She's over here!
+Dialogue: 0,0:09:50.34,0:09:52.24,italicstop,toy,0,0,0,,What fun it is to ride and sing
+Dialogue: 0,0:09:52.24,0:09:54.00,italicstop,toy,0,0,0,,A sleighing song tonight
+Dialogue: 0,0:09:54.00,0:09:55.26,main,hitman 2,0,0,0,,She went toward the back!
+Dialogue: 0,0:10:02.39,0:10:04.65,italicstop,toy,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:10:03.42,0:10:04.65,main,hitman 2,0,0,0,,What's that?
+Dialogue: 0,0:10:04.65,0:10:06.55,italicstop,toy,0,0,0,,Jingle all the way
+Dialogue: 0,0:10:06.55,0:10:08.75,italicstop,toy,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:10:07.31,0:10:08.44,main,hitman 4,0,0,0,,Hey!
+Dialogue: 0,0:10:08.75,0:10:11.49,italicstop,toy,0,0,0,,In a one-horse open sleigh.
+Dialogue: 0,0:10:09.23,0:10:10.69,main,hitman 2,0,0,0,,She's—
+Dialogue: 0,0:10:11.49,0:10:13.63,italicstop,toy,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:10:13.63,0:10:15.95,italicstop,toy,0,0,0,,Jingle all the way
+Dialogue: 0,0:10:13.87,0:10:17.47,main,Sara,0,0,0,,Have you not heard this song before?
+Dialogue: 0,0:10:15.95,0:10:18.02,italicstop,toy,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:10:18.02,0:10:20.08,italicstop,toy,0,0,0,,In a one-horse open sleigh, hey!
+Dialogue: 0,0:10:20.08,0:10:21.95,main,hitman 1,0,0,0,,Who hasn't heard this song?
+Dialogue: 0,0:10:21.95,0:10:23.91,main,hitman 1,0,0,0,,Stop screwing around.
+Dialogue: 0,0:11:00.28,0:11:01.35,main,hitman 1,0,0,0,,Shit.
+Dialogue: 0,0:11:01.99,0:11:04.01,italics,Sara,0,0,0,,Dashing through the snow
+Dialogue: 0,0:11:04.01,0:11:06.50,italics,Sara,0,0,0,,In a one-horse open sleigh
+Dialogue: 0,0:11:06.50,0:11:09.00,italics,Sara,0,0,0,,O'er the fields we go
+Dialogue: 0,0:11:09.00,0:11:11.50,italics,Sara,0,0,0,,Laughing all the way
+Dialogue: 0,0:11:11.50,0:11:13.78,italics,Sara,0,0,0,,Bells on bobtails ring
+Dialogue: 0,0:11:13.78,0:11:15.97,italics,Sara,0,0,0,,Making spirits bright
+Dialogue: 0,0:11:15.97,0:11:18.51,italics,Sara,0,0,0,,What fun it is to ride and sing
+Dialogue: 0,0:11:18.51,0:11:20.76,italics,Sara,0,0,0,,A sleighing song tonight
+Dialogue: 0,0:11:20.76,0:11:23.37,italics,Sara,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:11:23.37,0:11:25.73,italics,Sara,0,0,0,,Jingle all the way
+Dialogue: 0,0:11:25.73,0:11:27.95,italics,Sara,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:11:27.95,0:11:30.22,italics,Sara,0,0,0,,In a one-horse open sleigh
+Dialogue: 0,0:11:30.57,0:11:32.89,italics,Sara,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:11:32.89,0:11:35.28,italics,Sara,0,0,0,,Jingle all the way
+Dialogue: 0,0:11:35.28,0:11:37.68,italics,Sara,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:11:37.68,0:11:39.36,italics,Sara,0,0,0,,In a one-horse open sleigh
+Dialogue: 0,0:11:48.37,0:11:50.05,main,Koshiba,0,0,0,,Sara-senpai!
+Dialogue: 0,0:11:52.97,0:11:56.70,italics,Sara,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:11:53.70,0:11:54.84,main,Koshiba,0,0,0,,Are you all right?
+Dialogue: 0,0:11:56.70,0:11:59.58,italics,Sara,0,0,0,,Jingle all the way
+Dialogue: 0,0:12:00.56,0:12:03.99,italics,Sara,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:12:03.99,0:12:07.11,italics,Sara,0,0,0,,In a one-horse open sleigh
+Dialogue: 0,0:12:08.22,0:12:12.01,italics,Sara,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:12:12.01,0:12:15.02,italics,Sara,0,0,0,,Jingle all the way
+Dialogue: 0,0:12:15.89,0:12:19.26,italics,Sara,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:12:19.26,0:12:23.96,italics,Sara,0,0,0,,In a one-horse open sleigh, hey!
+Dialogue: 0,0:12:32.65,0:12:35.50,main,Ikuro,0,0,0,,He's really taken a liking \Nto you, hasn't he?
+Dialogue: 0,0:12:41.37,0:12:45.06,main,Ikuro,0,0,0,,In these last few days while \NAsami-sama has been recovering,
+Dialogue: 0,0:12:45.06,0:12:48.68,main,Ikuro,0,0,0,,I never imagined you'd be taking \Non the primary caretaker role.
+Dialogue: 0,0:12:52.06,0:12:53.08,main,Asami,0,0,0,,Um…
+Dialogue: 0,0:12:54.40,0:12:55.94,main,Sara,0,0,0,,Asami-sama.
+Dialogue: 0,0:12:57.57,0:12:58.93,main,Sara,0,0,0,,How are your injuries?
+Dialogue: 0,0:12:58.93,0:13:01.33,main,Asami,0,0,0,,They still hurt a little,
+Dialogue: 0,0:13:01.78,0:13:04.12,main,Asami,0,0,0,,but thankfully, I can move around now.
+Dialogue: 0,0:13:05.19,0:13:06.45,main,Asami,0,0,0,,I, um…
+Dialogue: 0,0:13:07.66,0:13:10.84,main,Asami,0,0,0,,I will not forget this debt of \Ngratitude for the rest of my life!
+Dialogue: 0,0:13:10.84,0:13:12.50,main,Sara,0,0,0,,Think nothing of it.
+Dialogue: 0,0:13:12.50,0:13:17.03,main,Sara,0,0,0,,Chisato-sama, your father \Nhas come to retrieve you.
+Dialogue: 0,0:13:23.36,0:13:27.68,main,Asami,0,0,0,,Can I ask you… to take care of Chisato?
+Dialogue: 0,0:13:28.91,0:13:31.46,main,Asami,0,0,0,,Take him to a regular, \Ncivilian children's home.
+Dialogue: 0,0:13:35.84,0:13:38.14,main,Asami,0,0,0,,The target that I couldn't kill…
+Dialogue: 0,0:13:38.85,0:13:40.49,main,Asami,0,0,0,,was a baby.
+Dialogue: 0,0:13:41.03,0:13:42.69,main,Asami,0,0,0,,It's selfish of me, right?
+Dialogue: 0,0:13:43.64,0:13:46.96,main,Asami,0,0,0,,Up until now, I've done all kinds \Nof horrible, inhuman things…
+Dialogue: 0,0:13:47.95,0:13:49.88,main,Asami,0,0,0,,To think I've only realized it now…
+Dialogue: 0,0:13:51.51,0:13:55.92,main,Asami,0,0,0,,I must not be a part of this child's life.
+Dialogue: 0,0:14:10.99,0:14:12.20,main,Sara,0,0,0,,Asami-sama.
+Dialogue: 0,0:14:16.27,0:14:21.49,main,Sara,0,0,0,,It has only been a few days, but \NI have been looking after Chisato-sama.
+Dialogue: 0,0:14:21.98,0:14:24.76,main,Sara,0,0,0,,Milk. Baby food.
+Dialogue: 0,0:14:25.44,0:14:27.16,main,Sara,0,0,0,,Diapers and lulling him to sleep.
+Dialogue: 0,0:14:28.19,0:14:33.31,main,Sara,0,0,0,,When I thought I was done, \Nhe would wake at the slightest sound.
+Dialogue: 0,0:14:33.74,0:14:37.06,main,Sara,0,0,0,,He would express his displeasure \Nwith his whole body.
+Dialogue: 0,0:14:37.06,0:14:39.25,main,Sara,0,0,0,,If I took my eyes off of him \Nfor a few seconds,
+Dialogue: 0,0:14:39.25,0:14:44.00,main,Sara,0,0,0,,he would end up in the strangest places, \Nsmiling for some reason or another.
+Dialogue: 0,0:14:44.81,0:14:46.73,main,Sara,0,0,0,,In the span of 24 hours,
+Dialogue: 0,0:14:46.73,0:14:49.49,main,Sara,0,0,0,,the only time I didn't spend \Nthinking of Chisato-sama
+Dialogue: 0,0:14:49.49,0:14:51.45,main,Sara,0,0,0,,was the time I spent sleeping.
+Dialogue: 0,0:14:52.40,0:14:56.48,main,Sara,0,0,0,,Even in this brief span of time, I learned \Njust how difficult it is to raise a child.
+Dialogue: 0,0:14:56.97,0:14:57.90,main,Sara,0,0,0,,Above all…
+Dialogue: 0,0:15:01.97,0:15:04.68,main,Sara,0,0,0,,I learned it's because \Nof all that time spent
+Dialogue: 0,0:15:04.68,0:15:07.10,main,Sara,0,0,0,,that he looks this happy and energetic.
+Dialogue: 0,0:15:08.75,0:15:09.84,main,Sara,0,0,0,,And…
+Dialogue: 0,0:15:10.85,0:15:12.99,main,Sara,0,0,0,,it's all those simple day-to-day things
+Dialogue: 0,0:15:15.11,0:15:19.58,main,Sara,0,0,0,,that saved both of your lives. \NThat's an undeniable fact.
+Dialogue: 0,0:15:22.23,0:15:24.78,main,Sara,0,0,0,,Given that, if you still decide
+Dialogue: 0,0:15:24.78,0:15:28.30,main,Sara,0,0,0,,you don't wish to be involved \Nin Chisato-sama's life…
+Dialogue: 0,0:15:31.55,0:15:36.20,main,Sara,0,0,0,,then please come to us, the concierges, \Nwith any instructions you may have.
+Dialogue: 0,0:16:00.86,0:16:02.55,main,Sara,0,0,0,,I wonder if that was for the best.
+Dialogue: 0,0:16:02.55,0:16:07.13,main,Ikuro,0,0,0,,Huh? Of course it was! \NI worked really hard on it!
+Dialogue: 0,0:16:07.48,0:16:10.79,main,Ikuro,0,0,0,,An escape provided by an extraction \Nexpert would only be a temporary fix.
+Dialogue: 0,0:16:11.26,0:16:14.81,main,Ikuro,0,0,0,,For the wounded Asami-sama to have \Nbreathed his last while on the move…
+Dialogue: 0,0:16:14.81,0:16:19.42,main,Ikuro,0,0,0,,Making up fake evidence to support that \Nscenario was super hard, you know.
+Dialogue: 0,0:16:19.81,0:16:22.07,main,Ikuro,0,0,0,,I'm glad my efforts weren't in vai—
+Dialogue: 0,0:16:22.07,0:16:23.10,main,Sara,0,0,0,,Not that.
+Dialogue: 0,0:16:23.43,0:16:24.40,main,Ikuro,0,0,0,,Huh?
+Dialogue: 0,0:16:25.40,0:16:27.29,main,Sara,0,0,0,,Was it really for the best
+Dialogue: 0,0:16:27.90,0:16:31.10,main,Sara,0,0,0,,for Asami-sama to choose \Nto be with Chisato-sama?
+Dialogue: 0,0:16:33.59,0:16:34.88,main,Ikuro,0,0,0,,I don't know.
+Dialogue: 0,0:16:36.92,0:16:38.14,main,Ikuro,0,0,0,,But…
+Dialogue: 0,0:16:39.24,0:16:40.84,main,Ikuro,0,0,0,,I hope it was.
+Dialogue: 0,0:16:51.73,0:16:54.61,flashback,Asami,0,0,0,,Truly, I can't thank you enough.
+Dialogue: 0,0:17:00.35,0:17:02.31,flashback,Asami,0,0,0,,Hey, Chisato!
+Dialogue: 0,0:17:07.32,0:17:11.32,flashback,Sara,0,0,0,,Chisato-sama, this is where we part ways.
+Dialogue: 0,0:18:20.76,0:18:24.18,flashback,Sara,0,0,0,,Chisato-sama, this is where we part ways.
+Dialogue: 0,0:18:25.40,0:18:26.94,flashback,Chisato,0,0,0,,Sha…
+Dialogue: 0,0:18:29.36,0:18:31.19,flashback,Chisato,0,0,0,,rah…sha…
+Dialogue: 0,0:18:34.44,0:18:37.56,flashback,Chisato,0,0,0,,Shara…shan!
+Dialogue: 0,0:18:54.88,0:18:56.28,Default,Sara,0,0,0,,Goodbye.
+Dialogue: 0,0:18:59.33,0:19:00.70,Default,Sara,0,0,0,,Take care.
+Dialogue: 0,0:19:18.07,0:19:19.31,Default,Asami,0,0,0,,Look.
+Dialogue: 0,0:19:18.07,0:19:20.20,italicstop,toy,0,0,0,,O'er the fields we go
+Dialogue: 0,0:19:20.20,0:19:22.83,italicstop,toy,0,0,0,,Laughing all the way
+Dialogue: 0,0:19:22.83,0:19:24.84,italicstop,toy,0,0,0,,Bells on bobtails ring
+Dialogue: 0,0:19:24.84,0:19:26.91,italicstop,toy,0,0,0,,Making spirits bright
+Dialogue: 0,0:19:26.91,0:19:29.48,italicstop,toy,0,0,0,,What fun it is to ride and sing
+Dialogue: 0,0:19:29.48,0:19:31.67,italicstop,toy,0,0,0,,A sleighing song tonight!
+Dialogue: 0,0:19:31.67,0:19:34.24,italicstop,toy,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:19:34.24,0:19:36.59,italicstop,toy,0,0,0,,Jingle all the way
+Dialogue: 0,0:19:36.59,0:19:38.67,italicstop,toy,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:19:38.67,0:19:41.10,italicstop,toy,0,0,0,,In a one-horse open sleigh
+Dialogue: 0,0:19:41.10,0:19:43.43,italics,Sara,0,0,0,,Jingle bells, jingle bells,
+Dialogue: 0,0:19:43.43,0:19:45.35,italics,Sara,0,0,0,,Jingle all the way.
+Dialogue: 0,0:19:45.85,0:19:47.67,italics,Sara,0,0,0,,Oh, what fun it is to ride
+Dialogue: 0,0:19:47.67,0:19:50.58,italics,Sara,0,0,0,,In a one-horse open sleigh, hey!
+Dialogue: 0,0:20:14.52,0:20:18.86,sign_generic,Credits,0,0,0,,{\fad(819,709)\an7\shad0\bord1.5\b1\fnTimes New Roman\fs16\3c&H222222&\c&HFFFFFF&\pos(17,11.333)}Translator:\NElanor Sakamoto\N\NTimer:\NMariana Martinez\N\NEditor:\NGabriella Alabanza\N\NQuality Control:\NS. Bilyeu\N\NFinal Quality Control:\NBecky Cottrill
+Dialogue: 0,0:21:25.03,0:21:26.45,flashback,Ikuro,0,0,0,,Sara-san!
+Dialogue: 0,0:21:26.45,0:21:31.44,flashback,Ikuro,0,0,0,,Doctor said Asami-san is recovering \Nmore quickly than expected.
+Dialogue: 0,0:21:31.44,0:21:35.43,flashback,Ikuro,0,0,0,,Also, they said they found a \Nnew monkey with cymbals toy,
+Dialogue: 0,0:21:35.43,0:21:38.17,flashback,Ikuro,0,0,0,,but as we suspected, \Nthe plushie has been discontinued.
+Dialogue: 0,0:21:38.57,0:21:39.44,flashback,Ikuro,0,0,0,,Oh!
+Dialogue: 0,0:21:39.44,0:21:40.71,flashback,Ikuro,0,0,0,,He smiled!
+Dialogue: 0,0:21:40.71,0:21:42.85,flashback,Ikuro,0,0,0,,He looked at me and smiled!
+Dialogue: 0,0:21:42.85,0:21:44.77,flashback,Ikuro,0,0,0,,Hey, did you see that, Sara-san?
+Dialogue: 0,0:21:45.10,0:21:46.69,flashback,Ikuro,0,0,0,,He's adorable!
+Dialogue: 0,0:21:46.69,0:21:47.77,flashback,Sara,0,0,0,,Yes, yes.
+Dialogue: 0,0:21:48.93,0:21:50.86,flashback,Doctor,0,0,0,,37.3 degrees.
+Dialogue: 0,0:21:51.35,0:21:54.34,flashback,Doctor,0,0,0,,His color looks good, and \Nhe's drinking his milk well.
+Dialogue: 0,0:21:54.71,0:21:56.71,flashback,Doctor,0,0,0,,Yes, he seems healthy.
+Dialogue: 0,0:21:56.71,0:21:58.55,flashback,Sara,0,0,0,,37.3 degrees?
+Dialogue: 0,0:21:58.55,0:22:03.53,flashback,Doctor,0,0,0,,Yes. For babies, any temperature up \Nto 37.5 degrees is considered normal.
+Dialogue: 0,0:22:04.22,0:22:05.88,flashback,Doctor,0,0,0,,So he's just fine.
+Dialogue: 0,0:22:06.35,0:22:10.37,flashback,Doctor,0,0,0,,But if you're still worried, \Nyou can call me at any time, Sara-san.
+Dialogue: 0,0:22:11.20,0:22:15.58,flashback,Koshiba,0,0,0,,Sara-senpai! I'm ready to take a \Nturn looking after him at any time!
+Dialogue: 0,0:22:15.58,0:22:17.52,flashback,Koshiba,0,0,0,,I could take him on a drive \Nto help him sleep, or…
+Dialogue: 0,0:22:17.52,0:22:20.03,flashback,Koshiba,0,0,0,,Oh, should I tie that knot for you?
+Dialogue: 0,0:22:20.03,0:22:21.26,flashback,Sara,0,0,0,,It's all right.
+Dialogue: 0,0:22:21.92,0:22:23.67,flashback,Izumiko,0,0,0,,Hey, good work.
+Dialogue: 0,0:22:23.67,0:22:26.93,flashback,Izumiko,0,0,0,,I brought a fabric that's close \Nto what was used for his cap…
+Dialogue: 0,0:22:27.57,0:22:31.39,flashback,Izumiko,0,0,0,,You know, you are seriously \Nclumsy with stuff like this.
+Dialogue: 0,0:22:31.39,0:22:32.87,flashback,Sara,0,0,0,,That's not true at all.
+Dialogue: 0,0:22:32.87,0:22:34.48,flashback,Izumiko,0,0,0,,What kind of sewing method is that?
+Dialogue: 0,0:22:34.48,0:22:35.62,flashback,Sara,0,0,0,,Hand sewing.
+Dialogue: 0,0:22:37.98,0:22:41.95,flashback,Siu,0,0,0,,Sara-san, I've selected the \Nperfect books to read to him.
+Dialogue: 0,0:22:41.95,0:22:43.62,flashback,Siu,0,0,0,,Here they are, if you'd like.
+Dialogue: 0,0:22:44.16,0:22:45.53,flashback,Sara,0,0,0,,Thank you…
+Dialogue: 0,0:22:46.57,0:22:47.95,flashback,Sara,0,0,0,,very much…
+Dialogue: 0,0:22:47.95,0:22:50.20,flashback,Siu,0,0,0,,And I also have a book on sewing.
+Dialogue: 0,0:22:57.11,0:22:59.63,flashback,Roy,0,0,0,,Heya, Haizaki! I came to hang out and…
+Dialogue: 0,0:23:00.19,0:23:01.82,flashback,Roy,0,0,0,,Oh, dear.
+Dialogue: 0,0:23:02.18,0:23:03.44,flashback,Ikuro,0,0,0,,Sara-san?
+Dialogue: 0,0:23:04.20,0:23:05.17,flashback,Roy,0,0,0,,Shh.
+Dialogue: 0,0:23:06.12,0:23:07.18,flashback,Chisato,0,0,0,,Sha…
+Dialogue: 0,0:23:07.18,0:23:11.01,flashback,Ikuro,0,0,0,,Sara-san seems to be tired, \Ndoesn't she, Chisato-sama?
+Dialogue: 0,0:23:11.01,0:23:12.83,flashback,Chisato,0,0,0,,Sha…
+Dialogue: 0,0:23:14.96,0:23:16.43,flashback,Chisato,0,0,0,,Sha…
+Dialogue: 0,0:23:17.02,0:23:20.32,flashback,Chisato,0,0,0,,rah…shan…
+Dialogue: 0,0:23:20.32,0:23:22.93,flashback,Chisato,0,0,0,,Shara…shan…
+Dialogue: 0,0:23:29.95,0:23:34.95,sign_generic,Sign,0,0,0,,{\c&HFFFFFF&\blur0.25\bord0\fnTimes New Roman\fs20\b1\an1\pos(194.201,227)}Motorcycle Diaries 1
+Dialogue: 0,0:23:29.95,0:23:34.95,sign_generic,Sign,0,0,0,,{\c&HFFFFFF&\3c&H152D37&\blur0.25\bord0\fnTimes New Roman\an2\b1\pos(320.8,146.8)}Next Time
+

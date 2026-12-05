@@ -1,0 +1,465 @@
+[Script Info]
+Title: [Erai-raws] English (US)
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+LayoutResX: 1280
+LayoutResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Q0,Arial Narrow,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q1,Calibri Light,25,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q2,Swis721 BT,48,&HC3F5F9,&HC3F5F9,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q3,BakerSignet BT,33,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q4,BakerSignet BT,33,&H008080FF,&H008080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q5,Tahoma,33,&H004242FF,&H004242FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q6,Calibri,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q7,BakerSignet BT,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q8,Swis721 BT,48,&HC3F5F9,&HC3F5F9,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q9,AdLib BT,40,&H0009D9F7,&H0009D9F7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q10,Calibri Light,33,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q11,Calibri Light,33,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q12,Calibri,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q13,BakerSignet BT,33,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q14,Tahoma,33,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q15,Swis721 BT,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q16,Tahoma,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q17,BakerSignet BT,25,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q18,BakerSignet BT,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q19,Calibri,33,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q20,Swis721 BT,40,&HC3F5F9,&HC3F5F9,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q21,Staccato555 BT,48,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+Style: Q22,AdLib BT,40,&H008080FF,&H008080FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,1,2,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.02,0:00:03.81,Q0,,0,0,0,,{\pos(512,57.6)}{\an7}Railway Travel Club
+Dialogue: 0,0:00:01.02,0:00:03.81,Q1,,0,0,0,,{\pos(371.2,482.4)}{\an7}Tetsuryo Club
+Dialogue: 0,0:00:02.02,0:00:03.44,Q2,,0,0,0,,An internship?
+Dialogue: 0,0:00:03.90,0:00:07.10,Q2,,0,0,0,,Yep, it's like one step short\Nof actual job hunting.
+Dialogue: 0,0:00:07.35,0:00:11.35,Q2,,0,0,0,,It's basically trying out a company and\Nseeing what working there is really like.
+Dialogue: 0,0:00:11.35,0:00:14.06,Q2,,0,0,0,,Are you going to do an internship too,\NUshio-san?
+Dialogue: 0,0:00:15.52,0:00:19.56,Q2,,0,0,0,,I'm not sure cuz I might job hunt instead.\NI'd rather not do it just for the sake of it.
+Dialogue: 0,0:00:20.02,0:00:25.90,Q2,,0,0,0,,So besides our Kyushu retreat, I'm not sure\NI can attend club activities over summer break.
+Dialogue: 0,0:00:27.52,0:00:28.73,Q2,,0,0,0,,What?!
+Dialogue: 0,0:00:28.73,0:00:30.23,Q2,,0,0,0,,Y-you're kidding!
+Dialogue: 0,0:00:30.23,0:00:33.23,Q2,,0,0,0,,Doesn't that basically mean you're retiring\Nfrom the club after we go to Kyushu?
+Dialogue: 0,0:00:33.23,0:00:35.85,Q2,,0,0,0,,Uh… Well, yes, but…
+Dialogue: 0,0:00:35.85,0:00:36.52,Q2,,0,0,0,,This sucks!
+Dialogue: 0,0:00:37.35,0:00:38.81,Q2,,0,0,0,,M-Misaki-chan?
+Dialogue: 0,0:00:38.81,0:00:42.35,Q2,,0,0,0,,Then I want to hang out even\Nmore until summer break!
+Dialogue: 0,0:00:42.48,0:00:43.15,Q2,,0,0,0,,Huh?
+Dialogue: 0,0:00:43.90,0:00:45.52,Q2,,0,0,0,,I would love to, but…
+Dialogue: 0,0:00:45.52,0:00:48.69,Q2,,0,0,0,,Misaki-chan, you probably can't spend too\Nmuch money until our retreat, right?
+Dialogue: 0,0:00:48.69,0:00:50.98,Q2,,0,0,0,,But… I want to as well…
+Dialogue: 0,0:00:51.19,0:00:52.44,Q2,,0,0,0,,Really, Usa-chan?
+Dialogue: 0,0:00:52.44,0:00:55.90,Q2,,0,0,0,,Aight! Well, then how 'bout this?
+Dialogue: 0,0:00:56.06,0:00:59.15,Q3,,0,0,0,,{\pos(320,208.8)}{\an7}Follow our account and share this post 20 groups
+Dialogue: 0,0:00:56.06,0:00:59.15,Q4,,0,0,0,,{\pos(332.8,259.2)}{\an7}will be randomly selected for the Spacia X prize!
+Dialogue: 0,0:00:56.06,0:00:59.15,Q3,,0,0,0,,{\pos(230.4,309.6)}{\an7}First prize
+Dialogue: 0,0:00:56.06,0:00:59.15,Q3,,0,0,0,,{\pos(985.6,360)}{\an7}5 groups
+Dialogue: 0,0:00:56.07,0:00:59.15,Q3,,0,0,0,,{\pos(422.4,424.8)}{\an7}Spacia X x SL Taiju    Go home on the limited-express Revaty!
+Dialogue: 0,0:00:56.07,0:00:59.15,Q5,,0,0,0,,{\pos(384,525.6)}{\an7}Your invitation to a Kinugawa Onsen day trip
+Dialogue: 0,0:00:56.10,0:00:58.90,Q2,,0,0,0,,Tobu Railway is havin' a sweepstakes now!
+Dialogue: 0,0:00:59.10,0:01:05.48,Q2,,0,0,0,,The winner goes on the Spacia X and SL Taiju\Nfor a luxurious day trip to Kinugawa Onsen!
+Dialogue: 0,0:00:59.15,0:01:11.15,Q6,,0,0,0,,{\pos(652.8,57.6)}{\an7}Follow and share
+Dialogue: 0,0:00:59.15,0:01:11.15,Q6,,0,0,0,,{\pos(678.4,115.2)}{\an7}Sweepstakes
+Dialogue: 0,0:00:59.15,0:01:11.15,Q7,,0,0,0,,{\pos(166.4,396)}{\an7}Go to Kinugawa on the popular Spacia X!
+Dialogue: 0,0:01:05.48,0:01:08.94,Q2,,0,0,0,,A steam locomotive?!\NI've always wanted to ride one!
+Dialogue: 0,0:01:08.94,0:01:11.15,Q2,,0,0,0,,I even wrote it down in my notebook of\Nthings I want to do!
+Dialogue: 0,0:01:11.15,0:01:12.06,Q2,,0,0,0,,Oho!
+Dialogue: 0,0:01:12.06,0:01:15.56,Q2,,0,0,0,,You ride the limited-express Revaty\Non the way back. How delightful!
+Dialogue: 0,0:01:15.69,0:01:18.19,Q2,,0,0,0,,But look… The prize is limited to five groups.
+Dialogue: 0,0:01:18.35,0:01:20.27,Q2,,0,0,0,,I-it's basically a matter of luck!
+Dialogue: 0,0:01:20.27,0:01:21.98,Q2,,0,0,0,,But… I want to go!
+Dialogue: 0,0:01:21.98,0:01:22.60,Q2,,0,0,0,,Mh-hm!
+Dialogue: 0,0:01:22.60,0:01:26.98,Q0,,0,0,0,,{\pos(512,151.2)}{\an7}Railway Travel Club
+Dialogue: 0,0:01:22.60,0:01:26.98,Q1,,0,0,0,,{\pos(358.4,489.6)}{\an7}Tetsuryo Club
+Dialogue: 0,0:01:22.60,0:01:26.02,Q2,,0,0,0,,All right! Let's show 'em\Nwe've got that group spirit!
+Dialogue: 0,0:01:27.23,0:01:28.90,Q8,,0,0,0,,Let's go! On one, two, three
+Dialogue: 0,0:01:28.90,0:01:30.90,Q8,,0,0,0,,Next station, dreamin' on!
+Dialogue: 0,0:01:31.31,0:01:33.65,Q8,,0,0,0,,My love knows no bounds
+Dialogue: 0,0:01:33.65,0:01:36.52,Q8,,0,0,0,,I feel like I can go anywhere
+Dialogue: 0,0:01:36.73,0:01:40.56,Q8,,0,0,0,,Carrying everyone's hopes, let's go beyond our dreams!
+Dialogue: 0,0:01:40.56,0:01:43.10,Q8,,0,0,0,,Let’s ride on, everybody CLAP CLAP!!
+Dialogue: 0,0:01:43.65,0:01:45.60,Q8,,0,0,0,,This train is bound for Me
+Dialogue: 0,0:01:45.60,0:01:46.65,Q8,,0,0,0,,FU FU!!
+Dialogue: 0,0:01:46.65,0:01:49.31,Q8,,0,0,0,,Let’s ride on, everybody CLAP CLAP!!
+Dialogue: 0,0:01:49.73,0:01:51.77,Q8,,0,0,0,,This train is bound for Me
+Dialogue: 0,0:01:51.77,0:01:52.73,Q8,,0,0,0,,FU FU!!
+Dialogue: 0,0:01:55.85,0:01:58.69,Q8,,0,0,0,,The bell rings out on the platform during sunrise
+Dialogue: 0,0:01:58.69,0:02:01.77,Q8,,0,0,0,,Use it as an alarm clock instead and GO! GO!
+Dialogue: 0,0:02:01.77,0:02:04.85,Q8,,0,0,0,,The weather feels great too, GOOD
+Dialogue: 0,0:02:04.85,0:02:07.77,Q8,,0,0,0,,Sparkle, sparkle, let's make the present shine
+Dialogue: 0,0:02:08.23,0:02:10.48,Q8,,0,0,0,,Don't rush, take a break
+Dialogue: 0,0:02:10.48,0:02:12.77,Q8,,0,0,0,,Aren't things like that important?
+Dialogue: 0,0:02:14.31,0:02:18.35,Q8,,0,0,0,,At the end of the tracks lie an unread story
+Dialogue: 0,0:02:18.35,0:02:22.10,Q8,,0,0,0,,Can these feelings never stop?
+Dialogue: 0,0:02:22.81,0:02:24.65,Q8,,0,0,0,,Let's go! On one, two, three
+Dialogue: 0,0:02:24.65,0:02:26.48,Q8,,0,0,0,,Next station, dreamin' on!
+Dialogue: 0,0:02:26.48,0:02:28.90,Q8,,0,0,0,,Let's keep going faster
+Dialogue: 0,0:02:28.90,0:02:30.85,Q8,,0,0,0,,See, I'm feeling absolutely fantastic
+Dialogue: 0,0:02:30.85,0:02:32.31,Q8,,0,0,0,,The scenery unfolds around me, making my heart
+Dialogue: 0,0:02:32.31,0:02:35.19,Q8,,0,0,0,,Race faster and faster, so I won't forget about it
+Dialogue: 0,0:02:35.19,0:02:36.85,Q8,,0,0,0,,On one, two, three
+Dialogue: 0,0:02:36.85,0:02:38.69,Q8,,0,0,0,,Next station, dreamin' on!
+Dialogue: 0,0:02:38.69,0:02:41.23,Q8,,0,0,0,,Connecting my love to the future
+Dialogue: 0,0:02:41.23,0:02:44.35,Q8,,0,0,0,,I feel like I can go anywhere
+Dialogue: 0,0:02:44.35,0:02:48.31,Q8,,0,0,0,,Carrying everyone's hopes, let's go beyond our dreams!
+Dialogue: 0,0:02:48.31,0:02:51.10,Q8,,0,0,0,,Let’s ride on, everybody CLAP CLAP!!
+Dialogue: 0,0:02:57.60,0:03:01.77,Q9,,0,0,0,,{\pos(345.6,612)}{\an7}Episode 7: I Want to Make Lots of Memories!
+Dialogue: 0,0:02:59.48,0:03:01.35,Q2,,0,0,0,,I guess that's the way the cookie crumbles…
+Dialogue: 0,0:03:02.06,0:03:04.73,Q10,,0,0,0,,{\pos(512,57.6)}{\an7}I won the Spacia X Kinugawa day trip!
+Dialogue: 0,0:03:02.06,0:03:04.73,Q10,,0,0,0,,{\pos(524.8,237.6)}{\an7}I won too!
+Dialogue: 0,0:03:02.06,0:03:04.73,Q10,,0,0,0,,{\pos(473.6,288)}{\an7}I'm so grateful!!!!!
+Dialogue: 0,0:03:02.06,0:03:04.73,Q10,,0,0,0,,{\pos(268.8,482.4)}{\an7}I've used up a lifetime's worth of luck lol
+Dialogue: 0,0:03:02.15,0:03:04.77,Q2,,0,0,0,,People who've already won are posting about it…
+Dialogue: 0,0:03:04.77,0:03:07.19,Q2,,0,0,0,,It's not like you were that\Nlikely win anyway, right?
+Dialogue: 0,0:03:07.19,0:03:09.65,Q2,,0,0,0,,There goes my chance to make memories\Nwith the upperclassmen...
+Dialogue: 0,0:03:09.90,0:03:13.60,Q2,,0,0,0,,Even though they'll step down from the club,\Nthere's still time before graduation.
+Dialogue: 0,0:03:13.90,0:03:15.81,Q2,,0,0,0,,It'll be okay, you'll still have chances.
+Dialogue: 0,0:03:18.02,0:03:21.44,Q2,,0,0,0,,It's really awesome you got to meet such\Ngreat upperclassmen, Misaki!
+Dialogue: 0,0:03:22.85,0:03:25.52,Q10,,0,0,0,,{\pos(435.2,180)}{\an7}Got 'em
+Dialogue: 0,0:03:23.06,0:03:23.69,Q2,,0,0,0,,Got 'em
+Dialogue: 0,0:03:24.06,0:03:25.52,Q11,,0,0,0,,{\pos(499.2,345.6)}{\an7}I won
+Dialogue: 0,0:03:24.06,0:03:25.35,Q2,,0,0,0,,I won
+Dialogue: 0,0:03:25.52,0:03:27.19,Q12,,0,0,0,,{\pos(665.6,237.6)}{\an7}I won
+Dialogue: 0,0:03:25.85,0:03:26.77,Q2,,0,0,0,,No way!
+Dialogue: 0,0:03:28.56,0:03:29.81,Q2,,0,0,0,,Way to goooo!
+Dialogue: 0,0:03:29.81,0:03:31.52,Q2,,0,0,0,,Usa-chaaaaan!
+Dialogue: 0,0:03:32.23,0:03:37.44,Q2,,0,0,0,,A day trip to Kinugawa Onsen\Nriding on the Spacia X and SL Taiju!
+Dialogue: 0,0:03:37.94,0:03:41.48,Q2,,0,0,0,,Ah, just saying it makes my heart beat so fast!
+Dialogue: 0,0:03:42.98,0:03:46.02,Q2,,0,0,0,,I did a lot of research when\NI entered the sweepstakes,
+Dialogue: 0,0:03:46.02,0:03:49.77,Q2,,0,0,0,,and I found out the trains actually have\Ncafés and sofas and stuff inside!
+Dialogue: 0,0:03:49.77,0:03:50.31,Q2,,0,0,0,,Yeah!
+Dialogue: 0,0:03:51.77,0:03:53.52,Q2,,0,0,0,,I can't wait!
+Dialogue: 0,0:04:01.27,0:04:02.27,Q2,,0,0,0,,Um…
+Dialogue: 0,0:04:02.27,0:04:03.73,Q2,,0,0,0,,Which way should I go?
+Dialogue: 0,0:04:07.52,0:04:09.23,Q2,,0,0,0,,Is there anything I can help you with?
+Dialogue: 0,0:04:09.23,0:04:09.98,Q2,,0,0,0,,Huh?
+Dialogue: 0,0:04:13.69,0:04:17.56,Q2,,0,0,0,,Ah, um… I have a ticket for the Spacia X.
+Dialogue: 0,0:04:17.56,0:04:18.31,Q2,,0,0,0,,Ah!
+Dialogue: 0,0:04:18.52,0:04:24.73,Q2,,0,0,0,,In that case, the farthest platform on the left\Nis exclusively reserved for the Spacia X.
+Dialogue: 0,0:04:25.02,0:04:26.06,Q2,,0,0,0,,Ah!
+Dialogue: 0,0:04:26.31,0:04:33.60,Q2,,0,0,0,,At this time of day, the train is usually hidden\Nby the limited-express cars, but if you'd like,
+Dialogue: 0,0:04:33.60,0:04:38.31,Q2,,0,0,0,,please take your time enjoying Platform 5's design\Nsince there's still time until departure.
+Dialogue: 0,0:04:43.23,0:04:44.90,Q2,,0,0,0,,Wow!
+Dialogue: 0,0:04:45.27,0:04:47.19,Q2,,0,0,0,,Oh! There you are!
+Dialogue: 0,0:04:48.35,0:04:52.98,Q2,,0,0,0,,Sorry about that! We should've met up on\Nyour side of the line.
+Dialogue: 0,0:04:52.98,0:04:56.65,Q2,,0,0,0,,Oh, no, not at all! I still got lost even\Nthough it was so close.
+Dialogue: 0,0:04:56.94,0:05:00.90,Q2,,0,0,0,,The train should be arriving any minute now,\Nso let's head out for the corners again today!
+Dialogue: 0,0:05:01.60,0:05:02.65,Q2,,0,0,0,,Okay!
+Dialogue: 0,0:05:08.02,0:05:09.52,Q2,,0,0,0,,Whoa!
+Dialogue: 0,0:05:10.19,0:05:11.65,Q2,,0,0,0,,It's here!
+Dialogue: 0,0:05:11.90,0:05:13.56,Q2,,0,0,0,,The windows are cute!
+Dialogue: 0,0:05:16.73,0:05:19.48,Q2,,0,0,0,,Wow! It feels super futuristic!
+Dialogue: 0,0:05:20.15,0:05:23.19,Q2,,0,0,0,,Those are pretty funky-looking lights, eh?
+Dialogue: 0,0:05:23.19,0:05:24.85,Q2,,0,0,0,,Good catch!
+Dialogue: 0,0:05:25.10,0:05:30.15,Q2,,0,0,0,,The Spacia X's headlights\Nand taillights use 39 LEDs,
+Dialogue: 0,0:05:30.15,0:05:34.98,Q2,,0,0,0,,which switch between low and high beams by\Nchanging the number of LEDs that light up!
+Dialogue: 0,0:05:35.19,0:05:41.85,Q2,,0,0,0,,Basically, they keep their lights on all day\Nso it's easy to tell when a train is coming.
+Dialogue: 0,0:05:41.85,0:05:45.40,Q2,,0,0,0,,When they pass an oncoming train with\Ntheir high beams on,
+Dialogue: 0,0:05:45.40,0:05:50.94,Q2,,0,0,0,,they also sometimes switch to\Nlow beams so the driver isn't blinded.
+Dialogue: 0,0:05:51.52,0:05:55.44,Q2,,0,0,0,,They keep them on during the day, huh?\NThat's different from how we do it with cars.
+Dialogue: 0,0:05:55.44,0:05:56.35,Q2,,0,0,0,,Oh!
+Dialogue: 0,0:05:56.94,0:05:59.10,Q13,,0,0,0,,{\pos(640,144)}{\an7}Spacia X
+Dialogue: 0,0:05:56.94,0:05:59.10,Q14,,0,0,0,,{\pos(832,208.8)}{\an7}No. 1
+Dialogue: 0,0:05:56.94,0:05:59.10,Q14,,0,0,0,,{\pos(921.6,266.4)}{\an7}Tobu Nikko
+Dialogue: 0,0:05:59.10,0:06:05.60,Q2,,0,0,0,,The shape of the windows in cars 1 and 6 was\Ninspired by Edo-period bamboo weaving!
+Dialogue: 0,0:06:06.69,0:06:08.73,Q2,,0,0,0,,That's amazing! It reminds me of a hotel!
+Dialogue: 0,0:06:08.73,0:06:09.77,Q2,,0,0,0,,Wow!
+Dialogue: 0,0:06:09.77,0:06:12.10,Q2,,0,0,0,,It really feels like I've stepped\Ninto a dream world!
+Dialogue: 0,0:06:12.56,0:06:17.52,Q2,,0,0,0,,I-I want to check out everything since\NI only had a standard seat last time!
+Dialogue: 0,0:06:17.52,0:06:20.98,Q2,,0,0,0,,First things first, let's put up our luggage.\NThe train's about to depart!
+Dialogue: 0,0:06:23.56,0:06:24.35,Q2,,0,0,0,,Whoa!
+Dialogue: 0,0:06:28.48,0:06:31.52,Q2,,0,0,0,,This level of fanciness...\Nhas me totally speechless!
+Dialogue: 0,0:06:32.19,0:06:34.10,Q2,,0,0,0,,I call dibs on that humungo sofa!
+Dialogue: 0,0:06:34.10,0:06:35.31,Q2,,0,0,0,,Hey, no fair!
+Dialogue: 0,0:06:35.65,0:06:39.10,Q2,,0,0,0,,I-I want the spot where you can see the\Ndriver's seat!
+Dialogue: 0,0:06:39.10,0:06:39.94,Q2,,0,0,0,,Oh!
+Dialogue: 0,0:06:40.06,0:06:41.60,Q2,,0,0,0,,The early bird catches the worm, ya know!
+Dialogue: 0,0:06:41.60,0:06:42.10,Q15,,0,0,0,,Driver's seat! Driver's seat! It's awesome!
+Dialogue: 0,0:06:41.60,0:06:43.10,Q2,,0,0,0,,Then let me sit next to you!
+Dialogue: 0,0:06:42.10,0:06:43.48,Q15,,0,0,0,,Misaki-chan, be careful!
+Dialogue: 0,0:06:43.48,0:06:44.27,Q2,,0,0,0,,Huh?
+Dialogue: 0,0:06:44.27,0:06:45.48,Q2,,0,0,0,,C-coming!
+Dialogue: 0,0:06:49.98,0:06:51.27,Q2,,0,0,0,,Excuse me for the intrusion.
+Dialogue: 0,0:06:52.06,0:06:57.69,Q2,,0,0,0,,My name is Miyabi Kinugawa,\Nand I'll be the conductor on this train today.
+Dialogue: 0,0:06:57.69,0:06:59.44,Q2,,0,0,0,,Th-the conductor?!
+Dialogue: 0,0:06:59.77,0:07:02.02,Q3,,0,0,0,,{\pos(358.4,244.8)}{\an7}Tobu Railway Company, Ltd.
+Dialogue: 0,0:06:59.77,0:07:02.02,Q3,,0,0,0,,{\pos(345.6,295.2)}{\an7}Head of Kasukabe Operations District
+Dialogue: 0,0:06:59.77,0:07:02.02,Q3,,0,0,0,,{\pos(396.8,345.6)}{\an7}Spacia X Conductor
+Dialogue: 0,0:06:59.77,0:07:02.02,Q16,,0,0,0,,{\pos(396.8,410.4)}{\an7}Miyabi Kinugawa
+Dialogue: 0,0:07:02.85,0:07:05.94,Q2,,0,0,0,,A train conductor's business card… How rare!
+Dialogue: 0,0:07:06.10,0:07:12.27,Q2,,0,0,0,,I'll likely be coming in and out a few times for\Nwork, so I'd appreciate your understanding!
+Dialogue: 0,0:07:12.56,0:07:15.31,Q2,,0,0,0,,Where are you headed today?
+Dialogue: 0,0:07:15.69,0:07:20.85,Q2,,0,0,0,,We're planning on taking the SL Taiju from\NShimo-Imaichi to Kinugawa Onsen.
+Dialogue: 0,0:07:20.85,0:07:23.19,Q2,,0,0,0,,An onsen? That sounds wonderful!
+Dialogue: 0,0:07:23.19,0:07:27.40,Q2,,0,0,0,,If you're going to Kinugawa, I'd recommend\None with a large bathing area and big windows.
+Dialogue: 0,0:07:27.56,0:07:32.35,Q2,,0,0,0,,Edomura is also fun, and river rafting is\Na must-do too! Oh, and then, there's also…
+Dialogue: 0,0:07:33.40,0:07:35.48,Q2,,0,0,0,,I-I apologize! I couldn't help myself.
+Dialogue: 0,0:07:35.77,0:07:40.60,Q2,,0,0,0,,Oh, please be sure to check out\Nthe café lounge in the front car too!
+Dialogue: 0,0:07:42.27,0:07:43.65,Q2,,0,0,0,,Whoa!
+Dialogue: 0,0:07:46.35,0:07:47.69,Q2,,0,0,0,,M-ma'am?
+Dialogue: 0,0:07:47.90,0:07:52.06,Q2,,0,0,0,,Don't ya worry 'bout her! She's just deliriously\Nhappy 'cuz she got an overdose of her idol!
+Dialogue: 0,0:07:52.06,0:07:53.52,Q2,,0,0,0,,Her idol?
+Dialogue: 0,0:07:57.19,0:07:58.73,Q2,,0,0,0,,Wow!
+Dialogue: 0,0:07:59.81,0:08:03.44,Q2,,0,0,0,,I still haven't been to the Skytree yet, you know.
+Dialogue: 0,0:08:03.44,0:08:07.10,Q2,,0,0,0,,What? The first thing ya gotta do\Nif ya go to Tokyo is go to the Skytree!
+Dialogue: 0,0:08:07.10,0:08:08.65,Q2,,0,0,0,,I haven't… either.
+Dialogue: 0,0:08:09.10,0:08:13.06,Q2,,0,0,0,,It's always the people who move to Tokyo\Nthat end up knowing more about it, huh?
+Dialogue: 0,0:08:13.48,0:08:18.40,Q2,,0,0,0,,Before I moved here, I used to think\Neveryone in Tokyo ate monja.
+Dialogue: 0,0:08:20.94,0:08:24.73,Q2,,0,0,0,,I got up early and forgot I missed breakfast…
+Dialogue: 0,0:08:27.19,0:08:31.35,Q2,,0,0,0,,Good thing you're friends\Nwith Ushio-chan the foodie T-Tuber
+Dialogue: 0,0:08:31.56,0:08:34.60,Q2,,0,0,0,,because I came prepared for this!
+Dialogue: 0,0:08:35.02,0:08:36.02,Q2,,0,0,0,,Ta-da!
+Dialogue: 0,0:08:36.02,0:08:39.65,Q2,,0,0,0,,Asakusa Imahan's premium sukiyaki meal\Nand their beef and egg bento!
+Dialogue: 0,0:08:39.94,0:08:43.06,Q2,,0,0,0,,Their premium sukiyaki meal is available\Nby reservation only, ya know!
+Dialogue: 0,0:08:43.06,0:08:45.40,Q2,,0,0,0,,I've been dying to try this for ages!
+Dialogue: 0,0:08:45.40,0:08:47.02,Q2,,0,0,0,,Let's eat it together!
+Dialogue: 0,0:08:47.02,0:08:48.15,Q2,,0,0,0,,Are you sure?
+Dialogue: 0,0:08:48.44,0:08:50.19,Q2,,0,0,0,,I want… to eat meat.
+Dialogue: 0,0:08:51.19,0:08:52.94,Q2,,0,0,0,,I can't decide where to start!
+Dialogue: 0,0:08:52.94,0:08:55.77,Q2,,0,0,0,,Hold up, lemme take pics first!
+Dialogue: 0,0:08:56.31,0:08:58.90,Q2,,0,0,0,,After we eat this, why don't\Nwe go on a little adventure?
+Dialogue: 0,0:08:58.90,0:09:01.56,Q2,,0,0,0,,Heck yeah! I wanna go to the café lounge too.
+Dialogue: 0,0:09:05.44,0:09:06.73,Q2,,0,0,0,,Look at this!
+Dialogue: 0,0:09:07.02,0:09:12.02,Q2,,0,0,0,,Each car has a different seat design! I can't help\Nbut want to ride in every single one!
+Dialogue: 0,0:09:12.02,0:09:14.90,Q2,,0,0,0,,The armrests have retractable tables!
+Dialogue: 0,0:09:15.23,0:09:20.81,Q2,,0,0,0,,If I use two tables, I should be able to eat\Nmy lunch and edit on the go, right?
+Dialogue: 0,0:09:21.10,0:09:25.35,Q2,,0,0,0,,Knowing you, I bet both tables would end\Nup full of bento boxes!
+Dialogue: 0,0:09:26.27,0:09:29.69,Q2,,0,0,0,,Misaki-chan, since when did\Nya start makin' jokes like that?
+Dialogue: 0,0:09:34.06,0:09:37.10,Q2,,0,0,0,,This is… the cockpit lounge of my dreams!
+Dialogue: 0,0:09:37.40,0:09:42.27,Q2,,0,0,0,,That said, they only serve drinks and\Na few light snacks though.
+Dialogue: 0,0:09:42.27,0:09:45.27,Q2,,0,0,0,,That's more than enough! It's plenty romantic!
+Dialogue: 0,0:09:45.52,0:09:50.52,Q2,,0,0,0,,Thank you for traveling with us.\NYou're guests in the Cockpit Suite, aren't you?
+Dialogue: 0,0:09:50.52,0:09:51.90,Q2,,0,0,0,,Oh! Yes, ma'am!
+Dialogue: 0,0:09:51.90,0:09:56.44,Q2,,0,0,0,,We have our menu right here,\Nso please feel free to take a look at it.
+Dialogue: 0,0:09:56.44,0:09:57.56,Q2,,0,0,0,,Whoa!
+Dialogue: 0,0:09:58.06,0:09:59.35,Q2,,0,0,0,,I'm gettin' a beer, duh.
+Dialogue: 0,0:09:59.35,0:10:01.23,Q2,,0,0,0,,I'm curious about the Nikko Lager.
+Dialogue: 0,0:10:01.56,0:10:03.98,Q2,,0,0,0,,But I'm not sure I'll be able\Nto finish it by myself…
+Dialogue: 0,0:10:03.98,0:10:06.48,Q2,,0,0,0,,Th-they sure serve a lot of alcohol, don't they?
+Dialogue: 0,0:10:06.48,0:10:09.06,Q2,,0,0,0,,They also have soft drinks. Like the Nikko-la.
+Dialogue: 0,0:10:09.06,0:10:10.77,Q2,,0,0,0,,N-Nikko…
+Dialogue: 0,0:10:10.77,0:10:12.35,Q2,,0,0,0,,Oh, like the city Nikko!
+Dialogue: 0,0:10:12.69,0:10:17.15,Q2,,0,0,0,,Man, I'd kill to swing by Nikko on the way\Nand try their station bento too!
+Dialogue: 0,0:10:17.65,0:10:19.23,Q2,,0,0,0,,We'll save that for another time.
+Dialogue: 0,0:10:24.06,0:10:27.31,Q2,,0,0,0,,All the worries and fatigue from\Nmy day-to-day life just melt away!
+Dialogue: 0,0:10:27.31,0:10:29.85,Q2,,0,0,0,,Seriously? You're exaggerating.
+Dialogue: 0,0:10:30.10,0:10:32.48,Q2,,0,0,0,,You probably just haven't finished\Nyour assignments, have you?
+Dialogue: 0,0:10:32.60,0:10:38.06,Q2,,0,0,0,,Whaddya mean?! Even I've got days\Nwhen I really sweat about the future!
+Dialogue: 0,0:10:38.06,0:10:39.40,Q2,,0,0,0,,Oh, really now?
+Dialogue: 0,0:10:46.06,0:10:47.48,Q2,,0,0,0,,It's spicy!
+Dialogue: 0,0:10:49.65,0:10:53.90,Q2,,0,0,0,,Anyway, I'd love for the four\Nof us to grab drinks sometime.
+Dialogue: 0,0:10:54.65,0:10:55.77,Q2,,0,0,0,,That settles it!
+Dialogue: 0,0:10:55.98,0:11:00.94,Q2,,0,0,0,,When Misaki-chan turns twenty, all of us\Nclub members are going out for drinks!
+Dialogue: 0,0:11:01.35,0:11:05.44,Q2,,0,0,0,,Hey, hold up! You've only had a sip,\Nso why are ya so drunk?
+Dialogue: 0,0:11:05.44,0:11:06.81,Q2,,0,0,0,,Oh… But…
+Dialogue: 0,0:11:07.10,0:11:09.23,Q2,,0,0,0,,Usa-chan turns twenty in August, right?
+Dialogue: 0,0:11:09.23,0:11:10.94,Q2,,0,0,0,,We can celebrate, right? Can't we?
+Dialogue: 0,0:11:10.94,0:11:11.56,Q2,,0,0,0,,Huh?
+Dialogue: 0,0:11:11.56,0:11:14.77,Q2,,0,0,0,,Hey! That's coercion! That's super unacceptable!
+Dialogue: 0,0:11:15.60,0:11:16.98,Q2,,0,0,0,,A sake brewery…
+Dialogue: 0,0:11:17.40,0:11:18.15,Q2,,0,0,0,,What?
+Dialogue: 0,0:11:18.69,0:11:20.02,Q2,,0,0,0,,My first time drinking…
+Dialogue: 0,0:11:20.23,0:11:22.44,Q2,,0,0,0,,Please take me to a sake brewery.
+Dialogue: 0,0:11:23.60,0:11:25.85,Q2,,0,0,0,,That's a fantastic idea, Usa-chaaaan!
+Dialogue: 0,0:11:26.10,0:11:27.65,Q2,,0,0,0,,That's outta line, knock it off!
+Dialogue: 0,0:11:37.48,0:11:39.94,Q2,,0,0,0,,It's breathtaking no matter\Nhow many times I see it!
+Dialogue: 0,0:11:39.94,0:11:42.85,Q2,,0,0,0,,All the alcohol is being\Nwashed away by the steam!
+Dialogue: 0,0:11:42.85,0:11:45.10,Q2,,0,0,0,,It's like we're in a picture book!
+Dialogue: 0,0:11:46.94,0:11:48.94,Q2,,0,0,0,,Huh? H-hey, wait up!
+Dialogue: 0,0:11:48.94,0:11:52.02,Q2,,0,0,0,,Don't worry, we're fine. Look over there, look!
+Dialogue: 0,0:11:56.73,0:11:58.94,Q2,,0,0,0,,Shouldn't we stay on the platform?
+Dialogue: 0,0:11:58.94,0:12:03.98,Q2,,0,0,0,,There's still time until our departure. We have\Nto check out the train turntable while we can!
+Dialogue: 0,0:12:08.98,0:12:09.98,Q2,,0,0,0,,What's wrong?
+Dialogue: 0,0:12:09.98,0:12:10.65,Q2,,0,0,0,,Oh!
+Dialogue: 0,0:12:10.65,0:12:11.85,Q2,,0,0,0,,Ah, um…
+Dialogue: 0,0:12:12.19,0:12:15.35,Q2,,0,0,0,,I guess that means today is already halfway over…
+Dialogue: 0,0:12:18.31,0:12:21.02,Q2,,0,0,0,,Worried the day will end before you know it, huh?
+Dialogue: 0,0:12:21.02,0:12:24.31,Q2,,0,0,0,,But we still have the steam locomotive and\Nhot springs to look forward to, don't we?
+Dialogue: 0,0:12:28.90,0:12:32.23,Q2,,0,0,0,,We still have… lots of fun things in store for us.
+Dialogue: 0,0:12:34.98,0:12:36.56,Q2,,0,0,0,,Look, it's coming!
+Dialogue: 0,0:12:44.48,0:12:50.60,Q2,,0,0,0,,I get it! So this is how the trains spin around\Nso they can go in the opposite direction.
+Dialogue: 0,0:12:50.98,0:12:56.31,Q2,,0,0,0,,This train turntable was originally used at\NNagatoshi Station in Yamaguchi Prefecture.
+Dialogue: 0,0:12:57.85,0:12:59.15,Q2,,0,0,0,,Amazing!
+Dialogue: 0,0:13:04.15,0:13:05.69,Q2,,0,0,0,,Oh! It's going back.
+Dialogue: 0,0:13:05.94,0:13:07.65,Q2,,0,0,0,,This time it's coming this way.
+Dialogue: 0,0:13:09.02,0:13:14.15,Q2,,0,0,0,,It stopped over there, but aren't we\Nsupposed to board from this platform?
+Dialogue: 0,0:13:14.15,0:13:16.23,Q2,,0,0,0,,How will it get over here?
+Dialogue: 0,0:13:16.77,0:13:21.81,Q2,,0,0,0,,The train will go all the way to the end,\Nthen turn around and come back to this platform!
+Dialogue: 0,0:13:21.81,0:13:22.94,Q2,,0,0,0,,That makes sense!
+Dialogue: 0,0:13:23.73,0:13:24.73,Q2,,0,0,0,,It's here!
+Dialogue: 0,0:13:32.06,0:13:34.40,Q2,,0,0,0,,There's a blanket of steam!
+Dialogue: 0,0:13:34.40,0:13:36.44,Q2,,0,0,0,,This'd be rough in the heat of summer!
+Dialogue: 0,0:13:45.02,0:13:47.15,Q2,,0,0,0,,Sweet! What a huge table!
+Dialogue: 0,0:13:47.15,0:13:50.81,Q2,,0,0,0,,The series 12 observation car,\Nwhich was only recently deployed!
+Dialogue: 0,0:13:51.02,0:13:53.77,Q2,,0,0,0,,The retro feel of the wood grain\Nis lovely, isn't it?
+Dialogue: 0,0:13:53.77,0:13:56.02,Q2,,0,0,0,,We gotta check out the observation deck later too.
+Dialogue: 0,0:13:56.02,0:13:58.56,Q2,,0,0,0,,I wonder if you can actually smell smoke there?
+Dialogue: 0,0:14:09.10,0:14:12.56,Q2,,0,0,0,,That's… the SL Taiju Nikko Buried Treasure Bento!
+Dialogue: 0,0:14:12.56,0:14:13.35,Q2,,0,0,0,,Huh?
+Dialogue: 0,0:14:13.48,0:14:17.90,Q2,,0,0,0,,Curses! I got so caught up at the train\Nturntable I forgot to buy a station bento!
+Dialogue: 0,0:14:18.15,0:14:20.65,Q2,,0,0,0,,I'm a failure of a foodie T-Tuber!
+Dialogue: 0,0:14:20.85,0:14:23.90,Q2,,0,0,0,,B-but didn't you eat your fill on the Spacia X?
+Dialogue: 0,0:14:23.90,0:14:25.94,Q2,,0,0,0,,I gotta get one at every station\Nuntil I've had them all!
+Dialogue: 0,0:14:26.15,0:14:27.94,Q2,,0,0,0,,My pride as a pro depends on it!
+Dialogue: 0,0:14:33.02,0:14:34.06,Q2,,0,0,0,,Um…
+Dialogue: 0,0:14:35.19,0:14:37.40,Q2,,0,0,0,,Do you want to take pictures of it?
+Dialogue: 0,0:14:37.40,0:14:38.52,Q2,,0,0,0,,Can I really?!
+Dialogue: 0,0:14:39.40,0:14:42.85,Q2,,0,0,0,,What? You work for the Chichibu Railway?
+Dialogue: 0,0:14:43.23,0:14:47.69,Q2,,0,0,0,,Yes. I'm Minano Sakurazawa,\Na train engineer for Chichibu Railway.
+Dialogue: 0,0:14:48.98,0:14:50.23,Q2,,0,0,0,,She's an official…!
+Dialogue: 0,0:14:50.23,0:14:51.27,Q2,,0,0,0,,In the flesh…!
+Dialogue: 0,0:14:51.27,0:14:55.60,Q2,,0,0,0,,You're going on a railway trip on your day off,\Nso you must really love what you do!
+Dialogue: 0,0:14:56.06,0:14:57.85,Q2,,0,0,0,,Yes, I love it! But it's not just that.
+Dialogue: 0,0:14:58.31,0:15:03.40,Q2,,0,0,0,,I really wanted to ride on the locomotive\Nthat my friend is driving.
+Dialogue: 0,0:15:05.27,0:15:06.10,Q2,,0,0,0,,What?!
+Dialogue: 0,0:15:06.44,0:15:07.35,Q2,,0,0,0,,Yes!
+Dialogue: 0,0:15:07.35,0:15:13.56,Q2,,0,0,0,,Her name is Juri Okuwa-chan. We met when\Nshe came to our company for driver training.
+Dialogue: 0,0:15:13.77,0:15:19.35,Q2,,0,0,0,,Usually, the two of us ride around on the SL\Ntogether, but I snuck out on my own today.
+Dialogue: 0,0:15:19.52,0:15:24.15,Q2,,0,0,0,,I took a picture earlier at the station, and\NI'm planning on sending it later to surprise her.
+Dialogue: 0,0:15:24.56,0:15:29.65,Q2,,0,0,0,,Oh! That reminds me, a lot of people\Nleft the observation deck a bit ago.
+Dialogue: 0,0:15:29.65,0:15:30.40,Q2,,0,0,0,,Oh!
+Dialogue: 0,0:15:31.06,0:15:35.52,Q2,,0,0,0,,Wow! It's so open! Reminds me\Nof that time on the Watarase line.
+Dialogue: 0,0:15:35.52,0:15:38.44,Q2,,0,0,0,,It's fun looking outside as we go!
+Dialogue: 0,0:15:39.19,0:15:42.15,Q2,,0,0,0,,But seeing right through like\Nthis might be a little scary…
+Dialogue: 0,0:15:42.52,0:15:44.56,Q2,,0,0,0,,Wanna… hold hands?
+Dialogue: 0,0:15:44.56,0:15:45.35,Q2,,0,0,0,,What?
+Dialogue: 0,0:15:45.90,0:15:46.77,Q2,,0,0,0,,Just kidding.
+Dialogue: 0,0:15:49.73,0:15:51.31,Q2,,0,0,0,,Whoa! It's moving!
+Dialogue: 0,0:16:08.56,0:16:10.65,Q2,,0,0,0,,That went by quickly, huh?
+Dialogue: 0,0:16:10.77,0:16:13.48,Q2,,0,0,0,,It's only two stops\Nin thirty six minutes, after all.
+Dialogue: 0,0:16:13.48,0:16:15.52,Q2,,0,0,0,,Oh! We meet again!
+Dialogue: 0,0:16:15.81,0:16:17.10,Q2,,0,0,0,,Minano-san!
+Dialogue: 0,0:16:17.40,0:16:20.44,Q2,,0,0,0,,If you guys are interested,\Nwould you like to see the engine room?
+Dialogue: 0,0:16:34.06,0:16:35.10,Q2,,0,0,0,,Minano?
+Dialogue: 0,0:16:35.10,0:16:35.98,Q2,,0,0,0,,Here I am!
+Dialogue: 0,0:16:36.56,0:16:37.85,Q2,,0,0,0,,Who are these people?
+Dialogue: 0,0:16:38.19,0:16:41.77,Q2,,0,0,0,,New friends that I hit it off with. Right?
+Dialogue: 0,0:16:42.06,0:16:45.77,Q2,,0,0,0,,Y-yes! Um, it's been a wonderful trip!
+Dialogue: 0,0:16:46.27,0:16:51.52,Q2,,0,0,0,,I thought to myself that someday, I'd like\Nto drive the locomotive like you, Juri-chan.
+Dialogue: 0,0:16:51.73,0:16:59.40,Q17,,0,0,0,,{\pos(883.2,381.6)}{\an7}Engineer
+Dialogue: 0,0:16:51.98,0:16:52.60,Q2,,0,0,0,,Really?
+Dialogue: 0,0:16:52.60,0:16:54.52,Q2,,0,0,0,,So that's your goal now?
+Dialogue: 0,0:16:55.10,0:16:56.35,Q2,,0,0,0,,That's the plan.
+Dialogue: 0,0:16:56.35,0:16:57.44,Q2,,0,0,0,,You mean it?
+Dialogue: 0,0:16:59.56,0:17:02.06,Q2,,0,0,0,,I'm sorry, I've just been prattling on…
+Dialogue: 0,0:17:02.44,0:17:03.27,Q2,,0,0,0,,Here's an idea!
+Dialogue: 0,0:17:03.27,0:17:08.60,Q2,,0,0,0,,Could I interest you all in\Na closer look at the engine room?
+Dialogue: 0,0:17:08.94,0:17:09.85,Q2,,0,0,0,,Really?
+Dialogue: 0,0:17:16.94,0:17:18.98,Q18,,0,0,0,,{\pos(665.6,288)}{\an7}Engineer
+Dialogue: 0,0:17:21.48,0:17:23.31,Q2,,0,0,0,,Okay! Cheese!
+Dialogue: 0,0:17:27.98,0:17:30.40,Q10,,0,0,0,,{\pos(947.2,216)}{\an7}Onsen
+Dialogue: 0,0:17:32.94,0:17:35.90,Q2,,0,0,0,,Wow, I'm so grateful for Usa-chan's good luck!
+Dialogue: 0,0:17:36.31,0:17:39.48,Q2,,0,0,0,,Guess we're taking a different train home, eh?
+Dialogue: 0,0:17:39.98,0:17:43.06,Q2,,0,0,0,,Um… I'm pretty sure\Nit's the limited-express Revaty.
+Dialogue: 0,0:17:43.06,0:17:46.23,Q2,,0,0,0,,A cutting-edge design inspired by the Skytree!
+Dialogue: 0,0:17:46.23,0:17:49.90,Q2,,0,0,0,,Being able to relish both the contemporary\Nand retro in a single day!
+Dialogue: 0,0:17:49.90,0:17:51.56,Q2,,0,0,0,,I'm over the moon!
+Dialogue: 0,0:17:52.27,0:17:54.56,Q2,,0,0,0,,So, Misaki-chan…
+Dialogue: 0,0:17:56.15,0:17:59.27,Q2,,0,0,0,,Hey, now! If ya stay there,\Nyou're gonna catch a cold!
+Dialogue: 0,0:17:59.27,0:18:00.40,Q2,,0,0,0,,What's wrong?
+Dialogue: 0,0:18:00.40,0:18:05.90,Q2,,0,0,0,,Th-thinking about it, this is the first time\NI've taken a bath with you guys like this.
+Dialogue: 0,0:18:06.19,0:18:07.73,Q2,,0,0,0,,So I'm feeling a little shy.
+Dialogue: 0,0:18:08.06,0:18:09.40,Q2,,0,0,0,,The heck are ya going on about?
+Dialogue: 0,0:18:09.40,0:18:11.60,Q2,,0,0,0,,We're going to all sorts of place\Nfrom here on out,
+Dialogue: 0,0:18:11.60,0:18:14.02,Q2,,0,0,0,,so ya'd better get used to a little bit of\Nnudity or ya gonna have a bad time!
+Dialogue: 0,0:18:14.02,0:18:16.35,Q2,,0,0,0,,You worded that poorly.
+Dialogue: 0,0:18:16.77,0:18:18.02,Q2,,0,0,0,,Go ahead, come in.
+Dialogue: 0,0:18:18.44,0:18:21.35,Q2,,0,0,0,,A-all right then, don't mind me!
+Dialogue: 0,0:18:24.44,0:18:26.94,Q2,,0,0,0,,It feels nice once you get used to it.
+Dialogue: 0,0:18:27.23,0:18:30.56,Q2,,0,0,0,,Wait, did ya not go to onsens with\Nyour family that much as a high schooler?
+Dialogue: 0,0:18:30.85,0:18:34.44,Q2,,0,0,0,,I spent more of my time hanging out\Nwith my club friends on days off.
+Dialogue: 0,0:18:34.85,0:18:38.19,Q2,,0,0,0,,On that subject, what club\Nwere you in, Misaki-chan?
+Dialogue: 0,0:18:38.19,0:18:40.15,Q2,,0,0,0,,Oh, I was in the culinary club.
+Dialogue: 0,0:18:40.15,0:18:43.02,Q2,,0,0,0,,The culinary club?! Misaki-chan,\Nya can actually make edible food?
+Dialogue: 0,0:18:43.02,0:18:44.69,Q2,,0,0,0,,Wh-what a rude question!
+Dialogue: 0,0:18:45.10,0:18:50.44,Q2,,0,0,0,,W-well, my childhood friend did\Nmost of the peeling and stuff though…
+Dialogue: 0,0:18:50.69,0:18:53.85,Q2,,0,0,0,,B-but I'm really good at mixing stuff\Nin pots and all that jazz!
+Dialogue: 0,0:18:54.23,0:18:55.81,Q2,,0,0,0,,Mixing duty, huh?
+Dialogue: 0,0:18:55.81,0:18:57.94,Q2,,0,0,0,,Isn't that a chore for elementary schoolers?
+Dialogue: 0,0:18:57.94,0:19:02.94,Q2,,0,0,0,,A-at home, I even help make dinner!\NLike, warming up the curry my dad makes.
+Dialogue: 0,0:19:02.94,0:19:04.73,Q2,,0,0,0,,Isn't that a part of mixing duty too?
+Dialogue: 0,0:19:04.98,0:19:08.06,Q2,,0,0,0,,But I want to try a meal… that Misaki-chan made.
+Dialogue: 0,0:19:08.06,0:19:10.10,Q2,,0,0,0,,Usa-chan, you're a real risk-taker!
+Dialogue: 0,0:19:10.48,0:19:13.19,Q2,,0,0,0,,Since we're talking about it,\Nwhat clubs were you guys in?
+Dialogue: 0,0:19:13.52,0:19:15.10,Q2,,0,0,0,,Me? I was on the basketball team.
+Dialogue: 0,0:19:15.52,0:19:17.40,Q2,,0,0,0,,But I was always a bench-warmer…
+Dialogue: 0,0:19:17.40,0:19:18.94,Q2,,0,0,0,,I was in the railway research club!
+Dialogue: 0,0:19:19.27,0:19:20.40,Q2,,0,0,0,,I was in the go-straight-home club…
+Dialogue: 0,0:19:20.40,0:19:22.31,Q2,,0,0,0,,Just as I had expected!
+Dialogue: 0,0:19:22.31,0:19:24.65,Q2,,0,0,0,,Come to think of it, even though it's been\Na number of months since you joined,
+Dialogue: 0,0:19:24.65,0:19:27.48,Q2,,0,0,0,,we haven't talked too much\Nabout this kind of stuff, have we?
+Dialogue: 0,0:19:27.48,0:19:30.90,Q2,,0,0,0,,It's 'cuz Kodama-san's always brain-dumping\Nher oh-so-vast knowledge upon us.
+Dialogue: 0,0:19:31.44,0:19:33.73,Q2,,0,0,0,,That's also one of the purposes of our club!
+Dialogue: 0,0:19:37.60,0:19:39.27,Q2,,0,0,0,,Since it's so much fun,
+Dialogue: 0,0:19:39.27,0:19:43.94,Q2,,0,0,0,,I wish I would've started going all sorts\Nof places using railways sooner!
+Dialogue: 0,0:19:44.31,0:19:45.60,Q2,,0,0,0,,I totally get ya!
+Dialogue: 0,0:19:45.60,0:19:49.27,Q2,,0,0,0,,I would've been able to eat a bunch of\Nthe special station foods that got discontinued.
+Dialogue: 0,0:19:49.27,0:19:52.73,Q2,,0,0,0,,If only I had been born when\Nthe Japanese National Railways were around!
+Dialogue: 0,0:19:52.73,0:19:54.65,Q2,,0,0,0,,I would've loved to take in that scent!
+Dialogue: 0,0:19:55.10,0:20:00.40,Q2,,0,0,0,,But if you had been… then we wouldn't\Nbe able to go to the onsen together like this.
+Dialogue: 0,0:20:01.35,0:20:02.98,Q2,,0,0,0,,What the heck, Usa-chan!
+Dialogue: 0,0:20:02.98,0:20:06.10,Q2,,0,0,0,,Tying up everything up with such\Na warm-fuzzy bow is my job!
+Dialogue: 0,0:20:06.10,0:20:06.81,Q2,,0,0,0,,Huh?
+Dialogue: 0,0:20:06.81,0:20:07.90,Q2,,0,0,0,,I'm sorry.
+Dialogue: 0,0:20:07.90,0:20:10.60,Q2,,0,0,0,,Let's just say I said that line!
+Dialogue: 0,0:20:10.60,0:20:16.52,Q11,,0,0,0,,{\pos(947.2,208.8)}{\an7}Onsen
+Dialogue: 0,0:20:10.60,0:20:11.69,Q2,,0,0,0,,Please and thank you!
+Dialogue: 0,0:20:11.69,0:20:13.60,Q2,,0,0,0,,What in the world are you talking about?
+Dialogue: 0,0:20:16.52,0:20:18.94,Q19,,0,0,0,,{\pos(345.6,216)}{\an7}Kinugawa-Onsen Station
+Dialogue: 0,0:20:21.65,0:20:24.40,Q2,,0,0,0,,Ah, what an elegant royal purple!
+Dialogue: 0,0:20:24.40,0:20:27.77,Q2,,0,0,0,,The seats have an inden pattern peppered\Nwith elements of traditional Japanese culture!
+Dialogue: 0,0:20:27.77,0:20:29.27,Q2,,0,0,0,,Or so I thought,
+Dialogue: 0,0:20:29.27,0:20:33.69,Q2,,0,0,0,,but the white paint is reminiscent of the Skytree,\Na symbol of modern technology!
+Dialogue: 0,0:20:34.06,0:20:37.94,Q2,,0,0,0,,Just seeing it makes my heart gallop!\NThe limited-express Revaty!
+Dialogue: 0,0:20:38.56,0:20:39.98,Q2,,0,0,0,,Hey, are you even listening?
+Dialogue: 0,0:20:43.48,0:20:44.23,Q2,,0,0,0,,Oh my!
+Dialogue: 0,0:20:45.65,0:20:47.85,Q2,,0,0,0,,They look like they're so comfy.
+Dialogue: 0,0:21:06.19,0:21:11.77,Q20,,0,0,0,,You quietly gazed at me as I swayed by the window
+Dialogue: 0,0:21:11.77,0:21:15.44,Q20,,0,0,0,,It's okay to take me out of the present
+Dialogue: 0,0:21:15.44,0:21:18.35,Q20,,0,0,0,,I try smiling at you
+Dialogue: 0,0:21:18.90,0:21:24.40,Q20,,0,0,0,,These monotonous days and my desire to change
+Dialogue: 0,0:21:24.40,0:21:30.69,Q20,,0,0,0,,Right now, I'm searching for a sight just for me,\Na sight I've never seen
+Dialogue: 0,0:21:31.15,0:21:37.35,Q20,,0,0,0,,I put into the words the feelings locked up in my head
+Dialogue: 0,0:21:37.35,0:21:43.98,Q20,,0,0,0,,Every day I spent with you, I fell more in love with you
+Dialogue: 0,0:21:44.27,0:21:47.44,Q20,,0,0,0,,My feelings took off running and just won't stop
+Dialogue: 0,0:21:48.02,0:21:54.77,Q20,,0,0,0,,Calling my memories with you a treasure doesn't do it justice
+Dialogue: 0,0:21:55.06,0:22:00.81,Q20,,0,0,0,,Our destinations are different,\Nbut this track connects us to the future
+Dialogue: 0,0:22:01.31,0:22:07.06,Q20,,0,0,0,,I'll run through the present and go to a place I've never been
+Dialogue: 0,0:22:07.60,0:22:13.19,Q20,,0,0,0,,Let's go, carrying our swaying feelings toward a never-ending future
+Dialogue: 0,0:22:13.94,0:22:19.31,Q20,,0,0,0,,Because you were there for me, I am here now
+Dialogue: 0,0:22:25.40,0:22:27.85,Q2,,0,0,0,,Wait, do I get to keep the bowl too?
+Dialogue: 0,0:22:28.31,0:22:31.56,Q2,,0,0,0,,That's the idea: You get to take the\Nwhole Arita porcelain piece home with you.
+Dialogue: 0,0:22:31.56,0:22:32.56,Q2,,0,0,0,,Really?
+Dialogue: 0,0:22:33.31,0:22:36.65,Q2,,0,0,0,,But there are so many different patterns.\NIt's hard to decide…
+Dialogue: 0,0:22:37.02,0:22:40.44,Q21,,0,0,0,,{\pos(512,208.8)}{\an7}TETSUKA SHOTEN
+Dialogue: 0,0:22:37.35,0:22:40.06,Q2,,0,0,0,,You want drinkware that suits the\Nbeverages on the event train, huh?
+Dialogue: 0,0:22:40.44,0:22:42.56,Q2,,0,0,0,,It really depends on the\Nkind of alcohol, doesn't it?
+Dialogue: 0,0:22:42.94,0:22:44.15,Q2,,0,0,0,,Hmm…
+Dialogue: 0,0:22:44.52,0:22:46.77,Q2,,0,0,0,,I know! Why don't you try it out yourself?
+Dialogue: 0,0:22:47.15,0:22:48.98,Q2,,0,0,0,,Really? Are you sure?
+Dialogue: 0,0:22:56.81,0:22:59.65,Q2,,0,0,0,,This one's real great too.
+Dialogue: 0,0:22:59.90,0:23:02.27,Q2,,0,0,0,,I guess I let you drink too much, huh?
+Dialogue: 0,0:23:02.94,0:23:05.19,Q2,,0,0,0,,I'll make this the last!
+Dialogue: 0,0:23:06.35,0:23:07.19,Q2,,0,0,0,,Oh!
+Dialogue: 0,0:23:07.19,0:23:08.94,Q2,,0,0,0,,This is it!
+Dialogue: 0,0:23:09.85,0:23:13.85,Q2,,0,0,0,,All right! Then, I'll throw in a little something\Nextra as a thank you for all of your hard work.
+Dialogue: 0,0:23:13.85,0:23:16.06,Q2,,0,0,0,,Wow! They're adorable!
+Dialogue: 0,0:23:16.27,0:23:18.73,Q2,,0,0,0,,I made these chopstick rests out of leftover clay.
+Dialogue: 0,0:23:19.06,0:23:23.48,Q2,,0,0,0,,I figure ya can promote Arita porcelain\Nfor us wherever you possibly can. Ya know?
+Dialogue: 0,0:23:23.77,0:23:24.77,Q2,,0,0,0,,Of course!
+Dialogue: 0,0:23:26.10,0:23:41.06,Q22,,0,0,0,,{\pos(102.4,57.6)}{\an7}Next Episode Preview
+Dialogue: 0,0:23:26.48,0:23:28.10,Q2,,0,0,0,,The steam locomotive was a total blast!
+Dialogue: 0,0:23:28.10,0:23:31.27,Q2,,0,0,0,,It was a great! I'd love to hang out with\Neveryone more during summer break!
+Dialogue: 0,0:23:31.27,0:23:32.98,Q2,,0,0,0,,Right on! Where should we go next?
+Dialogue: 0,0:23:32.98,0:23:35.27,Q2,,0,0,0,,But first things first, are\Nyour finals exams going to go okay?
+Dialogue: 0,0:23:35.27,0:23:35.90,Q2,,0,0,0,,Eh?
+Dialogue: 0,0:23:35.90,0:23:38.15,Q2,,0,0,0,,Next Episode: Summer Break is Here!
+Dialogue: 0,0:23:38.35,0:23:40.44,Q2,,0,0,0,,What should I do with Ya-chan this year?
+
