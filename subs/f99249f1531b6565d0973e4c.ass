@@ -1,0 +1,1214 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4+ script.
+Title: AshitaSekai
+ScriptType: v4.00+
+Collisions: Normal
+PlayDepth: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,20,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,10,1
+Style: Top,arial,20,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,10,1
+Style: Song,arial,13,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,7,10,10,10,1
+Style: Italic,arial,20,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,10,1
+Style: Japan,arial,13,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,7,119,10,7,1
+Style: JapanK,arial,13,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,9,10,94,7,1
+Style: Kotoko,Arial,11,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,1.5,1,9,10,67,94,1
+Style: Jin,arial,11,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,1.5,1,9,10,73,154,1
+Style: Kotori,arial,11,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,1.5,1,7,162,94,94,1
+Style: Shin,arial,11,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,1.5,1,7,160,94,154,1
+Style: Miko,arial,11,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,1.5,1,7,180,94,94,1
+Style: TopItalic,arial,16,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,10,1
+Style: Gunji,arial,20,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,7,10,10,40,1
+Style: Kiyoko,arial,20,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,0,0,0,100,100,0,0,1,2,1,7,10,10,80,1
+Style: Charging,arial,20,&H00FFFFFF,&H0300FFFF,&H00000000,&H02000000,0,-1,0,0,100,100,0,0,1,2,1,8,10,10,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.02,0:00:05.02,Default,,0,0,0,,Translation was made by\NHina (@LnlyHikikomori)
+Dialogue: 0,0:00:05.02,0:00:10.02,Default,,0,0,0,,Proofreading:\NColette
+Dialogue: 0,0:00:50.62,0:00:52.87,Default,,0,0,0,,Hey, where's Dad?
+Dialogue: 0,0:00:53.62,0:00:55.55,Default,,0,0,0,,Sorry, Shin.
+Dialogue: 0,0:00:56.22,0:00:58.71,Default,,0,0,0,,Dad's working today as well.
+Dialogue: 0,0:01:00.42,0:01:03.42,Default,,0,0,0,,I haven't seen Dad recently.
+Dialogue: 0,0:01:04.57,0:01:08.02,Default,,0,0,0,,Dad is doing a very\Nimportant research project.
+Dialogue: 0,0:01:08.72,0:01:11.25,Default,,0,0,0,,Sorry, but we can't see him often.
+Dialogue: 0,0:01:11.96,0:01:14.13,Default,,0,0,0,,That's okay! I have you, Mom.
+Dialogue: 0,0:01:15.20,0:01:16.96,Default,,0,0,0,,Thank you, Shin.
+Dialogue: 0,0:01:18.46,0:01:22.16,Default,,0,0,0,,Okay, you choose dinner for today, Shin.
+Dialogue: 0,0:01:22.74,0:01:25.14,Default,,0,0,0,,Yay! In that case...
+Dialogue: 0,0:01:27.59,0:01:28.77,Default,,0,0,0,,Mom?
+Dialogue: 0,0:01:29.22,0:01:30.48,Default,,0,0,0,,Mom...
+Dialogue: 0,0:01:32.91,0:01:34.73,Default,,0,0,0,,Mom!
+Dialogue: 0,0:01:35.47,0:01:37.81,Default,,0,0,0,,Mom!!
+Dialogue: 0,0:01:40.03,0:01:46.78,Top,,0,0,0,,[English Pinpoint 2600]
+Dialogue: 0,0:01:40.03,0:01:46.78,Default,,0,0,0,,[Revised edition of the successful book]\N[Used by 80% of the university examinees]
+Dialogue: 0,0:02:15.26,0:02:18.93,Default,,0,0,0,,[Cases of "Sudden Death" keep increasing]\N[Now 100.000 people in a year]
+Dialogue: 0,0:02:40.42,0:02:43.82,Default,,0,0,0,,I don't know, but lately it\Nseems something is going on
+Dialogue: 0,0:02:43.82,0:02:45.20,Default,,0,0,0,,Like the world is about to end.
+Dialogue: 0,0:02:45.58,0:02:48.42,Default,,0,0,0,,There are rumours of a war\Nabout to start as well
+Dialogue: 0,0:02:48.42,0:02:50.12,Default,,0,0,0,,The world really is\Nabout to end, huh?
+Dialogue: 0,0:02:50.12,0:02:51.22,Default,,0,0,0,,Maybe...
+Dialogue: 0,0:02:53.12,0:02:54.58,Default,,0,0,0,,Good morning, Shin.
+Dialogue: 0,0:02:57.02,0:02:58.33,Default,,0,0,0,,Kotori.
+Dialogue: 0,0:03:00.18,0:03:01.61,Default,,0,0,0,,Did your dad go home?
+Dialogue: 0,0:03:02.14,0:03:04.00,Default,,0,0,0,,He didn't come this morning.
+Dialogue: 0,0:03:04.00,0:03:07.34,Default,,0,0,0,,It's been three days already...\NIs it like a sweatshop?
+Dialogue: 0,0:03:07.67,0:03:09.20,Default,,0,0,0,,Should I talk with my dad?
+Dialogue: 0,0:03:09.68,0:03:10.68,Default,,0,0,0,,It's okay.
+Dialogue: 0,0:03:10.99,0:03:12.72,Default,,0,0,0,,He doesn't come home,\Nsince he likes to work.
+Dialogue: 0,0:03:13.36,0:03:16.02,Default,,0,0,0,,Are you okay alone?\NDon't you want me to come today?
+Dialogue: 0,0:03:16.02,0:03:17.62,Default,,0,0,0,,Woah, Kotori-chan!
+Dialogue: 0,0:03:17.62,0:03:19.52,Default,,0,0,0,,So aggressive already\Nthat early in the morning
+Dialogue: 0,0:03:19.52,0:03:19.92,Default,,0,0,0,,Eh?
+Dialogue: 0,0:03:20.27,0:03:22.31,Default,,0,0,0,,T... That's not what I mean!
+Dialogue: 0,0:03:22.32,0:03:24.32,Default,,0,0,0,,We're childhood friends!
+Dialogue: 0,0:03:24.47,0:03:25.32,Default,,0,0,0,,Yeah, yeah...
+Dialogue: 0,0:03:25.54,0:03:26.56,Default,,0,0,0,,Morning!
+Dialogue: 0,0:03:26.56,0:03:27.68,Top,,0,0,0,,Morning!
+Dialogue: 0,0:03:26.56,0:03:29.02,Default,,0,0,0,,Just let me know\Nif you need anything.
+Dialogue: 0,0:03:29.52,0:03:30.35,Default,,0,0,0,,Okay
+Dialogue: 0,0:03:31.45,0:03:32.30,Default,,0,0,0,,Move.
+Dialogue: 0,0:03:32.64,0:03:33.42,Default,,0,0,0,,Ah...
+Dialogue: 0,0:03:34.60,0:03:37.31,Default,,0,0,0,,Those are together\Na lot recently, no?
+Dialogue: 0,0:03:37.32,0:03:39.10,Default,,0,0,0,,Huh, are you\Ninterested in Kotori?
+Dialogue: 0,0:03:39.10,0:03:40.22,Default,,0,0,0,,Eh, nah...
+Dialogue: 0,0:03:40.76,0:03:42.91,Default,,0,0,0,,I don't think you stand\Nany chance with Kotori.
+Dialogue: 0,0:03:42.92,0:03:44.00,Default,,0,0,0,,I'm not interested!
+Dialogue: 0,0:03:44.23,0:03:45.94,Default,,0,0,0,,The Izumi Heavy Industries...
+Dialogue: 0,0:03:45.94,0:03:48.42,Default,,0,0,0,,Kotori's family\Nmust be crazy rich.
+Dialogue: 0,0:03:48.73,0:03:52.44,Default,,0,0,0,,Hazama's dad is working there,\Nso their families must be on good terms.
+Dialogue: 0,0:03:52.44,0:03:54.52,Default,,0,0,0,,But Hazama doesn't\Nhave a mom, right?
+Dialogue: 0,0:03:54.89,0:03:56.63,Default,,0,0,0,,Her death was sudden.
+Dialogue: 0,0:03:56.92,0:03:57.83,Default,,0,0,0,,Really?
+Dialogue: 0,0:03:58.27,0:04:00.05,Default,,0,0,0,,Recently these cases are increasing
+Dialogue: 0,0:04:00.51,0:04:02.22,Default,,0,0,0,,What is going on after all?
+Dialogue: 0,0:04:02.42,0:04:03.71,Default,,0,0,0,,It has to be a virus.
+Dialogue: 0,0:04:03.72,0:04:06.52,Default,,0,0,0,,I prefer the alien\Ninterference theory.
+Dialogue: 0,0:04:06.52,0:04:07.20,Default,,0,0,0,,Hee?
+Dialogue: 0,0:04:15.82,0:04:17.12,Default,,0,0,0,,Sorry for calling you.
+Dialogue: 0,0:04:18.23,0:04:20.07,Default,,0,0,0,,So, what is it?
+Dialogue: 0,0:04:20.82,0:04:23.55,Default,,0,0,0,,Izumi-san, are you\Ndating someone?
+Dialogue: 0,0:04:24.02,0:04:24.72,Default,,0,0,0,,Eh?
+Dialogue: 0,0:04:25.28,0:04:26.18,Default,,0,0,0,,I'm not...
+Dialogue: 0,0:04:27.07,0:04:29.02,Top,,0,0,0,,If so, would like to date with me-
+Dialogue: 0,0:04:28.52,0:04:31.31,Default,,0,0,0,,You just said you aren't\Ninterested in her...
+Dialogue: 0,0:04:31.32,0:04:32.77,Default,,0,0,0,,Uhm, but it's a bit...
+Dialogue: 0,0:04:33.52,0:04:34.92,Default,,0,0,0,,Do you hate me?
+Dialogue: 0,0:04:34.92,0:04:37.12,Default,,0,0,0,,It's not that I hate you.
+Dialogue: 0,0:04:37.92,0:04:39.22,Default,,0,0,0,,Then, you like me.
+Dialogue: 0,0:04:39.22,0:04:41.02,Default,,0,0,0,,Huh? It's not like that.
+Dialogue: 0,0:04:41.82,0:04:44.78,Default,,0,0,0,,Well, let's try going out,\Nwe can figure out the rest later
+Dialogue: 0,0:04:44.78,0:04:45.38,Default,,0,0,0,,Wait!
+Dialogue: 0,0:04:47.02,0:04:47.52,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:47.72,0:04:48.32,Default,,0,0,0,,Heh?
+Dialogue: 0,0:04:48.48,0:04:49.70,Default,,0,0,0,,Stop it already.
+Dialogue: 0,0:04:50.28,0:04:51.05,Default,,0,0,0,,Shin?
+Dialogue: 0,0:04:51.58,0:04:53.41,Default,,0,0,0,,Why are you here?
+Dialogue: 0,0:04:53.77,0:04:55.36,Default,,0,0,0,,I just happened to hear it.
+Dialogue: 0,0:04:55.78,0:04:57.10,Default,,0,0,0,,Leave us alone!
+Dialogue: 0,0:04:57.42,0:05:00.51,Default,,0,0,0,,But it doesn't seem like Kotori\Nhas any interest in you, Kurase-kun.
+Dialogue: 0,0:05:00.52,0:05:01.32,Default,,0,0,0,,Huh!?
+Dialogue: 0,0:05:06.32,0:05:06.76,Default,,0,0,0,,Tsk
+Dialogue: 0,0:05:07.42,0:05:08.92,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:05:09.77,0:05:11.27,Default,,0,0,0,,Yes, never mind.
+Dialogue: 0,0:05:11.72,0:05:12.92,Default,,0,0,0,,How boring.
+Dialogue: 0,0:05:14.80,0:05:16.99,Default,,0,0,0,,I won't tell anyone about this!
+Dialogue: 0,0:05:22.10,0:05:23.61,Default,,0,0,0,,We should head back too.
+Dialogue: 0,0:05:23.62,0:05:24.21,Default,,0,0,0,,Eh?
+Dialogue: 0,0:05:24.22,0:05:24.72,Default,,0,0,0,,Ah!
+Dialogue: 0,0:05:25.12,0:05:25.52,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:05:37.42,0:05:38.32,Default,,0,0,0,,Shin.
+Dialogue: 0,0:05:41.20,0:05:42.53,Default,,0,0,0,,Let's go home together!
+Dialogue: 0,0:05:53.62,0:05:56.02,Default,,0,0,0,,Thank you for\Nhelping me out today.
+Dialogue: 0,0:05:57.13,0:05:58.28,Default,,0,0,0,,No problem.
+Dialogue: 0,0:05:58.87,0:06:01.62,Default,,0,0,0,,I mean, why did\Nyou reject him?
+Dialogue: 0,0:06:02.22,0:06:02.66,Default,,0,0,0,,Huh?
+Dialogue: 0,0:06:03.12,0:06:04.86,Default,,0,0,0,,He is popular.
+Dialogue: 0,0:06:05.36,0:06:07.14,Default,,0,0,0,,He's the captain of the volleyball club.
+Dialogue: 0,0:06:07.14,0:06:08.37,Default,,0,0,0,,He's handsome.
+Dialogue: 0,0:06:08.37,0:06:09.82,Default,,0,0,0,,And he's kind of smart too.
+Dialogue: 0,0:06:10.22,0:06:12.72,Default,,0,0,0,,That's... why...
+Dialogue: 0,0:06:13.32,0:06:15.92,Default,,0,0,0,,I mean, why do you say that?
+Dialogue: 0,0:06:16.41,0:06:17.50,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:06:19.28,0:06:21.42,Default,,0,0,0,,The graduation is coming soon.
+Dialogue: 0,0:06:21.82,0:06:24.42,Default,,0,0,0,,Well, there's the final exam before that.
+Dialogue: 0,0:06:26.05,0:06:28.02,Default,,0,0,0,,Should we just stay like this?
+Dialogue: 0,0:06:28.02,0:06:29.22,Default,,0,0,0,,Stay how?
+Dialogue: 0,0:06:29.56,0:06:30.38,Default,,0,0,0,,Ah...
+Dialogue: 0,0:06:31.32,0:06:32.95,Default,,0,0,0,,It's about time...
+Dialogue: 0,0:06:35.30,0:06:37.34,Default,,0,0,0,,I can't wait forever.
+Dialogue: 0,0:06:44.80,0:06:45.63,Default,,0,0,0,,Kotori,
+Dialogue: 0,0:06:48.12,0:06:49.00,Default,,0,0,0,,tomorrow,
+Dialogue: 0,0:06:49.85,0:06:52.22,Default,,0,0,0,,would you like\Nto go on a date?
+Dialogue: 0,0:06:54.22,0:06:55.52,Default,,0,0,0,,Y... yes!
+Dialogue: 0,0:07:06.72,0:07:07.52,Default,,0,0,0,,Dad.
+Dialogue: 0,0:07:07.92,0:07:08.78,Default,,0,0,0,,Shin.
+Dialogue: 0,0:07:09.42,0:07:12.67,Default,,0,0,0,,Sorry, I haven't been\Nable to come home recently.
+Dialogue: 0,0:07:13.12,0:07:14.13,Default,,0,0,0,,No problem.
+Dialogue: 0,0:07:14.71,0:07:15.69,Default,,0,0,0,,Sorry.
+Dialogue: 0,0:07:16.12,0:07:18.88,Default,,0,0,0,,I have to go back to work,\NI don't have much time
+Dialogue: 0,0:07:18.88,0:07:20.10,Default,,0,0,0,,Do as you want...
+Dialogue: 0,0:07:23.30,0:07:24.53,Default,,0,0,0,,Shin...
+Dialogue: 0,0:07:32.80,0:07:33.88,Default,,0,0,0,,Dad...
+Dialogue: 0,0:07:34.75,0:07:37.05,Default,,0,0,0,,What are you doing,\Nfor real...
+Dialogue: 0,0:07:39.87,0:07:42.62,Top,,0,0,0,,[JR Shinjuku Station]
+Dialogue: 0,0:07:52.42,0:07:53.10,Default,,0,0,0,,Shin.
+Dialogue: 0,0:07:56.14,0:07:57.21,Default,,0,0,0,,Kotori?
+Dialogue: 0,0:08:00.82,0:08:02.14,Default,,0,0,0,,Sorry, did you wait?
+Dialogue: 0,0:08:03.08,0:08:05.05,Default,,0,0,0,,Not at all,\NI just arrived.
+Dialogue: 0,0:08:07.22,0:08:08.45,Default,,0,0,0,,What's wrong?
+Dialogue: 0,0:08:10.78,0:08:13.69,Default,,0,0,0,,Please accompany me today!
+Dialogue: 0,0:08:16.99,0:08:18.71,Default,,0,0,0,,Then, shall we go?
+Dialogue: 0,0:08:18.72,0:08:19.45,Default,,0,0,0,,Yeah!
+Dialogue: 0,0:08:44.97,0:08:48.79,Song,,0,0,0,,{\c&H80ffff&\i1}kimi no inai sekai de, boku ga ikiru to sureba{\i0}{\c}\NIf I had to live in a world without you
+Dialogue: 0,0:08:48.79,0:08:52.58,Song,,0,0,0,,{\c&H80ffff&\i1}sore wa sore wa totemo igokochi ga warui kotodarou{\i0}{\c}\NIt would be so so so uncomfortable
+Dialogue: 0,0:08:52.58,0:08:56.44,Song,,0,0,0,,{\c&H80ffff&\i1}itoshii hito no tamenara, nandemo dekiru tsumori sa{\i0}{\c}\NIf it's for a loved one, you can do anything
+Dialogue: 0,0:08:56.44,0:09:00.42,Song,,0,0,0,,{\c&H80ffff&\i1}tada sore wa kimi ga tonari ni ite kureta-{\i0}{\c}\NBut it's only the "If you were here"...
+Dialogue: 0,0:09:00.42,0:09:03.89,Song,,0,0,0,,{\c&H80ffff&\i1}-ra, no hanashi dakara.{\i0}{\c}\N...'s "What if" story after all.
+Dialogue: 0,0:09:03.89,0:09:07.77,Song,,0,0,0,,{\c&H80ffff&\i1}konna uta kimochi ga warui dakedakara{\i0}{\c}\NThese songs just make me feel sick
+Dialogue: 0,0:09:07.77,0:09:11.85,Song,,0,0,0,,{\c&H80ffff&\i1}aa, yoyuu wo motte hito wo{\i0}{\c}\NAh, these people who live freely
+Dialogue: 0,0:09:11.85,0:09:16.99,Song,,0,0,0,,{\c&H80ffff&\i1}suki ni nareru hito tte kono yo ni iru no kana{\i0}{\c}\NCould anyone like them in this world, I wonder
+Dialogue: 0,0:09:49.77,0:09:50.59,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:09:51.02,0:09:51.64,Default,,0,0,0,,Hm?
+Dialogue: 0,0:09:53.22,0:09:53.86,Default,,0,0,0,,I...
+Dialogue: 0,0:09:57.52,0:09:58.86,Default,,0,0,0,,I think I...
+Dialogue: 0,0:10:18.63,0:10:20.84,Italic,,0,0,0,,Death to Hazama Gunji!
+Dialogue: 0,0:10:48.08,0:10:48.68,Default,,0,0,0,,Ah!
+Dialogue: 0,0:10:49.62,0:10:51.32,Default,,0,0,0,,Sorry, can you\Nwait a second?
+Dialogue: 0,0:10:52.62,0:10:53.90,Default,,0,0,0,,It's from my father.
+Dialogue: 0,0:10:56.92,0:10:57.89,Default,,0,0,0,,Hello?
+Dialogue: 0,0:10:58.92,0:11:00.29,Default,,0,0,0,,Yeah, I'm with him.
+Dialogue: 0,0:11:00.92,0:11:01.43,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:11:03.84,0:11:04.47,Default,,0,0,0,,What?
+Dialogue: 0,0:11:06.42,0:11:07.50,Default,,0,0,0,,It can't be...
+Dialogue: 0,0:11:10.62,0:11:12.92,Default,,0,0,0,,Okay, I will tell him.
+Dialogue: 0,0:11:14.02,0:11:14.76,Default,,0,0,0,,It's okay...
+Dialogue: 0,0:11:16.21,0:11:17.68,Default,,0,0,0,,Then, see you later.
+Dialogue: 0,0:11:19.87,0:11:20.97,Default,,0,0,0,,What happened?
+Dialogue: 0,0:11:23.41,0:11:24.21,Default,,0,0,0,,Shin...
+Dialogue: 0,0:11:26.40,0:11:28.76,Default,,0,0,0,,Please don't be upset\Nand listen to me...
+Dialogue: 0,0:11:35.42,0:11:37.57,Default,,0,0,0,,I am Princess Kotoko
+Dialogue: 0,0:11:38.09,0:11:39.02,Default,,0,0,0,,Everyone...
+Dialogue: 0,0:11:39.83,0:11:41.62,Default,,0,0,0,,Keep worshipping me!
+Dialogue: 0,0:11:41.82,0:11:43.32,Default,,0,0,0,,Keep loving me!
+Dialogue: 0,0:11:43.52,0:11:47.12,Default,,0,0,0,,Never forget the\Nloyalty of your hearts.
+Dialogue: 0,0:12:19.37,0:12:21.55,Default,,0,0,0,,That "Sudden Death" again.
+Dialogue: 0,0:12:21.55,0:12:23.82,Default,,0,0,0,,He always shut himself\Nin the research lab, no?
+Dialogue: 0,0:12:24.31,0:12:26.13,Default,,0,0,0,,Maybe he overworked himself.
+Dialogue: 0,0:12:26.36,0:12:29.22,Default,,0,0,0,,His wife also died young, right?
+Dialogue: 0,0:12:29.88,0:12:31.65,Default,,0,0,0,,What will happen to that child?
+Dialogue: 0,0:12:35.62,0:12:36.43,Default,,0,0,0,,Shin....
+Dialogue: 0,0:12:38.10,0:12:38.94,Default,,0,0,0,,Sir...
+Dialogue: 0,0:12:43.38,0:12:44.52,Default,,0,0,0,,About Genji-kun...
+Dialogue: 0,0:12:45.41,0:12:47.52,Default,,0,0,0,,that he couldn't\Ngo home too often...
+Dialogue: 0,0:12:47.52,0:12:48.79,Default,,0,0,0,,I'm truly sorry.
+Dialogue: 0,0:12:49.22,0:12:49.82,Default,,0,0,0,,No....
+Dialogue: 0,0:12:50.22,0:12:52.32,Default,,0,0,0,,My father did it of his own will
+Dialogue: 0,0:12:53.12,0:12:56.01,Default,,0,0,0,,Rather, I think it was\Njust a burden for you
+Dialogue: 0,0:12:56.02,0:12:57.22,Default,,0,0,0,,That's not true.
+Dialogue: 0,0:12:57.72,0:13:00.82,Default,,0,0,0,,His research was\Nsupposed to save many people.
+Dialogue: 0,0:13:01.22,0:13:02.13,Default,,0,0,0,,Save...?
+Dialogue: 0,0:13:03.02,0:13:04.32,Default,,0,0,0,,He couldn't save anyone.
+Dialogue: 0,0:13:05.30,0:13:06.64,Default,,0,0,0,,Couldn't save Mom...
+Dialogue: 0,0:13:06.64,0:13:08.62,Default,,0,0,0,,and couldn't even save himself...
+Dialogue: 0,0:13:10.32,0:13:11.40,Default,,0,0,0,,Let's talk again.
+Dialogue: 0,0:13:11.83,0:13:14.40,Default,,0,0,0,,And don't worry about\Nyour daily life.
+Dialogue: 0,0:13:43.86,0:13:46.58,Default,,0,0,0,,We are ready to send in Miko and Riko
+Dialogue: 0,0:13:48.12,0:13:49.02,Default,,0,0,0,,Well done!
+Dialogue: 0,0:13:49.82,0:13:51.72,Default,,0,0,0,,Thank you for your cooperation.
+Dialogue: 0,0:13:52.92,0:13:54.89,Default,,0,0,0,,We're not worthy of these words.
+Dialogue: 0,0:13:56.71,0:13:58.01,Default,,0,0,0,,Well then,
+Dialogue: 0,0:13:58.02,0:13:59.22,Default,,0,0,0,,Shall we start?
+Dialogue: 0,0:14:01.11,0:14:02.96,Default,,0,0,0,,Let's redo this Japan!
+Dialogue: 0,0:15:07.12,0:15:10.12,Default,,0,0,0,,I will change this Japan!
+Dialogue: 0,0:15:31.15,0:15:33.69,Italic,,0,0,0,,In the middle of the\NSecond World War,
+Dialogue: 0,0:15:33.69,0:15:38.62,Italic,,0,0,0,,the Japanese Army secretly performed\Nresearch on matter transfer.
+Dialogue: 0,0:15:39.42,0:15:41.52,Italic,,0,0,0,,The transfer experiment\Nended in failure.
+Dialogue: 0,0:15:41.72,0:15:44.82,Italic,,0,0,0,,As a result, our dimension\Nhas been distorted.
+Dialogue: 0,0:15:44.82,0:15:47.22,Italic,,0,0,0,,The world has split into two.
+Dialogue: 0,0:15:50.72,0:15:54.82,Italic,,0,0,0,,In these two worlds, individuals\Nare balancing each other out.
+Dialogue: 0,0:15:55.98,0:15:58.34,Italic,,0,0,0,,Their lives are linked.
+Dialogue: 0,0:15:58.34,0:16:01.75,Italic,,0,0,0,,If one of them dies,\Nthe other dies as well.
+Dialogue: 0,0:16:03.12,0:16:06.19,Italic,,0,0,0,,Without knowing about\Nthe other world,
+Dialogue: 0,0:16:06.62,0:16:09.62,Italic,,0,0,0,,the two Japan have\Nwritten their own histories.
+Dialogue: 0,0:16:11.52,0:16:12.52,Italic,,0,0,0,,The first,
+Dialogue: 0,0:16:12.82,0:16:15.90,Italic,,0,0,0,,which is already forgetting\Nabout the war, this Japan.
+Dialogue: 0,0:16:16.45,0:16:17.55,Italic,,0,0,0,,And the other one,
+Dialogue: 0,0:16:18.03,0:16:21.17,Italic,,0,0,0,,where the civil war continues,\Nthe Principality of Japan.
+Dialogue: 0,0:16:22.62,0:16:24.02,Italic,,0,0,0,,In this world,
+Dialogue: 0,0:16:24.32,0:16:27.62,Italic,,0,0,0,,the disparity is about\Nto reach its limit.
+Dialogue: 0,0:16:29.82,0:16:30.32,Italic,,0,0,0,,If...
+Dialogue: 0,0:16:30.92,0:16:35.42,Italic,,0,0,0,,the people of this country\Nwere to discover our Japan,
+Dialogue: 0,0:16:36.92,0:16:43.22,Italic,,0,0,0,,it would start a war\Nbetween the two Japan.
+Dialogue: 0,0:17:19.75,0:17:22.70,Top,,0,0,0,,[Career counseling room]
+Dialogue: 0,0:17:23.77,0:17:25.91,Default,,0,0,0,,You decide your future here.
+Dialogue: 0,0:17:25.92,0:17:27.32,Default,,0,0,0,,Think it over thoroughly.
+Dialogue: 0,0:17:27.53,0:17:29.08,Default,,0,0,0,,Thank you for your time.
+Dialogue: 0,0:17:56.12,0:17:58.89,Default,,0,0,0,,What were you talking about in\Nthe career counseling room?
+Dialogue: 0,0:17:59.86,0:18:02.51,Default,,0,0,0,,I decided to not continue\Nmy studies and find a job.
+Dialogue: 0,0:18:02.51,0:18:03.71,Default,,0,0,0,,Huh? Why?
+Dialogue: 0,0:18:04.47,0:18:05.81,Default,,0,0,0,,I have no money.
+Dialogue: 0,0:18:05.82,0:18:08.27,Default,,0,0,0,,I will get a job quickly\Nand become independent.
+Dialogue: 0,0:18:08.61,0:18:10.06,Default,,0,0,0,,Should I talk with my dad?
+Dialogue: 0,0:18:10.37,0:18:13.40,Default,,0,0,0,,No, I don't want to cause\Nany more trouble for him.
+Dialogue: 0,0:18:13.82,0:18:17.11,Default,,0,0,0,,Shin, your father wanted\Nyou to go to university, no?
+Dialogue: 0,0:18:17.12,0:18:18.26,Default,,0,0,0,,Doesn't matter anymore.
+Dialogue: 0,0:18:18.69,0:18:20.33,Default,,0,0,0,,I don't want to be like him.
+Dialogue: 0,0:18:21.02,0:18:24.33,Default,,0,0,0,,I didn't know him well, but he\Nhad great research, didn't he?
+Dialogue: 0,0:18:24.33,0:18:26.34,Default,,0,0,0,,But he died without\Npublishing anything.
+Dialogue: 0,0:18:28.12,0:18:30.22,Default,,0,0,0,,Don't talk like this...
+Dialogue: 0,0:18:38.10,0:18:38.67,Default,,0,0,0,,See you.
+Dialogue: 0,0:18:40.09,0:18:40.59,Default,,0,0,0,,Hey!
+Dialogue: 0,0:18:42.62,0:18:44.13,Default,,0,0,0,,About your studies...
+Dialogue: 0,0:18:44.14,0:18:46.39,Default,,0,0,0,,we really should talk\Nabout it with my dad...
+Dialogue: 0,0:18:46.82,0:18:47.52,Default,,0,0,0,,No.
+Dialogue: 0,0:18:48.60,0:18:49.33,Default,,0,0,0,,See you.
+Dialogue: 0,0:18:54.76,0:18:55.98,Default,,0,0,0,,Let me help, idiot.
+Dialogue: 0,0:19:05.31,0:19:08.82,Default,,0,0,0,,[8 new victims of the street killings]
+Dialogue: 0,0:19:09.22,0:19:10.20,Default,,0,0,0,,It's near...
+Dialogue: 0,0:19:11.59,0:19:12.41,Default,,0,0,0,,Found you.
+Dialogue: 0,0:19:14.72,0:19:15.72,Default,,0,0,0,,Who...
+Dialogue: 0,0:19:17.12,0:19:18.12,Default,,0,0,0,,are you?
+Dialogue: 0,0:19:19.87,0:19:21.04,Default,,0,0,0,,I'm Jin.
+Dialogue: 0,0:19:24.26,0:19:25.97,Default,,0,0,0,,I will protect you.
+Dialogue: 0,0:19:45.98,0:19:46.98,Default,,0,0,0,,Ouch...
+Dialogue: 0,0:19:48.67,0:19:49.42,Default,,0,0,0,,Let's run!
+Dialogue: 0,0:19:50.32,0:19:50.97,Default,,0,0,0,,Hey!
+Dialogue: 0,0:20:15.51,0:20:16.61,Default,,0,0,0,,Just keep running.
+Dialogue: 0,0:20:26.42,0:20:28.22,Default,,0,0,0,,Woah, what's that?
+Dialogue: 0,0:20:34.41,0:20:34.87,Default,,0,0,0,,Eh?
+Dialogue: 0,0:20:35.78,0:20:37.17,Default,,0,0,0,,Is that a car crash?
+Dialogue: 0,0:20:37.72,0:20:39.42,Default,,0,0,0,,We better call the police.
+Dialogue: 0,0:20:39.87,0:20:40.89,Default,,0,0,0,,What is that?
+Dialogue: 0,0:20:50.60,0:20:51.07,Default,,0,0,0,,Heh?
+Dialogue: 0,0:20:52.67,0:20:53.83,Default,,0,0,0,,I have found you.
+Dialogue: 0,0:20:58.24,0:20:59.66,Default,,0,0,0,,Who... are you?
+Dialogue: 0,0:21:00.65,0:21:02.36,Default,,0,0,0,,My name is Miko.
+Dialogue: 0,0:21:03.63,0:21:06.12,Default,,0,0,0,,Miko will protect you.
+Dialogue: 0,0:21:07.39,0:21:11.87,Top,,0,0,0,,[No entry without permission]
+Dialogue: 0,0:21:34.75,0:21:35.56,Default,,0,0,0,,You...
+Dialogue: 0,0:21:37.63,0:21:38.40,Default,,0,0,0,,Your...
+Dialogue: 0,0:21:39.34,0:21:40.36,Default,,0,0,0,,Your face...
+Dialogue: 0,0:21:44.12,0:21:45.60,Default,,0,0,0,,Same as yours.
+Dialogue: 0,0:21:49.38,0:21:50.66,Default,,0,0,0,,Indeed surprising.
+Dialogue: 0,0:21:52.95,0:21:54.15,Default,,0,0,0,,I am you.
+Dialogue: 0,0:21:54.43,0:21:54.95,Default,,0,0,0,,Huh?
+Dialogue: 0,0:21:55.72,0:21:59.57,Default,,0,0,0,,I came from another world,\Nfrom a relative world.
+Dialogue: 0,0:22:04.77,0:22:06.30,Default,,0,0,0,,Another world?
+Dialogue: 0,0:22:06.92,0:22:09.24,Default,,0,0,0,,I'm Miko from the\NPrincipality of Japan,
+Dialogue: 0,0:22:09.24,0:22:12.74,Default,,0,0,0,,created by Princess Kotoko\Nto carry out her plan,
+Dialogue: 0,0:22:12.74,0:22:15.94,Default,,0,0,0,,an intelligent remote\Nhumanoid weapon, the Matic.
+Dialogue: 0,0:22:17.67,0:22:18.47,Default,,0,0,0,,Heh...
+Dialogue: 0,0:22:18.82,0:22:20.43,Default,,0,0,0,,That really is great...
+Dialogue: 0,0:22:20.43,0:22:22.52,Default,,0,0,0,,By the way, is it really this way?
+Dialogue: 0,0:22:22.52,0:22:24.13,Default,,0,0,0,,We've been walking for a while.
+Dialogue: 0,0:22:24.13,0:22:29.72,Default,,0,0,0,,I suspect that our enemy is near the\Nperson Kotori-sama knows as Shin.
+Dialogue: 0,0:22:29.90,0:22:31.82,Default,,0,0,0,,Uhm, you don't need to use "-sama".
+Dialogue: 0,0:22:32.32,0:22:33.72,Default,,0,0,0,,Understood, Kotori.
+Dialogue: 0,0:22:33.95,0:22:35.27,Default,,0,0,0,,No honorifics!?
+Dialogue: 0,0:22:35.72,0:22:36.86,Default,,0,0,0,,Whatever...
+Dialogue: 0,0:22:37.42,0:22:39.14,Default,,0,0,0,,Is Shin alright?
+Dialogue: 0,0:22:41.06,0:22:43.09,Default,,0,0,0,,I've been listening to you for a while
+Dialogue: 0,0:22:43.09,0:22:46.52,Default,,0,0,0,,It seems like you are worried\Nabout that person named Shin.
+Dialogue: 0,0:22:46.62,0:22:47.22,Default,,0,0,0,,Huh?
+Dialogue: 0,0:22:47.52,0:22:48.02,Default,,0,0,0,,Yes.
+Dialogue: 0,0:22:48.22,0:22:49.32,Default,,0,0,0,,I'm worried about him...
+Dialogue: 0,0:22:51.32,0:22:54.22,Default,,0,0,0,,What kind of person that\N"Shin" is for you, Kotori?
+Dialogue: 0,0:22:54.22,0:22:55.52,Default,,0,0,0,,What kind of...
+Dialogue: 0,0:22:56.02,0:22:58.77,Default,,0,0,0,,I mean, we are just childhood friends.
+Dialogue: 0,0:22:59.52,0:23:04.22,Default,,0,0,0,,When Shin's mom died, he was\Nreally depressed and didn't talk to anyone.
+Dialogue: 0,0:23:04.62,0:23:07.62,Default,,0,0,0,,Since then, I feel like\NI have to stay with him.
+Dialogue: 0,0:23:08.12,0:23:09.72,Default,,0,0,0,,Shin is a little unusual.
+Dialogue: 0,0:23:09.72,0:23:11.17,Default,,0,0,0,,He doesn't have many friends,
+Dialogue: 0,0:23:11.17,0:23:13.02,Default,,0,0,0,,he would be kind of\Nhopeless without me...
+Dialogue: 0,0:23:13.02,0:23:15.36,Default,,0,0,0,,Ah, but he also has\Ngood sides!
+Dialogue: 0,0:23:15.75,0:23:19.42,Default,,0,0,0,,He was always smart and\Ndidn't hesitate to act.
+Dialogue: 0,0:23:19.62,0:23:21.72,Default,,0,0,0,,I mean these are kind of cool-
+Dialogue: 0,0:23:21.72,0:23:22.52,Default,,0,0,0,,I understand.
+Dialogue: 0,0:23:22.52,0:23:23.85,Default,,0,0,0,,Do you understand what?
+Dialogue: 0,0:23:25.22,0:23:25.92,Default,,0,0,0,,I see.
+Dialogue: 0,0:23:26.22,0:23:26.92,Default,,0,0,0,,Wait!
+Dialogue: 0,0:23:30.14,0:23:32.30,Default,,0,0,0,,Your life is 'linked' to mine.
+Dialogue: 0,0:23:32.92,0:23:34.71,Default,,0,0,0,,If you die, I will die too.
+Dialogue: 0,0:23:35.02,0:23:37.02,Default,,0,0,0,,If I die, you die as well.
+Dialogue: 0,0:23:37.32,0:23:38.38,Default,,0,0,0,,What is that?
+Dialogue: 0,0:23:39.52,0:23:41.27,Default,,0,0,0,,This is the law of the two worlds.
+Dialogue: 0,0:23:41.80,0:23:43.40,Default,,0,0,0,,The sudden death of your parents
+Dialogue: 0,0:23:43.40,0:23:45.12,Default,,0,0,0,,is because of this law.
+Dialogue: 0,0:23:46.03,0:23:48.16,Default,,0,0,0,,If your life is taken away\Nin an unnatural way,
+Dialogue: 0,0:23:48.17,0:23:51.18,Default,,0,0,0,,you are forced to die\Nin the other world too.
+Dialogue: 0,0:23:51.18,0:23:52.46,Default,,0,0,0,,Forced?
+Dialogue: 0,0:23:53.10,0:23:55.88,Default,,0,0,0,,My parents were killed\Nby Princess Kotoko.
+Dialogue: 0,0:23:55.88,0:23:58.15,Default,,0,0,0,,What... do you mean?
+Dialogue: 0,0:23:59.91,0:24:03.31,Default,,0,0,0,,The technology to transfer between the two\Nworlds, and the remote humanoid weapon...
+Dialogue: 0,0:24:03.31,0:24:05.55,Default,,0,0,0,,were originally invented by my parents.
+Dialogue: 0,0:24:06.12,0:24:07.97,Default,,0,0,0,,To steal that technology...
+Dialogue: 0,0:24:08.23,0:24:09.93,Default,,0,0,0,,they killed my mother.
+Dialogue: 0,0:24:09.93,0:24:12.08,Default,,0,0,0,,And then, they killed my father.
+Dialogue: 0,0:24:12.60,0:24:16.49,Default,,0,0,0,,I came here to kill Princess Kotoko\Nin this 'relative world'
+Dialogue: 0,0:24:17.42,0:24:18.79,Default,,0,0,0,,To kill her...
+Dialogue: 0,0:24:21.03,0:24:22.82,Default,,0,0,0,,Sorry, I can't follow.
+Dialogue: 0,0:24:23.32,0:24:24.82,Default,,0,0,0,,I'm going home.
+Dialogue: 0,0:24:25.02,0:24:25.62,Default,,0,0,0,,Hey!
+Dialogue: 0,0:24:26.58,0:24:27.18,Default,,0,0,0,,Wait!
+Dialogue: 0,0:24:33.86,0:24:35.57,Default,,0,0,0,,It's dangerous to go out now.
+Dialogue: 0,0:24:45.51,0:24:47.41,Default,,0,0,0,,Is he really at\Nsuch a place?
+Dialogue: 0,0:24:47.42,0:24:48.72,Default,,0,0,0,,He should be.
+Dialogue: 0,0:24:50.12,0:24:53.15,Default,,0,0,0,,By the way, you said\N"enemy" a while ago, right?
+Dialogue: 0,0:24:53.47,0:24:55.84,Default,,0,0,0,,Don't tell me he was\Ntaken away by bad people?
+Dialogue: 0,0:24:56.12,0:24:57.26,Default,,0,0,0,,That's right.
+Dialogue: 0,0:24:57.92,0:24:59.52,Default,,0,0,0,,Speaking of which, it's bad.
+Dialogue: 0,0:25:00.12,0:25:02.12,Default,,0,0,0,,What are you doing, Shin...
+Dialogue: 0,0:25:02.82,0:25:05.32,Default,,0,0,0,,Maybe it would be the\Nbest to call the police.
+Dialogue: 0,0:25:05.99,0:25:07.37,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:25:07.37,0:25:08.19,Default,,0,0,0,,Opened it.
+Dialogue: 0,0:25:08.19,0:25:09.70,Default,,0,0,0,,Huh? Are we going in?
+Dialogue: 0,0:25:09.70,0:25:10.91,Default,,0,0,0,,Then, let's go!
+Dialogue: 0,0:25:10.92,0:25:13.42,Default,,0,0,0,,W-wait, it's dangerous...
+Dialogue: 0,0:25:13.62,0:25:15.27,Default,,0,0,0,,Ah, really!?
+Dialogue: 0,0:25:26.20,0:25:27.28,Default,,0,0,0,,They are here.
+Dialogue: 0,0:25:31.52,0:25:32.62,Default,,0,0,0,,Heey...
+Dialogue: 0,0:25:33.32,0:25:36.42,Default,,0,0,0,,Why did that girl leave me behind...
+Dialogue: 0,0:25:41.92,0:25:44.12,Default,,0,0,0,,It's already dark here...
+Dialogue: 0,0:25:45.14,0:25:46.71,Default,,0,0,0,,Ah, there you are.
+Dialogue: 0,0:25:51.37,0:25:52.27,Default,,0,0,0,,Heey!
+Dialogue: 0,0:25:52.74,0:25:55.53,Default,,0,0,0,,It's dangerous here,\Ndon't leave me alone...
+Dialogue: 0,0:25:57.02,0:25:58.68,Default,,0,0,0,,Huh? Miko-chan?
+Dialogue: 0,0:25:59.78,0:26:00.38,Default,,0,0,0,,Don't come-
+Dialogue: 0,0:26:03.72,0:26:04.37,Default,,0,0,0,,Miko?
+Dialogue: 0,0:26:24.98,0:26:25.63,Default,,0,0,0,,No...
+Dialogue: 0,0:26:31.52,0:26:32.42,Default,,0,0,0,,That girl...
+Dialogue: 0,0:26:32.95,0:26:34.88,Default,,0,0,0,,This world's Princess...
+Dialogue: 0,0:26:34.88,0:26:36.12,Default,,0,0,0,,why is she here?
+Dialogue: 0,0:26:37.35,0:26:39.62,Default,,0,0,0,,Don't tell me...\Nis she her 'Fixer'?
+Dialogue: 0,0:26:39.92,0:26:42.00,Default,,0,0,0,,If so, she's too weak.
+Dialogue: 0,0:26:42.42,0:26:44.82,Default,,0,0,0,,So, if I keep doing it-
+Dialogue: 0,0:26:43.87,0:26:45.12,Top,,0,0,0,,What are you talking about?
+Dialogue: 0,0:26:45.12,0:26:45.92,Default,,0,0,0,,It's possible!
+Dialogue: 0,0:26:46.42,0:26:49.11,Default,,0,0,0,,This world's Princess\Nshould know nothing about it.
+Dialogue: 0,0:26:49.12,0:26:50.94,Default,,0,0,0,,If so, I can win!
+Dialogue: 0,0:26:51.33,0:26:52.62,Default,,0,0,0,,Hey you...
+Dialogue: 0,0:26:55.02,0:26:55.81,Default,,0,0,0,,Kotori?
+Dialogue: 0,0:26:56.12,0:26:57.31,Default,,0,0,0,,I'll kill her!
+Dialogue: 0,0:26:58.27,0:26:59.47,Default,,0,0,0,,I'll kill the Princess!
+Dialogue: 0,0:27:00.62,0:27:01.88,Default,,0,0,0,,That Princess...
+Dialogue: 0,0:27:02.19,0:27:03.05,Default,,0,0,0,,is Kotori?
+Dialogue: 0,0:27:05.73,0:27:06.73,Default,,0,0,0,,What's that!?
+Dialogue: 0,0:27:07.92,0:27:08.93,Default,,0,0,0,,It can't be!
+Dialogue: 0,0:27:08.93,0:27:09.84,Default,,0,0,0,,No!
+Dialogue: 0,0:27:09.85,0:27:11.02,Default,,0,0,0,,Please stop!
+Dialogue: 0,0:27:17.42,0:27:19.32,Default,,0,0,0,,Someone, help me!
+Dialogue: 0,0:27:21.72,0:27:22.39,Default,,0,0,0,,Hey!
+Dialogue: 0,0:27:22.39,0:27:23.02,Default,,0,0,0,,Fuck!
+Dialogue: 0,0:27:26.79,0:27:29.10,Default,,0,0,0,,No, no, no!
+Dialogue: 0,0:27:32.02,0:27:33.42,Default,,0,0,0,,Miko-cha...?
+Dialogue: 0,0:27:42.12,0:27:43.16,Default,,0,0,0,,Shin...
+Dialogue: 0,0:27:43.42,0:27:44.42,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:28:09.02,0:28:10.20,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:28:20.63,0:28:21.63,Default,,0,0,0,,Miko-chan?
+Dialogue: 0,0:28:34.28,0:28:35.71,Default,,0,0,0,,Is that so...
+Dialogue: 0,0:28:36.27,0:28:37.63,Default,,0,0,0,,We are...
+Dialogue: 0,0:29:16.72,0:29:19.46,Default,,0,0,0,,I will protect Shin.
+Dialogue: 0,0:29:24.42,0:29:25.22,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:29:30.66,0:29:31.39,Default,,0,0,0,,How...
+Dialogue: 0,0:29:34.92,0:29:35.72,Default,,0,0,0,,Shin!
+Dialogue: 0,0:29:35.72,0:29:36.43,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:29:36.64,0:29:38.26,Default,,0,0,0,,Did you do a 'fix'?
+Dialogue: 0,0:29:39.82,0:29:40.42,Default,,0,0,0,,No!
+Dialogue: 0,0:29:46.22,0:29:47.62,Default,,0,0,0,,Shin, are you okay!?
+Dialogue: 0,0:29:47.92,0:29:48.72,Default,,0,0,0,,Yes.
+Dialogue: 0,0:29:50.71,0:29:51.83,Default,,0,0,0,,Let's escape!
+Dialogue: 0,0:29:52.32,0:29:53.82,Default,,0,0,0,,Hey- wa- Ah!
+Dialogue: 0,0:29:58.72,0:30:00.02,Default,,0,0,0,,Shin, hurry up!
+Dialogue: 0,0:30:05.02,0:30:07.60,Default,,0,0,0,,Why... didn't you kill me...?
+Dialogue: 0,0:30:18.52,0:30:21.61,Default,,0,0,0,,Even if they call me\NPrincess in another world...
+Dialogue: 0,0:30:21.62,0:30:23.28,Default,,0,0,0,,I still don't quite understand.
+Dialogue: 0,0:30:23.55,0:30:25.72,Default,,0,0,0,,Suddenly someone is\Naiming to take my life away...
+Dialogue: 0,0:30:26.03,0:30:27.42,Default,,0,0,0,,it seems unreal.
+Dialogue: 0,0:30:30.52,0:30:34.89,Default,,0,0,0,,But, Miko-chan is protecting us...\NSo I guess it's fine...
+Dialogue: 0,0:30:35.92,0:30:39.56,Default,,0,0,0,,Ah, she will be staying\Nwith me for the time being.
+Dialogue: 0,0:30:39.56,0:30:42.24,Default,,0,0,0,,Maybe I can sneak her\Ninto my room secretly.
+Dialogue: 0,0:30:42.24,0:30:44.16,Default,,0,0,0,,My parents are a bit dull.
+Dialogue: 0,0:30:45.88,0:30:46.52,Default,,0,0,0,,Hey,
+Dialogue: 0,0:30:46.82,0:30:49.07,Default,,0,0,0,,don't you also want to come\Nto my house today, Shin?
+Dialogue: 0,0:30:49.07,0:30:50.42,Default,,0,0,0,,Now it's a little dangerous...
+Dialogue: 0,0:30:52.61,0:30:55.42,Default,,0,0,0,,No, when Dad arrives home-
+Dialogue: 0,0:30:58.12,0:30:58.92,Default,,0,0,0,,Shin...
+Dialogue: 0,0:31:11.82,0:31:12.42,Default,,0,0,0,,See you.
+Dialogue: 0,0:31:30.61,0:31:31.34,Default,,0,0,0,,I...
+Dialogue: 0,0:31:33.12,0:31:34.76,Default,,0,0,0,,can't do anything.
+Dialogue: 0,0:31:37.13,0:31:38.45,Default,,0,0,0,,Never mind that...
+Dialogue: 0,0:31:38.71,0:31:40.31,Default,,0,0,0,,let me help, idiot.
+Dialogue: 0,0:31:52.66,0:31:54.69,Default,,0,0,0,,I can't feel Miko's 'fix' anymore...
+Dialogue: 0,0:31:55.56,0:31:57.22,Default,,0,0,0,,Don't tell me she was defeated?
+Dialogue: 0,0:32:01.52,0:32:02.44,Default,,0,0,0,,Riko!
+Dialogue: 0,0:32:04.30,0:32:06.75,Default,,0,0,0,,Understood, Kotoko-sama!
+Dialogue: 0,0:32:26.47,0:32:28.21,Default,,0,0,0,,I put the bath towels on the shelf.
+Dialogue: 0,0:32:28.48,0:32:29.49,Default,,0,0,0,,Okay!
+Dialogue: 0,0:32:30.12,0:32:32.72,Default,,0,0,0,,Is it really okay if\Nyou don't go home?
+Dialogue: 0,0:32:32.92,0:32:33.62,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:32:33.98,0:32:35.83,Default,,0,0,0,,I just talked with my mom.
+Dialogue: 0,0:32:35.83,0:32:38.75,Default,,0,0,0,,It's okay by my dad as well,\Nhe says do your best!
+Dialogue: 0,0:32:40.40,0:32:42.24,Default,,0,0,0,,"Do my best"... how?
+Dialogue: 0,0:32:44.50,0:32:47.41,Default,,0,0,0,,I may be a bit late, but Miko-chan,\Nyou are a robot, right?
+Dialogue: 0,0:32:47.42,0:32:49.04,Default,,0,0,0,,Is it okay to take a bath?
+Dialogue: 0,0:32:49.32,0:32:51.47,Default,,0,0,0,,Yes, Miko is\Ncompletely waterproof!
+Dialogue: 0,0:32:51.47,0:32:56.22,Default,,0,0,0,,Also, I'm not a robot, but an intelligent\Nremote humanoid weapon, the Matic.
+Dialogue: 0,0:32:56.88,0:32:57.88,Default,,0,0,0,,I see.
+Dialogue: 0,0:32:59.02,0:32:59.72,Default,,0,0,0,,Hey,
+Dialogue: 0,0:33:00.05,0:33:02.44,Default,,0,0,0,,why did you 'fix' with me, Miko-chan?
+Dialogue: 0,0:33:03.02,0:33:07.58,Default,,0,0,0,,When we were attacked by Alma, the device\Nthat connects our worlds was damaged.
+Dialogue: 0,0:33:07.58,0:33:13.02,Default,,0,0,0,,My 'fix' with Kotoko-sama broke,\Nand suddenly changed to you, Kotori.
+Dialogue: 0,0:33:13.02,0:33:15.72,Default,,0,0,0,,And now, Miko's 'Fixer' is Kotori.
+Dialogue: 0,0:33:16.32,0:33:18.70,Default,,0,0,0,,I can't really follow it.
+Dialogue: 0,0:33:18.70,0:33:20.88,Default,,0,0,0,,Things are happening too fast.
+Dialogue: 0,0:33:21.20,0:33:22.19,Default,,0,0,0,,I just-
+Dialogue: 0,0:33:22.19,0:33:24.02,Default,,0,0,0,,-want to be with Shin.
+Dialogue: 0,0:33:24.27,0:33:25.81,Default,,0,0,0,,Don't say it out loud!
+Dialogue: 0,0:33:25.82,0:33:26.71,Default,,0,0,0,,It's embarrassing!
+Dialogue: 0,0:33:26.72,0:33:29.12,Default,,0,0,0,,Your feeling are\Nconnected to me, Kotori.
+Dialogue: 0,0:33:34.84,0:33:36.80,Default,,0,0,0,,So, let's go through it one more time.
+Dialogue: 0,0:33:36.80,0:34:04.13,JapanK,,0,0,0,,Principality of Japan
+Dialogue: 0,0:33:36.80,0:34:04.13,Japan,,0,0,0,,Japan
+Dialogue: 0,0:33:36.80,0:33:42.84,Kotoko,,0,0,0,,Kotoko
+Dialogue: 0,0:33:36.80,0:33:39.54,Jin,,0,0,0,,Jin
+Dialogue: 0,0:33:36.80,0:33:39.54,Kotori,,0,0,0,,Izumi Kotori
+Dialogue: 0,0:33:36.80,0:33:39.54,Shin,,0,0,0,,Hazama Shin
+Dialogue: 0,0:34:02.25,0:34:04.13,Miko,,0,0,0,,Miko
+Dialogue: 0,0:33:37.76,0:33:41.03,Default,,0,0,0,,In the Principality of Japan,\NPrincess Kotoko is the leader.
+Dialogue: 0,0:33:42.27,0:33:45.62,Default,,0,0,0,,To escape from it, Jin\Nwants to kill Kotoko.
+Dialogue: 0,0:33:46.02,0:33:49.82,Default,,0,0,0,,But because of the strict system\Nof that relative world, he couldn't do it.
+Dialogue: 0,0:33:51.91,0:33:53.71,Default,,0,0,0,,Then, he turned his\Neyes to this world.
+Dialogue: 0,0:33:54.52,0:33:56.72,Default,,0,0,0,,This world's\N'relative' of Kotoko
+Dialogue: 0,0:33:57.02,0:33:59.19,Default,,0,0,0,,Since it's easier to kill Kotori.
+Dialogue: 0,0:33:59.88,0:34:04.13,Default,,0,0,0,,But Kotoko noticed it and sent\NMiko to help Kotori.
+Dialogue: 0,0:34:06.06,0:34:06.76,Default,,0,0,0,,I see!
+Dialogue: 0,0:34:07.29,0:34:09.25,Default,,0,0,0,,It was understandable even for me.
+Dialogue: 0,0:34:09.25,0:34:11.07,Default,,0,0,0,,But the problems are\Njust about to start.
+Dialogue: 0,0:34:11.42,0:34:12.22,Default,,0,0,0,,Look at this!
+Dialogue: 0,0:34:12.93,0:34:16.29,Top,,0,0,0,,[8 new victims of the street killings]
+Dialogue: 0,0:34:13.81,0:34:16.73,Default,,0,0,0,,I see that a lot in the news recently.
+Dialogue: 0,0:34:16.73,0:34:18.50,Default,,0,0,0,,The serial killer on the streets.
+Dialogue: 0,0:34:19.35,0:34:19.80,Default,,0,0,0,,Miko!
+Dialogue: 0,0:34:20.12,0:34:23.88,Default,,0,0,0,,Do they look similar to important\Npeople of the Principality of Japan?
+Dialogue: 0,0:34:24.41,0:34:26.88,Default,,0,0,0,,They are all nobles of\Nthe Principality of Japan.
+Dialogue: 0,0:34:27.04,0:34:27.92,Default,,0,0,0,,Nobles?
+Dialogue: 0,0:34:28.32,0:34:31.92,Default,,0,0,0,,Those who help Kotoko-sama\Nin running the government.
+Dialogue: 0,0:34:35.00,0:34:36.89,Default,,0,0,0,,Did someone from there do these?
+Dialogue: 0,0:34:36.90,0:34:40.86,Default,,0,0,0,,I'm not sure, but there was something\Nabnormal about the victims' bodies.
+Dialogue: 0,0:34:41.54,0:34:43.60,Default,,0,0,0,,They were cut into\Npieces with a sharp blade
+Dialogue: 0,0:34:44.47,0:34:45.57,Default,,0,0,0,,Cut into pieces...
+Dialogue: 0,0:34:45.92,0:34:49.22,Default,,0,0,0,,There's no doubt that\Nthe relative world is involved.
+Dialogue: 0,0:34:49.82,0:34:51.31,Default,,0,0,0,,That's right~
+Dialogue: 0,0:34:52.12,0:34:53.32,Default,,0,0,0,,Hey, Kotori...
+Dialogue: 0,0:34:53.59,0:34:55.29,Default,,0,0,0,,Don't sleep while I'm talking.
+Dialogue: 0,0:34:56.42,0:34:58.12,Default,,0,0,0,,I know that you are tired...
+Dialogue: 0,0:34:58.12,0:35:01.22,Default,,0,0,0,,Huuh, it's fine~
+Dialogue: 0,0:35:01.62,0:35:03.56,Default,,0,0,0,,I don't come here often~
+Dialogue: 0,0:35:04.42,0:35:05.78,Default,,0,0,0,,It's time to go to bed.
+Dialogue: 0,0:35:16.50,0:35:17.06,Default,,0,0,0,,Miko!
+Dialogue: 0,0:35:18.55,0:35:19.92,Default,,0,0,0,,What else do you know-
+Dialogue: 0,0:35:32.26,0:35:34.58,Default,,0,0,0,,Miko, please stay here with Kotori.
+Dialogue: 0,0:35:46.12,0:35:46.82,Default,,0,0,0,,Yes?
+Dialogue: 0,0:35:47.75,0:35:48.59,Default,,0,0,0,,Is she here?
+Dialogue: 0,0:35:49.12,0:35:49.82,Default,,0,0,0,,Why?
+Dialogue: 0,0:35:50.62,0:35:52.58,Default,,0,0,0,,You don't need to be so hostile.
+Dialogue: 0,0:35:52.58,0:35:54.76,Default,,0,0,0,,I brought you all the\Nthings you left behind.
+Dialogue: 0,0:35:55.59,0:35:58.39,Default,,0,0,0,,I don't want to do\Nanything with you now.
+Dialogue: 0,0:35:58.99,0:36:00.89,Default,,0,0,0,,I want to talk for a minute.
+Dialogue: 0,0:36:04.92,0:36:05.52,Default,,0,0,0,,Here.
+Dialogue: 0,0:36:12.12,0:36:16.52,Default,,0,0,0,,I want to protect Shin~
+Dialogue: 0,0:36:22.32,0:36:25.62,Default,,0,0,0,,I see, so that's why\Nshe didn't kill me.
+Dialogue: 0,0:36:26.62,0:36:28.83,Default,,0,0,0,,If I die, you die as well...
+Dialogue: 0,0:36:29.25,0:36:32.62,Default,,0,0,0,,Thanks to that, my life\Nisn't her target anymore.
+Dialogue: 0,0:36:32.95,0:36:35.62,Default,,0,0,0,,Anyhow, you are no\Nlonger a target for Miko.
+Dialogue: 0,0:36:35.95,0:36:38.12,Default,,0,0,0,,So never touch\NKotori again.
+Dialogue: 0,0:36:39.03,0:36:42.02,Default,,0,0,0,,I'm sorry, but she's my only target.
+Dialogue: 0,0:36:42.92,0:36:44.02,Default,,0,0,0,,Your only target?
+Dialogue: 0,0:36:46.67,0:36:47.17,Default,,0,0,0,,Hey,
+Dialogue: 0,0:36:47.82,0:36:48.42,Default,,0,0,0,,you...
+Dialogue: 0,0:36:48.92,0:36:49.52,Default,,0,0,0,,Huh?
+Dialogue: 0,0:36:50.58,0:36:53.47,Default,,0,0,0,,Were you the one who killed\Nthe 'relatives' of those nobles?
+Dialogue: 0,0:36:53.47,0:36:54.27,Default,,0,0,0,,Nobles?
+Dialogue: 0,0:36:54.87,0:36:56.72,Default,,0,0,0,,I'm only aiming for the Princess.
+Dialogue: 0,0:36:58.72,0:36:59.42,Default,,0,0,0,,Then...
+Dialogue: 0,0:37:00.32,0:37:01.12,Default,,0,0,0,,Who-
+Dialogue: 0,0:37:00.62,0:37:01.02,Top,,0,0,0,,Shin!
+Dialogue: 0,0:37:04.82,0:37:05.82,Default,,0,0,0,,I found you.
+Dialogue: 0,0:37:07.68,0:37:08.66,Default,,0,0,0,,Who is she?
+Dialogue: 0,0:37:21.72,0:37:23.82,Default,,0,0,0,,So you came, Riko.
+Dialogue: 0,0:37:24.76,0:37:27.72,Default,,0,0,0,,Miko Nee-sama, it\Nseems like you are safe.
+Dialogue: 0,0:37:28.42,0:37:30.52,Default,,0,0,0,,Yes. Things have changed.
+Dialogue: 0,0:37:31.32,0:37:34.22,Default,,0,0,0,,I'll explain after you\Nlower your weapon.
+Dialogue: 0,0:37:35.42,0:37:37.42,Default,,0,0,0,,Understood, Miko Nee-sama.
+Dialogue: 0,0:37:41.02,0:37:42.02,Default,,0,0,0,,What's happening?
+Dialogue: 0,0:37:43.63,0:37:46.22,Default,,0,0,0,,There's something\NI would like to tell you.
+Dialogue: 0,0:37:48.99,0:37:50.22,Default,,0,0,0,,Liberating the Country?
+Dialogue: 0,0:37:51.06,0:37:53.65,Default,,0,0,0,,Yes, that is the\Ngoal of Kotoko-sama.
+Dialogue: 0,0:37:53.65,0:37:56.32,Default,,0,0,0,,Isn't the Princess the one who\Ntakes away our freedom?
+Dialogue: 0,0:37:56.32,0:37:57.52,Default,,0,0,0,,She executed my father.
+Dialogue: 0,0:37:57.78,0:38:01.51,Default,,0,0,0,,The execution of your father was\Na decision made by the nobles.
+Dialogue: 0,0:38:01.52,0:38:01.94,Default,,0,0,0,,Huh?
+Dialogue: 0,0:38:01.94,0:38:04.51,Default,,0,0,0,,Kotoko-sama is\Nstill heartbroken.
+Dialogue: 0,0:38:04.52,0:38:05.42,Default,,0,0,0,,What are you saying?
+Dialogue: 0,0:38:05.42,0:38:07.55,Default,,0,0,0,,She had to deceive the nobles.
+Dialogue: 0,0:38:07.56,0:38:08.72,Default,,0,0,0,,What do you mean?
+Dialogue: 0,0:38:09.11,0:38:11.72,Default,,0,0,0,,Aren't the nobles serving\Nunder the Princess?
+Dialogue: 0,0:38:12.02,0:38:14.01,Default,,0,0,0,,Kotoko-sama doesn't\Nhave real power.
+Dialogue: 0,0:38:14.49,0:38:18.62,Default,,0,0,0,,The Princess was brought into her\Nposition with the help of the nobles,
+Dialogue: 0,0:38:18.62,0:38:21.37,Default,,0,0,0,,and she's always ordered\Nto make ruthless actions.
+Dialogue: 0,0:38:21.72,0:38:23.80,Default,,0,0,0,,Disobeying means death.
+Dialogue: 0,0:38:24.62,0:38:28.22,Default,,0,0,0,,So that means...\Nthe Princess is just a puppet?
+Dialogue: 0,0:38:28.66,0:38:31.85,Default,,0,0,0,,Kotoko-sama, to put an end\Nto the actions of the nobles,
+Dialogue: 0,0:38:32.36,0:38:36.52,Default,,0,0,0,,made us in secret\Nand sent us to this world.
+Dialogue: 0,0:38:37.99,0:38:39.78,Default,,0,0,0,,So that's how it is...
+Dialogue: 0,0:38:40.52,0:38:42.28,Default,,0,0,0,,So that serial killer...
+Dialogue: 0,0:38:42.28,0:38:43.47,Default,,0,0,0,,was Riko?
+Dialogue: 0,0:38:44.82,0:38:45.48,Default,,0,0,0,,Jin,
+Dialogue: 0,0:38:46.02,0:38:49.22,Default,,0,0,0,,our goals are basically the same.
+Dialogue: 0,0:38:50.39,0:38:51.29,Default,,0,0,0,,Like that...
+Dialogue: 0,0:38:51.83,0:38:55.40,Default,,0,0,0,,Kotori isn't after you,\Nthe 'relative' of Shin.
+Dialogue: 0,0:38:55.86,0:38:59.32,Default,,0,0,0,,Because of that, could you\Nleave Kotori alone?
+Dialogue: 0,0:38:59.80,0:39:03.26,Default,,0,0,0,,In that case, Riko doesn't have\Nto be after you anymore either.
+Dialogue: 0,0:39:04.50,0:39:04.90,Default,,0,0,0,,Jin,
+Dialogue: 0,0:39:05.62,0:39:06.98,Default,,0,0,0,,I ask you too.
+Dialogue: 0,0:39:07.70,0:39:08.46,Default,,0,0,0,,Do it for me...
+Dialogue: 0,0:39:09.03,0:39:10.17,Default,,0,0,0,,Leave Kotori...
+Dialogue: 0,0:39:14.02,0:39:15.90,Default,,0,0,0,,Ah, alright!
+Dialogue: 0,0:39:15.90,0:39:16.92,Default,,0,0,0,,Okay!
+Dialogue: 0,0:39:17.12,0:39:18.12,Default,,0,0,0,,I give up.
+Dialogue: 0,0:39:18.81,0:39:20.02,Default,,0,0,0,,Thank you very much.
+Dialogue: 0,0:39:21.12,0:39:23.82,Default,,0,0,0,,So all of it was for nothing?
+Dialogue: 0,0:39:24.02,0:39:24.82,Default,,0,0,0,,Good grief.
+Dialogue: 0,0:39:30.32,0:39:33.12,Default,,0,0,0,,No way you could\Nstop Jin like this.
+Dialogue: 0,0:39:34.09,0:39:35.54,Default,,0,0,0,,Fascinating, Miko.
+Dialogue: 0,0:39:36.39,0:39:37.59,Default,,0,0,0,,Or rather...
+Dialogue: 0,0:39:37.59,0:39:39.90,Default,,0,0,0,,Fascinating, my other self.
+Dialogue: 0,0:39:45.32,0:39:46.28,Default,,0,0,0,,I'm glad.
+Dialogue: 0,0:40:06.82,0:40:07.56,Default,,0,0,0,,Huh?
+Dialogue: 0,0:40:09.09,0:40:11.29,Default,,0,0,0,,Ah, it's Shin's house.
+Dialogue: 0,0:40:13.63,0:40:16.01,Default,,0,0,0,,Where are Shin and Miko-chan?
+Dialogue: 0,0:40:23.48,0:40:24.28,Default,,0,0,0,,Uhm...
+Dialogue: 0,0:40:25.89,0:40:27.56,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:40:28.59,0:40:29.39,Default,,0,0,0,,Morning!
+Dialogue: 0,0:40:29.74,0:40:31.52,Default,,0,0,0,,Good morning, Kotori.
+Dialogue: 0,0:40:32.79,0:40:35.71,Default,,0,0,0,,The peace treaty has been signed.
+Dialogue: 0,0:40:35.72,0:40:36.83,Default,,0,0,0,,Huh? Who?
+Dialogue: 0,0:40:37.42,0:40:39.12,Default,,0,0,0,,Hey, look...
+Dialogue: 0,0:40:39.82,0:40:40.82,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:40:45.69,0:40:47.82,Default,,0,0,0,,So that happened\Nwhile I was asleep...
+Dialogue: 0,0:40:48.32,0:40:49.77,Default,,0,0,0,,Miko-chan, thank you.
+Dialogue: 0,0:40:50.05,0:40:51.32,Default,,0,0,0,,It was Kotori's wish.
+Dialogue: 0,0:40:51.62,0:40:52.53,Default,,0,0,0,,Is that so?
+Dialogue: 0,0:40:53.21,0:40:55.02,Default,,0,0,0,,What are you two\Ngoing to do now?
+Dialogue: 0,0:40:55.58,0:40:57.32,Default,,0,0,0,,Though our plan\Nis in the final stage,
+Dialogue: 0,0:40:57.33,0:41:00.31,Default,,0,0,0,,there are still people who\Nneed to be eliminated.
+Dialogue: 0,0:41:00.68,0:41:02.49,Default,,0,0,0,,Only then our goal would be completed.
+Dialogue: 0,0:41:02.84,0:41:04.04,Default,,0,0,0,,I'm the same.
+Dialogue: 0,0:41:04.47,0:41:07.22,Default,,0,0,0,,If the nobles are behind it,\NI will kill them.
+Dialogue: 0,0:41:08.28,0:41:09.75,Default,,0,0,0,,Do you still want to kill?
+Dialogue: 0,0:41:10.44,0:41:13.38,Default,,0,0,0,,If we stop here, all\Nof this was for nothing.
+Dialogue: 0,0:41:22.08,0:41:22.88,Default,,0,0,0,,I see!
+Dialogue: 0,0:41:23.50,0:41:25.10,Default,,0,0,0,,Should we go hang\Nout somewhere?
+Dialogue: 0,0:41:25.10,0:41:25.63,Default,,0,0,0,,Huh?
+Dialogue: 0,0:41:26.32,0:41:27.70,Default,,0,0,0,,We're free today,
+Dialogue: 0,0:41:28.12,0:41:29.72,Default,,0,0,0,,and the weather is good too.
+Dialogue: 0,0:41:30.06,0:41:32.11,Default,,0,0,0,,Let's go somewhere together!
+Dialogue: 0,0:41:32.11,0:41:34.54,Default,,0,0,0,,Is there anything you\Nwant to see in this world?
+Dialogue: 0,0:41:34.54,0:41:35.81,Default,,0,0,0,,We don't have time-
+Dialogue: 0,0:41:35.82,0:41:38.92,Default,,0,0,0,,I'm kind of interested\Nin the food of this world.
+Dialogue: 0,0:41:39.44,0:41:43.32,Default,,0,0,0,,Agreed. Up until now I thought\Nthe taste module was unnecessary,
+Dialogue: 0,0:41:43.32,0:41:44.56,Default,,0,0,0,,but this is really...
+Dialogue: 0,0:41:44.56,0:41:45.02,Default,,0,0,0,,Huuh?
+Dialogue: 0,0:41:45.88,0:41:49.31,Default,,0,0,0,,Originally, today's plan\Nwas to eliminate you.
+Dialogue: 0,0:41:49.32,0:41:51.42,Default,,0,0,0,,Do you have a problem\Nwith the schedule change?
+Dialogue: 0,0:41:51.42,0:41:53.32,Default,,0,0,0,,Yay, it's decided then!
+Dialogue: 0,0:41:56.12,0:41:58.87,Default,,0,0,0,,And what happens\Nto the food you eat?
+Dialogue: 0,0:41:59.34,0:42:00.62,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:42:00.98,0:42:04.65,Default,,0,0,0,,We are structured in a way to be\Nable to do what needs to be done.
+Dialogue: 0,0:42:05.38,0:42:09.20,Song,,0,0,0,,{\c&H80ffff&\i1}kimi no inai sekai de, boku ga ikiru to sureba{\i0}{\c}\NIf I had to live in a world without you
+Dialogue: 0,0:42:09.20,0:42:12.99,Song,,0,0,0,,{\c&H80ffff&\i1}sore wa sore wa totemo igokochi ga warui kotodarou{\i0}{\c}\NIt would be so so so uncomfortable
+Dialogue: 0,0:42:12.99,0:42:16.85,Song,,0,0,0,,{\c&H80ffff&\i1}itoshii hito no tamenara, nandemo dekiru tsumori sa{\i0}{\c}\NIf it's for a loved one, you can do anything
+Dialogue: 0,0:42:16.85,0:42:20.83,Song,,0,0,0,,{\c&H80ffff&\i1}tada sore wa kimi ga tonari ni ite kureta-{\i0}{\c}\NBut it's only the "If you were here"...
+Dialogue: 0,0:42:20.83,0:42:24.30,Song,,0,0,0,,{\c&H80ffff&\i1}-ra, no hanashi dakara.{\i0}{\c}\N...'s "What if" story after all.
+Dialogue: 0,0:42:24.30,0:42:28.18,Song,,0,0,0,,{\c&H80ffff&\i1}konna uta kimochi ga warui dakedakara{\i0}{\c}\NThese songs just make me feel sick
+Dialogue: 0,0:42:28.18,0:42:32.26,Song,,0,0,0,,{\c&H80ffff&\i1}aa, yoyuu wo motte hito wo{\i0}{\c}\NAh, these people who live freely
+Dialogue: 0,0:42:32.26,0:42:37.40,Song,,0,0,0,,{\c&H80ffff&\i1}suki ni nareru hito tte kono yo ni iru no kana{\i0}{\c}\NCould anyone like them in this world, I wonder
+Dialogue: 0,0:42:44.17,0:42:47.97,Song,,0,0,0,,{\c&H80ffff&\i1}kimi no motte iru mono, boku ni sukoshi kudasai{\i0}{\c}\NPlease give me a little from what you have
+Dialogue: 0,0:42:47.97,0:42:51.86,Song,,0,0,0,,{\c&H80ffff&\i1}sore ga kitto futari wo tsunagu nanika ni naru darou{\i0}{\c}\NSurely then it will be something that connects us
+Dialogue: 0,0:42:51.86,0:42:56.62,Song,,0,0,0,,{\c&H80ffff&\i1}itoshii hito ga kono mama, dareka no itoshii hito ni naru no wo{\i0}{\c}\NIf a loved one becomes someone else's loved one...
+Dialogue: 0,0:42:56.62,0:43:00.35,Song,,0,0,0,,{\c&H80ffff&\i1}damatte miteru no wa iya dakara-{\i0}{\c}\NI cannot watch it quietly-
+Dialogue: 0,0:42:57.47,0:43:00.35,Default,,0,0,0,,They look like normal girls\Nif you look at them from here.
+Dialogue: 0,0:43:00.35,0:43:03.32,Song,,0,0,0,,{\c&H80ffff&\i1}-tte, hanashi nan dakedo sa.{\i0}{\c}\N...'s "What if" story, isn't it?
+Dialogue: 0,0:43:00.35,0:43:01.22,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:43:03.32,0:43:07.00,Song,,0,0,0,,{\c&H80ffff&\i1}kore tte yappari kimochi warui kana{\i0}{\c}\NI wonder if it's still uncomfortable
+Dialogue: 0,0:43:04.02,0:43:08.02,Default,,0,0,0,,Kotori... do you really\Nunderstand what is going on?
+Dialogue: 0,0:43:07.00,0:43:11.17,Song,,0,0,0,,{\c&H80ffff&\i1}aa, risou nante mono wa{\i0}{\c}\NAh, what is ideal anyways
+Dialogue: 0,0:43:08.02,0:43:10.35,Default,,0,0,0,,Kotori also shares these\Nthoughts on the situation
+Dialogue: 0,0:43:10.35,0:43:12.02,Default,,0,0,0,,But pretends to be stupid.
+Dialogue: 0,0:43:11.17,0:43:16.40,Song,,0,0,0,,{\c&H80ffff&\i1}hayai uchi ni sutete shimau no ga raku darou na{\i0}{\c}\NIt would be better to just throw away in the beginning
+Dialogue: 0,0:43:12.52,0:43:15.97,Default,,0,0,0,,A secret technique the women\Nof this world use to be successful.
+Dialogue: 0,0:43:16.64,0:43:17.86,Default,,0,0,0,,What are you saying?
+Dialogue: 0,0:43:18.29,0:43:20.04,Default,,0,0,0,,Both the Princess and Kotori...
+Dialogue: 0,0:43:20.32,0:43:22.27,Default,,0,0,0,,I really don't understand women...
+Dialogue: 0,0:43:23.87,0:43:26.61,Default,,0,0,0,,Kotoko-sama is a lady who\Nis easy to understand.
+Dialogue: 0,0:43:26.62,0:43:28.69,Default,,0,0,0,,She resembles you\Na bit in that sense.
+Dialogue: 0,0:43:28.69,0:43:30.26,Default,,0,0,0,,You two would get along well.
+Dialogue: 0,0:43:30.26,0:43:38.39,Song,,0,0,0,,{\c&H80ffff&\i1}kimi to no koi wo nozomi nagara, dareka no fukou wo negai tsutsu aru yo{\i0}{\c}\NI'm hoping for someone's sorrow while falling in love with you
+Dialogue: 0,0:43:31.12,0:43:34.65,Default,,0,0,0,,Can we meet again when\Nwe return to our world?
+Dialogue: 0,0:43:35.22,0:43:36.99,Default,,0,0,0,,I'm sure Kotoko-sama\Nwould want too.
+Dialogue: 0,0:43:38.39,0:43:46.29,Song,,0,0,0,,{\c&H80ffff&\i1}sonna boku no omoitsuki mo, kekkyoku wa kimi ga tonari ni ite kureta-{\i0}{\c}\NThat's among my plans, since in the end it's only the "If you were here"...
+Dialogue: 0,0:43:40.02,0:43:41.22,Default,,0,0,0,,If you insist...
+Dialogue: 0,0:43:46.29,0:43:49.55,Song,,0,0,0,,{\c&H80ffff&\i1}-ra, no hanashi dakara.{\i0}{\c}\N...'s "What if" story after all.
+Dialogue: 0,0:43:49.55,0:43:53.45,Song,,0,0,0,,{\c&H80ffff&\i1}konna uta kimochi ga warui dakedakara{\i0}{\c}\NThese songs just make me feel sick
+Dialogue: 0,0:43:52.43,0:43:56.77,Default,,0,0,0,,If the world were different, would\NI be fighting with you, Shin?
+Dialogue: 0,0:43:53.45,0:43:57.59,Song,,0,0,0,,{\c&H80ffff&\i1}aa, yoyuu wo motte hito wo{\i0}{\c}\NAh, these people who live freely
+Dialogue: 0,0:43:57.59,0:44:02.99,Song,,0,0,0,,{\c&H80ffff&\i1}suki ni nareru hito tte kono yo ni iru no kana{\i0}{\c}\NCould anyone like them in this world, I wonder
+Dialogue: 0,0:43:58.26,0:43:59.11,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:43:59.32,0:44:04.12,Default,,0,0,0,,But after what happened... it seems like\NJin and Kotoko's relationship has changed.
+Dialogue: 0,0:44:04.49,0:44:06.54,Default,,0,0,0,,But I don't know what\Nwill happen from here.
+Dialogue: 0,0:44:06.54,0:44:09.22,Default,,0,0,0,,I'm sure they would\Nget along well.
+Dialogue: 0,0:44:09.80,0:44:13.31,Default,,0,0,0,,And maybe they would fall\Nin love with each other one day,
+Dialogue: 0,0:44:13.32,0:44:15.84,Default,,0,0,0,,and then they could get married then.
+Dialogue: 0,0:44:17.02,0:44:18.31,Default,,0,0,0,,And that...
+Dialogue: 0,0:44:18.32,0:44:20.82,Default,,0,0,0,,What would that\Nmean for us?
+Dialogue: 0,0:44:21.02,0:44:22.85,Default,,0,0,0,,Huh? What do you mean?
+Dialogue: 0,0:44:27.32,0:44:27.88,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:44:29.11,0:44:29.52,Default,,0,0,0,,Hm?
+Dialogue: 0,0:44:33.30,0:44:33.76,Default,,0,0,0,,I...
+Dialogue: 0,0:44:34.77,0:44:35.84,Default,,0,0,0,,I think I...
+Dialogue: 0,0:44:44.62,0:44:45.82,Default,,0,0,0,,Kotoko-sama!
+Dialogue: 0,0:44:46.69,0:44:47.92,Default,,0,0,0,,Kotoko-sama is...!
+Dialogue: 0,0:44:53.03,0:44:54.09,Default,,0,0,0,,What was that!?
+Dialogue: 0,0:44:56.13,0:44:57.06,Default,,0,0,0,,What happened?
+Dialogue: 0,0:45:00.79,0:45:02.62,Default,,0,0,0,,Kotori...\NI'm sorry.
+Dialogue: 0,0:45:03.97,0:45:05.24,Default,,0,0,0,,It looks like Miko...
+Dialogue: 0,0:45:05.72,0:45:07.67,Default,,0,0,0,,wasn't able to protect you.
+Dialogue: 0,0:45:09.44,0:45:11.38,Default,,0,0,0,,The plan has failed.
+Dialogue: 0,0:45:12.08,0:45:13.07,Default,,0,0,0,,Failed?
+Dialogue: 0,0:45:16.42,0:45:17.87,Default,,0,0,0,,I see...
+Dialogue: 0,0:45:18.75,0:45:19.86,Default,,0,0,0,,Kotoko...
+Dialogue: 0,0:45:25.31,0:45:26.06,Default,,0,0,0,,Kotori?
+Dialogue: 0,0:45:30.21,0:45:30.89,Default,,0,0,0,,Shin.
+Dialogue: 0,0:45:36.90,0:45:38.03,Default,,0,0,0,,It can't-
+Dialogue: 0,0:45:42.00,0:45:43.03,Default,,0,0,0,,I'm sorry...
+Dialogue: 0,0:45:47.42,0:45:49.49,Default,,0,0,0,,It looks like I will die soon...
+Dialogue: 0,0:45:52.24,0:45:55.70,Default,,0,0,0,,So it turns out, it was your doing, Kotoko.
+Dialogue: 0,0:45:56.29,0:45:59.84,Default,,0,0,0,,Did you really think you could\Nhide it until the very end?
+Dialogue: 0,0:46:00.14,0:46:03.32,Default,,0,0,0,,Your allies have\Nconfessed everything.
+Dialogue: 0,0:46:03.77,0:46:07.22,Default,,0,0,0,,The order, that we've been\Ntrying to protect continuously,
+Dialogue: 0,0:46:07.64,0:46:10.29,Default,,0,0,0,,you really though someone\Nlike you could destroy?
+Dialogue: 0,0:46:12.38,0:46:13.09,Default,,0,0,0,,Kotori.
+Dialogue: 0,0:46:15.22,0:46:17.60,Default,,0,0,0,,Shin, you will be fine.
+Dialogue: 0,0:46:18.57,0:46:21.10,Default,,0,0,0,,I'm sure Miko will protect you.
+Dialogue: 0,0:46:22.27,0:46:23.66,Default,,0,0,0,,What are you saying!?
+Dialogue: 0,0:46:33.32,0:46:35.72,Default,,0,0,0,,We can't be together anymore.
+Dialogue: 0,0:46:36.60,0:46:37.49,Default,,0,0,0,,Kotori.
+Dialogue: 0,0:46:40.04,0:46:40.63,Default,,0,0,0,,I...
+Dialogue: 0,0:46:46.72,0:46:48.05,Default,,0,0,0,,What should I do?
+Dialogue: 0,0:46:48.51,0:46:50.80,Default,,0,0,0,,I'm scared.
+Dialogue: 0,0:47:00.92,0:47:01.61,Default,,0,0,0,,Shin...
+Dialogue: 0,0:47:03.02,0:47:04.12,Default,,0,0,0,,Help me!
+Dialogue: 0,0:47:22.22,0:47:23.22,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:47:29.92,0:47:32.96,Default,,0,0,0,,And so, let's\Nrestore the order.
+Dialogue: 0,0:47:33.36,0:47:36.22,Default,,0,0,0,,We must find the\Nnext human pillar.
+Dialogue: 0,0:47:36.82,0:47:39.12,Default,,0,0,0,,The next human pillar...
+Dialogue: 0,0:47:40.38,0:47:41.54,Default,,0,0,0,,That?
+Dialogue: 0,0:47:42.98,0:47:45.30,Default,,0,0,0,,The puppet, that\NKotoko left behind?
+Dialogue: 0,0:47:46.52,0:47:48.12,Default,,0,0,0,,How convenient.
+Dialogue: 0,0:47:48.12,0:47:49.42,Default,,0,0,0,,Let's do it.
+Dialogue: 0,0:47:50.30,0:47:50.95,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:47:51.45,0:47:52.01,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:47:52.49,0:47:53.09,Default,,0,0,0,,Hey...
+Dialogue: 0,0:47:53.68,0:47:54.48,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:47:55.02,0:47:56.32,Default,,0,0,0,,Get up, Kotori!
+Dialogue: 0,0:47:57.24,0:47:58.22,Default,,0,0,0,,Kotori!
+Dialogue: 0,0:48:42.32,0:48:43.12,Default,,0,0,0,,I...
+Dialogue: 0,0:48:45.96,0:48:47.67,Default,,0,0,0,,couldn't save Kotori.
+Dialogue: 0,0:49:21.02,0:49:23.25,Default,,0,0,0,,I am Princess Riko.
+Dialogue: 0,0:49:23.25,0:49:27.42,Default,,0,0,0,,From today, I take the throne from\Nthe previous Princess, Kotoko.
+Dialogue: 0,0:49:28.86,0:49:29.91,Default,,0,0,0,,Everyone...
+Dialogue: 0,0:49:29.92,0:49:31.52,Default,,0,0,0,,Keep worshipping me!
+Dialogue: 0,0:49:31.52,0:49:32.72,Default,,0,0,0,,Keep loving me!
+Dialogue: 0,0:49:32.72,0:49:35.77,Default,,0,0,0,,Never forget the\Nloyalty of your hearts.
+Dialogue: 0,0:49:46.69,0:49:51.10,Top,,0,0,0,,[Izumi Heavy Industries Inc.]\N[Department of Defense Special Operations]
+Dialogue: 0,0:49:58.54,0:50:01.39,Default,,0,0,0,,Can you really\Ntrust these guys?
+Dialogue: 0,0:50:03.19,0:50:04.31,Default,,0,0,0,,This is...
+Dialogue: 0,0:50:04.80,0:50:07.22,Default,,0,0,0,,where my father used to work.
+Dialogue: 0,0:50:20.97,0:50:21.67,Default,,0,0,0,,You...
+Dialogue: 0,0:50:23.11,0:50:24.12,Default,,0,0,0,,Sir...
+Dialogue: 0,0:50:25.47,0:50:28.30,Default,,0,0,0,,I'm sorry I dragged\Nyou here, Shin-kun.
+Dialogue: 0,0:50:30.40,0:50:31.86,Default,,0,0,0,,You guys...
+Dialogue: 0,0:50:36.32,0:50:37.71,Default,,0,0,0,,Can we talk?
+Dialogue: 0,0:50:38.92,0:50:41.39,Default,,0,0,0,,About what happened with you...
+Dialogue: 0,0:50:43.86,0:50:46.86,Default,,0,0,0,,Yes, just as in\NJin-kun's testimony.
+Dialogue: 0,0:50:47.26,0:50:49.22,Default,,0,0,0,,We believe it's the "Alma".
+Dialogue: 0,0:50:56.47,0:50:58.49,Default,,0,0,0,,That's all I know.
+Dialogue: 0,0:50:59.69,0:51:01.92,Default,,0,0,0,,Thank you for telling us, Jin-kun.
+Dialogue: 0,0:51:02.54,0:51:05.20,Default,,0,0,0,,And now, what will you do?
+Dialogue: 0,0:51:07.02,0:51:08.37,Default,,0,0,0,,You see...
+Dialogue: 0,0:51:13.68,0:51:17.27,Default,,0,0,0,,My daughter was killed\Nby these nobles.
+Dialogue: 0,0:51:17.73,0:51:19.63,Default,,0,0,0,,That can mean only one thing.
+Dialogue: 0,0:51:20.83,0:51:23.53,Default,,0,0,0,,We'll establish a task force immediately!
+Dialogue: 0,0:51:24.16,0:51:28.91,Default,,0,0,0,,We need to prepare countermeasures\Nfor that other Japan's contact.
+Dialogue: 0,0:51:29.16,0:51:30.42,Default,,0,0,0,,Understood!
+Dialogue: 0,0:51:33.55,0:51:37.52,Default,,0,0,0,,I'm sorry, but we may need\Nyour cooperation for longer.
+Dialogue: 0,0:51:46.06,0:51:49.52,Default,,0,0,0,,This body is quite fascinating.
+Dialogue: 0,0:51:50.50,0:51:53.62,Default,,0,0,0,,The embodiment of\Nour collective will.
+Dialogue: 0,0:51:54.60,0:51:57.02,Default,,0,0,0,,Indeed, an ideal human pillar.
+Dialogue: 0,0:51:58.82,0:52:01.22,Default,,0,0,0,,Good girl, Riko...
+Dialogue: 0,0:52:12.64,0:52:15.95,Default,,0,0,0,,I'm truly surprised at the level\Nof your Japan's technology.
+Dialogue: 0,0:52:16.64,0:52:18.31,Default,,0,0,0,,Can it really be fixed?
+Dialogue: 0,0:52:18.32,0:52:19.86,Default,,0,0,0,,Ah, don't worry!
+Dialogue: 0,0:52:20.39,0:52:23.44,Default,,0,0,0,,Our technology level isn't\Nsomething to be ashamed of either.
+Dialogue: 0,0:52:23.44,0:52:24.45,Default,,0,0,0,,But besides that...
+Dialogue: 0,0:52:25.32,0:52:27.72,Default,,0,0,0,,things seem to be\Nmore difficult there.
+Dialogue: 0,0:52:28.16,0:52:31.57,Default,,0,0,0,,It seems like she won't accept anyone\Nelse than Shin-kun as her 'Fixer'.
+Dialogue: 0,0:52:32.22,0:52:36.24,Default,,0,0,0,,To perform a perfect 'fix',\NShin-kun needs to agree to it.
+Dialogue: 0,0:52:36.59,0:52:38.38,Default,,0,0,0,,But as of right now...
+Dialogue: 0,0:52:39.08,0:52:42.84,Default,,0,0,0,,The Matic could be a powerful weapon\Nagainst the Principality of Japan.
+Dialogue: 0,0:52:43.22,0:52:48.05,Default,,0,0,0,,If the situation requires it... Shin-kun\Nmay need to fight in the front line.
+Dialogue: 0,0:52:48.98,0:52:51.28,Default,,0,0,0,,So we need to rely on that guy?
+Dialogue: 0,0:53:01.41,0:53:03.62,Default,,0,0,0,,The intelligent unmanned\Nhumanoid weapon,
+Dialogue: 0,0:53:03.62,0:53:06.12,Default,,0,0,0,,the Almatic's preparation\Nhas been completed.
+Dialogue: 0,0:53:07.17,0:53:09.88,Default,,0,0,0,,According to our original plan,
+Dialogue: 0,0:53:09.88,0:53:12.62,Default,,0,0,0,,the attack on the Japanese\Ngovernment is ready to go.
+Dialogue: 0,0:53:13.57,0:53:16.12,Default,,0,0,0,,Then, shall we begin the feast?
+Dialogue: 0,0:53:20.80,0:53:24.68,Default,,0,0,0,,Our new warriors, the\NAlmatic don't possess souls.
+Dialogue: 0,0:53:24.68,0:53:26.61,Default,,0,0,0,,Therefore, they don't fear death!
+Dialogue: 0,0:53:37.13,0:53:38.91,Default,,0,0,0,,And now...
+Dialogue: 0,0:53:38.92,0:53:41.34,Default,,0,0,0,,we will restore the\Norder of the other Japan!
+Dialogue: 0,0:54:10.99,0:54:12.13,Default,,0,0,0,,What's that!?
+Dialogue: 0,0:54:12.53,0:54:14.61,Default,,0,0,0,,It's probably just some cosplay.
+Dialogue: 0,0:54:14.61,0:54:16.38,Default,,0,0,0,,It's really well done-
+Dialogue: 0,0:54:37.80,0:54:38.70,Default,,0,0,0,,The residents...
+Dialogue: 0,0:54:38.71,0:54:39.71,Default,,0,0,0,,Don't tell me...
+Dialogue: 0,0:54:39.71,0:54:40.89,Default,,0,0,0,,Are we late?
+Dialogue: 0,0:54:41.44,0:54:43.12,Default,,0,0,0,,They got ahead of us.
+Dialogue: 0,0:54:44.07,0:54:45.28,Default,,0,0,0,,Can we fight them?
+Dialogue: 0,0:54:45.45,0:54:47.47,Top,,0,0,0,,[Unknown creatures appear on the streets of Shinjuku]
+Dialogue: 0,0:54:45.72,0:54:47.24,Default,,0,0,0,,What's that? CG?
+Dialogue: 0,0:54:47.24,0:54:47.94,Default,,0,0,0,,It can't be.
+Dialogue: 0,0:54:47.94,0:54:49.59,Default,,0,0,0,,Was there an attack in Shinjuku?
+Dialogue: 0,0:54:47.47,0:54:49.58,Top,,0,0,0,,[Evacuation ordered in the Shinjuku Ward]
+Dialogue: 0,0:54:49.59,0:54:51.02,Default,,0,0,0,,What should I do!?
+Dialogue: 0,0:54:49.58,0:54:51.48,Top,,0,0,0,,[Unknown creature murders a police officer]
+Dialogue: 0,0:54:51.48,0:54:53.17,Top,,0,0,0,,[Troops dispatched, first time since the war]
+Dialogue: 0,0:54:51.92,0:54:53.92,Default,,0,0,0,,Is this a war?
+Dialogue: 0,0:54:53.17,0:54:55.47,Top,,0,0,0,,[Entire defense force is in action]
+Dialogue: 0,0:54:53.92,0:54:55.52,Default,,0,0,0,,This may be the\Nend of this country.
+Dialogue: 0,0:54:57.50,0:55:00.66,Default,,0,0,0,,Is there anyone else left there?
+Dialogue: 0,0:55:00.66,0:55:02.22,Default,,0,0,0,,The bullets don't do anything!
+Dialogue: 0,0:55:02.56,0:55:04.52,Default,,0,0,0,,I'm the only one left here-
+Dialogue: 0,0:55:05.02,0:55:06.12,Default,,0,0,0,,Fuck!
+Dialogue: 0,0:55:15.22,0:55:16.32,Default,,0,0,0,,Did it work?
+Dialogue: 0,0:55:28.52,0:55:29.82,Default,,0,0,0,,What the hell are those?
+Dialogue: 0,0:55:30.26,0:55:31.92,Default,,0,0,0,,Nothing works!
+Dialogue: 0,0:55:46.58,0:55:48.91,Default,,0,0,0,,It's from the Official Residence.
+Dialogue: 0,0:55:48.92,0:55:50.60,Default,,0,0,0,,Alright, please answer.
+Dialogue: 0,0:55:53.09,0:55:54.09,Default,,0,0,0,,It's me.
+Dialogue: 0,0:55:58.20,0:56:00.01,Default,,0,0,0,,Secretary of the Cabinet Legislation Bureau
+Dialogue: 0,0:56:00.01,0:56:01.62,Default,,0,0,0,,Deputy Secretary of The Cabinet Secretariat
+Dialogue: 0,0:56:01.62,0:56:03.25,Default,,0,0,0,,Chief Cabinet Secretary
+Dialogue: 0,0:56:03.25,0:56:04.38,Default,,0,0,0,,Minister of Defense
+Dialogue: 0,0:56:04.38,0:56:06.41,Default,,0,0,0,,Minister of State for Special Missions
+Dialogue: 0,0:56:06.41,0:56:07.51,Default,,0,0,0,,Minister of Reconstruction
+Dialogue: 0,0:56:07.51,0:56:08.60,Default,,0,0,0,,Minister of the Environment
+Dialogue: 0,0:56:08.60,0:56:10.11,Default,,0,0,0,,Minister of Transport and Tourism
+Dialogue: 0,0:56:10.52,0:56:11.62,Top,,0,0,0,,Stop it!
+Dialogue: 0,0:56:12.01,0:56:13.12,Top,,0,0,0,,Why me!?
+Dialogue: 0,0:56:10.12,0:56:11.65,Default,,0,0,0,,Minister of Economic Growth
+Dialogue: 0,0:56:11.65,0:56:13.12,Default,,0,0,0,,Minister of Agriculture
+Dialogue: 0,0:56:13.12,0:56:14.61,Default,,0,0,0,,Minister of Health
+Dialogue: 0,0:56:14.61,0:56:15.81,Default,,0,0,0,,Minister of Education
+Dialogue: 0,0:56:13.55,0:56:15.72,Top,,0,0,0,,I'm not the Prime Minister!
+Dialogue: 0,0:56:15.82,0:56:17.03,Default,,0,0,0,,Minister of Foreign Affairs
+Dialogue: 0,0:56:17.03,0:56:18.01,Default,,0,0,0,,Minister of Justice
+Dialogue: 0,0:56:18.02,0:56:19.13,Default,,0,0,0,,Minister of Internal Affairs
+Dialogue: 0,0:56:19.13,0:56:20.11,Default,,0,0,0,,Minister of Army
+Dialogue: 0,0:56:20.11,0:56:21.38,Default,,0,0,0,,Deputy Prime Minister
+Dialogue: 0,0:56:21.38,0:56:23.07,Default,,0,0,0,,Prime Minister
+Dialogue: 0,0:56:23.07,0:56:25.90,Default,,0,0,0,,The execution of their\N'relative' selves has been completed.
+Dialogue: 0,0:56:30.78,0:56:33.22,Default,,0,0,0,,It's impossible!
+Dialogue: 0,0:56:33.22,0:56:34.94,Default,,0,0,0,,The whole government is dead.
+Dialogue: 0,0:56:35.59,0:56:37.75,Default,,0,0,0,,By using the 'links' of their lives.
+Dialogue: 0,0:56:37.75,0:56:39.12,Default,,0,0,0,,How...
+Dialogue: 0,0:56:39.62,0:56:41.92,Default,,0,0,0,,How is such a thing\Nallowed to happen!?
+Dialogue: 0,0:56:43.11,0:56:47.04,Default,,0,0,0,,Annihilation of the Japanese government\Nwas completed according to our plan.
+Dialogue: 0,0:56:47.04,0:56:47.78,Default,,0,0,0,,Okay.
+Dialogue: 0,0:56:49.62,0:56:52.02,Default,,0,0,0,,Now that place is also part\Nof the Principality of Japan.
+Dialogue: 0,0:56:52.85,0:56:54.82,Default,,0,0,0,,Now eliminate all\Nunnecessary things.
+Dialogue: 0,0:57:07.62,0:57:09.12,Default,,0,0,0,,Let them out.
+Dialogue: 0,0:57:15.94,0:57:16.71,Default,,0,0,0,,Get up!
+Dialogue: 0,0:57:20.97,0:57:21.97,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:57:32.12,0:57:35.62,TopItalic,,0,0,0,,Information regarding the current situation
+Dialogue: 0,0:57:36.43,0:57:38.80,TopItalic,,0,0,0,,Information regarding the current situation
+Dialogue: 0,0:57:39.07,0:57:40.67,Default,,0,0,0,,I'll buy time.
+Dialogue: 0,0:57:40.93,0:57:42.84,TopItalic,,0,0,0,,The situation is under investigation
+Dialogue: 0,0:57:42.85,0:57:44.02,Default,,0,0,0,,You have to come.
+Dialogue: 0,0:57:43.11,0:57:47.60,TopItalic,,0,0,0,,Be aware of the possibility of danger
+Dialogue: 0,0:57:48.56,0:57:51.54,TopItalic,,0,0,0,,Going outside is not advised
+Dialogue: 0,0:57:51.54,0:57:56.32,TopItalic,,0,0,0,,Please follow the instructions in the media
+Dialogue: 0,0:58:21.05,0:58:23.44,Default,,0,0,0,,Thanks for the generous welcome.
+Dialogue: 0,0:58:52.37,0:58:53.83,Default,,0,0,0,,Let's exhaust them!
+Dialogue: 0,0:59:11.52,0:59:13.92,Default,,0,0,0,,I wanted to protect you, Shin.
+Dialogue: 0,0:59:15.27,0:59:16.27,Default,,0,0,0,,Me too...
+Dialogue: 0,0:59:17.12,0:59:19.36,Default,,0,0,0,,I wanted to protect you, Kotori.
+Dialogue: 0,0:59:19.76,0:59:20.37,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:59:21.61,0:59:23.81,Default,,0,0,0,,I can't do it anymore...
+Dialogue: 0,0:59:24.64,0:59:29.72,Default,,0,0,0,,I... was able to keep going...\Nbecause of you, Kotori.
+Dialogue: 0,0:59:31.00,0:59:32.90,Default,,0,0,0,,When Dad died...
+Dialogue: 0,0:59:33.82,0:59:35.52,Default,,0,0,0,,and when Mom died...
+Dialogue: 0,0:59:36.42,0:59:38.32,Default,,0,0,0,,A world without you, Kotori...
+Dialogue: 0,0:59:38.92,0:59:39.72,Default,,0,0,0,,I can't...
+Dialogue: 0,0:59:42.32,0:59:43.82,Default,,0,0,0,,Don't give up.
+Dialogue: 0,0:59:45.14,0:59:48.52,Default,,0,0,0,,Because Shin,\Nyou are still here.
+Dialogue: 0,0:59:49.26,0:59:53.52,Default,,0,0,0,,I wanted to protect the\Nworld you were in, Shin.
+Dialogue: 0,0:59:57.22,0:59:59.82,Default,,0,0,0,,So, don't give up.
+Dialogue: 0,1:00:00.79,1:00:01.95,Default,,0,0,0,,You can protect it!
+Dialogue: 0,1:00:04.22,1:00:07.69,Default,,0,0,0,,Shin... I...
+Dialogue: 0,1:00:14.32,1:00:16.22,Default,,0,0,0,,Yes, I will...
+Dialogue: 0,1:00:17.92,1:00:18.62,Default,,0,0,0,,Kotori!
+Dialogue: 0,1:00:22.52,1:00:23.42,Default,,0,0,0,,I...
+Dialogue: 0,1:00:25.72,1:00:26.82,Default,,0,0,0,,won't give up!
+Dialogue: 0,1:00:42.02,1:00:42.52,Default,,0,0,0,,Shit!
+Dialogue: 0,1:00:54.84,1:00:56.64,Default,,0,0,0,,Sorry I kept you waiting!
+Dialogue: 0,1:00:58.76,1:00:59.82,Default,,0,0,0,,You're late!
+Dialogue: 0,1:01:04.02,1:01:04.72,Default,,0,0,0,,Alright!
+Dialogue: 0,1:01:05.32,1:01:06.22,Default,,0,0,0,,Let's do this!
+Dialogue: 0,1:01:25.64,1:01:26.54,Default,,0,0,0,,Miko!
+Dialogue: 0,1:01:48.98,1:01:51.36,Default,,0,0,0,,The enemies are slowing down!
+Dialogue: 0,1:01:51.36,1:01:52.32,Default,,0,0,0,,Yes!
+Dialogue: 0,1:01:52.32,1:01:52.95,Default,,0,0,0,,We can do it!
+Dialogue: 0,1:02:03.12,1:02:04.02,Default,,0,0,0,,Yo.
+Dialogue: 0,1:02:05.75,1:02:06.85,Default,,0,0,0,,We did it.
+Dialogue: 0,1:02:09.04,1:02:09.84,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:02:12.75,1:02:16.23,Default,,0,0,0,,We lost signal one by one with\Nthe Almatic units we sent.
+Dialogue: 0,1:02:16.99,1:02:21.00,Default,,0,0,0,,Those don't seem to\Nknow their places.
+Dialogue: 0,1:02:22.11,1:02:25.52,Default,,0,0,0,,Drop that on a\Npopulated area of our world.
+Dialogue: 0,1:02:26.46,1:02:27.22,Default,,0,0,0,,As you order!
+Dialogue: 0,1:02:41.52,1:02:42.21,Default,,0,0,0,,Hey!
+Dialogue: 0,1:02:42.21,1:02:42.92,Default,,0,0,0,,What happened!?
+Dialogue: 0,1:02:42.92,1:02:43.82,Default,,0,0,0,,Are you okay!?
+Dialogue: 0,1:02:45.18,1:02:46.07,Default,,0,0,0,,Don't tell me...
+Dialogue: 0,1:02:47.22,1:02:49.02,Default,,0,0,0,,An emergency has occurred!
+Dialogue: 0,1:02:55.72,1:02:56.97,Default,,0,0,0,,What is that...
+Dialogue: 0,1:03:07.53,1:03:09.62,Default,,0,0,0,,What an amazing view.
+Dialogue: 0,1:03:15.32,1:03:17.39,Default,,0,0,0,,We got the estimated death toll.
+Dialogue: 0,1:03:18.09,1:03:19.13,Default,,0,0,0,,200.000
+Dialogue: 0,1:03:19.13,1:03:20.64,Default,,0,0,0,,No, even 300.000
+Dialogue: 0,1:03:21.25,1:03:23.02,Default,,0,0,0,,As we collect the information...
+Dialogue: 0,1:03:23.02,1:03:24.22,Default,,0,0,0,,Tokyo is already...
+Dialogue: 0,1:03:25.21,1:03:26.91,Default,,0,0,0,,A mass "Sudden Death"
+Dialogue: 0,1:03:27.37,1:03:29.87,Default,,0,0,0,,It suggests a large disaster\Nin the relative world.
+Dialogue: 0,1:03:30.53,1:03:32.92,Default,,0,0,0,,They destroy their own world?
+Dialogue: 0,1:03:37.31,1:03:38.85,Default,,0,0,0,,From the Official Residence.
+Dialogue: 0,1:03:41.83,1:03:42.53,Default,,0,0,0,,Yes.
+Dialogue: 0,1:03:42.92,1:03:43.92,Default,,0,0,0,,I see.
+Dialogue: 0,1:03:44.27,1:03:47.61,Default,,0,0,0,,They are working together\Nwith Izumi Heavy Industries.
+Dialogue: 0,1:03:53.96,1:03:55.66,Default,,0,0,0,,Understood.
+Dialogue: 0,1:04:03.54,1:04:04.60,Default,,0,0,0,,We are back.
+Dialogue: 0,1:04:11.91,1:04:17.11,Default,,0,0,0,,Times have changed drastically.\NThey are keeping a whole nation as hostage.
+Dialogue: 0,1:04:17.11,1:04:22.42,Default,,0,0,0,,The brutal actions of the Principality of\NJapan require immediate countermeasures.
+Dialogue: 0,1:04:22.88,1:04:25.50,Default,,0,0,0,,The government formally\Nrequested our cooperation.
+Dialogue: 0,1:04:25.98,1:04:28.65,Default,,0,0,0,,It seems that we are the\Nonly ones who can do anything.
+Dialogue: 0,1:04:28.93,1:04:30.75,Default,,0,0,0,,We need to move tonight.
+Dialogue: 0,1:04:31.36,1:04:34.99,Default,,0,0,0,,Kakitsuka, sorry for hurrying you,\Nbut is the plan ready?
+Dialogue: 0,1:04:35.47,1:04:36.89,Default,,0,0,0,,More or less, yes.
+Dialogue: 0,1:04:37.65,1:04:42.13,Default,,0,0,0,,Although the special weapon is not\Nentirely done, I'll do my best to prepare.
+Dialogue: 0,1:04:42.58,1:04:43.58,Default,,0,0,0,,Understood.
+Dialogue: 0,1:04:44.09,1:04:45.09,Default,,0,0,0,,Shin-kun,
+Dialogue: 0,1:04:45.40,1:04:46.22,Default,,0,0,0,,Jin-kun,
+Dialogue: 0,1:04:46.67,1:04:48.79,Default,,0,0,0,,I'm sorry, but we\Nhave to rely on you.
+Dialogue: 0,1:04:48.79,1:04:49.38,Default,,0,0,0,,Okay!
+Dialogue: 0,1:04:49.87,1:04:50.84,Default,,0,0,0,,Leave it to us!
+Dialogue: 0,1:04:51.74,1:04:53.69,Default,,0,0,0,,Then, the next...
+Dialogue: 0,1:04:53.69,1:04:55.72,Default,,0,0,0,,I will explain this gun.
+Dialogue: 0,1:04:56.27,1:05:00.48,Default,,0,0,0,,When the bullet of this gun hits\Na remote humanoid weapon,
+Dialogue: 0,1:05:00.48,1:05:03.91,Default,,0,0,0,,it sends a destruction program\Nto the brain cells of the 'Fixer'.
+Dialogue: 0,1:05:03.91,1:05:06.72,Default,,0,0,0,,You can break their 'fix' with it.
+Dialogue: 0,1:05:07.28,1:05:09.34,Default,,0,0,0,,Sending that to the brain cells?
+Dialogue: 0,1:05:09.34,1:05:12.22,Default,,0,0,0,,Then, what happens to the\Nconnected 'Fixer' after?
+Dialogue: 0,1:05:15.32,1:05:17.90,Default,,0,0,0,,Shin-kun, Jin-kun, you have\None bullet for each of you.
+Dialogue: 0,1:05:17.90,1:05:21.72,Default,,0,0,0,,Since you only have one chance,\Nuse it only when you are absolutely sure.
+Dialogue: 0,1:05:22.03,1:05:23.44,Default,,0,0,0,,May I interrupt?
+Dialogue: 0,1:05:23.44,1:05:24.44,Default,,0,0,0,,Please.
+Dialogue: 0,1:05:25.11,1:05:27.32,Default,,0,0,0,,Shin-kun, can we\Ntalk for a second?
+Dialogue: 0,1:05:27.94,1:05:29.24,Default,,0,0,0,,Could you come with me?
+Dialogue: 0,1:05:29.55,1:05:30.65,Default,,0,0,0,,Alright.
+Dialogue: 0,1:05:35.45,1:05:39.64,Default,,0,0,0,,In that case, meanwhile, let me\Nexplain these power-up boots.
+Dialogue: 0,1:05:40.29,1:05:41.19,Default,,0,0,0,,Okay.
+Dialogue: 0,1:05:46.31,1:05:47.30,Default,,0,0,0,,It can't be...
+Dialogue: 0,1:05:52.81,1:05:54.11,Default,,0,0,0,,Kotori?
+Dialogue: 0,1:05:55.70,1:05:57.18,Default,,0,0,0,,Is she alive?
+Dialogue: 0,1:05:57.64,1:05:58.86,Default,,0,0,0,,She's dead.
+Dialogue: 0,1:05:59.75,1:06:03.32,Default,,0,0,0,,Only her body is preserved\Nas it was during her life.
+Dialogue: 0,1:06:03.32,1:06:05.32,Default,,0,0,0,,But... why?
+Dialogue: 0,1:06:07.21,1:06:11.22,Default,,0,0,0,,The truth is, I know\Nthis is inhumane.
+Dialogue: 0,1:06:11.89,1:06:15.04,Default,,0,0,0,,However, I didn't want to lose Kotori.
+Dialogue: 0,1:06:16.51,1:06:19.01,Default,,0,0,0,,Your father, Hazama Genji,
+Dialogue: 0,1:06:19.02,1:06:22.68,Default,,0,0,0,,he was researching the cause of\Nthe "Sudden Death", did you know that?
+Dialogue: 0,1:06:23.22,1:06:24.12,Default,,0,0,0,,Yes.
+Dialogue: 0,1:06:24.77,1:06:26.77,Default,,0,0,0,,But as for the details...
+Dialogue: 0,1:06:27.56,1:06:33.83,Default,,0,0,0,,After his wife's, your mom's\N"Sudden Death", he was lost in sorrow.
+Dialogue: 0,1:06:34.39,1:06:39.22,Default,,0,0,0,,At the same time, he was\Nafraid of losing you the same way.
+Dialogue: 0,1:06:39.93,1:06:41.03,Default,,0,0,0,,Me?
+Dialogue: 0,1:06:42.26,1:06:46.10,Default,,0,0,0,,To protect you from that\Nunknown "Sudden Death",
+Dialogue: 0,1:06:46.10,1:06:51.72,Default,,0,0,0,,he devoted himself to his research\Nto get results as soon as possible.
+Dialogue: 0,1:06:52.76,1:06:53.86,Default,,0,0,0,,Dad...
+Dialogue: 0,1:06:54.72,1:06:56.22,Default,,0,0,0,,For my sake...
+Dialogue: 0,1:06:57.15,1:06:57.75,Default,,0,0,0,,But...
+Dialogue: 0,1:06:58.43,1:06:59.24,Default,,0,0,0,,In the end...
+Dialogue: 0,1:06:59.51,1:07:01.53,Default,,0,0,0,,His research was completed.
+Dialogue: 0,1:07:02.86,1:07:06.02,Default,,0,0,0,,He found a way to prevent\Nthe "Sudden Death".
+Dialogue: 0,1:07:06.92,1:07:12.72,Default,,0,0,0,,He created a theory of breaking the\N'link' between the lives of the two worlds.
+Dialogue: 0,1:07:12.72,1:07:13.72,Default,,0,0,0,,My father...?
+Dialogue: 0,1:07:14.08,1:07:18.92,Default,,0,0,0,,Yes, however until now there was no\Nway to carry out his theory.
+Dialogue: 0,1:07:19.21,1:07:20.21,Default,,0,0,0,,But...
+Dialogue: 0,1:07:21.37,1:07:25.52,Default,,0,0,0,,Shin-kun... you can finish his work.
+Dialogue: 0,1:07:30.37,1:07:31.37,Default,,0,0,0,,Kotori...
+Dialogue: 0,1:07:41.52,1:07:42.12,Default,,0,0,0,,Yo.
+Dialogue: 0,1:07:46.61,1:07:51.32,Default,,0,0,0,,I heard from Kakitsuka-san that\Nyour father was a great scientist.
+Dialogue: 0,1:07:51.32,1:07:53.01,Default,,0,0,0,,Yeah, I guess...
+Dialogue: 0,1:07:54.37,1:07:57.46,Default,,0,0,0,,Actually, I heard it today\Nfor the first time.
+Dialogue: 0,1:07:57.46,1:07:58.92,Default,,0,0,0,,About what Dad was doing.
+Dialogue: 0,1:07:58.92,1:07:59.72,Default,,0,0,0,,Is that so?
+Dialogue: 0,1:08:02.28,1:08:04.28,Default,,0,0,0,,Your father must have\Nbeen amazing as well.
+Dialogue: 0,1:08:04.81,1:08:08.63,Default,,0,0,0,,Humanoid robots,\Ntransfer devices, and such...
+Dialogue: 0,1:08:08.99,1:08:13.39,Default,,0,0,0,,I mean, when he made those,\NI was doubting if they would work.
+Dialogue: 0,1:08:13.94,1:08:16.30,Default,,0,0,0,,I couldn't understand\Na single world of his.
+Dialogue: 0,1:08:16.30,1:08:17.89,Default,,0,0,0,,I was annoyed\Nbecause of it.
+Dialogue: 0,1:08:18.58,1:08:19.88,Default,,0,0,0,,Is that so?
+Dialogue: 0,1:08:20.25,1:08:22.82,Default,,0,0,0,,I'm glad to see your\Nsurprisingly normal response.
+Dialogue: 0,1:08:23.42,1:08:27.17,Default,,0,0,0,,I've misunderstood my father.
+Dialogue: 0,1:08:29.35,1:08:31.85,Default,,0,0,0,,After Mom's death he only\Nlived for his research.
+Dialogue: 0,1:08:32.31,1:08:34.26,Default,,0,0,0,,He didn't come home at all.
+Dialogue: 0,1:08:36.32,1:08:38.82,Default,,0,0,0,,My father was like that too.
+Dialogue: 0,1:08:39.33,1:08:41.11,Default,,0,0,0,,We have that in common.
+Dialogue: 0,1:08:41.62,1:08:43.70,Default,,0,0,0,,He didn't tell anything.
+Dialogue: 0,1:08:45.60,1:08:47.50,Default,,0,0,0,,Would he have told me, if I asked?
+Dialogue: 0,1:08:48.23,1:08:49.65,Default,,0,0,0,,Maybe.
+Dialogue: 0,1:09:01.40,1:09:05.00,Default,,0,0,0,,It seems like we became\Nclose before we noticed.
+Dialogue: 0,1:09:05.82,1:09:08.62,Default,,0,0,0,,Well, because you are me.
+Dialogue: 0,1:09:09.38,1:09:10.38,Default,,0,0,0,,Right.
+Dialogue: 0,1:09:15.15,1:09:16.15,Default,,0,0,0,,Well...
+Dialogue: 0,1:09:16.79,1:09:17.99,Default,,0,0,0,,It's time.
+Dialogue: 0,1:09:20.19,1:09:21.19,Default,,0,0,0,,Let's go!
+Dialogue: 0,1:09:40.05,1:09:41.27,Default,,0,0,0,,We believe in you!
+Dialogue: 0,1:09:42.16,1:09:42.96,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:09:56.09,1:09:58.99,Default,,0,0,0,,Kids, you are our only hope.
+Dialogue: 0,1:10:10.69,1:10:13.72,Default,,0,0,0,,Is this the other Japan?
+Dialogue: 0,1:10:18.10,1:10:19.00,Default,,0,0,0,,Let's go!
+Dialogue: 0,1:10:19.00,1:10:20.10,Default,,0,0,0,,Okay!
+Dialogue: 0,1:10:49.79,1:10:51.44,Default,,0,0,0,,Not a soul in sight.
+Dialogue: 0,1:10:51.44,1:10:54.55,Default,,0,0,0,,Going outside at night\Nas a citizen is a felony.
+Dialogue: 0,1:10:54.55,1:10:55.82,Default,,0,0,0,,So that's why...
+Dialogue: 0,1:10:56.36,1:10:58.62,Default,,0,0,0,,That's the kind of world here.
+Dialogue: 0,1:11:20.58,1:11:21.92,Default,,0,0,0,,Why so many?
+Dialogue: 0,1:11:23.09,1:11:25.62,Default,,0,0,0,,Leave it to me. I'll distract them.
+Dialogue: 0,1:11:48.82,1:11:49.82,Default,,0,0,0,,They took the bait!
+Dialogue: 0,1:12:06.17,1:12:06.79,Default,,0,0,0,,Go!
+Dialogue: 0,1:12:26.18,1:12:27.17,Default,,0,0,0,,This is...
+Dialogue: 0,1:12:28.03,1:12:29.63,Default,,0,0,0,,the Princess' Castle!
+Dialogue: 0,1:12:31.73,1:12:34.32,Default,,0,0,0,,Let me guide you from here.
+Dialogue: 0,1:12:43.75,1:12:47.10,Default,,0,0,0,,The current Princess as well is\Nmanipulated by the nobles, right?
+Dialogue: 0,1:12:47.11,1:12:48.92,Default,,0,0,0,,Yes, probably she is.
+Dialogue: 0,1:12:50.37,1:12:51.37,Default,,0,0,0,,I see...
+Dialogue: 0,1:12:52.01,1:12:53.52,Default,,0,0,0,,The new Princess too...
+Dialogue: 0,1:12:55.76,1:12:58.93,Default,,0,0,0,,The nobles' room is behind\Nthe Princess'.
+Dialogue: 0,1:12:59.29,1:13:00.62,Default,,0,0,0,,We can't avoid it.
+Dialogue: 0,1:13:01.74,1:13:02.62,Default,,0,0,0,,Understood!
+Dialogue: 0,1:13:23.38,1:13:26.12,Italic,,0,0,0,,Charging is 90% done.
+Dialogue: 0,1:13:29.46,1:13:31.02,Default,,0,0,0,,Hey, Miko Nee-sama.
+Dialogue: 0,1:13:32.17,1:13:33.87,Default,,0,0,0,,So you came back.
+Dialogue: 0,1:13:36.02,1:13:37.04,Default,,0,0,0,,What a pity.
+Dialogue: 0,1:13:37.53,1:13:39.20,Default,,0,0,0,,It was you,
+Dialogue: 0,1:13:39.58,1:13:40.22,Default,,0,0,0,,Riko.
+Dialogue: 0,1:13:41.23,1:13:44.82,Default,,0,0,0,,Has she done the 'fix'\Nwith the nobles already?
+Dialogue: 0,1:13:47.92,1:13:51.89,Default,,0,0,0,,Just now, that uprising,\Nwas it your doing?
+Dialogue: 0,1:13:52.53,1:13:55.23,Default,,0,0,0,,Your 'Fixer', Kotoko...
+Dialogue: 0,1:13:56.01,1:13:57.81,Default,,0,0,0,,Kotori was killed!
+Dialogue: 0,1:13:59.05,1:14:04.31,Default,,0,0,0,,If it weren't for us, that Kotoko\Nwould still pollute this country.
+Dialogue: 0,1:14:04.32,1:14:07.32,Default,,0,0,0,,She wasn't fit for the throne.
+Dialogue: 0,1:14:07.72,1:14:09.62,Default,,0,0,0,,It's only natural\Nshe was killed.
+Dialogue: 0,1:14:12.24,1:14:12.96,Default,,0,0,0,,Riko.
+Dialogue: 0,1:14:15.81,1:14:16.71,Default,,0,0,0,,Let it be.
+Dialogue: 0,1:15:01.59,1:15:04.10,Charging,,0,0,0,,Charging is 95% done.
+Dialogue: 0,1:15:04.28,1:15:06.71,Default,,0,0,0,,Easy, you are too easy.
+Dialogue: 0,1:15:07.16,1:15:11.62,Default,,0,0,0,,How dare you petty people\Ntry to challenge us?
+Dialogue: 0,1:15:13.64,1:15:14.54,Default,,0,0,0,,Miko!
+Dialogue: 0,1:15:25.97,1:15:27.62,Default,,0,0,0,,So annoying.
+Dialogue: 0,1:15:27.62,1:15:30.24,Default,,0,0,0,,Fuck, she's strong...
+Dialogue: 0,1:15:30.24,1:15:33.74,Default,,0,0,0,,Right now, Riko is performing\Na 'fix' with all the nobles.
+Dialogue: 0,1:15:33.74,1:15:36.32,Default,,0,0,0,,Her power is getting\Nstronger as a result.
+Dialogue: 0,1:15:36.32,1:15:37.95,Default,,0,0,0,,Is it even possible?
+Dialogue: 0,1:15:38.41,1:15:43.02,Default,,0,0,0,,Yes, and it seems like, that\Ndestroyed Riko's personality.
+Dialogue: 0,1:15:43.90,1:15:45.20,Default,,0,0,0,,The Riko we knew...
+Dialogue: 0,1:15:45.85,1:15:46.76,Default,,0,0,0,,is gone.
+Dialogue: 0,1:15:50.97,1:15:53.97,Charging,,0,0,0,,Charging is 98% done.
+Dialogue: 0,1:15:54.82,1:15:56.82,Default,,0,0,0,,What... is that!?
+Dialogue: 0,1:15:58.63,1:16:01.92,Default,,0,0,0,,The time is almost here,\Nplease leave us alone.
+Dialogue: 0,1:16:01.92,1:16:05.26,Default,,0,0,0,,Soon we will take the next step.
+Dialogue: 0,1:16:05.26,1:16:08.12,Default,,0,0,0,,And get a new world!
+Dialogue: 0,1:16:08.82,1:16:11.72,Charging,,0,0,0,,Charging is 99% done.
+Dialogue: 0,1:16:12.80,1:16:15.12,Default,,0,0,0,,Shin, it's bad.
+Dialogue: 0,1:16:15.66,1:16:17.48,Default,,0,0,0,,That thing, behind Riko...
+Dialogue: 0,1:16:18.14,1:16:19.52,Default,,0,0,0,,is a transfer device.
+Dialogue: 0,1:16:20.87,1:16:24.22,Default,,0,0,0,,Riko is starting it up\Nwith her own energy.
+Dialogue: 0,1:16:24.47,1:16:25.37,Default,,0,0,0,,What will happen?
+Dialogue: 0,1:16:25.65,1:16:28.76,Default,,0,0,0,,I'm afraid that\Neverything in this dome...
+Dialogue: 0,1:16:28.76,1:16:31.04,Default,,0,0,0,,will be transported to Shin's world.
+Dialogue: 0,1:16:31.04,1:16:32.47,Default,,0,0,0,,What the hell...
+Dialogue: 0,1:16:33.45,1:16:36.15,Charging,,0,0,0,,Charging is 100% done.
+Dialogue: 0,1:16:47.22,1:16:48.12,Default,,0,0,0,,Yes!
+Dialogue: 0,1:16:51.92,1:16:54.19,Default,,0,0,0,,What... is that?
+Dialogue: 0,1:17:01.82,1:17:04.22,Default,,0,0,0,,Fuck, what's going on?
+Dialogue: 0,1:17:10.02,1:17:11.15,Default,,0,0,0,,Excuse me!
+Dialogue: 0,1:17:11.61,1:17:15.04,Default,,0,0,0,,There's... an unusual\Nsituation in Shinjuku!
+Dialogue: 0,1:17:20.92,1:17:23.32,Default,,0,0,0,,What the hell... is that?
+Dialogue: 0,1:17:27.13,1:17:29.53,Default,,0,0,0,,Fuck... what should I do...
+Dialogue: 0,1:17:36.63,1:17:37.43,Default,,0,0,0,,Jin!
+Dialogue: 0,1:17:44.04,1:17:45.46,Default,,0,0,0,,So that's how it is...
+Dialogue: 0,1:17:45.47,1:17:47.72,Default,,0,0,0,,What a disgusting Alma.
+Dialogue: 0,1:17:47.72,1:17:48.92,Default,,0,0,0,,Just like you!
+Dialogue: 0,1:17:55.58,1:17:57.44,Default,,0,0,0,,What kind of move is that!?
+Dialogue: 0,1:18:04.32,1:18:05.01,Default,,0,0,0,,Now!
+Dialogue: 0,1:18:14.95,1:18:15.95,Default,,0,0,0,,Is that...
+Dialogue: 0,1:18:16.21,1:18:17.22,Default,,0,0,0,,No way...
+Dialogue: 0,1:18:17.45,1:18:18.42,Default,,0,0,0,,Fuck!
+Dialogue: 0,1:18:20.43,1:18:21.27,Default,,0,0,0,,Miko!
+Dialogue: 0,1:18:26.56,1:18:30.22,Default,,0,0,0,,You really think you can\Nwin against us with that!?
+Dialogue: 0,1:18:31.97,1:18:34.41,Default,,0,0,0,,Did she make a 'fix'\Nwith all the nobles?
+Dialogue: 0,1:18:34.42,1:18:35.62,Default,,0,0,0,,How reckless.
+Dialogue: 0,1:18:36.06,1:18:40.00,Default,,0,0,0,,Yeah, but we can\Nwin with this guy.
+Dialogue: 0,1:18:40.46,1:18:42.36,Default,,0,0,0,,She stopped it just now with ease.
+Dialogue: 0,1:18:43.15,1:18:43.68,Default,,0,0,0,,Jin.
+Dialogue: 0,1:18:44.03,1:18:44.62,Default,,0,0,0,,What?
+Dialogue: 0,1:18:45.51,1:18:48.51,Default,,0,0,0,,For the next hit... let me do it.
+Dialogue: 0,1:18:51.74,1:18:54.04,Default,,0,0,0,,If you want to do it,\NI'm doing it as well.
+Dialogue: 0,1:18:54.04,1:18:55.72,Default,,0,0,0,,We have the same life anyways.
+Dialogue: 0,1:18:58.09,1:18:59.70,Default,,0,0,0,,Let's protect the world!
+Dialogue: 0,1:19:11.33,1:19:12.83,Default,,0,0,0,,You're in our way!
+Dialogue: 0,1:19:21.06,1:19:22.06,Default,,0,0,0,,Annoying!
+Dialogue: 0,1:19:35.27,1:19:37.27,Default,,0,0,0,,You all are annoying!
+Dialogue: 0,1:19:47.88,1:19:48.88,Default,,0,0,0,,Jin!
+Dialogue: 0,1:19:50.56,1:19:51.66,Default,,0,0,0,,I won't let you!
+Dialogue: 0,1:19:53.57,1:19:54.94,Default,,0,0,0,,Your turn!
+Dialogue: 0,1:19:56.96,1:19:58.21,Default,,0,0,0,,I...
+Dialogue: 0,1:19:58.22,1:20:00.11,Default,,0,0,0,,I won't give up\Non my world!
+Dialogue: 0,1:20:40.73,1:20:41.43,Default,,0,0,0,,Miko!
+Dialogue: 0,1:20:41.43,1:20:41.93,Default,,0,0,0,,Shin!
+Dialogue: 0,1:21:31.65,1:21:34.35,Default,,0,0,0,,Is it... over?
+Dialogue: 0,1:21:40.72,1:21:41.72,Default,,0,0,0,,Riko...
+Dialogue: 0,1:21:55.68,1:21:58.07,Default,,0,0,0,,Who am I?
+Dialogue: 0,1:21:58.95,1:22:00.95,Default,,0,0,0,,You are Riko.
+Dialogue: 0,1:22:01.77,1:22:03.37,Default,,0,0,0,,Right.
+Dialogue: 0,1:22:03.66,1:22:04.56,Default,,0,0,0,,Riko.
+Dialogue: 0,1:22:05.44,1:22:07.44,Default,,0,0,0,,I am Princess Riko.
+Dialogue: 0,1:22:09.06,1:22:11.21,Default,,0,0,0,,No, just an ordinary Riko.
+Dialogue: 0,1:22:13.33,1:22:14.83,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,1:22:15.47,1:22:18.15,Default,,0,0,0,,Who are you? You arrogant prick.
+Dialogue: 0,1:22:19.83,1:22:22.04,Default,,0,0,0,,Your 'Fixer' is gone.
+Dialogue: 0,1:22:23.32,1:22:25.81,Default,,0,0,0,,Gone? That can't be.
+Dialogue: 0,1:22:26.72,1:22:29.08,Default,,0,0,0,,I feel it in myself...
+Dialogue: 0,1:22:31.70,1:22:34.38,Default,,0,0,0,,No... I'm...
+Dialogue: 0,1:22:34.92,1:22:36.30,Default,,0,0,0,,No, it's not...
+Dialogue: 0,1:22:36.75,1:22:38.23,Default,,0,0,0,,I haven't finished it yet.
+Dialogue: 0,1:22:38.23,1:22:41.52,Default,,0,0,0,,What's inside you is the\Nnobles' cached data...
+Dialogue: 0,1:22:41.12,1:22:43.02,Top,,0,0,0,,I... in this world, I-
+Dialogue: 0,1:22:44.83,1:22:46.53,Default,,0,0,0,,This world...
+Dialogue: 0,1:22:47.09,1:22:48.09,Default,,0,0,0,,Huh?
+Dialogue: 0,1:22:48.54,1:22:49.91,Default,,0,0,0,,What should I do?
+Dialogue: 0,1:22:50.11,1:22:53.92,Default,,0,0,0,,Riko, you are exhausted.
+Dialogue: 0,1:22:53.92,1:22:55.72,Default,,0,0,0,,It's time to end this.
+Dialogue: 0,1:22:56.00,1:22:57.20,Default,,0,0,0,,I...
+Dialogue: 0,1:22:57.70,1:22:59.12,Default,,0,0,0,,We...!
+Dialogue: 0,1:22:59.12,1:23:01.92,Default,,0,0,0,,Stop it! Stop it!
+Dialogue: 0,1:23:10.03,1:23:12.34,Default,,0,0,0,,Resetting memory record.
+Dialogue: 0,1:23:14.51,1:23:16.86,Default,,0,0,0,,Resetting memory record.
+Dialogue: 0,1:23:19.41,1:23:21.66,Default,,0,0,0,,Resetting memory record.
+Dialogue: 0,1:23:30.50,1:23:33.20,Default,,0,0,0,,Nice to meet you, Miko Nee-sama.
+Dialogue: 0,1:23:38.92,1:23:41.34,Default,,0,0,0,,What's wrong, Miko Nee-sama?
+Dialogue: 0,1:23:44.27,1:23:47.27,Default,,0,0,0,,Welcome back, Riko!
+Dialogue: 0,1:24:20.34,1:24:21.34,Default,,0,0,0,,Shin.
+Dialogue: 0,1:24:24.41,1:24:27.81,Default,,0,0,0,,We still have a final mission.
+Dialogue: 0,1:24:29.20,1:24:30.40,Default,,0,0,0,,Time to go.
+Dialogue: 0,1:24:31.46,1:24:32.46,Default,,0,0,0,,Jin...
+Dialogue: 0,1:24:34.35,1:24:37.70,Default,,0,0,0,,Finish what your father started\Nand cut our lives' 'link'.
+Dialogue: 0,1:24:39.84,1:24:40.64,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:24:43.32,1:24:45.62,Default,,0,0,0,,Farewell. Take care of yourself.
+Dialogue: 0,1:24:47.10,1:24:48.11,Default,,0,0,0,,You too.
+Dialogue: 0,1:25:05.61,1:25:08.41,Default,,0,0,0,,Even after this, I'm you!
+Dialogue: 0,1:25:08.69,1:25:09.59,Default,,0,0,0,,Right.
+Dialogue: 0,1:25:10.26,1:25:11.66,Default,,0,0,0,,I am you.
+Dialogue: 0,1:25:37.18,1:25:39.47,Default,,0,0,0,,Then, let's start...
+Dialogue: 0,1:25:40.38,1:25:42.48,Default,,0,0,0,,separating the two worlds.
+Dialogue: 0,1:25:43.28,1:25:43.98,Default,,0,0,0,,Yeah.
+Dialogue: 0,1:26:08.24,1:26:12.11,Default,,0,0,0,,Maybe, that's what we\Nwere born for.
+Dialogue: 0,1:26:12.97,1:26:17.27,Default,,0,0,0,,Thank you for giving\Nmeaning to our lives.
+Dialogue: 0,1:27:02.84,1:27:06.35,Gunji,,0,0,0,,[Hazama Gunji]
+Dialogue: 0,1:27:02.84,1:27:06.35,Kiyoko,,0,0,0,,[Hazama Kiyoko]
+Dialogue: 0,1:27:57.42,1:28:00.49,Default,,0,0,0,,[Izumi Kotoko]
+Dialogue: 0,1:28:11.02,1:28:14.52,Default,,0,0,0,,[The end of "Sudden Death"?]\N[Cases are rapidly decreasing]
+Dialogue: 0,1:28:49.72,1:28:50.72,Default,,0,0,0,,Kotori.
+Dialogue: 0,1:28:52.24,1:28:52.84,Default,,0,0,0,,Hm?
+Dialogue: 0,1:28:56.10,1:28:57.74,Default,,0,0,0,,I like you.
+Dialogue: 0,1:28:59.64,1:29:02.02,Song,,0,0,0,,{\c&H80ffff&\i1}kyou mo ikite iru no desu{\i0}{\c}\NI'm still alive today
+Dialogue: 0,1:29:02.02,1:29:06.82,Song,,0,0,0,,{\c&H80ffff&\i1}boku wa boku no mamori kata wo{\i0}{\c}\NHow to protect myself
+Dialogue: 0,1:29:06.82,1:29:10.33,Song,,0,0,0,,{\c&H80ffff&\i1}youyaku shitta no desu{\i0}{\c}\NI'm learning that
+Dialogue: 0,1:29:11.21,1:29:20.16,Default,,0,0,0,,Even If the World Ends Tomorrow\N{\i1}Ashita Sekai ga Owaru toshitemo{\i0}
+Dialogue: 0,1:29:11.21,1:29:20.16,TopItalic,,0,0,0,,Translation was made by\NHina (@LnlyHikikomori)
+Dialogue: 0,1:29:21.22,1:29:23.88,Song,,0,0,0,,{\c&H80ffff&\i1}taikutsu na genjou sore to aijou{\i0}{\c}\NBoring days, and then love
+Dialogue: 0,1:29:23.88,1:29:25.08,Song,,0,0,0,,{\c&H80ffff&\i1}kanjou, dou shiyou{\i0}{\c}\NEmotions? What should I do?
+Dialogue: 0,1:29:25.08,1:29:28.22,Song,,0,0,0,,{\c&H80ffff&\i1}itsu made tatte mo sadamaranai yo{\i0}{\c}\NTime can fly, but I can't settle
+Dialogue: 0,1:29:28.22,1:29:30.96,Song,,0,0,0,,{\c&H80ffff&\i1}boku wa boku na no ni naa{\i0}{\c}\NBut I am who I am
+Dialogue: 0,1:29:30.96,1:29:33.49,Song,,0,0,0,,{\c&H80ffff&\i1}taisetsu na hito mo koi mo ai mo{\i0}{\c}\NSpecial someone, romance, love
+Dialogue: 0,1:29:33.49,1:29:34.88,Song,,0,0,0,,{\c&H80ffff&\i1}sei mo, dou shiyou{\i0}{\c}\NMy nature? What should I do?
+Dialogue: 0,1:29:34.88,1:29:37.92,Song,,0,0,0,,{\c&H80ffff&\i1}itsu made tatte mo mamori kirenai yo{\i0}{\c}\NTime can fly, but I can't hold them
+Dialogue: 0,1:29:37.92,1:29:40.31,Song,,0,0,0,,{\c&H80ffff&\i1}itsuka wa kiete shimau{\i0}{\c}\NThey will disappear someday
+Dialogue: 0,1:29:40.31,1:29:44.98,Song,,0,0,0,,{\c&H80ffff&\i1}yahari boku wa hitori de wa{\i0}{\c}\NAfter all, I'm alone
+Dialogue: 0,1:29:44.98,1:29:50.01,Song,,0,0,0,,{\c&H80ffff&\i1}kakae kirenai mono bakari de{\i0}{\c}\NI can't hold them all
+Dialogue: 0,1:29:50.01,1:29:54.72,Song,,0,0,0,,{\c&H80ffff&\i1}tsuyoku narenai karada ni{\i0}{\c}\NFor a body that can't get strong
+Dialogue: 0,1:29:54.72,1:29:59.12,Song,,0,0,0,,{\c&H80ffff&\i1}tsuyosa wo motomete{\i0}{\c}\NI'm seeking strength
+Dialogue: 0,1:29:59.12,1:30:03.96,Song,,0,0,0,,{\c&H80ffff&\i1}kono tayorinai tsubasa hirogete{\i0}{\c}\NI spread my unreliable wings
+Dialogue: 0,1:30:03.96,1:30:06.44,Song,,0,0,0,,{\c&H80ffff&\i1}mukae ni kitan da yo{\i0}{\c}\NI came to pick you up
+Dialogue: 0,1:30:06.44,1:30:08.87,Song,,0,0,0,,{\c&H80ffff&\i1}ai ni kitan da yo{\i0}{\c}\NI came to meet you
+Dialogue: 0,1:30:08.87,1:30:13.85,Song,,0,0,0,,{\c&H80ffff&\i1}ima wa mada tobenai tori dakedo{\i0}{\c}\NI'm still just a flightless bird
+Dialogue: 0,1:30:13.85,1:30:18.29,Song,,0,0,0,,{\c&H80ffff&\i1}saitei de mo, kimi dake wa mamoreru you ni{\i0}{\c}\NAt the very least, I can protect only you
+Dialogue: 0,1:30:18.86,1:30:23.13,Song,,0,0,0,,{\c&H80ffff&\i1}saitei de mo, kimi dake wa mamoreru you ni{\i0}{\c}\NAt the very least, I can protect only you
+Dialogue: 0,1:30:29.18,1:30:30.56,Song,,0,0,0,,{\c&H80ffff&\i1}yuuutsu na Morning{\i0}{\c}\NGloomy morning
+Dialogue: 0,1:30:30.56,1:30:33.12,Song,,0,0,0,,{\c&H80ffff&\i1}sore to Slow ni kawari hajimeta{\i0}{\c}\NI started to change slowly
+Dialogue: 0,1:30:33.12,1:30:36.17,Song,,0,0,0,,{\c&H80ffff&\i1}itsu made tatte mo waraenai naa{\i0}{\c}\NTime can fly, I can't laugh
+Dialogue: 0,1:30:36.17,1:30:38.54,Song,,0,0,0,,{\c&H80ffff&\i1}sekai ga kusari sou nan da{\i0}{\c}\NSeems like the world is rotting away
+Dialogue: 0,1:30:38.54,1:30:43.11,Song,,0,0,0,,{\c&H80ffff&\i1}kanashii monogatari nante{\i0}{\c}\NAll these sad stories
+Dialogue: 0,1:30:43.12,1:30:48.25,Song,,0,0,0,,{\c&H80ffff&\i1}osanai koro ni kikiakita yo{\i0}{\c}\NI got tired of them when I was young
+Dialogue: 0,1:30:48.25,1:30:52.95,Song,,0,0,0,,{\c&H80ffff&\i1}yasashii dareka no sasayaki de{\i0}{\c}\NSomeone kind whispers me
+Dialogue: 0,1:30:52.95,1:30:57.28,Song,,0,0,0,,{\c&H80ffff&\i1}namida ga deta ima{\i0}{\c}\NI started crying now
+Dialogue: 0,1:30:57.28,1:31:02.22,Song,,0,0,0,,{\c&H80ffff&\i1}mou kakusenai nanika wo kakae{\i0}{\c}\NI have something I can't hide anymore
+Dialogue: 0,1:31:02.22,1:31:04.64,Song,,0,0,0,,{\c&H80ffff&\i1}mukae ni ikun da yo{\i0}{\c}\NI'm coming to pick you up
+Dialogue: 0,1:31:04.64,1:31:07.11,Song,,0,0,0,,{\c&H80ffff&\i1}ai ni ikun da yo{\i0}{\c}\NI'm coming to meet you
+Dialogue: 0,1:31:07.11,1:31:12.10,Song,,0,0,0,,{\c&H80ffff&\i1}ima wa mada tsutaerarenai kedo{\i0}{\c}\NBut I can't express it yet
+Dialogue: 0,1:31:12.10,1:31:16.39,Song,,0,0,0,,{\c&H80ffff&\i1}saiaku de mo, boku dake wa koko ni iru kara{\i0}{\c}\NEven if it comes to the worst, I will be here
+Dialogue: 0,1:31:17.03,1:31:24.82,Song,,0,0,0,,{\c&H80ffff&\i1}saiaku de mo, boku dake wa koko ni iru kara{\i0}{\c}\NEven if it comes to the worst, I will be here
+Dialogue: 0,1:31:25.31,1:31:32.63,Song,,0,0,0,,{\c&H80ffff&\i1}ushinau mono ga kimi da to shitara{\i0}{\c}\NIf you happened to be lost
+Dialogue: 0,1:31:34.07,1:31:37.27,Song,,0,0,0,,{\c&H80ffff&\i1}boku ga sekai no dokoka ni{\i0}{\c}\NSomewhere in the world
+Dialogue: 0,1:31:37.27,1:31:42.27,Song,,0,0,0,,{\c&H80ffff&\i1}kimi dake no ibasho wo tsukutte ageru{\i0}{\c}\NI would make your own place
+Dialogue: 0,1:31:44.68,1:31:52.01,Song,,0,0,0,,{\c&H80ffff&\i1}ushinau mono ga boku da to shitara{\i0}{\c}\NIf I happened to be lost
+Dialogue: 0,1:31:53.46,1:31:58.35,Song,,0,0,0,,{\c&H80ffff&\i1}boku ga kimi wo mamoreta to iu{\i0}{\c}\NI was able to protect you
+Dialogue: 0,1:31:58.36,1:32:05.35,Song,,0,0,0,,{\c&H80ffff&\i1}akashi ni naru deshou{\i0}{\c}\NIt would be a proof for that
+Dialogue: 0,1:32:05.35,1:32:10.17,Song,,0,0,0,,{\c&H80ffff&\i1}kono tayorinai tsubasa hirogete{\i0}{\c}\NI spread my unreliable wings
+Dialogue: 0,1:32:10.17,1:32:12.55,Song,,0,0,0,,{\c&H80ffff&\i1}mukae ni kitan da yo{\i0}{\c}\NI came to pick you up
+Dialogue: 0,1:32:12.55,1:32:15.03,Song,,0,0,0,,{\c&H80ffff&\i1}ai ni kitan da yo{\i0}{\c}\NI came to meet you
+Dialogue: 0,1:32:15.03,1:32:20.09,Song,,0,0,0,,{\c&H80ffff&\i1}ima wa mada tobenai tori dakedo{\i0}{\c}\NI'm still just a flightless bird
+Dialogue: 0,1:32:20.09,1:32:24.24,Song,,0,0,0,,{\c&H80ffff&\i1}saitei de mo, kimi dake wa mamoreru you ni{\i0}{\c}\NAt the very least, I can protect only you
+Dialogue: 0,1:32:24.69,1:32:29.46,Song,,0,0,0,,{\c&H80ffff&\i1}mou kakusenai nanika wo kakae{\i0}{\c}\NI have something I can't hide anymore
+Dialogue: 0,1:32:29.46,1:32:31.99,Song,,0,0,0,,{\c&H80ffff&\i1}mukae ni ikun da yo{\i0}{\c}\NI'm coming to pick you up
+Dialogue: 0,1:32:31.99,1:32:34.43,Song,,0,0,0,,{\c&H80ffff&\i1}ai ni ikun da yo{\i0}{\c}\NI'm coming to meet you
+Dialogue: 0,1:32:34.43,1:32:39.42,Song,,0,0,0,,{\c&H80ffff&\i1}ima wa mada tsutaerarenai kedo{\i0}{\c}\NBut I can't express it yet
+Dialogue: 0,1:32:39.42,1:32:43.59,Song,,0,0,0,,{\c&H80ffff&\i1}saiaku de mo, boku dake wa koko ni iru kara{\i0}{\c}\NEven if it comes to the worst, I will be here
+Dialogue: 0,1:32:44.46,1:32:52.47,Song,,0,0,0,,{\c&H80ffff&\i1}saiaku de mo, boku dake wa koko ni iru kara{\i0}{\c}\NEven if it comes to the worst, I will be here
+Dialogue: 0,1:33:00.40,1:33:02.80,Song,,0,0,0,,{\c&H80ffff&\i1}kyou mo ikite iru no desu{\i0}{\c}\NI'm still alive today
+Dialogue: 0,1:33:02.80,1:33:09.56,Song,,0,0,0,,{\c&H80ffff&\i1}boku wa boku no mamori kata wo shirimashita{\i0}{\c}\NI learnt how to protect myself
+Dialogue: 0,1:33:09.56,1:33:17.77,Song,,0,0,0,,{\c&H80ffff&\i1}soshite kimi no soba ni iru to kimemashita{\i0}{\c}\NAnd I decided to be by your side
+
