@@ -1,0 +1,440 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Title,Arial,26,&H00000000,&H000000FF,&H5FFFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,8,18,18,70,0
+Style: Ep_Title,Arial,14,&H00171620,&H000000FF,&H00E8E8E8,&H00DBFAFE,-1,0,0,0,100,100,0,0,1,1.5,0,3,35,38,18,1
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:15.34,0:00:17.06,Default,Ito,0,0,0,,What is this?!
+Dialogue: 0,0:00:17.06,0:00:17.87,Default,Gen,0,0,0,,Huh?
+Dialogue: 0,0:00:17.87,0:00:19.85,Default,Ito,0,0,0,,It's like we're on a normal date!
+Dialogue: 0,0:00:20.08,0:00:22.62,Default,Gen,0,0,0,,Well, it is a date, more or less.
+Dialogue: 0,0:00:22.62,0:00:25.19,Default,Gen,0,0,0,,We agreed to go to the beach \Nover summer break.
+Dialogue: 0,0:00:23.27,0:00:25.19,Sign,Sign,0,0,0,,{\fs11\blur0.7\fnTimes New Roman\bord0\c&H696B6C&\pos(602,95)}Reiwa\N{\fs8}(Narita Rui)
+Dialogue: 0,0:00:23.27,0:00:25.19,Sign,Sign,0,0,0,,{\fs12\blur0.5\fscx90\fnTimes New Roman\bord0\c&H61676E&\pos(533.333,90)}River fun \N{\fs8}(Narita Rui)
+Dialogue: 0,0:00:25.19,0:00:27.09,Default,Ito,0,0,0,,You're being too casual!
+Dialogue: 0,0:00:27.09,0:00:28.14,Default,Ito,0,0,0,,I'm scared!
+Dialogue: 0,0:00:28.14,0:00:29.74,Default,Ito,0,0,0,,Did you get possessed?!
+Dialogue: 0,0:00:29.74,0:00:31.72,Default,Gen,0,0,0,,Stop freaking out and eat.
+Dialogue: 0,0:00:32.68,0:00:35.15,Default,Gen,0,0,0,,I've been enjoying myself all this time.
+Dialogue: 0,0:00:35.86,0:00:37.20,Default,Gen,0,0,0,,Have you not?
+Dialogue: 0,0:00:37.20,0:00:39.57,Default,Ito,0,0,0,,That's not it.
+Dialogue: 0,0:00:39.57,0:00:40.91,Default,Gen,0,0,0,,Then what?
+Dialogue: 0,0:00:41.79,0:00:45.58,Default,Ito,0,0,0,,You're suddenly doing \Nwonderful boyfriend stuff,
+Dialogue: 0,0:00:45.58,0:00:47.90,Default,Ito,0,0,0,,so my heart's all melty and I'm panicking!
+Dialogue: 0,0:01:05.81,0:01:13.86,Title,Sign,0,0,0,,{\fad(4965,0)\fs30\pos(320,30)\frz-30\t(0,4278,\frz0\fs26}P{\c&H7432D8&}l{\c&H000000&}e{\c&H7432D8&}a{\c&H000000&}s{\c&H7432D8&}e {\c&H000000&}E{\c&H7432D8&}x{\c&H000000&}c{\c&H7432D8&}u{\c&H000000&}s{\c&H7432D8&}e {\c&HAF4072&}My {\c&H7432D8&}Younger {\c&H000000&}Brothers
+Dialogue: 0,0:02:28.52,0:02:33.42,Ep_Title,Sign,0,0,0,,{\fad(0,500)\blur1\3c&HE8E8E8&\3a&H58&\fscx81\2a&HFF&\ko3.5}E{\ko3.5}p{\ko3.5}i{\ko3.5}s{\ko3.5}o{\ko3.5}d{\ko3.5}e {\ko3.5}2{\ko3.5}2{\ko3.5}: {\ko3.5}T{\ko3.5}u{\ko3.5}r{\c&HA27492&\ko3.5}b{\ko3.5}u{\c&H171620&\ko3.5}l{\ko3.5}e{\ko3.5}n{\ko3.5}t {\ko3.5}S{\ko3.5}t{\ko3.5}o{\ko3.5}r{\ko3.5}m {\ko3.5}o{\ko3.5}f {\c&H7339DD&\ko3.5}L{\ko3.5}o{\ko3.5}v{\ko3.5}e
+Dialogue: 0,0:02:27.13,0:02:31.92,Default - Top,Gen,0,0,0,,An aquarium is nice and cool, and you \Ndon't have to worry about sunburn, either.
+Dialogue: 0,0:02:32.51,0:02:33.90,Default - Top,Ito,0,0,0,,Right…
+Dialogue: 0,0:02:33.90,0:02:36.75,Default,Ito,0,0,0,,Seriously, aren't you the \Nperfect gentleman today?
+Dialogue: 0,0:02:36.75,0:02:37.43,Default,Gen,0,0,0,,Yup.
+Dialogue: 0,0:02:37.43,0:02:39.10,Default,Ito,0,0,0,,You've planned things out,
+Dialogue: 0,0:02:39.10,0:02:40.91,Default,Ito,0,0,0,,and you're so considerate, \Nit's like Raku-kun—
+Dialogue: 0,0:02:44.01,0:02:45.91,Default,Ito,0,0,0,,Did you get advice from him?
+Dialogue: 0,0:02:45.91,0:02:47.23,Default,Gen,0,0,0,,No.
+Dialogue: 0,0:02:47.85,0:02:50.05,Default,Gen,0,0,0,,He just wouldn't quit \Ngiving unwanted advice.
+Dialogue: 0,0:02:50.64,0:02:52.71,Default,Gen,0,0,0,,Why'd you have to realize so fast?
+Dialogue: 0,0:02:53.34,0:02:55.46,Default,Gen,0,0,0,,Damn, that's so uncool.
+Dialogue: 0,0:02:58.80,0:03:00.28,Default,Ito,0,0,0,,So you were trying to look cool?
+Dialogue: 0,0:03:00.28,0:03:01.22,Default,Gen,0,0,0,,Shaddap.
+Dialogue: 0,0:03:02.13,0:03:03.22,Default,Ito,0,0,0,,Don't be like that.
+Dialogue: 0,0:03:03.22,0:03:04.46,Default,Ito,0,0,0,,It's cute.
+Dialogue: 0,0:03:05.37,0:03:06.71,Italics,Ito(M),0,0,0,,Hey, Gen.
+Dialogue: 0,0:03:07.13,0:03:09.92,Italics,Ito(M),0,0,0,,We're not a couple yet.
+Dialogue: 0,0:03:10.45,0:03:13.24,Italics,Ito(M),0,0,0,,But you're already trying so hard.
+Dialogue: 0,0:03:13.96,0:03:17.66,Italics,Ito(M),0,0,0,,You're willing to use \Nyour head just for me.
+Dialogue: 0,0:03:18.32,0:03:19.99,Italics,Ito(M),0,0,0,,Gah, I love you!
+Dialogue: 0,0:03:20.82,0:03:23.45,Default,Ito,0,0,0,,Thanks for inviting me today.
+Dialogue: 0,0:03:25.71,0:03:26.60,Default,Gen,0,0,0,,It's no biggie.
+Dialogue: 0,0:03:26.95,0:03:30.36,Default,Gen,0,0,0,,I felt like you were getting stressed \Nout by entrance exams, anyway.
+Dialogue: 0,0:03:30.67,0:03:33.21,Default,Ito,0,0,0,,This has really perked me up.
+Dialogue: 0,0:03:33.21,0:03:34.58,Default,Gen,0,0,0,,I'm glad, then.
+Dialogue: 0,0:03:36.18,0:03:41.43,Italics,Ito(M),0,0,0,,I've really gotten so much from Gen.
+Dialogue: 0,0:03:41.93,0:03:43.47,Italics,Ito(M),0,0,0,,That feeling of being in love.
+Dialogue: 0,0:03:44.15,0:03:47.28,Italics,Ito(M),0,0,0,,And those rare moments \Nthat make your heart race.
+Dialogue: 0,0:03:48.51,0:03:52.60,Italics,Ito(M),0,0,0,,Speaking of, this is \Ntechnically a date, right?
+Dialogue: 0,0:03:54.20,0:03:59.06,Italics,Ito(M),0,0,0,,Dates usually lead to these kinds \Nof close situations, right?
+Dialogue: 0,0:04:02.29,0:04:04.49,Italics,Ito(M),0,0,0,,Well, I could manage holding hands…
+Dialogue: 0,0:04:05.02,0:04:07.54,Italics,Ito(M),0,0,0,,Maybe I should initiate sometimes.
+Dialogue: 0,0:04:08.24,0:04:10.91,Italics,Ito(M),0,0,0,,It's a chance to show him \Nhow I feel through action—
+Dialogue: 0,0:04:11.25,0:04:12.29,Default,Mahiru,0,0,0,,Whoa?!
+Dialogue: 0,0:04:12.29,0:04:14.67,Default,Mahiru,0,0,0,,Boss, is that you?!
+Dialogue: 0,0:04:17.92,0:04:20.21,Default,Mahiru,0,0,0,,I knew it was you!
+Dialogue: 0,0:04:20.21,0:04:22.72,Default,Mahiru,0,0,0,,What are you doing here?
+Dialogue: 0,0:04:22.97,0:04:24.14,Italics,Ito(M),0,0,0,,That was close!
+Dialogue: 0,0:04:25.17,0:04:26.51,Italics,Ito(M),0,0,0,,Wait a sec, this girl…
+Dialogue: 0,0:04:27.08,0:04:30.43,Flashback,Mahiru(Ep20),0,0,0,,I'm gonna fall for you, for real.
+Dialogue: 0,0:04:31.63,0:04:33.23,Default,Gen,0,0,0,,Just taking a walk.
+Dialogue: 0,0:04:34.52,0:04:35.98,Default,Mahiru,0,0,0,,With just your sister?
+Dialogue: 0,0:04:36.23,0:04:38.04,Default,Ito,0,0,0,,We happen to be really good friends!
+Dialogue: 0,0:04:38.04,0:04:40.61,Default,Ito,0,0,0,,Regardless of how others are, \Nthis is how our family works!
+Dialogue: 0,0:04:40.61,0:04:42.68,Default,Mahiru,0,0,0,,I totally get it!
+Dialogue: 0,0:04:42.68,0:04:45.37,Default,Mahiru,0,0,0,,I'm also here with my little brothers!
+Dialogue: 0,0:04:45.37,0:04:47.03,Italics,Ito(M),0,0,0,,She's here with family, too?
+Dialogue: 0,0:04:47.03,0:04:50.04,Default,Mahiru,0,0,0,,The twins are over there.
+Dialogue: 0,0:04:50.04,0:04:52.12,Default,Mahiru,0,0,0,,Yui! Noa!
+Dialogue: 0,0:04:53.82,0:04:55.91,Default,Mahiru,0,0,0,,They're being shy!
+Dialogue: 0,0:04:55.91,0:04:57.37,Default,Mahiru,0,0,0,,Adorbs!
+Dialogue: 0,0:04:57.60,0:04:59.42,Default,Gen,0,0,0,,We're gonna get going.
+Dialogue: 0,0:04:59.42,0:05:02.74,Default,Mahiru,0,0,0,,Wait! There's one more!
+Dialogue: 0,0:05:02.74,0:05:04.93,Default,Mahiru,0,0,0,,He's also ultra cute!
+Dialogue: 0,0:05:05.51,0:05:09.67,Default,Mahiru,0,0,0,,This is Kou-kun! He's two years younger, \Nso he's in second year of middle school.
+Dialogue: 0,0:05:13.34,0:05:16.39,Default,Mahiru,0,0,0,,Come on, Kou-kun. Introduce yourself.
+Dialogue: 0,0:05:16.39,0:05:18.77,Default,Kou,0,0,0,,Nice. To. Meet. You.
+Dialogue: 0,0:05:16.54,0:05:17.06,Sign,Sign,0,0,0,,{\an7\fnImpact\fs25\fscx110\frz22.7\c&HB82C51&\bord1.5\shad1\3c&H9F91A9&\4c&H4D6275&\pos(8.762,67.809)}Nice.
+Dialogue: 0,0:05:17.06,0:05:17.44,Sign,Sign,0,0,0,,{\an7\fnImpact\fs25\fscx110\frz22.7\c&HB82C51&\bord1.5\shad1\3c&H9F91A9&\4c&H4D6275&\pos(8.762,67.809)}Nice. To.
+Dialogue: 0,0:05:17.44,0:05:17.81,Sign,Sign,0,0,0,,{\an7\fnImpact\fs25\fscx110\frz22.7\c&HB82C51&\bord1.5\shad1\3c&H9F91A9&\4c&H4D6275&\pos(8.762,67.809)}Nice. To. Meet.
+Dialogue: 0,0:05:17.81,0:05:18.77,Sign,Sign,0,0,0,,{\an7\fnImpact\fs25\fscx110\frz22.7\c&HB82C51&\bord1.5\shad1\3c&H9F91A9&\4c&H4D6275&\pos(8.762,67.809)}Nice. To. Meet. You.
+Dialogue: 0,0:05:18.99,0:05:21.94,Default,Ito,0,0,0,,That's a sca—very sweet little \Nbrother you've got there.
+Dialogue: 0,0:05:21.94,0:05:23.75,Default,Mahiru,0,0,0,,Right?! Right?!
+Dialogue: 0,0:05:23.75,0:05:26.53,Default,Mahiru,0,0,0,,I think they're just \Nthe cutest in the world!
+Dialogue: 0,0:05:26.53,0:05:30.28,Default,Mahiru,0,0,0,,Our parents work a lot and \Nthey're not home often,
+Dialogue: 0,0:05:30.28,0:05:34.62,Default,Mahiru,0,0,0,,so I've been taking care \Nof these kids all along,
+Dialogue: 0,0:05:34.62,0:05:37.01,Default,Mahiru,0,0,0,,and I just love them to pieces!
+Dialogue: 0,0:05:39.17,0:05:41.77,Default,Ito,0,0,0,,I love that so much!
+Dialogue: 0,0:05:41.77,0:05:42.75,Default,Ito,0,0,0,,Um…
+Dialogue: 0,0:05:42.75,0:05:45.19,Default,Mahiru,0,0,0,,I'm Mahiru! But you can call me Mahirun.
+Dialogue: 0,0:05:45.19,0:05:46.30,Default,Ito,0,0,0,,Mahirun!
+Dialogue: 0,0:05:46.30,0:05:47.95,Default,Mahiru,0,0,0,,Yo!
+Dialogue: 0,0:05:48.38,0:05:51.18,Italics,Ito(M),0,0,0,,I wasn't sure how to \Nfeel about her before,
+Dialogue: 1,0:05:51.18,0:05:54.59,Italics,Ito(M),0,0,0,,but what a wonderful young lady!
+Dialogue: 0,0:05:53.08,0:05:55.66,Sign,Sign,0,0,0,,{\an2\fs24\fad(167,160)\fnComic Sans MS\c&H2A2629&\3c&HEEF1F5&\pos(317.333,297.81)}*Guardian Mode Activated
+Dialogue: 0,0:05:54.59,0:05:55.66,Default - Top,Gen,0,0,0,,Hey.
+Dialogue: 0,0:05:55.66,0:05:57.52,Default,Gen,0,0,0,,What're you getting all chummy for?
+Dialogue: 0,0:05:57.52,0:05:58.19,Default,Gen,0,0,0,,We're leaving.
+Dialogue: 0,0:05:58.43,0:06:00.11,Default,Mahiru,0,0,0,,Already?
+Dialogue: 0,0:06:00.59,0:06:02.08,Default,Mahiru,0,0,0,,Oh, I get it.
+Dialogue: 0,0:06:02.08,0:06:05.11,Default,Mahiru,0,0,0,,You're worried your older sister's \Ngonna get her heart stolen
+Dialogue: 0,0:06:05.11,0:06:06.09,Default,Mahiru,0,0,0,,by my little brothers.
+Dialogue: 0,0:06:06.09,0:06:06.56,Default,Ito,0,0,0,,Tee-hee!
+Dialogue: 0,0:06:06.56,0:06:07.74,Default,Gen,0,0,0,,What?!
+Dialogue: 0,0:06:07.74,0:06:08.90,Default,Gen,0,0,0,,Why the hell would you think—
+Dialogue: 0,0:06:08.90,0:06:11.45,Default,Kou,0,0,0,,Hey. Lamppost.
+Dialogue: 0,0:06:11.68,0:06:15.46,Default,Kou,0,0,0,,You watch your tone when \Nyou talk to our Mahiru.
+Dialogue: 0,0:06:15.46,0:06:16.58,Default,Kou,0,0,0,,Wanna go?
+Dialogue: 0,0:06:16.87,0:06:18.71,Default,Kou,0,0,0,,I'll make you weep.
+Dialogue: 0,0:06:31.99,0:06:36.05,Default,Mahiru,0,0,0,,Kou's in the volleyball club, so I'm \Nimpressed the boss can hold his own.
+Dialogue: 0,0:06:36.05,0:06:39.55,Default,Ito,0,0,0,,Um, so I was wondering if I could\N verify something with you.
+Dialogue: 0,0:06:39.55,0:06:40.52,Default,Mahiru,0,0,0,,Go ahead!
+Dialogue: 0,0:06:40.80,0:06:45.52,Default,Ito,0,0,0,,Cameras are off. Do you actually \Nhave any feelings for Gen?
+Dialogue: 0,0:06:45.52,0:06:47.62,Default,Mahiru,0,0,0,,Oh no, no, not at all!
+Dialogue: 0,0:06:47.62,0:06:51.33,Default,Mahiru,0,0,0,,My ideal guy is totally \Nthe white horse prince type!
+Dialogue: 0,0:06:52.10,0:06:54.78,Italics,Ito(M),0,0,0,,Does she mean "prince on a white horse"?
+Dialogue: 0,0:06:55.00,0:06:57.91,Default,Mahiru,0,0,0,,I really was just messing \Nwith him the other day.
+Dialogue: 0,0:06:57.91,0:07:01.40,Default,Mahiru,0,0,0,,For someone in a service job, \Nhe always looks so damn scary.
+Dialogue: 0,0:07:01.40,0:07:04.03,Default,Mahiru,0,0,0,,I was wondering if I could \Nsoften him up a bit.
+Dialogue: 0,0:07:04.03,0:07:06.92,Default,Ito,0,0,0,,But Gen also has his princely moments.
+Dialogue: 0,0:07:06.92,0:07:10.21,Default,Mahiru,0,0,0,,Really? Well, I've never seen him smile.
+Dialogue: 0,0:07:10.21,0:07:13.56,Default,Mahiru,0,0,0,,He doesn't get any jokes, and \Nhe can't carry a conversation.
+Dialogue: 0,0:07:13.56,0:07:16.67,Italics,Ito(M),0,0,0,,How are his social optics so bad?!
+Dialogue: 0,0:07:17.10,0:07:19.56,Default,Ito,0,0,0,,He does have some \Nunexpectedly good sides to him!
+Dialogue: 0,0:07:19.56,0:07:21.98,Default,Ito,0,0,0,,He's got two whole friends,
+Dialogue: 0,0:07:22.32,0:07:25.98,Default,Ito,0,0,0,,and he grins when his favorite \Ndishes are served at meal time.
+Dialogue: 0,0:07:25.98,0:07:28.76,Default,Ito,0,0,0,,He'll go out wearing mismatched socks,
+Dialogue: 0,0:07:28.76,0:07:32.74,Default,Ito,0,0,0,,and he collects the Bread \NFestival stickers every spring.
+Dialogue: 0,0:07:34.66,0:07:36.39,Default,Mahiru,0,0,0,,I really didn't expect that!
+Dialogue: 0,0:07:36.39,0:07:39.17,Default,Mahiru,0,0,0,,Far cry from a prince, though—
+Dialogue: 0,0:07:38.34,0:07:39.57,Default - Top,Ito,0,0,0,,Wait.
+Dialogue: 0,0:07:40.35,0:07:43.07,Default,Ito,0,0,0,,I'll think of something where \Nhe was cool and kind…
+Dialogue: 0,0:07:43.93,0:07:48.79,Default,Ito,0,0,0,,Think… Think…
+Dialogue: 0,0:07:48.79,0:07:51.46,Italics,Mahiru(M),0,0,0,,Wow, she's really pushing this.
+Dialogue: 0,0:07:51.46,0:07:54.18,Italics,Mahiru(M),0,0,0,,Wait, is she trying to get \Nthe two of us together?
+Dialogue: 0,0:07:54.60,0:07:55.97,Italics,Mahiru(M),0,0,0,,Sorry, but I really can't!
+Dialogue: 0,0:07:55.97,0:07:57.70,Italics,Mahiru(M),0,0,0,,No matter how well you spin it,
+Dialogue: 0,0:07:57.70,0:08:00.43,Italics,Mahiru(M),0,0,0,,he's missing that certain pleasant touch.
+Dialogue: 0,0:08:00.43,0:08:04.94,Italics,Mahiru(M),0,0,0,,He'd be my first boyfriend and \NI don't want to compromise.
+Dialogue: 0,0:08:03.14,0:08:04.37,Default - Top,Kou,0,0,0,,Mahiru, watch out!
+Dialogue: 0,0:08:04.94,0:08:05.94,Default,Kou,0,0,0,,Above you!
+Dialogue: 0,0:08:20.36,0:08:21.60,Default,Gen,0,0,0,,Are you okay?
+Dialogue: 0,0:08:22.87,0:08:26.84,Default,Gen,0,0,0,,Sorry, I only wanted to \Nhumor him a little bit.
+Dialogue: 0,0:08:29.28,0:08:30.15,Default,Gen,0,0,0,,Can you sit up?
+Dialogue: 0,0:08:31.46,0:08:32.63,Default,Mahiru,0,0,0,,Y-Yes.
+Dialogue: 0,0:08:32.99,0:08:33.78,Italics,Ito(M),0,0,0,,What's this?
+Dialogue: 0,0:08:34.60,0:08:36.92,Italics,Ito(M),0,0,0,,What's this? What's this? What's this?
+Dialogue: 0,0:08:37.23,0:08:38.16,Italics,Ito(M),0,0,0,,What's this?!
+Dialogue: 0,0:08:41.89,0:08:46.14,Sign,Sign,0,0,0,,{\fs6\fax0.15\bord0\c&HCEE0F3&\frz340.9\move(535.619,251.81,501.857,219.19)}Restaurant
+Dialogue: 0,0:08:43.99,0:08:46.14,Default,Gen,0,0,0,,Hibiya Mahiru.
+Dialogue: 0,0:08:46.14,0:08:48.48,Default,Gen,0,0,0,,I've got something to say to you.
+Dialogue: 0,0:08:49.83,0:08:51.28,Default,Female Coworker,0,0,0,,Sorry about that!
+Dialogue: 0,0:08:51.28,0:08:53.59,Default,Mahiru,0,0,0,,Are you gonna tell me you love me?!
+Dialogue: 0,0:08:53.59,0:08:56.24,Default,Gen,0,0,0,,How many times have you \Nscrewed up the orders today?!
+Dialogue: 0,0:08:56.50,0:08:58.45,Default,Mahiru,0,0,0,,Oh, that's it?!
+Dialogue: 0,0:08:58.45,0:09:01.57,Default,Gen,0,0,0,,What else would I possibly \Nbe talking to you about?!
+Dialogue: 0,0:09:01.57,0:09:03.84,Italics,Ito(M),0,0,0,,I'm probably reading too much into this.
+Dialogue: 0,0:09:03.84,0:09:05.25,Italics,Ito(M),0,0,0,,Pretty sure last we talked,
+Dialogue: 0,0:09:05.25,0:09:09.08,Italics,Ito(M),0,0,0,,she was supposed to see him as \Nnothing else but a colleague…
+Dialogue: 0,0:09:09.08,0:09:11.13,Default,Mahiru,0,0,0,,Wait, Boss!
+Dialogue: 0,0:09:11.13,0:09:13.94,Default,Mahiru,0,0,0,,Your bowtie's crooked.
+Dialogue: 0,0:09:14.80,0:09:17.30,Italics,Ito(M),0,0,0,,She's really into him.
+Dialogue: 0,0:09:17.30,0:09:19.11,Default,Raku,0,0,0,,Is that the new girl?
+Dialogue: 0,0:09:19.11,0:09:20.77,Default,Rui,0,0,0,,She's so cute!
+Dialogue: 0,0:09:20.77,0:09:22.76,Default,Rui,0,0,0,,The look like they're good friends.
+Dialogue: 0,0:09:26.26,0:09:27.76,Default,Mahiru,0,0,0,,Yay!
+Dialogue: 0,0:09:27.76,0:09:30.40,Default,Mahiru,0,0,0,,Home barbecues are the best!
+Dialogue: 0,0:09:30.40,0:09:31.86,Default,Rui,0,0,0,,The best!
+Dialogue: 0,0:09:31.86,0:09:34.10,Default,Rui,0,0,0,,I'm so glad we invited you over.
+Dialogue: 0,0:09:34.10,0:09:35.78,Default,Mahiru,0,0,0,,Thanks, Rui-pon!
+Dialogue: 0,0:09:36.06,0:09:38.74,Default,Syu,0,0,0,,My home's been invaded by partygoers.
+Dialogue: 0,0:09:39.58,0:09:42.43,Default,Gen,0,0,0,,So… what the hell is this?
+Dialogue: 0,0:09:42.43,0:09:46.08,Default,Ito,0,0,0,,Well, we were studying at your work,
+Dialogue: 0,0:09:46.08,0:09:50.36,Default,Ito,0,0,0,,and then Rui-kun started to talk \Nabout inviting Mahiru to a barbecue.
+Dialogue: 0,0:09:50.36,0:09:52.34,Default,Gen,0,0,0,,That's not what I asked.
+Dialogue: 0,0:09:52.34,0:09:54.25,Default,Gen,0,0,0,,Is this what we should be doing right now?
+Dialogue: 0,0:09:54.25,0:09:55.67,Default,Ito,0,0,0,,Oh, shut up.
+Dialogue: 0,0:09:55.67,0:09:57.92,Default,Ito,0,0,0,,You were working the hardest \Nto get this together.
+Dialogue: 0,0:09:57.92,0:10:01.51,Default,Gen,0,0,0,,Because meat is always better \Nwhen you eat it in a big group!
+Dialogue: 0,0:10:01.51,0:10:03.56,Default,Ito,0,0,0,,Then you got exactly what you wanted!
+Dialogue: 0,0:10:03.56,0:10:06.77,Default,Gen,0,0,0,,My point is, you didn't \Nhave to invite them.
+Dialogue: 0,0:10:07.05,0:10:09.02,Default,Ito,0,0,0,,What are you getting all pissy about?
+Dialogue: 0,0:10:09.27,0:10:10.42,Default,Gen,0,0,0,,What?
+Dialogue: 0,0:10:10.42,0:10:13.19,Default,Ito,0,0,0,,Is this inconveniencing you or something?
+Dialogue: 0,0:10:13.72,0:10:15.55,Default,Ito,0,0,0,,Mahiru-chan's a nice girl.
+Dialogue: 0,0:10:15.55,0:10:17.67,Default,Ito,0,0,0,,And you're just colleagues.
+Dialogue: 0,0:10:18.23,0:10:23.68,Default,Ito,0,0,0,,Your reaction makes me wonder if maybe \Nsomething is going on, after all.
+Dialogue: 0,0:10:24.37,0:10:26.07,Italics,Ito(M),0,0,0,,I can't stop myself.
+Dialogue: 0,0:10:26.80,0:10:30.04,Default,Ito,0,0,0,,Like, maybe you see her as a girl,
+Dialogue: 0,0:10:30.49,0:10:32.91,Default,Ito,0,0,0,,so it's awkward for you\N if I'm around or something.
+Dialogue: 0,0:10:34.53,0:10:38.95,Italics,Ito(M),0,0,0,,Once I think one bad thought, \NI can't stop them from coming.
+Dialogue: 0,0:10:38.95,0:10:42.26,Default,Gen,0,0,0,,What are you even talking about?
+Dialogue: 0,0:10:42.26,0:10:43.73,Default,Ito,0,0,0,,Just kidding!
+Dialogue: 0,0:10:44.11,0:10:46.22,Default,Ito,0,0,0,,Sorry, I take it all back!
+Dialogue: 0,0:10:46.54,0:10:48.31,Default,Ito,0,0,0,,Forget I ever said anything!
+Dialogue: 0,0:11:02.67,0:11:04.01,Default,Mahiru,0,0,0,,What's wrong?
+Dialogue: 0,0:11:04.01,0:11:06.20,Default,Mahiru,0,0,0,,You're not eating at all.
+Dialogue: 0,0:11:06.44,0:11:08.45,Default,Mahiru,0,0,0,,Want me to feed you?
+Dialogue: 0,0:11:08.45,0:11:10.21,Default,Mahiru,0,0,0,,Open wide.
+Dialogue: 0,0:11:10.21,0:11:11.09,Default,Gen,0,0,0,,No.
+Dialogue: 0,0:11:13.59,0:11:18.46,Default,Mahiru,0,0,0,,So, is there anyone you like right now?
+Dialogue: 0,0:11:19.25,0:11:21.01,Default,Mahiru,0,0,0,,Like, romantically?
+Dialogue: 0,0:11:21.01,0:11:22.84,Default,Gen,0,0,0,,What's the point of asking that?
+Dialogue: 0,0:11:23.08,0:11:25.86,Default,Mahiru,0,0,0,,I mean, we can keep it to work talk,
+Dialogue: 0,0:11:25.86,0:11:29.25,Default,Mahiru,0,0,0,,but I should get to know the person \Nwho's been looking out for me.
+Dialogue: 0,0:11:29.84,0:11:32.69,Default,Gen,0,0,0,,Yeah, there's someone I like.
+Dialogue: 0,0:11:35.17,0:11:37.98,Default,Gen,0,0,0,,So? Any other questions?
+Dialogue: 0,0:11:40.24,0:11:41.47,Default,Mahiru,0,0,0,,There is someone!
+Dialogue: 0,0:11:41.47,0:11:44.09,Default,Mahiru,0,0,0,,Gah! That means I was this \Nclose to a huge train wreck!
+Dialogue: 0,0:11:44.09,0:11:45.16,Default,Gen,0,0,0,,What are you on about?
+Dialogue: 0,0:11:45.16,0:11:47.28,Default,Mahiru,0,0,0,,Who is this person?!
+Dialogue: 0,0:11:47.65,0:11:49.07,Default,Gen,0,0,0,,None of your business.
+Dialogue: 0,0:11:49.07,0:11:50.44,Default,Mahiru,0,0,0,,Are you already going out?
+Dialogue: 0,0:11:50.44,0:11:51.63,Default,Mahiru,0,0,0,,Do I know them?
+Dialogue: 0,0:11:51.63,0:11:54.13,Default,Mahiru,0,0,0,,When and where did you meet \Nand what led to this?!
+Dialogue: 0,0:11:54.13,0:11:56.21,Default,Gen,0,0,0,,Why would I tell you stuff like that?
+Dialogue: 0,0:11:56.21,0:11:59.39,Default,Mahiru,0,0,0,,I just need to know what \Nkind of person you're into!
+Dialogue: 0,0:11:59.39,0:12:00.69,Default,Mahiru,0,0,0,,If you don't tell me,
+Dialogue: 0,0:12:00.69,0:12:03.05,Default,Mahiru,0,0,0,,I'll make this a whole\N thing at work tomorrow!
+Dialogue: 0,0:12:06.91,0:12:08.93,Default,Gen,0,0,0,,We're not going out yet.
+Dialogue: 0,0:12:09.29,0:12:11.25,Default,Gen,0,0,0,,We met just over a year ago.
+Dialogue: 0,0:12:11.81,0:12:14.73,Default,Gen,0,0,0,,In the beginning, I didn't \Nsee her that way at all.
+Dialogue: 0,0:12:14.73,0:12:17.76,Default,Gen,0,0,0,,If anything, I found them annoying.
+Dialogue: 0,0:12:18.36,0:12:21.86,Default,Gen,0,0,0,,Then at some point, I got really \Nused to seeing her around.
+Dialogue: 0,0:12:23.00,0:12:24.95,Default,Gen,0,0,0,,I even got uneasy when she wasn't around.
+Dialogue: 0,0:12:25.42,0:12:28.86,Default,Gen,0,0,0,,We're both stubborn, so \Nwe're always bickering.
+Dialogue: 0,0:12:29.70,0:12:32.08,Default,Gen,0,0,0,,It's not like we want to hurt each other.
+Dialogue: 0,0:12:32.55,0:12:36.83,Default,Gen,0,0,0,,I want to get to know her better and \NI want her to know me better too,
+Dialogue: 0,0:12:36.83,0:12:40.59,Default,Gen,0,0,0,,so I guess that's what \Nloving someone means.
+Dialogue: 0,0:12:42.45,0:12:43.88,Default,Gen,0,0,0,,Why are you crying?
+Dialogue: 0,0:12:44.21,0:12:45.79,Default,Mahiru,0,0,0,,Huh? What?
+Dialogue: 0,0:12:45.79,0:12:46.47,Default,Mahiru,0,0,0,,I don't know.
+Dialogue: 0,0:12:47.20,0:12:51.61,Default,Mahiru,0,0,0,,That's such a serious way to be in love,
+Dialogue: 0,0:12:51.61,0:12:56.51,Default,Mahiru,0,0,0,,and I guess it's kind of shocking \Nto see this side of you.
+Dialogue: 0,0:12:57.14,0:12:59.65,Default,Gen,0,0,0,,Wait, did I say something—
+Dialogue: 0,0:12:59.65,0:13:02.53,Default,Kou,0,0,0,,I'm sorry, but we really have to go now.
+Dialogue: 0,0:13:02.85,0:13:04.25,Default,Kou,0,0,0,,Thanks so much for the food!
+Dialogue: 0,0:13:08.37,0:13:11.12,Default,Mahiru,0,0,0,,Guess you had to see that awkward scene.
+Dialogue: 0,0:13:11.40,0:13:13.62,Default,Mahiru,0,0,0,,I really am fine, though!
+Dialogue: 0,0:13:13.62,0:13:15.51,Default,Kou,0,0,0,,Stop acting all tough.
+Dialogue: 0,0:13:15.51,0:13:17.87,Default,Kou,0,0,0,,He rejected you, didn't he?
+Dialogue: 0,0:13:18.74,0:13:23.00,Default,Kou,0,0,0,,It's because you fall for anyone \Nwho's even a little bit nice to you.
+Dialogue: 0,0:13:23.31,0:13:24.81,Default,Mahiru,0,0,0,,You heard us, then.
+Dialogue: 0,0:13:24.81,0:13:28.68,Default,Kou,0,0,0,,You really don't know anything \Nabout guys outside our house.
+Dialogue: 0,0:13:28.68,0:13:31.43,Default,Kou,0,0,0,,So if there's ever a guy you like, \Ncome to me first—
+Dialogue: 0,0:13:35.28,0:13:39.13,Default,Mahiru,0,0,0,,Y'know, you're needlessly \Nhurtful sometimes, Kou-kun.
+Dialogue: 0,0:13:39.13,0:13:40.19,Default,Kou,0,0,0,,I'm so sorry!
+Dialogue: 0,0:13:40.19,0:13:42.10,Default,Kou,0,0,0,,Don't hate me!
+Dialogue: 0,0:13:42.10,0:13:43.52,Default,Mahiru,0,0,0,,I could never.
+Dialogue: 0,0:13:43.52,0:13:45.65,Default,Mahiru,0,0,0,,You're my precious little brother.
+Dialogue: 0,0:13:48.56,0:13:53.97,Default,Ito,0,0,0,,I deeply regret treating an innocent \Nperson like a horny playboy earlier.
+Dialogue: 0,0:13:54.43,0:13:57.51,Default,Ito,0,0,0,,I will never speak in \Nsuch a manner ever again!
+Dialogue: 0,0:13:57.51,0:13:59.25,Default,Gen,0,0,0,,It's not a big deal.
+Dialogue: 0,0:14:00.47,0:14:03.65,Default,Gen,0,0,0,,Maybe I was doing something \Nthat made you suspicious.
+Dialogue: 0,0:14:04.17,0:14:07.51,Default,Gen,0,0,0,,Plus, it's helpful if you \Njust come out and say it
+Dialogue: 0,0:14:07.51,0:14:09.27,Default,Gen,0,0,0,,if I do something you don't like.
+Dialogue: 0,0:14:10.02,0:14:11.57,Default,Gen,0,0,0,,Just for the record,
+Dialogue: 0,0:14:11.57,0:14:13.95,Default,Gen,0,0,0,,I was annoyed you tried \Nto take care of another family
+Dialogue: 0,0:14:14.47,0:14:17.82,Default,Gen,0,0,0,,when you're in the middle \Nof your entrance exams.
+Dialogue: 0,0:14:19.07,0:14:20.81,Default,Gen,0,0,0,,I wondered how you could be that stupid.
+Dialogue: 0,0:14:21.74,0:14:22.60,Default,Gen,0,0,0,,Then again…
+Dialogue: 0,0:14:23.78,0:14:27.54,Default,Gen,0,0,0,,as the one who fell in love\N with that idiot, I'm not one to talk.
+Dialogue: 0,0:14:28.74,0:14:32.32,Default,Gen,0,0,0,,I don't think you being \Njealous is a problem.
+Dialogue: 0,0:14:33.22,0:14:38.81,Default,Gen,0,0,0,,I love it when I'm the only \Nthing you can think about.
+Dialogue: 0,0:14:42.80,0:14:43.47,Default,Gen,0,0,0,,What?
+Dialogue: 0,0:14:45.23,0:14:47.41,Italics,Ito(M),0,0,0,,He can be such a troll.
+Dialogue: 0,0:14:48.67,0:14:53.23,Italics,Ito(M),0,0,0,,But I can feel how strongly he loves me.
+Dialogue: 0,0:14:59.41,0:15:00.59,Default,Ito,0,0,0,,Coming!
+Dialogue: 0,0:15:02.13,0:15:02.77,Default,Ito,0,0,0,,Oh.
+Dialogue: 0,0:15:03.32,0:15:04.43,Default,Mahiru,0,0,0,,Hello.
+Dialogue: 0,0:15:04.75,0:15:07.78,Default,Mahiru,0,0,0,,I know this is sudden, \Nbut may I please come in?
+Dialogue: 0,0:15:10.09,0:15:12.78,Default,Mahiru,0,0,0,,Please let me date your younger brother!
+Dialogue: 0,0:15:12.78,0:15:15.28,Default,Mahiru,0,0,0,,I promise I will make him happy!
+Dialogue: 0,0:15:15.28,0:15:17.04,Italics,Ito(M),0,0,0,,What now?
+Dialogue: 0,0:15:17.04,0:15:20.25,Default,Mahiru,0,0,0,,I don't want to give up on him \Neven if he likes someone else—
+Dialogue: 0,0:15:20.49,0:15:21.32,Default,Ito,0,0,0,,Hang on!
+Dialogue: 0,0:15:22.12,0:15:24.56,Default,Ito,0,0,0,,Can we slow down for a sec?
+Dialogue: 0,0:15:25.09,0:15:28.58,Default,Mahiru,0,0,0,,So then, he told me \Nthere's someone he likes,
+Dialogue: 0,0:15:28.58,0:15:30.55,Default,Mahiru,0,0,0,,but apparently they're not going out yet.
+Dialogue: 0,0:15:30.55,0:15:32.21,Default,Mahiru,0,0,0,,That means he's free, right?
+Dialogue: 0,0:15:32.21,0:15:35.23,Default,Mahiru,0,0,0,,So I could totally \Nstill have a shot, right?!
+Dialogue: 0,0:15:36.48,0:15:38.81,Default,Mahiru,0,0,0,,Or so Kou-kun explained to me.
+Dialogue: 0,0:15:39.12,0:15:41.35,Italics,Ito(M),0,0,0,,He didn't have to do all that…
+Dialogue: 0,0:15:41.71,0:15:45.98,Default,Mahiru,0,0,0,,I can't believe he didn't even give me \Na chance when he doesn't really know me.
+Dialogue: 0,0:15:45.98,0:15:49.02,Default,Mahiru,0,0,0,,Then again, it's not like \NI told him how I feel!
+Dialogue: 0,0:15:49.02,0:15:49.98,Default,Mahiru,0,0,0,,That's so funny!
+Dialogue: 0,0:15:49.02,0:15:50.61,Italics,Ito(M),0,0,0,,{\an8}She's so positive!
+Dialogue: 0,0:15:51.17,0:15:54.81,Default,Mahiru,0,0,0,,Could it be that he's the type who'll \Nactually say yes if you push him?
+Dialogue: 0,0:15:54.81,0:15:56.14,Italics,Ito(M),0,0,0,,Now what?
+Dialogue: 0,0:15:56.14,0:15:57.78,Italics,Ito(M),0,0,0,,I don't want to encourage her,
+Dialogue: 0,0:15:57.78,0:16:03.12,Italics,Ito(M),0,0,0,,but I also don't want to \Nlecture her about her crush…
+Dialogue: 0,0:16:03.37,0:16:05.02,Default,Ito,0,0,0,,You know, about Gen…
+Dialogue: 0,0:16:05.38,0:16:09.14,Default,Ito,0,0,0,,He'll take off his socks \Nand leave them all over.
+Dialogue: 0,0:16:09.86,0:16:12.22,Default,Mahiru,0,0,0,,Oh, I get it! My brothers do that all the—
+Dialogue: 0,0:16:12.22,0:16:16.41,Default,Ito,0,0,0,,Sure, you can laugh about it \Nif it's your little brothers.
+Dialogue: 0,0:16:16.98,0:16:20.02,Default,Ito,0,0,0,,But when it's your boyfriend…
+Dialogue: 0,0:16:21.75,0:16:24.60,Default,Ito,0,0,0,,Say you do start dating,
+Dialogue: 0,0:16:24.60,0:16:29.23,Default,Ito,0,0,0,,he might just treat you the \Nsame way he treats his socks.
+Dialogue: 0,0:16:30.67,0:16:32.00,Default,Mahiru,0,0,0,,You think so?
+Dialogue: 0,0:16:32.00,0:16:36.72,Default,Ito,0,0,0,,Just between us, but it's not just socks.
+Dialogue: 0,0:16:36.72,0:16:38.30,Italics,Ito(M),0,0,0,,My mouth is moving on its own!
+Dialogue: 0,0:16:38.30,0:16:39.95,Default,Ito,0,0,0,,Underwear, too.
+Dialogue: 0,0:16:39.95,0:16:41.04,Default,Mahiru,0,0,0,,Boss?!
+Dialogue: 0,0:16:41.70,0:16:43.69,Default,Gen,0,0,0,,What are you doing here again?
+Dialogue: 0,0:16:44.14,0:16:45.92,Default,Gen,0,0,0,,There's no barbecue today.
+Dialogue: 0,0:16:45.92,0:16:48.67,Default,Mahiru,0,0,0,,That's not what I came for.
+Dialogue: 0,0:16:50.15,0:16:52.44,Italics,Ito(M),0,0,0,,How could I be this horrible?
+Dialogue: 0,0:16:52.83,0:16:56.63,Italics,Ito(M),0,0,0,,She can't help if she's caught \Nsome feelings for him.
+Dialogue: 0,0:16:58.38,0:17:00.49,Italics,Ito(M),0,0,0,,Well, if I'm being honest…
+Dialogue: 0,0:17:00.49,0:17:02.52,Italics,Ito(M),0,0,0,,I love him more than she does.
+Dialogue: 0,0:16:58.09,0:17:00.53,Default - Top,Gen,0,0,0,,If I start seeing you on my days off too,
+Dialogue: 0,0:17:00.53,0:17:01.97,Default - Top,Gen,0,0,0,,it won't feel like a day off.
+Dialogue: 0,0:17:01.97,0:17:04.40,Default - Top,Mahiru,0,0,0,,That's so mean!
+Dialogue: 0,0:17:04.40,0:17:07.27,Default - Top,Mahiru,0,0,0,,I came over 'cause I wanted to see you.
+Dialogue: 0,0:17:03.10,0:17:07.27,Italics,Ito(M),0,0,0,,I'd like to think that I'm the only one\N in the world who could put up with him.
+Dialogue: 0,0:17:07.63,0:17:09.61,Default,Mahiru,0,0,0,,Because I like you.
+Dialogue: 0,0:17:10.01,0:17:12.01,Default,Mahiru,0,0,0,,Because I've got a crush on you.
+Dialogue: 0,0:17:12.01,0:17:13.30,Default,Gen,0,0,0,,Gotcha.
+Dialogue: 0,0:17:15.50,0:17:18.18,Default,Gen,0,0,0,,So, do we still have some \Nsomen in the cupboard—
+Dialogue: 0,0:17:18.18,0:17:18.84,Default,Gen,0,0,0,,Wait, what?!
+Dialogue: 0,0:17:18.84,0:17:19.78,Italics,Mahiru(M),0,0,0,,That delay!
+Dialogue: 0,0:17:19.78,0:17:20.80,Default,Gen,0,0,0,,Hold up!
+Dialogue: 0,0:17:20.80,0:17:22.31,Default,Gen,0,0,0,,What do you mean by that?!
+Dialogue: 0,0:17:22.78,0:17:24.91,Default,Mahiru,0,0,0,,Obviously, I mean romantically. What else?
+Dialogue: 0,0:17:25.24,0:17:27.83,Default,Gen,0,0,0,,I already told you the other day.
+Dialogue: 0,0:17:27.83,0:17:29.92,Default,Gen,0,0,0,,There's somebody I like.
+Dialogue: 0,0:17:33.09,0:17:36.94,Default,Gen,0,0,0,,Anyway, I don't feel the same.
+Dialogue: 0,0:17:37.55,0:17:38.40,Default,Gen,0,0,0,,Go home.
+Dialogue: 0,0:17:38.40,0:17:39.59,Default,Mahiru,0,0,0,,No!
+Dialogue: 0,0:17:39.59,0:17:41.31,Default,Gen,0,0,0,,Leave already!
+Dialogue: 0,0:17:41.31,0:17:43.54,Default,Mahiru,0,0,0,,You answered way too fast!
+Dialogue: 0,0:17:43.54,0:17:48.00,Default,Mahiru,0,0,0,,Why don't you answer once you've \Ngotten to know me better?
+Dialogue: 0,0:17:53.98,0:17:57.29,Default,Rui,0,0,0,,What is this? It's so good!
+Dialogue: 0,0:17:57.29,0:17:58.57,Default,Raku,0,0,0,,I could eat this all day.
+Dialogue: 0,0:17:58.92,0:18:00.53,Default,Mahiru,0,0,0,,I'm so glad you like it!
+Dialogue: 0,0:18:00.53,0:18:03.95,Default,Mahiru,0,0,0,,I make it at home a ton. \NIt's my carbonara somen.
+Dialogue: 0,0:18:03.95,0:18:07.52,Default,Rui,0,0,0,,You're going to be such a great wife.
+Dialogue: 0,0:18:07.52,0:18:09.35,Default,Gen,0,0,0,,I tried to stop this.
+Dialogue: 0,0:18:09.35,0:18:10.90,Default,Ito,0,0,0,,I know.
+Dialogue: 0,0:18:11.33,0:18:14.54,Default,Ito,0,0,0,,Why don't you just let her do whatever?
+Dialogue: 0,0:18:14.54,0:18:17.13,Default,Ito,0,0,0,,Maybe she'll get it out of her system.
+Dialogue: 0,0:18:17.47,0:18:20.03,Default,Ito,0,0,0,,I know that your feelings \Nwon't change anyway.
+Dialogue: 0,0:18:20.64,0:18:23.39,Default,Ito,0,0,0,,So I'm totally fine.
+Dialogue: 0,0:18:23.39,0:18:24.35,Italics,Ito(M),0,0,0,,That's a lie.
+Dialogue: 0,0:18:24.97,0:18:28.48,Italics,Ito(M),0,0,0,,There's been this roiling in my chest\N this whole time that won't stop.
+Dialogue: 0,0:18:28.48,0:18:30.94,Default,Rui,0,0,0,,Hey, let's play a game now.
+Dialogue: 0,0:18:30.94,0:18:32.66,Default,Mahiru,0,0,0,,Sounds great!
+Dialogue: 0,0:18:32.66,0:18:33.82,Default,Ito,0,0,0,,I'm so sorry,
+Dialogue: 0,0:18:34.59,0:18:39.82,Default,Ito,0,0,0,,but we have a house rule during summer \Nbreak to do homework after lunch.
+Dialogue: 0,0:18:39.82,0:18:42.61,Default,Rui,0,0,0,,I already finished my \Nhomework in the morning!
+Dialogue: 0,0:18:43.41,0:18:45.90,Italics,Ito(M),0,0,0,,If I try to get rid of it, \Nit only gets stronger.
+Dialogue: 0,0:18:48.05,0:18:50.01,Italics,Ito(M),0,0,0,,What is this feeling?
+Dialogue: 0,0:18:52.47,0:18:53.42,Italics,Ito(M),0,0,0,,Could it be…
+Dialogue: 0,0:18:53.78,0:18:55.88,Default,Ito,0,0,0,,Is this how a mother-in-law feels?!
+Dialogue: 0,0:18:55.88,0:18:58.59,Default,Raku,0,0,0,,Yeah no, that's just plain ol' jealousy.
+Dialogue: 0,0:18:59.57,0:19:02.84,Default,Raku,0,0,0,,If you don't watch out, \Nshe'll take your place.
+Dialogue: 0,0:19:04.83,0:19:06.95,Italics,Ito(M),0,0,0,,I really am so envious.
+Dialogue: 0,0:19:07.28,0:19:10.77,Italics,Ito(M),0,0,0,,She can tell him she loves him without\N worrying what others might think.
+Dialogue: 0,0:19:10.77,0:19:12.96,Default,Mahiru,0,0,0,,I'm pretty good, huh?
+Dialogue: 0,0:19:12.96,0:19:14.11,Default,Gen,0,0,0,,Sure.
+Dialogue: 0,0:19:14.11,0:19:17.18,Default,Mahiru,0,0,0,,It's fun to have someone as \Nbubbly as me around, right?
+Dialogue: 0,0:19:17.18,0:19:19.74,Default,Gen,0,0,0,,You're just another \Nnoisemaker in the house.
+Dialogue: 0,0:19:20.34,0:19:21.83,Default,Gen,0,0,0,,Anyway, go home.
+Dialogue: 0,0:19:21.83,0:19:23.70,Default,Gen,0,0,0,,Your little brothers must be waiting.
+Dialogue: 0,0:19:23.97,0:19:26.19,Default,Mahiru,0,0,0,,Kou-kun said he's got it covered today.
+Dialogue: 0,0:19:26.19,0:19:27.20,Default,Gen,0,0,0,,I see.
+Dialogue: 0,0:19:27.20,0:19:28.34,Default,Mahiru,0,0,0,,Come on!
+Dialogue: 0,0:19:28.34,0:19:31.31,Default,Mahiru,0,0,0,,Would it kill you to \Nopen your heart for me?!
+Dialogue: 0,0:19:31.31,0:19:34.00,Default,Mahiru,0,0,0,,What about me makes it so \Nhard to fall in love with me?
+Dialogue: 0,0:19:34.00,0:19:36.54,Default,Gen,0,0,0,,Will you chill?
+Dialogue: 0,0:19:37.27,0:19:39.94,Default,Gen,0,0,0,,You suck at working,\Nbut you're a good person.
+Dialogue: 0,0:19:40.40,0:19:41.76,Default,Gen,0,0,0,,And you care about your family.
+Dialogue: 0,0:19:42.41,0:19:45.68,Default,Gen,0,0,0,,It's not like I can pinpoint \Na flaw or anything.
+Dialogue: 0,0:19:46.05,0:19:47.37,Default,Mahiru,0,0,0,,Then what is it?!
+Dialogue: 0,0:19:47.85,0:19:51.05,Default,Gen,0,0,0,,There's one thing I can say\N with confidence, though.
+Dialogue: 0,0:19:52.83,0:19:54.56,Default,Gen,0,0,0,,You're not her.
+Dialogue: 0,0:19:55.15,0:19:56.85,Default,Gen,0,0,0,,So I can't love you.
+Dialogue: 0,0:20:01.69,0:20:04.24,Default,Rui,0,0,0,,Huh? Mahirun!
+Dialogue: 0,0:20:13.42,0:20:17.69,Default,Mahiru,0,0,0,,So yeah, he won't even take me seriously.
+Dialogue: 0,0:20:18.00,0:20:20.80,Default,Mahiru,0,0,0,,Rui-pon, got any god-tier advice?
+Dialogue: 0,0:20:21.11,0:20:25.26,Default,Rui,0,0,0,,How about you look a little past \Nhim, if you know what I mean?
+Dialogue: 0,0:20:25.26,0:20:27.09,Default,Mahiru,0,0,0,,Rui-pon!
+Dialogue: 0,0:20:27.41,0:20:28.51,Default,Mahiru,0,0,0,,Don't think so.
+Dialogue: 0,0:20:28.51,0:20:30.89,Default,Rui,0,0,0,,Aw, I got rejected.
+Dialogue: 0,0:20:31.14,0:20:32.50,Default,Mahiru,0,0,0,,Just kidding.
+Dialogue: 0,0:20:32.50,0:20:36.11,Default,Mahiru,0,0,0,,I'd reconsider if you were a little older.
+Dialogue: 0,0:20:36.64,0:20:37.61,Default,Mahiru,0,0,0,,Thank you.
+Dialogue: 0,0:20:38.35,0:20:41.15,Default,Mahiru,0,0,0,,But right now, he's the \Nonly guy on my mind.
+Dialogue: 0,0:20:43.68,0:20:47.01,Default,Rui,0,0,0,,You're a great girl.
+Dialogue: 0,0:20:47.01,0:20:49.99,Default,Mahiru,0,0,0,,Really? Say it again.
+Dialogue: 0,0:20:49.99,0:20:53.82,Default,Rui,0,0,0,,You're a really good cook, \Nand you play games with me,
+Dialogue: 0,0:20:53.82,0:20:56.67,Default,Rui,0,0,0,,and you're always smiling, \Nand you're really cute.
+Dialogue: 0,0:20:57.04,0:20:58.60,Default,Rui,0,0,0,,But y'know…
+Dialogue: 0,0:20:59.42,0:21:04.42,Default,Rui,0,0,0,,I've always hoped that Ito-chan\Ncould become Gen-kun's wife.
+Dialogue: 0,0:21:04.42,0:21:05.76,Default,Ito,0,0,0,,Hey!
+Dialogue: 0,0:21:05.76,0:21:07.97,Default,Ito,0,0,0,,You could lemme win just \Nonce, as the oldest brother!
+Dialogue: 0,0:21:08.30,0:21:11.22,Default,Gen,0,0,0,,This oldest brother doesn't \Ngo easy on anyone.
+Dialogue: 0,0:21:12.35,0:21:17.37,Default,Mahiru,0,0,0,,Rui-pon, even if they're really close, \Nyou can't marry your siblings.
+Dialogue: 0,0:21:17.37,0:21:19.44,Default,Rui,0,0,0,,But they're not blood-related.
+Dialogue: 0,0:21:21.19,0:21:24.43,Default,Mahiru,0,0,0,,What?! They're not real siblings?!
+Dialogue: 0,0:21:24.43,0:21:27.19,Default,Rui,0,0,0,,We became a family last year.
+Dialogue: 0,0:21:27.19,0:21:29.78,Default,Mahiru,0,0,0,,Now that you mention it…
+Dialogue: 0,0:21:29.78,0:21:35.33,Default,Rui,0,0,0,,Yeah, in the beginning, Gen was \Nalways grumpy and starting fights,
+Dialogue: 0,0:21:36.07,0:21:38.35,Default,Rui,0,0,0,,but Ito-chan didn't let that get her down.
+Dialogue: 0,0:21:38.35,0:21:41.05,Default,Rui,0,0,0,,She made delicious food every day,
+Dialogue: 0,0:21:41.05,0:21:43.55,Default,Rui,0,0,0,,she got Syu-kun to come out of his room,
+Dialogue: 0,0:21:43.55,0:21:46.47,Default,Rui,0,0,0,,she laughed and smiled a lot, \Nand brightened up the house.
+Dialogue: 0,0:21:46.47,0:21:47.71,Default,Rui,0,0,0,,Then one day,
+Dialogue: 0,0:21:47.71,0:21:52.97,Default,Rui,0,0,0,,Gen-kun also started to smile with \Na kindness I'd never seen before.
+Dialogue: 0,0:21:53.45,0:21:57.87,Default,Rui,0,0,0,,Seeing Gen-kun like that \Nmakes me happy, too.
+Dialogue: 0,0:22:06.49,0:22:08.87,Default,Mahiru,0,0,0,,Hello, Kou-kun?
+Dialogue: 0,0:22:10.27,0:22:12.35,Default,Mahiru,0,0,0,,Just calm down and tell \Nme what's going on.
+Dialogue: 0,0:22:15.17,0:22:17.42,Default,Mahiru,0,0,0,,Yui and Noa are lost?!
+Dialogue: 0,0:22:20.54,0:22:23.75,Sign,Sign,0,0,0,,{\an9\fs15\bord1.5\shad2\c&HFFFFFF&\4c&HA259F6&\3c&HBA5A1D&}Translation: Jun Nozaki
+Dialogue: 0,0:22:24.00,0:22:27.59,Sign,Sign,0,0,0,,{\an7\fs15\bord1.5\shad2\c&HFFFFFF&\4c&HA259F6&\3c&HBA5A1D&}Timing: Andy Ellis
+Dialogue: 0,0:22:27.97,0:22:31.02,Sign,Sign,0,0,0,,{\an7\fs15\bord1.5\shad2\c&HFFFFFF&\4c&HA259F6&\3c&HBA5A1D&}Editing & Typesetting: Elisabeth Crist
+Dialogue: 0,0:22:31.39,0:22:34.23,Sign,Sign,0,0,0,,{\an7\fs15\bord1.5\shad2\c&HFFFFFF&\4c&HA259F6&\3c&HBA5A1D&}Quality Control: Gabriella Alabanza
+Dialogue: 0,0:22:34.22,0:22:37.97,Sign,Sign,0,0,0,,{\an7\fs15\bord1.5\shad2\c&HFFFFFF&\4c&HA259F6&\3c&HBA5A1D&}Translation Check: Michelle Tymon
+

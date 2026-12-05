@@ -1,0 +1,407 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+Style: Main - Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,2,10,10,18,0
+Style: Main - Top + Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,2,8,10,10,18,0
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,2,2,10,10,18,1
+Style: Signs,Arial,22,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,1,8,30,30,18,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.25,0:00:08.94,Default,Raita,0,0,0,,It looks like Fushigi Senno\N isn't here, either.
+Dialogue: 0,0:00:08.94,0:00:12.68,Default,Sachiko,0,0,0,,But then what were all those \Nrumors in town about?
+Dialogue: 0,0:00:12.68,0:00:16.36,Default,Raita,0,0,0,,People walking down the street \Nsuddenly feel this intense pain
+Dialogue: 0,0:00:16.36,0:00:18.64,Default,Raita,0,0,0,,and end up unconscious \Nwith severe injuries…
+Dialogue: 0,0:00:18.64,0:00:21.85,Default,Sachiko,0,0,0,,Yeah. And it's not an urban legend curse?
+Dialogue: 0,0:00:22.09,0:00:24.42,Default,Raita,0,0,0,,Well, I still haven't sensed anything.
+Dialogue: 0,0:00:24.42,0:00:28.51,Default,Raita,0,0,0,,Even if it was a curse,\Nmaybe Fushigi Senno already collected it.
+Dialogue: 0,0:00:29.72,0:00:32.70,Default,Sachiko,0,0,0,,You know, I've been wondering…
+Dialogue: 0,0:00:32.70,0:00:37.02,Default,Sachiko,0,0,0,,Is it possible that it's not his \Nfault Natsuna-chan went missing?
+Dialogue: 0,0:00:37.02,0:00:37.74,Default,Raita,0,0,0,,Huh?
+Dialogue: 0,0:00:37.74,0:00:41.03,Default,Sachiko,0,0,0,,I mean, he did save us.
+Dialogue: 0,0:00:41.03,0:00:45.84,Default,Raita,0,0,0,,Yeah, but Natsuna is still sealed \Ninside that notebook he carries.
+Dialogue: 0,0:00:49.37,0:00:50.48,Default,Raita,0,0,0,,I feel something.
+Dialogue: 0,0:00:50.48,0:00:51.29,Default,Sachiko,0,0,0,,Huh?
+Dialogue: 0,0:00:51.29,0:00:53.60,Default,Sachiko,0,0,0,,Do you think it's Fushigi Senno?
+Dialogue: 0,0:00:53.60,0:00:55.22,Default,Raita,0,0,0,,No, this is…
+Dialogue: 0,0:00:55.75,0:00:56.59,Default,Raita,0,0,0,,Over there!
+Dialogue: 0,0:00:56.89,0:00:58.30,Default,Sachiko,0,0,0,,H-Hey! Wait up!
+Dialogue: 0,0:01:03.56,0:01:06.94,Signs,text,0,0,0,,DESTROY
+Dialogue: 0,0:01:04.19,0:01:06.93,Default,Raita,0,0,0,,I've found you, you wretched urban legend!
+Dialogue: 0,0:01:06.93,0:01:07.85,Default,Sachiko,0,0,0,,Huh?
+Dialogue: 0,0:02:41.32,0:02:45.78,Signs,text,0,0,0,,EPISODE 8\NTHE ROAD TO DESPAIR
+Dialogue: 0,0:02:41.02,0:02:43.35,Default,Raita,0,0,0,,What is this kid doing here?
+Dialogue: 0,0:02:43.35,0:02:45.87,Default,Sachiko,0,0,0,,Give me a break, Raita-kun.
+Dialogue: 0,0:02:46.23,0:02:48.15,Default,Raita,0,0,0,,Hey. What happened to you?
+Dialogue: 0,0:02:51.50,0:02:52.33,Default,Sachiko,0,0,0,,Raita-kun?
+Dialogue: 0,0:02:53.59,0:02:54.75,Default,Satoshi,0,0,0,,Mister!
+Dialogue: 0,0:02:55.24,0:02:57.05,Default,Satoshi,0,0,0,,You gotta stand on the white line!
+Dialogue: 0,0:02:57.37,0:02:59.21,Default,Raita,0,0,0,,Wh-White line?
+Dialogue: 0,0:03:01.59,0:03:05.42,Default,Raita,0,0,0,,What? It stopped hurting. \NWhat the heck was that?
+Dialogue: 0,0:03:05.42,0:03:07.31,Default,Satoshi,0,0,0,,It's because you touched me.
+Dialogue: 0,0:03:07.31,0:03:08.23,Default,Raita,0,0,0,,Huh?
+Dialogue: 0,0:03:08.23,0:03:09.38,Default,Sachiko,0,0,0,,What do you mean?
+Dialogue: 0,0:03:09.38,0:03:13.07,Default,Satoshi,0,0,0,,I have the Curse of the White Line!
+Dialogue: 0,0:03:13.07,0:03:15.02,Default,Raita,0,0,0,,Curse of the White Line?
+Dialogue: 0,0:03:15.70,0:03:18.94,Default,Satoshi,0,0,0,,It happened when I was coming home \Nafter shopping with my family…
+Dialogue: 0,0:03:21.07,0:03:25.42,Flashback,Blue Umbrella Man,0,0,0,,What are you doing here all by \Nyourself? Is something wrong?
+Dialogue: 0,0:03:25.42,0:03:27.41,Flashback,Satoshi,0,0,0,,I'm waiting for my mommy and daddy.
+Dialogue: 0,0:03:29.76,0:03:33.06,Flashback,Blue Umbrella Man,0,0,0,,Oh, then you must be very lonely.
+Dialogue: 0,0:03:33.06,0:03:35.80,Flashback,Blue Umbrella Man,0,0,0,,Would you like to play a game with me?
+Dialogue: 0,0:03:35.80,0:03:37.13,Flashback,Satoshi,0,0,0,,A game?
+Dialogue: 0,0:03:37.13,0:03:42.13,Flashback,Blue Umbrella Man,0,0,0,,Yes. And if you win, you'll get \Nto see your mommy and daddy.
+Dialogue: 0,0:03:42.13,0:03:44.39,Flashback,Satoshi,0,0,0,,Really? What kind of game is it?
+Dialogue: 0,0:03:44.39,0:03:48.51,Flashback,Blue Umbrella Man,0,0,0,,You have to walk on the \Nwhite line all the way home.
+Dialogue: 0,0:03:48.51,0:03:50.64,Flashback,Blue Umbrella Man,0,0,0,,That's all you have to do!
+Dialogue: 0,0:03:50.64,0:03:52.57,Flashback,Satoshi,0,0,0,,What a strange game.
+Dialogue: 0,0:03:52.57,0:03:53.72,Flashback,Blue Umbrella Man,0,0,0,,Yes.
+Dialogue: 0,0:03:54.49,0:03:55.47,Flashback,Satoshi,0,0,0,,Okay.
+Dialogue: 0,0:03:59.88,0:04:01.51,Flashback,Satoshi,0,0,0,,You mean like this?
+Dialogue: 0,0:04:01.51,0:04:06.31,Flashback,Blue Umbrella Man,0,0,0,,Yes, exactly like that. \NLet's start the game, then.
+Dialogue: 0,0:04:06.78,0:04:08.32,Flashback,Satoshi,0,0,0,,Mommy! Daddy!
+Dialogue: 0,0:04:13.41,0:04:16.93,Flashback,Blue Umbrella Man,0,0,0,,No, no. You have to stay \Non the white line…
+Dialogue: 0,0:04:16.93,0:04:21.33,Flashback,Blue Umbrella Man,0,0,0,,because you now carry \Nthe Curse of the White Line.
+Dialogue: 0,0:04:22.75,0:04:23.60,Flashback,Satoshi,0,0,0,,Huh?
+Dialogue: 0,0:04:23.60,0:04:29.10,Flashback,Blue Umbrella Man,0,0,0,,One more thing. Anyone you touch \Nwill be cursed in the same way,
+Dialogue: 0,0:04:29.10,0:04:30.88,Flashback,Blue Umbrella Man,0,0,0,,so please be careful.
+Dialogue: 0,0:04:31.48,0:04:33.41,Default,Sachiko,0,0,0,,Who was that man?
+Dialogue: 0,0:04:33.41,0:04:36.23,Default,Raita,0,0,0,,It could have been someone \Nworking with Fushigi Senno.
+Dialogue: 0,0:04:36.23,0:04:37.61,Default,Sachiko,0,0,0,,Oh, I doubt that.
+Dialogue: 0,0:04:37.61,0:04:39.02,Default,Raita,0,0,0,,Where did the man go?
+Dialogue: 0,0:04:39.02,0:04:42.27,Default,Satoshi,0,0,0,,I don't know.\N All of a sudden, he was gone.
+Dialogue: 0,0:04:42.27,0:04:45.62,Default,Sachiko,0,0,0,,And you were on your way home then?
+Dialogue: 0,0:04:45.62,0:04:46.32,Default,Satoshi,0,0,0,,Yeah.
+Dialogue: 0,0:04:46.32,0:04:49.07,Default,Raita,0,0,0,,Damn it! How could I let \Nmyself get cursed, too?
+Dialogue: 0,0:04:49.95,0:04:52.33,Signs,text,0,0,0,,DESTROY
+Dialogue: 0,0:04:49.71,0:04:52.08,Default,Raita,0,0,0,,Destroy! Destroy! Destroy!
+Dialogue: 0,0:04:52.08,0:04:55.89,Default,Raita,0,0,0,,Destroy! Destroy! Destroy! Destroy! \NDestroy! Destroy! Destroy!
+Dialogue: 0,0:04:55.21,0:04:56.21,Signs,text,0,0,0,,DESTROY
+Dialogue: 0,0:04:56.20,0:04:59.05,Default,Raita,0,0,0,,That should do the job. Yeah.
+Dialogue: 0,0:05:02.36,0:05:03.62,Default,Sachiko,0,0,0,,Raita-kun!
+Dialogue: 0,0:05:03.62,0:05:04.78,Default,Satoshi,0,0,0,,Mister!
+Dialogue: 0,0:05:06.01,0:05:07.73,Default,Sachiko,0,0,0,,Where do you live, anyway?
+Dialogue: 0,0:05:08.17,0:05:10.35,Default,Satoshi,0,0,0,,Over near that mountain.
+Dialogue: 0,0:05:10.35,0:05:13.87,Default,Sachiko,0,0,0,,If we go right now, we might be \Nable to make it before dark.
+Dialogue: 0,0:05:13.87,0:05:15.51,Default,Satoshi,0,0,0,,You'll come with me?
+Dialogue: 0,0:05:15.51,0:05:18.07,Default,Raita,0,0,0,,Sure, we can walk you home.
+Dialogue: 0,0:05:18.07,0:05:19.85,Default,Satoshi,0,0,0,,And then I can see Mommy and Daddy?
+Dialogue: 0,0:05:19.85,0:05:20.73,Default,Raita,0,0,0,,Of course!
+Dialogue: 0,0:05:20.73,0:05:22.32,Default,Sachiko,0,0,0,,All right, let's be off!
+Dialogue: 0,0:05:24.12,0:05:25.61,Default,Fushigi,0,0,0,,Where's the next one?
+Dialogue: 0,0:05:25.61,0:05:28.73,Default,Fushigi,0,0,0,,You'd better hurry up and tell me \Nwhere the next urban legend is.
+Dialogue: 0,0:05:28.73,0:05:33.41,Main - Italics,Momo,0,0,0,,Of course. I'm so happy that you're \Nfinally letting me help you, Fushigi-san.
+Dialogue: 0,0:05:33.41,0:05:36.05,Default,Fushigi,0,0,0,,I still haven't said that I trust you.
+Dialogue: 0,0:05:36.05,0:05:40.34,Main - Italics,Momo,0,0,0,,Just leave everything to me. There are \Nmultiple urban legends in this town.
+Dialogue: 0,0:05:40.34,0:05:42.54,Main - Italics,Momo,0,0,0,,This may be your chance \Nto find Himitsu-san.
+Dialogue: 0,0:05:42.54,0:05:45.23,Main - Italics,Momo,0,0,0,,You will be glad you have me helping you.
+Dialogue: 0,0:05:47.88,0:05:50.47,Default,Yuuki,0,0,0,,Aw, yeah! Fifth win in a row!
+Dialogue: 0,0:05:50.47,0:05:54.90,Default,Yuuki,0,0,0,,You're sure having bad luck today, \NKotaro. Or maybe I'm just too good!
+Dialogue: 0,0:05:56.29,0:05:57.26,Default,Kotaro,0,0,0,,One more game!
+Dialogue: 0,0:05:57.26,0:05:59.87,Default,Yuuki,0,0,0,,We can play all you want, \Nbut I don't think it'll help.
+Dialogue: 0,0:05:59.87,0:06:02.14,Default,Kotaro,0,0,0,,Yeah, you just wait and see.
+Dialogue: 0,0:06:03.66,0:06:06.44,Default,Yuuki,0,0,0,,Hey, have you ever heard \Nabout this urban legend?
+Dialogue: 0,0:06:06.44,0:06:07.12,Default,Kotaro,0,0,0,,Huh?
+Dialogue: 0,0:06:07.12,0:06:11.53,Default,Yuuki,0,0,0,,At night, you can find a weird man with \Nan umbrella standing by a vending machine.
+Dialogue: 0,0:06:11.53,0:06:16.13,Default,Yuuki,0,0,0,,He gives you a button, and if you \Npress it, you can go back in time.
+Dialogue: 0,0:06:16.13,0:06:17.42,Default,Kotaro,0,0,0,,Are you kidding me?
+Dialogue: 0,0:06:17.42,0:06:20.37,Default,Yuuki,0,0,0,,I'm telling you, it lets you \Ngo back and do things over…
+Dialogue: 0,0:06:21.29,0:06:22.54,Default,Yuuki,0,0,0,,if you push it.
+Dialogue: 0,0:06:22.54,0:06:24.96,Default,Kotaro,0,0,0,,Oh, come on. That's impossible.
+Dialogue: 0,0:06:24.96,0:06:26.48,Default,Kotaro,0,0,0,,Life isn't a video game.
+Dialogue: 0,0:06:26.48,0:06:28.66,Default,Yuuki,0,0,0,,Well, yeah, I know that.
+Dialogue: 0,0:06:28.66,0:06:30.75,Default,Kotaro,0,0,0,,All right, now I'll try this one.
+Dialogue: 0,0:06:30.75,0:06:32.60,Default,Yuuki,0,0,0,,Okay, let's see…
+Dialogue: 0,0:06:32.60,0:06:34.88,Default,Kotaro,0,0,0,,Oh! It's almost five.
+Dialogue: 0,0:06:34.88,0:06:36.69,Default,Yuuki,0,0,0,,Do you have to be somewhere?
+Dialogue: 0,0:06:38.14,0:06:40.37,Default,Yuuki,0,0,0,,Should we call it for today?
+Dialogue: 0,0:06:41.26,0:06:42.89,Default,Kotaro,0,0,0,,Just give me one more race!
+Dialogue: 0,0:06:43.42,0:06:45.99,Default,Yuuki,0,0,0,,Wow, you're hopeless. Okay, come on!
+Dialogue: 0,0:06:45.99,0:06:46.91,Default,Kotaro,0,0,0,,Yeah!
+Dialogue: 0,0:06:49.40,0:06:52.03,Default,Kotaro,0,0,0,,Oh, crap! Miiko's waiting for me!
+Dialogue: 0,0:06:54.44,0:06:58.42,Default,Kotaro,0,0,0,,Miiko! Hey, Miiko!
+Dialogue: 0,0:06:58.42,0:07:01.96,Default,Kotaro,0,0,0,,I brought that fish sausage you love!
+Dialogue: 0,0:07:01.96,0:07:06.21,Default,Kotaro,0,0,0,,That's funny. She's always here at five.
+Dialogue: 0,0:07:06.73,0:07:09.08,Default,Kotaro,0,0,0,,Miiko? Miiko!
+Dialogue: 0,0:07:11.54,0:07:12.89,Default,Kotaro,0,0,0,,Miiko!
+Dialogue: 0,0:07:14.22,0:07:19.10,Default,Kotaro,0,0,0,,What are you doing over there? \NSorry I'm late, Miiko!
+Dialogue: 0,0:07:28.65,0:07:30.73,Default,Kotaro,0,0,0,,Miiko!
+Dialogue: 0,0:07:39.66,0:07:42.92,Default,Kotaro,0,0,0,,This is my fault for \Nplaying too many games.
+Dialogue: 0,0:07:43.33,0:07:47.40,Default,Kotaro,0,0,0,,If I had brought her snack at five \Nlike usual, Miiko would still…
+Dialogue: 0,0:07:47.87,0:07:50.26,Default,Kotaro,0,0,0,,If only I could go back in time…
+Dialogue: 0,0:07:52.93,0:07:57.05,Default,Kotaro,0,0,0,,He's supposed to be by a vending \Nmachine, right? Holding an umbrella.
+Dialogue: 0,0:07:57.76,0:07:58.88,Default,Kotaro,0,0,0,,There's one!
+Dialogue: 0,0:08:05.83,0:08:08.11,Default,Kotaro,0,0,0,,He's not here. I'll keep looking.
+Dialogue: 0,0:08:20.53,0:08:23.28,Default,Kotaro,0,0,0,,I guess it was just a rumor after all.
+Dialogue: 0,0:08:27.80,0:08:30.33,Default,Blue Umbrella Man,0,0,0,,Are you looking for something?
+Dialogue: 0,0:08:30.94,0:08:35.13,Default,Kotaro,0,0,0,,Um, I heard you have a button \Nthat can turn back time.
+Dialogue: 0,0:08:35.13,0:08:37.60,Default,Blue Umbrella Man,0,0,0,,Why, yes, I most certainly do.
+Dialogue: 0,0:08:44.23,0:08:47.35,Default,Blue Umbrella Man,0,0,0,,This is a Miraculous Save Button.
+Dialogue: 0,0:08:47.35,0:08:51.86,Default,Blue Umbrella Man,0,0,0,,If you press it, you can go back \Nin time in order to avoid danger.
+Dialogue: 0,0:08:51.86,0:08:55.39,Default,Kotaro,0,0,0,,Really? I want to go back \Nand save a cat that died!
+Dialogue: 0,0:08:57.29,0:09:02.70,Default,Blue Umbrella Man,0,0,0,,That should be very easy with this.\N I shall give it to you.
+Dialogue: 0,0:09:02.70,0:09:07.21,Default,Kotaro,0,0,0,,Can I really save Miiko with\N just the touch of a button?
+Dialogue: 0,0:09:08.32,0:09:10.24,Default,Kotaro,0,0,0,,What? Huh?
+Dialogue: 0,0:09:15.43,0:09:18.24,Default,Kotaro,0,0,0,,Come on. Nothing happened.
+Dialogue: 0,0:09:20.30,0:09:21.60,Default,Kotaro,0,0,0,,What's going on?
+Dialogue: 0,0:09:24.86,0:09:27.20,Default,Yuuki,0,0,0,,Aw, yeah! Fifth win in a row!
+Dialogue: 0,0:09:27.20,0:09:31.31,Default,Yuuki,0,0,0,,You're sure having bad luck today, \NKotaro. Or maybe I'm just too good!
+Dialogue: 0,0:09:33.90,0:09:35.22,Default,Kotaro,0,0,0,,Where am I?
+Dialogue: 0,0:09:35.22,0:09:36.10,Default,Yuuki,0,0,0,,Huh?
+Dialogue: 0,0:09:37.16,0:09:41.00,Default,Yuuki,0,0,0,,What's wrong? Are you really that upset \Nthat you lost five races in a row?
+Dialogue: 0,0:09:41.00,0:09:44.38,Default,Yuuki,0,0,0,,Oh, hey, have you ever heard \Nabout this urban legend?
+Dialogue: 0,0:09:44.38,0:09:48.77,Default,Yuuki,0,0,0,,At night, you can find a weird man with \Nan umbrella standing by a vending machine.
+Dialogue: 0,0:09:48.77,0:09:51.96,Default,Yuuki,0,0,0,,He gives you a button, \Nand if you press it…
+Dialogue: 0,0:09:51.96,0:09:53.67,Default,Kotaro,0,0,0,,You can go back in time?
+Dialogue: 0,0:09:53.67,0:09:54.64,Default,Yuuki,0,0,0,,Yeah!
+Dialogue: 0,0:09:54.64,0:09:57.06,Default,Kotaro,0,0,0,,You already told me about that.
+Dialogue: 0,0:09:57.06,0:09:58.93,Default,Yuuki,0,0,0,,No, I've never brought it up before.
+Dialogue: 0,0:10:00.22,0:10:02.14,Default,Yuuki,0,0,0,,Hey, what's up with you?
+Dialogue: 0,0:10:02.14,0:10:06.37,Default,Kotaro,0,0,0,,I really did come back! \NNow I can save Miiko!
+Dialogue: 0,0:10:06.73,0:10:08.23,Default,Kotaro,0,0,0,,Miiko!
+Dialogue: 0,0:10:10.24,0:10:11.58,Default,Kotaro,0,0,0,,Miiko!
+Dialogue: 0,0:10:13.15,0:10:14.99,Default,Kotaro,0,0,0,,Must be on the other side of the road.
+Dialogue: 0,0:10:19.08,0:10:21.19,Default,Kotaro,0,0,0,,I knew you'd be there!
+Dialogue: 0,0:10:22.68,0:10:25.50,Default,Kotaro,0,0,0,,Miiko! Stay put!
+Dialogue: 0,0:10:29.72,0:10:32.35,Default,Kotaro,0,0,0,,I'm so glad I could save you!
+Dialogue: 0,0:10:35.39,0:10:36.91,Default,Passerby 1,0,0,0,,Call an ambulance!
+Dialogue: 0,0:10:36.91,0:10:38.57,Default,Passerby 2,0,0,0,,There's blood everywhere!
+Dialogue: 0,0:10:39.59,0:10:43.87,Main - Italics,Announcer,0,0,0,,Neither the man nor the woman\Nin the car at the time survived.
+Dialogue: 0,0:10:40.72,0:10:47.10,Signs,text,0,0,0,,COLLISION BETWEEN TRUCK AND CAR\N AT INTERSECTION, NO SURVIVORS
+Dialogue: 0,0:10:43.87,0:10:47.09,Main - Italics,Announcer,0,0,0,,Police are still investigating \Nthe cause of the accident.
+Dialogue: 0,0:10:48.16,0:10:49.98,Default,Kotaro,0,0,0,,Was that my fault?
+Dialogue: 0,0:10:49.98,0:10:55.69,Default,Kotaro,0,0,0,,Did that car get hit by the truck in the \Nintersection because I saved Miiko?
+Dialogue: 0,0:10:55.69,0:10:57.03,Default,Kotaro,0,0,0,,What should I do?
+Dialogue: 0,0:10:57.61,0:10:58.89,Default,Kotaro,0,0,0,,Oh, I know!
+Dialogue: 0,0:10:59.44,0:11:02.61,Default,Kotaro,0,0,0,,I could use this one more time, \Nand then maybe…
+Dialogue: 0,0:11:03.74,0:11:05.74,Default,Kotaro,0,0,0,,I already saved Miiko once.
+Dialogue: 0,0:11:05.74,0:11:08.62,Default,Kotaro,0,0,0,,If I go back again, I might \Nbe able to save the others!
+Dialogue: 0,0:11:12.58,0:11:14.91,Default,Yuuki,0,0,0,,Aw, yeah! Fifth win in a row!
+Dialogue: 0,0:11:14.91,0:11:18.96,Default,Yuuki,0,0,0,,You're sure having bad luck today, \NKotaro. Or maybe I'm just too good!
+Dialogue: 0,0:11:20.30,0:11:21.58,Default,Kotaro,0,0,0,,I made it back again.
+Dialogue: 0,0:11:21.58,0:11:22.54,Default,Yuuki,0,0,0,,Huh?
+Dialogue: 0,0:11:22.54,0:11:24.53,Default,Kotaro,0,0,0,,Sorry, I gotta go!
+Dialogue: 0,0:11:24.53,0:11:27.01,Default,Yuuki,0,0,0,,Huh? What's going on?
+Dialogue: 0,0:11:29.72,0:11:31.57,Default,Kotaro,0,0,0,,Miiko!
+Dialogue: 0,0:11:32.01,0:11:33.46,Default,Kotaro,0,0,0,,Please stop!
+Dialogue: 0,0:11:33.81,0:11:35.88,Default,Young Man,0,0,0,,Watch out! What the hell are you doing?!
+Dialogue: 0,0:11:35.88,0:11:38.74,Default,Kotaro,0,0,0,,I'm fine, but you two are in danger!
+Dialogue: 0,0:11:38.74,0:11:40.81,Default,Kotaro,0,0,0,,If you keep going, \Nyou'll get in an accident!
+Dialogue: 0,0:11:40.81,0:11:42.91,Default,Young Man,0,0,0,,Huh? What are you talking about?
+Dialogue: 0,0:11:42.91,0:11:46.23,Default,Kotaro,0,0,0,,That intersection up ahead \Nis really dangerous!
+Dialogue: 0,0:11:46.23,0:11:47.57,Default,Kotaro,0,0,0,,Please be very careful!
+Dialogue: 0,0:11:47.57,0:11:49.49,Default,Young Woman,0,0,0,,Come on, let's go.
+Dialogue: 0,0:11:49.49,0:11:50.40,Default,Young Man,0,0,0,,Yeah.
+Dialogue: 0,0:11:56.32,0:11:57.74,Default,Kotaro,0,0,0,,I did it!
+Dialogue: 0,0:11:57.74,0:11:59.54,Default,Kotaro,0,0,0,,I did it, Miiko!
+Dialogue: 0,0:12:00.04,0:12:01.96,Default,Kotaro,0,0,0,,I did it!
+Dialogue: 0,0:12:02.36,0:12:05.33,Main - Italics,Announcer,0,0,0,,The accident resulted in four fatalities,
+Dialogue: 0,0:12:03.42,0:12:10.22,Signs,text,0,0,0,,COLLISION BETWEEN TRUCK AND CAR\N AT INTERSECTION, NO SURVIVORS
+Dialogue: 0,0:12:05.33,0:12:10.01,Main - Italics,Announcer,0,0,0,,including the truck driver \Nand family of three in the car.
+Dialogue: 0,0:12:11.30,0:12:14.66,Default,Kotaro,0,0,0,,But why? And this time \Nit was four people?
+Dialogue: 0,0:12:14.66,0:12:18.40,Default,Kotaro,0,0,0,,I'm just gonna have to make \Nanother miraculous save!
+Dialogue: 0,0:12:26.11,0:12:27.54,Default,Kotaro,0,0,0,,Miiko!
+Dialogue: 0,0:12:27.54,0:12:28.87,Default,Kotaro,0,0,0,,Please stop!
+Dialogue: 0,0:12:28.87,0:12:30.94,Default,Young Man,0,0,0,,Watch out! What the hell are you doing?!
+Dialogue: 0,0:12:30.94,0:12:33.11,Default,Kotaro,0,0,0,,I'm fine, but you two are in danger!
+Dialogue: 0,0:12:33.11,0:12:35.04,Default,Kotaro,0,0,0,,If you keep going,\Nyou'll get in an accident!
+Dialogue: 0,0:12:35.04,0:12:36.72,Default,Young Woman,0,0,0,,Come on, let's go.
+Dialogue: 0,0:12:36.72,0:12:37.71,Default,Young Man,0,0,0,,Yeah.
+Dialogue: 0,0:12:48.50,0:12:50.72,Default,Kotaro,0,0,0,,Please stop!
+Dialogue: 0,0:12:51.48,0:12:54.10,Default,Truck Driver,0,0,0,,What the heck are you \Ndoin', kid? Be careful!
+Dialogue: 0,0:12:54.10,0:12:56.97,Default,Kotaro,0,0,0,,If you keep going, you're \Ngoing to get in an accident!
+Dialogue: 0,0:12:56.97,0:12:58.68,Default,Kotaro,0,0,0,,But you should be safe now.
+Dialogue: 0,0:12:58.68,0:13:01.60,Default,Truck Driver,0,0,0,,Huh? Whatever. Thanks, I guess.
+Dialogue: 0,0:13:04.91,0:13:07.30,Default,Kotaro,0,0,0,,I think I finally made a miraculous save!
+Dialogue: 0,0:13:07.30,0:13:10.16,Default,Kotaro,0,0,0,,Nobody should die this time. Right, Miiko?
+Dialogue: 0,0:13:10.35,0:13:11.91,Main - Italics,Announcer,0,0,0,,At about 5:00 PM today,
+Dialogue: 0,0:13:11.91,0:13:21.38,Signs,text,0,0,0,,COLLISION BETWEEN MINIBUS\N AND COMPACT CAR, NO SURVIVORS
+Dialogue: 0,0:13:11.91,0:13:16.72,Main - Italics,Announcer,0,0,0,,there was a fatal collision involving \Na minibus and a compact car.
+Dialogue: 0,0:13:16.72,0:13:21.37,Main - Italics,Announcer,0,0,0,,The family of three in the car and five\Npassengers on the minibus were killed.
+Dialogue: 0,0:13:28.25,0:13:29.59,Default,Kotaro,0,0,0,,I'll get it right this time.
+Dialogue: 0,0:13:34.67,0:13:36.22,Default,Kotaro,0,0,0,,What should I do?!
+Dialogue: 0,0:13:36.22,0:13:38.52,Default,Kotaro,0,0,0,,I don't know how to save everybody!
+Dialogue: 0,0:13:38.52,0:13:41.08,Default,Kotaro,0,0,0,,But still, I've got to try again!
+Dialogue: 0,0:13:41.08,0:13:42.13,Default,Fushigi,0,0,0,,You have to stop.
+Dialogue: 0,0:13:43.36,0:13:47.73,Default,Fushigi,0,0,0,,You mustn't push that button. \NIf you do, twice as many people will die.
+Dialogue: 0,0:13:47.73,0:13:48.65,Default,Kotaro,0,0,0,,What do you mean?
+Dialogue: 0,0:13:48.65,0:13:54.10,Main - Italics,Momo,0,0,0,,The Miraculous Save Button is cursed, \Nso using it always results in tragedy.
+Dialogue: 0,0:13:54.83,0:13:57.25,Default,Fushigi,0,0,0,,The last accident resulted \Nin eight deaths.
+Dialogue: 0,0:13:57.25,0:14:01.40,Default,Fushigi,0,0,0,,The first had two, and the second \Nhad four. It doubles each time.
+Dialogue: 0,0:14:01.40,0:14:03.69,Main - Italics,Momo,0,0,0,,Next time, sixteen will die.
+Dialogue: 0,0:14:03.69,0:14:08.36,Main - Italics,Momo,0,0,0,,Then it will be 32, then 64, then 128…
+Dialogue: 0,0:14:08.36,0:14:11.47,Default,Kotaro,0,0,0,,Oh, no. Then what should I do?
+Dialogue: 0,0:14:08.36,0:14:11.76,Main - Top + Italics,Momo,0,0,0,,Then 256, and then 512…
+Dialogue: 0,0:14:11.76,0:14:16.23,Default,Fushigi,0,0,0,,If you want to break the cycle, \Nyou have to give up on changing the past.
+Dialogue: 0,0:14:11.76,0:14:17.38,Main - Top + Italics,Momo,0,0,0,,Then 1,024, then 2,048, then 4,096…
+Dialogue: 0,0:14:16.23,0:14:17.38,Default,Kotaro,0,0,0,,But that means…
+Dialogue: 0,0:14:17.80,0:14:19.42,Default,Fushigi,0,0,0,,The cat must die.
+Dialogue: 0,0:14:22.86,0:14:24.03,Default,Kotaro,0,0,0,,No!
+Dialogue: 0,0:14:28.31,0:14:32.18,Default,Fushigi,0,0,0,,Eight people have already died \Nbecause you altered what's done.
+Dialogue: 0,0:14:32.18,0:14:33.73,Default,Kotaro,0,0,0,,B-But…
+Dialogue: 0,0:14:33.73,0:14:38.00,Default,Fushigi,0,0,0,,You cannot change the past. Once you \Nlose something, it's gone forever.
+Dialogue: 0,0:14:42.74,0:14:44.07,Default,Kotaro,0,0,0,,Miiko…
+Dialogue: 0,0:14:44.88,0:14:51.84,Default,Kotaro,0,0,0,,If I knew this was gonna happen, I would \Nhave asked Mom to let me keep you at home.
+Dialogue: 0,0:14:52.92,0:14:55.82,Default,Kotaro,0,0,0,,I thought I'd always be able \Nto see you at the park.
+Dialogue: 0,0:14:57.68,0:15:02.60,Default,Kotaro,0,0,0,,I'm so sorry, Miiko! \NI'll never forget you!
+Dialogue: 0,0:15:04.83,0:15:06.10,Default,Kotaro,0,0,0,,Then please…
+Dialogue: 0,0:15:06.48,0:15:09.10,Default,Kotaro,0,0,0,,save all those people who died!
+Dialogue: 0,0:15:10.60,0:15:12.20,Default,Fushigi,0,0,0,,.esruc eht etanimullI
+Dialogue: 0,0:15:12.46,0:15:13.73,Default,Fushigi,0,0,0,,.esruc eht ebircsnarT
+Dialogue: 0,0:15:14.27,0:15:16.43,Default,Fushigi,0,0,0,,.tcejorP
+Dialogue: 0,0:15:17.11,0:15:18.24,Default,Fushigi,0,0,0,,Break!
+Dialogue: 0,0:15:17.33,0:15:18.16,Signs,text,0,0,0,,KAERB
+Dialogue: 0,0:15:19.79,0:15:20.25,Signs,text,0,0,0,,CURSE
+Dialogue: 0,0:15:25.29,0:15:25.79,Signs,text,0,0,0,,ESRUC
+Dialogue: 0,0:15:31.57,0:15:34.29,Default,Yuuki,0,0,0,,Aw, yeah! Fifth win in a row!
+Dialogue: 0,0:15:34.29,0:15:38.59,Default,Yuuki,0,0,0,,You're sure having bad luck today, \NKotaro. Or maybe I'm just too good!
+Dialogue: 0,0:15:41.31,0:15:42.91,Default,Yuuki,0,0,0,,Huh? Kotaro?
+Dialogue: 0,0:15:42.91,0:15:44.88,Default,Yuuki,0,0,0,,Hey! What's wrong?
+Dialogue: 0,0:15:44.88,0:15:47.05,Default,Kotaro,0,0,0,,Oh, it's nothing.
+Dialogue: 0,0:15:47.05,0:15:50.80,Default,Yuuki,0,0,0,,Huh? Are you really that upset that \Nyou lost five races in a row?
+Dialogue: 0,0:15:51.90,0:15:55.74,Default,Yuuki,0,0,0,,Uh… I'm sorry, man. I'll go \Neasy on you. Just stop crying!
+Dialogue: 0,0:15:55.74,0:15:57.16,Default,Kotaro,0,0,0,,Miiko…
+Dialogue: 0,0:15:59.05,0:16:02.65,Default,Fushigi,0,0,0,,I collected the urban legend, \Nso where is Himitsu?
+Dialogue: 0,0:16:02.65,0:16:05.80,Main - Italics,Momo,0,0,0,,There is another urban legend nearby.
+Dialogue: 0,0:16:05.80,0:16:06.73,Default,Fushigi,0,0,0,,Then let's go.
+Dialogue: 0,0:16:07.15,0:16:09.69,Main - Italics,Momo,0,0,0,,What you said back there was very wise.
+Dialogue: 0,0:16:09.69,0:16:12.38,Main - Italics,Momo,0,0,0,,"Once you lose something, \Nit's gone forever."
+Dialogue: 0,0:16:12.38,0:16:16.35,Main - Italics,Momo,0,0,0,,Humans who cling to the \Npast are very foolish.
+Dialogue: 0,0:16:16.78,0:16:18.28,Default,Fushigi,0,0,0,,What are you trying to say?
+Dialogue: 0,0:16:18.95,0:16:21.15,Main - Italics,Momo,0,0,0,,Nothing particularly important.
+Dialogue: 0,0:16:24.15,0:16:26.33,Default,Sachiko,0,0,0,,Satoshi-kun, are you thirsty?
+Dialogue: 0,0:16:26.33,0:16:27.97,Default,Satoshi,0,0,0,,No, I'm okay.
+Dialogue: 0,0:16:28.82,0:16:29.91,Default,Sachiko,0,0,0,,What's wrong?
+Dialogue: 0,0:16:29.91,0:16:31.35,Default,Raita,0,0,0,,Look up ahead!
+Dialogue: 0,0:16:32.18,0:16:33.48,Default,Sachiko,0,0,0,,There's a break in the line!
+Dialogue: 0,0:16:34.03,0:16:35.52,Default,Sachiko,0,0,0,,What now?
+Dialogue: 0,0:16:35.52,0:16:36.79,Default,Raita,0,0,0,,Let me think.
+Dialogue: 0,0:16:36.79,0:16:39.07,Default,Raita,0,0,0,,I've got it! Stand back.
+Dialogue: 0,0:16:39.07,0:16:40.11,Default,Sachiko,0,0,0,,Okay.
+Dialogue: 0,0:16:40.63,0:16:42.94,Default,Sachiko,0,0,0,,You're not planning to jump, are you?
+Dialogue: 0,0:16:42.94,0:16:44.26,Default,Raita,0,0,0,,That's right!
+Dialogue: 0,0:16:45.63,0:16:46.70,Default,Sachiko,0,0,0,,Raita-kun!
+Dialogue: 0,0:16:46.70,0:16:47.75,Default,Satoshi,0,0,0,,Mister!
+Dialogue: 0,0:16:48.02,0:16:49.34,Default,Raita,0,0,0,,Just kidding.
+Dialogue: 0,0:16:49.34,0:16:51.26,Default,Sachiko,0,0,0,,What? You're okay?
+Dialogue: 0,0:16:51.26,0:16:53.20,Default,Raita,0,0,0,,Look. It's just like I thought.
+Dialogue: 0,0:16:53.20,0:16:57.67,Default,Raita,0,0,0,,As long as you're touching the line \Neven a little bit, it doesn't hurt.
+Dialogue: 0,0:16:57.67,0:17:00.03,Default,Sachiko,0,0,0,,You should've said something first!
+Dialogue: 0,0:17:03.95,0:17:06.32,Default,Satoshi,0,0,0,,There it is! That's my house!
+Dialogue: 0,0:17:06.92,0:17:08.46,Default,Sachiko,0,0,0,,Just a little farther now.
+Dialogue: 0,0:17:08.46,0:17:09.43,Default,Satoshi,0,0,0,,Yeah!
+Dialogue: 0,0:17:09.43,0:17:11.35,Default,Raita,0,0,0,,You did really well, Satoshi-kun.
+Dialogue: 0,0:17:14.04,0:17:15.39,Default,Satoshi,0,0,0,,Mommy! Daddy!
+Dialogue: 0,0:17:15.39,0:17:17.03,Default,Raita,0,0,0,,It's dangerous to run!
+Dialogue: 0,0:17:17.36,0:17:19.16,Default,Satoshi,0,0,0,,I'll be okay!
+Dialogue: 0,0:17:20.08,0:17:20.92,Default,Sachiko,0,0,0,,Careful!
+Dialogue: 0,0:17:22.82,0:17:24.24,Default,Raita,0,0,0,,Satoshi-kun!
+Dialogue: 0,0:17:25.10,0:17:26.49,Default,Satoshi,0,0,0,,Mister!
+Dialogue: 0,0:17:27.62,0:17:28.55,Default,Sachiko,0,0,0,,Raita-kun!
+Dialogue: 0,0:17:28.77,0:17:31.25,Default,Raita,0,0,0,,No! If you touch me, you'll be cursed!
+Dialogue: 0,0:17:37.97,0:17:39.82,Default,Raita,0,0,0,,Sachiko-chan, what are you doing?
+Dialogue: 0,0:17:41.02,0:17:43.77,Default,Sachiko,0,0,0,,Take off your jacket right now!
+Dialogue: 0,0:17:44.14,0:17:46.12,Default,Raita,0,0,0,,If you say so!
+Dialogue: 0,0:17:49.55,0:17:51.91,Default,Sachiko,0,0,0,,Touch it, Raita-kun!
+Dialogue: 0,0:17:55.44,0:17:56.66,Default,Raita,0,0,0,,It worked!
+Dialogue: 0,0:17:57.10,0:18:00.14,Default,Raita,0,0,0,,I guess white clothes can \Nalso count as a white line.
+Dialogue: 0,0:18:00.45,0:18:03.86,Default,Sachiko,0,0,0,,Yeah. I thought something \Nelse white might still work.
+Dialogue: 0,0:18:03.86,0:18:06.74,Default,Raita,0,0,0,,Thanks, Sachiko-chan. Nice thinking!
+Dialogue: 0,0:18:06.74,0:18:09.37,Default,Sachiko,0,0,0,,It's not far now. Let's keep going.
+Dialogue: 0,0:18:09.37,0:18:10.41,Default,Satoshi,0,0,0,,Yeah.
+Dialogue: 0,0:18:12.41,0:18:16.17,Default,Satoshi,0,0,0,,I'm here! I made it home!
+Dialogue: 0,0:18:16.17,0:18:18.72,Default,Satoshi,0,0,0,,I can finally see Mommy and Daddy again!
+Dialogue: 0,0:18:18.72,0:18:19.88,Default,Raita,0,0,0,,You sure can.
+Dialogue: 0,0:18:19.88,0:18:21.04,Default,Sachiko,0,0,0,,You must be thrilled.
+Dialogue: 0,0:18:21.24,0:18:25.75,Default,Satoshi,0,0,0,,Yeah! Thanks, mister and lady.
+Dialogue: 0,0:18:27.30,0:18:28.21,Default,Raita,0,0,0,,You bet.
+Dialogue: 0,0:18:28.21,0:18:29.02,Default,Sachiko,0,0,0,,Yeah.
+Dialogue: 0,0:18:29.80,0:18:31.88,Default,Satoshi,0,0,0,,Mommy! Daddy!
+Dialogue: 0,0:18:33.38,0:18:34.72,Default,Sachiko,0,0,0,,Satoshi-kun?
+Dialogue: 0,0:18:34.72,0:18:36.32,Default,Raita,0,0,0,,What does this mean?
+Dialogue: 0,0:18:36.32,0:18:42.32,Default,Blue Umbrella Man,0,0,0,,Oh, how sad. The boy has now \Ndisappeared from this world.
+Dialogue: 0,0:18:45.12,0:18:47.98,Default,Sachiko,0,0,0,,A blue umbrella? That's the \Nguy Satoshi-kun mentioned!
+Dialogue: 0,0:18:47.98,0:18:50.49,Default,Raita,0,0,0,,So you put that curse on Satoshi-kun?
+Dialogue: 0,0:18:50.49,0:18:55.57,Default,Blue Umbrella Man,0,0,0,,You seem to be able to sense curses,
+Dialogue: 0,0:18:55.57,0:19:00.70,Default,Blue Umbrella Man,0,0,0,,but it appears you still couldn't \Ntell that boy was not human.
+Dialogue: 0,0:19:00.70,0:19:01.96,Default,Raita,0,0,0,,Not human?
+Dialogue: 0,0:19:01.96,0:19:07.97,Default,Blue Umbrella Man,0,0,0,,That child died in a car accident \Nthe same time his parents did.
+Dialogue: 0,0:19:07.97,0:19:14.43,Default,Blue Umbrella Man,0,0,0,,But he never realized that and remained \Nat the site of the accident all this time.
+Dialogue: 0,0:19:14.43,0:19:20.31,Default,Blue Umbrella Man,0,0,0,,I had hoped to use him to spread \Nthe Curse of the White Line further.
+Dialogue: 0,0:19:20.56,0:19:25.17,Default,Blue Umbrella Man,0,0,0,,So many others stopped to help the boy
+Dialogue: 0,0:19:25.17,0:19:28.16,Default,Blue Umbrella Man,0,0,0,,and then touched him, just like you did!
+Dialogue: 0,0:19:28.41,0:19:29.67,Default,Raita,0,0,0,,I've had enough of you!
+Dialogue: 0,0:19:32.18,0:19:36.66,Default,Blue Umbrella Man,0,0,0,,I just love humans like you.
+Dialogue: 0,0:19:36.66,0:19:39.92,Default,Raita,0,0,0,,Why, you… Have you been \Nworking with Fushigi Senno?
+Dialogue: 0,0:19:39.92,0:19:42.96,Default,Blue Umbrella Man,0,0,0,,Well, who can really say?
+Dialogue: 0,0:19:46.81,0:19:48.46,Default,Raita,0,0,0,,Who was that man?
+Dialogue: 0,0:19:48.46,0:19:51.02,Default,Sachiko,0,0,0,,Doesn't seem like they're\N working together, though.
+Dialogue: 0,0:19:51.02,0:19:52.09,Default,Raita,0,0,0,,Yeah.
+Dialogue: 0,0:19:53.08,0:19:54.57,Default,Sachiko,0,0,0,,Satoshi-kun…
+Dialogue: 0,0:19:58.59,0:19:59.83,Default,Sachiko,0,0,0,,What's wrong?
+Dialogue: 0,0:20:00.23,0:20:02.19,Default,Raita,0,0,0,,I sense a curse nearby.
+Dialogue: 0,0:20:02.19,0:20:03.33,Default,Sachiko,0,0,0,,Again?!
+Dialogue: 0,0:20:03.33,0:20:06.03,Default,Raita,0,0,0,,Fushigi Senno could turn \Nup here any minute.
+Dialogue: 0,0:20:06.03,0:20:07.18,Default,Sachiko,0,0,0,,Raita-kun…
+Dialogue: 0,0:20:07.18,0:20:09.23,Default,Raita,0,0,0,,I don't want to lose anybody else.
+Dialogue: 0,0:20:09.23,0:20:11.23,Default,Raita,0,0,0,,Wait for me, Natsuna.
+Dialogue: 0,0:20:11.49,0:20:13.45,Default,Raita,0,0,0,,I promise I'm gonna save you!
+Dialogue: 0,0:20:20.34,0:20:23.01,Signs,text,0,0,0,,KIYU SHINDO
+Dialogue: 0,0:20:27.86,0:20:30.53,Default,Kiyu,0,0,0,,Tsubaki, what are you…
+Dialogue: 0,0:20:33.24,0:20:35.20,Default,Kiyu,0,0,0,,Stop!
+Dialogue: 0,0:20:37.03,0:20:38.89,Default,Kiyu,0,0,0,,Don't do it!
+Dialogue: 0,0:20:39.90,0:20:41.43,Default,Fushigi,0,0,0,,Would you cut it out?
+Dialogue: 0,0:20:41.43,0:20:43.20,Default,Tsubaki,0,0,0,,Who are you?
+Dialogue: 0,0:20:43.20,0:20:46.49,Default,Fushigi,0,0,0,,Haven't you realized that you're cursed?
+Dialogue: 0,0:20:46.49,0:20:47.55,Default,Tsubaki,0,0,0,,Huh?
+Dialogue: 0,0:20:47.55,0:20:51.16,Default,Fushigi,0,0,0,,That poppet amplifies feelings of hatred.
+Dialogue: 0,0:20:51.16,0:20:55.25,Default,Fushigi,0,0,0,,Eventually, you will be consumed \Nwith hate for everyone around you.
+Dialogue: 0,0:20:55.25,0:20:57.32,Default,Tsubaki,0,0,0,,I don't believe a word you're saying!
+Dialogue: 0,0:20:57.32,0:21:00.74,Default,Sachiko,0,0,0,,We have to help the girl who's hurt!
+Dialogue: 0,0:21:00.74,0:21:02.64,Default,Raita,0,0,0,,Wait. Not yet.
+Dialogue: 0,0:21:03.93,0:21:05.28,Default,Fushigi,0,0,0,,.esruc eht etanimullI
+Dialogue: 0,0:21:05.56,0:21:06.81,Default,Fushigi,0,0,0,,.esruc eht ebircsnarT
+Dialogue: 0,0:21:08.52,0:21:10.23,Default,Fushigi,0,0,0,,.tcejorP
+Dialogue: 0,0:21:10.23,0:21:12.60,Default,Raita,0,0,0,,Give me back my sister!
+Dialogue: 0,0:21:12.60,0:21:13.91,Default,Sachiko,0,0,0,,Raita-kun!
+Dialogue: 0,0:21:19.68,0:21:21.39,Default,Sachiko,0,0,0,,Raita-kun!
+Dialogue: 0,0:21:21.88,0:21:24.36,Main - Italics,Momo,0,0,0,,What an unfortunate turn of events.
+Dialogue: 0,0:21:24.70,0:21:26.77,Default,Fushigi,0,0,0,,No, there's still time.
+Dialogue: 0,0:21:28.19,0:21:29.15,Default,Fushigi,0,0,0,,Break!
+Dialogue: 0,0:21:28.99,0:21:30.99,Signs,text,0,0,0,,KAERB
+Dialogue: 0,0:21:33.45,0:21:34.79,Signs,text,0,0,0,,CURSE
+Dialogue: 0,0:21:37.99,0:21:40.42,Default,Raita,0,0,0,,Huh? Wh-What?
+Dialogue: 0,0:21:43.75,0:21:46.01,Signs,text,0,0,0,,ESRUC
+Dialogue: 0,0:21:43.75,0:21:46.51,Default,Raita,0,0,0,,I don't know what that was, \Nbut at least I have this now.
+Dialogue: 0,0:21:52.25,0:21:53.97,Default,Kiyu,0,0,0,,Tsubaki!
+Dialogue: 0,0:21:53.97,0:21:55.61,Default,Tsubaki,0,0,0,,What? Kiyu?
+Dialogue: 0,0:21:55.61,0:21:56.99,Default,Kiyu,0,0,0,,Thank goodness!
+Dialogue: 0,0:21:56.99,0:21:59.53,Default,Tsubaki,0,0,0,,Kiyu! I'm so sorry!
+Dialogue: 0,0:22:00.49,0:22:02.36,Main - Italics,Momo,0,0,0,,Wait a moment.
+Dialogue: 0,0:22:02.36,0:22:05.82,Main - Italics,Momo,0,0,0,,There is a clue nearby that may \Nhelp you find Himitsu-san.
+Dialogue: 0,0:22:06.36,0:22:07.58,Default,Fushigi,0,0,0,,Are you telling the truth?
+Dialogue: 0,0:22:07.99,0:22:10.66,Main - Italics,Momo,0,0,0,,Yes. It is inside the shrine.
+Dialogue: 0,0:22:24.67,0:22:27.32,Main - Italics,Momo,0,0,0,,You have to go all the way in.
+Dialogue: 0,0:22:28.15,0:22:29.76,Default,Fushigi,0,0,0,,There's nothing here.
+Dialogue: 0,0:22:29.76,0:22:30.59,Default,Fushigi,0,0,0,,Hey.
+Dialogue: 0,0:22:35.75,0:22:40.45,Main - Italics,Momo,0,0,0,,My data was accurate. This building \Nwas on the verge of collapsing.
+Dialogue: 0,0:22:42.43,0:22:49.32,Main - Italics,Momo,0,0,0,,It was very lucky that your notebook was \Nstolen, because now you cannot collect me.
+Dialogue: 0,0:22:49.52,0:22:52.03,Default,Fushigi,0,0,0,,And the clue about Himitsu?
+Dialogue: 0,0:22:52.03,0:22:56.78,Main - Italics,Momo,0,0,0,,It is exactly as you said. "Once you \Nlose something, it's gone forever."
+Dialogue: 0,0:22:56.78,0:23:01.81,Main - Italics,Momo,0,0,0,,Everything has gone according to my plan. \NI am sure he will be pleased, as well.
+Dialogue: 0,0:23:01.81,0:23:04.58,Main - Italics,Momo,0,0,0,,I truly am a very special character.
+Dialogue: 0,0:23:04.58,0:23:06.90,Main - Italics,Momo,0,0,0,,Farewell, Fushigi-san.
+Dialogue: 0,0:23:08.50,0:23:09.74,Default,Fushigi,0,0,0,,You…
+Dialogue: 0,0:23:15.49,0:23:16.97,Default,Himitsu,0,0,0,,Fushigi!
+Dialogue: 0,0:23:18.78,0:23:20.14,Default,Himitsu,0,0,0,,Run!
+Dialogue: 0,0:24:58.03,0:25:03.11,Signs,text,0,0,0,,NEXT TIME \NTHE CAPTURED HEART
+

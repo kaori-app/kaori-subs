@@ -1,0 +1,437 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Title,Arial,24,&H00000000,&H000000FF,&H5FFFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,18,18,70,0
+Style: Ep_Title,Arial,14,&H00171620,&H000000FF,&H00E8E8E8,&H00DBFAFE,-1,0,0,0,100,100,0,0,1,1.8,0,1,32,18,18,1
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.69,0:00:04.38,Default,All,0,0,0,,And go!
+Dialogue: 0,0:00:08.21,0:00:10.21,Default,Gen,0,0,0,,Oh, I got it.
+Dialogue: 0,0:00:10.21,0:00:13.35,Default,Outa,0,0,0,,Hey, did you know you break the \Nwatermelon open so we can eat it?
+Dialogue: 0,0:00:13.57,0:00:15.00,Default,Ito,0,0,0,,Sorry, Megu-chan.
+Dialogue: 0,0:00:15.00,0:00:16.89,Default,Ito,0,0,0,,After you went through\N the trouble to get some.
+Dialogue: 0,0:00:16.89,0:00:18.48,Default,Megu,0,0,0,,It's fine.
+Dialogue: 0,0:00:18.48,0:00:20.62,Default,Megu,0,0,0,,We've got a bunch more cold ones.
+Dialogue: 0,0:00:21.09,0:00:24.07,Italics,Ito(M),0,0,0,,I'm currently back in my hometown.
+Dialogue: 0,0:00:24.67,0:00:26.12,Italics,Ito(M),0,0,0,,Since it's summer break,
+Dialogue: 0,0:00:26.12,0:00:29.20,Italics,Ito(M),0,0,0,,my brothers brought me \Nhere as a family gesture.
+Dialogue: 0,0:00:30.14,0:00:32.33,Italics,Ito(M),0,0,0,,I'm so glad we could come here!
+Dialogue: 0,0:00:32.33,0:00:35.83,Italics,Ito(M),0,0,0,,Though this morning I really \Nthought I was being abducted.
+Dialogue: 0,0:00:36.77,0:00:39.51,Flashback,Gen,0,0,0,,We're going out, so you have \Nten seconds to get ready!
+Dialogue: 0,0:00:39.51,0:00:40.48,Flashback,Ito,0,0,0,,Huh?
+Dialogue: 0,0:00:41.32,0:00:45.09,Flashback,Gen,0,0,0,,Today, you're sticking with us, no buts!
+Dialogue: 0,0:00:45.84,0:00:47.63,Italics,Ito(M),0,0,0,,These familial gestures...
+Dialogue: 0,0:00:47.63,0:00:50.13,Default,Ito,0,0,0,,They're the best!
+Dialogue: 0,0:00:55.22,0:00:58.68,Title,sign,0,0,0,,{\fad(238,230)\blur1}P{\c&H7432D8&}l{\c&H000000&}e{\c&H7432D8&}a{\c&H000000&}s{\c&H7432D8&}e {\c&H000000&}E{\c&H7432D8&}x{\c&H000000&}c{\c&H7432D8&}u{\c&H000000&}s{\c&H7432D8&}e {\c&HAF4072&}My {\c&H7432D8&}Younger {\c&H000000&}Brothers
+Dialogue: 0,0:02:22.99,0:02:25.10,Default - Top,Megu,0,0,0,,You told us some stories about them,
+Dialogue: 0,0:02:25.10,0:02:27.34,Default - Top,Megu,0,0,0,,but they really are a fun bunch.
+Dialogue: 0,0:02:24.56,0:02:29.27,Ep_Title,sign,0,0,0,,{\blur1\3c&HE8E8E8&\3a&H58&\fscx80\fs13\2a&HFF&\ko3}E{\ko3}p{\ko3}i{\ko3}s{\ko3}o{\ko3}d{\ko3}e {\ko3}7{\ko3}: {\ko3}M{\ko3}y {\ko3}Y{\ko3}o{\ko3}u{\ko3}n{\ko3}g{\ko3}e{\ko3}r {\ko3}B{\ko3}r{\ko3}o{\ko3}t{\ko3}h{\ko3}e{\ko3}r {\c&HA27492&\ko3}I{\ko3}s{\c&H171620&} {\ko3}a {\ko3}P{\ko3}r{\ko3}i{\ko3}n{\c&H7339DD&\ko3}c{\ko3}e{\c&H171620&\ko3}?
+Dialogue: 0,0:02:28.28,0:02:29.27,Default - Top,Ito,0,0,0,,Right?
+Dialogue: 0,0:02:29.68,0:02:32.72,Default,Megu,0,0,0,,Your vibe has changed a little.
+Dialogue: 0,0:02:32.72,0:02:34.61,Default,Megu,0,0,0,,Guess 'cause you're an older sister now.
+Dialogue: 0,0:02:34.61,0:02:36.33,Default,Ito,0,0,0,,I don't think so.
+Dialogue: 0,0:02:36.33,0:02:38.63,Default,Ito,0,0,0,,There's so many things I still don't know.
+Dialogue: 0,0:02:38.63,0:02:40.45,Default,Ito,0,0,0,,I haven't grown at all.
+Dialogue: 0,0:02:40.45,0:02:41.62,Default,Megu,0,0,0,,I know!
+Dialogue: 0,0:02:41.62,0:02:43.79,Default,Megu,0,0,0,,Is it because you're in love?
+Dialogue: 0,0:02:46.49,0:02:47.81,Default,Megu,0,0,0,,No?
+Dialogue: 0,0:02:47.81,0:02:50.46,Default,Megu,0,0,0,,But I mean, it's not like it's impossible?
+Dialogue: 0,0:02:50.46,0:02:53.73,Default,Megu,0,0,0,,You're living under a roof with all boys.
+Dialogue: 0,0:02:53.73,0:02:56.22,Default,Megu,0,0,0,,And they're all kind and handsome.
+Dialogue: 0,0:02:56.44,0:03:01.35,Default,Megu,0,0,0,,If anything, it would be weirder \Nif you weren't head over heels!
+Dialogue: 0,0:03:01.35,0:03:03.35,Default,Megu,0,0,0,,And you're not related by blood,
+Dialogue: 0,0:03:03.35,0:03:06.09,Default,Megu,0,0,0,,so I think it's totally viable.
+Dialogue: 0,0:03:06.09,0:03:09.36,Italics,Ito(M),0,0,0,,I forgot that Megu-chan's \Nalways been like this.
+Dialogue: 0,0:03:10.12,0:03:12.05,Flashback,Megu,0,0,0,,Did you read this month's issue?
+Dialogue: 0,0:03:12.05,0:03:14.74,Flashback,Megu,0,0,0,,My heart won't stop pounding!
+Dialogue: 0,0:03:16.11,0:03:19.55,Italics,Ito(M),0,0,0,,I guess she did grow up in \Nthe vicinity of romance.
+Dialogue: 0,0:03:19.55,0:03:23.95,Default,Megu,0,0,0,,If I had to pick one of \Nthem to be your boyfriend,
+Dialogue: 0,0:03:23.95,0:03:25.87,Default,Megu,0,0,0,,I guess it'd be the oldest brother.
+Dialogue: 0,0:03:25.87,0:03:28.79,Default,Megu,0,0,0,,I'm going to go ask him how he feels!
+Dialogue: 0,0:03:28.79,0:03:31.38,Default,Ito,0,0,0,,Wait, wait, wait, wait, stop!
+Dialogue: 0,0:03:31.68,0:03:35.01,Default,Ito,0,0,0,,First, we haven't even established \Nthat I feel that way myself.
+Dialogue: 0,0:03:35.31,0:03:37.92,Default,Megu,0,0,0,,Oh, sorry... You're right.
+Dialogue: 0,0:03:39.68,0:03:44.09,Default,Megu,0,0,0,,But now I'm curious,\Nso I'll just go ask anyway.
+Dialogue: 0,0:03:44.09,0:03:45.93,Default,Ito,0,0,0,,Megu-chan!
+Dialogue: 0,0:03:45.93,0:03:47.27,Default,Outa,0,0,0,,Hey!
+Dialogue: 0,0:03:47.76,0:03:51.10,Default,Outa,0,0,0,,Why are you only talking about other guys?
+Dialogue: 0,0:03:51.10,0:03:52.30,Default,Outa,0,0,0,,Stupid Megu.
+Dialogue: 0,0:03:52.30,0:03:54.29,Italics,Megu,0,0,0,,Outa!
+Dialogue: 0,0:03:56.97,0:03:57.61,Default,Ito,0,0,0,,Gen?
+Dialogue: 0,0:04:00.03,0:04:04.50,Default,Ito,0,0,0,,As a treat, I can show you \Nthis cool secret spot.
+Dialogue: 0,0:04:06.22,0:04:08.92,Italics,Ito(M),0,0,0,,At any rate, I've got to get \Nhim away from Megu-chan.
+Dialogue: 0,0:04:10.10,0:04:11.97,Default,Gen,0,0,0,,Where's the spot?
+Dialogue: 0,0:04:11.97,0:04:13.92,Default,Ito,0,0,0,,Almost there. Almost there.
+Dialogue: 0,0:04:15.50,0:04:17.63,Default,Ito,0,0,0,,Once we climb over this...
+Dialogue: 0,0:04:19.97,0:04:21.40,Default,Gen,0,0,0,,What is it?
+Dialogue: 0,0:04:21.40,0:04:22.97,Default,Gen,0,0,0,,Keep moving already.
+Dialogue: 0,0:04:22.97,0:04:26.22,Default,Ito,0,0,0,,N-N-Nothing!
+Dialogue: 0,0:04:29.96,0:04:30.73,Default,Gen,0,0,0,,Hey.
+Dialogue: 0,0:04:32.29,0:04:35.26,Default,Gen,0,0,0,,You're not going to suggest \Nwe jump down from here, right?
+Dialogue: 0,0:04:35.26,0:04:36.83,Default,Ito,0,0,0,,Of course not.
+Dialogue: 0,0:04:36.83,0:04:38.69,Default,Ito,0,0,0,,We're just going to slide down there,
+Dialogue: 0,0:04:38.69,0:04:39.99,Default,Ito,0,0,0,,from the side.
+Dialogue: 0,0:04:39.99,0:04:42.34,Default,Gen,0,0,0,,Yeah, gonna pass on that, too.
+Dialogue: 0,0:04:47.09,0:04:48.87,Default,Gen,0,0,0,,This place is nice.
+Dialogue: 0,0:04:49.14,0:04:50.62,Default,Ito,0,0,0,,You like it?
+Dialogue: 0,0:04:50.62,0:04:52.00,Default,Gen,0,0,0,,I think Rui likes it the most.
+Dialogue: 0,0:04:53.50,0:04:56.10,Default,Gen,0,0,0,,Maybe we can come with you every year.
+Dialogue: 0,0:04:56.10,0:04:57.13,Default,Ito,0,0,0,,That would be great!
+Dialogue: 0,0:04:58.13,0:05:01.51,Default,Ito,0,0,0,,I hope next year, Mom and \NDad can come with us too.
+Dialogue: 0,0:05:01.51,0:05:05.42,Default,Ito,0,0,0,,Then we could make a bunch \Nof new memories as a family.
+Dialogue: 0,0:05:06.64,0:05:08.51,Default,Gen,0,0,0,,You get to see your \Nchildhood friends, too.
+Dialogue: 0,0:05:08.51,0:05:09.90,Default,Gen,0,0,0,,So you don't have to miss them.
+Dialogue: 0,0:05:11.61,0:05:14.91,Italics,Ito(M),0,0,0,,Why is he smiling so sweetly like that?
+Dialogue: 0,0:05:14.91,0:05:16.98,Italics,Ito(M),0,0,0,,Just because we're changed the backdrop,
+Dialogue: 0,0:05:16.98,0:05:19.08,Italics,Ito(M),0,0,0,,suddenly it looks like a special smile.
+Dialogue: 0,0:05:19.65,0:05:20.55,Default,Ito,0,0,0,,Right.
+Dialogue: 0,0:05:20.91,0:05:24.46,Default,Gen,0,0,0,,You're not thinking of \Nmoving back here, are you?
+Dialogue: 0,0:05:24.46,0:05:26.11,Default,Ito,0,0,0,,Of course not.
+Dialogue: 0,0:05:26.11,0:05:28.68,Default,Ito,0,0,0,,Anyway, you guys aren't here.
+Dialogue: 0,0:05:29.25,0:05:34.92,Italics,Ito(M),0,0,0,,I thought I'd be fine being alone \Nwith him, but I feel all antsy.
+Dialogue: 0,0:05:35.34,0:05:36.92,Default,Gen,0,0,0,,That makes sense.
+Dialogue: 0,0:05:37.65,0:05:41.94,Default,Gen,0,0,0,,Plus, I've really gotten \Nused to you in the house.
+Dialogue: 0,0:05:42.51,0:05:46.14,Italics,Ito(M),0,0,0,,Maybe this is just because it's summer.
+Dialogue: 0,0:05:46.68,0:05:48.88,Default,Gen,0,0,0,,If you ever did try to move back though,
+Dialogue: 0,0:05:48.88,0:05:51.23,Default,Gen,0,0,0,,I'd just bring you back. No discussion.
+Dialogue: 0,0:05:51.23,0:05:54.64,Italics,Ito(M),0,0,0,,I can't think of any other reason.
+Dialogue: 0,0:05:56.86,0:05:58.70,Default,Gen,0,0,0,,Don't you forget it.
+Dialogue: 0,0:05:59.10,0:06:01.89,Italics,Ito(M),0,0,0,,My little brother looks all sparkly.
+Dialogue: 0,0:06:01.89,0:06:03.31,Italics,Ito(M),0,0,0,,That's because...
+Dialogue: 0,0:06:03.95,0:06:06.59,Default,Ito,0,0,0,,You're the one who has to watch out.
+Dialogue: 0,0:06:06.90,0:06:07.95,Italics,Ito(M),0,0,0,,End this.
+Dialogue: 0,0:06:08.26,0:06:12.16,Default,Ito,0,0,0,,If you do this kind of extreme \Nfamily gesture thing for me...
+Dialogue: 0,0:06:12.69,0:06:14.07,Italics,Ito(M),0,0,0,,Hurry up and end it.
+Dialogue: 0,0:06:14.46,0:06:15.97,Default,Ito,0,0,0,,I'll be so overly happy,
+Dialogue: 0,0:06:15.97,0:06:19.46,Default,Ito,0,0,0,,and I'll be even nicer to everyone\N starting tomorrow.
+Dialogue: 0,0:06:21.82,0:06:23.22,Default,Gen,0,0,0,,You...
+Dialogue: 0,0:06:23.69,0:06:25.56,Default,Gen,0,0,0,,Hey, your face is kinda really red.
+Dialogue: 0,0:06:25.56,0:06:26.28,Default,Gen,0,0,0,,Are you okay?
+Dialogue: 0,0:06:26.28,0:06:27.72,Default,Ito,0,0,0,,Just leave me alone!
+Dialogue: 0,0:06:28.69,0:06:31.26,Italics,Ito(M),0,0,0,,I need this summer to \Nhurry and be over already.
+Dialogue: 0,0:06:31.61,0:06:34.04,Italics,Ito(M),0,0,0,,Otherwise I feel like \Nsomething might begin...
+Dialogue: 0,0:06:41.97,0:06:44.26,Italics,Ito(M),0,0,0,,As I worried about all sorts of things,
+Dialogue: 0,0:06:44.26,0:06:47.11,Italics,Ito(M),0,0,0,,summer was over before I knew it.
+Dialogue: 0,0:06:48.99,0:06:52.62,Sign,sign,0,0,0,,{\pos(456,154.56)\bord0\c&HF4F8F2&}Cultural Festival
+Dialogue: 0,0:06:47.66,0:06:52.23,Default,Yoshida,0,0,0,,All right! Let's nail some things \Ndown for the cultural festival.
+Dialogue: 0,0:06:52.62,0:06:55.79,Default,Yoshida,0,0,0,,First, would anyone like\N to be on the action committee?
+Dialogue: 0,0:06:55.79,0:06:56.44,Default,Ito,0,0,0,,I would!
+Dialogue: 0,0:06:58.92,0:07:00.90,Italics,Ito(M),0,0,0,,This chance won't come again.
+Dialogue: 0,0:07:01.25,0:07:02.93,Italics,Ito(M),0,0,0,,Megu-chan said so herself.
+Dialogue: 0,0:07:03.31,0:07:05.17,Flashback_Italics,Megu,0,0,0,,You don't know if you're in love?
+Dialogue: 0,0:07:05.17,0:07:08.30,Flashback,Ito,0,0,0,,I mean, it's not like I've \Never been in love before.
+Dialogue: 0,0:07:08.30,0:07:10.22,Flashback,Ito,0,0,0,,Gen's really important to me,
+Dialogue: 0,0:07:10.22,0:07:12.56,Flashback,Ito,0,0,0,,but he's my little brother,\Nso of course he is.
+Dialogue: 0,0:07:12.56,0:07:16.37,Flashback_Italics,Megu,0,0,0,,Then you should try with someone else.
+Dialogue: 0,0:07:16.37,0:07:17.31,Flashback,Ito,0,0,0,,Huh?
+Dialogue: 0,0:07:17.31,0:07:21.19,Flashback,Megu,0,0,0,,You've only ever paid attention \Nto what's inside your house.
+Dialogue: 0,0:07:21.19,0:07:23.90,Flashback_Italics,Megu,0,0,0,,Maybe it's time to expand your horizons?
+Dialogue: 0,0:07:25.23,0:07:29.27,Italics,Ito(M),0,0,0,,Being on the action committee is the \Nepitome of expanding your horizons.
+Dialogue: 0,0:07:29.98,0:07:31.92,Default,Yoshida,0,0,0,,Thanks for volunteering.
+Dialogue: 0,0:07:32.72,0:07:34.87,Default,Yoshida,0,0,0,,Now, regarding our program...
+Dialogue: 0,0:07:35.54,0:07:39.24,Default,Yoshida,0,0,0,,The survey we took before \Ndetermined we're doing a play.
+Dialogue: 0,0:07:47.16,0:07:51.39,Default,Ito,0,0,0,,Um, this is where the \Ncommittee meets, right?
+Dialogue: 0,0:07:51.64,0:07:52.64,Default,Udagawa,0,0,0,,Hey, hey.
+Dialogue: 0,0:07:53.48,0:07:56.11,Default,Udagawa,0,0,0,,Did you also pull the short straw?
+Dialogue: 0,0:07:56.11,0:07:57.78,Default,Ito,0,0,0,,I'm sorry?
+Dialogue: 0,0:07:57.78,0:08:01.42,Default,Udagawa,0,0,0,,Being on the action committee \Nmeans being everyone's gopher,
+Dialogue: 0,0:08:01.42,0:08:03.61,Default,Udagawa,0,0,0,,so nobody wants to do it.
+Dialogue: 0,0:08:03.88,0:08:05.32,Default,Ito,0,0,0,,Gopher...
+Dialogue: 0,0:08:05.73,0:08:08.64,Default,Udagawa,0,0,0,,I'm Udagawa Mafuyu. I'm a third-year.
+Dialogue: 0,0:08:08.64,0:08:09.91,Default,Udagawa,0,0,0,,And you?
+Dialogue: 0,0:08:09.91,0:08:11.42,Default,Ito,0,0,0,,It's nice to meet you!
+Dialogue: 0,0:08:11.42,0:08:13.63,Default,Ito,0,0,0,,I'm Narita Ito from Class 2-3.
+Dialogue: 0,0:08:14.57,0:08:15.86,Default,Udagawa,0,0,0,,Ito-chan, is it?
+Dialogue: 0,0:08:15.86,0:08:17.33,Default,Udagawa,0,0,0,,Right, right.
+Dialogue: 0,0:08:17.85,0:08:19.80,Default,Udagawa,0,0,0,,You seem just as serious as I thought.
+Dialogue: 0,0:08:20.94,0:08:23.09,Default,Udagawa,0,0,0,,Right! Come take a seat next to me.
+Dialogue: 0,0:08:23.31,0:08:25.13,Default,Udagawa,0,0,0,,So, here's my notebook.
+Dialogue: 0,0:08:25.34,0:08:26.83,Default,Udagawa,0,0,0,,Welp, I'm gonna take a nap,
+Dialogue: 0,0:08:26.83,0:08:28.76,Default,Udagawa,0,0,0,,so wake me up when the meeting's done.
+Dialogue: 0,0:08:29.58,0:08:31.50,Default,CommitteeHead,0,0,0,,We will now start the meeting.
+Dialogue: 0,0:08:31.50,0:08:33.97,Italics,Ito(M),0,0,0,,Wh-What just happened?!
+Dialogue: 0,0:08:35.15,0:08:36.67,Italics,Ito(M),0,0,0,,I'm a little confused,
+Dialogue: 0,0:08:36.67,0:08:39.18,Italics,Ito(M),0,0,0,,but this senpai seems a little too free.
+Dialogue: 0,0:08:44.80,0:08:47.07,Default,Ito,0,0,0,,Here are the notes for today.
+Dialogue: 0,0:08:49.93,0:08:52.70,Default,Udagawa,0,0,0,,Dang, you really took notes for me!
+Dialogue: 0,0:08:53.04,0:08:54.24,Default,Udagawa,0,0,0,,Thanks.
+Dialogue: 0,0:08:54.24,0:08:55.80,Default,Ito,0,0,0,,Just one thing.
+Dialogue: 0,0:08:56.84,0:08:59.41,Default,Ito,0,0,0,,I'm saying this as a fellow\N committee member,
+Dialogue: 0,0:09:00.09,0:09:02.02,Default,Ito,0,0,0,,Even if you are exhausted,
+Dialogue: 0,0:09:02.02,0:09:04.04,Default,Ito,0,0,0,,I found it quite rude \Nof you to sleep openly
+Dialogue: 0,0:09:04.04,0:09:06.50,Default,Ito,0,0,0,,when everyone is having a discussion.
+Dialogue: 0,0:09:06.50,0:09:09.42,Default,Udagawa,0,0,0,,You're so right, my bad.
+Dialogue: 0,0:09:09.42,0:09:11.18,Default,Udagawa,0,0,0,,Next time, I'll be more careful.
+Dialogue: 0,0:09:11.18,0:09:16.18,Default,Ito,0,0,0,,Also, we got assigned to build\N the sign for the main gate.
+Dialogue: 0,0:09:16.41,0:09:19.81,Default,Ito,0,0,0,,We're meeting tomorrow for \Nthat, so please show up.
+Dialogue: 0,0:09:20.27,0:09:21.69,Default,Udagawa,0,0,0,,Got it.
+Dialogue: 0,0:09:22.28,0:09:24.06,Default,Udagawa,0,0,0,,If I feel like it, I'll be there.
+Dialogue: 0,0:09:24.06,0:09:26.48,Default,Ito,0,0,0,,Definitely show up, please!
+Dialogue: 0,0:09:26.48,0:09:30.36,Default,Udagawa,0,0,0,,Well, maybe I will if you come \Npick me up, Ito-chan.
+Dialogue: 0,0:09:33.42,0:09:35.35,Italics,Ito(M),0,0,0,,The audacity!
+Dialogue: 0,0:09:38.27,0:09:39.14,Default,Ito,0,0,0,,Gen?!
+Dialogue: 0,0:09:39.14,0:09:40.45,Default,Gen,0,0,0,,Quiet!
+Dialogue: 0,0:09:40.45,0:09:42.81,Default,Rio/Mone,0,0,0,,Prince!
+Dialogue: 0,0:09:42.81,0:09:45.21,Default,Mone,0,0,0,,Maybe he doesn't like this costume?
+Dialogue: 0,0:09:45.21,0:09:47.29,Default,Rio,0,0,0,,I'm gonna make him wear it.
+Dialogue: 0,0:09:47.29,0:09:49.10,Default,Rio,0,0,0,,Hey!
+Dialogue: 0,0:09:49.10,0:09:51.96,Default,Mone,0,0,0,,Prince!
+Dialogue: 0,0:09:52.69,0:09:53.89,Default,Ito,0,0,0,,Hey.
+Dialogue: 0,0:09:54.32,0:09:55.84,Default,Ito,0,0,0,,This is really uncomfortable.
+Dialogue: 0,0:09:55.84,0:09:57.78,Default,Gen,0,0,0,,Oh. My bad.
+Dialogue: 0,0:10:00.57,0:10:02.61,Default,Ito,0,0,0,,You really don't want to play the prince?
+Dialogue: 0,0:10:03.19,0:10:06.04,Default,Ito,0,0,0,,I thought it was pretty amazing \Nthat you got a lead role.
+Dialogue: 0,0:10:06.04,0:10:07.66,Default,Gen,0,0,0,,What's so amazing about it?
+Dialogue: 0,0:10:07.66,0:10:10.21,Default,Gen,0,0,0,,I had no say in it. \NThey decided while I was asleep.
+Dialogue: 0,0:10:10.99,0:10:12.88,Default,Gen,0,0,0,,Is this what you're doing?
+Dialogue: 0,0:10:12.88,0:10:13.82,Default,Ito,0,0,0,,Yeah.
+Dialogue: 0,0:10:14.06,0:10:15.99,Default,Gen,0,0,0,,Looks tough.
+Dialogue: 0,0:10:15.99,0:10:18.20,Default,Gen,0,0,0,,Just don't push yourself too hard again.
+Dialogue: 0,0:10:18.68,0:10:22.85,Default,Ito,0,0,0,,I'll go easy on the housework \Nstarting tomorrow, so don't worry.
+Dialogue: 0,0:10:23.24,0:10:27.80,Default,Gen,0,0,0,,What kind of festival fanatic \Nsigns up for the action committee?
+Dialogue: 0,0:10:27.80,0:10:30.24,Default,Ito,0,0,0,,It's just something\N I wanted to do this year.
+Dialogue: 0,0:10:30.24,0:10:31.42,Default,Gen,0,0,0,,This year?
+Dialogue: 0,0:10:32.99,0:10:37.82,Default,Ito,0,0,0,,Until now, I didn't have anyone who \Ncould come see me at school events.
+Dialogue: 0,0:10:38.32,0:10:40.45,Default,Ito,0,0,0,,I couldn't ask my mom to come,
+Dialogue: 0,0:10:40.45,0:10:42.77,Default,Ito,0,0,0,,when I knew she was always \Nworking so hard for me.
+Dialogue: 0,0:10:43.40,0:10:47.70,Default,Ito,0,0,0,,But this year is different, so I think\N I'm allowed to be motivated.
+Dialogue: 0,0:10:47.70,0:10:48.91,Default,Ito,0,0,0,,Or am I not?
+Dialogue: 0,0:10:49.76,0:10:51.07,Default,Gen,0,0,0,,If you put it that way,
+Dialogue: 0,0:10:51.07,0:10:54.69,Default,Gen,0,0,0,,it makes it sound like I'm horrible \Nfor not wanting to do this.
+Dialogue: 0,0:10:54.69,0:10:56.92,Default,Ito,0,0,0,,That's not why I said it.
+Dialogue: 0,0:10:57.41,0:11:01.71,Default,Gen,0,0,0,,Fine. Then I'll be \Nthe prince or whatever.
+Dialogue: 0,0:11:01.71,0:11:05.78,Default,Gen,0,0,0,,I mean, I don't want you to complain \Nthat I ruined the festival afterwards.
+Dialogue: 0,0:11:05.78,0:11:06.62,Italics,Ito(M),0,0,0,,And there it is.
+Dialogue: 0,0:11:07.71,0:11:11.80,Italics,Ito(M),0,0,0,,He's always complaining the loudest,
+Dialogue: 0,0:11:12.58,0:11:16.07,Italics,Ito(M),0,0,0,,but in the end, he wants to \Nkeep his family happy.
+Dialogue: 0,0:11:16.07,0:11:17.30,Italics,Ito(M),0,0,0,,That's the Gen I lo—
+Dialogue: 0,0:11:18.54,0:11:19.96,Italics,Ito(M),0,0,0,,So scary...
+Dialogue: 0,0:11:19.96,0:11:23.93,Italics,Ito(M),0,0,0,,Was I actually about to say "love" \Nlike I'm reciting some poem?
+Dialogue: 0,0:11:23.93,0:11:32.73,Sign,sign,0,0,0,,{\fnImpact\fscx130\fsp1\bord0\c&H191B75&\frz64.59\frx352\fry8\fs28\blur1.5\fax0.1\pos(576,287.04)}Curry
+Dialogue: 1,0:11:23.93,0:11:26.47,Default,Rui,0,0,0,,We're having a curry festival tonight!
+Dialogue: 0,0:11:26.47,0:11:28.00,Italics,Ito(M),0,0,0,,Am I overthinking this?
+Dialogue: 0,0:11:28.00,0:11:32.22,Italics,Ito(M),0,0,0,,I mean, that "love" was in \Nthe sense of familial love!
+Dialogue: 0,0:11:33.14,0:11:34.62,Default,Gen,0,0,0,,You cooking for an army?
+Dialogue: 0,0:11:36.70,0:11:40.21,Italics,Ito(M),0,0,0,,Anyway, right now, I need to \Nfocus on the cultural festival!
+Dialogue: 0,0:11:42.27,0:11:44.54,Default,Ito,0,0,0,,Excuse me.
+Dialogue: 0,0:11:45.02,0:11:47.96,Default,Ito,0,0,0,,Is Udagawa-senpai here?
+Dialogue: 0,0:11:47.96,0:11:51.72,Default,Guy,0,0,0,,He's here, but he's \Na little busy right now...
+Dialogue: 0,0:11:52.13,0:11:53.80,Default,Woman,0,0,0,,You filthy cheater!
+Dialogue: 0,0:11:56.56,0:11:58.78,Default,Woman,0,0,0,,Don't talk to me ever again!
+Dialogue: 0,0:12:01.66,0:12:03.04,Default,Udagawa,0,0,0,,Understood.
+Dialogue: 0,0:12:03.04,0:12:04.55,Default,Udagawa,0,0,0,,Thanks for everything.
+Dialogue: 0,0:12:10.58,0:12:12.66,Default,Udagawa,0,0,0,,Oh, Ito-chan!
+Dialogue: 0,0:12:13.10,0:12:16.32,Default,Ito,0,0,0,,Um, shouldn't you be chasing after her?
+Dialogue: 0,0:12:16.32,0:12:18.46,Default,Udagawa,0,0,0,,Oh, it's totally fine.
+Dialogue: 0,0:12:18.46,0:12:21.82,Default,Udagawa,0,0,0,,Our relationship wasn't based\N on anything real, anyway.
+Dialogue: 0,0:12:25.00,0:12:29.79,Default,Udagawa,0,0,0,,She accused me of cheating just 'cause \NI'd hang out with other girls.
+Dialogue: 0,0:12:29.79,0:12:33.84,Default,Udagawa,0,0,0,,Why do girls get so annoying \Nafter you start dating?
+Dialogue: 0,0:12:33.84,0:12:35.07,Italics,Ito(M),0,0,0,,This guy is twisted!
+Dialogue: 0,0:12:35.07,0:12:37.88,Italics,Ito(M),0,0,0,,There is something twisted \Nabout this senpai!
+Dialogue: 0,0:12:37.88,0:12:40.05,Default,Udagawa,0,0,0,,I really don't feel like this today.
+Dialogue: 0,0:12:40.77,0:12:43.21,Default,Udagawa,0,0,0,,Wanna skip the meeting \Nand go on a date instead?
+Dialogue: 0,0:12:43.21,0:12:44.34,Default,Ito,0,0,0,,Excuse you?!
+Dialogue: 0,0:12:44.34,0:12:47.47,Default,Ito,0,0,0,,Yesterday, you said you'd come \Nto the meeting if I came to get you.
+Dialogue: 0,0:12:47.47,0:12:48.60,Default,Udagawa,0,0,0,,Did I say that?
+Dialogue: 0,0:12:49.94,0:12:51.88,Default,Udagawa,0,0,0,,C'mon, just a li'l date.
+Dialogue: 0,0:12:51.88,0:12:54.88,Default,Udagawa,0,0,0,,With someone like you, \NI bet it'd be refreshing and fun.
+Dialogue: 0,0:12:54.88,0:12:56.36,Default,Ito,0,0,0,,No thanks!
+Dialogue: 0,0:12:56.36,0:12:57.86,Default,Udagawa,0,0,0,,Huh? But why?
+Dialogue: 0,0:12:59.22,0:13:03.11,Default,Ito,0,0,0,,Because... the f-first \Ntime I go on a date,
+Dialogue: 0,0:13:03.11,0:13:05.87,Default,Ito,0,0,0,,I want it to be with the person I love!
+Dialogue: 0,0:13:11.09,0:13:14.68,Default,Udagawa,0,0,0,,Wait, so does that mean you've \Nnever gone on a date before?
+Dialogue: 0,0:13:15.07,0:13:17.21,Default,Ito,0,0,0,,I never had enough time for that.
+Dialogue: 0,0:13:17.93,0:13:19.78,Default,Udagawa,0,0,0,,And you don't have a boyfriend?
+Dialogue: 0,0:13:19.78,0:13:21.09,Default,Ito,0,0,0,,I'll get around to it.
+Dialogue: 0,0:13:21.09,0:13:23.18,Default,Udagawa,0,0,0,,But is there someone you like?
+Dialogue: 0,0:13:29.64,0:13:31.42,Default,Ito,0,0,0,,I'm sorry.
+Dialogue: 0,0:13:31.42,0:13:33.56,Default,Ito,0,0,0,,I don't really know.
+Dialogue: 0,0:13:33.56,0:13:35.27,Default,Udagawa,0,0,0,,What do you mean, you don't know?
+Dialogue: 0,0:13:36.21,0:13:40.40,Default,Ito,0,0,0,,I mean, I've never been in love before,
+Dialogue: 0,0:13:40.40,0:13:43.12,Default,Ito,0,0,0,,so I don't really know \Nwhat it feels like.
+Dialogue: 0,0:13:44.70,0:13:47.23,Default,Udagawa,0,0,0,,Wanna practice by \Ngoing out with me, then?
+Dialogue: 0,0:13:47.56,0:13:48.79,Default,Ito,0,0,0,,What?
+Dialogue: 0,0:13:49.08,0:13:50.30,Default,Udagawa,0,0,0,,Don't worry.
+Dialogue: 0,0:13:50.30,0:13:54.42,Default,Udagawa,0,0,0,,It'd just be practice, \Nand I'm used to this kind of thing.
+Dialogue: 0,0:13:54.42,0:13:55.38,Default,Udagawa,0,0,0,,And then...
+Dialogue: 0,0:13:57.82,0:14:03.26,Default,Udagawa,0,0,0,,I'm sure you'll figure out what being \Nin love means once we're out together.
+Dialogue: 0,0:14:03.26,0:14:04.26,Default,Udagawa,0,0,0,,Right?
+Dialogue: 0,0:14:04.26,0:14:06.16,Default,Udagawa,0,0,0,,Doesn't sound too bad, right?
+Dialogue: 0,0:14:06.92,0:14:09.26,Italics,Ito(M),0,0,0,,What is he even saying?
+Dialogue: 0,0:14:09.53,0:14:10.63,Italics,Ito(M),0,0,0,,I'm scared.
+Dialogue: 0,0:14:10.97,0:14:12.14,Italics,Ito(M),0,0,0,,Help!
+Dialogue: 0,0:14:13.10,0:14:14.15,Italics,Ito(M),0,0,0,,Gen...
+Dialogue: 0,0:14:14.15,0:14:15.10,Default,Gen,0,0,0,,Ito!
+Dialogue: 0,0:14:18.54,0:14:20.16,Default,Gen,0,0,0,,What are you doing?
+Dialogue: 0,0:14:20.16,0:14:21.06,Default,Gen,0,0,0,,Come on!
+Dialogue: 0,0:14:22.19,0:14:24.11,Italics,Both (M),0,0,0,,Suddenly, a prince!
+Dialogue: 0,0:14:26.30,0:14:28.70,Default,Gen,0,0,0,,Get away from him!
+Dialogue: 0,0:14:29.25,0:14:32.46,Default,Udagawa,0,0,0,,What's your deal, Little Prince?
+Dialogue: 0,0:14:32.46,0:14:34.66,Default,Udagawa,0,0,0,,You know Ito-chan?
+Dialogue: 0,0:14:35.31,0:14:36.25,Default,Gen,0,0,0,,Huh?
+Dialogue: 0,0:14:36.57,0:14:38.46,Default,Gen,0,0,0,,And if I do?
+Dialogue: 0,0:14:38.78,0:14:40.59,Default,Gen,0,0,0,,I'm her little brother.
+Dialogue: 0,0:14:41.18,0:14:42.07,Default,Gen,0,0,0,,Got a problem?
+Dialogue: 0,0:14:45.73,0:14:47.09,Default,Udagawa,0,0,0,,Huh...
+Dialogue: 0,0:14:48.49,0:14:50.47,Default,Udagawa,0,0,0,,Are you really her little brother?
+Dialogue: 0,0:14:56.49,0:14:59.61,Default,Ito,0,0,0,,So, I have an announcement for you all.
+Dialogue: 0,0:15:01.53,0:15:03.69,Italics,Ito(M),0,0,0,,Calm your heart.
+Dialogue: 0,0:15:03.69,0:15:04.40,Italics,Ito(M),0,0,0,,"Emptiness."
+Dialogue: 0,0:15:04.40,0:15:05.82,Italics,Ito(M),0,0,0,,Become the void.
+Dialogue: 0,0:15:06.92,0:15:10.37,Default,Ito,0,0,0,,Our school's cultural \Nfestival is upon us at last.
+Dialogue: 0,0:15:10.70,0:15:14.18,Default,Ito,0,0,0,,And with that, we've reached the most \Ncrucial part of the preparations.
+Dialogue: 0,0:15:14.18,0:15:16.76,Default,Ito,0,0,0,,So I will be getting home later.
+Dialogue: 0,0:15:16.76,0:15:19.35,Default,Rui,0,0,0,,Don't worry about us!
+Dialogue: 0,0:15:19.35,0:15:20.75,Default,Shu,0,0,0,,Good luck!
+Dialogue: 0,0:15:20.75,0:15:22.13,Default,Ito,0,0,0,,Thank you.
+Dialogue: 0,0:15:22.13,0:15:24.30,Italics,Ito(M),0,0,0,,By exorcising all wicked \Nthoughts from myself,
+Dialogue: 0,0:15:24.30,0:15:27.48,Italics,Ito(M),0,0,0,,I will become the perfect version \Nof the Narita house's oldest sister.
+Dialogue: 0,0:15:28.13,0:15:28.98,Default,Gen,0,0,0,,Hey.
+Dialogue: 0,0:15:35.29,0:15:37.67,Default,Gen,0,0,0,,Coming home late is one thing,
+Dialogue: 0,0:15:38.04,0:15:40.77,Default,Gen,0,0,0,,but never {\i1}ever{\i0} be alone with that guy.
+Dialogue: 0,0:15:40.77,0:15:44.48,Default,Raku,0,0,0,,You mean the senpai who \Ntried to hit on her?
+Dialogue: 0,0:15:44.83,0:15:46.24,Default,Rui,0,0,0,,That happened?!
+Dialogue: 0,0:15:46.24,0:15:47.49,Default,Rui,0,0,0,,Unforgivable!
+Dialogue: 0,0:15:47.49,0:15:50.78,Default,Gen,0,0,0,,Hey, he didn't do anything \Nweird to you, right?
+Dialogue: 0,0:15:50.78,0:15:51.25,Default,Ito,0,0,0,,Huh?
+Dialogue: 0,0:15:51.25,0:15:52.74,Default,Ito,0,0,0,,Something weird?!
+Dialogue: 0,0:15:53.17,0:15:54.87,Default,Gen,0,0,0,,So, like...
+Dialogue: 0,0:15:55.72,0:15:59.46,Sign,sign,0,0,0,,{\fnComic Sans MS\fs18\bord1.3\blur1\c&H403F40&\3c&HFFFFFF&\3a&H31&\move(45.76,128.64,66.2,109.44,0,1950)\t(0,2048,\fs14)}Kokeshi doll head
+Dialogue: 0,0:15:56.34,0:15:59.46,Sign,sign,0,0,0,,{\fnComic Sans MS\fs18\bord1.3\blur1\c&H403F40&\3c&HFFFFFF&\3a&H31&\t(0,1300,\fs15)\move(113.28,329.6,119.96,297.92,0,1300)}Never wears makeup
+Dialogue: 0,0:15:56.97,0:15:59.46,Sign,sign,0,0,0,,{\an7\fnComic Sans MS\fs17\bord1.3\blur1\c&H403F40&\3c&HFFFFFF&\3a&H31&\move(501.44,140.16,488.6,135.68,0,700)}Shorty\N(kindergartner body)
+Dialogue: 0,0:15:57.85,0:15:59.46,Sign,sign,0,0,0,,{\fnComic Sans MS\fs35\bord2\blur2\c&H403F40&\3c&HFFFFFF&\3a&H23&\pos(432.32,242.24)}= Zero Sex Appeal
+Dialogue: 0,0:15:59.46,0:16:02.43,Default,Gen,0,0,0,,Why would anyone even \Nhit on someone like you?
+Dialogue: 0,0:16:02.43,0:16:04.96,Default,Ito,0,0,0,,I'm sorry someone wanted this!
+Dialogue: 0,0:16:05.65,0:16:07.81,Italics,Ito(M),0,0,0,,I really must have had a screw loose...
+Dialogue: 0,0:16:08.70,0:16:09.98,Italics,Ito(M),0,0,0,,Because back then,
+Dialogue: 0,0:16:09.98,0:16:13.54,Italics,Ito(M),0,0,0,,I thought that princes really do exist.
+Dialogue: 0,0:16:16.91,0:16:19.38,Default,Yukitomo,0,0,0,,Okay, no, stop!
+Dialogue: 0,0:16:19.38,0:16:22.84,Default,Yukitomo,0,0,0,,Prince, your expressions aren't \Nconveying any emotions!
+Dialogue: 0,0:16:22.84,0:16:26.71,Default,Gen,0,0,0,,So like, why are you Princess Snow White?
+Dialogue: 0,0:16:26.71,0:16:29.35,Default,Gen,0,0,0,,That's enough to kill any emotion.
+Dialogue: 0,0:16:30.08,0:16:31.46,Default,Guy,0,0,0,,"How I suffer!
+Dialogue: 0,0:16:33.73,0:16:36.94,Default,Guy,0,0,0,,A gentle kiss may be enough to revive me."
+Dialogue: 0,0:16:38.40,0:16:41.71,Default,Guy,0,0,0,,What would you do to help such a person?
+Dialogue: 0,0:16:45.23,0:16:47.13,Default,Udagawa,0,0,0,,Hey, Ito-chan.
+Dialogue: 0,0:16:47.13,0:16:50.30,Default,Udagawa,0,0,0,,After we're done with work today, \Nhow about going on that date?
+Dialogue: 0,0:16:50.68,0:16:53.16,Default,Ito,0,0,0,,I want to get home early, so I can't.
+Dialogue: 0,0:16:53.16,0:16:56.26,Default,Udagawa,0,0,0,,Did your little brother say something?
+Dialogue: 0,0:16:56.26,0:16:58.33,Default,Udagawa,0,0,0,,Is he even really your little brother?
+Dialogue: 0,0:16:58.33,0:16:59.89,Default,Udagawa,0,0,0,,You don't look at all alike.
+Dialogue: 0,0:17:00.25,0:17:02.96,Default,Ito,0,0,0,,He's my little brother since \Nour parents got remarried.
+Dialogue: 0,0:17:03.61,0:17:05.22,Default,Udagawa,0,0,0,,Really?
+Dialogue: 0,0:17:05.94,0:17:09.11,Italics,Udagawa(M),0,0,0,,Usually, this would be enough to get them.
+Dialogue: 0,0:17:09.62,0:17:16.42,Italics,Udagawa(M),0,0,0,,But maybe it's fun if things \Naren't as easy as usual.
+Dialogue: 0,0:17:18.66,0:17:19.62,Default,Gen,0,0,0,,Damn it.
+Dialogue: 0,0:17:21.20,0:17:23.94,Default,Gen,0,0,0,,It's so late and I'm still here!
+Dialogue: 0,0:17:28.25,0:17:29.17,Default,Gen,0,0,0,,Hey!
+Dialogue: 0,0:17:30.62,0:17:32.12,Default,Ito,0,0,0,,Oh, Gen.
+Dialogue: 0,0:17:32.12,0:17:33.69,Default,Ito,0,0,0,,I got so wrapped up in this,
+Dialogue: 0,0:17:33.69,0:17:35.17,Default,Ito,0,0,0,,I lost track of time.
+Dialogue: 0,0:17:35.54,0:17:38.77,Default,Gen,0,0,0,,You work with just him?
+Dialogue: 0,0:17:38.77,0:17:39.57,Default,Ito,0,0,0,,Huh?
+Dialogue: 0,0:17:39.57,0:17:40.87,Default,Ito,0,0,0,,No, there were others just a sec—
+Dialogue: 0,0:17:40.87,0:17:41.70,Default,Udagawa,0,0,0,,That's right!
+Dialogue: 0,0:17:41.70,0:17:44.31,Default,Udagawa,0,0,0,,The two of us have been \Nworking {\i1}real{\i0} nicely together.
+Dialogue: 0,0:17:48.08,0:17:48.85,Default,Gen,0,0,0,,Whoops.
+Dialogue: 0,0:17:48.85,0:17:52.66,Default,Gen,0,0,0,,I thought there was a bug on your hand, \Nbut I must've been wrong.
+Dialogue: 0,0:17:52.66,0:17:55.40,Default,Udagawa,0,0,0,,Ah, you were trying to \Nshoo it away for me.
+Dialogue: 0,0:17:55.40,0:17:56.69,Default,Udagawa,0,0,0,,That's so kind of you.
+Dialogue: 0,0:17:56.69,0:17:59.22,Default,Gen,0,0,0,,That's me, made of entirely of kindness.
+Dialogue: 0,0:17:59.22,0:18:01.50,Default,Udagawa,0,0,0,,Girls must go crazy for you.
+Dialogue: 0,0:18:01.50,0:18:03.03,Default,Ito,0,0,0,,Hang on, Gen—
+Dialogue: 0,0:18:07.55,0:18:09.88,Default,Ito,0,0,0,,I'm starving, so let's go home.
+Dialogue: 0,0:18:09.88,0:18:12.37,Default,Ito,0,0,0,,I'll go tell the teacher, \Nso just wait here!
+Dialogue: 0,0:18:15.94,0:18:18.15,Default,Udagawa,0,0,0,,You're that worried for your older sister?
+Dialogue: 0,0:18:18.48,0:18:20.27,Default,Udagawa,0,0,0,,You seem awfully overprotective.
+Dialogue: 0,0:18:20.74,0:18:23.09,Default,Udagawa,0,0,0,,Though, I can see where \Nyou're coming from.
+Dialogue: 0,0:18:23.64,0:18:27.23,Default,Udagawa,0,0,0,,Being with Ito-chan is so calming.
+Dialogue: 0,0:18:27.49,0:18:31.11,Default,Udagawa,0,0,0,,And her reactions are so cute \Nthat you just can't ignore her.
+Dialogue: 0,0:18:31.93,0:18:34.27,Default,Udagawa,0,0,0,,But in the end,\Nyou're her little brother.
+Dialogue: 0,0:18:34.27,0:18:38.60,Default,Udagawa,0,0,0,,There's no way you can \Nbecome her number one.
+Dialogue: 0,0:18:41.74,0:18:44.54,Default,Gen,0,0,0,,I don't give a damn about \Nbeing anyone's number one.
+Dialogue: 0,0:18:44.54,0:18:47.02,Default,Gen,0,0,0,,This is about protecting my family.
+Dialogue: 0,0:18:48.05,0:18:51.86,Default,Gen,0,0,0,,You better think twice about toying \Nwith her for your own amusement.
+Dialogue: 0,0:18:52.84,0:18:55.55,Default,Gen,0,0,0,,If you do anything to hurt her, I'll—
+Dialogue: 0,0:18:55.55,0:18:57.18,Default,Ito,0,0,0,,Thanks for waiting!
+Dialogue: 0,0:19:00.18,0:19:02.51,Default,Ito,0,0,0,,Looks like you've got\N a lot on your plate, too.
+Dialogue: 0,0:19:02.51,0:19:03.82,Default,Gen,0,0,0,,Sure.
+Dialogue: 0,0:19:03.82,0:19:06.94,Default,Gen,0,0,0,,They told me to have all my lines \Nperfectly memorized by tomorrow.
+Dialogue: 0,0:19:06.94,0:19:08.87,Default,Ito,0,0,0,,You still don't have them memorized?
+Dialogue: 0,0:19:08.87,0:19:11.39,Default,Gen,0,0,0,,Not only do I have to say \Ncringey lines for an audience,
+Dialogue: 0,0:19:11.39,0:19:13.24,Default,Gen,0,0,0,,there's even a kissing scene.
+Dialogue: 0,0:19:13.24,0:19:16.36,Default,Gen,0,0,0,,There's so much going on, \Nthe lines just fly out of my head.
+Dialogue: 0,0:19:17.52,0:19:19.83,Default,Gen,0,0,0,,I never was suited to be a prince, anyway.
+Dialogue: 0,0:19:20.53,0:19:25.75,Default,Ito,0,0,0,,You know, I don't think you have \Nto be stuck on the prince part.
+Dialogue: 0,0:19:26.44,0:19:29.81,Default,Ito,0,0,0,,You're plenty cool just being yourself.
+Dialogue: 0,0:19:29.81,0:19:32.96,Default,Ito,0,0,0,,And your delivery of the lines \Nbeing a bit rough is fine, too.
+Dialogue: 0,0:19:33.96,0:19:36.32,Default,Ito,0,0,0,,After that, just use your imagination.
+Dialogue: 0,0:19:36.32,0:19:39.34,Default,Ito,0,0,0,,Imagine there's someone \Nspecial in front of you,
+Dialogue: 0,0:19:39.34,0:19:43.81,Default,Ito,0,0,0,,and convince yourself that \Nyou're talking to them.
+Dialogue: 0,0:19:43.81,0:19:45.98,Default,Ito,0,0,0,,You must have someone like that.
+Dialogue: 0,0:19:47.34,0:19:49.26,Default,Gen,0,0,0,,I can't believe it.
+Dialogue: 0,0:19:50.29,0:19:52.88,Default,Gen,0,0,0,,What a beautiful princess.
+Dialogue: 0,0:19:53.56,0:19:55.87,Default,Gen,0,0,0,,To think, that though fate \Nhas brought us together,
+Dialogue: 0,0:19:56.24,0:19:57.83,Default,Gen,0,0,0,,she is dead...
+Dialogue: 0,0:20:00.18,0:20:01.00,Default,Ito,0,0,0,,Wha—
+Dialogue: 0,0:20:04.16,0:20:07.29,Default,Gen,0,0,0,,So, like that?
+Dialogue: 0,0:20:08.54,0:20:10.45,Default,Ito,0,0,0,,Don't just do that out of nowhere!
+Dialogue: 0,0:20:10.45,0:20:11.38,Default,Ito,0,0,0,,You freaked me out!
+Dialogue: 0,0:20:11.38,0:20:13.80,Default,Gen,0,0,0,,You told me to do it!
+Dialogue: 0,0:20:13.80,0:20:15.80,Default,Ito,0,0,0,,I mean, I did, but...
+Dialogue: 0,0:20:15.80,0:20:17.27,Default,Gen,0,0,0,,Enough.
+Dialogue: 0,0:20:17.27,0:20:19.34,Default,Gen,0,0,0,,Don't ask me to do stuff again, idiot.
+Dialogue: 0,0:20:20.29,0:20:23.01,Italics,Udagawa(M),0,0,0,,How are these two so bittersweet?
+Dialogue: 0,0:20:23.01,0:20:25.40,Default,Udagawa,0,0,0,,Oh, my! You're still here?
+Dialogue: 0,0:20:28.44,0:20:30.07,Default,Ito,0,0,0,,See you tomorrow.
+Dialogue: 0,0:20:30.42,0:20:33.44,Default,Udagawa,0,0,0,,I guess if he's your step-brother, \Nit explains things.
+Dialogue: 0,0:20:33.96,0:20:35.44,Default,Ito,0,0,0,,What do you mean?
+Dialogue: 0,0:20:35.44,0:20:38.44,Sign,sign,0,0,0,,{\blur0.5\fnTimes New Roman\xshad1\yshad0.5\bord0\b0\c&H588162&\fry350\4c&H0E1F10&\pos(448.96,215.36)}Seishuu High School
+Dialogue: 0,0:20:35.44,0:20:38.44,Default,Udagawa,0,0,0,,I was wondering why you \Nweren't falling for me.
+Dialogue: 0,0:20:39.05,0:20:42.68,Default,Udagawa,0,0,0,,But it looks like your head is \Nalready fully occupied by him.
+Dialogue: 0,0:20:43.10,0:20:44.21,Italics,Ito(M),0,0,0,,"Him"?
+Dialogue: 0,0:20:45.24,0:20:46.53,Default,Udagawa,0,0,0,,Maybe not entirely,
+Dialogue: 0,0:20:46.53,0:20:48.95,Default,Udagawa,0,0,0,,but you don't see him \Nas just your little brother.
+Dialogue: 0,0:20:49.85,0:20:50.98,Default,Udagawa,0,0,0,,You love him, don't you?
+Dialogue: 0,0:20:50.98,0:20:52.67,Default,Udagawa,0,0,0,,Narita Gen, I mean.
+Dialogue: 0,0:20:53.73,0:20:54.94,Italics,Ito(M),0,0,0,,Love?
+Dialogue: 0,0:20:58.34,0:21:01.14,Default,Udagawa,0,0,0,,You said you don't know what love is,
+Dialogue: 0,0:21:01.14,0:21:03.55,Default,Udagawa,0,0,0,,but I think you just didn't \Nwant to know, right?
+Dialogue: 0,0:21:04.14,0:21:09.14,Default,Udagawa,0,0,0,,I mean, giving into it will \Nonly complicate things.
+Dialogue: 0,0:21:12.81,0:21:15.40,Italics,Ito(M),0,0,0,,What even is love...?
+Dialogue: 0,0:21:16.08,0:21:19.24,Default,Gen,0,0,0,,What the hell were you two \Nwhispering about earlier?
+Dialogue: 0,0:21:20.07,0:21:23.26,Default,Ito,0,0,0,,Um... About the festival.
+Dialogue: 0,0:21:23.26,0:21:24.45,Default,Gen,0,0,0,,Seriously?
+Dialogue: 0,0:21:26.53,0:21:30.71,Default,Ito,0,0,0,,Aren't you a little too \Npreoccupied with me?
+Dialogue: 0,0:21:34.04,0:21:36.13,Default,Gen,0,0,0,,Yeah. We're siblings.
+Dialogue: 0,0:21:36.13,0:21:37.75,Default,Gen,0,0,0,,Of course I am.
+Dialogue: 0,0:21:37.75,0:21:38.95,Default,Gen,0,0,0,,What are you talking about?
+Dialogue: 0,0:21:40.04,0:21:43.99,Italics,Ito(M),0,0,0,,But the more Gen pays attention to me,
+Dialogue: 0,0:21:43.99,0:21:48.24,Italics,Ito(M),0,0,0,,the weirder I get.
+Dialogue: 0,0:21:49.05,0:21:52.88,Italics,Ito(M),0,0,0,,When I'm with him,\NI can't maintain being void.
+Dialogue: 0,0:21:53.70,0:21:55.70,Default,Gen,0,0,0,,Whatever, lets just get home already.
+Dialogue: 0,0:21:57.93,0:21:58.90,Default,Ito,0,0,0,,Okay.
+Dialogue: 0,0:21:59.65,0:22:04.20,Flashback,Udagawa,0,0,0,,I mean, giving into it will \Nonly complicate things.
+Dialogue: 0,0:22:08.04,0:22:10.20,Italics,Ito(M),0,0,0,,If I were to give into it...
+Dialogue: 0,0:22:12.35,0:22:13.46,Italics,Ito(M),0,0,0,,What...
+Dialogue: 0,0:22:15.39,0:22:17.09,Italics,Ito(M),0,0,0,,would happen to me?
+Dialogue: 0,0:22:30.68,0:22:34.52,Sign,Text,0,0,0,,{\fad(271,0)\an9\fs15\bord0\shad1\c&H000000&\4c&HFFFFFF&}Translation: Jun Nozaki
+Dialogue: 0,0:22:34.52,0:22:38.02,Sign,Text,0,0,0,,{\an9\fs15\bord0\shad1\c&H000000&\4c&HFFFFFF&}Timing: Andy Ellis\N{\fscx85}Editing & Typesetting: Elisabeth Crist
+Dialogue: 0,0:22:40.31,0:22:42.69,Sign,Text,0,0,0,,{\fad(271,0)\an7\fs15\bord0\shad1\c&H000000&\4c&HFFFFFF&}Quality Control: Gabriella Alabanza\NTranslation Check: Michelle Tymon
+

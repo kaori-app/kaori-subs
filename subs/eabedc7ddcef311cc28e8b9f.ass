@@ -1,0 +1,455 @@
+[Script Info]
+Title: [Erai-raws]
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Default - Top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,10,10,18,1
+Style: Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Flashback_Italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,10,10,18,1
+Style: Title,Arial,24,&H00000000,&H000000FF,&H5FFFFFFF,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,18,18,70,0
+Style: Ep_Title,Arial,14,&H00171620,&H000000FF,&H00E8E8E8,&H00DBFAFE,-1,0,0,0,100,100,0,0,1,1.8,0,3,18,40,18,1
+Style: Sign,Arial,20,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,3,0,8,10,10,18,1
+Style: Sign - Box,Arial,20,&H00262626,&H000000FF,&H00F5EFF3,&H00000000,-1,0,0,0,100,100,0,0,3,3,0,8,10,10,18,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.21,0:00:03.96,Sign,Sign,0,0,0,,{\c&HFEFDFB&\3c&H797C8C&\fs9\bord1.4\fsp2\frz348.2\pos(308.848,103.515)}Safety First
+Dialogue: 0,0:00:03.96,0:00:04.21,Sign,Sign,0,0,0,,{\c&H492D1B&\3c&H210E0A&\fs9\bord1.4\fsp2\frz348.2\pos(308.848,103.515)}Safety First
+Dialogue: 0,0:00:04.21,0:00:04.46,Sign,Sign,0,0,0,,{\c&HFEFDFB&\3c&H797C8C&\fs9\bord1.4\fsp2\frz348.2\pos(308.848,103.515)}Safety First
+Dialogue: 0,0:00:04.46,0:00:04.71,Sign,Sign,0,0,0,,{\c&H492D1B&\3c&H210E0A&\fs9\bord1.4\fsp2\frz348.2\pos(308.848,103.515)}Safety First
+Dialogue: 0,0:00:04.71,0:00:05.71,Sign,Sign,0,0,0,,{\c&HFEFDFB&\3c&H797C8C&\fs9\bord1.4\fsp2\frz348.2\pos(308.848,103.515)}Safety First
+Dialogue: 0,0:00:05.71,0:00:06.21,Sign,Sign,0,0,0,,{\c&H492D1B&\3c&H210E0A&\fs9\bord1.4\fsp2\frz348.2\pos(308.848,103.515)}Safety First
+Dialogue: 0,0:00:06.21,0:00:06.96,Sign,Sign,0,0,0,,{\c&HFEFDFB&\3c&H797C8C&\fs9\bord1.4\fsp2\frz348.2\pos(308.848,103.515)}Safety First
+Dialogue: 0,0:00:04.71,0:00:06.96,Default,Woman,0,0,0,,That voice... Is that you, Utou-san?
+Dialogue: 0,0:00:07.50,0:00:10.01,Italics,Woman,0,0,0,,How did you know I'm here?
+Dialogue: 0,0:00:10.01,0:00:13.22,Italics,Utou,0,0,0,,Because I've been living \Nnext to you all along.
+Dialogue: 0,0:00:13.22,0:00:14.31,Default,Utou,0,0,0,,Because I've been living \Nnext to you all along.
+Dialogue: 0,0:00:16.81,0:00:19.20,Default,Utou,0,0,0,,Don't be afraid.
+Dialogue: 0,0:00:19.20,0:00:21.31,Default,Utou,0,0,0,,I'm your neighbor, Utou.
+Dialogue: 0,0:00:22.81,0:00:24.25,Default,Ito,0,0,0,,That's so scary!
+Dialogue: 0,0:00:24.25,0:00:26.75,Default,Ito,0,0,0,,He was living next to her all along!
+Dialogue: 0,0:00:26.75,0:00:28.99,Default,Rui,0,0,0,,This show is so scary!
+Dialogue: 0,0:00:28.99,0:00:30.82,Default,Gen,0,0,0,,So this is the type of stuff you like.
+Dialogue: 0,0:00:30.82,0:00:33.32,Italics,Ito,0,0,0,,This is where we're at right now.
+Dialogue: 0,0:00:34.40,0:00:35.52,Flashback,Raku,0,0,0,,Listen up.
+Dialogue: 0,0:00:35.52,0:00:38.32,Flashback,Raku,0,0,0,,I'm not the person Nee-san \Nfell in love with.
+Dialogue: 0,0:00:38.65,0:00:41.23,Flashback,Raku,0,0,0,,She's in love with the \Npopular romance drama,
+Dialogue: 0,0:00:41.23,0:00:43.29,Flashback,Raku,0,0,0,,"Blue Roses of the Heart Expect Romance,"
+Dialogue: 0,0:00:43.29,0:00:45.63,Flashback,Raku,0,0,0,,which is shortened to "Brother."
+Dialogue: 0,0:00:40.68,0:00:42.89,Sign - Box,Sign,0,0,0,,{\fad(210,498)\an7\fs20\c&H000000&}Blue Roses of the Heart Expect Romance
+Dialogue: 0,0:00:42.39,0:00:43.77,Sign - Box,Sign,0,0,0,,{\fad(502,0)\an7\fs20\c&H000000&\t(1253,1337,\fsp-6)}Blue Roses Of The Heart Expect Romance
+Dialogue: 0,0:00:43.77,0:00:45.63,Sign - Box,Sign,0,0,0,,{\an7\fs20\c&H000000&}BROTHER
+Dialogue: 0,0:00:45.63,0:00:49.63,Italics,Ito(M),0,0,0,,Thanks to Raku's quick wit, \Nwe dodged a bullet, but...
+Dialogue: 0,0:00:49.63,0:00:52.18,Default,Gen,0,0,0,,Hey, is the next episode already out?
+Dialogue: 0,0:00:52.18,0:00:54.23,Default,Rui,0,0,0,,Don't make me watch any more!
+Dialogue: 0,0:00:54.23,0:00:55.68,Default,Gen,0,0,0,,What about this is even scary?
+Dialogue: 0,0:00:55.67,0:00:57.67,Sign,Sign,0,0,0,,{\fnTrebuchet MS\bord1\shad0.7\fs10\pos(348.849,115.939)}U-Utou-san...
+Dialogue: 0,0:00:57.67,0:01:01.56,Sign,Sign,0,0,0,,{\fnTrebuchet MS\bord1\shad0.7\fs10\pos(348.849,115.939)}I've been watching you. \NEver since the day we met.
+Dialogue: 0,0:00:56.35,0:00:58.20,Default,Gen,0,0,0,,It's a story about regular, living humans.
+Dialogue: 0,0:00:58.20,0:00:59.77,Default,Rui,0,0,0,,Gen-kun, don't you know?
+Dialogue: 0,0:00:59.77,0:01:03.20,Default,Rui,0,0,0,,There's nothing scarier \Nthan humans on this planet!
+Dialogue: 0,0:01:08.64,0:01:11.20,Default,Rui,0,0,0,,I don't remember this show being funny.
+Dialogue: 0,0:01:11.20,0:01:12.32,Default,Raku,0,0,0,,It's not.
+Dialogue: 0,0:01:12.32,0:01:14.05,Default,Raku,0,0,0,,Maybe he's tired?
+Dialogue: 0,0:01:14.05,0:01:17.16,Default,Raku,0,0,0,,Or maybe something happened at school?
+Dialogue: 0,0:01:18.54,0:01:20.05,Default,Ito,0,0,0,,Is that true, Syu-kun?!
+Dialogue: 0,0:01:20.05,0:01:21.57,Default,Ito,0,0,0,,Did something happen at school?
+Dialogue: 0,0:01:21.57,0:01:22.76,Default,Syu,0,0,0,,School?
+Dialogue: 0,0:01:22.76,0:01:23.89,Default,Syu,0,0,0,,It's pretty peaceful—
+Dialogue: 0,0:01:23.89,0:01:25.76,Default,Ito,0,0,0,,Is your studying going okay?!
+Dialogue: 0,0:01:25.76,0:01:27.50,Default,Ito,0,0,0,,Have you made some friends?!
+Dialogue: 0,0:01:27.50,0:01:30.62,Default,Ito,0,0,0,,If you ever need to vent, \Nyou come straight to me!
+Dialogue: 0,0:01:31.62,0:01:35.85,Default,Syu,0,0,0,,I guess I may have made one new friend.
+Dialogue: 0,0:01:43.38,0:01:45.19,Default,Syu,0,0,0,,Her name is Komugi-san.
+Dialogue: 0,0:01:50.19,0:01:53.65,Title,Sign,0,0,0,,{\fad(238,230)\blur1}P{\c&H7432D8&}l{\c&H000000&}e{\c&H7432D8&}a{\c&H000000&}s{\c&H7432D8&}e {\c&H000000&}E{\c&H7432D8&}x{\c&H000000&}c{\c&H7432D8&}u{\c&H000000&}s{\c&H7432D8&}e {\c&HAF4072&}My {\c&H7432D8&}Younger {\c&H000000&}Brothers
+Dialogue: 0,0:03:19.49,0:03:24.26,Ep_Title,Sign,0,0,0,,{\fad(0,245)\blur1\3c&HE8E8E8&\3a&H58&\fs12\fscx92\2a&HFF&\ko3.1}E{\ko3.1}p{\ko3.1}i{\ko3.1}s{\ko3.1}o{\ko3.1}d{\ko3.1}e {\ko3.1}1{\ko3.1}0{\ko3.1}: {\ko3.1}A {\ko3.1}S{\ko3.1}i{\ko3.1}g{\ko3.1}n {\c&H7339DD&\ko3.1}o{\ko3.1}f{\c&H171620&} {\ko3.1}C{\ko3.1}o{\ko3.1}n{\ko3.1}n{\ko3.1}e{\ko3.1}c{\c&HA27492&\ko3.1}t{\ko3.1}i{\c&H171620&\ko3.1}o{\ko3.1}n
+Dialogue: 0,0:03:17.14,0:03:19.49,Default,Ito,0,0,0,,Syu-kun has a friend!
+Dialogue: 0,0:03:19.49,0:03:20.96,Default - Top,Ito,0,0,0,,Good for him.
+Dialogue: 0,0:03:20.96,0:03:24.06,Default - Top,Gen,0,0,0,,It's not like him to hang \Nwith someone that flashy.
+Dialogue: 0,0:03:24.06,0:03:25.52,Default - Top,Ito,0,0,0,,It was a cosplay.
+Dialogue: 0,0:03:25.52,0:03:27.63,Default,Ito,0,0,0,,She looks like a sweet young lady.
+Dialogue: 0,0:03:27.63,0:03:30.07,Default,Gen,0,0,0,,He hasn't even met her yet.
+Dialogue: 0,0:03:30.07,0:03:33.00,Default,Gen,0,0,0,,For all we know, she could \Nbe some shady old dude.
+Dialogue: 0,0:03:33.00,0:03:35.38,Italics,Ito(M),0,0,0,,You're still in "Utou-san" mode.
+Dialogue: 0,0:03:35.38,0:03:37.34,Default,Raku,0,0,0,,That's not impossible.
+Dialogue: 0,0:03:37.34,0:03:38.63,Default,Ito,0,0,0,,Not you, too!
+Dialogue: 0,0:03:38.63,0:03:41.53,Default,Raku,0,0,0,,Of course I want to be happy for him,
+Dialogue: 0,0:03:41.53,0:03:43.71,Default,Raku,0,0,0,,but he's a total shut-in,
+Dialogue: 0,0:03:43.71,0:03:46.64,Default,Raku,0,0,0,,and he's never made a real friend before.
+Dialogue: 0,0:03:47.09,0:03:49.61,Italics,Ito(M),0,0,0,,From what I've seen of Syu-kun so far,
+Dialogue: 0,0:03:49.61,0:03:51.35,Italics,Ito(M),0,0,0,,I can't deny I'm also a bit worried.
+Dialogue: 0,0:03:51.71,0:03:52.48,Italics,Ito,0,0,0,,But...
+Dialogue: 0,0:03:53.02,0:03:54.31,Default,Ito,0,0,0,,It'll be fine, though.
+Dialogue: 0,0:03:54.78,0:03:58.51,Default,Ito,0,0,0,,If it doesn't work out, he still has us.
+Dialogue: 0,0:03:58.51,0:04:01.87,Default,Ito,0,0,0,,Right now, Syu-kun is trying to \Nconnect with the outside world.
+Dialogue: 0,0:04:02.60,0:04:05.23,Default,Ito,0,0,0,,As his family, we've got to support him!
+Dialogue: 0,0:04:06.01,0:04:08.45,Default,Gen,0,0,0,,Easy for you to say, but...
+Dialogue: 0,0:04:10.42,0:04:11.39,Default,Ito,0,0,0,,Please.
+Dialogue: 0,0:04:11.39,0:04:13.38,Default,Ito,0,0,0,,If something happens, we step in.
+Dialogue: 0,0:04:10.12,0:04:13.38,Sign,Sign,0,0,0,,{\fnVerdana\b0\bord0\c&H72BAF1&\fs14\frz21.41\pos(290.948,219.789)}I'll do anything coupon
+Dialogue: 0,0:04:13.38,0:04:15.44,Default,Ito,0,0,0,,For now, be quiet and watch over him.
+Dialogue: 0,0:04:15.75,0:04:20.52,Italics,Ito(M),0,0,0,,That kid who was crying and curling \Ninto a ball is now happily laughing.
+Dialogue: 0,0:04:21.17,0:04:23.55,Italics,Ito(M),0,0,0,,How could we not cheer him on?
+Dialogue: 0,0:04:33.37,0:04:34.69,Default,Ito,0,0,0,,Welcome home!
+Dialogue: 0,0:04:34.69,0:04:36.69,Default,Syu,0,0,0,,Wh-Wh-What do I do?
+Dialogue: 0,0:04:36.69,0:04:39.03,Default,Syu,0,0,0,,I-I got an invitation.
+Dialogue: 0,0:04:39.03,0:04:43.54,Default,Syu,0,0,0,,I got asked if I'd like to go to \Nan upcoming event together!
+Dialogue: 0,0:04:44.49,0:04:48.50,Default,Syu,0,0,0,,Oh, by "event," I mean fairs where \Npeople sell indie books and stuff.
+Dialogue: 0,0:04:48.50,0:04:50.17,Default,Syu,0,0,0,,It's limited to the game I'm playing now,
+Dialogue: 0,0:04:50.17,0:04:52.28,Default,Syu,0,0,0,,so it's not that big in scale yet.
+Dialogue: 0,0:04:52.28,0:04:55.50,Default,Syu,0,0,0,,But lately, more well-known authors\N have entered, so the genre's taking off.
+Dialogue: 0,0:04:58.10,0:04:59.25,Default,Syu,0,0,0,,See, look!
+Dialogue: 0,0:04:59.25,0:05:01.85,Default,Syu,0,0,0,,It says that famous artists \Nwill be participating, too!
+Dialogue: 0,0:05:01.85,0:05:03.39,Default,Syu,0,0,0,,That's so awesome!
+Dialogue: 0,0:05:03.39,0:05:05.57,Italics,Ito(M),0,0,0,,I've got no clue about any of this,
+Dialogue: 0,0:05:05.57,0:05:08.39,Italics,Ito(M),0,0,0,,but I've never seen him so excited before!
+Dialogue: 0,0:05:08.39,0:05:12.10,Default,Syu,0,0,0,,The thing is, Komugi-san's \Nactually a writer,
+Dialogue: 0,0:05:12.10,0:05:15.77,Default,Syu,0,0,0,,and as we talked, I ended up\N agreeing to do illustrations for her.
+Dialogue: 0,0:05:15.77,0:05:17.72,Default,Ito,0,0,0,,That's really amazing!
+Dialogue: 0,0:05:17.72,0:05:23.49,Default,Syu,0,0,0,,But I've only been drawing as a hobby,\N and my art's really not great.
+Dialogue: 0,0:05:24.99,0:05:27.24,Italics,Ito(M),0,0,0,,No, actually, it's way {\i0}too{\i1} great!
+Dialogue: 0,0:05:27.69,0:05:31.04,Default,Syu,0,0,0,,But Komugi-san was really \Nenthusiastic about my art.
+Dialogue: 0,0:05:31.04,0:05:34.75,Default,Syu,0,0,0,,She said that after seeing my work,\N the stories basically write themselves.
+Dialogue: 0,0:05:35.02,0:05:38.75,Default,Syu,0,0,0,,If this kind of stuff can bring \Nother people out there some joy,
+Dialogue: 0,0:05:39.07,0:05:41.10,Default,Syu,0,0,0,,I might really want to give it a go.
+Dialogue: 0,0:05:41.10,0:05:42.63,Default,Ito,0,0,0,,Syu-kun.
+Dialogue: 0,0:05:43.01,0:05:44.51,Default,Gen,0,0,0,,That's obviously not possible.
+Dialogue: 0,0:05:44.80,0:05:45.78,Italics,Ito(M),0,0,0,,Huh?
+Dialogue: 0,0:05:45.78,0:05:47.42,Default,Ito,0,0,0,,What do you mean?
+Dialogue: 0,0:05:47.42,0:05:50.83,Default,Gen,0,0,0,,Someone who is all praise is already sus.
+Dialogue: 0,0:05:50.83,0:05:55.42,Default,Gen,0,0,0,,Also, I heard you have to take \Nmakeup exams for the midterms.
+Dialogue: 0,0:05:55.42,0:05:56.77,Default,Gen,0,0,0,,You've got entrance exams soon.
+Dialogue: 0,0:05:57.40,0:05:59.78,Default,Gen,0,0,0,,Do you really have time \Nto mess around with this?
+Dialogue: 0,0:05:59.78,0:06:03.07,Sign,Sign,0,0,0,,{\an2\fs40\fnVerdana\bord1\shad2\c&H9B9797&\3c&H464543&\4c&H464543&\move(310,-10,310,47,141,474)}Reality
+Dialogue: 0,0:06:00.34,0:06:03.07,Italics,Ito(M),0,0,0,,H-Hard to argue with facts!
+Dialogue: 0,0:06:03.61,0:06:06.33,Default,Gen,0,0,0,,Look, I don't want to rain on your parade,
+Dialogue: 0,0:06:06.33,0:06:08.04,Default,Gen,0,0,0,,but it's already November.
+Dialogue: 0,0:06:08.04,0:06:11.08,Default,Gen,0,0,0,,You shouldn't use such a rare \Ntalent to escape reality.
+Dialogue: 0,0:06:11.98,0:06:15.19,Default,Gen,0,0,0,,Forcing your friend to play along \Nwith that is also impolite.
+Dialogue: 0,0:06:15.95,0:06:19.22,Default,Ito,0,0,0,,Hey, why did you have to be so harsh?
+Dialogue: 0,0:06:22.84,0:06:23.89,Default,Syu,0,0,0,,Okay.
+Dialogue: 0,0:06:25.33,0:06:26.93,Default,Syu,0,0,0,,Thanks for telling me.
+Dialogue: 0,0:06:27.54,0:06:30.07,Default,Syu,0,0,0,,I was about to lose sight of the obvious.
+Dialogue: 0,0:06:31.72,0:06:33.32,Default,Ito,0,0,0,,Wait, Syu-kun!
+Dialogue: 0,0:06:33.32,0:06:34.89,Default,Syu,0,0,0,,It's fine.
+Dialogue: 0,0:06:34.89,0:06:36.44,Default,Syu,0,0,0,,I apologize for causing a fuss.
+Dialogue: 0,0:06:39.56,0:06:40.67,Default,Ito,0,0,0,,Hey, Gen.
+Dialogue: 0,0:06:41.19,0:06:42.94,Default,Ito,0,0,0,,Lemme hit you like two or three times.
+Dialogue: 0,0:06:42.94,0:06:43.86,Default,Gen,0,0,0,,No.
+Dialogue: 0,0:06:43.86,0:06:46.06,Default,Ito,0,0,0,,How many of these would it cost?
+Dialogue: 0,0:06:43.86,0:06:48.24,Sign,Sign,0,0,0,,{\an9\fnVerdana\b0\fs15\pos(587.579,18)\3c&H89D8E0&\c&H53A65C&}I'll do anything coupon
+Dialogue: 0,0:06:46.06,0:06:48.24,Default,Gen,0,0,0,,Don't use those for stuff like this.
+Dialogue: 0,0:06:48.85,0:06:52.37,Default,Gen,0,0,0,,I'm making it simple: he should\Nprioritize what he needs to do first.
+Dialogue: 0,0:06:52.76,0:06:55.12,Italics,Ito(M),0,0,0,,Of course that's reasonable.
+Dialogue: 0,0:06:55.48,0:06:59.47,Italics,Ito(M),0,0,0,,But I don't know if Syu-kun's feelings \Ncan be organized in a simple way.
+Dialogue: 0,0:07:03.27,0:07:05.36,Sign,Sign,0,0,0,,{\fad(506,0)\frz12.07\fax0.05\fs14\bord0\c&H979A83&\pos(148.211,52.631)}Komugi
+Dialogue: 0,0:07:03.27,0:07:05.36,Sign,Sign,0,0,0,,{\fad(506,0)\an7\fs14\bord0\fax0.1\c&H8E9392&\frz10.35\pos(228.631,46.737)}Thanks! I'll be in touch!
+Dialogue: 0,0:07:03.27,0:07:05.36,Sign,Sign,0,0,0,,{\fad(506,0)\fs10\bord2\fax0.1\c&HDCE8C8&\3c&HBCCD9D&\pos(321.684,102.316)\frz11.63}Today
+Dialogue: 0,0:07:03.40,0:07:08.48,Sign,Sign,0,0,0,,{\fad(506,0)\frz12.07\fs14\bord0\fax0.1\c&H979A83&\move(195.667,238.333,157.246,86.754,1920,2086)}Komugi
+Dialogue: 0,0:07:03.40,0:07:08.48,Sign,Sign,0,0,0,,{\fad(506,0)\an7\fs14\bord0\fax0.1\c&H8E9392&\frz10.35\move(270,209,231.579,57.421,1920,2086)}You think you can make it?
+Dialogue: 0,0:07:05.40,0:07:09.64,Sign,Sign,0,0,0,,{\fad(86,0)\frz12.07\fs14\bord0\fax0.1\c&H979A83&\move(186.333,203,150.246,65.421,3089,3214)}Komugi
+Dialogue: 0,0:07:05.40,0:07:09.64,Sign,Sign,0,0,0,,{\fad(86,0)\an7\fs14\bord3\fax0.1\c&H8C908D&\3c&HF8F9F6&\frz10.46\move(269,214.667,233.245,78.421,3089,3214)}I plan on going in this costume.\N\hWhat do you think?
+Dialogue: 0,0:07:08.48,0:07:09.64,Sign,Sign,0,0,0,,{\fad(134,0)\frz12.07\fs14\bord0\fax0.1\c&H979A83&\pos(190,219.667)}Komugi
+Dialogue: 0,0:07:08.48,0:07:09.64,Sign,Sign,0,0,0,,{\fad(134,0)\an7\fs12\bord0\fax0.1\c&H8DD29A&\frz10.46\b0\pos(319.333,198.666)}Image size: 3.75MB
+Dialogue: 0,0:07:08.73,0:07:09.64,Sign,Sign,0,0,0,,{\fad(930)\an7\fs10\bord2\fax0.1\c&HF0F4EC&\frz10.46\b0\3c&H88B18E&\pos(319.667,149)}Loading
+Dialogue: 0,0:07:03.77,0:07:05.48,Italics,Komugi,0,0,0,,You think you can make it?
+Dialogue: 0,0:07:05.48,0:07:07.61,Italics,Komugi,0,0,0,,I plan on going in this costume.
+Dialogue: 0,0:07:07.61,0:07:08.63,Italics,Komugi,0,0,0,,What do you think?
+Dialogue: 0,0:07:16.97,0:07:20.23,Default,Ito,0,0,0,,It's... probably love.
+Dialogue: 0,0:07:22.37,0:07:25.74,Default,Ito,0,0,0,,If so, then I bet all \Nhe can think of is her.
+Dialogue: 0,0:07:26.01,0:07:28.24,Default,Ito,0,0,0,,How could he possibly\N focus on exams, then?
+Dialogue: 0,0:07:29.53,0:07:31.85,Default,Ito,0,0,0,,So he might as well \Ndo what he wants!
+Dialogue: 0,0:07:31.85,0:07:35.22,Default,Ito,0,0,0,,Don't you think that would \Nbe a source of motivation?
+Dialogue: 0,0:07:35.22,0:07:38.42,Default,Raku,0,0,0,,If he gets rejected, he might lose\N more than just his motivation.
+Dialogue: 0,0:07:39.92,0:07:42.34,Default,Raku,0,0,0,,Did you not consider that possibility?
+Dialogue: 0,0:07:42.34,0:07:43.20,Default,Ito,0,0,0,,Sorry.
+Dialogue: 0,0:07:43.20,0:07:45.11,Default,Ito,0,0,0,,I hadn't considered it one bit.
+Dialogue: 0,0:07:45.53,0:07:47.17,Default,Raku,0,0,0,,Very you.
+Dialogue: 0,0:07:48.38,0:07:51.30,Default,Ito,0,0,0,,Love sure is frustrating.
+Dialogue: 0,0:07:53.24,0:07:54.68,Default,Raku,0,0,0,,Sure is.
+Dialogue: 0,0:07:56.43,0:07:58.90,Default,Ito,0,0,0,,I'm talking about Syu-kun!
+Dialogue: 0,0:08:17.63,0:08:19.21,Default,Syu,0,0,0,,I'm leaving now.
+Dialogue: 0,0:08:23.04,0:08:24.26,Default,Ito,0,0,0,,Syu-kun!
+Dialogue: 0,0:08:27.30,0:08:28.62,Default,Ito,0,0,0,,Syu-kun...
+Dialogue: 0,0:08:28.62,0:08:30.46,Default,Ito,0,0,0,,Oh, no... uh...
+Dialogue: 0,0:08:30.46,0:08:33.22,Default,Syu,0,0,0,,I'm... fine.
+Dialogue: 0,0:08:33.65,0:08:36.56,Default,Syu,0,0,0,,I have my makeup exams today,
+Dialogue: 0,0:08:36.56,0:08:38.08,Default,Syu,0,0,0,,so I have to go to school.
+Dialogue: 0,0:08:39.24,0:08:42.98,Default,Syu,0,0,0,,I promised Gen-kun that I'd really do it.
+Dialogue: 0,0:08:42.98,0:08:45.35,Default,Ito,0,0,0,,You can't go in a state like this!
+Dialogue: 0,0:08:45.79,0:08:47.73,Default,Syu,0,0,0,,I didn't sleep much, is all.
+Dialogue: 0,0:08:48.16,0:08:50.99,Default,Syu,0,0,0,,I pulled an all-nighter to finish \Nthe manuscript by the deadline.
+Dialogue: 0,0:08:51.24,0:08:52.41,Default,Ito,0,0,0,,Manuscript?
+Dialogue: 0,0:08:53.37,0:08:55.22,Default,Syu,0,0,0,,Uh, n-never mind!
+Dialogue: 0,0:08:55.22,0:08:56.60,Default,Ito,0,0,0,,What deadline?
+Dialogue: 0,0:08:56.60,0:08:58.31,Default,Syu,0,0,0,,For the...
+Dialogue: 0,0:09:00.90,0:09:02.25,Default,Syu,0,0,0,,I'm sorry.
+Dialogue: 0,0:09:02.62,0:09:05.31,Default,Syu,0,0,0,,I just couldn't say no to the manuscript.
+Dialogue: 0,0:09:05.64,0:09:08.46,Default,Syu,0,0,0,,But I didn't skip studying.
+Dialogue: 0,0:09:08.46,0:09:10.76,Default,Syu,0,0,0,,And I told her that\N I can't go to the event.
+Dialogue: 0,0:09:10.76,0:09:12.70,Default,Ito,0,0,0,,Were you trying to do both at once?
+Dialogue: 0,0:09:12.70,0:09:15.76,Default,Syu,0,0,0,,I mean, she's not some \Ndime-a-dozen person.
+Dialogue: 0,0:09:15.76,0:09:18.01,Default,Syu,0,0,0,,I felt like if I said, "Maybe next time,"
+Dialogue: 0,0:09:18.01,0:09:20.79,Default,Syu,0,0,0,,she might lose interest in me...
+Dialogue: 0,0:09:22.02,0:09:25.15,Italics,Ito(M),0,0,0,,If she has the power to \Naffect him to this degree...
+Dialogue: 0,0:09:25.53,0:09:28.70,Default,Syu,0,0,0,,I just wanted to be able to \Nmeet some of her expectations.
+Dialogue: 0,0:09:28.70,0:09:33.95,Default,Syu,0,0,0,,I figured this way, she might \Nkeep up this connection we have.
+Dialogue: 0,0:09:34.85,0:09:37.47,Italics,Ito(M),0,0,0,,It surely must be love.
+Dialogue: 0,0:09:38.58,0:09:39.91,Default,Ito,0,0,0,,Syu-kun, listen.
+Dialogue: 0,0:09:39.91,0:09:43.67,Default,Ito,0,0,0,,If someone backs away from you for\N not meeting some expectation of theirs,
+Dialogue: 0,0:09:43.67,0:09:46.38,Default,Ito,0,0,0,,then they're not all that.
+Dialogue: 0,0:09:47.55,0:09:48.84,Default,Ito,0,0,0,,But!
+Dialogue: 0,0:09:48.84,0:09:53.55,Default,Ito,0,0,0,,If you say she's the one, \Nthen I'll trust your hunch.
+Dialogue: 0,0:09:53.55,0:09:55.76,Default,Ito,0,0,0,,I'll root for you, no matter \Nwhat anyone says!
+Dialogue: 0,0:09:57.05,0:10:01.63,Default,Ito,0,0,0,,So tell me, what is it \Nyou want to do most?
+Dialogue: 0,0:10:03.46,0:10:08.02,Flashback_Italics,Komugi,0,0,0,,Yamada-san, would you like \Nto meet IRL at some point?
+Dialogue: 0,0:10:08.02,0:10:12.19,Sign,Sign,0,0,0,,{\an7\fs8\bord1\blur1\3c&HFFFFFF&\3a&HAF&\move(282.667,260,280.195,267.103)\t(\fs9)\c&HE7E4D9&}I also don't have any IRL friends...\NBut I've always wanted to have one
+Dialogue: 0,0:10:08.52,0:10:11.07,Flashback_Italics,Komugi,0,0,0,,I also don't have any IRL friends...
+Dialogue: 0,0:10:11.07,0:10:13.75,Flashback_Italics,Komugi,0,0,0,,But I've always wanted to have one.
+Dialogue: 0,0:10:15.78,0:10:21.23,Flashback_Italics,Komugi,0,0,0,,It would be so perfect if you \Nand I could become friends IRL.
+Dialogue: 0,0:10:26.80,0:10:27.83,Default,Syu,0,0,0,,I want to meet her.
+Dialogue: 0,0:10:29.84,0:10:31.51,Default,Syu,0,0,0,,If she's okay with someone like me.
+Dialogue: 0,0:10:32.37,0:10:34.24,Default,Syu,0,0,0,,I want to go to her.
+Dialogue: 0,0:10:34.67,0:10:38.51,Default,Syu,0,0,0,,I want to get to know her better and \NI want her to know more about me.
+Dialogue: 0,0:10:39.42,0:10:41.41,Default,Syu,0,0,0,,I've been looking too, for so long.
+Dialogue: 0,0:10:42.54,0:10:45.28,Default,Syu,0,0,0,,For someone I can have \Na deeper connection with.
+Dialogue: 0,0:10:50.02,0:10:52.03,Sign,Sign,0,0,0,,{\bord0\fs12\fscx90\fax0.08\frz357.1\c&HF7F3F6&\move(154,40,187.333,40,0,1984)}East 2
+Dialogue: 0,0:10:52.03,0:10:54.53,Sign,Sign,0,0,0,,{\fnVerdana\fscx80\bord0\fs13\frz11.78\pos(203.334,93.667)\c&H746AB5&}New issue
+Dialogue: 0,0:10:55.55,0:10:57.18,Default,Komugi,0,0,0,,I wonder if I scared him off...
+Dialogue: 0,0:10:58.53,0:11:00.53,Sign,Sign,0,0,0,,{\an9\bord1\fnVerdana\fscx80\fs14\3c&H333431&\pos(613.334,170.133)}100 Things\N I Wanna Do\N This Summer\N{\fs10\bord0\c&H000000&\fnArial Black\fscx70}Summer Break Seminar
+Dialogue: 0,0:10:58.82,0:11:00.53,Default,YomeT,0,0,0,,Hey, Endo.
+Dialogue: 0,0:11:01.01,0:11:02.18,Default,YomeT,0,0,0,,Endo, I'm talking to you.
+Dialogue: 0,0:11:02.18,0:11:05.46,Default,Komugi,0,0,0,,Shut up and stop calling me\N by my real name!
+Dialogue: 0,0:11:05.46,0:11:08.81,Default,Komugi,0,0,0,,I'm depressed 'cause I might've \Nscared off my one true crush!
+Dialogue: 0,0:11:08.81,0:11:10.38,Default,YomeT,0,0,0,,You've got a customer.
+Dialogue: 0,0:11:13.84,0:11:16.54,Default,Syu,0,0,0,,I-It's nice to meet you.
+Dialogue: 0,0:11:17.05,0:11:17.97,Default,Syu,0,0,0,,It's me.
+Dialogue: 0,0:11:18.43,0:11:19.27,Default,Syu,0,0,0,,Um...
+Dialogue: 0,0:11:20.97,0:11:22.22,Default,Syu,0,0,0,,I'm Yamada.
+Dialogue: 0,0:11:23.58,0:11:26.02,Default,Syu,0,0,0,,I really wanted to meet you,
+Dialogue: 0,0:11:27.04,0:11:29.22,Default,Syu,0,0,0,,so I ended up coming after all.
+Dialogue: 0,0:11:31.02,0:11:34.10,Sign,Sign,0,0,0,,{\fad(0,846)\bord0\fscx90\c&HF7F3F6&\move(212,179.667,212,-55)}East 2
+Dialogue: 0,0:11:31.02,0:11:33.40,Sign,Sign,0,0,0,,{\bord0\fs30\c&H3F3F3B&\move(300.667,336.334,300.667,145,0,2359)}End of the Line
+Dialogue: 0,0:11:33.40,0:11:34.27,Sign,Sign,0,0,0,,{\bord0\fs30\c&H3F3F3B&\move(300.667,145,300.667,110)}End of the Line
+Dialogue: 0,0:11:34.27,0:11:36.53,Sign,Sign,0,0,0,,{\bord0\fs30\c&H3F3F3B&\move(300.667,110,202,124,0,402)\t(0,390\frz10)}End of the Line
+Dialogue: 0,0:11:34.89,0:11:36.53,Italics,Ito(M),0,0,0,,It's starting...
+Dialogue: 0,0:11:37.00,0:11:39.53,Italics,Ito(M),0,0,0,,His romance starts here.
+Dialogue: 0,0:11:40.83,0:11:43.03,Default,Komugi,0,0,0,,Yamada-san?
+Dialogue: 0,0:11:44.19,0:11:46.32,Default,Syu,0,0,0,,I've wanted to meet you for so long.
+Dialogue: 0,0:11:46.32,0:11:48.54,Default,Syu,0,0,0,,There was something I wanted to tell you.
+Dialogue: 0,0:11:48.54,0:11:49.75,Default,Komugi,0,0,0,,I'm happy.
+Dialogue: 0,0:11:50.12,0:11:52.38,Default,Komugi,0,0,0,,I wanted to meet you for so long, too.
+Dialogue: 0,0:11:55.96,0:11:59.09,Default,Gen,0,0,0,,I guess he's not getting catfished \Nby some shady old dude.
+Dialogue: 0,0:11:59.09,0:11:59.72,Default,Ito,0,0,0,,Gen!
+Dialogue: 0,0:11:59.72,0:12:02.40,Default,Rui,0,0,0,,Hey, hey, where's Syu-kun's book?
+Dialogue: 0,0:12:02.40,0:12:03.56,Default,Ito,0,0,0,,Rui-kun?!
+Dialogue: 0,0:12:03.56,0:12:05.98,Default,Raku,0,0,0,,Shame on you, Nee-san.
+Dialogue: 0,0:12:05.98,0:12:09.64,Default,Raku,0,0,0,,Such a fun situation,\N and you didn't invite us.
+Dialogue: 0,0:12:10.01,0:12:12.23,Default,Ito,0,0,0,,How did you know we'd be here?
+Dialogue: 0,0:12:12.23,0:12:15.47,Default,Raku,0,0,0,,I mean, where else would Syu go?
+Dialogue: 0,0:12:15.47,0:12:18.65,Default,Rui,0,0,0,,Raku-kun looked this place up for us.
+Dialogue: 0,0:12:19.02,0:12:20.46,Default,Ito(M),0,0,0,,Oh, no.
+Dialogue: 0,0:12:18.65,0:12:22.41,Sign,Sign,0,0,0,,{\bord0\fs9\c&H3F3F3B&\frz15.19\move(202,217,133,217)}End of the Line
+Dialogue: 0,0:12:20.46,0:12:24.23,Default,Ito(M),0,0,0,,This is such an important day for Syu-kun!
+Dialogue: 0,0:12:25.92,0:12:27.95,Flashback,Ito,0,0,0,,I don't mind you going to the event,
+Dialogue: 0,0:12:27.95,0:12:30.70,Flashback,Ito,0,0,0,,but you've never gone outside \Nthe city by yourself, right?
+Dialogue: 0,0:12:30.70,0:12:32.26,Flashback,Ito,0,0,0,,Do you know how to use the train?
+Dialogue: 0,0:12:32.66,0:12:35.00,Flashback,Syu,0,0,0,,I-I won't know until I try.
+Dialogue: 0,0:12:35.67,0:12:37.80,Flashback,Syu,0,0,0,,I want to go meet her by myself.
+Dialogue: 0,0:12:37.80,0:12:41.02,Flashback,Syu,0,0,0,,I want to try to impress \NKomugi-san even just a little.
+Dialogue: 0,0:12:41.39,0:12:42.51,Flashback,Syu,0,0,0,,So here I go.
+Dialogue: 0,0:12:42.98,0:12:43.72,Flashback,Ito,0,0,0,,Syu-kun!
+Dialogue: 0,0:12:43.72,0:12:44.72,Flashback,Ito,0,0,0,,The station's this way!
+Dialogue: 0,0:12:48.66,0:12:50.76,Flashback,Ito,0,0,0,,Hurry! The train is coming!
+Dialogue: 0,0:12:51.53,0:12:52.87,Flashback,Ito,0,0,0,,I'll buy the ticket.
+Dialogue: 0,0:12:53.23,0:12:54.76,Flashback,Syu,0,0,0,,Is it this way?
+Dialogue: 0,0:12:57.73,0:12:59.84,Flashback,Ito,0,0,0,,Hang in there, Syu-kun.
+Dialogue: 0,0:13:03.99,0:13:07.54,Flashback,Ito,0,0,0,,I promise I won't do \Na single thing after this.
+Dialogue: 0,0:13:08.34,0:13:10.67,Flashback,Syu,0,0,0,,Th-Thank you so much.
+Dialogue: 0,0:13:10.67,0:13:11.68,Flashback,Ito,0,0,0,,See you later.
+Dialogue: 0,0:13:17.87,0:13:19.13,Sign,Sign,0,0,0,,{\an7\fs10\blur1\bord0\fscx80\c&H403D40&\pos(236.334,240)\t(0,530,\blur0)}General Admission\N\N Catalog Sales
+Dialogue: 0,0:13:24.64,0:13:27.70,Default,Komugi,0,0,0,,Actually, I also wanted \Nto tell you something—
+Dialogue: 0,0:13:27.70,0:13:28.60,Default,Syu,0,0,0,,Um!
+Dialogue: 0,0:13:28.60,0:13:30.93,Default,Syu,0,0,0,,Your latest book was also incredible!
+Dialogue: 0,0:13:30.93,0:13:33.14,Default,Syu,0,0,0,,It's exactly what I wanted to read!
+Dialogue: 0,0:13:33.14,0:13:34.83,Default,Komugi,0,0,0,,R-Really?
+Dialogue: 0,0:13:34.83,0:13:36.96,Default,Komugi,0,0,0,,There were some parts \NI wasn't so sure about.
+Dialogue: 0,0:13:36.96,0:13:37.98,Default,Syu,0,0,0,,What parts?
+Dialogue: 0,0:13:37.98,0:13:39.40,Default,Syu,0,0,0,,The whole thing was god-tier!
+Dialogue: 0,0:13:39.40,0:13:41.54,Default,Komugi,0,0,0,,No, it was your contribution that was...
+Dialogue: 0,0:13:41.54,0:13:42.40,Default,Syu,0,0,0,,I mean, right here.
+Dialogue: 0,0:13:42.68,0:13:45.20,Default,Syu,0,0,0,,I've read everything \Nyou've written until now.
+Dialogue: 0,0:13:45.20,0:13:48.79,Default,Syu,0,0,0,,So may I explain why exactly \Nyou're so great for a second?!
+Dialogue: 0,0:13:48.82,0:13:53.79,Sign,Sign,0,0,0,,{\fad(194,0)\bord0\fs12\c&H91827E&\pos(253.3,294)\frz12.59}End of the Line
+Dialogue: 1,0:13:50.06,0:13:53.79,Default,Syu,0,0,0,,First off, I think the worlds you \Ncreate in your novels are superb!
+Dialogue: 0,0:13:53.79,0:13:56.68,Default - Top,Syu,0,0,0,,It might seem that the story \Nstarts out completely absurd,
+Dialogue: 0,0:13:56.68,0:13:57.63,Default - Top,Syu,0,0,0,,but as you read on,
+Dialogue: 0,0:13:57.63,0:13:59.64,Default - Top,Syu,0,0,0,,you realize there's threads\N upon threads woven in,
+Dialogue: 0,0:13:59.64,0:14:01.53,Default - Top,Syu,0,0,0,,and then you can't stop reading.
+Dialogue: 0,0:14:01.53,0:14:04.97,Default - Top,Syu,0,0,0,,But the way the threads are resolved \Ngoes beyond any imagination,
+Dialogue: 0,0:13:57.63,0:14:00.60,Default,Gen,0,0,0,,What did he even come \Nall the way here to do?
+Dialogue: 0,0:14:00.60,0:14:03.97,Default,Ito,0,0,0,,From what I saw, I thought \Nhe wanted to tell her he likes her...
+Dialogue: 0,0:14:04.97,0:14:07.55,Default - Top,Syu,0,0,0,,and the story betrays the reader \Nin the best way possible!
+Dialogue: 0,0:14:04.59,0:14:07.55,Default,Gen,0,0,0,,He's only been talking about \Nbooks since he met her...
+Dialogue: 0,0:14:07.55,0:14:08.89,Default,Syu,0,0,0,,Anyway, you're a god!
+Dialogue: 0,0:14:08.89,0:14:11.06,Default,Syu,0,0,0,,That's the only thing I can call you.
+Dialogue: 0,0:14:11.34,0:14:13.36,Default,Rui,0,0,0,,I can't take it anymore.
+Dialogue: 0,0:14:13.36,0:14:16.92,Default,Rui,0,0,0,,Nobody likes a guy who \Nonly talks about himself.
+Dialogue: 0,0:14:17.48,0:14:19.07,Default,Rui,0,0,0,,Watch and learn.
+Dialogue: 0,0:14:19.89,0:14:20.90,Default,Rui,0,0,0,,Hi nice lady!
+Dialogue: 0,0:14:20.90,0:14:22.03,Default,Rui,0,0,0,,Maybe you and I could—
+Dialogue: 0,0:14:22.03,0:14:24.03,Default,Ito,0,0,0,,I'm so sorry he's bothering you!
+Dialogue: 0,0:14:26.78,0:14:29.52,Default,Komugi,0,0,0,,Are you by any chance...
+Dialogue: 0,0:14:36.49,0:14:39.79,Default,Gen,0,0,0,,Thanks for taking care of our brother.
+Dialogue: 0,0:14:41.30,0:14:43.24,Default,Syu,0,0,0,,Gen-kun and Raku-kun, \Nwhy are you here, too?
+Dialogue: 0,0:14:43.24,0:14:45.15,Default,Komugi,0,0,0,,I-I'm sorry, Yamada-san!
+Dialogue: 0,0:14:45.15,0:14:47.43,Default,Komugi,0,0,0,,Something came up suddenly, \Nso I have to go!
+Dialogue: 0,0:14:48.10,0:14:49.58,Default,Komugi,0,0,0,,I'm really sorry!
+Dialogue: 0,0:14:50.43,0:14:51.56,Default,YomeT,0,0,0,,Hey!
+Dialogue: 0,0:14:51.56,0:14:53.03,Default,YomeT,0,0,0,,You can't just leave this here.
+Dialogue: 0,0:14:53.03,0:14:54.30,Default,Komugi,0,0,0,,Take care of it!
+Dialogue: 0,0:14:57.31,0:14:58.27,Default,Syu,0,0,0,,Komugi-san!
+Dialogue: 0,0:15:08.90,0:15:12.58,Default,Ito,0,0,0,,It's all because we interfered.
+Dialogue: 0,0:15:12.58,0:15:14.69,Default,Ito,0,0,0,,And they'd finally managed to meet.
+Dialogue: 0,0:15:14.69,0:15:17.11,Default,Gen,0,0,0,,All we did was say hi.
+Dialogue: 0,0:15:18.13,0:15:20.46,Default,Gen,0,0,0,,She felt guilty, so she ran away.
+Dialogue: 0,0:15:21.15,0:15:24.06,Default,Gen,0,0,0,,I knew she had some kind of \Nbad intentions toward Syu.
+Dialogue: 0,0:15:24.06,0:15:25.67,Default,Gen,0,0,0,,She's a villain. A villain.
+Dialogue: 0,0:15:25.67,0:15:28.05,Default,Ito,0,0,0,,{\i1}You're{\i0} the one who's a villain!
+Dialogue: 0,0:15:28.37,0:15:29.28,Default,Gen,0,0,0,,Ow.
+Dialogue: 0,0:15:29.93,0:15:34.00,Default,Ito,0,0,0,,She ran away because you were so scary!
+Dialogue: 0,0:15:34.00,0:15:35.85,Default,Ito,0,0,0,,He hasn't been able to contact her since.
+Dialogue: 0,0:15:35.85,0:15:37.85,Default,Ito,0,0,0,,Syu-kun's depressed now, too.
+Dialogue: 0,0:15:38.17,0:15:39.73,Default,Ito,0,0,0,,How will you fix this, Oldest Brother?!
+Dialogue: 0,0:15:39.73,0:15:41.73,Default,Gen,0,0,0,,Talk about terrible framing.
+Dialogue: 0,0:15:41.73,0:15:44.52,Default,Ito,0,0,0,,Anyway, you just stay out of this!
+Dialogue: 0,0:15:44.52,0:15:46.81,Default,Ito,0,0,0,,I'm gonna look for Komugi-san.
+Dialogue: 0,0:15:46.81,0:15:49.66,Default,Gen,0,0,0,,How are you going to find \Nher without any clues?
+Dialogue: 0,0:15:53.37,0:15:54.81,Default,Endo/Komugi,0,0,0,,S-Sorry.
+Dialogue: 0,0:15:54.81,0:15:56.33,Default,Endo/Komugi,0,0,0,,It's nothing.
+Dialogue: 0,0:15:57.17,0:15:58.33,Default,Gen,0,0,0,,Do you know him?
+Dialogue: 0,0:15:58.33,0:16:00.30,Default,Ito,0,0,0,,Nope.
+Dialogue: 0,0:16:03.79,0:16:06.58,Default,Ito,0,0,0,,Stop right there!
+Dialogue: 0,0:16:11.24,0:16:13.56,Flashback_Italics,Komugi,0,0,0,,I also don't have any IRL friends...
+Dialogue: 0,0:16:14.58,0:16:18.61,Flashback_Italics,Komugi,0,0,0,,It would be so perfect if you \Nand I could become friends IRL.
+Dialogue: 0,0:16:20.11,0:16:22.56,Italics,Syu(M),0,0,0,,That's what she said.
+Dialogue: 0,0:16:22.82,0:16:24.17,Italics,Syu(M),0,0,0,,And still...
+Dialogue: 0,0:16:24.17,0:16:25.57,Italics,Syu(M),0,0,0,,Did I come off as too desperate?
+Dialogue: 0,0:16:25.86,0:16:27.21,Flashback,Syu,0,0,0,,Anyway, you're a god!
+Dialogue: 0,0:16:27.21,0:16:29.28,Flashback,Syu,0,0,0,,That's the only thing I can call you.
+Dialogue: 0,0:16:29.28,0:16:31.20,Italics,Syu(M),0,0,0,,Ew, why did I say all that?
+Dialogue: 0,0:16:31.20,0:16:33.53,Italics,Syu(M),0,0,0,,She probably thought I was so cringe!
+Dialogue: 0,0:16:33.53,0:16:36.40,Italics,Komugi(M),0,0,0,,Yeesh, he never shuts up...
+Dialogue: 0,0:16:36.40,0:16:37.55,Italics,Komugi(M),0,0,0,,Major yikes.
+Dialogue: 0,0:16:37.55,0:16:39.54,Italics,Syu(M),0,0,0,,That's the look she had, probably.
+Dialogue: 0,0:16:40.20,0:16:44.55,Italics,Syu(M),0,0,0,,I've probably been labeled as \N"Mr. Cringe" in her history books.
+Dialogue: 0,0:16:45.21,0:16:48.03,Italics,Syu(M),0,0,0,,What do I do if I can't \Never see her again?
+Dialogue: 0,0:16:53.47,0:16:54.97,Sign,Sign,0,0,0,,{\frz17.46\blur0.5\pos(282.334,49.667)\c&HD9DCE9&\bord0}Komugi
+Dialogue: 0,0:16:53.47,0:16:54.97,Sign,Sign,0,0,0,,{\fs8\frz17.46\c&H84848E&\bord0\pos(322.666,340.364)}Decline
+Dialogue: 0,0:16:53.47,0:16:54.97,Sign,Sign,0,0,0,,{\fs8\frz17.46\c&H84848E&\bord0\pos(434.909,305.94)}Accept
+Dialogue: 0,0:16:55.88,0:16:57.39,Default,Syu,0,0,0,,Hello? Komugi-san?
+Dialogue: 0,0:16:58.89,0:16:59.89,Italics,Komugi,0,0,0,,Um...
+Dialogue: 0,0:17:00.21,0:17:01.65,Default,Syu,0,0,0,,Thank goodness.
+Dialogue: 0,0:17:01.65,0:17:03.90,Default,Syu,0,0,0,,I couldn't reach you at all, \Nso I was really worried.
+Dialogue: 0,0:17:04.67,0:17:06.45,Default,Syu,0,0,0,,I'm really sorry about the other day.
+Dialogue: 0,0:17:06.45,0:17:09.30,Default,Syu,0,0,0,,I was so hyped and overexcited.
+Dialogue: 0,0:17:09.30,0:17:12.91,Default,Syu,0,0,0,,I bet you must be put off by me \Nforcing all these emotions onto you...
+Dialogue: 0,0:17:12.91,0:17:17.41,Default,Syu,0,0,0,,But there's still so much more\N I wanted to say to you.
+Dialogue: 0,0:17:17.68,0:17:22.67,Sign,Sign,0,0,0,,{\fad(251,0)\an7\fs8\bord1\blur1\3c&HFFFFFF&\3a&HAF&\move(239,281.7,245.061,274.67,0,4964)}I see.\NSo you stopped being able to go to school.
+Dialogue: 0,0:17:18.52,0:17:19.95,Flashback_Italics,Komugi,0,0,0,,I see.
+Dialogue: 0,0:17:19.95,0:17:22.10,Flashback_Italics,Komugi,0,0,0,,So you stopped being able to go to school.
+Dialogue: 0,0:17:22.94,0:17:27.17,Flashback_Italics,Komugi,0,0,0,,I had a period like that too, \Nso I get it.
+Dialogue: 0,0:17:28.85,0:17:32.84,Flashback_Italics,Komugi,0,0,0,,I'm getting the feeling that \Nwe might be quite alike.
+Dialogue: 0,0:17:35.63,0:17:40.18,Default,Syu,0,0,0,,You were very important to me as\N the first person outside of my family
+Dialogue: 0,0:17:40.72,0:17:42.69,Default,Syu,0,0,0,,who accepted me.
+Dialogue: 0,0:17:48.43,0:17:51.00,Default,Syu,0,0,0,,I understand if this is \Nthe last time we can talk.
+Dialogue: 0,0:17:51.57,0:17:56.70,Default,Syu,0,0,0,,So please, let me tell you \Nthe most important thing.
+Dialogue: 0,0:17:57.78,0:18:02.18,Default,Syu,0,0,0,,Komugi-san, thank you for finding me.
+Dialogue: 0,0:18:03.32,0:18:07.63,Default,Syu,0,0,0,,I would have loved for us\N to keep being friends, but if we—
+Dialogue: 0,0:18:07.63,0:18:08.77,Italics,Komugi,0,0,0,,Sorry.
+Dialogue: 0,0:18:08.77,0:18:11.01,Italics,Komugi,0,0,0,,This is a really bad time.
+Dialogue: 0,0:18:11.72,0:18:13.55,Italics,Komugi,0,0,0,,H-Help me!
+Dialogue: 0,0:18:11.71,0:18:13.55,Sign,Sign,0,0,0,,{\c&HD9DCE9&\bord0\fax0.1\frz5.632\pos(305.939,113.213)}Komugi
+Dialogue: 0,0:18:13.55,0:18:15.89,Italics,Komugi,0,0,0,,Someone scary grabbed me...
+Dialogue: 0,0:18:15.89,0:18:18.11,Default,Syu,0,0,0,,What?! Where are you?!
+Dialogue: 0,0:18:43.31,0:18:44.91,Default,Syu,0,0,0,,What are you doing?
+Dialogue: 0,0:18:44.91,0:18:46.78,Default,Gen,0,0,0,,We invited him inside our house,
+Dialogue: 0,0:18:46.78,0:18:48.48,Default,Gen,0,0,0,,but then he tried to run away.
+Dialogue: 0,0:18:50.00,0:18:53.30,Default,Ito,0,0,0,,Yeah, because you forced \Nhim to come along!
+Dialogue: 0,0:18:53.30,0:18:55.43,Default,Ito,0,0,0,,So actually, this person is...
+Dialogue: 0,0:18:55.43,0:18:56.93,Default,Syu,0,0,0,,Komugi-san?!
+Dialogue: 0,0:18:56.93,0:18:58.68,Default,Syu,0,0,0,,You're Komugi-san, right?!
+Dialogue: 0,0:18:59.96,0:19:01.18,Default,Endo,0,0,0,,How did you...
+Dialogue: 0,0:19:01.18,0:19:02.92,Default,Syu,0,0,0,,I'm so glad.
+Dialogue: 0,0:19:02.92,0:19:06.80,Default,Syu,0,0,0,,I was so worried when you \Nmentioned someone scary.
+Dialogue: 0,0:19:06.80,0:19:10.37,Default,Ito,0,0,0,,Syu-kun, I'm impressed you \Nknew this is Komugi-san.
+Dialogue: 0,0:19:10.37,0:19:11.19,Default,Syu,0,0,0,,Yeah.
+Dialogue: 0,0:19:11.19,0:19:12.94,Default,Syu,0,0,0,,We're friends.
+Dialogue: 0,0:19:12.94,0:19:14.47,Default,Syu,0,0,0,,Of course I'd know.
+Dialogue: 0,0:19:17.14,0:19:18.46,Default,Komugi,0,0,0,,You know...
+Dialogue: 0,0:19:19.24,0:19:22.70,Default,Komugi,0,0,0,,I was agonizing so much over \Nhow to explain this to you.
+Dialogue: 0,0:19:23.01,0:19:25.21,Default,Komugi,0,0,0,,I'm sorry I ran away the other day.
+Dialogue: 0,0:19:25.52,0:19:26.94,Default,Komugi,0,0,0,,Doing that was the worst,
+Dialogue: 0,0:19:26.94,0:19:28.46,Default,Komugi,0,0,0,,after I invited you and all.
+Dialogue: 0,0:19:28.46,0:19:30.09,Default,Syu,0,0,0,,Yeah, but that was because I—
+Dialogue: 0,0:19:30.09,0:19:30.95,Default,Komugi,0,0,0,,No.
+Dialogue: 0,0:19:31.59,0:19:35.42,Default,Komugi,0,0,0,,I thought I was ready to \Ncome out to you, Yamada-san,
+Dialogue: 0,0:19:35.42,0:19:37.73,Default,Komugi,0,0,0,,but I chickened out in the end.
+Dialogue: 0,0:19:38.86,0:19:41.21,Default,Komugi,0,0,0,,My hobby can easily be misinterpreted,
+Dialogue: 0,0:19:41.21,0:19:43.77,Default,Komugi,0,0,0,,so it can be pretty annoying \Nwhen people find out.
+Dialogue: 0,0:19:44.19,0:19:47.15,Default,Komugi,0,0,0,,Which is why I told myself \NI'd keep my school and private life
+Dialogue: 0,0:19:47.15,0:19:49.91,Default,Komugi,0,0,0,,completely separate \Nonce I get to high school.
+Dialogue: 0,0:19:50.80,0:19:54.53,Default,Komugi,0,0,0,,I can't believe you're the little \Nbrother of someone at my school.
+Dialogue: 0,0:19:54.53,0:19:56.28,Sign,Sign,0,0,0,,{\fnComic Sans MS\pos(165.818,32)\c&HF3F3F3&\3c&HFFFFFF&\3a&HCF&\bord1.5\blur2}The reason
+Dialogue: 0,0:19:55.54,0:19:56.28,Sign,Sign,0,0,0,,{\fnComic Sans MS\bord0\c&HF3F3F3&\pos(557.334,189.818)\3c&HFFFFFF&\3a&HC9&\bord1.5\blur2}Same year
+Dialogue: 0,0:19:56.28,0:19:58.05,Default,Ito,0,0,0,,We won't tell anyone.
+Dialogue: 0,0:19:58.05,0:20:00.37,Default,Gen,0,0,0,,Thanks for being friends with my brother.
+Dialogue: 0,0:20:00.75,0:20:02.16,Default,Syu,0,0,0,,I'm sorry.
+Dialogue: 0,0:20:02.16,0:20:05.51,Default,Syu,0,0,0,,You have all that going on, \Nbut I was only thinking about myself.
+Dialogue: 0,0:20:06.19,0:20:09.26,Default,Syu,0,0,0,,I'm happy to be with you\N in whatever form,
+Dialogue: 0,0:20:09.26,0:20:10.80,Default,Syu,0,0,0,,but I don't want to coerce you.
+Dialogue: 0,0:20:11.63,0:20:17.38,Default,Syu,0,0,0,,But if something bad happens in\N the future and you need an ear,
+Dialogue: 0,0:20:17.38,0:20:19.39,Default,Syu,0,0,0,,I hope you'll think of me.
+Dialogue: 0,0:20:20.08,0:20:21.79,Default,Syu,0,0,0,,I'll come listen to you, anytime!
+Dialogue: 0,0:20:22.35,0:20:25.17,Default,Syu,0,0,0,,Wait, here I go being too much again.
+Dialogue: 0,0:20:25.17,0:20:27.02,Default,Komugi,0,0,0,,Don't say that.
+Dialogue: 0,0:20:27.66,0:20:31.27,Default,Komugi,0,0,0,,Hearing you give all that feedback \Nat the event made me really happy.
+Dialogue: 0,0:20:31.68,0:20:34.10,Default,Komugi,0,0,0,,You accepted me without hesitation,
+Dialogue: 0,0:20:34.10,0:20:36.03,Default,Komugi,0,0,0,,even though I'd kept\N this secret from you.
+Dialogue: 0,0:20:36.67,0:20:40.00,Default,Komugi,0,0,0,,Why would I not want to be \Naround someone as great as you?
+Dialogue: 0,0:20:46.53,0:20:49.54,Default,Komugi,0,0,0,,So this is who I really am,
+Dialogue: 0,0:20:49.54,0:20:52.20,Default,Komugi,0,0,0,,but I'll try to get mentally stronger.
+Dialogue: 0,0:20:53.13,0:20:55.96,Default,Komugi,0,0,0,,Will you still continue hang out with me?
+Dialogue: 0,0:21:02.22,0:21:04.55,Italics,Ito(M),0,0,0,,It ended up not being love,
+Dialogue: 0,0:21:04.55,0:21:08.16,Italics,Ito(M),0,0,0,,but a best friend is also a big step.
+Dialogue: 0,0:21:29.70,0:21:33.54,Sign,Sign,0,0,0,,{\fad(271,0)\an9\fs15\bord0\shad1\c&H000000&\4c&HFFFFFF&}Translation: Jun Nozaki
+Dialogue: 0,0:21:33.54,0:21:37.05,Sign,Sign,0,0,0,,{\an9\fs15\bord0\shad1\c&H000000&\4c&HFFFFFF&}Timing: Andy Ellis\N{\fscx85}Editing & Typesetting: Elisabeth Crist
+Dialogue: 0,0:21:39.33,0:21:41.71,Sign,Sign,0,0,0,,{\fad(271,0)\an7\fs15\bord0\shad1\c&H000000&\4c&HFFFFFF&}Quality Control: Gabriella Alabanza\NTranslation Check: Michelle Tymon
+Dialogue: 0,0:22:55.01,0:22:55.89,Default,Gen,0,0,0,,Hey.
+Dialogue: 0,0:22:56.33,0:22:57.80,Default,Gen,0,0,0,,How'd it go?
+Dialogue: 0,0:22:57.80,0:22:59.59,Default,Ito,0,0,0,,He seemed totally fine.
+Dialogue: 0,0:22:59.96,0:23:01.84,Flashback,Syu,0,0,0,,Love? What do you mean?
+Dialogue: 0,0:23:02.27,0:23:05.08,Flashback,Syu,0,0,0,,I only wanted to be friends.
+Dialogue: 0,0:23:05.08,0:23:08.34,Flashback,Syu,0,0,0,,I think love is something that \Nhappens in another dimension.
+Dialogue: 0,0:23:08.75,0:23:10.48,Flashback,Syu,0,0,0,,I don't understand it,
+Dialogue: 0,0:23:10.48,0:23:11.94,Flashback,Syu,0,0,0,,and I don't really want to.
+Dialogue: 0,0:23:12.33,0:23:13.70,Default,Gen,0,0,0,,Weren't you the one
+Dialogue: 0,0:23:13.70,0:23:17.48,Default,Gen,0,0,0,,shouting that he must be completely \Nbroken-hearted and depressed?
+Dialogue: 0,0:23:17.48,0:23:18.79,Default,Ito,0,0,0,,I mean...
+Dialogue: 0,0:23:18.79,0:23:21.61,Default,Gen,0,0,0,,He's still too young for all that.
+Dialogue: 0,0:23:21.61,0:23:23.17,Italics,Ito(M),0,0,0,,What's he on about?
+Dialogue: 0,0:23:23.17,0:23:25.61,Italics,Ito(M),0,0,0,,Acting like he's some kind of expert.
+Dialogue: 0,0:23:25.61,0:23:29.20,Default,Ito,0,0,0,,So, do you have someone like that?
+Dialogue: 0,0:23:31.02,0:23:34.21,Default,Gen,0,0,0,,The house is full of people who \Nneed my constant attention.
+Dialogue: 0,0:23:34.21,0:23:36.61,Default,Gen,0,0,0,,I don't have time for anything like that.
+Dialogue: 0,0:23:38.14,0:23:39.23,Default,Ito,0,0,0,,I see.
+
