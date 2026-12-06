@@ -1,0 +1,432 @@
+[Script Info]
+; This is an Advanced Sub Station Alpha v4.00+ script.
+; Exported from Ooona Tools
+Title: 213369 Final QC - Internal Delivery English 1 - #I'm Looking For a Zombie - S01
+Original Script: <unknown>
+Script Type: 4.00+
+Collisions: Normal
+PlayResY: 360
+PlayResX: 640
+PlayDepth: 0
+Timer: 100.0000
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.601
+LayoutResX: 640
+LayoutResY: 360
+ScriptType: v4.00+
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Font1,Gandhi Sans,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,64,64,36,1
+Style: Font1_Outline,Gandhi Sans,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,64,64,36,1
+Style: Font2_Outline,Gandhi Sans,24,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,-1,0,0,0,100,100,0,0,1,1.2,0.5,2,64,64,36,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.98,0:00:02.94,Font1_Outline,,64,64,36,,{\an2}Hold up!\N
+Dialogue: 0,0:00:02.94,0:00:04.82,Font1_Outline,,64,64,36,,{\an2}There! Back where we just passed!\N
+Dialogue: 1,0:00:04.86,0:00:07.32,Font1,,64,64,36,,{\an8}OI101\N
+Dialogue: 0,0:00:05.19,0:00:07.32,Font1_Outline,,64,64,36,,{\an2}- Get ready, Haru!\N- 'Kay.\N
+Dialogue: 0,0:00:07.32,0:00:09.53,Font1_Outline,,64,64,36,,{\an2}- Back it up! Hurry!\N- Huh?!\N
+Dialogue: 0,0:00:10.03,0:00:13.74,Font1_Outline,,64,64,36,,{\an2}Okay, okay. Don't grab\Nthe steering wheel from the back!\N
+Dialogue: 0,0:00:14.66,0:00:17.16,Font1_Outline,,64,64,36,,{\an2}Finally found him! Time to take him down!\N
+Dialogue: 0,0:00:17.16,0:00:20.75,Font1_Outline,,64,64,36,,{\an2}Are you sure about this? He's your father.\N
+Dialogue: 0,0:00:20.75,0:00:23.59,Font1_Outline,,64,64,36,,{\an2}It's fine. Because I gave my word...\N
+Dialogue: 0,0:00:24.42,0:00:27.42,Font1_Outline,,64,64,36,,{\an2}that I'd be the one to kill him.\N
+Dialogue: 0,0:00:29.51,0:00:31.84,Font1_Outline,,64,64,36,,{\an2}Okay, here we go.\N
+Dialogue: 0,0:00:48.19,0:00:49.11,Font1_Outline,,64,64,36,,{\an2}Crap.\N
+Dialogue: 0,0:00:49.11,0:00:52.78,Font1_Outline,,64,64,36,,{\an2}That one didn't cry. It's still alive.\N
+Dialogue: 0,0:00:52.78,0:00:55.20,Font1_Outline,,64,64,36,,{\an2}I got it. I'll smash its head.\N
+Dialogue: 0,0:00:59.83,0:01:02.54,Font1_Outline,,64,64,36,,{\an2}Are you sure it's your father, Aki?\N
+Dialogue: 0,0:01:02.54,0:01:04.83,Font1_Outline,,64,64,36,,{\an2}Or is it just some random zombie?\N
+Dialogue: 0,0:01:06.21,0:01:11.22,Font1_Outline,,64,64,36,,{\an2}We got the wrong guy.\NOr the wrong zombie.\N
+Dialogue: 0,0:01:14.51,0:01:16.89,Font1_Outline,,64,64,36,,{\an2}{\i1}On what came to be known as the "Red Day,"{\i0}\N
+Dialogue: 0,0:01:16.89,0:01:19.60,Font1_Outline,,64,64,36,,{\an2}{\i1}90 percent of humanity died{\i0}\N{\i1}from a mysterious infection.{\i0}\N
+Dialogue: 0,0:01:20.43,0:01:24.48,Font1_Outline,,64,64,36,,{\an2}{\i1}The survivors fled the cities, escaping{\i0}\N{\i1}infected people who had lost their minds{\i0}\N
+Dialogue: 0,0:01:25.40,0:01:29.07,Font1_Outline,,64,64,36,,{\an2}{\i1}and turned on the living,{\i0}\N{\i1}and took refuge in secluded villages.{\i0}\N
+Dialogue: 0,0:01:30.57,0:01:32.36,Font1_Outline,,64,64,36,,{\an2}{\i1}And thirteen years went by.{\i0}\N
+Dialogue: 0,0:03:06.25,0:03:07.92,Font1_Outline,,64,64,36,,{\an2}Feels great!\N
+Dialogue: 0,0:03:07.92,0:03:11.50,Font1_Outline,,64,64,36,,{\an2}Aki, you're gonna get hurt standing there.\N
+Dialogue: 0,0:03:11.50,0:03:13.96,Font1_Outline,,64,64,36,,{\an2}You should take your own advice, Haru.\N
+Dialogue: 0,0:03:17.13,0:03:19.64,Font1_Outline,,64,64,36,,{\an2}What? What's the matter, Aki?\N
+Dialogue: 0,0:03:19.64,0:03:24.18,Font1_Outline,,64,64,36,,{\an2}It's huge! Look over there!\NWhat's it called again—\N
+Dialogue: 0,0:03:25.89,0:03:27.73,Font1_Outline,,64,64,36,,{\an2}It's way higher than I thought!\N
+Dialogue: 0,0:03:27.73,0:03:31.23,Font1_Outline,,64,64,36,,{\an2}Don't just climb up without thinking.\NYou hate heights.\N
+Dialogue: 0,0:03:31.23,0:03:32.90,Font1_Outline,,64,64,36,,{\an2}I-I'm scared!\N
+Dialogue: 0,0:03:32.90,0:03:35.65,Font1_Outline,,64,64,36,,{\an2}I'm pretty sure that's what they call\Na building.\N
+Dialogue: 0,0:03:35.65,0:03:38.86,Font1_Outline,,64,64,36,,{\an2}Yeah, that. A building. I knew that.\N
+Dialogue: 0,0:03:38.86,0:03:42.49,Font1_Outline,,64,64,36,,{\an2}Feels like we're finally\Ngetting close to the city.\N
+Dialogue: 0,0:03:42.49,0:03:45.08,Font1_Outline,,64,64,36,,{\an2}Maybe they'll have all kinds\Nof cute clothes!\N
+Dialogue: 0,0:03:45.08,0:03:47.50,Font1_Outline,,64,64,36,,{\an2}Maybe there'll be lots of cute zombies.\N
+Dialogue: 0,0:03:47.50,0:03:48.58,Font1_Outline,,64,64,36,,{\an2}Ugh, gross.\N
+Dialogue: 0,0:03:49.42,0:03:53.04,Font1_Outline,,64,64,36,,{\an2}{\i1}It's been a full day since we{\i0}\N{\i1}escaped the isolated village.{\i0}\N
+Dialogue: 0,0:03:53.04,0:03:56.05,Font1_Outline,,64,64,36,,{\an2}{\i1}We finally made it to the city, Dad.{\i0}\N
+Dialogue: 0,0:03:56.05,0:03:59.01,Font2_Outline,,64,64,36,,{\an2}Aki, the outside world is amazing!\N
+Dialogue: 0,0:03:59.01,0:04:02.05,Font2_Outline,,64,64,36,,{\an2}Buildings so incredible,\Nit's hard to believe people made them.\N
+Dialogue: 0,0:04:02.05,0:04:04.64,Font2_Outline,,64,64,36,,{\an2}Nature no human could possibly create!\N
+Dialogue: 0,0:04:04.64,0:04:07.39,Font2_Outline,,64,64,36,,{\an2}The whole world is full of things\Nyou've never seen!\N
+Dialogue: 0,0:04:07.39,0:04:08.56,Font2_Outline,,64,64,36,,{\an2}Wow.\N
+Dialogue: 0,0:04:08.56,0:04:11.85,Font2_Outline,,64,64,36,,{\an2}Leave the village with your friends\Nwhen you get older, Aki.\N
+Dialogue: 0,0:04:11.85,0:04:14.57,Font2_Outline,,64,64,36,,{\an2}- Got it!\N- And remember our promise—\N
+Dialogue: 0,0:04:14.57,0:04:18.36,Font2_Outline,,64,64,36,,{\an2}If I leave before you and I'm not myself\Nanymore when you find me...\N
+Dialogue: 0,0:04:18.36,0:04:22.07,Font2_Outline,,64,64,36,,{\an2}You'll put me down, Aki.\N
+Dialogue: 0,0:04:22.07,0:04:24.91,Font2_Outline,,64,64,36,,{\an2}Put you down? What does that mean?\N
+Dialogue: 0,0:04:28.04,0:04:32.58,Font1_Outline,,64,64,36,,{\an2}{\i1}Dad, you were right. The outside world is{\i0}\N
+Dialogue: 0,0:04:32.96,0:04:34.34,Font1_Outline,,64,64,36,,{\an2}{\i1}beautiful!{\i0}\N
+Dialogue: 0,0:04:35.92,0:04:39.88,Font1_Outline,,64,64,36,,{\an2}Just you wait, zombies!\NI'm gonna dry every last one of you out!\N
+Dialogue: 0,0:04:39.88,0:04:43.22,Font1_Outline,,64,64,36,,{\an2}They don't need to wait.\NIt'd be better if there weren't any.\N
+Dialogue: 0,0:04:43.22,0:04:45.97,Font1_Outline,,64,64,36,,{\an2}- Huh?\N- Do zombies die if you dry them out?\N
+Dialogue: 0,0:04:47.06,0:04:50.69,Font1_Outline,,64,64,36,,{\an2}First things first, let's look for food\Nand a place we can use as a base.\N
+Dialogue: 0,0:04:50.69,0:04:52.81,Font1_Outline,,64,64,36,,{\an2}I'll take over driving, Natsuki.\N
+Dialogue: 0,0:04:52.81,0:04:54.27,Font1_Outline,,64,64,36,,{\an2}Thanks.\N
+Dialogue: 0,0:04:55.52,0:04:56.98,Font1_Outline,,64,64,36,,{\an2}Whoa... Easy...\N
+Dialogue: 0,0:04:57.57,0:05:00.03,Font1_Outline,,64,64,36,,{\an2}Let's go to the biggest building!\N
+Dialogue: 0,0:05:00.03,0:05:02.41,Font1_Outline,,64,64,36,,{\an2}A building that size\Nshould have some bows.\N
+Dialogue: 0,0:05:02.41,0:05:03.78,Font1_Outline,,64,64,36,,{\an2}Listen, Aki.\N
+Dialogue: 0,0:05:03.78,0:05:08.95,Font1_Outline,,64,64,36,,{\an2}They didn't have bows! There weren't any\Nzombies back then, and people didn't hunt.\N
+Dialogue: 0,0:05:08.95,0:05:11.33,Font1_Outline,,64,64,36,,{\an2}The world was full of cute things!\N
+Dialogue: 0,0:05:11.33,0:05:13.46,Font1_Outline,,64,64,36,,{\an2}Cute is complicated.\N
+Dialogue: 0,0:05:13.46,0:05:16.88,Font1_Outline,,64,64,36,,{\an2}Besides, cute doesn't fill your stomach.\N
+Dialogue: 0,0:05:16.88,0:05:20.38,Font1_Outline,,64,64,36,,{\an2}Cute comes before food, Aki-chan.\N
+Dialogue: 0,0:05:21.92,0:05:27.22,Font1_Outline,,64,64,36,,{\an2}It's huge! Can we really take\Neverything in this building?\N
+Dialogue: 0,0:05:27.22,0:05:30.35,Font1_Outline,,64,64,36,,{\an2}Well, everyone turned into zombies, so...\N
+Dialogue: 0,0:05:30.35,0:05:32.94,Font1_Outline,,64,64,36,,{\an2}Don't get distracted, Aki.\NWatch our surroundings.\N
+Dialogue: 0,0:05:32.94,0:05:35.02,Font1_Outline,,64,64,36,,{\an2}Yay! Yay! Yay!\N
+Dialogue: 0,0:05:35.02,0:05:36.48,Font1_Outline,,64,64,36,,{\an2}She already went in.\N
+Dialogue: 0,0:05:36.48,0:05:37.52,Font1_Outline,,64,64,36,,{\an2}Hey!\N
+Dialogue: 1,0:05:37.52,0:05:41.40,Font1,,64,64,36,,{\an8}MAISON TONERI\N
+Dialogue: 0,0:05:37.86,0:05:42.65,Font1_Outline,,64,64,36,,{\an2}Maison... and the kanji for "person"?\NI can't read what it says.\N
+Dialogue: 0,0:05:42.65,0:05:45.45,Font1_Outline,,64,64,36,,{\an2}We didn't learn kanji growing up.\N
+Dialogue: 0,0:05:46.82,0:05:48.53,Font1_Outline,,64,64,36,,{\an2}What's up, Aki?\N
+Dialogue: 0,0:05:49.24,0:05:50.41,Font1_Outline,,64,64,36,,{\an2}Careful.\N
+Dialogue: 0,0:05:51.04,0:05:53.87,Font1_Outline,,64,64,36,,{\an2}That smell. I smell something.\N
+Dialogue: 0,0:05:55.21,0:05:56.88,Font1_Outline,,64,64,36,,{\an2}Don't make a sound.\N
+Dialogue: 0,0:05:59.50,0:06:00.38,Font1_Outline,,64,64,36,,{\an2}It's upstairs.\N
+Dialogue: 0,0:06:14.06,0:06:15.60,Font1_Outline,,64,64,36,,{\an2}It's a zombie.\N
+Dialogue: 0,0:06:15.60,0:06:17.65,Font1_Outline,,64,64,36,,{\an2}It's not moving.\N
+Dialogue: 0,0:06:17.65,0:06:19.57,Font1_Outline,,64,64,36,,{\an2}Is this where the smell's coming from?\N
+Dialogue: 0,0:06:19.98,0:06:20.94,Font1_Outline,,64,64,36,,{\an2}Probably.\N
+Dialogue: 0,0:06:20.94,0:06:23.44,Font1_Outline,,64,64,36,,{\an2}Wanna smash its head just to be safe?\N
+Dialogue: 0,0:06:24.03,0:06:25.11,Font1_Outline,,64,64,36,,{\an2}Let me.\N
+Dialogue: 0,0:06:30.62,0:06:32.16,Font1_Outline,,64,64,36,,{\an2}Was it your dad?\N
+Dialogue: 0,0:06:32.16,0:06:34.08,Font1_Outline,,64,64,36,,{\an2}Wrong zombie again.\N
+Dialogue: 0,0:06:34.79,0:06:36.17,Font1_Outline,,64,64,36,,{\an2}Now, then...\N
+Dialogue: 0,0:06:39.25,0:06:43.38,Font1_Outline,,64,64,36,,{\an2}Wow, so this is what people's\Nhomes used to look like!\N
+Dialogue: 0,0:06:43.38,0:06:45.55,Font1_Outline,,64,64,36,,{\an2}It's really white.\N
+Dialogue: 0,0:06:45.55,0:06:47.93,Font1_Outline,,64,64,36,,{\an2}White works!\NWe could totally cuten this place up.\N
+Dialogue: 0,0:06:47.93,0:06:51.47,Font1_Outline,,64,64,36,,{\an2}We should find food before Natsuki's\Nstomach gets any louder.\N
+Dialogue: 0,0:06:51.47,0:06:52.43,Font1_Outline,,64,64,36,,{\an2}Shut it!\N
+Dialogue: 0,0:06:52.93,0:06:56.02,Font1_Outline,,64,64,36,,{\an2}Fashion comes before food.\N
+Dialogue: 0,0:06:56.02,0:07:00.48,Font1_Outline,,64,64,36,,{\an2}What's this? So this is how they protected\Nthemselves from outside threats.\N
+Dialogue: 0,0:07:00.48,0:07:04.94,Font1_Outline,,64,64,36,,{\an2}This is how you use this, right?\NMy muscles know what to do!\N
+Dialogue: 0,0:07:04.94,0:07:05.82,Font1_Outline,,64,64,36,,{\an2}Oh.\N
+Dialogue: 0,0:07:06.65,0:07:08.24,Font1_Outline,,64,64,36,,{\an2}Found honey!\N
+Dialogue: 0,0:07:08.24,0:07:09.07,Font1_Outline,,64,64,36,,{\an2}What?\N
+Dialogue: 0,0:07:11.24,0:07:12.29,Font1_Outline,,64,64,36,,{\an2}Delicious!\N
+Dialogue: 0,0:07:12.29,0:07:14.91,Font1_Outline,,64,64,36,,{\an2}Hey! Give me some, too!\N
+Dialogue: 0,0:07:14.91,0:07:18.00,Font1_Outline,,64,64,36,,{\an2}Back in the village, we only\Ngot a single taste on our birthdays.\N
+Dialogue: 0,0:07:18.00,0:07:20.79,Font1_Outline,,64,64,36,,{\an2}Every day's our birthday now.\N
+Dialogue: 0,0:07:25.21,0:07:27.63,Font1_Outline,,64,64,36,,{\an2}That was a scream. Let's go.\N
+Dialogue: 0,0:07:33.31,0:07:34.35,Font1_Outline,,64,64,36,,{\an2}No!\N
+Dialogue: 0,0:07:34.35,0:07:35.52,Font1_Outline,,64,64,36,,{\an2}Damn it. Get back!\N
+Dialogue: 0,0:07:35.52,0:07:36.48,Font1_Outline,,64,64,36,,{\an2}There!\N
+Dialogue: 0,0:07:36.48,0:07:38.44,Font1_Outline,,64,64,36,,{\an2}There's a whole mob of potential dads!\N
+Dialogue: 0,0:07:38.44,0:07:40.77,Font1_Outline,,64,64,36,,{\an2}Get next to them!\NWe'll load them in the back!\N
+Dialogue: 0,0:07:40.77,0:07:42.36,Font1_Outline,,64,64,36,,{\an2}The potential dads?\N
+Dialogue: 0,0:07:42.36,0:07:44.28,Font1_Outline,,64,64,36,,{\an2}No, the live ones!\N
+Dialogue: 0,0:07:44.28,0:07:47.49,Font1_Outline,,64,64,36,,{\an2}Ugh, whatever!\NDon't blame me if this goes sideways!\N
+Dialogue: 0,0:07:47.82,0:07:49.53,Font1_Outline,,64,64,36,,{\an2}Hey, living ones!\N
+Dialogue: 0,0:07:49.78,0:07:50.70,Font1_Outline,,64,64,36,,{\an2}Grab on!\N
+Dialogue: 0,0:07:52.16,0:07:52.99,Font1_Outline,,64,64,36,,{\an2}Jump in!\N
+Dialogue: 0,0:07:57.87,0:07:58.71,Font1_Outline,,64,64,36,,{\an2}Go!\N
+Dialogue: 0,0:07:59.96,0:08:01.08,Font1_Outline,,64,64,36,,{\an2}Stupid zombies!\N
+Dialogue: 0,0:08:04.30,0:08:05.21,Font1_Outline,,64,64,36,,{\an2}Shoot!\N
+Dialogue: 0,0:08:07.67,0:08:08.63,Font1_Outline,,64,64,36,,{\an2}You okay?\N
+Dialogue: 0,0:08:08.63,0:08:09.55,Font1_Outline,,64,64,36,,{\an2}Y-Yes.\N
+Dialogue: 0,0:08:15.77,0:08:17.48,Font1_Outline,,64,64,36,,{\an2}What's wrong, Natsuki?\N
+Dialogue: 0,0:08:17.48,0:08:19.39,Font1_Outline,,64,64,36,,{\an2}We ran out of gas!\N
+Dialogue: 0,0:08:19.39,0:08:21.40,Font1_Outline,,64,64,36,,{\an2}What? {\i1}Now{\i0}?!\N
+Dialogue: 0,0:08:21.40,0:08:23.27,Font1_Outline,,64,64,36,,{\an2}What do we do? They're gonna catch up!\N
+Dialogue: 0,0:08:23.27,0:08:25.40,Font1_Outline,,64,64,36,,{\an2}Get out! We go on foot!\N
+Dialogue: 0,0:08:25.40,0:08:27.40,Font1_Outline,,64,64,36,,{\an2}I'll keep them busy.\N
+Dialogue: 0,0:08:27.86,0:08:30.61,Font1_Outline,,64,64,36,,{\an2}While they're busy with me,\Ntake Sakura... Get her to safety!\N
+Dialogue: 0,0:08:30.61,0:08:32.32,Font1_Outline,,64,64,36,,{\an2}Quit talking nonsense.\N
+Dialogue: 0,0:08:33.49,0:08:35.28,Font1_Outline,,64,64,36,,{\an2}You're coming with us.\N
+Dialogue: 0,0:08:35.28,0:08:36.45,Font1_Outline,,64,64,36,,{\an2}Hurry!\N
+Dialogue: 0,0:08:36.45,0:08:38.16,Font1_Outline,,64,64,36,,{\an2}H-Hey, let me go!\N
+Dialogue: 0,0:08:39.79,0:08:42.67,Font1_Outline,,64,64,36,,{\an2}Somewhere we can hide.\NSomewhere we can hide.\N
+Dialogue: 0,0:08:42.67,0:08:45.29,Font1_Outline,,64,64,36,,{\an2}Oh. That rolling door thing\Nfrom the building!\N
+Dialogue: 0,0:08:45.29,0:08:46.38,Font1_Outline,,64,64,36,,{\an2}Over there!\N
+Dialogue: 0,0:08:48.76,0:08:50.72,Font1_Outline,,64,64,36,,{\an2}- Haru, give me a hand!\N- On it!\N
+Dialogue: 0,0:08:50.72,0:08:52.30,Font1_Outline,,64,64,36,,{\an2}One, two, three!\N
+Dialogue: 0,0:08:53.05,0:08:55.30,Font1_Outline,,64,64,36,,{\an2}They're right behind us! Hurry!\N
+Dialogue: 0,0:08:55.30,0:08:57.85,Font1_Outline,,64,64,36,,{\an2}There, it's open! Everyone, duck under!\N
+Dialogue: 0,0:08:58.52,0:08:59.93,Font1_Outline,,64,64,36,,{\an2}Aki, I'll go first.\N
+Dialogue: 0,0:08:59.93,0:09:00.81,Font1_Outline,,64,64,36,,{\an2}Okay.\N
+Dialogue: 0,0:09:03.56,0:09:06.61,Font1_Outline,,64,64,36,,{\an2}Okay, Aki! Come through!\N
+Dialogue: 0,0:09:11.61,0:09:15.28,Font1_Outline,,64,64,36,,{\an2}See? Look at the mess we're in.\N
+Dialogue: 0,0:09:15.70,0:09:20.25,Font1_Outline,,64,64,36,,{\an2}Looks like we're safe here. Let's make\Nsure the place is clear, Natsuki.\N
+Dialogue: 0,0:09:21.66,0:09:25.59,Font1_Outline,,64,64,36,,{\an2}That was a close one.\NI'm Aki. Nice to meet you.\N
+Dialogue: 0,0:09:25.88,0:09:28.92,Font1_Outline,,64,64,36,,{\an2}I'm Sakura. She's Yu.\N
+Dialogue: 0,0:09:29.63,0:09:32.30,Font1_Outline,,64,64,36,,{\an2}What do you guys want?\N
+Dialogue: 0,0:09:34.22,0:09:38.56,Font1_Outline,,64,64,36,,{\an2}Oh, you mean why we saved you?\NNo particular reason—\N
+Dialogue: 0,0:09:38.56,0:09:39.56,Font1_Outline,,64,64,36,,{\an2}Hey, now...\N
+Dialogue: 0,0:09:40.31,0:09:41.89,Font1_Outline,,64,64,36,,{\an2}What the hell is this?\N
+Dialogue: 0,0:09:42.77,0:09:45.81,Font1_Outline,,64,64,36,,{\an2}Seriously, what {\i1}is{\i0} this place?\N
+Dialogue: 1,0:09:43.89,0:09:45.81,Font1,,64,64,36,,{\an8}1,000 YEN\N
+Dialogue: 0,0:09:46.48,0:09:48.77,Font1_Outline,,64,64,36,,{\an2}This place is packed with things!\N
+Dialogue: 0,0:09:48.77,0:09:50.74,Font1_Outline,,64,64,36,,{\an2}Wow.\N
+Dialogue: 0,0:09:50.74,0:09:52.65,Font1_Outline,,64,64,36,,{\an2}These are beauty products, right?\N
+Dialogue: 0,0:09:52.65,0:09:55.57,Font1_Outline,,64,64,36,,{\an2}There are so many of them!\NDid a princess live here?\N
+Dialogue: 0,0:09:55.57,0:10:00.54,Font1_Outline,,64,64,36,,{\an2}That's right. This is the kind of place\Nwe've been looking for!\N
+Dialogue: 0,0:10:06.96,0:10:08.42,Font1_Outline,,64,64,36,,{\an2}There's even a weapon.\N
+Dialogue: 0,0:10:09.34,0:10:11.30,Font1_Outline,,64,64,36,,{\an2}Nice! Now we can take care\Nof those zombies—\N
+Dialogue: 0,0:10:11.30,0:10:13.72,Font1_Outline,,64,64,36,,{\an2}Don't. There are too many of them.\N
+Dialogue: 0,0:10:13.72,0:10:16.80,Font1_Outline,,64,64,36,,{\an2}But seriously, what is this place?\N
+Dialogue: 0,0:10:16.80,0:10:18.39,Font1_Outline,,64,64,36,,{\an2}- It's a—\N- Sakura.\N
+Dialogue: 0,0:10:18.39,0:10:23.89,Font1_Outline,,64,64,36,,{\an2}They're good people. They helped us.\NThere have to be people we can trust.\N
+Dialogue: 0,0:10:25.02,0:10:27.69,Font1_Outline,,64,64,36,,{\an2}Um, right here. Look at this.\N
+Dialogue: 0,0:10:27.69,0:10:29.40,Font1_Outline,,64,64,36,,{\an2}Yup, we see it.\N
+Dialogue: 1,0:10:29.44,0:10:33.65,Font1,,64,64,36,,{\an8}PRE-TAX 1,680 YEN\N1,848 YEN\N
+Dialogue: 0,0:10:29.73,0:10:33.61,Font1_Outline,,64,64,36,,{\an2}See how there are numbers lined up?\NI think these are price tags.\N
+Dialogue: 0,0:10:33.61,0:10:36.61,Font1_Outline,,64,64,36,,{\an2}You're right. They're so tiny!\N
+Dialogue: 0,0:10:36.61,0:10:39.91,Font1_Outline,,64,64,36,,{\an2}So this is a store!\N
+Dialogue: 1,0:10:38.12,0:10:41.58,Font1,,64,64,36,,{\an8}FLIES / MOSQUITOES\N
+Dialogue: 0,0:10:39.91,0:10:41.58,Font1_Outline,,64,64,36,,{\an2}Isn't that right, Yu?\N
+Dialogue: 0,0:10:42.79,0:10:43.83,Font1_Outline,,64,64,36,,{\an2}Yu!\N
+Dialogue: 0,0:10:45.62,0:10:48.67,Font1_Outline,,64,64,36,,{\an2}This place used to be called\Na home supply store—\N
+Dialogue: 0,0:10:48.67,0:10:53.59,Font1_Outline,,64,64,36,,{\an2}a store that sold everyday goods and\Nsupplies for houses and home improvements.\N
+Dialogue: 0,0:10:53.59,0:10:55.47,Font1_Outline,,64,64,36,,{\an2}A home supply store?\N
+Dialogue: 0,0:10:55.47,0:11:00.55,Font1_Outline,,64,64,36,,{\an2}You mean all these things\Nwere easy to get back then?\N
+Dialogue: 0,0:11:00.55,0:11:03.81,Font1_Outline,,64,64,36,,{\an2}People had places like this everywhere?\N
+Dialogue: 0,0:11:03.81,0:11:07.81,Font1_Outline,,64,64,36,,{\an2}Home supply stores ruled the world\Nback then, instead of zombies!\N
+Dialogue: 0,0:11:07.81,0:11:12.11,Font1_Outline,,64,64,36,,{\an2}What's this rod with a cool name?\NDo I push here?\N
+Dialogue: 0,0:11:12.82,0:11:14.07,Font1_Outline,,64,64,36,,{\an2}Fire!\N
+Dialogue: 0,0:11:14.69,0:11:16.70,Font1_Outline,,64,64,36,,{\an2}That's so cool.\N
+Dialogue: 1,0:11:16.74,0:11:19.20,Font1,,64,64,36,,{\an8}FURNITURE & HOME DECOR\N
+Dialogue: 0,0:11:17.66,0:11:21.20,Font1_Outline,,64,64,36,,{\an2}Look! A place to sleep.\NThey even have something like this?\N
+Dialogue: 0,0:11:21.20,0:11:22.37,Font1_Outline,,64,64,36,,{\an2}This place is amazing!\N
+Dialogue: 0,0:11:23.04,0:11:28.00,Font1_Outline,,64,64,36,,{\an2}Yeah, there's no way we could haul all\Nthis stuff out in one day.\N
+Dialogue: 0,0:11:28.00,0:11:30.08,Font1_Outline,,64,64,36,,{\an2}Apparently, this was for sale, too.\N
+Dialogue: 0,0:11:32.21,0:11:33.63,Font1_Outline,,64,64,36,,{\an2}So soft.\N
+Dialogue: 0,0:11:34.51,0:11:36.84,Font1_Outline,,64,64,36,,{\an2}The outside world is amazing.\N
+Dialogue: 0,0:11:38.18,0:11:40.59,Font1_Outline,,64,64,36,,{\an2}Come join me, Sakura. It's awesome.\N
+Dialogue: 0,0:11:40.59,0:11:41.43,Font1_Outline,,64,64,36,,{\an2}Okay.\N
+Dialogue: 0,0:11:44.43,0:11:49.02,Font1_Outline,,64,64,36,,{\an2}You two seem to know a lot.\NWhere are you from?\N
+Dialogue: 0,0:11:49.02,0:11:53.52,Font1_Outline,,64,64,36,,{\an2}We just came from Shishigaguchi Village,\Neast of here.\N
+Dialogue: 0,0:11:53.52,0:11:58.20,Font1_Outline,,64,64,36,,{\an2}Yu's the one who told me all about stores\Nand how things work out here.\N
+Dialogue: 0,0:11:58.95,0:12:01.91,Font1_Outline,,64,64,36,,{\an2}Um, I'm sorry about earlier.\N
+Dialogue: 0,0:12:02.41,0:12:05.04,Font1_Outline,,64,64,36,,{\an2}Yu's just a very cautious person.\N
+Dialogue: 0,0:12:05.04,0:12:08.79,Font1_Outline,,64,64,36,,{\an2}Oh, it's fine. We need to be careful, too.\N
+Dialogue: 0,0:12:08.79,0:12:12.54,Font1_Outline,,64,64,36,,{\an2}For sure. There are dangerous people\Nout here, too.\N
+Dialogue: 0,0:12:12.88,0:12:14.42,Font1_Outline,,64,64,36,,{\an2}You sure know a lot.\N
+Dialogue: 0,0:12:14.42,0:12:16.80,Font1_Outline,,64,64,36,,{\an2}Yes! Yu is amazing.\N
+Dialogue: 0,0:12:16.80,0:12:21.97,Font1_Outline,,64,64,36,,{\an2}She studies all the time, and she can\Nanswer pretty much anything I ask her.\N
+Dialogue: 0,0:12:21.97,0:12:25.81,Font1_Outline,,64,64,36,,{\an2}That's why she knows more about life\Nbefore the Red Day than anyone else.\N
+Dialogue: 0,0:12:26.18,0:12:30.31,Font1_Outline,,64,64,36,,{\an2}Our village was all training, no studying.\N
+Dialogue: 0,0:12:30.31,0:12:32.31,Font1_Outline,,64,64,36,,{\an2}I guess zombies are\Nthe one thing we do know.\N
+Dialogue: 0,0:12:32.81,0:12:36.65,Font1_Outline,,64,64,36,,{\an2}So you call those things "zombies"?\N
+Dialogue: 0,0:12:36.65,0:12:40.32,Font1_Outline,,64,64,36,,{\an2}In our village, we called them "kairi."\N
+Dialogue: 0,0:12:40.32,0:12:41.78,Font1_Outline,,64,64,36,,{\an2}Wait, "kairi"?\N
+Dialogue: 0,0:12:42.82,0:12:45.66,Font1_Outline,,64,64,36,,{\an2}My dad used to call them that, too.\N
+Dialogue: 0,0:12:45.66,0:12:48.00,Font1_Outline,,64,64,36,,{\an2}Really? What a coincidence.\N
+Dialogue: 0,0:12:49.58,0:12:51.21,Font1_Outline,,64,64,36,,{\an2}That takes me back.\N
+Dialogue: 0,0:12:51.54,0:12:55.50,Font1_Outline,,64,64,36,,{\an2}I didn't know there were so many\Nkinds of beds. What's this one?\N
+Dialogue: 1,0:12:55.54,0:12:59.51,Font1,,64,64,36,,{\an8}DISPLAY SET / DEODORIZING BED\N148,000 YEN (162,800 YEN AFTER TAX)\N
+Dialogue: 0,0:12:56.34,0:12:59.51,Font1_Outline,,64,64,36,,{\an2}"Kanji, kanji, bed."\NThat's a lot of zeros!\N
+Dialogue: 0,0:13:00.88,0:13:03.55,Font1_Outline,,64,64,36,,{\an2}Let's see. Might as well try it o—\N
+Dialogue: 0,0:13:04.89,0:13:06.39,Font1_Outline,,64,64,36,,{\an2}- A zombie!\N- A kairi!\N
+Dialogue: 0,0:13:10.02,0:13:11.56,Font1_Outline,,64,64,36,,{\an2}Stay back, pervert!\N
+Dialogue: 0,0:13:15.06,0:13:16.61,Font1_Outline,,64,64,36,,{\an2}Isn't there anything\Nwe can use as a weapon?\N
+Dialogue: 0,0:13:16.61,0:13:18.07,Font1_Outline,,64,64,36,,{\an2}You want a weapon?\N
+Dialogue: 0,0:13:18.07,0:13:19.69,Font1_Outline,,64,64,36,,{\an2}You mean this?\N
+Dialogue: 0,0:13:20.03,0:13:24.62,Font1_Outline,,64,64,36,,{\an2}In the end, muscle can turn\Nanything into a weapon!\N
+Dialogue: 0,0:13:25.03,0:13:27.62,Font1_Outline,,64,64,36,,{\an2}- Hold a flame to it and spray!\N- Huh?\N
+Dialogue: 0,0:13:27.62,0:13:28.66,Font1_Outline,,64,64,36,,{\an2}It'll turn into a weapon.\N
+Dialogue: 0,0:13:28.66,0:13:30.58,Font1_Outline,,64,64,36,,{\an2}What? Where'd you get that idea from?\N
+Dialogue: 0,0:13:30.58,0:13:31.96,Font1_Outline,,64,64,36,,{\an2}Natsuki!\N
+Dialogue: 0,0:13:31.96,0:13:34.00,Font1_Outline,,64,64,36,,{\an2}Wait, are we seriously doing this?\N
+Dialogue: 0,0:13:34.00,0:13:34.83,Font1_Outline,,64,64,36,,{\an2}Just do it!\N
+Dialogue: 0,0:13:34.83,0:13:37.71,Font1_Outline,,64,64,36,,{\an2}Whatever happens, it's not my fault!\N
+Dialogue: 0,0:13:39.13,0:13:41.34,Font1_Outline,,64,64,36,,{\an2}What?!\N
+Dialogue: 0,0:13:41.34,0:13:43.51,Font1_Outline,,64,64,36,,{\an2}A-Aki-san, here!\N
+Dialogue: 0,0:13:46.35,0:13:48.93,Font1_Outline,,64,64,36,,{\an2}We've shed enough tears.\N
+Dialogue: 0,0:13:49.52,0:13:52.35,Font1_Outline,,64,64,36,,{\an2}So starting today, it's your turn.\N
+Dialogue: 0,0:13:52.81,0:13:55.52,Font1_Outline,,64,64,36,,{\an2}Cry, zombie!\N
+Dialogue: 0,0:14:00.73,0:14:02.57,Font1_Outline,,64,64,36,,{\an2}- Dang!\N- Dang!\N
+Dialogue: 0,0:14:02.57,0:14:04.86,Font1_Outline,,64,64,36,,{\an2}What is this? The fire got bigger.\N
+Dialogue: 0,0:14:04.86,0:14:06.45,Font1_Outline,,64,64,36,,{\an2}How is that even possible?\N
+Dialogue: 0,0:14:06.82,0:14:09.20,Font1_Outline,,64,64,36,,{\an2}We beat it with random stuff\Noff the shelves!\N
+Dialogue: 0,0:14:09.20,0:14:11.66,Font1_Outline,,64,64,36,,{\an2}This place is awesome!\N
+Dialogue: 0,0:14:12.91,0:14:14.42,Font1_Outline,,64,64,36,,{\an2}Was it your dad?\N
+Dialogue: 0,0:14:14.42,0:14:16.88,Font1_Outline,,64,64,36,,{\an2}Nope. Wrong zombie.\N
+Dialogue: 0,0:14:17.71,0:14:23.84,Font1_Outline,,64,64,36,,{\an2}Guys, I've got an idea. Let's make this\Nplace our base. This home supply store.\N
+Dialogue: 0,0:14:23.84,0:14:25.51,Font1_Outline,,64,64,36,,{\an2}I'm in.\N
+Dialogue: 0,0:14:25.51,0:14:26.68,Font1_Outline,,64,64,36,,{\an2}There's one problem.\N
+Dialogue: 0,0:14:27.22,0:14:30.31,Font1_Outline,,64,64,36,,{\an2}We're trapped in here.\N
+Dialogue: 0,0:14:30.31,0:14:31.81,Font1_Outline,,64,64,36,,{\an2}Yup, exactly my point.\N
+Dialogue: 0,0:14:31.81,0:14:35.90,Font1_Outline,,64,64,36,,{\an2}We fought that well with nothing\Nbut random stuff we picked up.\N
+Dialogue: 0,0:14:35.90,0:14:39.23,Font1_Outline,,64,64,36,,{\an2}So imagine what we could do\Nif we actually prepared for a fight.\N
+Dialogue: 0,0:14:39.90,0:14:44.03,Font1_Outline,,64,64,36,,{\an2}We've got tons of supplies.\NLet's gear up and work together.\N
+Dialogue: 0,0:14:44.03,0:14:46.45,Font1_Outline,,64,64,36,,{\an2}We've got everything we need right here.\NWe can win.\N
+Dialogue: 0,0:14:47.03,0:14:50.91,Font1_Outline,,64,64,36,,{\an2}First, we wipe out\Nthe entire horde out there!\N
+Dialogue: 0,0:14:52.87,0:14:56.33,Font1_Outline,,64,64,36,,{\an2}Everyone, find the weapon\Nthat works for you.\N
+Dialogue: 0,0:14:56.33,0:14:59.79,Font1_Outline,,64,64,36,,{\an2}There are five of us.\NAnd how many zombies are there?\N
+Dialogue: 0,0:14:59.79,0:15:02.00,Font1_Outline,,64,64,36,,{\an2}At least 300!\N
+Dialogue: 0,0:15:02.34,0:15:04.17,Font1_Outline,,64,64,36,,{\an2}300...\N
+Dialogue: 0,0:15:04.17,0:15:05.84,Font1_Outline,,64,64,36,,{\an2}N-Natsuki-san?\N
+Dialogue: 0,0:15:05.84,0:15:08.43,Font1_Outline,,64,64,36,,{\an2}Should we bet on there being\Nsome awesome weapon in here?\N
+Dialogue: 0,0:15:08.43,0:15:10.35,Font1_Outline,,64,64,36,,{\an2}Can't support that plan.\N
+Dialogue: 0,0:15:10.72,0:15:14.64,Font1_Outline,,64,64,36,,{\an2}Do you have any idea\Nwhat fighting 300 zombies means?\N
+Dialogue: 0,0:15:14.64,0:15:19.48,Font1_Outline,,64,64,36,,{\an2}Even if you take down the ones in front of\Nyou, more will keep coming from all sides\N
+Dialogue: 0,0:15:19.48,0:15:21.86,Font1_Outline,,64,64,36,,{\an2}before you can even catch your breath.\N
+Dialogue: 0,0:15:22.48,0:15:24.19,Font1_Outline,,64,64,36,,{\an2}Get surrounded, and it's game over.\N
+Dialogue: 0,0:15:24.53,0:15:28.16,Font1_Outline,,64,64,36,,{\an2}An amazing weapon?\NThere's nothing that convenient here.\N
+Dialogue: 0,0:15:28.16,0:15:30.37,Font1_Outline,,64,64,36,,{\an2}Then what are we supposed to do?\N
+Dialogue: 0,0:15:30.37,0:15:32.33,Font1_Outline,,64,64,36,,{\an2}But we might be able to make one.\N
+Dialogue: 0,0:15:33.45,0:15:36.12,Font1_Outline,,64,64,36,,{\an2}We take out all 300\Nbefore they can surround us.\N
+Dialogue: 0,0:15:36.12,0:15:37.92,Font1_Outline,,64,64,36,,{\an2}- In one shot.\N- In one shot?\N
+Dialogue: 0,0:15:38.25,0:15:40.50,Font1_Outline,,64,64,36,,{\an2}If we can really pull that off,\Nit'll be crazy.\N
+Dialogue: 0,0:15:40.50,0:15:44.13,Font1_Outline,,64,64,36,,{\an2}If you had a plan all along,\Nyou could've said so from the start.\N
+Dialogue: 0,0:15:44.13,0:15:47.34,Font1_Outline,,64,64,36,,{\an2}I like it. That sounds way more fun.\N
+Dialogue: 1,0:15:47.34,0:15:51.35,Font1,,64,64,36,,{\an8}RAINCOATS / DISINFECTANT\NSAFE / LOCKS\N
+Dialogue: 0,0:15:47.80,0:15:51.30,Font1_Outline,,64,64,36,,{\an2}First, we split up and\Ngather the supplies we need.\N
+Dialogue: 0,0:15:52.35,0:15:55.77,Font1_Outline,,64,64,36,,{\an2}Hey, look. It's got wheels and a basket.\N
+Dialogue: 0,0:15:56.85,0:15:58.77,Font1_Outline,,64,64,36,,{\an2}That looks handy for hauling stuff.\N
+Dialogue: 0,0:15:58.77,0:16:00.02,Font1_Outline,,64,64,36,,{\an2}Up you go.\N
+Dialogue: 0,0:16:01.48,0:16:04.86,Font1_Outline,,64,64,36,,{\an2}Maybe people used these\Nto carry kids around.\N
+Dialogue: 0,0:16:04.86,0:16:07.28,Font1_Outline,,64,64,36,,{\an2}I'm not a child.\N
+Dialogue: 0,0:16:08.11,0:16:10.86,Font1_Outline,,64,64,36,,{\an2}So, Sakura, are you and Yu family?\N
+Dialogue: 0,0:16:10.86,0:16:15.49,Font1_Outline,,64,64,36,,{\an2}Yes, more or less.\NWe're not actually related, though.\N
+Dialogue: 0,0:16:15.49,0:16:18.04,Font1_Outline,,64,64,36,,{\an2}I'm kind of the big sister.\N
+Dialogue: 0,0:16:18.04,0:16:18.91,Font1_Outline,,64,64,36,,{\an2}What?\N
+Dialogue: 0,0:16:19.42,0:16:21.88,Font1_Outline,,64,64,36,,{\an2}And what's your relationship\Nto each other?\N
+Dialogue: 0,0:16:21.88,0:16:24.13,Font1_Outline,,64,64,36,,{\an2}We're pretty much the same.\N
+Dialogue: 0,0:16:24.75,0:16:27.09,Font1_Outline,,64,64,36,,{\an2}There it is! Found it.\N
+Dialogue: 0,0:16:27.09,0:16:28.55,Font1_Outline,,64,64,36,,{\an2}I found food.\N
+Dialogue: 0,0:16:28.92,0:16:31.34,Font1_Outline,,64,64,36,,{\an2}There's no way it's still edible.\N
+Dialogue: 0,0:16:31.34,0:16:36.02,Font1_Outline,,64,64,36,,{\an2}Actually, I heard home supply stores\Ncarried emergency food, too, so maybe...\N
+Dialogue: 0,0:16:36.89,0:16:40.98,Font1_Outline,,64,64,36,,{\an2}Th-This is amazing!\NIt says the shelf life is 25 years.\N
+Dialogue: 0,0:16:40.98,0:16:43.31,Font1_Outline,,64,64,36,,{\an2}Sweet! Let's eat it.\N
+Dialogue: 0,0:16:43.31,0:16:46.98,Font1_Outline,,64,64,36,,{\an2}Wait. We need to gather supplies first.\N
+Dialogue: 0,0:16:46.98,0:16:50.82,Font1_Outline,,64,64,36,,{\an2}Now we're talking!\NI've always wanted to try on a bathrobe.\N
+Dialogue: 0,0:16:50.82,0:16:54.28,Font1_Outline,,64,64,36,,{\an2}Come on, be serious... Huh?\N
+Dialogue: 0,0:16:54.28,0:16:59.50,Font1_Outline,,64,64,36,,{\an2}These are weights you strap to your arms!\NIf I wear these all the time...\N
+Dialogue: 0,0:17:00.00,0:17:01.62,Font1_Outline,,64,64,36,,{\an2}Wouldn't it be inconvenient?\N
+Dialogue: 0,0:17:01.62,0:17:02.58,Font1_Outline,,64,64,36,,{\an2}Huh?\N
+Dialogue: 0,0:17:07.09,0:17:08.01,Font1_Outline,,64,64,36,,{\an2}Oh.\N
+Dialogue: 0,0:17:08.46,0:17:12.22,Font1_Outline,,64,64,36,,{\an2}Am I the only one\Ngetting stressed out by all this?\N
+Dialogue: 0,0:17:12.63,0:17:16.68,Font1_Outline,,64,64,36,,{\an2}Well, that's the thing.\NWe couldn't find anything on the list.\N
+Dialogue: 0,0:17:16.68,0:17:17.68,Font1_Outline,,64,64,36,,{\an2}Look more closely.\N
+Dialogue: 1,0:17:17.68,0:17:24.69,Font1,,64,64,36,,{\an8}METAL PLATES / HANDRAIL PIPES\NHOME HARDWARE / SAFETY & SECURITY SUPPLIES\N
+Dialogue: 0,0:17:18.39,0:17:22.81,Font1_Outline,,64,64,36,,{\an2}Whatever's written on the sign is stocked\Ndirectly underneath it.\N
+Dialogue: 0,0:17:22.81,0:17:24.65,Font1_Outline,,64,64,36,,{\an2}Oh, that makes sense.\N
+Dialogue: 0,0:17:24.65,0:17:27.40,Font1_Outline,,64,64,36,,{\an2}We got it now. Off we go.\N
+Dialogue: 0,0:17:27.40,0:17:31.20,Font1_Outline,,64,64,36,,{\an2}She could've told us that from the start.\NWe can't read kanji.\N
+Dialogue: 0,0:17:31.20,0:17:33.74,Font1_Outline,,64,64,36,,{\an2}That's one of Yu's bad habits.\N
+Dialogue: 0,0:17:35.53,0:17:37.37,Font1_Outline,,64,64,36,,{\an2}You're not going with them?\N
+Dialogue: 0,0:17:37.37,0:17:39.45,Font1_Outline,,64,64,36,,{\an2}Anything I can help with?\N
+Dialogue: 1,0:17:41.87,0:17:43.79,Font1,,64,64,36,,{\an8}FERTILIZER\N
+Dialogue: 0,0:17:42.71,0:17:43.79,Font1_Outline,,64,64,36,,{\an2}This way.\N
+Dialogue: 0,0:17:44.25,0:17:46.50,Font1_Outline,,64,64,36,,{\an2}What are these? These are what you need?\N
+Dialogue: 1,0:17:46.54,0:17:52.72,Font1,,64,64,36,,{\an8}MAGIC FERTILIZER FOR HEALTHY VEGETABLES\N
+Dialogue: 0,0:17:46.79,0:17:50.42,Font1_Outline,,64,64,36,,{\an2}Yeah. People used to modify it\Nfrom its original purpose\N
+Dialogue: 0,0:17:50.42,0:17:52.72,Font1_Outline,,64,64,36,,{\an2}and use it for something else.\N
+Dialogue: 0,0:17:54.18,0:17:55.47,Font1_Outline,,64,64,36,,{\an2}An explosive.\N
+Dialogue: 0,0:17:57.10,0:17:58.22,Font1_Outline,,64,64,36,,{\an2}Oh?\N
+Dialogue: 0,0:17:59.18,0:18:03.06,Font1_Outline,,64,64,36,,{\an2}And here you were saying there wasn't\Nanything convenient. But look at this.\N
+Dialogue: 0,0:18:03.06,0:18:04.02,Font1_Outline,,64,64,36,,{\an2}I got this.\N
+Dialogue: 0,0:18:04.02,0:18:07.40,Font1_Outline,,64,64,36,,{\an2}- This one's mine. Just you wait, zombies!\N- It obviously doesn't explode on its own.\N
+Dialogue: 0,0:18:07.40,0:18:08.98,Font1_Outline,,64,64,36,,{\an2}I'm gonna blow up every last one of you!\N
+Dialogue: 0,0:18:09.36,0:18:10.44,Font1_Outline,,64,64,36,,{\an2}Listen when I'm talking!\N
+Dialogue: 0,0:18:10.44,0:18:13.28,Font1_Outline,,64,64,36,,{\an2}It's useless by itself!\N
+Dialogue: 0,0:18:14.20,0:18:16.45,Font1_Outline,,64,64,36,,{\an2}Then what am I supposed to do?\N
+Dialogue: 0,0:18:16.45,0:18:17.74,Font1_Outline,,64,64,36,,{\an2}Carry it.\N
+Dialogue: 0,0:18:17.74,0:18:19.70,Font1_Outline,,64,64,36,,{\an2}There we go.\N
+Dialogue: 1,0:18:17.78,0:18:19.74,Font1,,64,64,36,,{\an8}MAGIC FERTILIZER FOR HEALTHY VEGETABLES\N
+Dialogue: 0,0:18:19.70,0:18:23.66,Font1_Outline,,64,64,36,,{\an2}Phew... Why am I doing all the hard work?\N
+Dialogue: 0,0:18:23.66,0:18:26.17,Font1_Outline,,64,64,36,,{\an2}It'll go faster if we both do it.\N
+Dialogue: 0,0:18:26.17,0:18:28.00,Font1_Outline,,64,64,36,,{\an2}- Here, take this.\N- H-Hey, wait...\N
+Dialogue: 0,0:18:29.84,0:18:30.84,Font1_Outline,,64,64,36,,{\an2}Huh?\N
+Dialogue: 0,0:18:31.80,0:18:36.55,Font1_Outline,,64,64,36,,{\an2}Yu? She's weak. Even weaker than me.\N
+Dialogue: 0,0:18:36.55,0:18:40.39,Font1_Outline,,64,64,36,,{\an2}She is? But she said we could\Ntake them all out in one shot.\N
+Dialogue: 1,0:18:36.59,0:18:43.60,Font1,,64,64,36,,{\an8}HYDRATION / PORE CONTROL / ACNE CARE\N
+Dialogue: 0,0:18:40.39,0:18:44.56,Font1_Outline,,64,64,36,,{\an2}She's not the least bit athletic,\Nso she put all her effort into studying.\N
+Dialogue: 0,0:18:44.56,0:18:47.15,Font1_Outline,,64,64,36,,{\an2}I think that's admirable.\N
+Dialogue: 0,0:18:47.15,0:18:50.61,Font1_Outline,,64,64,36,,{\an2}You should've told me\Nif you couldn't lift it.\N
+Dialogue: 0,0:18:50.61,0:18:54.65,Font1_Outline,,64,64,36,,{\an2}I bet someone like you\Nwas highly valued back in your village.\N
+Dialogue: 0,0:18:54.65,0:19:01.08,Font1_Outline,,64,64,36,,{\an2}But this isn't the village. I'm counting\Non both of you—Yu and Sakura.\N
+Dialogue: 0,0:19:02.20,0:19:04.58,Font1_Outline,,64,64,36,,{\an2}Hey! We're set over here.\N
+Dialogue: 0,0:19:04.58,0:19:06.71,Font1_Outline,,64,64,36,,{\an2}We finished first.\N
+Dialogue: 0,0:19:06.71,0:19:07.58,Font1_Outline,,64,64,36,,{\an2}You.\N
+Dialogue: 0,0:19:08.50,0:19:09.88,Font1_Outline,,64,64,36,,{\an2}Can you make a bow?\N
+Dialogue: 0,0:19:11.84,0:19:13.30,Font1_Outline,,64,64,36,,{\an2}That's my specialty.\N
+Dialogue: 0,0:19:14.09,0:19:16.26,Font1_Outline,,64,64,36,,{\an2}This turns into an explosive?\N
+Dialogue: 0,0:19:16.26,0:19:21.47,Font1_Outline,,64,64,36,,{\an2}Yeah. This should be enough\Nto wipe out the kairi outside.\N
+Dialogue: 0,0:19:21.47,0:19:25.10,Font1_Outline,,64,64,36,,{\an2}It's powerful enough,\Nbut that also makes it dangerous,\N
+Dialogue: 0,0:19:25.10,0:19:27.48,Font1_Outline,,64,64,36,,{\an2}so we need to handle it carefully.\N
+Dialogue: 0,0:19:27.48,0:19:31.57,Font1_Outline,,64,64,36,,{\an2}We'll need a small bomb to detonate it\Nand set off a chain reaction.\N
+Dialogue: 0,0:19:31.57,0:19:33.86,Font1_Outline,,64,64,36,,{\an2}That's where I come in.\N
+Dialogue: 0,0:19:33.86,0:19:35.82,Font1_Outline,,64,64,36,,{\an2}Oh, no. There's the evil smile.\N
+Dialogue: 0,0:19:36.24,0:19:40.57,Font1_Outline,,64,64,36,,{\an2}It's too late today.\NWe'll make our move tomorrow morning.\N
+Dialogue: 0,0:19:49.58,0:19:51.59,Font1_Outline,,64,64,36,,{\an2}Food's ready.\N
+Dialogue: 0,0:19:53.84,0:19:55.55,Font1_Outline,,64,64,36,,{\an2}It's delicious!\N
+Dialogue: 0,0:19:55.55,0:19:57.34,Font1_Outline,,64,64,36,,{\an2}So this is what people used to eat?\N
+Dialogue: 0,0:19:59.05,0:20:03.81,Font1_Outline,,64,64,36,,{\an2}No way this is emergency food!\NIt's way too good.\N
+Dialogue: 0,0:20:07.43,0:20:08.35,Font1_Outline,,64,64,36,,{\an2}More, please!\N
+Dialogue: 0,0:20:08.35,0:20:09.27,Font1_Outline,,64,64,36,,{\an2}Me, too!\N
+Dialogue: 0,0:20:09.27,0:20:11.23,Font1_Outline,,64,64,36,,{\an2}I think there's enough for everyone\Nto have seconds.\N
+Dialogue: 0,0:20:15.61,0:20:20.28,Font1_Outline,,64,64,36,,{\an2}It's morning. Time to start the plan.\N
+Dialogue: 0,0:20:20.91,0:20:22.37,Font1_Outline,,64,64,36,,{\an2}The plan is simple.\N
+Dialogue: 0,0:20:22.95,0:20:24.62,Font1_Outline,,64,64,36,,{\an2}We bait the kairi toward the shutter\N
+Dialogue: 0,0:20:24.62,0:20:27.00,Font1_Outline,,64,64,36,,{\an2}from somewhere high enough\Nthat they can't reach us.\N
+Dialogue: 0,0:20:27.00,0:20:31.79,Font1_Outline,,64,64,36,,{\an2}Hey, zombies. This way.\N
+Dialogue: 0,0:20:31.79,0:20:35.17,Font1_Outline,,64,64,36,,{\an2}Zombies! Come here.\N
+Dialogue: 0,0:20:35.17,0:20:40.63,Font1_Outline,,64,64,36,,{\an2}They reacted to "zombie." Maybe that\Nmeans "kairi" is the wrong name.\N
+Dialogue: 0,0:20:40.63,0:20:43.01,Font1_Outline,,64,64,36,,{\an2}Sakura, does that matter right now?\N
+Dialogue: 0,0:20:43.01,0:20:46.60,Font1_Outline,,64,64,36,,{\an2}Come get us. That's it. Good zombies.\N
+Dialogue: 0,0:20:46.60,0:20:49.69,Font1_Outline,,64,64,36,,{\an2}We wait until they're packed together,\Nthen throw in the bomb.\N
+Dialogue: 0,0:20:50.94,0:20:56.15,Font1_Outline,,64,64,36,,{\an2}Whoa, this is bad! The zombies are\Nclimbing on top of each other.\N
+Dialogue: 0,0:20:57.44,0:20:58.82,Font1_Outline,,64,64,36,,{\an2}Haru, hurry!\N
+Dialogue: 0,0:20:58.82,0:21:02.82,Font1_Outline,,64,64,36,,{\an2}Leave it to me! Take... this!\N
+Dialogue: 0,0:21:03.82,0:21:08.79,Font1_Outline,,64,64,36,,{\an2}Okay, fall back! Then we set it off with a\Nsmall bomb from as far away as possible.\N
+Dialogue: 0,0:21:08.79,0:21:10.79,Font1_Outline,,64,64,36,,{\an2}That'll trigger a big blast.\N
+Dialogue: 0,0:21:10.79,0:21:13.08,Font1_Outline,,64,64,36,,{\an2}Hurry up and do it, Aki!\N
+Dialogue: 0,0:21:13.08,0:21:16.46,Font1_Outline,,64,64,36,,{\an2}Hold on! By "far away,"\Nyou mean the roof, right?\N
+Dialogue: 0,0:21:16.92,0:21:20.13,Font1_Outline,,64,64,36,,{\an2}What if she's too scared to move?\N
+Dialogue: 0,0:21:21.43,0:21:24.97,Font1_Outline,,64,64,36,,{\an2}I hit that whatever-bomb\Nwith this small bomb arrow.\N
+Dialogue: 0,0:21:25.68,0:21:29.10,Font1_Outline,,64,64,36,,{\an2}If I hit it, that wipes them out.\NThat's awesome!\N
+Dialogue: 0,0:21:29.56,0:21:31.56,Font1_Outline,,64,64,36,,{\an2}I've already made peace with dying!\N
+Dialogue: 0,0:21:31.56,0:21:34.48,Font1_Outline,,64,64,36,,{\an2}Aki will be fine. I believe in her.\N
+Dialogue: 0,0:21:34.48,0:21:37.44,Font1_Outline,,64,64,36,,{\an2}Turning fear into fun\Nis what Aki does, right?\N
+Dialogue: 0,0:21:38.32,0:21:40.40,Font1_Outline,,64,64,36,,{\an2}{\i1}Dear Dad—{\i0}\N
+Dialogue: 0,0:21:40.40,0:21:44.03,Font1_Outline,,64,64,36,,{\an2}{\i1}You might be somewhere in the crowd,{\i0}\N{\i1}so I'm saying this now.{\i0}\N
+Dialogue: 0,0:21:44.03,0:21:45.32,Font1_Outline,,64,64,36,,{\an2}{\i1}How have you been?{\i0}\N
+Dialogue: 0,0:21:45.32,0:21:48.54,Font1_Outline,,64,64,36,,{\an2}{\i1}From the looks of it,{\i0}\N{\i1}you seem pretty lively.{\i0}\N
+Dialogue: 0,0:21:49.08,0:21:55.96,Font1_Outline,,64,64,36,,{\an2}{\i1}I'm doing great, too. Because I've{\i0}\N{\i1}really come to love this world.{\i0}\N
+Dialogue: 0,0:21:55.96,0:21:59.17,Font1_Outline,,64,64,36,,{\an2}So this is where I'm going to live!\N
+Dialogue: 0,0:22:17.94,0:22:22.24,Font1_Outline,,64,64,36,,{\an2}Da... Oh, wrong zombie.\N
+Dialogue: 0,0:22:26.66,0:22:29.41,Font1_Outline,,64,64,36,,{\an8}We really did wipe them out in one shot.\N
+Dialogue: 0,0:22:30.20,0:22:32.66,Font1_Outline,,64,64,36,,{\an8}That was satisfying.\N
+Dialogue: 0,0:22:33.08,0:22:36.25,Font1_Outline,,64,64,36,,{\an8}We did end up breaking the shutter\Nand the windows, too.\N
+Dialogue: 0,0:22:36.25,0:22:39.50,Font1_Outline,,64,64,36,,{\an2}And Aki's dad wasn't in the horde, either.\N
+Dialogue: 0,0:22:42.21,0:22:43.47,Font1_Outline,,64,64,36,,{\an2}I just had a great idea.\N
+Dialogue: 0,0:22:44.22,0:22:45.72,Font1_Outline,,64,64,36,,{\an2}Let's take a group photo.\N
+Dialogue: 0,0:22:46.09,0:22:47.39,Font1_Outline,,64,64,36,,{\an2}A group photo?\N
+Dialogue: 0,0:22:48.51,0:22:52.39,Font1_Outline,,64,64,36,,{\an2}All right, everyone, get together.\NYu, move in closer!\N
+Dialogue: 0,0:22:54.56,0:22:56.69,Font1_Outline,,64,64,36,,{\an2}Okay, say cheese!\N
+Dialogue: 0,0:22:57.06,0:22:59.65,Font1_Outline,,64,64,36,,{\an2}So this is our new life, huh?\N
+Dialogue: 0,0:22:59.65,0:23:04.82,Font1_Outline,,64,64,36,,{\an2}Starting today, this is our new home!\N
+Dialogue: 0,0:23:05.49,0:23:07.28,Font1_Outline,,64,64,36,,{\an2}Breakfast time, everyone.\N
+Dialogue: 0,0:23:07.28,0:23:09.83,Font1_Outline,,64,64,36,,{\an2}- Can't agree to that.\N- What?\N
+Dialogue: 0,0:23:09.83,0:23:11.83,Font1_Outline,,64,64,36,,{\an2}We need to fix the shutter first.\N
+Dialogue: 0,0:23:11.83,0:23:13.29,Font1_Outline,,64,64,36,,{\an2}Boo.\N
+Dialogue: 0,0:23:13.29,0:23:16.42,Font1_Outline,,64,64,36,,{\an2}Well, safety comes first.\N
+Dialogue: 0,0:23:17.08,0:23:19.67,Font1_Outline,,64,64,36,,{\an2}That's a pretty old camera.\N
+Dialogue: 0,0:23:19.67,0:23:23.51,Font1_Outline,,64,64,36,,{\an2}Yeah. My dad used to\Nuse it all the time.\N
+Dialogue: 0,0:23:23.51,0:23:26.38,Font1_Outline,,64,64,36,,{\an2}That's the one thing I still remember.\N
+Dialogue: 0,0:23:26.97,0:23:30.72,Font1_Outline,,64,64,36,,{\an2}That's it. Maybe we'll find out\Nif we develop the film.\N
+Dialogue: 0,0:23:31.35,0:23:32.76,Font1_Outline,,64,64,36,,{\an2}Find out what?\N
+Dialogue: 0,0:23:33.81,0:23:35.98,Font1_Outline,,64,64,36,,{\an2}Where my dad is!\N
+
